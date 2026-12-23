@@ -1,0 +1,16 @@
+prompt: Name a song on Sgt. Pepper's, the White Album or Abbey Road.
+note: The Beatles, 1967, 1968 and 1969.
+kind: title
+group: songs
+source: original track listings
+rejects: Hey Jude; Let It Be; Strawberry Fields Forever; Penny Lane; Eleanor Rigby; All You Need Is Love; I Am the Walrus; Get Back; The Long and Winding Road; Yesterday; Yellow Submarine; Hello, Goodbye
+[1]
+Here Comes the Sun; Come Together; Lucy in the Sky With Diamonds; While My Guitar Gently Weeps; With a Little Help From My Friends|With a Little Help; Blackbird; Sgt. Pepper's Lonely Hearts Club Band|Sgt. Pepper
+[2]
+A Day in the Life; Something; Helter Skelter; Ob-La-Di, Ob-La-Da; When I'm Sixty-Four|When I'm 64; Back in the U.S.S.R.; Octopus's Garden; Maxwell's Silver Hammer; Because
+[3]
+Oh! Darling; I Want You (She's So Heavy)|She's So Heavy; You Never Give Me Your Money; Golden Slumbers; Carry That Weight; The End; She's Leaving Home; Lovely Rita; Being for the Benefit of Mr. Kite!|Mr. Kite; Getting Better; Fixing a Hole; Dear Prudence; Happiness Is a Warm Gun; Julia; Rocky Raccoon; Revolution 1|Revolution; Sexy Sadie; Good Night; Good Morning Good Morning; Within You Without You
+[4]
+Sgt. Pepper's Lonely Hearts Club Band (Reprise)|Sgt. Pepper Reprise; Sun King; Mean Mr. Mustard; Polythene Pam; She Came In Through the Bathroom Window; Her Majesty; Glass Onion; The Continuing Story of Bungalow Bill|Bungalow Bill; Martha My Dear; I'm So Tired; Piggies; Don't Pass Me By; Why Don't We Do It in the Road?; I Will; Birthday; Yer Blues; Mother Nature's Son; Everybody's Got Something to Hide Except Me and My Monkey|Me and My Monkey; Long, Long, Long; Honey Pie; Savoy Truffle; Cry Baby Cry; Revolution 9
+[5]
+Wild Honey Pie

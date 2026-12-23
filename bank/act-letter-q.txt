@@ -1,0 +1,485 @@
+prompt: Name a rock act whose name starts with Q.
+note: A leading “The” doesn't matter.
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Queen
+Queens of the Stone Age|QOTSA|Gamma Ray|Queens of the Stoneage|Queen of Stoneage
+Queensrÿche|Queensrüche|Queensrche
+Quiet Riot|March 1|Little Women
+[2]
+Quicksilver Messenger Service
+Quorthon|Thomas Börje Forsberg|Thomas Forsberg
+The Quarrymen|The Quarry Men|Johnny and the Moondogs|The Blackjacks
+Queen + Paul Rodgers|QPR|Queen + PR|Q+PR|Queen plus Paul Rodgers
+The Quireboys|The London Quireboys|Quire Boys|Quireboys
+The Queers|Queers
+Queen + Adam Lambert|QAL|Q+AL
+Quietdrive|The Neverending|Sneaker 2 Bombs
+Quicksand
+Quruli|くるり|KURURI|QURURI
+QNTAL
+QueenAdreena|Queen Adreena|Queen Andreena
+Quo Vadis|Quo Vadia
+Quartz
+Quintessence|Occulta
+Quarterflash|Quaterflash|Seafood Mama
+Quidam
+Quasi
+Quimby
+The Quill
+Q and Not U|Q And Not You
+The Qemists|Qemists|Quemists|The Quemists
+Quantum Fantay
+The Quakes
+Q Lazzarus|Q. Lazarus|Diane A. Luckey|Q. Lazzarous|Diane Luckey
+Quiet Sun
+Quinn Sullivan
+Quella vecchia locanda|QVL
+Quit Your Dayjob|Quit Your Day Job
+Quiet Company
+[3]
+Q'uq'umatz
+Quill
+Quadeca|Benjamin Fernando Barajas Lasky|QuadecaX8|Benjamin Lasky
+Quickspace|Quickspace Supersport
+Quinn Allman
+Quatermass|Quartermass
+Quinta do Bill
+The Quagaars
+Quique González
+quannnic|Quannic
+Queen Elephantine
+Queen Sea Big Shark|后海大鲨鱼|Queen See Big Shark|hòuhǎi dàshāyú|Houhai Sharks
+Qiang Zhang|张蔷|Sara Chang
+Quilt
+Qarpa|Fucktychno Sami|Faktychno Sami|Actually Alone
+Quincy Jones|Q. Jones|Quincey Jones|Quincy Delight Jones, Jr.|Quincy D. Jones|Qunicy Jones
+Québec Redneck Bluegrass Project|QRBP
+Queen Frequency & the Twats
+Q
+Qomolangma Tomato
+the queen of carrot flowers
+Quantaphoria
+Qwälen
+Quick Change
+Quarters|Quarters of Change
+Q5
+Quiet Sonia
+Quest of Aidance
+Quasar
+Quaoar
+The Quintessentials
+Queen of Jeans
+Quiet Countries|Leb Borgerson
+Qui
+Queiron
+Quiet Island
+Quimere
+Quade
+Quarteto 1111
+Quique Escamilla
+Qlesaar
+Quivers
+Quarterback|四分衛
+QOPH
+The Quests
+Queen Cult
+Q'ulle
+Qilin
+Quest for Fire
+Quincy Mumford
+Qwentin
+Quintana
+Qwiby|Paddi O`Lee
+quick Kick
+quickly, quickly|Graham Jonson
+Qrixkuor
+Quarters Only
+Quiet the Thief
+Quasar Lux Symphoniæ
+Qualm
+Quarantine Angst
+Quiet Neighbours
+Quite the Softie
+Quarashi
+Quadrafunks
+QL
+Quiet World
+The Quiets
+Quercus
+QUEEN BEE
+Quantum Loba
+Quantum Oscillations
+Qujaku|Qujaka|The Piqnic
+Quentin Gas & Los Zíngaros
+Quinta Essentia
+Question
+Quiet Quiet Quiet|Quiet³|Quietquietquiet
+The Quails
+The Quiet Jungle|The Secrets|Quiet Jungle
+quaff
+Qango|Quango
+QUEEN KONA
+Question Mark
+Qual
+Qlowski
+Quartered
+Quarto Negro
+quiqui
+Quentyn
+Qaijff|クアイフ
+Qa'a
+QOYA
+Quiet Man
+Quintron
+Quarto Sensorial
+Qaisor
+Qantice|Quantice
+Quartermelon
+Quentin Sauvé
+Quincannon
+The Quark Alliance
+quartiers nord
+Queen St.
+Quickdrop|William Larsson
+Quintana Dead Blues eXperience
+Q-Tips|Paul Young & The Q-Tips|Paul Young & Q-Tips|The Q Tips
+Qayaas
+Quacky Duck
+Quinteto Académico
+Quicksand Dream
+The Quitters
+Queen Colobus
+Question Child
+Quadbox
+Queeny Blast Pop
+Quelle Rox
+Querschläger
+Quicksilver
+QP-CRAZY
+Quatro Fatos
+Quinn Weng
+Qyoto
+The Queeftones
+quartomudo
+Qayin Regis
+Quiltman|Quilt Man|Quiltman Sahme|Milton Sahme
+Qantum
+Quartier Libre
+Queen Suitcase|皇后皮箱
+Queen of Dreams
+Quốc Khanh
+The Queen Kings
+The Quicksteps
+QWiFF
+Quality Control
+Quintin Ellery|Quintin|Buried Pig's Head|Buried Skitshead|Buried Skits Head|Buried Pigshead
+Quad
+Quincy
+Quintaine Americana
+The Quick|Quick
+The Quiet Room
+Quimi Portet
+QFT|Quantum Field Theory
+Qualia and the Five Ancestors of the Great Maryland Kingdom
+Queen Crescent
+Question of Madness
+Quinton Trembath
+Q-Tex
+Quadrophonic Sound Experience|Quadrophonics Sound Experience
+The Quicksilver Kings
+Qfwfq
+Qualms
+Quantum
+Queso y Dulce y su Banda de Vigilantes
+Quiet Marauder
+Quinta Aurora
+Quintenza
+The Quivering Palm|Kevin Patrick Hahn|Kevin 'KP' Hahn|Kevin Hahn|KP Hahn
+Qui Incenditur
+qloudpatch|Swift-Tempo|SulfurToast
+QED
+Quake the Earth
+Quando Quango|Quando Quando
+Quitters
+The Questions
+Quetzal
+Quarkspace
+The Quinsy
+QSP|Quatro Scott Powell
+QTY
+[5]
+Q65|Q 65
+[4]
+Q-Face
+Q-Fonía
+Q-RADIO
+Q. Stone
+QAALM
+Qafas|قفص|Cage
+Qamar
+qarden
+Qarsoq
+Qayin|Quayin
+Q'be
+Qbits
+Qbomb
+QEW|Quin White|Quin Emil White
+Qhixldekx
+Qhwertt
+Qi Gao|高旗
+Qibe
+-qiche-|キシュ
+qip
+Qirsh
+Qiu Hong|秋紅
+Qloaqa Letal
+Qluster
+QOHELETH
+Qoiet
+Qonyratbay Fam
+Qorn Waels
+QQQL
+QRIAN
+QROSS
+Qrujhuk
+Qrve
+QSS
+Qt
+Quack Quack
+Quad Pi
+Quadiliacha
+Quadragesima|Квадраджесіма
+Quadrajets|The Quadrajets
+QUADRANGLE
+Quadraphonic|Fabio Zuffanti
+QUADRATUM
+Quadriga
+Quadrivium
+Quadrupède
+Quadvium
+Quaedt
+Quaetdoener
+Quagmire
+Quags
+Quahogs
+Quaich
+Quakers On Probation
+Qual Dienërv
+Qualia|クオリア
+Quality Drivel
+Quality Export
+Quality Time
+Qualone
+Quanah Parker
+Quantifier
+Quantis
+Quantom 1 + 3
+Quantum Drive
+Quantum Hierarchy
+Quantum Jump
+Quantum Keys
+Quantum Leap
+Quantum Pig
+Quarantine
+Quark
+Quarry
+Quarter
+Quarter Horse
+Quarter Life
+Quarter-Life Crisis
+Quarterbacks
+Quartered Shadows
+Quartermile Pumpkin
+Quartier Rouge
+Quartiere Latino
+Quarto Ácido
+Quarto Vuoto
+Quarz
+Quasar Wut-Wut|Qasar Wut-Wut
+Quasarborn
+Quasi Hands
+Quasimensch
+Quasimode
+Quasimodo
+Quasimodo Jones
+Quasiviri
+Qüassi
+Quasy Modo
+Quatermass II|Quartermass II
+Quaterna Réquiem
+Quatrain
+Quatre degrés sept
+Quatre Tête
+Quatre VICE
+Quattro Bravo Eballieros
+Quattro Cantare
+Quattro Stagioni
+Quayde LaHüe
+Qube
+Qubinoix|キュビノワ
+Qué Bien Que Te Queda
+Que Metal
+Québec
+Quebra Mola
+Quecksilber
+Quedronol
+queduan
+Queen(Ares)
+Queen City Kids
+Queen Kwong
+Queen Ludd
+Queen Marsa
+Queen Meanie Puss
+Queen Moo
+Queen of Darts
+Queen of Distortion
+Queen Zee
+Queenmaker
+QueenMilk
+Queens Club
+Queens of Everything
+Queens of Noize
+Queen's Pleasure
+Queensway
+Queer Rocket
+Queer'd Science
+Quel che disse il tuono
+Quel Dommage
+Quel giorno di uve rosse
+Quell
+Quelli
+Quelques Fiers Mongols
+Quelques Souffrances
+Quemasantos
+Quemmekh
+Quemos
+Quench
+Quercia
+Querencia
+Quest
+QUEST FOR BLOOD|捜血鬼
+Quest for Quintana Roo
+Quest for Rescue
+Quest Pistols|Qest Pistols
+QuestBound
+Question Everything
+Question Rouge
+Question the Mark
+Questions
+Questions in Dialect
+Qúetzal Snåkes
+Quetzolcoatl
+Queue Queue
+Queued Up
+Quichenight
+Quick & The Dead
+Quick Culture
+Quick Fix
+Quick On The Draw
+Quick to Judge
+Quickflight
+Quicksilver Daydream
+Quien es, BOOM!
+Quiero Club
+Quiet|A School of Quiet
+quiet abandon
+Quiet Bears
+Quiet Child
+Quiet Earth
+Quiet Flower
+Quiet Hollers
+Quiet Human
+Quiet Kids
+Quiet Life
+Quiet Lights
+Quiet Lions
+Quiet Steps
+Quieter
+quietisme#1224
+QuietKind
+Quietschbois
+Quietus
+Quigley
+Quiltary
+Quilty
+Quin Galavis
+Quincy Conserve
+Quincy Mumford & The Reason Why
+Quincy Punx|The Quincy Punx
+Quinimine
+Quinine
+Quinn Rash
+Quinn Smith
+Quinn Walker|Mighty Quinn
+QUINSEA
+Quinta Strada
+Quintaessência
+Quintana and Speer
+Quintessente
+Quintessenz
+Quintessenza
+Quinto Sol
+Quinton Griggs
+Quit, The
+Quite-K|Max Pozdeev
+Quite Ridiculous Nonsense
+Quite Simple
+Quite Unnerving
+Quitter
+Quitzow
+Quiver
+Quiverpuss
+Quix
+Quix*O*Tic
+Quixote
+Quiz Show
+Qujila|くじら
+Qulleq
+Qumma Connection
+Quo Dimension
+Quod Massacre
+Quodega
+QUODIA
+QUOR
+Quorum
+Quota
+Qurious
+QuRoQ
+Qutin
+Quttinirpaaq
+Qvintessence
+Qwaarn
+Qwai
+Qyax'xaa'zeroth
+QYO
+QYPTHONE
+The Q
+The Q Factor
+The Quaalords
+The Quadrells
+The Quads
+The Quaker City Night Hawks
+The Qualia
+The Qualitons
+The Quarks
+The Quarter Notes
+The Quartet of Woah!
+The Quasi Kings
+The Queen & I
+The Queen Annes
+The Queen B's
+The Queen Guillotined
+The Queensberry Terrors
+The Queer Pills
+The Queue
+The Quick & Easy Boys
+The Quiet Americans
+The Quiet Five
+The Quiet One
+The Quiet Ones
+The Quin-Tones|The Quintones
+The Quincey
+The Quinns

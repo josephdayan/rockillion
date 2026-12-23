@@ -1,0 +1,1355 @@
+prompt: Name a rock act from Mexico.
+note: Bands or solo artists.
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+rejects: The Beatles; Queen; The Doors; Elvis Presley; Bob Dylan; Freddie Mercury; The Rolling Stones; Avril Lavigne; Paramore; David Bowie; Lana Del Rey; Motörhead; Jimi Hendrix; John Lennon; Metallica; Pink Floyd; Lordi; Johnny Depp; Led Zeppelin; Linkin Park; Nirvana; U2; Iron Maiden; Elton John; Shakira; Red Hot Chili Peppers; Coldplay; Nightwish; AC/DC; Ozzy Osbourne; Paul McCartney; Ringo Starr; Bruce Springsteen; Frank Zappa; Black Sabbath; Green Day; Rammstein; The Who; Eric Clapton; Janis Joplin; Radiohead; Guns N' Roses; Deep Purple; Chuck Berry; Bon Jovi; KISS; George Harrison; MILEY; Aerosmith; Muse; Megadeth; Bryan Adams; Jim Morrison; Carpenters; Thirty Seconds to Mars; Chester Bennington; The Beach Boys; Sting; Pearl Jam; The Clash; Oasis; Phil Collins; Dire Straits; Judas Priest; Michael Jackson; Brian May; Alanis Morissette; The Cure; Neil Young; Scorpions; Nine Inch Nails; Alice Cooper; Joe Cocker; Eagles; Yoko Ono; Arctic Monkeys; System of a Down; Marilyn Manson; Duran Duran; Bono; Patti Smith; The Velvet Underground; David Gilmour; Korn; Sex Pistols; Genesis; Kate Bush; Fleetwood Mac; Ramones; James Hetfield; Alice in Chains; Victor Tsoi; Keith Richards; My Chemical Romance; Evanescence; Peter Gabriel; R.E.M.; Madonna; Slipknot; Lou Reed; Roger Waters; The Killers; Limp Bizkit; The Cranberries; Slayer; Rod Stewart; blink-182; Lenny Kravitz; Soundgarden; Foo Fighters; Blur; Iggy Pop; Jimmy Page; Courtney Love; Burzum; Robert Plant; Creedence Clearwater Revival; Maroon 5; Olivia Rodrigo; Sigur Rós; Yes; The Smiths; Syd Barrett; Joy Division; Bonnie Tyler; Buddy Holly; Def Leppard; Tool; Rage Against the Machine; Tori Amos; Lacuna Coil; Dream Theater; Deftones; The White Stripes; The Police; The Smashing Pumpkins; Simon & Garfunkel; John Cale; Prince; Franz Ferdinand; Blondie; Billy Joel; Måneskin; Jack Black; ABBA; Serj Tankian; Robbie Williams; Roy Orbison; Nickelback; The Offspring; Jon Bon Jovi; Sum 41; Sid Vicious; Sonic Youth; Avenged Sevenfold; Pantera; Cher; Weezer; Imagine Dragons; Bruce Dickinson; Selena Gomez; Anggun; Uriah Heep; Rush; The Kinks; Sinéad O'Connor; Pussy Riot; Valery Yakovlevich Leontiev; Lynyrd Skynyrd; Kino; The Strokes; Talking Heads; Jefferson Airplane; Apocalyptica; Sepultura; Tina Turner; Sabaton; John Mayer; Opeth; King Crimson; Dave Grohl; Jethro Tull; Mayhem; Roger Taylor; Helloween; Children of Bodom; Beck; Morrissey; Meat Loaf; Fall Out Boy; Lorde; Bring Me the Horizon; Dimmu Borgir; Chris Cornell; Gary Moore; twenty one pilots; HIM; Van Halen; Nina Hagen; ZZ Top; Disturbed; Europe; James Blunt; Hayley Williams; Florence + the Machine; Lars Ulrich; Chris Martin; Depeche Mode; Mick Jagger; Ronnie James Dio; Demi Lovato; Chris Rea; Anthrax; Billie Joe Armstrong; Stevie Nicks; Arcade Fire; Within Temptation; Queens of the Stone Age; Amy Lee; Grateful Dead; Zemfira; Jeff Beck; Toto; Faith No More; Placebo; Little Richard; Venom; Death; Slash; Elvis Costello; Kurt Cobain; Garbage; Billy Idol; PJ Harvey; Johnny Hallyday; Mark Knopfler; Manowar; Siouxsie and the Banshees; The Mars Volta; Snow Patrol; Jerry Lee Lewis; Kings of Leon; The Moody Blues; Pixies; Amy Macdonald; No Doubt; Tarja; Keane; Tokio Hotel; Cream; Björk; Bathory; New Order; Steven Tyler; Joe Satriani; The Rasmus; Tom Petty; Eddie Vedder; Katy Perry; Kirk Hammett; In Flames; Pete Townshend; Boston; Dark Tranquillity; Tame Impala; The Animals; Elliott Smith; Brian Wilson; Mötley Crüe; Cannibal Corpse; Electric Light Orchestra; Whitesnake; Dave Mustaine; Axl Rose; Amon Amarth; Yusuf Islam; Arch Enemy; Epica; Bullet for My Valentine; Dead Can Dance; Tears for Fears; Ian Gillan; Deborah Harry; My Bloody Valentine; X JAPAN; Rob Zombie; Art Garfunkel; MGMT; OneRepublic; Journey; Fiona Apple; Johnny Cash; Liam Gallagher; Noel Gallagher; Cocteau Twins; Edward Van Halen; Leonard Cohen; Bad Religion; Incubus; The Allman Brothers Band; Ewa Farna; Steve Vai; Panic! at the Disco; Jack White; Gary Numan; INXS; Supertramp; Papa Roach; Blind Guardian; Bauhaus; Melanie Martinez; Emerson, Lake & Palmer; Gojira; P!nk; Bryan Ferry; The Byrds; Manic Street Preachers; Joan Jett; Cradle of Filth; Mogwai; Behemoth; Kreator; BABYMETAL; Chicago; Nick Cave; John Lydon; Rainbow; 3 Doors Down; Porcupine Tree; Céline Dion; Yngwie Malmsteen; Accept; Darkthrone; David Coverdale; Anthony Kiedis; John Deacon; James Taylor; 5 Seconds of Summer; Status Quo; Beastie Boys; The Black Keys; Stratovarius; Audioslave; Sonata Arctica; Carcass; The Cardigans; Pat Benatar; One Direction; Foreigner; Bloc Party; Roxette; Finn Wolfhard; John Frusciante; Bill Haley; The Stooges; Napalm Death; Ghost; Richard Wright; Van Morrison; Godspeed You! Black Emperor; Nick Mason; Tony Iommi; Suzi Quatro; Marianne Faithfull; Ritchie Blackmore; Korpiklaani; Crosby, Stills, Nash & Young; Neil Diamond; WILLOW; Mike Shinoda; Krist Novoselic; The Jimi Hendrix Experience; Travis; Cliff Burton; The Yardbirds; David Byrne; Laibach; Buckethead; Machine Head; The Corrs; NOFX; Dead Kennedys; Anathema; Hole; Bob Geldof; Bonnie Raitt; The Everly Brothers; Godsmack; Trent Reznor; Lemmy Kilmister; Glenn Frey; Flea; Pulp; Roxy Music; Blue Öyster Cult; Slowdive; Three Days Grace
+[1]
+The Warning
+Maná
+Molotov
+Caifanes|Los Caifanes|Los Caífas
+Zoé
+Café Tacvba|Caf0 Tacuba|Caefe Tacuba|Café Tacuba|Café Tecuba
+El Tri
+[2]
+Julieta Venegas|Julieta Venegas Percevault
+Thalía|Ariadna Thalía Sodi Miranda|Thalía Sodi
+Ha*Ash|Sisten
+Angélica María|Angélica María Hartman Ortiz
+Gloria Trevi|Gloria de los Ángeles Treviño Ruiz
+Mon Laferte|Norma Monserrat Bustamante Laferte|Monserrat Bustamante
+Control Machete
+Maldita Vecindad y Los Hijos del Quinto Patio|Maldita Vecindad|La Maldita Vecindad Y Los Hijos Del Quinto Patio|Maldita Vecindad y Los Hijos Del 5to. Patio|La Maldita
+Anabantha|Anabanta
+Transmetal
+Paracoccidioidomicosisproctitissarcomucosis
+La Gusana Ciega
+Fher Olvera|José Fernando Emilio Olvera Sierra|Fher
+Cast
+Here Comes the Kraken
+Fey|María Fernanda Blázquez Gil
+Vestron Vulture
+Siddhartha
+Poisoned Rose
+Víctimas del Doctor Cerebro|Victimas Del Dr Cerebro
+La Barranca
+Los Apson|Los Apsons|Los Pason
+Plastilina Mosh|(02) Plastilina Mosh
+Santa Sabina
+Austin TV
+Ritualz|†‡†
+Fobia
+Hocico|Hocicio
+Le Butcherettes
+Cuca|La Cuca
+[3]
+Kinky
+Luzbel
+Moderatto
+Jaguares
+Enrique Guzmán|Enrique Alejandro Guzmán Vargas
+El Gran Silencio
+Camila
+Alex González|Alejandro González|Alejandro González Trujillo
+Allison
+Arturo Meza
+Los Teen Tops|Teen Tops
+Angie Vázquez|Ángela Vázquez Espinoza
+Alejandra Ávalos|Alejandra Margarita Ávalos Rodríguez
+Alejandra Guzmán|Alejandra Gabriela Guzmán Pinal
+Botellita de Jerez
+PXNDX
+Iconoclasta
+La Lupita
+Rodrigo y Gabriela|Rodrigo & Gabriela
+Hacavitz
+Sergio Arau
+Hospital de México
+DLD|Dildo
+Lynda|Lynda Aguirre Thomas|Lynda Thomas
+Paulina Rubio|Paulina Susana Rubio Rue|Paulina Susana Rubio-Dosamantes|Pauline Rubio
+Disgorge
+Johnny Laboriel
+Lost Acapulco
+Nostalghia
+Ely Guerra|Eli Guerra|Elizabeth Guerra Vázquez
+Strike Master|Strikemaster
+Lorelle Meets the Obsolete
+Los Claxons
+Aleks Syntek|Alex Syntek|Raúl Alejandro Escajadillo Peña
+Humus
+Red Industrie
+Kevin Kaarl|Kevin Eduardo Hernández Carlos
+Coda
+Descartes A Kant
+Fito de la Parra|Adolfo De La Parra|A. de la Parra|Adolfo "Fito" De La Parra|Adolfo Hector de la Parra
+Lvzbel
+Resorte
+Velvet Darkness
+Son Rompe Pera
+Acidez
+Agora
+Paris Pashun|Paris Beltran
+Los Cadetes de Linares
+Sergio Vallín Loera|Sergio Vallin
+Los Babys
+Benny Ibarra|Benny Ibarra De Llano|Benny
+Three Souls in My Mind
+Acrania|Necrofilia
+Alberto Vázquez
+Elefante
+Motel
+Rey Pila
+Rita Guerrero
+Tijuana No
+Leprosy
+Rojo
+Los Amantes de Lola
+Los Estrambóticos|Estrambóticos
+Black Hate
+Juan Son
+Los Locos del Ritmo
+Terror Cósmico
+Mexican Institute of Sound|MIS|Mexican Institue of Sound|Instituto Mexicano del Sonido
+Inspector
+Darina
+Elis Paprika|Erika Elizabeth Nogues
+Enjambre
+Chikita Violenta
+Alejandro Fernández|Alejandro Fernández Abarca|El Potrillo|El Potrillo Fernández
+Kaoscore
+Juan Gabriel|Alberto Aguilera Valadez
+Grafema
+Zurdok|Zurdok Movimento|Zurdok Movimiento
+Astarot
+URSS Bajo el Árbol
+Los Mundos
+Mighty Thor
+SPAYED
+Tatiana|Tatiana Palacios Chapa
+Alex Otaola|Alejandro Otaola
+Los Dynamite
+Nicolas Sales
+Reyno
+Cenotaph
+El Universo
+Khafra
+the queen of carrot flowers
+Vinnum Sabbathi
+Juan Cirerol
+Porter
+Real de Catorce
+Ed Maverick|Eduardo Hernández Saucedo
+Saúl Hernández
+Arturo G. Álvarez
+Los de Abajo|Lod de Abajo
+Sekta Core
+Apocalipsis
+Los Rebeldes del Rock
+Roberto Jordán
+Señor Kino
+El Templo Lunar
+Majestic Downfall
+Belafonte Sensacional
+Jumbo
+San Pascualito Rey
+Phantom|Phantom G.D.L
+Rabia Sorda
+Weedsnake
+Elfonía|Elfona
+Nikki Clan
+Rebel Empire
+Petite Amie
+Rostro del Sol
+Antiqua|Ars Antiqua
+Hirkum
+Late Night Drifter
+Los Ovnis|Los Teddy Bears
+Xipe Totec
+Cabezä de Perro
+Say Ocean
+Aleks Syntek y la Gente Normal|Alexs Syntek y La Gente Normal|Aleks Sintek y la Gente Normal
+Javier Bátiz|Javier Isac Medina Nuñez
+Vantroi
+Jay de la Cueva|Javier Fernando de la Cueva Rosales|Brian Amadeus Moderatto
+Little Jesus
+Liquits
+Sonido Gallo Negro
+Camilo Séptimo
+Mark Mulligan|Mark Louis Mulligan
+Comanchet
+HONG KONG FUCK YOU|HKFY
+Rider Negro
+Ventilader
+Rainbow Machine Palace
+El Juguete Rabioso
+Foeticide
+Mara
+Skeletal Bats
+Séptimo Ángel
+Diles que no me maten
+División Minúscula
+José Fors
+El Brujo
+Light of Dark
+Shub Niggurath|Tormentor
+Mandragore
+Saturno Grooves
+The Crimson Trip
+The Tronautas
+Death Yak
+Fratta|Jorge Mario García Fratta
+A Rose Dying in the Rain
+Rollo California
+Tajak
+Sin Tiempo
+Chulavysta|Jairo Carranza
+Dazed Sun Lemonade
+El Diablo
+Faunocaster Starstuff|Chava Pérez|Salvador Pérez Rodríguez
+Lino Nava|Lino de Jesús Nava Mendoza
+Los Kowalski
+Remains
+Sexores
+Split Heaven
+The Witchers|The Witchers' Band
+[5]
+Los Dug Dug's|Dug-Dug's
+[4]
+0.720 Aleación
+3 Minute Riot
+3 Minutes of Hate
+3 Wheeler Band
+39.4
+3Demons
+4 Ciénegas
+60 Tigres
+7 Heads of Destruction
+A Flying Fish|Raúl Guerra Jiménez|Râhoola
+A Second of Silence
+A Shelter in the Desert
+Abaddon
+Aberrant Goatcult
+Abkantz
+Abominate
+Abruptus
+Abuso
+Abyecto
+Abysmal Depths
+Abyssal
+Access
+Acid Tempo
+Afterglow
+Aftermath Blender
+Aglarond
+Agnus Dei
+Agony Lords
+AIAA 7
+Aiwass
+Akardia
+Akûma
+Al Universo
+Alan Axl|Alan Axl Velarde
+Alasthor
+Alberto Ctllo
+Alcoholokaust
+Alejandro Ibarra|Alex Ibarra|José Alejandro Ibarra de Llano
+Alejandro Marcovich
+Alejandro Millán Montoya
+Alesya
+Alex Lora
+Alfonso André
+Alfonso Pichardo|Santiago Alfonso Pichardo Lechuga
+Alfonso Sayaz
+Alfonso Vidales
+A.L.I.A.S.
+All Sux
+All You Need Is Kill!
+Alpha Lighting System
+Alpha Omega 22 emb
+Alucard
+Amadeus Chaffe|Alain Lazaro
+Ame
+Amfarek
+An Ocean of Light
+Anarchus
+Anarky Tie
+Ancesthor
+Anchorage
+Andramelech
+Andres Naranjo Gomez
+Angel Nocturno
+Anima Tempo
+Anna Fiori
+Annapura
+Annimal Machine
+Anoxia
+Anti-Sex
+Anti Sistema Social
+Anti-Society
+Anti-Venöm
+Anticolor
+Antisociales
+Antonio de Jesús Zepeda Rivera|Antonio Zepeda Rivera|Antonio Zepeda
+Antonio Sánchez
+Anything Else
+Apolo
+Arbatel
+Archetype
+Argentum
+Ariiel de Jones|Cristofer Ariel Martinez Perez|Khriss Martz
+Armando Navárrez|Armando Agustín Gutiérrez Navarro
+Arse Moreira
+Aryem
+Asathor
+Asgard
+Ash Nazg Búrz
+Ashen Mort
+Asian Terrör
+Asimétrica
+Astral Azif
+Astral Evocation
+Astral Natura
+Atoxxxico
+Aurora y la Academia
+Austero
+Autumn's Midnight
+Avzhia
+Awakening
+AXPI
+Azul de Viena
+Azul Violeta
+Balam Akab
+Banda Bostik
+Banda Elástica
+Banda Orquesta Guamúchil|Banda Guamúchil de Felizardo Garcia
+Bardo
+Barely Brujas
+Battle Raider
+Becoming the Entity
+B.E.E.R.
+Bellum
+Belzabet
+Bengala
+Berserker
+BETA
+Big Spin
+Billy Brown
+Bio Crisis
+Bisonte
+Bizet
+Black Empire
+Black Fog
+Black Glow
+Black Lord
+Black Overdrive
+Black Torment
+Black Void Cult
+Black Vomit
+Blackthorn
+Blasphemathory
+Blemish
+Blood Dance
+Blood Reaping|Bloodreaping
+Bloodsoaked
+Bloody Benders
+Boca Chueca Tour 2024 special team
+Bocanegra
+Bon y los enemigos del silencio
+Bonzo Fimbres
+BOO!
+Bourbon Blues Ensemble
+Boybigheart
+Bratty|Jenny Juárez|Jennifer Abigail Juárez Vázquez
+Breeze
+Brigada Esperanza
+Broken System
+Bruno Darío
+Brutal Agresión Sociál
+Buried Dreams
+Cabezas de Cera
+Cacofonia|Cocofonia
+Cactus Rojo
+Cadaber
+Cadenaxo
+Caja de Pandora
+Calavera
+Calvarium Funestus
+Camiches
+Camilo León
+Cana
+Candy
+Cannabian
+Canseco
+Cantenebra
+Capricornus Tenebrarum
+Captain Revenger
+Captain Swamp & The Miracle Crystal Ball
+Car Crash Sisters
+Cardiel
+Carmen Leñero
+C.A.R.N.E.
+Casino Shanghai
+Castleumbra
+Catalepsia
+Cathartic
+Cathleen|Everyone Likes Cathleen
+Catholic Metal Rising
+Cecilia Toussaint
+Cecy Leos|Miriam Cecilia Leos Guadarrama
+CemeteriuM
+Cemican
+Centavrvs
+Centlani
+Cerberus
+Cerebral Crusher
+Ceremonial Curse
+César Costa|César Roel Schreurs
+Chac Mool
+ChaosWolf
+Chetes|Luis Gerardo Garza Cisneros
+Childs
+Chivo Negro
+Cicuta
+Cimmerian Possession
+Circles of Mind
+Clan de Venus
+Claud Chaos
+Clemente Castillo|Alejandro Clemente Castillo Guerra
+CLUBZ
+Cobra
+Colt 1328
+Coma
+Coma Pony
+Comingforever
+Commando
+Compass
+Consumatum Est
+Coprofagia
+Corpus Mortum
+Corvidae
+Corvus Noctis
+Cosa Nostra
+Cosas Ilegales
+Crazy Lazy
+Cremación
+Criptas
+Criptorquidia Diencefalica
+Cristóbal Orellana
+Cruz de Navajas
+Crvel
+Cuando la Lluvia Cae
+Cult of Kain
+Cult of Sheev
+Culto Sin Nombre
+Culto Vacío
+Cum Book
+Cvlt of Kain
+Daemonium
+Damned Cross
+Dan Fascovich
+Daniel Macías
+Dann Link
+Dark Half
+Dark Matter
+Darkside Ritual
+Darvulia the Witch
+David Velasco|David Velasco González
+De Nalgas
+Dead Legacy
+Dead Rising
+Deadly Dark
+Death Death Death
+Death Scythe
+Deborah
+Década 2
+Decalius
+Decapitated Body Found
+December Without Snow
+Decentes
+Decibel
+Deep Limbic System
+Deicida 69
+Delirium
+Deliverance MX|Deliverance
+Delux
+Demonic Forest
+Demonized
+Denial
+Depths
+Desangre
+Desert Mantra
+Desierto Drive
+Desobediencia Civil
+Desorden Público
+Devoured by the Abyss
+Devoured Souls
+DFMK
+Diego Herrera|Diego Ricardo Herrera Valle
+Diego Herrera Martínez Negrete
+Diego Trejo
+Dies Irae
+Dios Perro
+Dirty Karma
+Dirty Woman
+Discordia
+Disembowel
+Dissidia
+Disterror
+Distro Ska Punk
+Doble D
+Dollan
+Domain
+Doomsday
+Dorotheo
+Dos es Maquina
+Dotzd
+Draksen
+Drama Queers
+Dreamcatcher
+Drims
+((( drúk )))
+Drunk Noise
+Dumb N Dumber
+DUVVII
+Dying Agøny
+Eduardo Gonzalez|Eduardo "Emo" Gonzalez|Edy
+Edwin Leal
+EESCA
+Eggvn
+Einsamkeit
+Ekos
+El Ahorcado
+El Amor
+El C.E.R.D.O.
+El David Aguilar|Rodolfo David Aguilar Dorantes|David Aguilar
+El Ermitaño
+El Escuadrón de la Muerte
+El Fausto
+El Gabinete
+El Glum
+El Haragán y Cía.
+El Mastuerzo|Francisco Arturo Barrios Martínez
+El Mundo es Nuestro
+El Ojo y la Navaja
+El Pan Blanco
+El Punkeke
+El Ritual
+El Shirota
+El Tarro de Mostaza
+Elán
+Elchivo
+Electric Cult
+Electric Mountain
+Electric Shit
+Elias Gameros|El Profeta
+Embalmer
+Emiliano Coronel|Emiliano Coronel Samayoa
+Emisario
+Emmanuel del Real|DJ Angustias|Meme
+Encabronados
+Endless
+Endless Funeral
+Enigma
+Enrique Rangel Arroyo|Quique Rangel|Enrique Rangel
+Enrique Segoviano
+Ephoros
+Erehía
+Ereshkigal
+Ernesto Pablos Soto
+Ernie James
+Erszebeth
+Espectro de la conciencia
+Espejo Convexo
+Espina
+Etánisis
+Eternidad
+Eulalio Cervantes Galarza|Sax
+EverWinter
+Excluded
+Exordum|Ruosteinen Avain
+Exploded View
+Extermination Deathcult
+Fahrenheit Paradox
+Fallas del Sistema
+Falso Cordero
+Fancy Fiasco
+Fantasmagoria
+Father Saturnus
+Felizardo García Félix
+Feral Predator
+Fermina Daza
+Fernanda Aparicio
+Fernando Vallin Loera
+Fiend Cats
+FILI
+Final Solution
+Finde
+Flamingo Rock
+Fleur Preludio
+Flodhäst
+Flores Salvajes
+Flüght
+Fool Magician
+Forseps
+Fortaleza
+Fractal
+Frankie, Alfredo y París
+Frequence Noir
+Frio y Vacio
+Frolic Froth
+Fugatta
+Fullmoon Tyrant
+Fumata
+Fumes
+Funbox
+Funereal Moon
+Fútbol Mexicano
+Fuzz Brigade
+Fyko Fox|Joel Pantoja
+Gabino Palomares|Gabino Palomares Gómez
+Gallina Negra
+Gas Chambers
+Gaspior Madrigal y el Ruletero
+Gates of Domination
+Gehenna
+Genital Retroplasia
+Genitallica
+Genocide
+Gerardo Enciso
+Gibran Alcocer
+Gilgamesh
+Glasmus
+Glass Mind
+Godless Procession
+Gonzalo|Gonzalo de la Torre
+Gore and Carnage
+Gorgon
+Govea
+Graphic
+Grave Cross
+Greco Bastián
+Green Mantis
+Grimorivm
+Grito Exclamac!ón
+Grupo Arriesgado
+Grupo Nuevo México
+Grupo Oz
+Guapa
+Guillermo Briseño|Guillermo Briseño Jiménez
+Guillotina
+Gula
+Guru
+Gustavo Lara
+Habak
+Half Infinite
+Hamac Caziim
+Hank Over
+Härdrocker
+Hardware
+Has a Shadow
+Hatewölf
+Haunted Strasse
+Havoc
+Heädshöt
+Hecatónquiros
+Héctor Quijada
+Heidrún|Heidrunmx
+Hekser
+Hellinside
+Hellmaistroz
+Hello Madness
+Hello Seahorse!
+H.E.O.S.
+Herejía
+Herlighet
+Hermanos Calavera
+Herxsebet
+Hetaira Decrepita
+Heterofobia
+Hexagrams
+Heyokass
+High Grind
+Hipermenorrea
+Hiram Barreras Robles
+Histeria
+Hoffen
+Hong Kong Blood Opera
+Hora 04:11
+Horda Cannibal
+Hugo Edmundo Cedillo
+Human Lite
+Hunbatz
+HURAÑA
+Iatrogenia
+Ice Cream Boy
+Icxitonttli
+Iden Gakusha
+Ikiatari
+Ilde Lara|Jose Ildefonso Lara Valenzuela|HIldefonso Lara
+Ildhur
+Immatura Morte
+In Aeternus Luctus
+In Ashes
+In Obscurity Revealed
+In Red Moon
+InBlue
+Indepth
+Inferna
+Infernal Conjuration
+Infernal Hate
+Infesticide
+Infinitum Obscure
+INKAL
+Innocent Creatures Unnecessarily Butchered
+Inovercy
+Inquisidor
+Inservibles
+Insite
+Insurpipol
+Intestinal Pestilence
+IntoxXxicateD|IxXxD
+Intrinsic Souls
+Introtyl
+Inválido
+Invocatio
+Ironia
+Irving Befed
+Isaac Valdez
+Itsumirui
+Iwokk
+Jaime García Herrán
+Jaime López|Juan Jaime López Camacho
+Jared Abvan|Jared Aburto
+Jáuregui|Joel Jáuregui Saldana
+Javier Cali
+Javier Martín del Campo|Francisco Javier Martín del Campo Muriel|Javier Martín del Campo Muriel
+Jesse Huerta|Jesse Eduardo Huerta López
+Jessy Bulbo
+Jesucristo Mentiroso
+Jesus Ruben Castro Felix|Ruben Castro
+Jet Jaguar
+Jmpinker
+Joe Volume & Los Vincent Black Shadows
+John Harris / Juan Harris
+Joliette
+Jonathan Samuel Meléndez Ochoa|Jonathan Meléndez
+José Luis de Pau|JlDePau
+José Luis D.F.
+José Luis Fernández Ledesma
+José Madero|José Madero Vizcaíno
+José Manuel Aguilera|José Manuel Aguilera Gutiérrez
+José Manuel López Velarde
+Joselo Rangel|José Alfredo Rangel Arroyo|Joselo
+Josué J. Marín
+Josué Sesh|Josué Alejandro Amezcua Uriarte
+JotDog|Jot Dog
+Jóvenes Adultos
+Joy|Tirzah Joy Huerta Uecke
+Juan Diego Calleros Ramos|Juan D. Calleros
+Juan Solo|Juan Alberto Solís Cosío
+Judith de los Santos
+K1lled
+Käfir
+Kaguu
+Kalaveraztekah
+Kaleidoscope
+Kalimba|Kalimba Kadjhali Marichal Ibar
+Karen y Los Remedios
+KARMESÍ
+Kenny y los Eléctricos
+Kerigma
+Kevin Morgan
+Kharelia
+Kill Yourself in Others
+Kirk Johnson
+Klezmerson
+Koala
+Kodomo Gun
+Kolldbaakhel
+Koltdown
+Kömma
+Kopernico
+Krusty.999
+Krypthall
+Kurado
+Kyoto Sex Night
+La Banderville
+La Castañeda
+La Dosis
+La Era de Acuario
+La Fachada de Piedra
+La Flor del Lingo
+La Maquinaria Del Sueño
+La perra
+La Prístina Stereotipia
+La Resistencia D' México
+La Revolución de Emiliano Zapata|Revolution De Emiliano Zapata
+La Sustancia Divina
+La Texana
+La Tomasa Ska Band
+La Verdad Desnuda
+Lacrimacorpus Dissolvens
+Lament
+Lapis Láser
+Larva
+Las Chic's
+Las Hermanas Navarro
+Las Insólitas Imágenes de Aurora
+Las Mary Jets
+Las Pipas de la Paz
+Las Putas
+Las Sombras|Trio Las Sombras
+Las Ultrasónicas|Ultrasónicas
+Last Human 666
+Last One Standing
+Lawaii
+Légende
+León Larregui|León Rubén Larregui Marín
+Leonardo Aguilar|Leonardo Antonio Aguilar Álvarez Alcalá|Leonardo Antonio Aguilar
+Leonardo de Lozanne
+Leonora
+Leonora Post Punk
+LEZ
+Liam Vertti
+LICET|Rubén Galindo
+Lifeless
+Linchamiento
+Liquidised
+Liran' Roll|Liranroll
+Lisergia
+Lluvia
+Lord Of The Void
+Lord Piggy
+Los 400 Conejos Ebrios
+Los American's
+Los Ateos
+Los Belmonts
+Los Blenders
+Los Chijuas
+Los Concorde
+Los Crazy Boys
+Los Daniels
+Los Diabólicos
+Los Explosivos
+Los Freddy's|Los Freddies
+Los Gliders
+Los Hermanos Carrión|Hermanos Carrión
+Los Hijos de Frank
+Los Hitters
+Los Hooligans
+Los Johnny Jets
+Los Korucos
+Los Lagartos
+Los Lichis
+Los Llamarada
+Los Loud Jets
+Los Lula
+Los Martes
+Los Matemáticos
+Los Monstruos
+Los Moustros|Los Moustros del Espacio Exterior
+Los Mustang 66
+Los Pulpos
+Los Residentes Del 555
+Los Riot
+Los R.I.P.pers
+Los Rockin Devils
+Los Rogers
+Los Románticos de Zacatecas
+Los Sportmen
+Los Strwck
+Los Temerarios|Los Temerarios de Chico Che
+Los Viejos
+Los Wornaut
+Los Yaki
+Los Yerberos
+Los Zignos
+Lost In Time
+Lost Nebula
+Lost Words
+Lowest Life
+Lu
+Luca Está Muerto
+Lucifer
+Luciferian Rites
+Luis Carlos Perez Garcia
+Luis Díaz de León|Luis Alfredo Díaz de León Huez
+Luis Pérez
+Luis "Vivi" Hernández
+Luisa Almaguer
+Lumen lab
+Lupus Nocturnus
+Maat
+Mácflip
+Macmorfi
+madhatteR
+Magan
+Magazine O Monday
+magnetronic neotrex
+Magnolia y los No Me Olvides
+Makar Sankranti
+Makina
+Maladie
+MALCRÍA
+MALCRIADA
+Malecho
+Maleficarum
+Maligno
+Malix Cats
+Mamá Pulpa
+Manolo Muñoz
+Mapache
+Mar Lara
+Marbeya Sound|Marbeya
+Marco A. Gomez
+Margaritas Podridas|Rotten Daisies
+María Barracuda
+María del Sol|Marisol de las Mercedes Echánove Rojas
+María Elena Leal|María Elena Leal Beltrán
+María Escarlata
+Mariely Ontiveros
+Marimba Cuquita de los Hermanos Narváez
+Mario Domm|Mario Alberto Domínguez Zarzar
+Marrano Rosa
+Marysol Sosa|Marysol Estrella Sosa Noreña|Marysol Estrella Sosa Noreña de Orozco
+Masacre 68
+Massive Bleeding
+Matalobos
+MATAZZZ
+Matterless Dusk
+Matute
+MC Dracko
+Mechanical Corvus|Corvus
+Mechanical Paradise
+Medical Negligence
+Médium
+Megaton
+MEKLEXNA
+Melissa Romero
+Mementut
+Mengers
+Meningococcemia Fecal
+Merciless Disaster
+Mexican Pussy
+Mexrrissey
+Mhelyssa
+Micarlla II
+Middlename!
+Midgård
+Midian Dite
+Miguel Ángel Zapata Araujo
+Milet
+Milfs
+Milicia Oscura
+Mink
+Mint Field
+Mira Norte
+Mirror Revelations
+Misericord
+Mitómano MC
+Momentos Hibridos
+Monotonous Cities
+Monster Truck Machine
+Monster Wolf
+Monte Meteoro
+Monzanto
+MoonChariot
+Moonwatcher
+Morbid Messiah
+Morbo
+Mortuary
+Mountain Creed
+Mufti
+Murcielaghost
+Mutum
+Muuk
+Mvres
+mybodyisatemple
+Mystica Girls
+Naastrand
+Naftalina
+Nahual Tli
+Naïveté
+Naranja Mecánica
+Nasav
+Natalia y La Forquetina
+National Disasters
+Nautilus
+Navit
+Nazareno el Violento
+Neckless
+Necroccultus
+Necromind
+NecroMorfo
+Necrorder
+Necrosadik
+Negative Nein
+Neo Prince
+Neón
+Neptuna
+Next
+Nexus
+Nico Play
+Niégalo todo
+Night Ritual
+Niña Rock
+Nine Rain
+No muertos
+No Somos Marineros
+Nocaut
+Noctambulism
+Nocturnal Sacrifice
+Noise Beat Propaganda
+Nostra Morte
+Nota Roja
+novena radio
+Noxifer
+OCEANSS
+Octopoulpe
+Oculto
+Odium Umbrae
+Ojo Por Ojo
+Okills
+Okktli
+Old Throne|Oldthrone
+Olvido
+Ominous Crucifix
+Open Casket
+Oporco
+Ornæmental Shine
+Owain
+Oxidised Razor
+Pacho|José Luis Paredes Pacho
+Paco Huidobro|Francisco Joaquín Huidobro Preciado
+Panteón Rococó
+Patas de Khabra
+Patio de Cristal
+Patricio Gala
+Pedros Folladores
+PepeBeat
+Peregrino
+Perpetual Dilemma
+Phendrana
+Physis
+Pigto
+Piloto
+Pirámides
+Piraña
+Placentofilia
+Plan9
+Planetas Muertos
+Plastiko
+Polo Pepo
+Polo Pepo y Sociedad Corrupta
+Porfirio
+Postmortem Neurofetish Bionecrosis
+Praxis
+Precaria
+Presidente
+Pressive
+Profanator
+Propia Actitud
+Psicodencia
+Psicofonía Dragon Project
+Psicovomitosis Sadinecrootitis
+PSYCOTROPICO
+Pulpa Ficticia
+Purple Hermits
+Pyphomgertum
+Quadrafunks
+Question
+Quinto Sol
+Ragnell
+Railrod
+Ramona
+Ramses
+Rapture
+Ratas del Vaticano
+Ravager
+Ravenous Death
+Raxas
+Rebel Cats
+Rebel'd Punk
+Reborn
+Reckoning
+Red Rooster Original
+Reik
+Rëlisp
+Renaissance
+Reo
+Réplica
+Repugnant Aberration
+Restinpeace Lucy
+Reverence to Paroxysm
+Rey Caro|Jaime Adrian Aguirre Galvez
+Rey Philip|reyphilip
+Rey Rata
+Reyli Barba|Reyli|Reyli Barba Arrocha
+Rhodakanaty
+Riesgo de Contagio
+Rilev
+Riña
+Río Roma
+Ripping Flesh
+Ritmo Peligroso|Dangerous Rhythm
+Rizengard
+R'lyeh
+Rock en tu Idioma Sinfónico
+Rockwell's
+Rodrigo González|Rockdrigo|Rockdrigo González
+R.O.O.T.S.
+Rosa Adame
+Rostros Ocultos
+Roswell
+Rötten
+Rotten Pork
+Rottenness
+Rotting Grave
+RoyMontoy
+Rubén Albarrán|Pinche Juan|Tachuela
+Rubytates
+Run Golden Boys
+Rusty Eye
+Sabo Romo
+Sacrimoon
+Sacrocurse
+Sadfields
+Sadico
+Salón Victoria
+Samadhi
+San Charbel
+Sandoval
+Sangrado Anal
+Santa Sangre
+Santa Sativa
+Santo Fuzz
+Sappho
+Sarcasmo
+Sargazo
+Sasha, Benny y Erik|Sasha, Erik & Benny
+Sasha Sökol|Sasha Marianne Sökol-Cuillery
+Satánico Pandemonium
+Satan's Cross
+Satón
+Saturn Daze
+Savanth
+Sawol
+Scott Marc Becker
+Scumdogs
+Secret Agent
+Secta Suicida Siglo 20
+Sedición
+Seis Pistos
+Sementales Salvajes
+Semilla|Milla
+Sendero
+Septic Autopsy
+Sergio Magaña
+Serie B
+Serocs
+Serpientes de Acero
+Serpyants
+Severance
+Sgt. Papers
+SH
+Shake
+Shaman Bombay
+Shemhamforash
+Sherpanaut
+Shit
+Shival Vah
+SickMorgue
+siempre no
+Sierra León
+Silent
+Silent Tombs
+Silentend
+Sin Tregua
+Siniestro Manicomio
+Sister Ectoplasma
+Six Beer
+Size
+Skapital Sound
+Skar
+Skeletal Throne
+Skid Raid
+Skiners Ilegal Ska
+Skinner Bastard
+Slaughterhouse
+Sleeping in Our Graves
+Slichtnacht
+Soga
+Sol Romero Campbell|Sol Romero
+Solanhum
+Solución Mortal
+Soma Cake
+Sonbisonte
+Soul Eater
+Souls on Fire
+Spacegoat
+Spacetrippers
+Spawn of Annihilation
+Speedfreak
+Spilman
+Spit on Your Grave
+SS-20
+Steel Night
+Stenched
+Storm Crows
+Stranger and Lovers
+Stratoz
+Stress
+Strike 3
+Studio San Francisco
+Su Asti|Suasti
+Sugaarrbbaby
+Suicidal Anorexia
+Suicidal Years
+Summoning Death
+Sunset Images
+Supernavi
+Surface
+Symbiotic
+Synths
+Syntoma
+Tangerine Circus
+Technicolor Fabrics
+Telephone Exchange
+Temporal
+Tempter
+Tenebrae
+Tenebrarum
+Teonanácatl
+Tex Tex
+Tezcatlipoca
+That
+THC
+The 39 Steps
+The Clems
+The Constructor
+The Cosmetics
+The Cosmic Lotus
+The Depressick
+The End Ov Anubis
+The Ensemble Of Doom
+The Fire Mystical
+The Forensic
+The Füneral Coffee
+The Genotype
+The Great Red Dragon
+The Hideous Head Cult
+The Holy Cosmos
+The Horrorscopes
+The Living Graveyard
+The Lonely
+The Lsdays
+The Lukewarm
+The Mazeist
+The Moniac Sound-Maker
+The Mud Howlers
+The Outsider
+The Polar Dream
+The Risin' Sun
+The Shelter
+The Spiders
+The Wicked Ones
+The Wizard
+Thell Barrio
+Thermo
+Thrashock
+Thunderslave
+Thy Mist
+Tierra Baldía
+Tito
+Tlateotocani
+Tod
+Tolidos
+Tolot
+Toncho Pilatos
+Tormenta Púrpura
+Toroide
+Trance
+Traurigkeit
+Trece
+Trece X
+Trolebús
+Truth Be Told
+Tulkas
+Tzompantli
+Uay
+Ulises Hadjis
+Under Moonlight Sadness
+Undertomb
+Unending Hatred
+Ungodly Rest
+Unholier
+Urtikaria Anal
+Useless Youth
+UX
+Vaginal Anomalies
+Vago
+Valeria
+Vanessa Zamora
+Vaquero
+Vaya Futuro
+Veljet
+Ven Y Mira
+Venemous
+Verdugo
+Vete a la Versh
+Vexilla Regis Prodeunt Inferni
+Vfanhthore
+VGLNTS
+Vicente Gayo
+Viernes de Hongos
+Viha Surma
+Vil
+Vinter
+Violencia
+Virtual Haze
+Virulent Vasectomy
+Vitruvius
+Viv & The Sect
+Viva Vendetta
+Voces
+Vociferous
+Volován
+Voltax
+Vomito Nuclear
+Vondré
+Vyctoria
+Warfield
+Warmageddon
+We Believe
+Werewolf War Moon
+When Blood Falls Down
+Whitecrow|White Crow
+Wild Molly
+Winter Haven
+Wintermoon
+Wiplash
+Witches on Fire
+Wounded Masquerade
+Wreckage
+Xavier Asali
+Xenofobia
+Xibalba Itzaes
+Yaotl Mictlan
+Yellow Dudes
+Yo Monstruo
+YoSoyMatt|Roberto Matthews
+Zaiko
+Zanate
+Zebú
+Zemsta
+Zenith
+Zeuz
+Zimbioziz
+Zinfiltro
+Zokguano
+Zombie Rippers
+Zombies de Chernobyl
+Zona 8
+ZTTK

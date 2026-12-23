@@ -1,0 +1,314 @@
+prompt: Name a song by Black Sabbath.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Iron Man|Ironman
+Black Sabbath
+Children Of The Grave
+N.I.B.
+Paranoid|(cut in) Paranoid
+War Pigs|War Pigs (BBC Session 1970)*|Warpigs
+[2]
+Neon Knights|Neon Nights
+Heaven and Hell
+Sweet Leaf|Sweet Leaf (incl. Drums Solo)
+Fairies Wear Boots|Fairies Wear Boots (BBC Session 1970)*
+Planet Caravan|Planet Caravan (Poolside rework)
+Sabbath Bloody Sabbath
+Into the Void
+The Wizard
+Changes
+The Mob Rules|Mob Rules
+Symptom of the Universe|Sympton of the Universe
+Hand of Doom|Hands Of Doom
+Children of the Sea
+Electric Funeral|Elecric Funeral
+Snowblind|Snow Blind|Snownblind
+Die Young
+Supernaut|Super Naut|Supernaut (1)|Supernaut (2)|Supernaut (3)
+Tomorrow's Dream|Tomorrow Dream
+[3]
+Never Say Die
+Behind the Wall of Sleep|Behind The Wall Of Sleep (BBC Session 1970)*
+God Is Dead?
+Hole in the Sky
+Killing Yourself to Live|Killing Yourself to Die
+Sabbra Cadabra|Sabra Cadabra
+Rat Salad
+Dirty Women|Dirty Woman
+The Rebel|The Rebel (sample)
+Wicked World
+After Forever|After Forever (Including The Elegy)
+Evil Woman|Evil Woman (fragment 1)|Evil Woman (fragment 2)|Evil Woman (fragment 3)
+Headless Cross
+Supertzar|Superstzar
+Computer God
+Digital Bitch
+Hot Line
+She's Gone|She Is Gone
+Smoke on the Water
+The Shining
+Voodoo
+End of the Beginning
+Rock 'n' Roll Doctor|Rock and Roll Doctor
+Sleeping Village
+Spiral Architect
+TV Crimes
+Orchid
+Time Machine
+Zero the Hero
+Cornucopia
+E5150
+Master of Insanity
+Trashed
+Disturbing the Priest
+Fluff
+No Stranger to Love|No Stranger to Live
+Solitude
+Sometimes I'm Happy
+Turn Up the Night
+Embryo
+Glory Ride
+Gypsy
+Laguna Sunrise|Lagune Sunrise
+The Writ
+Under the Sun
+[5]
+Megalomania
+[4]
+A Bit of Finger
+A National Acrobat
+Acoustic Interlude
+After All (The Dead)|After All
+Age of Reason
+Air Dance
+All Moving Parts (Stand Still)|All Moving Parts
+Am I Going Insane|Am I Goiing Insane
+Am I Going Insane - 2013 Remaster
+Ancient Warrior
+Angry Heart
+Anno Mundi|Anno Mundi (The Vision)
+Apache
+Archid
+Ave Satani
+Back Street Kids
+Back to Eden
+Bad Blood
+Band Intros
+Bassically
+Black Ice
+Black Moon
+Black Sabath (BBC Session 1970)*|Black Sabath *
+Black Sabbath - Fluff
+Black Sabbath Radio Documentary
+Blow on a Jug (hidden)|Blow on a Jug
+Blue Blooded Man
+Blue Coat Man
+Blue Suede Shoes
+Blues
+Born Again
+Born Again - 2004 Remaster
+Born to Lose
+Breakout
+Buried Alive
+Call of the Wild
+Can't Get Close Enough
+Cardinal Sin
+Chance on Love|Chance on Love (Danger Zone)
+Cloak & Dagger
+Computer God (Take 3) With Ronnie James Dio|Computer God With Ronnie James Dio
+Conversation
+Country Girl
+Cross of Thorns
+Cross the Thorns
+Cry All Night
+Damaged Soul
+Danger Zone
+Dark/Zero the Hero
+Dear Father
+Deathmask
+Devil & Daughter
+Digital Bitch - 2004 Remaster
+Disturbing the Priest - 2004 Remaster
+Don't Start (Too Late)|Don't Start
+Dying for Love
+Ear in the Wall
+Early One Morning
+End Credits
+End Side A
+Eternal Idol
+Everything's Coming Up Rosew
+Evil Eye
+Evil Woman, Don't Play Your Games With Me
+Evil Woman/Wicked World
+Exit Announcement
+Eye of the Storm
+Eye of the Storm (Turn to Stone) #1|Eye of the Storm #1
+Eye of the Storm (Turn to Stone) #2|Eye of the Storm #2
+Falling off the Edge of the World
+Fearies Wear Boots
+Feels Good to Me
+Forbidden
+FX
+Get a Grip
+Guilty as Hell
+Guitar Solo incl. Don't Start (Too Late)|Guitar Solo incl. Don't Start
+Guitar Solo (including excerpts of Orchid and Rock 'n' Roll Doctor)|Guitar Solo
+Hard Life to Love
+Hard Road|A Hard Road
+Heart Like a Wheel
+Heaven in Black
+Hot Line - 2004 Remaster
+I
+I Witness
+I Won't Cry For You
+Immaculate Deception
+Improvisation
+In for the Kill
+In Memory...
+Instrumental Jam II Including Guitar Salo III - Sabbra Cadabra Reprise
+Into the Void "Spanish Sid"
+Isolated Man
+It's Alright
+Jack the Stripper/Fairies Wear Boots
+Jam 1
+Jam 2 (including drum solo)|Jam 2
+Jerusalem
+Johnny Blade
+Junior's Eyes
+Keep It Warm
+Keep It Warm - 2004 Remaster
+Kill in the Spirit World
+Kiss of Death
+Lady Evil
+Let Me Love You Baby
+Letters From Earth|Letters For Earth
+Live Forever
+Lonely Is the Word
+Loner
+Looking for Today
+Lord of This World|Lords of This World
+Loser Gets It All
+Lost Forever
+Love on the Line|Love on the Line (Heart Like a Wheel)
+Master Of Reality
+Master Of Reality Radio Documentary
+Methademic
+N. I. B.
+Naïveté in Black
+Nightmare
+Nightwing
+Nir
+Odin's Court
+Orchid Including Guitar Solo II
+Over and Over
+Over to You
+Ozzy Leaves
+Ozzy Osbourne
+Paranoid - Begleitung
+Paranoid/ Heaven And Hell Reprise
+Paranoid Radio Documentary
+Pariah
+Peace of Mind
+Psycho Man
+Psychophobia
+Riffs
+Rock N' Roll
+Ronnie James Dio
+Rusty Angels
+Rusty Angels Can't Fly
+Sabbra Cadabra Reprise
+Scarlet Pimpernel
+Scary Dreams
+Season of the Dead
+Selling My Soul
+Seventh Sign
+Seventh Star
+Shadow of the Wind
+Shaking Off The Chains
+Shaking the Chains
+Shock Wave|Shockwave
+Shoot the War Pigs
+Show Day
+Sick and Tired
+Sins of the Father
+Sleeping Village Guitar
+Slipping Away
+Some Kind Of Woman
+Song In B
+Sphinx (The Guardian)|Sphinx
+St. Vitus Dance
+Star of India #1|Star of India (Seventh Star) #1
+Star of India #2|Star of India (Seventh Star) #2
+Star of India (Seventh Star) #3|Star of India #3
+Step Up
+Stonehenge
+Stonehenge - 2004 Remaster
+Supernaut Pt.1
+Supernaut Pt.2
+Supernaut Pt.3
+Sweet Leaf- Black Sabbath
+Swinging the Chain
+Take Me Home
+Take My Heart #1|Take My Heart (No Stranger to Love) #1
+Take My Heart #2|Take My Heart (No Stranger to Love) #2
+Technical Ecstacy
+The Battle of Tyr
+The Dark
+The Dark - 2004 Remaster
+The Devil Cried
+The End
+The Fallen
+The Gates of Hell
+The Hand That Rocks the Cradle
+The Haunting
+The Illusion of Power|Illusion of Power
+The Law Maker
+The Lyrics
+The Next Time
+The Next Time (Unreleased Track - with Dio) - 2019 Remaster|The Next Time - 2019 Remaster
+The Sabbath Stones
+The Sign of the Southern Cross
+The Straightener
+The Thrill Is Gone
+The Unknown
+Thrill of It All
+Tony Iommi
+Tony Solo (incl. Sabbath Bloody Sabbath & Wicked World)|Tony Solo
+Too Late
+'Track 10' (unknown fragment)|'Track 10'
+Trashed - 2004 Remaster
+Turn to Stone
+Unknown Song
+Unknown Song (Take 5) Incl. Get A Grip Riff|Unknown Song Incl. Get A Grip Riff
+Unreleased Jam #1
+Unreleased Jam #2
+Unreleased Jam #3
+Unreleased Jam #4
+Unreleased Jam #5
+Unreleased Jam #6
+Unreleased Song (Take 5) With Ronnie James Dio|Unreleased Song With Ronnie James Dio
+Unreleased Track
+Valhalla
+Virtual Death
+Vol 4
+Walk Away
+Walpurgis (War Pigs)|Walpurgis
+Warning|The Warning|Warning (middle section remake)
+Warning, Part 1
+Warning, Part 2
+Wasp
+Weevil Woman '71
+What's the Use?
+Wheels of Confusion
+When Death Calls
+When I Came Down|When I Came Down (sample)
+Whistle
+Who Are You
+Wishing Well
+Wonderful Life
+You Won't Change Me
+Zeitgeist
+Zero the Hero - 2004 Remaster

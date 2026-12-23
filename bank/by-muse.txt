@@ -1,0 +1,276 @@
+prompt: Name a song by Muse.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Plug In Baby
+Uprising|Uprising (Gunz for Hire bootleg)
+Time Is Running Out
+Hysteria|Hysteria (I Want You Now)|Hysteria (audio)
+Starlight|Starlight (Maverickz bootleg)|Starlight (video - making of)|Starlight (video)
+Knights of Cydonia|Knights of Cydonia (John '00' Fleming & Wizzy Noise rework)|Knights of Cydonia (video)
+Supermassive Black Hole|Supermassive Blackhole|Supermassive Black Hole (video)
+[2]
+Sunburn
+New Born|Newborn
+Muscle Museum|Muscle Museum (1)|Muscle Museum (3)
+Cave
+Uno
+Unintended
+Bliss
+Stockholm Syndrome|Stockholm Syndrome (Las Vegas)|Stockholm Syndrome (Township Rebellion riff + Endless Nameless riff)
+Map of the Problematique|Map of Problematique|Map of the Problematique (In Reverse)
+Resistance
+Sing for Absolution|Sign for Absolution
+Madness
+Invincible
+Butterflies and Hurricanes
+Survival
+Apocalypse Please
+Citizen Erased
+Follow Me
+[3]
+Panic Station
+Supremacy
+Neutron Star Collision|Neutron Star Collision (Love Is Forever)
+Feeling Good
+Micro Cuts|Microcuts
+Reapers
+Dead Star
+United States of Eurasia|United States of Eurasia (+ Collateral Damage)
+Hyper Music|Hypermusic
+Space Dementia
+Mercy
+Undisclosed Desires
+Screenager
+Showbiz
+Dead Star/In Your World
+Megalomania
+Animals
+Hyper Music/Feeling Good
+In Your World
+Thought Contagion
+Blackout
+Will of the People
+Won't Stand Down
+Compliance
+Exogenesis: Symphony
+The Small Print
+Pressure
+Falling Down
+Ruled by Secrecy
+Agitated
+Sober
+Take a Bow
+Thoughts of a Dying Atheist
+Unravelling
+Be With You
+Endlessly
+Guiding Light
+Overdue
+You Make Me Feel Like It's Halloween
+Darkshines|Dark Shines
+Assassin
+I Belong to You|I Belong to You (+ Mon cœur s'ouvre à ta voix)
+Cryogen
+Hush
+Dig Down
+[5]
+Fury
+[4]
+1685 (acapella)|1685
+Aftermath
+Agitated + Early Psycho riff
+Algorithm
+Androïd Dreams
+Artwork Gallery
+Ashamed
+Backdoor
+Balloonatic
+Bedroom Acoustics
+Behind the Scenes
+Behold, the Glove
+Big Day Off
+Big Freeze
+Black Holes and Revelations
+Blockades
+Bonus Feature
+Bonus Studio Footage
+Boredom
+Break It to Me
+Burning Bridges
+Can't Take My Eyes Off of You
+Can't Take My Eyes Off You
+City of Delusion
+Clip Unintended
+Closing
+Collateral Damage
+Coma
+Con-Science
+Connect the Kettle Lead
+Crazy Days
+Credits
+Crying Shame
+Cydonia (John 00 Fleming & Wizzy Noise rework)|Cydonia
+Dead Inside
+Defector
+Do We Need This?
+Dracula Mountain
+Drones
+DVD Credits
+DVD-Trailer
+Earthquake
+Easily
+Emergency
+Emotional Rush (commercial)|Emotional Rush
+Emotionality Rush
+Encore
+End Credits
+Escape
+Eternally Missed
+Eternally Missing
+Euphoria
+Exo-Politics
+Exogenesis, Part 4 (Salvation)|Exogenesis, Part 4
+Exogenesis: Symphony, Part 1: Overture|Exogenesis Symphony: Part 1
+Exogenesis: Symphony, Part 2: Cross-Pollination
+Exogenesis: Symphony, Part 3: Redemption
+Exogenesis Symphony Part I (Overture)|Exogenesis Symphony Part I
+Exogenesis Symphony Part II (Cross Pollination)|Exogenesis Symphony Part II
+Exogenesis Symphony Part III (Redemption)|Exogenesis Symphony Part III
+Explorers
+Falling Away With You
+Feed
+Fillip
+Forameus
+Forced In
+Futurism
+Gallery Slideshow (Sing for Absolution)|Gallery Slideshow
+Get Up and Fight
+Ghosts (How Can I Move On)|Ghosts
+Glorious
+Good News
+Guitar Riff
+Hate This & I'll Love You
+Hexagons
+Hidden track
+Hoodoo|Hoodoo (Symphonic Orchestra)
+HOPE Blockades
+Host
+House of the Rising Sun
+House of the Rising Sun Riff
+Hungry Like the Wolf
+Hyper Chondriac Music
+Hyper Music Live
+Hysteria - Director's Cut (video)|Hysteria - Director's Cut
+Improv.
+Instant Messenger
+Interlude
+Interstitial 'Driving'
+Interstitial 'Parkour'
+Intro
+Jigsaw Memory
+Jimmy Kane
+Kill or Be Killed|Kill or Be Killed (Felsmann + Tiley reinterpretation)
+Liberation
+Lies
+Liquid State|Liquid State (Dallas)
+Making Of
+Making of "Time Is Running Out"
+Man of Mystery
+Man With a Harmonica
+Man With a Harmonica & Knights of Cydonia
+Map of Your Head
+Matt's Concerto
+Minimum
+Miracle Museum
+MK Ultra
+Montpellier Jam + Explorers
+Muscle Museum #2
+Natural Disaster
+Nature_1
+New Kind of Kick
+New One
+Nightshift Superstar
+Nishe|Nishe (piano)
+Out Footage
+Outros
+Photos Left
+Photos Right
+Photos Up
+Piano Interlude
+Piano Thing
+Ping Pong Throwdown
+Pink Ego Box
+Piste 8
+Please, Please, Please, Let Me Get What I Want
+Popcorn
+Power to Love
+Prague
+Pray
+Prelude
+Propaganda
+Psycho
+Psycho M.U.R.F. Speaks
+Rain
+Raw Video Footage
+Razor Blades
+Recess
+Revolt
+Riff 1
+Riff 2
+Riff 3
+Riff + Uno
+Riff Rucas
+Save Me
+Shimmering Scars
+Shine
+Shine Acoustic
+Shrinking Universe
+Simulation Theory Film End Credits w/ Newcaster
+Sling
+Soaked
+Soldier's Poem|A Soldier's Poem
+Something Human
+Space Debris
+Spiral Static
+Stronger Uprising
+STT Interstitial 3
+Supermacy
+Supremacy + Interlude
+The 2nd Law: Isolated System
+The 2nd Law: Unsustainable
+The Dark Forest
+The Dark Side
+The Gallery|Gallery
+The Globalist
+The Groove
+The Groove in the States
+The Handler
+The Making of Bliss
+The Making of "Hysteria"|The Making of Hysteria (video)
+The Making of "Sing for Absolution"
+The Making of The 2nd Law
+The Making of The 2nd Law: Animals
+The Making of The 2nd Law: Isolated System
+The Making of The 2nd Law: Panic Station
+The Making of The 2nd Law: Supremacy
+The Making of The 2nd Law: Survival
+The Making of The 2nd Law: Unsustainable
+The Making of The Resistance
+The Road (The Film)|The Road
+The Sickness in You & I
+The Void
+TSP
+Twin
+U-Myx Enhanced Section
+Unnatural Selection
+Unsustainable|Unsustainable (Las Vegas)
+Verona
+We Are Fucking Fucked
+What's He Building
+Where the Streets Have No Name
+Who Knows Who
+Yes Please
+Zombie Murphy Gets Wired Up

@@ -1,0 +1,337 @@
+prompt: Name an album by KISS or Aerosmith.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+KISS|KISS / Lick It Up|KISS: End of the Road|KISS: End of the Road (songs from the documentary)
+Dynasty|Dynasty / Asylum
+Hotter Than Hell|Hotter Than Hell / Unmasked|Hotter Than Hell: Radio Broadcast 1976
+Love Gun|Love Gun / Crazy Nights
+Unmasked
+Dressed to Kill|Dressed to Kill / Revenge
+[2]
+Aerosmith|Aerosmith / Get Your Wings / Toys in the Attic|Aerosmith / Guns N' Roses|Aerosmith, Vol. 1|Aerosmith, Vol. 2|Toxic Graffiti|Cryin'
+Destroyer|Destroyer Remastered, 45th Anniversary Edition|Destroyer (Resurrected)|Destroyer (45th Anniversary Remastered)|Destroyer / Music From "The Elder"|Destroyer / Rock and Roll Over
+Music From "The Elder"
+Rock and Roll Over|Rock and Roll Over (special edition)|Rock and Roll Over / Trouble Walkin'
+Animalize|Animalive|Animalize / Frehley's Comet
+Lick It Up
+Rocks
+Get Your Wings
+Asylum
+Crazy Nights
+Creatures of the Night|Creatures of the Night / Out of Control
+Pump
+[3]
+Toys in the Attic
+Hot in the Shade|Hot in the Shade / Single Hits
+Revenge
+Carnival of Souls: The Final Sessions|Carnival of Souls
+Draw the Line
+Get a Grip
+Honkin' on Bobo
+Nine Lives
+Permanent Vacation
+Psycho Circus
+Sonic Boom
+Alive!|Limited Edition Australian Tour 1995 E.P.|Alive: The Millennium Concert
+Done With Mirrors
+Just Push Play
+Monster
+Night in the Ruts
+Alive II|Alive III
+Music From Another Dimension!
+Double Platinum
+KISS Symphony: Alive IV|KISS Symphony
+MTV Unplugged
+Killers
+Smashes, Thrashes & Hits
+The Very Best of KISS
+You Wanted the Best, You Got the Best!!
+Aerosmith's Greatest Hits|Aerosmith's Greatest Hits - Best of the Best
+Greatest KISS|Greatest Hits|Aerosmith Ultimate Greatest Hits Deluxe Edition|Greatest Hits (Deluxe)|The Greatest Hits
+地獄烈伝〜ニュー・レコーディング・ベスト〜|Jigoku-Retsuden (New Recording Best)
+KISS Gold
+Live! Bootleg
+[5]
+Rock in a Hard Place
+[4]
+10th Anniversary Tour
+1971: The Road Starts Hear|1971
+1974
+1986 Tour Rehearsals
+2 for 1: KISS + Hotter Than Hell|2 for 1|2 for 1: Pump + Permanent Vacation
+2000 Man
+4 Original Albums
+5 Classic Albums
+5 The Hard Way !
+5ive of a Kind - Dream On|5ive of a Kind|5ive of a Kind - Dream On (Live)
+A Brand New Song And Dance
+A Bunch of Rarities
+A Crazy Night With KISS
+A Detroit Trilogy
+A Little South of Sanity
+A Taste of Platinum
+Above
+Access To Excess|King Biscuit Flower Hour|1980-06-12: Stage West, Hartford, CT, USA
+Acoustic
+Acoustic Kisses II
+Alive at Budokan
+Alive III ½
+All Shook Up in San Francisco
+Alright, Largo!|Alright, Largo! (franKENstein remix with original vocals)
+An Alternative Dynasty
+An Alternative Revenge
+Animalize Sessions
+Another Bunch of Rarities
+Anthology
+Assembled Especially for Radio From the KISS Albums
+At Budokan
+Audio Box
+Bad Boys From Boston|Bad Boys From Boston (The Hometown Broadcast 1973)
+Barbarize
+Baying at the Moon
+Best Ballads
+Best of Aerosmith
+Best of Alive 35
+Beware of Imposters
+Big Ones
+Blood Fire and Glory
+Blood Too Hot
+Blows Your Head Off, Part One|Blows Your Head Off|Blows Your Head Off, Part Two
+Bootleg - Get A Grip Tour|Bootleg
+Boston 1994|Boston 1994 (HQ Remastered)
+Boston Club 1980
+Boston Stranglers
+Box of Fire
+Box Set
+Budokan 2013 Complete
+Buenos Aires Freak Show
+California Jam 1978
+Castle Kings 1994|Out of Control
+Central Park 1975|1975-08-29: Central Park, New York City, NY, USA|Live in Yonkers 1975
+Chicago: The Masked Men Are Back|Chicago
+Chikara
+Chip Away The Stone: Aerosmith|Chip Away The Stone|Chip Away The Stone: Aerosmith (Live)
+Classic Aerosmith: The Universal Masters Collection|Millenium Edition|Classic Aerosmith
+Classic Airwaves
+Classics
+Classics Live!|Classics Live! II
+Classics Live! Complete
+Cleveland 1974: Unreleased Radio Broadcast|Cleveland 1974
+Coming Clean|Coming Clean (the full 1990 Philadelphia broadcast)
+Complete Two Nights In Worcester 1986
+Crazy Crazy Nights
+Damned, Cursed, Guilty & Abused
+Days of Sorrow and Madness
+Definitive Paris 1976
+Deluxe Collection
+Destroyer Across America
+Destroyer Demos
+Detroit 1984: The Complete FM Broadcast Master|Detroit 1984
+Detroit Rock City: Live American Radio Broadcast|Detroit Rock City
+Deuce
+Devil's Got a New Disguise: The Very Best of Aerosmith|Devil's Got a New Disguise
+Die Hard|Die Hard (live Bootleg)
+Discoveries
+Drive You Crazy!
+East Side West Side Blues
+Eat the Rich|Get The Heavenly Lips Off
+Eddie Kramer Demo & Nightbird Interview 1974
+Egos at the Stake
+Electric Ladies and Whitefaced Demons
+Electric Magic
+En la casa del diablo
+Erotic Dreams|Michigan Palace Airwave 1974|One Way Street
+Europe 1990
+Favorites
+Fever
+Final Night at Mama Kin's|Back to the Roots|House On Fire - Small Club In Boston
+Firehouse
+First Kiss Last Licks
+First Licks
+Flaming Years|Rock and Roll All Nite
+Flying Rocks Again
+FM Broadcasts Aerosmith & Bon Jovi
+French KISS
+From Outher Space
+From Rock 'n' Roll to Heavy Metal
+Gems
+Gene Simmons / Ace Frehley|Gene Simmons
+Get a Live
+Get Amazed!
+Get It Up|Get It Up (Live)
+Gold Ballads
+Gold Collection
+Golden Collection 2000
+Golden Rocks
+Great Woods 1993
+Greatest Ballads
+Greatest Live Hits
+Gripping Stuff!
+Heavy Hits
+History (Golden Hits) 1973-1997
+Honkin' on Hamilton
+Horny Bitches & Daisy Daze
+I WANT YOU: Live in San Francisco 1992|I WANT YOU
+I Was Made for Lovin' You
+Icon 2
+If It's Too Loud, You're Too Old
+Ikons
+In Your Face
+Jailbait 1982
+Japan Calling
+Jersey City 1976
+Karton: The Klassic Vinyl Kollection 1974-1978|Karton
+Kill & Destroy
+King Biscuit Alive!
+KISS 40 Years: Decades of Decibels|KISS 40 Years|Best of KISS 40
+KISS Alive! 1975-2000
+Kiss Alive 35 15/06/2008 Arrow Rock
+KISS Destroys Anaheim '76
+KISS Destroys London 1996: Alive at Wembley Arena|KISS Destroys London 1996
+KISS Live
+KISS Live Radio Broadcasts
+KISS Off the Soundboard: Asylum Tour|KISS Off the Soundboard|KISS Off the Soundboard: Asylum Tour (San Antonio, TX - 12·3·1985)
+KISS Rocks Vegas
+KISS Still Love You
+Kissin' Gothenburg '96
+Kissin' Time in San Francisco
+KISSWORLD: The Best of KISS|KISSWORLD
+Lafayette Music Room, Memphis, April 18, 1974|Live in Memphis
+Last True Document
+Legendary Live Recordings
+Let's Put the X in Sex
+Live at South Yarmouth
+Live Bethlehem / PA Oct. 1992|Live Bethlehem
+Live in 87
+Live in Berlin
+Live in Concert
+Live in Japan 2004
+Live In Maryland 1977
+Live in Toronto 1984
+Live on Air
+Live on Air Tonight|Live on Air Tonight (live American radio broadcast)
+Live on the Edge
+Live Philadelphia, PA, 1990, Vol. 1|1990-01-19: Flight of the Owl: Philadelphia, PA, USA|Live in Philadelphia
+Live USA|Live USA, Vol. 2|Vol. 2: Live U.S.A.
+Live Without a Net
+Live...Buenos Aires '94
+Living on the Edge: Acoustic Live USA|Living on the Edge
+Long Beach 1974: Complete FM Broadcast|Long Beach 1974
+Lord Or Dude
+Love in an Elevator
+Love Me Like A Bird Dog
+Made in America
+MK V
+Monsters of Rock
+Monsters of Rock, Schweinfurt 27/08/1988
+MTV Music History: The Very Best|MTV Music History
+Naked & Exposed: An Unplugged Session|Naked & Exposed
+New Best Ballads
+New Zealand 1980: Final Night of the Unmasked Tour|New Zealand 1980
+Not for the Innocent!
+Nuits parisiennes: The Complete Paris 1976 Tapes|Nuits parisiennes
+O, Yeah! Ultimate Aerosmith Hits|The Essential Aerosmith
+O2 Arena, Berlin, Germany 3 June 2015
+Offenbach Rocks
+One More Time
+Out of Asylum: 1985 Asylum Demos & Rehersals|Out of Asylum
+Pandora's Box
+Pandora's Toys
+Paul Stanley / Peter Criss|Paul Stanley
+Peace Of The Lord
+Permanent Live Rockers: Greatest Hits Live|Permanent Live Rockers
+Permanent Vacation Outtakes|Permanent Outtakes
+Pitiless Live Show|Pump Up The Volume
+Playlist Plus: KISS|Disc One Playlist+ Plus|Playlist Plus
+Playlist Your Way
+Pluggelectric
+Psycho
+Psycho Circus in 3D Tour '89-'99
+Pull the Plug
+Pure Gold .999
+Radio Live: KISS|Radio Live
+Radio Waves 1974-1988: The Very Best of KISS, Vol. 1|Radio Waves 1974-1988
+Rare Radio: Live on Air|Rare Radio
+Rattlesnake Shake
+Reason to Live: KISS Recordings|Reason to Live
+Rehabilitated|Rehabilitated (The Massachusetts Broadcast, 1986)
+Return to Thunder
+Rock Mix: Aerosmith & Guns N' Roses|Rock Mix
+Rock n Roll All Night
+Rock This Way|Pump Action
+Rockin' the Joint
+Rocks Donington 2014|Aerosmith Rocks Donington 2014
+Rocks Session
+Ruling the Planet
+Saint Valentine Day, Boston 1984: Complete Live FM Broadcast|Saint Valentine Day, Boston 1984
+San Bernadino
+Selected Tracks From Greatest KISS|Selected Tracks From Greatest KISS (radio sampler)
+Set the World on Fire: Destroyer Tour 1976 Live Archives|Set the World on Fire
+Setting Utrecht on Fire!
+Shout It Out Loud: KISS|Shout It Out Loud
+Solos
+Sonic Boom Over Europe: Arnhem, June 18 2010|Sonic Boom Over Europe|Sonic Boom Over Europe: Barcelona, June 24, 2010
+Special KISS Tour Album
+Starboulevard
+Starring in: Psycho-Circus: The Recording Sessions|Starring in
+Stroll On
+Superstar Concert Series|Sweet Emotion: Hampton Civic Center, VA 16 Nov 1987
+Sweet Emotions
+Tears Are Falling
+The Best Of
+The Best of Solo-Albums
+The Big Ten-Inch Sampler... Can You Handle It?|The Big Ten-Inch Sampler
+The Boys From Boston|The Boys From Boston (The Early Years 1973 - 1976)
+The Casablanca Singles 1974-1982
+The Collection: Presenting 3 Original Album Classics|The Collection
+The Complete Collection 45
+The Complete Unplugged|Unplugged 1990
+The End Of Summer Nights
+The Evolution of KISS|The Evolution of KISS: The Saga Continues
+The Greatest Band in the World|Fresno Broadcast 1979
+The Greatest Show on Earth
+The Hottest Show on Earth: Buffalo, NY 8/13/10|The Hottest Show on Earth|The Hottest Show on Earth: Guadalajara, Oct 02, 2010
+The Ipswich 1984 Radio Broadcast
+The Lost "Alive II" Album: Live in Tokyo 1977|The Lost "Alive II" Album
+The Lost Solo Treasures
+The Lost Tapes
+The Originals
+The Originals 1974-1979
+The Originals II
+The Ritz on Fire
+The Solo Albums: 40th Anniversary Collection|The Solo Albums
+The Spirit of '76
+The Summer of Satan: The Devils Ride Out!|The Summer of Satan
+The Ultimate Killer Show
+The Ultimate Live Radio Broadcasts Collection
+The Very Best
+Their Hits 1972-1997
+They Only Come Out at Night
+Thunderbolts and Lightning
+Tokyo Exit
+Tough Love: Best of the Ballads|Tough Love
+Train Kept a Rollin' 1973-1990
+Transmissions: Live On Air|Transmissions
+Turn On the Night
+Unchained & Unmasked
+Uncut & Completely Unplugged
+Unreleased Emotions
+Unreleased Kisses
+Unreleased Spring 1973 Rehearsal
+Unwired
+Up In Smoke
+U.S.A. 1993
+USA 1994
+Vacation Club
+Vol. 3: Live U.S.A|Vol. 3
+Walking Around the World
+Welcome to the Mental Zone
+Wet Wild Rockin'
+While the City Sleeps
+Who Dares Wins
+You Are the Best: Because I Say So! The Dutch KISS Army|You Are the Best
+Young Lust: The Aerosmith Anthology|Gold|Young Lust
+Zigged & Zagged

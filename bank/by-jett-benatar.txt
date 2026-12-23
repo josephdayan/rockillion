@@ -1,0 +1,457 @@
+prompt: Name a song by Joan Jett, the Runaways or Pat Benatar.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Love Is a Battlefield|Love Is A Battfield|Love Is a Batterfield
+Hit Me With Your Best Shot|Hit Me With You Best Shot
+Heartbreaker|Heartbreaker (Rompe corazones)
+Bad Reputation
+Crimson and Clover|Crimson And Clover (Euro Television)
+Cherry Bomb
+I Love Rock 'n' Roll|I Love Rock & Roll|I Love Rock N' Roll (Color Video)|I Love Rock'n'Roll
+[2]
+All Fired Up
+Invincible|Invincble
+We Belong
+Shadows of the Night
+We Live for Love
+Hell Is for Children
+Treat Me Right
+Fire and Ice
+Please Come Home for Christmas
+Promises in the Dark
+I Hate Myself for Loving You|I Hate Myself for Lovin' You
+I Need a Lover
+Love Is Pain
+Somebody's Baby
+Victim of Circumstance
+You Drive Me Wild
+You Better Run
+In the Heat of the Night
+Let's Stay Together
+Little Liar|Little Liar (Concert Video)
+Sex as a Weapon
+Light of Day
+One Love|One Love (Song of the Lion)
+Wait for Me
+[3]
+Anxiety (Get Nervous)|Anxiety
+Le Bel Age
+Little Too Late|Little to Late
+You're Too Possessive
+Black Leather
+C'mon|C' Mon
+California Paradise
+Don't Walk Away
+Love Is All Around
+Nag
+Wild Thing
+You Don't Know What You've Got|You Don't Know What You Got
+(I'm Gonna) Run Away|Run Away
+American Nights
+Blackmail
+Everyday People|EverydayPeople
+Fake Friends
+Fetish|Fetish (XXX)
+Neon Angels on the Road to Ruin
+Secrets
+Shout
+Androgynous
+Be Straight
+Bits and Pieces
+Do You Wanna Touch Me (Oh Yeah)|Do You Wanna Touch Me|Do You Wanna Touch Me? (Euro Television)
+Helter Skelter|Helter Shelter
+I Love Playin' With Fire|I Love Playing With Fire
+I Wanna Be Your Dog
+My Clone Sleeps Alone|My Clone Sleeps Alone (Mi alma duerme sola)
+No You Don't
+Painted Desert
+Rebel Rebel
+Roadrunner|Road Runner
+School Days
+Summertime Blues
+The French Song
+True Love
+Wooly Bully
+Eight Days a Week
+Everybody Lay Down
+Good Music
+Hollywood
+I Wanna Be Where the Boys Are
+Is It Day or Night?
+Johnny Guitar
+Little Paradise
+Ooh Ooh Song
+Real Wild Child
+Star Star
+Take It or Leave It
+Wasted
+Dead End Justice|Dead and Justice
+Dirty Deeds
+I Need Someone
+I'm Gonna Follow You
+Little Drummer Boy|The Little Drummer Boy
+Naked
+Out of Touch
+Precious Time
+So Sincere
+[5]
+Queens of Noise
+[4]
+7 Rooms of Gloom
+A Crazy World Like This
+A Hundred Feet Away
+A Little Bit of Heaven
+A.C.D.C.
+Activity Grrrl
+Afraid of the Dark
+All Apologies
+All Right Now
+All Right You Guys
+Angry
+Any Weather
+As I Am
+Ashes in the Wind
+At This Time
+Baby Blue
+Back It Up
+Backlash|Back Lash
+Bad as We Can Be
+Bad Karma
+Bad Reputation - Live
+Bad Time
+Band Intros
+Be My Lover
+Be Straight - Live
+Before the Dawn
+Big Life
+Bird Dog
+Bits and Pieces - Live
+Black Leather - Live
+Bloodshot Eyes|Bloodshot Eyes (Jive, 43mpm)
+Bombs Away
+Boots of Fire
+Born to Be Bad
+Brave
+Brighter Day
+Bring It on Home
+Brokenhearted
+Call Me Lightning
+Can't Live Without You
+Celluloid Heroes
+Cerebral Man
+Change the World
+Christmas in America
+C'mon Everybody
+Come On, Let's Go
+Coney Island Whitefish
+Consumed
+Contact
+Cool Zero
+Crazy
+Crimson and Clover - Live
+Crying
+Dancing Through the Wreckage
+Data
+Desire
+Destination Unknown
+Diamond Field
+Different
+Dirty Little Secrets
+Disconnected
+Do You Wanna Touch
+Do You Wanna Touch Me - Live
+Do You Want to Touch Me
+Doing Alright With the Boys
+Don't Abuse Me
+Don't Blame Me
+Don't Go Away
+Don't Happen No More
+Don't Let It Show
+Don't Surrender
+Don't Use Me
+Enter Sandman vs. I love Rock 'n' Roll
+Evening
+Every Time I Fall Back
+Everybody Needs a Hero
+Everyone Knows
+Evil Genius
+Eye to Eye
+Fantasies
+Fantasy
+Fight It Out
+Fire
+Five
+Fragile
+Fresh Start
+Friend to Friend
+Frustrated
+Fun, Fun, Fun
+Future's So Bright I Gotta Wear Shades
+Gettin' Hot
+Gina's Song
+Girl
+Glad All Over
+Go
+Go Home
+Goodbye
+Gotcha
+Gotcha Where I Want Ya
+Gotta Get Out Tonight
+Had Enough
+Handyman
+Hanky Panky
+Hard to Believe
+Hard To Grow Up
+Have It All
+Have You Ever Seen The Rain?
+Heartbeat
+Heavy Metal Nights
+Here Comes the Sun
+Here to Stay
+Here's My Heart
+Hide and Seek
+Hold Me
+Hollywood Cruisin'
+Hollywood Dream
+Hostility
+I Can't Control Myself
+I Don't Want to Be Your Friend
+I Feel Lucky
+I Get Evil
+I Got No Answers
+I Hate Long Good-Byes
+I Know What I Know
+I Left My Heart in San Francisco
+I Love Rock and Roll - Live
+I Love Rock 'n' Fun
+I Love Rock 'n Roll / You Don't Know What You've Got
+I Love You Love Me Love
+I Still Dream About You
+I Wanna Run With the Bad Boys
+I Want Out
+I Want Out, We Live For Love, Hell Is For Children
+I Want You
+I Won't
+If Ya Want My Luv
+If You Think You Know How to Love Me|If You Think You Know How to Love
+If You're Blue
+I'll Do It
+I'll Never Get Away
+I'm a Million
+I'm a Star
+(I'm Gonna) Run Away - Live|Run Away - Live
+I'm So Free
+Imagine That
+In My Dreams
+In These Times
+Indian Giver
+Innamorata
+Insecure
+Instrumental
+It Won't Be A (Black Day)|It Won't Be A
+It's a Tuff Life
+It's Day Or Night
+I've Got Papers on You
+Jeepster
+Jezebel
+Jimmy Says
+Just Like in the Movies
+Just Like Me
+Just Lust
+Kangaroo Hop
+King of the Neighborhood
+Kingdom Key
+Kiss on the Lips
+La Canción Ooh Ooh
+Let It Bleed
+Let Me Go
+Let's Do It
+Let's Party Tonight
+Lie to Me
+Lift 'em On Up
+Lipstick Lies
+Little Lost Girls
+Little Sister
+Locked Groove
+Lone Rider Dance with me - Acoustic
+Long Live the Night
+Long Time
+Looking for a Stranger
+Louie Louie
+Love Hurts
+Love in the Ice Age
+Love Is Pain - Live
+Love Like Mine
+Love Me Two Times
+Love Stinks
+Lovers
+Machismo
+Make Believe
+Make It Back
+Make It on Your Own
+(Make the Music Go) Boom|Boom
+Making Of The "Good Music" Video
+Mama Weer All Crazee Now
+Midnight Music
+Miss You Already
+Misunderstood
+My Big Reward
+My Buddy and Me
+Nag - Live
+Never Wanna Leave You
+New Dream Islands
+New Orleans
+Nitetime
+Oh Woe Is Me
+Oh Woe Is Me - Live
+On Tour in Panama City
+One December Night
+Only You
+Out-a-Touch
+Out of the Ruins
+Outlaw
+Outlaw Blues|The Outlaw Blues
+Papa's Roses
+Payin' the Cost to Be the Boss|Payin' the Cost to Be Boss
+Pictures of a Gone World
+Play That Song Again
+Play With Me
+Please Don't Leave Me
+Pre Show Pa - Run Around Sue
+Pretty Vacant
+Prisoner of Love
+Pure Funk
+Purgatory
+Push and Stomp
+Rabbit's Got the Gun
+Rated X
+Reality Mentality
+Rear View Mirror
+Red Vision
+Rescue Me
+Riddles
+Ridin' With James Dean
+Right in the Middle
+Right Now
+Right 'Til the End
+Rise
+Rise, Part 2
+River of Love
+Roadrunner USA
+Rock and Roll|Rock 'N' Roll
+Roudrunner USA
+Rubber & Glue
+Run Between the Raindrops
+S-P-E-E-D M-E-T-A-L
+Sanctuary
+Saturday Night Special
+Saturday Nite Special
+Scars
+Science Fiction, Double Feature
+Scratch My Back
+Season of the Witch
+Secret Love
+Seriously
+Sex People
+She Lost You
+She's Lost You
+Shine
+Shooting Into Space
+Shooting Star
+Shout - Live
+Silent Night
+Silent Partner
+Smells Like Teen Spirit
+So Long
+Someday
+Sometimes the Good Guys Finish First
+Sorry
+Soulmates to Strangers
+Spinster
+Stand Up for Yourself
+Star Star - Live
+Strawberry Fields
+Strawberry Wine|Strawberry Wine (Life Is Sweet)
+Suburban King
+Suffer the Little Children
+Take It Anyway You Want It
+Takeover
+Takin' It Back
+Talk 1
+Talk 2
+Talk 3
+Talkin' 'bout My Baby
+Teenage Sex Machine
+Tell It to Her
+Tell Me
+Tell Me Why
+Temporary Heroes
+Temptation
+Territorial Pissings
+That's What Love Is
+The Art of Letting Go
+The Effect You Have on Me|The Effect You Have on Me (L'Effet que tu me fais)
+The Good Life|Good Life
+The Only Good Thing (You Ever Said Was Goodbye)|The Only Good Thing|Only Good Thing
+The Star Spangled Banner
+The Victim
+This Means War
+Thunder
+Ties That Bind
+Time Has Come Today
+Time Warp
+TMI
+Together
+Too Bad on Your Birthday
+Too Long a Soldier
+Top of Your Head
+Torture
+Tossin' & Turnin'
+Tradin' Down
+Trash Can Murders
+Treadin' Water
+Treat Me Like a Lady
+True Hearts
+Tube Talkin'
+Tulane
+Turn It Around
+Tush
+Two Shots
+Unfinished Business|Unfinished Business (Courtesy Madison Square Garden)
+Up From the Skies
+Victim of Circumstance - Live
+Waitin' for the Night|Waiting for the Night
+Walking in the Underground
+Watersign
+We Belong to the Night
+We Live For Love '84 Re-Mix
+We Live for Love '85
+Web Information
+Wedding Wishes to Jonathan and Jeanette Rosen
+We're All Crazy Now
+We're Not Gonna Take It
+What Can I Do for You
+Whiskey Goes Good
+Who Can You Trust?
+Why Can't We Be Happy
+Wide Awake in Dreamland
+Wildside
+Witchy Burn
+Wonderin
+Wooly Bully - Live
+World of Denial
+Wuthering Heights
+Yakety Yak
+Yesterday's Kids
+You & I
+You Can't Get Me
+You Don't Know What You've Got - Live
+You Don't Own Me
+You Got a Problem
+You Got Me Floatin'
+You Want In, I Want Out
+Young and Fast
+You're Too Possessive - Live

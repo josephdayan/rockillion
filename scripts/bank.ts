@@ -55,6 +55,9 @@ export function loadQuestion(id: string): QuestionDef {
   return parseQuestion(id, text);
 }
 
+/** Generated from MusicBrainz and Wikidata (scripts/catalogue), not written by hand. */
+export const fromCatalogue = (id: string): boolean => /^source:.*scripts\/catalogue/m.test(readFileSync(resolve(BANK, `${id}.txt`), 'utf8').slice(0, 2000));
+
 export const bankIds = (): string[] => readdirSync(BANK).filter((f) => f.endsWith('.txt')).map((f) => f.slice(0, -4)).sort();
 
 export const loadBank = (): QuestionDef[] => bankIds().map(loadQuestion);

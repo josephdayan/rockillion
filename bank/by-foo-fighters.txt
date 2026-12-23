@@ -1,0 +1,449 @@
+prompt: Name a song by Foo Fighters.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Everlong|Everlon|Everlong (Dave Solo)|Everlong II
+Learn to Fly
+My Hero|My Here|My Hero (Cont.)|My Hero (Dave solo into full band)
+The Pretender|Pretender|The Pretender (T & Sugah Bootleg)
+Best of You|Besf of You|Best of You (continued)|Best of You (official video)|The Best of You
+All My Life|All My Live
+Times Like These|Time Like These|Times Likes These|Times Like These (Acústica)|Times Like These (Dave and Rami into full band)|Times Like These (Suggested Callout Hook)|Times Like These (U.K. Video)
+[2]
+This Is A Call|This Is A Call (inc. Jam)|Thsi Is a Call
+Monkey Wrench|Monkeywrench
+Walk|Walk (Partial)
+Breakout|Break Out
+Big Me
+For All the Cows|For All He Cows|For All the Cow
+I'll Stick Around
+These Days
+Stacked Actors|Stacked Actor|Stacked Actors (Dedicated to Guns N' Roses)|Stacked Actors (Dedicated to Guns n'Roses)|Stacked Actors (Snippet of Feel Good Hit of the Summer)|Stacked Actors (continued)|Stacked Actors (inc. Drum solo)|Stacked Actors (snippet)|Stackes Actors
+Rope
+Generator
+Arlandria
+Wheels|Wheels (Dave Solo)
+Low|Low (video)
+The One
+Long Road To Ruin
+Up in Arms|Up in Arms (Slow)
+Alone + Easy Target|Alone an Easy Target|Alone+Easy Target|Alone + Easy Target (Cont'd)|Alone + Easy Traget
+[3]
+Something From Nothing|Something From Nothing (Mike Czech re-drum)|Something for Nothing
+Next Year|Next Year (2 Meter Sessies)|Next Year (snippet)
+White Limo
+Weenie Beenie|Weenie Bennie|Wennie Bennie
+Run
+Exhausted|Exhausted (Encore)
+DOA
+Cold Day in the Sun
+Enough Space
+Congregation
+Wattershed|Watershed|Watthershed
+Hey, Johnny Park!|Hey, Johhny Park!
+The Sky Is a Neighborhood|The Sky Is a Neighbourhood|The Sky Is a Neighbordhood
+Have It All
+Skin and Bones
+Winnebago|Winnabago|Winnebago (Revisited)|Winnebego|Winnie Bago|Winnobago
+Walking After You
+Bridge Burning|Burning Bridge|Bridges Burning
+My Poor Brain|My Poor Brain (Chicken Derby)
+Podunk|Po Dunk
+Gas Chamber
+Let It Die|Let It Die (Suggested Callout Hook)
+Butterflies
+Floaty
+Resolve
+See You
+Good Grief
+New Way Home
+Down in the Park|Down in the Park (Encore)|Dolon in the Park
+Under Pressure|Under Pressure (David Bowie)|Under Pressure (Queen)
+Shame Shame
+Outside
+Tired of You
+No Son of Mine
+Ain't It the Life
+Dear Rosemary
+Making a Fire
+Doll
+How I Miss You
+In Your Honor
+La Dee Da
+Sunday Rain
+Disenchanted Lullaby|Disenchanted Lullabye
+February Stars
+Have a Cigar
+[5]
+Aurora|Aurora (snippet)
+[4]
+A Matter of Time|Matter of Time
+A320
+Adam and Dr. Drew
+Ain't This the Life
+Alandria
+All My Love
+All the Cows
+Amen, Caveman
+Another One Bites the Dust
+Another Round
+Arrows
+Asking for a Friend
+Asphalt and the Airwaves
+Baby Hold on to Me
+Back & Forth
+Back in Black
+Back to the Future
+Bad Reputation
+Baker Street
+Ballad of the Beaconsfield Miners
+Band Intros
+Band Intros With Solos
+Band on the Run
+Bangin'
+Baracuda
+Been Caught Stealing
+Beginning
+Best of Clash
+Better Off
+Beyond Me
+Big Me - Reading Festival 1995
+Bitch
+Black Slapper
+Blackbird
+Blitzkrieg Bop
+Born on the Bayou
+Breakdown
+Bridge of Sighs
+Burn Away
+Burp
+But Here We Are
+But, Honestly
+Cactus
+Carry on My Wayward Son
+Carry On Wayward Son
+Caught in the Echo
+CD-ROM Bonus Clip
+Chase
+Chasing Birds
+Cheer Up, Boys (Your Make Up Is Running)|Cheer Up, Boys|Cheer Up, Boys (Your Makeup Is Running)
+Cherry Bomb
+Child Actor
+Chris's Hair (Documentary Film)|Chris's Hair
+Cloudspotter
+Coda
+Come Alive
+Come Back
+Come Together
+Commercial
+Commercial #1
+Commercial #2
+Commercial #3
+Commercial #4
+Conception of the Concept
+Concrete and Gold
+Credits
+Creep
+Damn You Damn Everyone
+Danny Says
+Darling Nikki
+(Dave falls off stage)
+Dave Grohl
+Dave Grohl Show
+Dave talk with the crew 1
+Dave talk with the crew 2
+Dave talk with the crew 3
+Dave talk with the crew 4
+Dave Talks
+Dear Lover
+Detroit Rock City
+Dirty Water
+Disench Lullaby
+Documentary
+Doll See - You
+Draw the Line
+Drive Me Wild
+(drum solo)
+Dublin Ambassador (Missing Easter Egg)|Dublin Ambassador
+DVD-ROM
+Empty Handed
+Encore
+Encore Cheers, Talk & Quarters
+Encrore: Aurora
+End Over End
+Erase/Replace
+Everlong (acoustic) - Radio 1 Live Lounge wtih Jo Whiley|Everlong - Radio 1 Live Lounge wtih Jo Whiley
+Every Little Thing She Does Is Magic
+Extras
+Extras 1
+Extras 2
+Extras 3
+Extras 4
+Feel the Song
+FFL|F. F. L.|FFL (Fat Fucking Lie)
+Fireworks Show
+Floatie
+Foo for Thought
+Foo's Company
+Foo's Gold
+Fortunate Son
+Fraggle Rock Rock
+Fraternity
+Freddy Mercury Tribute Changing Drummer
+(Freddy Mercury Tribute - Solos - with Dave Grohl on Drums)
+Free Me
+Friend of a Friend
+Gimme Stitches
+Glastonbury 2017: Pyramid Stage (Saturday Headline)|Glastonbury 2017: Pyramid Stage
+Gonna Make You Sweat
+Goodbye Lament
+Halcyon Days
+Hallo Spaceboy
+Halo
+Happy Birthday
+Happy Ever After (Zero Hour)|Happy Ever After
+Headwires
+Hearing Voices
+Heavy Metal Heroes
+Hell
+Hello Spaceboy
+Hell's God
+Helter Skelter
+Hey, Johnny Park! - Manchester Apollo 1997
+Hey J.P.
+Holding Poison
+Holiday in Cambodia
+Home
+Honey Bee
+I Am a River
+I Feel Free
+I Should Have Known
+I Shoulda Known
+I Will Listen
+I Won't Wait
+If Ever
+If You Only Knew
+I'm Alone Again
+I'm in Love With a German Film Star
+I'm in Love With My Car
+In the Clear
+In the Flesh?
+Instrumental
+Instrumental - Garland
+Interlude
+Interlude 1
+Interlude 2
+Interlude 3
+Interlude 4
+Into the Void (Jam)|Into the Void
+Iron and Stone
+Iron Rooster
+'It's Your Letters' Jingle
+Japanese Grunge|Japanese Grunge (Documentary Film)
+Jet
+Jump X Imagine
+Just What I Needed
+Keep It Clean
+Keep the Car Running
+Kids in America
+Kiss tease, Pearl Jam tease
+Kiss the Bottle
+Kung Fu Fightin
+Larger Than Life
+Led Zeppelin tease
+Let the Good Times Grohl
+Let There Be Rock|Let There Be Rock (AC/DC)
+Life in a Van
+Life of Illusion
+Live Forever
+Live-In Skin
+Live Wire
+Lonely as You
+Love Dies Young
+Love Will Tear Us Apart
+Lovin' Touchin' Squeezin'
+Lump
+Lyla
+Magic Marker
+Make a Bet
+Make It Right
+Marigold
+Marigold 16
+Medicine at Midnight
+M.I.A.
+Millennium Bugs
+Miracle
+Miss the Misery
+Miss You
+Monkey Wrench - Manchester Apollo 1997
+Monkey Wrench Part One
+Monkey Wrench Part Two
+Monkey Wrench vs Sabotage
+Mountain of You
+Mountain Song
+Munkey Wrench
+My Generation
+My Hero-Washington
+Nausea
+Never Gonna Give You Up
+Next to You
+Nice Hat
+Nice Hat & Black Slapper (Documentary Film)|Nice Hat & Black Slapper
+Nilfisk - Jacking Around
+Nirvana
+No Action
+No One Speaks
+No Remorse
+No Way Back
+No Way Back / Cold Day in the Sun
+Normal
+Not a Fool
+Nothing at All
+Of All People
+Oh! Darling
+Oh, George
+On the Mend
+Once & For All
+One by One
+One Of These Days
+Open Arms
+Over and Out
+Overdrive
+Ozone
+Ozzy + Chili Peppers tease, talking
+Paranoid
+Peer Diving
+Photo Gallery
+Photograph
+Planet Claire
+Play Video
+Poor Brain
+Portugal Screaming
+Presentacion 1
+Presentacion 2
+Purple Rain
+Q & A #1
+Q & A #2
+Queen for a Day
+Radar
+Ramble On
+Random Mumblings
+Razor
+Requiem
+Rescued
+Resolve Take Two
+Rest
+Return of the Kings
+Reykjavik
+Reykjavik Part #1
+Reykjavik Part #2
+Road Goes Ever On
+Rock and Roll
+Rock 'n' Roll Star
+Rock of Ages
+Rockaway Beach
+Rockin' in the Free World
+Rocky Mountain Way (Joe Walsh cover) (Jam)|Rocky Mountain Way
+Run Rudolph Run
+Saint Cecilia
+Satan's in the Manger
+Savior Breath
+School's Out
+Sean
+Seda
+Sessions in the Sun
+Seven Nation Army
+Seven Years in Tibet
+Shake It Up
+Shake Your Blood
+Show Me How
+Show Open
+Sister Europe
+Six Color Pictures
+Snoof
+Softer Touch
+Soldier
+Somebody to Love
+"Somebody to Love" Video Tribute
+Something to Believe In
+Spill
+Spit Shine
+Stairway to Heaven
+Statues
+Stay With Me|Stay With Me (Faces)
+Steel Forces
+Steve Lamacq
+Sticking Around
+Stiff Competition
+Still
+Stranger Things Have Happened
+Subterranean
+Suggested Callout Hook
+Summer's End
+Supernaut
+Surf Combat
+Surrender
+Sweet Home Alabama|Sweet Home Alabama (Lynyrd Skynyrd cover) (Jam)
+T-Shirt
+Talk
+Talk & Quarters
+Talking #1
+Talking #2
+Taylor Chant
+The Chosen Foo
+The Colour and the Shape
+The Day the Earth Stood Still
+The Deepest Blues Are Black
+The Feast and the Famine
+The Glass
+The Last Song|Last Song
+The Line
+The Neverending Sigh
+The Sign
+The Teacher
+This Is A Call - Reading Festival 1995
+"This Is the Last Song"
+This Will Be Our Year
+Tie Your Mother Down
+Tiny Dancer
+Tired|Tired (interlude)
+Today's Song
+Tom Sawyer
+Toronto
+Tour Bus Part #1
+Tour Bus Part #2
+Tuff Enuff
+Two-Headed Dog
+Unconditional
+Under My Wheels
+Under You
+Unstoppable Force
+Virginia Moon
+Waiting on a War
+Walking a Line
+Wannabe
+Washington DC
+We Will Rock You
+Weenie Beany
+Weezer tattoo, talking
+What an Honour
+What Did I Do? / God As My Witness
+What Does It Matter
+What If I Do?
+Win or Loose
+Win or Lose
+Wind Up
+Window
+Winnabego
+With Arms Wide Open
+Withe Limo
+Word Forward
+World
+X-Static
+You Gotta Grohl With It
+You Oughtta Know
+You Should Be Dancing
+Young Man Blues
+Your Favorite Toy

@@ -11,12 +11,9 @@ import { resolve } from 'node:path';
 import type { QuestionDef } from '../src/data/types';
 import { buildIndex, matchAnswer } from '../src/game/matcher';
 import { QUESTIONS_PER_DAY } from '../src/game/config';
-import { ROOT, loadBank } from './bank';
+import { ROOT, fromCatalogue, loadBank } from './bank';
 
 const OUT = resolve(ROOT, 'public/q');
-/** Pools past this size come from a catalogue: two entries may share a spelling, and every name is not re-typed here. */
-const HUGE = 2000;
-
 function check(q: QuestionDef): { errors: string[]; warnings: string[] } {
   const errors: string[] = [];
   const warnings: string[] = [];
@@ -34,10 +31,11 @@ function check(q: QuestionDef): { errors: string[]; warnings: string[] } {
   if (tiers[5] !== 1) errors.push(`needs exactly one tier-5 answer, has ${tiers[5]}`);
   if (q.answers.length < 20) warnings.push(`only ${q.answers.length} answers`);
 
-  const huge = q.answers.length > HUGE;
+  // in a generated pool two entries may share a spelling, and not every name is re-typed here
+  const huge = fromCatalogue(q.id);
   const { index, collisions } = buildIndex(q);
   if (!huge) for (const c of collisions) errors.push(`"${c.key}" is claimed by ${c.answers.join(' / ')}`);
-  // every name and alias must come back as its own answer (in huge pools: every one a player is likely to type)
+  // every name and alias must come back as its own answer (in generated pools: every one a player is likely to type)
   q.answers.forEach(([name, tier, ...aliases], i) => {
     if (huge && tier === 4) return;
     for (const raw of [name, ...aliases]) {

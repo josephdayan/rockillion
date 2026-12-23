@@ -1,0 +1,660 @@
+prompt: Name a song by Bob Seger or John Mellencamp.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Turn The Page
+Small Town|Smalltown
+Hurts So Good|Hurt So Good
+Jack & Diane|Jack & Diane (long)|Jack & Diane (short)
+Night Moves
+Old Time Rock & Roll|Old Time Rock & Roll (Play Along)
+Against the Wind
+[2]
+Pink Houses|Pink Houses (Ain't That America)
+Check it Out
+Paper In Fire|Paper and Fire
+Cherry Bomb
+Lonely Ol' Night|Lonely of Night
+Crumblin' Down|Crumbling Down|Crumlin' Down
+Rain on the Scarecrow|Rain on a Scarecrow
+R.O.C.K. in the U.S.A.|R.O.C.K. in the U.S.A. (A Salute to 60's Rock)
+Heavy Music
+Ramblin' Gamblin' Man|Rambling Gambling Man
+Authority Song|The Authority Song
+Love and Happiness
+Minutes to Memories
+I Need a Lover|I Need Lover|I Need ALover
+Get a Leg Up
+Jackie Brown|Jacky Brown
+All Your Love|All Your Love (live 1974-05-14) (incomplete)
+Your Life Is Now
+Don't Burn Down the Bridge|Don't Burn Down the Bridge ('Cause You Might Wanna Come Back Across)
+I've Been Working
+Pop Singer
+Someday|Some Day
+Rosalie
+Ain't Even Done With The Night
+[3]
+Get Out of Denver
+Human Wheels
+Peaceful World
+Key West Intermezzo (I Saw You First)|Key West Intermezzo|Key West Intermezzo (I Saw You First) (Snippet)
+Let It Rock
+Play Guitar
+Sail On
+Gang Bang
+Martha Say|Martha Said
+Nutbush City Limits
+Rumbleseat|Rumble Seat
+Still the Same
+The Real Life|Real Life|The Real Love|The Real Live
+Wild Night
+Katmandu|Kathmandu
+Like a Rolling Stone|Like a Rolling Stone (B. Dylan)
+Rooty Toot Toot
+Shame on the Moon
+Song to Rufus
+Thundering Hearts
+Travelin' Man|Travellin' Man
+What If I Came Knocking|What If I Came Knockin'
+Landing in London
+All Along the Watchtower
+Between a Laugh and a Tear
+Blue Monday
+Cheap Shot
+Hollywood Nights
+Now More Than Ever
+Roll Me Away
+Under the Boardwalk
+When Jesus Left Birmingham
+Cold Sweat
+Come to Poppa
+I'm Not Running Anymore
+Ship of Fools
+Sunspot Baby
+Taxi Dancer
+The Fire Inside
+Just Another Day
+American Storm
+Down And Out In Paradise
+Empty Hands
+Hand to Hold on To|Hand to Hold Onto
+I Saw Mommy Kissing Santa Claus
+Main Street|Mainstreet
+Mary Lou
+Stones in My Passway
+Sunburst
+This Time
+Thunder Road
+We've Got Tonight
+Wildfire
+We've Got Tonite
+Fire Lake
+Shakedown
+Bo Diddley|Bo Diddley (Includes Who Do You Love)
+Chestnut Street|Chesnut Street
+Golden Gates
+Grandma's Theme
+[5]
+Beautiful Loser
+[4]
+16 Shells From a 30‒6
+2 + 2 = ?|2+2=?
+20 Years From Now
+2000 A.D.
+30 Days in the Hole
+A Brand New Song
+A Graceful Fall
+A Life Full of Rain
+A Little Night Dancin'|A Little Night Dancing
+A Man Broken
+A Ride Back Home|Ride Back Home
+Adam and Eve
+Again Tonight
+Ain't Got No Money
+Ain't That America
+All Night Talk Radio
+All of the Roads
+Alley of the Angels
+Always in My Heart
+Amen
+American Dream
+American Fool
+American Son
+Another Sunny Day 12/25
+Are You
+Are You Sure Hank Done It This Way
+As Long as I Can Play
+Baby, Please Don't Go
+Back in '72
+Backbone
+Baggage Coach
+Ballad of the Yellow Beret
+Baltimore Oriole
+Battle of Angels
+Beige to Beige
+Betty Lou's Gettin' Out Tonight|Betty Lou Is Getting Out Tonight
+Between
+Big Daddy
+Big Daddy of Them All
+Big River
+Black Eyed Girl
+Black Night
+Blind Love
+Blue Charlotte
+Blue Ridge
+Blues From the Front Porch
+Bo Diddley/Who Do You Love
+Bonus Track
+Boomtown Blues
+Born Reckless
+Born Under a Bad Sign
+Brand New Morning
+Brave Strangers
+Break Me Off Some
+Bringin' It Back From Mexico|Bringing It Back From Mexico
+Bringing It Back
+Brothers
+Busload of Faith
+By the River
+California Stars
+Can You Take It
+Can't Always Get What You Want
+Can't Hit the Corners No More
+Captain Bobby Stout
+Carfax Abbey
+Carol
+Carolina Shag
+Case 795 (The Family)|Case 795
+C'est la vie
+Chain Smokin'
+Chance Meeting at the Tarantula
+Chances Are
+Chasing Rainbown
+Chasing Rainbows
+Chat
+Chesnut Street Revisited
+Chestnut Street Revisited
+Chestnut Street Revisted
+China Girl
+Circling Around the Moon
+Close Enough
+Closing
+Clumsy Ol' World
+Collide
+Colored Lights
+Comin' Home
+Coming Down the Road
+Country Gentleman
+County Fair
+Crazy Island
+Crazy Ones
+Cross of Gold
+Cry Baby
+Cut Across Shorty
+Cuttin' Heads
+Damascus Road
+Dance Naked
+Danger List
+Dark as a Dungeon
+Dark Eyes
+Days of Farewell
+Days When the Rain Would Come
+Death Letter
+Death Row
+Deep Blue Heart
+Democracy
+Detroit Made
+Diamond Joe
+Did You Say Such a Thing
+Do Re Mi
+Do You Believe in Magic
+Do You Think That's Fair
+Doctor Fine
+Don't Forget About Me
+Don't Let Me Be Misunderstood
+Don't Misunderstand Me
+Don't Need This Body
+Down by the River
+Down Home
+Down in the Bottom
+Down South Jukin'
+Down Southjukin'
+Downtown Train
+Dream Killing Town|Dream Killin' Town
+Drift Away
+Driving in the Rain
+Each Day of Sorrow
+Early Bird Cafe
+East Side Sound
+East Side Story
+Easter Eve
+Easy Target
+Eden Is Burning
+Elevator Button
+Emotional Love
+Even Now
+Eyes on the Prize
+Face the Promise
+Factory
+Farewell Angelina
+Faster It's All Right
+Fat Man in the Bathtub
+Feel Like a Number
+Feel Like Wakin' Up in Somebody Else's Bed
+Fine Memory
+Five O'Clock World
+Florida Time
+Follow the Children
+For the Children
+Forgiveness
+Fortunate Son
+Forward Into the Past
+Freedom's Road
+Freight Train
+French Shoes
+Fruit Trader
+Full Circle
+Gambling Bar Room Blues
+Gates of Eden
+Gearhead
+Gets Ya Pumpin'
+Ghost Towns Along the Highway
+Glad All Over
+Glenn Song
+Gloria - Van Morrison
+Golden Boy
+Gone
+Gone So Soon
+Good for Me
+Good Girls
+Good in Bed
+Goodnight
+Gracile
+Grandview
+Great Mid-West
+Hands in the Air
+Happy Birthday
+Hard Times for an Honest Man|Hard Times for a Honest Man
+Heartbreak Hotel
+Heaven Is a Lonely Place
+Heavy Music Part 1
+Heavy Music - Part 2
+Heavy Music, pt.1
+Heavy Music, pt.2
+Her Strut|Her Strut (Conclusion)
+Hestnut Street
+Hey Gib
+Hey God
+Hey Gyp
+Hey Gypsy
+Hey Hey Hey Hey|Hey Hey Hey Hey (Going Back to Birmingham)
+Hey Porter
+High C Cherrie
+Highway 61 Revisited
+Highway Child
+Hit the Road Jack
+Horizontal Bob
+Horizontal Bop|The Horizontal Bop
+Hot Man
+Hot Night in a Cold Town
+Hotdogs and Hamburgers
+House Behind a House
+Hummin' Bird
+I Ain't Ever Satisfied
+I Always Lie to Strangers
+I Am a Man That Worries
+I Am Woman, You Are Man
+I Can't Save You Angelene
+I Couldn't Believe It Was True
+I Don't Know Why I Love You
+I Feel Like Breaking Up Somebody's Home
+I Fight Authority
+I Just Wanna Be Black
+I Knew You When
+I Need Somebody
+I Need Somebody Baby
+I Wonder
+If I Die Sudden
+If I Were a Carpenter
+I'll Remember You
+In My Time of Dying
+In Our Lives
+In Your Time
+Indigo Sunset
+Innervenous Eyes
+It All Comes True
+It All Goes On
+It Don't Scare Me None
+It's a Mystery
+It's You
+It's Your World
+I've Got Time
+Ivory
+Jackamo Road
+Jackie O
+Jailhouse Rock
+Jena
+Jenny at 16
+Jerry
+Jesse James
+Jim Crow
+J.M.'s Question
+Jody Girl
+John Cockers
+John the Revelator
+Johnny Hart
+Joliet Bound
+Junior
+Just Like You
+Justice and Independence '85
+Kicks
+Kid Inside
+Knockin' on Heaven's Door
+Lafayette
+Land of 1000 Dances
+Large World Turning
+Last Chance
+Last of the Big Time Spenders
+Last of the Rock Stars
+Latest Game
+Lawless Times
+Leanin on My Dream
+Lennie Johnson
+Leopard Skin Pill Box
+Leopard-Skin Pill-Box Hat
+Let It All Hang Out
+Let Me Try
+Let the Rivers Run
+Let Them Run Your Lives
+Lie to Me
+Life Is Hard
+Lightning and Luck
+Like a Rock
+Listen
+Little Heroes
+Little Honda
+Little Jane
+Little Pink Houses
+Little Victories
+Living Inside My Heart
+Lock & Load
+Lonely Man
+Lonely ol´ Nite
+Long as I Can Play
+Long Song Comin'
+Long Twin Silver Line
+Longest Days|Longest Day
+Lookin' Back|Looking Back
+Lou-ser
+Louise
+Love at First Sight
+Love the One You're With
+Love's the Last to Know
+Lovin' Mother fo Ya
+Lovin' Mother for Ya
+Lucifer
+L.U.V.
+Make Me Feel
+Makin' Thunderbirds
+Mama Don't Tell Lies
+Manhattan
+Mansions in Heaven
+Marie
+Maybe Today
+Mean
+Meet the Band
+Melting Pot
+Mercedes Benz
+Miami
+Midnight Rider
+Miss Missy
+Mobile Blue
+Momma
+Mr. Bellows
+My Aeroplane
+My Name Is Junior
+My Soul's Got Wings
+My Sweet Love
+Need Somebody Baby
+Need Ya
+Neon Sky
+Never Too Old
+New Coat of Paint
+Night Dancin'
+Night Slumming
+Nine Tonight
+No Better Than This
+No Man's Land
+No Matter Who You Are
+No More
+No One Cares About Me
+Noah
+Nothing's for Free
+Oh Pretty Woman
+Oklahoma Hills
+One More Trick
+Orpheus Descending
+Our Country
+Overture
+Paint Them a Picture Jane
+Passin' Through
+Peppermint Twist
+Perfect World
+Persecution Smith
+Please Don't Bury Me
+Positively Crazy
+Pray for Me
+Pretty Ballerina
+R. Gang
+Railroad Days
+Rave On
+Real at the Time
+Real Mean Bottle
+Reckless Heart
+Red Eye to Memphis
+Revisionism Street
+Ride Out
+Right Behind Me
+Ring of Fire
+Rite of Passage
+Rock 'n' Roll Never Forgets|Rock and Roll Never Forgets
+Rodeo Clown
+Rosaly
+Rufus
+Rumble Street
+Runaway Train
+Rural Route
+Sad Clowns
+Sad Lady
+Sailing Nights
+Saint Dominic's Review
+Sam Stone
+Satisfied
+Save Some Time to Dream|Save Some Time to Dream (church master)
+Scarecrow
+School Teacher
+Season of the Witch
+See Me in the Evening
+Seen a Lot of Floors
+Serious Business
+Seventh Son
+Sham Lang Ding Dong
+Shama Lama Ding Dong
+She Can't Do Anything Wrong
+Shinin' Brightly
+Shoot Out the Lights
+Shout
+Shy
+Sidewalks and Streetlights
+Sidewalks And Streets
+Sightseeing
+Simplicity
+Simply a One-Eyed Jack
+Skin It Back
+Small Paradise
+Smart Guys
+So Goddam Good
+So I Wrote You a Song
+Sock It To Me Santa
+Some Day the Rains Will Fall
+Someday the Rains Will Fall
+Something in the Water
+Something Like
+Something More
+Sometimes
+Sometimes a Great Notion
+Sometimes There's God
+Somewhere Tonight
+Song for Him
+St. Dominicks Review
+St. Dominic's Preview
+Star Tonight
+Stealer
+Still Water
+Street Fighting Man
+Streets of Galilee
+Sugar Hill Mountain
+Sugar Marie
+Summer of Love
+Supergirl
+Survive
+Suzanne and the Jewels
+Sweet Evening Breeze
+Sweet Honey Brown
+Take a Chance
+Take Home Pay
+Take What You Want
+Tales of Lucy Blue
+Teardrops Will Fall
+Tears in Vain
+Teddi's Song (When Christmas Comes)|Teddi's Song
+Thank You
+The Aftermath
+The Americans
+The Answer's in the Question
+The Ballad Og the Yellow Beret
+The Big Jack
+The Brass Ring
+The Breakout
+The Company of Cowards
+The Courtesy of Kings
+The Devil's Right Hand
+The End of the World
+The Eyes of Portland
+The Face of the Nation
+The Famous Final Scene
+The Fat Man
+The Fire Down Below|Fire Down Below
+The Fireman's Talking
+The Full Catastrophe
+The Highway
+The Isolation of Mister
+The Kind of Fella I Am
+The Kindness of Lovers
+The King Gives Advice to a Young Rock Star
+The Last Song (Love Needs to Be Loved)|The Last Song
+The Little Drummer Boy|Little Drummer Boy
+The Lonely One
+The Long Goodbye
+The Long Way Home
+The Making of "Face the Promise"
+The Man Who Sold the World|Man Who Sold the World
+The Mountain
+The Ring
+The Same Way I Do
+The Sea Inside
+The So-Called Free
+The Spider and the Fly|Spider and the Fly
+The West End
+The Whore|Whore
+The World Don't Bother Me None
+Them Double Blues
+Theo and Weird Henry
+They're So Tough
+Think|Think (About the Good Things)
+Thinking About You
+Thirty Days in the Hole
+This Land Is Your Land
+This May Not Be the End of the World
+This Old House
+This Train Is Bound for Glory
+Those Songs
+Tightrope
+Till It Shines
+Time
+To Live
+To M.G. (Wherever She May Be)|To M.G.
+To the River
+To Washington
+Tomorrow
+Tonight
+Too Much to Think About
+Too Young To Live
+Train Man
+Train Man/Gamblin Man
+Travelin Man/Beautiful Loser
+Troubled Land
+Troubled Man
+Truth
+Tryin' to Live My Life Without You|Trying to Live My Life Without You
+Turn On Your Love Light
+Twentieth Century Fox
+Two Plus Two Equals What
+Umc|U.M.C. (Upper Middle Class)
+Understanding
+Understated Reverence
+Untitled
+Upper Middle Class
+Vagrant Winter
+Very Few
+Void in My Heart
+Wait for Me|Wait for Me (snippet)
+Walk Don't Run/Credits
+Walk Tall
+Warmer Place to Sleep
+Wasted Days
+We Are the People|We're the People
+Weakest Moments
+Welcome to Chinatown
+West of the Moon
+What Kind of Man Am I?
+What Say You
+When I Was Young
+When Margaret Comes to Town
+Whenever We Wanted
+Where I Come From
+Where the Sidewalk Ends
+Where the World Began
+Which Way
+White Line Fever
+White Middle Class Blue
+White Middle Class Blues
+White Wall
+Who Do You Love
+Whole Lotta Love
+Who'll Stop the Rain
+Wild Angel
+Will the Circle Be Broken
+Will the Circle Be Unbroken
+Without a Shot
+Without Expression
+Women Seem
+Won't Stop
+Worn Out Nervous Condition
+Wreck of the Old '97
+Wreck This Heart
+Ya-Ya
+Yesterday Rules
+You Are Blind
+You Know Who You Are
+You Take Me In
+You'll Accomp'ny Me
+Young
+Young Genocides
+Young Without Lovers
+(Your Love Keeps Lifting Me) Higher and Higher|Higher and Higher
+Yours Forever
+You've Got to Stand for Somethin'

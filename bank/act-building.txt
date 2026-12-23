@@ -1,0 +1,2052 @@
+prompt: Name a rock act with a building, or part of one, in its name.
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+The Doors|Jim Morrison & the Doors|Doors
+Dream Theater|Majesty|Dream Theatre|DreamTheater
+Tokio Hotel|Tokyo Hotel|Devilish
+Bauhaus|Bauhaus Band
+3 Doors Down|Three Doors Down
+Stone Temple Pilots|STP|Mighty Joe Young
+Fear Factory|FF
+Crowded House
+Beach House
+The Wallflowers|the wall flawers|Wallflowers
+[2]
+Neutral Milk Hotel|Neutral Milk
+Alter Bridge
+Floor Jansen|Floor E.M. Jansen|Floor E. M. Jansen|Floor Elisabeth Maria Dahl|Floor Elisabeth Maria Jansen
+13th Floor Elevators|Thirteen Floor Elevators|13 Floor Elevators|Thirteenth Floor Elevators|The Thirteenth Floor Elevators|The Thirteen Floor Elevators|The 13 Floor Elevators|The 13th Floor Elevators|Roky Erickson and the 13th Floor Elevators
+Soul Asylum|Soulasylum
+Theatre of Tragedy|Theatre of Tradegy|Theater of Tragedy
+Metal Church
+Two Door Cinema Club
+Cathedral
+Temple of the Dog
+The Church|The Chruch
+Icehouse|Ice House|Flowers|Flowers (Icehouse)|Iva Davies & Icehouse
+AN CAFE|アンティック-珈琲店-|Ancafe|Antique Cafe|Antic Cafe
+Theatres des Vampires|Theatre Des Vampires
+FireHouse
+Wall of Voodoo|Wall of Voodo
+Wolves in the Throne Room|WITTR|Wolves in the Throneroom
+Acid Mothers Temple & The Melting Paraiso U.F.O.|AMT|Acid Mothers Temple|Acid Mother Temple and The Melting Paraiso U.F.O.
+Red House Painters
+Church of Misery
+Theatre of Hate|Theater of Hate
+Café Tacvba|Caf0 Tacuba|Caefe Tacuba|Café Tacuba|Café Tecuba
+The Lords of the New Church|Lords Of The New Church
+Walls of Jericho
+Hothouse Flowers|Hot House Flowers|Hohouse Flowers
+The Power Station
+Crystal Castles
+Fiction Factory|Friction Factory|Fiction Faction
+House of Lords
+The Japanese House|Amber Mary Bain|Amber Bain
+[3]
+Dark Fortress
+Fury in the Slaughterhouse|Furly It. Slaughterhouse
+Brownsville Station
+Temples
+Freak Kitchen
+De Saloon
+The House of Usher
+Astral Doors
+Einstürzende Neubauten|Einsturzende Neubaten|Einst/rzende Neubauten|Einsturende Neubaten|Einsturzende Naubauten|Einsturz Neubauten|Einstuerzende Neubauten|Einstüzenden Neubauten
+Saint Motel
+Lighthouse
+Sleepytime Gorilla Museum|Sleeptime Gorilla Museum
+Basement
+Cellar Darling
+Heaven's Basement
+Acid House Kings
+Kingston Wall
+The Cooper Temple Clause|The Cooper Temple Cause
+Hands Like Houses
+Drug Church
+Kids in Glass Houses|Kids in Glass House
+Castle Rat
+Fortress|Fili Bibiano's Fortress
+Zen Café
+Jimmie's Chicken Shack|Jimmy's Chicken Shack
+Kalinov Bridge|Калинов мост|Kalinov Most
+Joy Villa|Joy Angela Villa
+Gods Tower
+Sex Museum|Sex Museum 2000
+J Church
+Amber Asylum
+Miracle Fortress
+Snail's House|Keitaro Ujiie
+Temple of Baal
+Acid Mothers Temple & The Cosmic Inferno|AMT|Seikazoku
+Panic Room
+Th' Legendary Shack*Shakers|Those Legendary Shack Shakers|The Legendary Shack Shakers|Legendary Shack Shakers|Th' Shack Shakers
+Butterfly Temple
+Clive Bunker|Clive William Bunker
+Floor
+From a Second Story Window
+Our Hollow, Our Home
+Natural Snow Buildings
+Charred Walls of the Damned
+Saturnalia Temple
+Asylum Party
+Temple Fang
+Chicken Shack
+Home Grown
+Griffin House
+My Ticket Home
+Life Without Buildings
+Hospital de México
+Apartment
+Church of the Cosmic Skull
+Venom Prison
+Twisted Tower Dire
+Love Shop|Loveshop
+Building 429
+The Plot to Blow Up the Eiffel Tower
+NICO Touches the Walls
+Temple of Void
+Twin Temple
+Shop Assistants|Buba & the Shop Assistants|The Shop Assistants
+Shack
+Palace|Palace Songs|Palace Brothers|The Palace Brothers|Bonnie "Prince" Billy
+Bunker 66
+Human Fortress
+Kinoco Hotel|キノコホテル|Kinocohotel|Kinoko Hotel
+The Home Team
+Killing Floor
+The Home Guard
+The Candy Spooky Theater|The Candy Spooky Theatre|Candy Spooky Theater|TheCandySpookyTheater
+Café Quijano
+La Casa Azul
+Die Türen
+The Apartments
+Five Star Prison Cell
+The Wall
+Cryonic Temple
+Darwin's Waiting Room
+Crocodile Shop|Croc Shop
+fleshbeat factory
+Colony House
+Home Brewed Universe
+Chapel of Disease
+Panic Shack
+Eric Church|Kenneth Eric Church
+Close to Home
+House of Shakira
+Apartment 26
+Political Asylum
+Fresh Body Shop
+Home Is Where
+Eddy Temple-Morris|Eddy™|Eddie Temple Morris|Edward Owen Kayvan Temple-Morris
+Temple Balls
+The Boys Next Door|The Birthday Party
+A House
+Motel
+Spiral Stairs
+Garage Fuzz
+Rūta MUR|Rūta Murinaitė|R. M.|R. Murinaitė|Rūta M.|RM
+Gardens & Villa
+Radiator Hospital
+The Window Smashing Job Creators
+Barn Owl
+House of Large Sizes
+House of Protection
+The Library Is on Fire
+ZEPPET STORE
+Farmhouse Odyssey
+Power Station|動力火車|°Ê¤O¤õ¨®|Dònglì Huǒchē
+Casa del Vento|La Casa del vento
+Psycho Motel|Pshyco Motel
+Castle
+Lonesome Shack
+This Is the Glasshouse|Ezekiel Dukart|Waved
+A.C. Temple
+Blood on the Wall
+Corrections House
+Crystal Palace
+Seven Steps to the Green Door
+The Weather Station|Weather Station
+Baby Jail
+Ivory Tower|Ivory Towers
+Rainbow Bridge
+Stan Webb's Chicken Shack|Stan Webb's Chicken Shak
+Black Sheep Wall
+The Walls
+House of Heroes
+Sad Café
+Station 17
+Bedårande barn
+House vs. Hurricane
+Factory of Art
+White Walls
+Carlo Villa
+Cesar's Basement
+Rock Hotel
+The Why Store
+In a House of Heartbeats
+Godzilla in the Kitchen
+Red Temple Spirits
+Hats Barn
+Temple Nightside
+The Leaf Library
+Freaks on Floor
+Beyond the Bridge
+Cyclone Temple
+Los Disidentes Del Sucio Motel|LDDSM
+La Maison Tellier
+Stanford Prison Experiment
+The Homeless Gospel Choir
+Bridge City Sinners|The Bridge City Sinners
+Temple of the Fuzz Witch
+Back Door Slam
+Dado Villa-Lobos
+The Stairs
+Graham Central Station|Larry Graham & Graham Central Station|GCS
+Age Factory
+Marius Müller's Funhouse
+Temple of Dread
+Wall of Sleep
+Aleka's Attic
+Light Asylum|The Light Asylum
+The Wrong Windows|Wrong Windows|Billy Z Duke & The Ghost Pepper Posse|Billy Z Duke & The Bearhuggers|Billy Z Duke & The Wrong Windows
+The Mind Church|כנסיית השכל|Knesiat Hasechel|Knesiyat Hasechel
+Ocean Towers
+The Bus Station Loonies|Bus Station Loonies
+Writing on the Wall
+[5]
+The House of Love|House of Love
+[4]
+10-4 Backdoor
+13th Temple
+19's Sound Factory
+21 Love Hotel
+39 Steps
+3D House of Beef
+3rd Room
+41st and Home
+5 Cent Theatre|Five Cent Theatre|5 Cent Theater
+7 HOUSE|7HOUSE
+78 From Home
+7even Bridges
+7th Floor
+99th Floor
+A Clean Kitchen Is a Happy Kitchen
+A Different Kitchen
+A-Gun's Basement
+A Hope for Home
+A House For Lions
+A Kitchen Trashbag Leaking With Pulpified Parts
+A Letter Home
+A Light in the Attic
+A Moonlight Fairy's Comeback with a Grand Slam Home Run|달빛요정역전만루홈런|Moonlight Nymph
+A Palace in Persia
+A Piano in Every Home
+A Room With a View
+A Tent
+Abandoned Buildings Club
+Ably House
+Acid Maso Temple|Acid Moso Temple
+Acid Moon Temple
+Acid Mothers Temple & Infinity Rising Zero
+Acid Mothers Temple & Space Paranoid
+Acid Mothers Temple & The Pink Ladies Blues
+Acid Mothers Temple Magnificent Four
+Acid Mothers Temple SWR
+Acoustic Shack
+Adobe Homes
+Adolf Castle
+Aeon Station
+Afraid of Stairs
+Against The Wall
+Air Museum
+Airport Cathedral
+Alchemy Room
+Alex Dupree and the Trapdoor Band
+Alien Space Kitchen
+Alisha's Attic
+Alison Krauss & Union Station|Allison Kraus & The Union Station|Alisson Krauss & Union Station
+alone@home
+Alone in My Room
+Alwyn Wall
+Ambros Chapel
+Amgala Temple
+Amplified Backdoor Creatures
+And the Waves Will Carry Us Home
+André Wall
+Andrew Leahey & The Homestead
+Andy's Room
+Animal House
+Another Hospital
+Apartment 213
+Apartment Khunpa|อพาร์ตเมนต์คุณป้า
+Apartment Kids
+Apartment One
+Apatride Bunker
+April's Motel Room
+Archie Bunker
+Archway Towers
+Arkam Asylum|Arkham Asylum
+Around Train Station
+Arriving Home
+Art of the Memory Palace
+Arthurs Museum
+Aska Temple
+Asthma Castle
+Astral Fortress
+ASYLUM|Asylum TX
+Asylum 8
+Asylum Kids
+Asylum Pyre
+Asylum Uniform
+At Freddy's House
+Atlantic Bridge
+Atomic Motel
+Atomic Treehouse
+ATTACK HAUS
+Attic
+Attic Abasement
+Attic Fowler
+Attic Lights
+Attic Ocean
+Attic Sky's
+Attic Sounds
+Attic Ted
+Attic Theory
+Aunt Cynthia's Cabin
+Australian Kingswood Factory
+Autistic Nursing Home|Дом престарелых аутистов|Home of Beautiful Austs
+Autumn Cathedral
+Autumn Hotel
+Autumn House
+Aux Portes
+Awake at the Wall
+Azahel's Fortress
+Babylon's Wall
+Bacchus Temple Addicts
+Back Against the Wall
+Back Door
+Back Door to Asylum
+Backdoor
+Backdoor Men
+Bad Castle!
+Baji Work Theater
+Baking Research Station
+Balcony
+Balcony DC
+Ballroom
+Ballroom Boxer
+Barley Station
+Barn
+Barn av Regnbuen
+Barn Burner
+Barn Hooker
+Barry Goudreau's Engine Room
+Basement 5|Basement Five
+Basement Alchemy|Shai Peled
+Basement Birds
+Basement Boppers
+Basement Revolver
+Basement Spaceman
+Basement Superheroes
+Basement Torture Killings
+Basement's Glare
+Bat House
+Bates Motel
+Bathhouse Grandma
+Bathroom of the Future
+Beau Basement & The Razorblades
+Bedroom All-Stars
+Bedroom Eyes|Jonas Melker Alexander Jonsson
+Bedroom Talks
+Bedroom Walls
+Behind Closed Doors
+behind this wall
+Beige Palace
+Bell Tower Bats
+Belle Chase Hotel
+Belly Button Window
+Ben Rogers' Instrumental Asylum
+Beneath The Cellar
+Beneath the Temple
+Bering Hotel
+Bethlehem Asylum
+Beyond the Wall of Sleep
+Bi,shop
+Big Bridges
+Big House
+Big Tent Revival
+Big White Stairs
+Bill House
+Billy Bridge
+Billy T.K.'s Powerhouse
+Birdhouse Jazz
+Birds and Buildings
+Bitter Blood Street Theatre
+Black Asylum
+Black Bear Saloon|The Black Bear Saloon
+Black Belt Theatre
+Black Castle
+Black Church
+Black Citadel
+Black Door
+Black Flowers Cafe
+Black Houses
+Black Iron Prison
+Black Summer Apartment
+Black Sun Roof
+Black Temple
+Black Temple Below
+Black Tower
+Black Walls
+Bleak House|Bleakhouse
+Blood Tower
+Bloody Fortress
+Blues Motel
+Bluesville Station
+Blunt Mansion
+Bobo in White Wooden Houses
+Body & the Buildings
+Body Hits Floor
+Boiler Room
+BOMB FACTORY|XBomb Factory
+Bone Cellar
+Bone Church
+Bones Garage
+Bones In The Walls
+Book House
+Bootchy Temple
+Bored at My Grandmas House
+Bored Housewives
+Boy Castle
+Boys Next Door
+Boys On The Wall
+Brända Barn
+Brandywine Bridge
+Brass Castle|Brasscastle
+BRIDGE
+Bridge 2 Far
+Bridge and Tunnel
+Bridge Burner
+Bridge Collapse
+Bridge Down
+Bridge Farmers
+Bridge Gamble
+Bridge Hopper
+Bridge Of Flowers
+Bridge Street
+Bridge to Grace
+Bridge to Solace
+Bridges
+Bridges and Knights
+Bridges and Powerlines
+Bridges Left Burning
+Bridges to Dreams
+Bridges to Nowhere
+Brindle Window
+Britannia Theatre
+Broadcast Station
+Broken Castles
+Broken Door
+Broken Home
+Broken Tower
+Broken Window Effect
+Brown's Home Brew
+Building
+Building Better Bombs
+Building Birds
+Building on Fire
+Building Rome
+Building the State
+Buildings
+Buildings Breeding
+Bulldog Mansion
+Bunker
+Bunker 13
+Bunker 84
+Bunker Hill
+Bunker Hill Bloodbath
+Burn the Chapel
+Burning Bridges
+Burning House
+Burning Kitchen
+Burning Palace
+Byron House|Bryron House|Bryon House
+C and C Surf Factory
+Cab Ride Home
+Cabin
+Cabin Boy Jumped Ship
+Cactus Cathedral
+Caesar Palace
+Cafard Palace
+Café Bertrand
+Café con Leche
+Café Crème
+Café Flesh
+Café Jacques
+Café Jazz
+Café Lusitano
+Cafe Racer
+Cafe￠SHANDY|喫茶￠シャンディ
+Café Society
+Café Teatro
+Caleb & the Homegrown Tomatoes
+Caligulas Barn
+Call It Home
+Cancer House
+Candy Store Prophets
+Capital Theatre
+Capsule Hotel
+Cardboard Homestead
+carousel museum
+Carpatia Castle
+Carpet Room
+Carry Me Home
+Casa das Máquinas
+Casa Dragón
+Casa Murilo
+Castle Atom
+Castle Canyon
+Castle Club
+Castle Freak
+Castle Full of Shit|CxFxOxS
+Castle Fusion
+castle house
+Castle in the Air
+Castle Mountain Moon
+castle rock but smaller
+Castles Sunk Below the Sea
+Cathedral Bells
+Cathedral Canceria
+Cathedral Hills
+Cathedral In Flames
+Cathedral of Tears
+Cathedral Pearls
+Cathedral Ring
+Cathedral Stivhet
+Catherines Cathedral
+Cave Palace
+Celestial Bridge
+Cellar
+Cellar Boxing
+Cellar Door Moon Crow
+Cellar Fluids
+Cellar Noise
+Chamaeleon Church
+Chaos Theatre
+Chapel Club
+Chapel Floods
+Chapel Hart
+Chapel of Ghouls
+Chapel of Gristle
+Chapel of Samhain
+Cheap Windows
+Cherry Motel
+China Shop
+China Shop Bull
+Chinese Basement
+Chocolate Love Factory
+Chris Church|Darling Please (Chris Church)
+Chris Forsyth & The Solar Motel Band
+Christian House Party
+Christian Science Reading Room
+Christian Yoga Church
+Chrome Castle
+Church
+Church & Puppets
+Church Bizarre|The Church Bizarre
+Church Bus
+Church Chords
+church crush
+Church Down
+Church Fire
+Church Girls
+Church of Astronauts
+Church of Confidence
+Church of Disgust
+Church of El Duce|Dr.Heathen Scum's Church of El Duce|Mentor Heathen Scum's Church of El Duce
+Church of Lies
+Church of Man
+Church of Non Believers
+Church of Rhythm
+Church of Satan
+Church of the Beloved
+Church of the Dead
+Church of the Helix Choir|COTHC
+Church of the Neon Jesus
+Church of the Sea
+Church of Violence
+Church of Void
+Church ov Melkarth
+Church Tongue
+Cigar Store Indians
+Citadel|ЦитАдель
+City of Windows
+City Steps
+Closed Room
+Cloud Cafe
+Cloud Castle Lake
+Cloud Factory
+Clubhouse
+Cobalt Chapel
+Coffin Apartment
+Cold Palace
+Colin Hicks & The Cabin Boys
+Colourless Room
+Columpios al Suelo
+Coma Wall
+Community Theatre
+Concrete Castles
+Confiture Maison
+Control Room
+Cooling Tower
+Cosmic Ballroom
+Cosmic Cathedral
+Cosmic Church
+Cosmic Reef Temple
+Cosmic Room 99
+Cosmos Factory|コスモス・ファクトリー
+Couleur Café
+Crackhouse
+Cracks in the Wall
+Crash Museum
+Crazy House
+Crimson Tower|Eternal Abyss
+Crooked Steps
+cruyff in the bedroom
+Crypto Church
+Crystal Bridge
+Crystal Castle
+Crystal Mansion
+Cueva Ventana
+Curta'n Wall
+Custom Floor
+Cutting Room Floor
+D-Wall
+Dada (ante portas)
+Dan Baird and Homemade Sin
+Dance Floor Justice
+Dancefloor Disaster
+Dani House
+Daniel House
+Danny Klein's Full House|J Geils Band|The J. Geils Blues Band
+Dark Castle
+Dark Chapel
+Dark Door
+Dark Rooms
+Dark Station
+Dark Temple
+Dark Tower
+Das Doors-Project
+Dave House
+David Wax Museum
+Days Between Stations
+Dead Asylum
+Dead Machines Factory
+Dead Temple
+Death Church
+Death Citadel
+Death Fortress
+Death Temple
+Deer Belling Café
+Demonic Temple
+Desert Tree House
+Devil in the Kitchen
+Devil's Kitchen
+Devils Whorehouse
+Die Bunker
+Different Homes
+Dignan Porch
+Dime Store Dukes
+Dime Store Prophets|Dimestore Prophets
+Dirt Factory
+Display Homes
+Diving Station
+Dixon House Band
+Dodo Museum
+Doghouse
+Doll Factory
+Doo roof
+Door 964
+Door into Emptiness
+Door Number Two
+Door to Nothingness
+Doors To No Where
+DOWN TO THE BUNKER
+Dr. Haphazard's Magic Factory
+Dr. Phibes and the House of Wax Equations|Dr. Phibes
+Dream Home
+Dream Pawn Shop
+Dreams in the Witch House
+Drowning Steps
+Drum Theatre|Drum Theater
+Drywall
+East of the Wall
+Ebony Tower
+Edison Lighthouse|Eddison Lighthouse
+Eetu Floor
+ego apartment
+Egos at the Door
+Einstein's Attic
+El Café Atomico
+El Doghouse
+Electric House Club Band
+Electric Temple
+Elephant and Castle
+Elephant Castle
+Elephant in My Room
+Elvis Left The Building
+Embalming Theatre
+Empire Stage Building
+Empty House
+Empty Palace
+Empty Rooms
+Enon Chapel
+Eric in the Kitchen
+Eternal Fortress
+Eternal Sun Temple
+Euphoria Station
+Eva on The Western Castle Island
+Evan Castle & the Southern Tier
+Evil Church
+Evil of Slaughterhouse
+Evil Palace
+Factice Factory
+Factory|Factory [FRA]
+Factory 81
+Factory City Children
+Factory Floor
+Factory Lane
+Factory of Dreams
+Factory Star
+Far From Home
+Farm House in the City
+fatal steps
+Feels Like Home
+Fenster
+Fifth on the Floor
+Fighting in Someone's House|Fightin In Someone's House
+Fillup Shack
+Filth in my Garage
+Fine Steps
+Fire in the Attic
+Fire in the Kitchen
+Fire Through the Window
+First Floor Power|First Floor People
+First House
+First Process Church Of Mars
+Flash House
+Flesh Cellar
+Flesh Prison
+Flesh Temple
+Flingern Attic
+Floating Bridge
+Floating Room|Maya Stoner
+Flood The Asylum
+Flooded Church Of Asmodeus
+Floor 88|Floor88
+FLOOR CRY|Felicia Sekundiak
+Floor Kiss
+Floorboard George
+Floored By Four
+Floored Faces
+Flophouse Phonics
+Florida Room
+Fly on the Wall
+Flying Fortress
+Foam Castles
+Forbidden Citadel of Spirits
+Forbidden Temple
+Ford Theatre|Ford Theater
+Forlorn Citadel
+Fortress Black
+Fortress Germania
+Fortress Madonna
+Fortress of the Bear
+Fortress of the Olden Days
+Fortress of the Pearl
+Fortress Under Siege
+Foul Temple
+Found in the Basement
+Four On The Floor
+Four Vicios Walls
+Four Walls Falling|4 Walls Falling
+Fourth Floor Collapse
+Frank Castle Gonna Break Your Neck!
+Franklin Wall
+Frank's Chop House
+Fred's House
+Freeman Dre & the Kitchen Party
+Frogg Café
+From Good Homes
+From the Bridge
+Front Porch Step
+Frozen Factory
+Frozen Houses
+Full House
+Full House Brew Crew
+Fun Home
+Fun House
+Function Store
+funeral homes
+Funerary Temple
+Funhouse
+Furnace Floor
+Furthest Drive Home
+Future Palace
+G-FREAK FACTORY
+Gandhi Castle
+Garage 50
+Garage Lopez
+Garage Monsters
+Garage Psychiatrique Suburbain
+Garage punk and the unknowns
+Garage Sale
+Garden Home
+Garden Wall
+Gas Station Boner Pills
+Gas Station Dick Pill|GSDP
+George VILLA
+Germ House
+Germán Casas
+Ghost Factory
+Giana Factory
+Gift Shop Girls
+Gin Palace
+Gion Stump & The Lighthouse Project
+Girl Next Door
+Girl Sweat Pleasure Temple Ritual Band
+Glass House Point
+Glass Killing Floor
+Glass Museum
+Glass Towers
+Go Home
+Gods Hotel
+Going Home
+Gold Motel
+Grace Cathedral Park
+Grand Café
+Grand Hotel
+Grandmas House
+Grass House|Grasshouse
+Grave Next Door
+Greasy Cafe
+Great Buildings
+Green Asylum
+Green Room Rockers
+Greenhouse
+Greenhouse AC
+Greenhouse Effect
+GREEN'S ROOM
+Gregory's Funhouse
+Gretel's Moonlight Motel
+Grey Room
+Griff's Room Band
+Grim Tower
+Grown at Home
+Guds barn
+Guest House
+Guest Room Status
+Gull House
+Guns on the Roof
+Haji's Kitchen
+Half Built Homes
+Half Church
+Half Empty Glasshouse
+Half Way Home
+Halls of Mandos
+Halls of Oblivion
+Halls of the Machine
+Hamster Theatre
+Hand Made House
+Hanging Fortress
+Happy Doghouse
+Hard Stairs
+Harli & The House of Jupiter|Harli & The House of Juniper
+Harlot Church
+Harvest Home
+Haunted Castle
+Haunted Garage
+Haunted House
+Haunted Houses
+Haunted Mansion
+HAUS
+Haus of Sound
+Hazelwood Motel
+Heartbreak Hotel
+Heavy Temple
+Heavy Water Factory
+Helium Station
+Hell Came Home
+Hell's Kitchen
+Hidden in the Basement
+High Bridge
+High Castle Teleorkestra
+Hightide Hotel
+Hit Home
+Hitsville House Band
+Hole in the Wall
+Holy Ghost Tent Revival
+Home
+Home 33
+Home Again
+Home and Abroad
+Home & Garden
+Home Blisung
+Home Blitz
+Home Brewed
+Home Conflict
+Home Cookin'
+Home Counties
+Home for Fall
+Home Front
+Home Invasion
+home is in your arms
+Home Junior
+Home Most Days
+Home of the Lame
+Home Reared Meat
+Home Schooled
+Home Service
+Home Street Home
+Home Sweet Homies
+Home Town Hero|Under the Influence of Giants
+Home Video
+Home Wrecked
+Homebody
+Homebound
+Homecoming
+Homecoming UK
+Homegrown
+Homeland
+Homeless
+Homeless Art
+Homeless Atlantic
+Homeless Cadaver
+Homeless Wonders
+Homemade
+Homemade Empire
+Homemade Jam
+Homesick
+Homesick Aldo
+Homesick at Spacecamp
+Homesick for Space
+Hometown
+Hometown Hate
+Hometown Heroes
+Hometown Losers
+Homework
+homewrecker.|Homewrecker & the Bedwetters
+Honest Bob and the Factory-to-Dealer Incentives
+Honey I'm Home
+Honey Motel
+Hope Factory
+Hospital
+Hospital Bombers
+Hospital Bracelet
+Hospital Food
+Hospital Garden
+Hospital Job
+Hospital of Death
+Hospital Ships
+Hospital Sports
+Hot Hell Room
+Hot House
+Hot Tin Roof
+Hotel
+Hotel Artesia
+Hotel Books|Cam Smith
+Hotel Diablo
+Hotel Fiction
+Hotel, Hotel
+Hotel Hunger
+Hotel Iijima|ホテル飯島
+Hotel Lights
+Hotel Lux
+Hotel Mama
+Hotel Mexico
+Hotel Mira
+Hotel Morphila Orchester
+Hotel Murder
+Hotel of the Laughing Tree
+Hotel Paure
+hotel shinigami|ホテルシニガミ
+Hotel Ugly
+Hotel Valmont
+Hotel Wrecking City Traders
+House Above The Sun
+House & Hawk
+House Anxiety
+House Boat
+House by the Cemetary
+House//Divided
+House Fig Jam
+House Made of Dawn
+HOUSE Of ALL
+House of Amber
+House of Apparition
+House of Atreus
+House of Bread
+House Of Breath
+House of Broken Promises|H.O.B.P.
+House of Brothers
+House of Cards
+House of Commons
+House of Cosy Cushions
+House Of Death
+House of Dirt
+House of Dreams
+House of Fools
+House of Freaks
+House of God
+House of Hamill
+House of Harm
+House of Hatchets
+House of Her
+House of Hoi Polloi
+HOUSE OF HOSTS
+House Of Laurence
+House of Lightning
+House of Lions
+House of Low Culture
+House of Lud
+House of Mirrors
+House of Moist
+House of Not
+House of Now
+House of Rhythm
+House of Schock
+House of Serpents
+House of Spirits
+House of Usher
+House of Velvet
+House of Whales
+House of Wolves
+House on a Hill
+House on Fire
+Housebroken
+Houseguest
+Household
+Household Names
+Houseplant
+Houses
+Houses of Heaven
+Houses We Die In
+Housewife
+Housewife Punks
+Housewives
+Howth Castle
+Human Temple
+Humming House
+Hyacinth House
+Hymie's Basement
+Hypnotic Floor
+I Can Lick Any Sonofabitch in the House
+I vicini di casa
+Ice Palace
+Imaginary Walls
+In a Bedroom
+In Tall Buildings
+In the Attic|InTheAttic
+Infinite Staircase
+Infinity Fortress
+Instant Drone Factory
+Interior Castle
+Invading Chapel
+Iron Cathedral
+Ivory Library
+Jail Born Jane
+JAIL†BREAKER
+Jail City Rockers
+JAIL FISH
+Jail Job Eve
+Jail Meating
+Jail Socks
+Jailhouse|Jail House
+Jam Factory
+James House|James Andrew House
+Janelas Escuras
+Jennifer Castle
+Jenn's Apartment
+Jesus Was Homeless
+Jet Black Factory
+Jezebel's Tower
+Joan Temple
+Joe Puerta
+Johanna and the Dusty Floor
+Johanna's House of Glamour
+Johnny and His Cellar Rockers
+Josh Haney & The Nightmare Factory
+Jules B Door
+Julian Temple Band
+Julien Temple
+Junk Shop Failure
+Kanntilen Ante Portas
+Karma's Kitchen
+Kennedy's Bridge
+KEYGEN CHURCH
+Keys to the Astral Gates and Mystic Doors
+Kids in the Kitchen
+Kidz Next Door
+Kill Palace
+Kim Tak Building|儉德大廈
+Kino Motel
+Kisaragi Station
+Kitchen
+Kitchen and the Plastic Spoons
+Kitchen Cynics|The Kitchen Cynics
+Kitchen Knife Conspiracy
+Kitchen Knives
+Kitchen Witch
+Kitchen's Floor
+Knights Bridge
+Knights of the New Catholic Church
+Kock's Motel
+Kozmik Café
+Kreativ in den Boden
+Kreuzberg Café
+La Casa al Mare
+La Casa de Emma
+La casa di omicidio
+La Casa Fantom
+La Casa Usher
+La Maison
+La maison Dieu
+La Morte de la Maison
+La puerta de los sueños|La porta dels somnis
+La Villa Ginette
+LAB. THE BASEMENT|lab.
+LACCO TOWER
+Lakewood Church Choir
+Lancaster County Prison
+Language Room
+Larry Martin Factory
+Las Casas Viejas
+Las Puertas
+Last House on the Left
+Last Tango Theatre
+Last Train Home|The Last Train Home|Eric Brace & Last Train Home
+Lavender House
+Le Mur
+Left Orbit Temple
+Leper Temple
+Les Gars d'ma Shop
+Leslie's Motel
+Letters Sent Home
+Levi Fuller & the Library
+Levitation Room
+Library Card
+Library Hours
+Library Voices
+Light House
+Light Music Factory
+Lighthouse Keepers
+Lighthouse Project
+Lighthouse Sparrows
+lighthouses
+Like Peter at Home
+LILY'S JAIL|百合JAIL
+Lindberg Hotel
+Liquor Store
+Lissi Dancefloor Disaster
+Little Red Schoolhouse
+Living Temples
+Loco Motel
+Lonely Bunker
+Long Walk Home
+Look Outside Your Window
+Lookout Tower
+Loons in the Attic
+Looping Home Orchestra
+L'Ordre du Temple
+Lords of Beacon House
+Lords of the Opium Church
+Loud House
+Love Motel
+Luke Temple
+Lunatic Asylum
+Lynn Castle|Len Castle|Madelynn Von Ritz
+Madhouse
+Madhouse Express
+maggot museum
+Magic Castles
+Magnetic Health Factory
+Maiden of the Palace of Hell|地獄の宮殿の巫女
+Maison book girl
+Maison Dieu
+Maison Hall.
+Maison Neuve
+Malacates Trébol Shop
+Malcolm Tent|Malcom Tent
+Malice at the Palace
+MaMas Barn
+Man Factory
+Mansion
+Marble House
+Marching Church
+Marching Room|Phonograph
+mariko's room|真理子の部屋
+MARKET SHOP STORE
+Mars Hotel
+Martin Martini and The Bone Palace Orchestra
+Marys Temple Holy Spirit
+Mary's Window
+Masturbates Motel
+Matt Madhouse
+Maus Haus
+Maya's Moving Castle
+Meat House Chicago I.R.A.
+Medicine Factory
+Medieval City Walls
+Men's Room
+Mental Home
+Mercury Radio Theater
+METAL CaSTLe
+Metro Station
+Michael Schenker's Temple of Rock
+Midnight Towers
+Mike Portnoy's Shattered Fortress
+Milky Way Gas Station
+Mind Garage
+Miracle Room
+Mirage Asylum
+Miss Mobile Home
+Mist Tower
+Mitchell Museum
+Model Home
+model homes
+Mojo & The Kitchen Brothers
+Moldy Castle
+Mole House
+Mona Mur
+Monkey House
+Monkey Shop
+Moon Palace
+Moonlight Asylum
+Moonlight Towers
+Mortuary Temple
+Motel 1812
+Motel Beds
+Motel Bokassa
+Motel Cecil
+Motel Connection
+Motel Dolores
+Motel Radio
+Motel Transylvania|Motel Transilvania
+Motel TV
+Mother Room
+Motion Theatre
+Mountain Home
+Moustache Museum
+Movie Jail
+Moving Castles
+Mr. Elevator & The Brain Hotel|Mr Elevator
+Mud Factory
+muffin store
+Mur
+Murder Castle
+Murnau's Playhouse
+museum
+Museum Mouth
+Museum of Devotion
+Museum of Light
+Museum of Love
+Museum Pieces
+Music From Temple
+My Cousin's Girlfriend's House|MCGH
+My Home is the Sea
+My Home on Trees
+My Home, Sinking
+My Lemming Has Jumped Out the Window
+My Little Funhouse
+My Own Prison
+My Wall
+Mythological Cold Towers
+Narrow House
+Native Window
+Natural Hotel For Insects
+Negative Wall
+Neo Museum|ネオ・ミュージアム
+Neon Cathedral
+Neutral Punk Hotel
+Never Coming Home
+New Buildings
+New Keepers of the Water Towers
+New Rock Church of Fire
+New Walls
+New Way Home
+Next Door To Heaven
+Nicke Borg Homeland
+Night Palace
+Night Shop
+Night Windows
+Nightmare Fortress
+No Fun Haus
+No Home
+No Walls
+No Windows
+Nobody Home
+Noise Beneath the Floor
+North Bridge
+Northeast Party House
+Northern Picture Library
+Northern Room
+November Room
+Number Station
+Number Stations
+Oak House
+Obsidian Church
+Ochre Room
+Odd Palace
+Odradek Room
+Of House
+Office Building
+Old Castles
+Old Chapel
+Old Mountain Station
+On a Bridge of Dust
+On!Air!Library!
+On the Floor
+One Hundred Steps
+One Mile From Home
+One Second Bridge
+Only Theatre of Pain
+Open Door of Doom
+Opium Palace
+Orange House
+Oscar Palace
+Outer Temple
+Outhouse
+Over the Wall
+Owen Temple
+Owen Temple Quartet
+Owls in the Attic
+Pace House
+Palace in Ruins
+Palace in Thunderland
+Palace of the King
+Palace of Worms|Place of Worms
+Palace Winter
+Pancho Villa's Skull
+Paper House
+Paradise Garage|パラダイス・ガラージ
+Pariis Opera House
+Paris Motel
+Parlor Walls
+Parlour Steps
+PARTY ROOM|パーティールーム
+Partytown Hospital
+Patron Saint of Bridge Burners
+Paul Chain Violet Theatre
+Paul Stanley's Soul Station
+Peacock Palace
+Pedro Luís e a parede|Pedro Luis Ferrera|Pedro Luis & A Parede
+Pegasus Bridge
+Penthouse|Fifty Tons Of Black Terror
+Penthouse Paupers
+Penthouse Playboys
+People's Temple
+People's Temple Project
+Perdition Temple
+Perfume Factory
+Pet Library
+Philth Shack
+Phone Calls From Home
+Phone Home
+Picket Palace
+Pig at the Slaughterhouse
+PigPen Theatre Co.
+Pink Room
+Pinto Bennett & The Famous Motel Cowboys
+Piss Factory
+Piss Shop Boys
+Plastic Cathedral
+playgirl mansion
+Playhouse
+Plaza Hotel
+Pleasure House
+Pop Wallpaper
+Poppy Factory
+Porch Cat
+Porch Light
+Porch Swing
+Porta d'Oro|Giacomo Stefanini
+Porta Nigra
+Power Castle
+Power Fortress
+Powerhouse
+Primate House
+Principal Edwards Magic Theatre
+Prison
+Prison Affair
+Prison Bound
+Prison Flag
+Prison for Kids
+Prison of Mirrors
+Prison Violence
+Psychedelic Horsemen Castle
+Psychic Temple
+Pulpital Corpse Tower
+Punk Rock Factory
+Push The Pull Door|PTPD
+Pussycat Doghouse
+Quiet Steps
+R-Cafe'
+Rainbow Cottage
+Rainbow Machine Palace
+Rainbow Room
+Rainbow Theatre
+Rainday Station
+Rainy Days Factory
+Raise High the Roof Beam
+Rats in the Walls
+Ray Hamilton Ballroom Orchestra
+Ray Temple
+Ray's Vast Basement
+Real Life Buildings
+Reality Asylum
+Rebecca Hancock & The Prison Wives
+recovery room
+Recovery_Station
+Red Beard Wall
+Red Cabin
+Red Church
+Red House Glory
+Red Label Noise Factory
+Red Museum
+Red Room Cinema
+Reptile House
+Reptile Palace Orchestra
+Revel Hotel
+Revolt at the Robot Factory
+Revolving Door
+Rich Mountain Tower
+Richard Strange & The Engine Room
+Riddle House
+Riot in the Attic
+Rita Roof
+Ritual Temple
+Roach Motel
+Roadhouse
+Roadhouse Diet
+Rocket Transfer Warehouse
+Roman & the Four Steps|Roman & Four Steps
+Ron House
+Roof
+Rooftop Access
+Rooftop Love Club
+Rooftop Vigilantes
+Rooftops
+Room
+Room 100
+Room 101
+Room 13
+Room 16
+Room 1985
+Room 204
+Room 82
+Room Experience
+Room Full of Walters
+Room Me
+Room Nine
+ROOM#NUMBER|ROOMNUMBER
+Room of the Mad Robots
+Room of Wires
+Room Service
+Room Two37
+Room XIII
+Rooms
+Rooms of Ruin
+Roots Cafe
+Rose Hotel|Jordan Reynolds' Rose Hotel
+Rose Motel|장미여관
+Rose Windows
+Rose's Pawn Shop
+Rough Shop
+Round House
+Royal Castles
+Rubber Room
+Rusted Doors
+Ryan Davis & the Roadhouse Band
+Sad Palace
+Safari Room
+Safe As Houses
+Safe House
+Saloon
+Saloon Bizarre
+Sam Black Church
+Sancho Villa
+Sand Castles
+Sandford Music Factory
+Satan's Basement
+Satchel's Pawn Shop
+Satellite Birdhouse
+Save the Clock Tower|Save the Clocktower
+Savoy Motel
+Scars from a Dead Room
+Scary Mansion
+Schnell Fenster
+Schoolhouse Rock
+Science Fiction Theater
+Scott Kelly and The Road Home
+Seafoam Walls
+seaside hobby shop
+Second Floor Daycare
+Second Story Window
+Secret Clubhouse
+Secret Temple
+see you at home
+Seola Station
+Sepulchral Temple
+Seven Doors
+Seven Doors Hotel
+Seven Steps To Die
+Seventeen Years Old and Berlin Wall|17歳とベルリンの壁
+Seventh Station
+Sex Church
+Sex Shop Mushrooms
+Sex Van Floor Plan
+Shh... This Is a Library
+Shiloh Church
+Shiraz Castle Magic
+Shirley Temple
+Shirleys Temple
+Shivering Window
+Shop 11 Phoenix
+Shop Boyz|The Shop Boyz
+Shop Regulars
+Shop Talk
+Short Bus Window Lickers
+shortcut garage
+Shyne Factory
+Sick Room 7
+Side Steps
+Signal Room
+Silent Temple
+Silver Temple
+Simon House|Simon James House
+Sinking Steps...Rising Eyes
+Sister Palace
+Six Steps Above The Earth
+Sixth Floor Memories
+Skanktral Ska Hotel
+Skeletal Prison
+Skip Church
+Slaughter House
+Slaughter Shack
+Slaughterhouse
+Slave House
+Sleep Station
+Sleepy Door
+Sloth Temple
+Slow Death Factory
+Slowly Building Weapons
+Small Factory
+Smash Palace
+Smokey Pete's Cafe
+Snakehandler Church
+Social Station
+Soda Shop
+Soft Walls
+Solar Temple
+Soldier Garage|ソルジャーガレージ
+Some Soviet Station
+Somebody's Basement
+Sonic Station
+Soniq Theater
+Sons of the Lighthouse
+Soul Kitchen
+SOUL STORE
+Sound Factory
+Sound Space Temple
+Soup Shop
+Southwest Hotel
+Space Kitchen
+Sparrow House
+Spectral Tower
+Spendtime Palace
+Spicy Ground Floor
+spiral staircase
+Spiral Tower
+Spitting Off Tall Buildings
+Split Window
+Spook Houses
+Spooky Mansion
+Staircase Paradox
+Stairway
+Stamford Bridge
+Standing on a Floor of Bodies
+Star Kitchen
+Star Room Boys|The Star Room Boys
+Star Temple|Звёздный Храм
+Stateline Motel
+Station
+Station Dysthymia
+Station Model Violence
+Station Zero
+Stations
+Stealing Home
+Steps of Odessa
+Steps Pistols
+Stewart Home
+Still House Plants
+Stomu Yamash'ta's Red Buddha Theatre
+stone by window
+Stone House on Fire
+Stop n' Shop
+Store Cats
+Store Front
+Storefront Church
+Strange Factory
+Strange Walls
+Stranger's Home
+Strangers In My House
+Strawberry Slaughterhouse
+Strictly Ballroom|Arca
+String Factory
+Stutter Steps
+Stygian Temple|Svarthyr
+Sublet Basement
+Suburban House Thieves
+Sugar Factory
+Sugar House
+Sugar Shack
+Summer Homes
+Summer Movie Clubhouse
+Summerbirds in the Cellar
+Sun Hotel
+Sun Palace
+Sunroof!
+Sunset in the 12th House
+Suntouch House
+Susurrus Station
+SWEET×HOME|スゥイート×ホォム
+Syd Kitchen|Sydney Stanley Kitchen
+System and Station
+Tacoma Narrows Bridge Disaster
+Taft Hotel
+Tall New Buildings
+Tango in the Attic
+Tax Station
+Team Building
+teenage kitchen
+Temple
+Temple Below
+Temple Black
+Temple Bruer
+Temple Dawn|templedawn
+Temple Desecration
+Temple Garden
+Temple Guard
+Temple in the Sky
+Temple King
+Temple Koludra
+Temple Moon
+Temple Mortuary
+Temple Music
+Temple of Abraxas
+Temple of Angels
+Temple of Blood
+Temple of Bon Matin
+Temple of Brutality
+Temple of Dagon
+Temple of Decay
+Temple of Deimos
+Temple of Demigod
+Temple of Dust
+Temple of Evil
+Temple of Gnosis
+Temple of Katharsis
+Temple of Lies
+Temple of Malice
+Temple of Nothing
+Temple of Oblivion
+Temple of Opposites
+Temple of Perdition
+Temple Of Saturn
+Temple of Scorn
+Temple of Switches
+Temple of the Absurd
+Temple of the Mist
+Temple Of The Stars
+Temple of Twilight
+Temple of Will
+Temple ov BBV
+Temple ov Saturn|Temple uv Saturn
+Temple Smoke
+Temple Solaire
+Temple Witch
+Ten Ton Bridge
+Thaikkudam Bridge
+That Temple
+The 39 Steps
+The 4th Floor
+The 99th Floor
+The 9th Floor|הקומה התשיעית|The Ninth Floor
+The Abbey Tavern Singers
+The Affordable Floors
+The Alex Jones Prison Planet
+The Alma Church Choir
+The Appletree Theatre|The Appletree Theater|Appletree Theater
+The Asylum Choir
+The Attic
+The Attic Sleepers
+The Back Porch Majority
+The Backdoor Men
+The Backdoor Society|Richard Pash and The Back Door Society
+The Baker's Basement
+The Ballroom
+The Ballroom Rockets
+The Ballroom Thieves
+The Basement Singers
+The Basement Tracks
+The Basement Tribe
+The Basement Wall
+The Beanstalk Library
+The Beauty Shop
+The Bedroom Philosopher
+The Berlin Wall
+The Birdhouse
+The Black Doors
+The Bluebeard's Castle
+The Bossa Nova Hotel|Michael Andrew Sembello
+The Boys' Star Library
+The Bridal Shop
+The Bridge
+The Bridge Gang
+The Bridges
+The Broken Homes
+The Brooklyn Bridge|Johnny Maestro & The Brooklyn Bridge|Johnny Maestri & The Brooklyn Bridge
+The Builder of the House
+The Building
+The Building Press
+The Burning Room
+The Butcher Shop
+The Butterscotch Cathedral
+The Cabin Collective
+The Cabin Project
+The Cabinet Under the Stairs
+The Calico Wall|Calico Wall
+The Catholic Church
+The Cellar
+The Cellar and Point
+The Cellar Dwellers|The Cellar Dwellars
+The Chapel of Exquises Ardents Pears
+The Chapter House
+the Chocolate Music Factory
+The Church of Zann
+The Citadel
+The Clock Tower
+The Cloud Room
+The Cold Room
+The Cool Greenhouse
+The Cosmic Factory
+The Crimson Bridge
+The Dangerous Kitchen
+The Dark Prison Massacre
+The Dead Next Door
+The Destroyed Room
+The Devil's Staircase
+The Dirt Floor Band
+The Door and the Window
+The Door-Keys
+The Drive Home
+The Drowning Room
+The Dust of Basement|Dust of Basement
+The Eden House
+The Elephant in the Room
+The Enright House
+The Experience Nebula Room
+The Factory
+The Factory Girls
+The Factory Incident
+The Fainting Room
+The First Steps
+The Floor
+The Floor Is Made of Lava
+The Folding Staircase
+The Folsom Prison Gang
+The Ford Theatre Reunion
+The Fourth Wall
+The French Church
+The Funeral Factory
+The Funeral Warehouse
+The Funhouse Collective
+THE GARAGE FLOWER
+The Ghost Next Door
+The Glass House Museum
+The Good Luck Thrift Store Outfit
+The Grass Museum
+The Green Car Motel
+The Hatcliffe House Tapes
+The Head Shop
+The Heartbreak Motel
+The Hermetic Library
+The High Windows|החלונות הגבוהים|HaHalonot HaGvohim
+The Home Conversion
+The Home Service
+The Home Stretch
+The Homeless Is Dead
+The Homesick
+The Hometown Band
+The Hospital Flowers
+The House of Capricorn
+The House of Haunt
+The House of Jed
+The House of the Last Lantern
+The House of the Old Boat
+The Houseboat Tapes
+The Jet Stole Home
+The Jimi Homeless Experience
+The Johari Window
+The Kitchen Cinq
+The Letters Home
+The Library
+The Library Trust
+The Lighthouse and the Whaler
+The Lighthouse Project
+The Liquor Store
+The London Apartments
+The Magic Shop
+The Magic Theatre
+The Marble Staircase
+The Middle Room
+THE MOSH ROOM
+The Motel Bible
+The Motel Life
+The Mother Station
+The Museum
+The Neurophonic Temple
+The New Basement Tapes
+The Night Café
+The NWRA House Band
+The Ocean Floor
+The Order of the Solar Temple
+The Palace at 4 A.M.
+The Palace Guard
+The Palace of Tears
+The Paper Station
+The Paradise Motel|Paradise Motel
+The People's Temple
+The Perineum Sun House Band
+The Perotic Theatre
+The Physics House Band
+The Plastic Fish Factory
+The Pointy Shoe Factory
+The Powder Room
+The Prison Music Project
+The Quiet Room
+The Red House
+The Roof Beam Carpenters
+The Rooftop
+The Rooftop Singers|Rooftop Singers
+The Room
+The Room 101
+The Room Colored Charlatan
+The Room Upstairs
+The Room Without Sun
+The Savoy Ballroom
+The Sewing Room
+The Shirley Temple of Doom
+The Shop
+The Silver Doors
+The Siren Tower
+The Slaughterhouse Brothers
+The Soft Walls
+The Stave Church
+The Steps
+The Stilt House Civilization
+The Suburban Homes
+The Sunshine Factory
+The Taj Motel Trio|Taj Motel Trio
+The Temple
+The Temples
+The Theatre of Eternal Music|The Dream Syndicate
+The Theatre Workshop Band
+The Theatre Zombies
+The Tower
+The Tower & the Fool
+The Tower Recordings|Tower Recordings, The
+The Underbeat Station
+The Upper Room|Upper Room
+The Walls are Blonde
+The Walls You've Built
+The Wave Room
+The Western States Motel
+The White Room|Plunja
+The Whorehouse Massacre
+The Window Silhouette
+The Window Speaks
+The Windowsill
+The Workhouse|Workhouse, The
+Theater Absurd|Театр Абсурда
+THEATER BROOK
+Theater of the Absurd
+Theatre
+THEATRE BROOK
+Theatre of Ice
+Theatre of Sheep
+Theatre Romance
+Therapy Barn
+These Four Walls
+Thieves in the Temple
+Thieves' Kitchen
+Third Floor Studio
+Thirteen Towers
+This House Is Full of Noise
+This Station of Life
+This Window
+Thomas Jefferson Slave Apartments
+Thoughts Factory
+Thrash Palace|thrashpalace
+Three Crow Retirement Home
+Three Star Hotel
+Three Walls Down
+Throw Me Off the Bridge
+Thump Theater
+Thunderbird Hotel
+Tilly and the Wall
+Tin House
+TIN PALACE
+Tin Roof Cats
+Tinted Windows
+Tiny Castle
+Tiny Little Houses
+today station
+Tokyo Tea Room
+Tony Castle
+Tony Castles|(The) Tony Castles
+Tony Ducháček & Garage|Garáž|Garage
+TOON-FACTORY|トゥーン工場
+Top Floor Circus|顶楼的马戏团
+Tower|Gothic Flowers
+TOWER 7
+Tower Blocks|Towerblocks
+Tower Defense
+Tower Hill
+Tower of Babel
+Tower of Dudes
+Tower Of Ohm
+Tower of Pines
+Tower of Rome
+Tower of Waves
+Towers
+Towers of Hanoi
+Towers of Jupiter
+Towers of London
+Toxic Walls
+Trapdoor
+Trapdoor Fucking Exit
+Trapdoor Social
+Treatment Room
+Tree House
+Tree House Fire
+TreeHouse!
+Treehouse Burning
+Treehouse Fire
+Treehouse of Horror
+Trifle Tower
+Tristan Harders' Twilight Theatre
+tv room
+Twin Library
+Twin Steps
+Twin Towers
+Two Cow Garage
+Two Dollars Out the Door
+Two People in a Room
+Two-Star Hotel
+Two Steps on the Water
+Under the Church
+Under Their Church
+Unity Chapel
+Unity Floors
+Upside Down Room
+Ursus Factory
+Us on Roofs
+Vacate Palace
+Vampyre State Building
+Varia's Station
+Velvet Cathedral
+VentanA
+Vertical Hair Factory
+Vertigo Steps
+Victorian Halls
+Video Store
+Viith Temple
+Villa 21|Villa21
+Villa Médicis
+Village Man's Store|ビレッジマンズストア
+Vinyl Floor
+Vinyl Staircase
+Vinyl Station
+Vinyl Theatre
+Violet Temple
+Vita Museum
+Voodoo Church|Vodoo Church
+Wadsworth Mansion
+Waffle House of 1000 Corpses
+Waggers Over the Station
+Wakim in House of The Dead
+Walk Home Drunk
+Wall
+WALL&VOID
+Wall Brothers
+Wall of Death
+Wall Of Shadows
+Wall of Silence
+Wall of Stars
+Wall of the Ox
+Wall Street Crash
+Wallpaper
+Wallpaper Silhouettes
+Walls
+Walls Have Ears
+Walls of Blood
+Walls of Genius
+Walter Giardino Temple
+Warehouse
+Warehouse Eleven|Warehouse 11
+Wasp Factory
+WATER ROOM
+Waves Like Walls
+Way Station
+Weather Theatre
+We're Almost Home
+West End Motel
+West Wall
+Westing*House
+Wet Floor
+Wet Temple
+Whale House
+Wheatstone Bridge
+Whisper Room
+Whisteria Cottage
+White Chapel
+White Haus
+White Mansion
+White Room
+White Tower
+WHOREHOUSE FR
+Whorehouse of Representatives
+Why Are We Building Such a Big Ship?
+Wild Bob Burgos and His House Rockers
+Wind Cathedral
+Window Business
+Window Seats
+Windows|The Windows|Die Windows
+Wires to the Temples|WIRES/TMPLS
+Witch Jail
+Witch Window
+Woburn House
+Wolves At The Door
+Wonderwall
+Worm Cafe
+writing home about you
+Yandere Chainsaw Regurgitation Factory|Yanderechainsawregurgitationfactory
+Yellow Cafe
+Yellow Kitchen
+You Are Home
+You Walk Through Walls
+Youth Hotel
+Yuma House

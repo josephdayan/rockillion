@@ -1,0 +1,492 @@
+prompt: Name a song by the Monkees.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+I'm a Believer
+Last Train to Clarksville|The Last Train to Clarksville|Last Train to Clarkville
+Daydream Believer|Day-Dream Believer|Daydream Believer (Unedited Master, No Orchestra)|Dayream Believer
+Pleasant Valley Sunday
+(Theme From) The Monkees|The Monkees|(The Theme From) The Monkees|(Here We Come) Theme From The Monkees|(Theme From) The Monkeys|The Monkeys
+[2]
+The Girl I Knew Somewhere
+Valleri
+Randy Scouse Git|Randy Souse Git
+I Wanna Be Free|I Wanna Be Free (Fast)|I Wanna Be Free (Slow)
+A Little Bit Me, a Little Bit You|A Little Bit You, A Little Bit Me
+Circle Sky
+Listen to the Band|Listen to the Band (unedited)
+(I'm Not Your) Steppin' Stone|Steppin' Stone|(I'm Not Your) Stepping Stone|Stepping Stone|Steppin' Stone I'm Not Your
+She Hangs Out
+All of Your Toys
+Mary, Mary
+Take a Giant Step
+Goin' Down
+You Just May Be the One
+Forget That Girl
+Star Collector|Star Collection
+Look Out (Here Comes Tomorrow)|Look Out
+Salesman
+[3]
+Words
+Papa Gene's Blues|Pap Gene's Blues
+Can You Dig It|Can You Dig It (version #2, mix #2) (acetate)
+Sunny Girlfriend
+Cuddly Toy
+Daddy's Song
+No Time
+For Pete's Sake|For Pete's Sake (Closing Theme)
+I Don't Think You Know Me
+Your Auntie Grizelda
+Love to Love
+Shades of Gray|Shades of Grey
+I Can't Get Her Off My Mind|I Can't Get Her off of My Mind
+Love Is Only Sleeping
+Nine Times Blue
+She
+Sweet Young Thing
+The Door Into Summer
+Daily Nightly
+Saturday's Child
+All the King's Horses
+As We Go Along
+Hold on Girl|Hold on Girl (Help Is on Its Way)
+Mommy and Daddy
+Tema dei Monkees
+Through the Looking Glass
+Zilch
+Early Morning Blues and Greens
+I'll Spend My Life With You
+It's Nice to Be With You
+Riu Chiu|Riu Chu
+Seeger's Theme
+Steam Engine
+Tapioca Tundra
+The Girl I Left Behind Me|The Girl I Left Behind
+You Told Me
+A Man Without a Dream
+Mr. Webster
+Someday Man
+You and I
+Tear Drop City|Teardrop City
+Long Title: Do I Have to Do This All Over Again
+Of You
+Sometime in the Morning
+The Kind of Girl I Could Love
+[5]
+Porpoise Song|The Porpoise Song
+[4]
+33 & ⅓ Aerowax Bumper
+99 Pounds
+A Better World
+A Bus That Never Comes
+A Journey With Michael Blessing
+A Little Bit of Me, a Little Bit of You
+Acapulco Sun
+Admiral Mike
+All Alone in the Dark
+All the Grey Haired Men
+Alpha Bits Commercial
+Alternate Title (Randy Scouse Git)|Alternate Title
+Alvin
+Angel Band
+Angels We Have Heard on High
+Anytime, Anyplace, Anywhere
+Apples, Peaches, Bananas and Pears
+At the Hop
+Auntie Grizelda
+Auntie's Municipal Court|Auntie's Municiple Court
+Australian Radio Contest
+Bach Two Part Invention in F
+Band 6
+Birds & Bees Radio Ad
+Birth of an Accidental Hipster
+Black and Blue
+Blanket for a Sail
+Blues
+Boom Times Seven
+Bumper #1
+Bumper #2
+Bumper Music
+Bye Bye Baby Bye Bye
+Calico Girlfriend
+Calico Girlfriend Samba
+California Here I Come
+California Here It Comes
+Can You Dig It "Tentatively"
+Cantata & Fugue In C&W
+Carlisle Wedding
+Carlisle Wheeling|Carlisle Wheeling (version #2, mix #3) (acetate)|Carlisle Wheeling (version #2, mix #3) (tape)
+Carlisle Wheeling and the Effervescent Popsicle
+Ceiling in My Room|Ceiling in My Room (mix #1) (acetate)|Ceiling in My Room (mix #1) (tape)
+Changes
+Chant - Frodis Episode
+Christmas Is My Time of Year
+Christmas Party
+Cindy, Cindy
+Closing Ceremony
+Come on In
+Come On Up
+Counting on You
+Cripple Creek
+Cuddly Toy The Monkees
+Curson Terrace
+Dandruff
+Darwin
+Darwin's Song (Evolution)|Darwin's Song
+Davy Plays D.J.
+Deck the Halls
+Different Drum
+Ditty Diego
+Ditty Diego—War Chant
+Do I Have to Do This All Over Again
+Do It in the Name of Love
+Do You Feel It Too
+Don't Be Cruel
+Don't Bring Me Down
+Don't Call on Me
+Don't Do It
+Don't Listen to Linda|Don't Listen Tot Linda
+Don't Say Nothin' Bad (About My Baby)|Don't Say Nothin' Bad
+Don't Wait for Me
+Down the Highway|Down the Highway (a.k.a. Michigan Blackhawk)
+Dream World
+D.W. Washburn|D. W. Washburn
+Dyin' of a Broken Heart
+Early Morning Blues and Greens The Monkees
+Easy on You
+El último tren a Clarksville
+Eve of My Sorrow
+Every Step of the Way
+Everybody Loves a Nut
+Fever
+Forget That Girl The Monkees
+French Song
+Gettin' In
+Girl
+Girl Named Love
+God Rest Ye Merry Gentlemen
+Goin' to the Chapel
+Goldie Locks Sometime
+Goldie Locks Sometimes
+Goldilocks Sometime
+Goldilocks Sometimes
+Gonna Build a Mountain
+Gonna Buy Me a Dog|Gonna Buy Me a Dog (Instumental)
+Good Afternoon
+Good Clean Fun
+Good Times
+Gotta Get Up
+Gotta Give It Time
+Gravy
+Greensleeves
+Happy Birthday to You
+Hard to Believe
+Hark the Herald Angels Sing
+Head Spot # 1
+Head Spot # 2
+HEAD TV Spot #1
+HEAD TV Spot #2
+HEAD TV Spot #3
+Heart and Soul
+Her Name Is Love
+Here I Come
+He's Leaving Here This Morning
+Hey Hey We're The Monkees
+"Hi Friends"
+Higher and Higher
+Hollywood
+House of Broken Gingerbread
+How Can I Tell You
+How Can You Kiss Me
+How Insensitive
+Huff Puff
+I Believe You
+I Can't Get Her Out of My Mind
+I Didn't Know You Had It in You Sally, You're a Real Ball of Fire
+I Don't Know Yet
+I Go Ape
+I Got a Woman
+I Hate the Monkees
+I Know What I Know
+I Love You Better
+I Love You Really
+I Never Thought It Peculiar
+(I Prithee) Do Not Ask for Love|Do Not Ask for Love
+I Remember Christmas
+I Wanna Be Your Puppy Dog
+I Was Born in East Virginia
+I Was There (And I'm Told I Had a Good Time)|I Was There
+I Wasn't Born to Follow
+I Wish It Could Be Christmas Every Day
+I Won't Be the Same Without Her
+I Won't Be the Same Without You
+(I'd Go the) Whole Wide World|Whole Wide World
+If I Ever Get to Saginaw Again
+If I Knew
+If I Learned to Play the Violin
+If You Have the Time|If You Had the Time
+I'll Be Back Up on My Feet|I'll Be Back Upon My Feet
+I'll Be on Back on My Feet
+I'll Be True to You
+(I'll) Love You Forever|Love You Forever
+I'm a Believer Blues
+I'm a Believer The Monkees
+I'm a Man
+I'm Gonna Buy Me a Dog
+I'm Gonna Try
+In the Beginning
+Into - Last Train to Clarksville
+Iranian Tango
+Is You Is Or Is You Ain't My Baby
+It's a Jungle Out There
+It's Got to Be Love
+It's My Life
+It's Not Too Late
+Jam #1
+Jam #2
+Jericho
+Jesus Christ
+Johnny B. Goode
+Jokes
+Joshua Fit the Battle of Jericho
+Just a Game
+Just a Little Love
+Kellogg's Jingle
+Kelloggs Spot
+Kemosabe
+Kicking Stones|Kicking Stones (a.k.a. Teeny Tiny Gnome)
+Kicks
+Kool Aid Spot
+Ladies Aid Society
+Lady Jane
+Lady's Baby
+Laugh
+Laurel & Hardy
+Leavin' Here This Morning
+Let's Dance On
+Life Line
+Listen to the Band The Monkees
+Little Darlin
+Little Girl
+Little Red Rider
+Little Tommy Blues
+London Bridge
+Long Title
+Long Way Home
+Look Down
+Look Out (Here Comes Tomorrow) The Monkees|Look Out The Monkees
+Looking for the Good Times
+Lost Train to Clarksville
+Love Is on the Way
+Love's What I Want
+Lucille
+Lynn Harper
+Magnalia Simms
+Magnolia Simms
+Man We Was Lonely
+Masking Tape
+Me & Magdalena
+Me and My Arrow
+Me Without You
+Mele Kalikimaka
+Memphis Tennessee
+Merry Christmas, Baby
+Merry Go Round|Merry Go Round (Keyboard)
+MGBGT
+Michigan Blackhawk|The Michigan Blackhawk
+Micky in Carlsbad Caverns
+Midnight
+Midnight Train|The Midnight Train
+Monkee Chat
+Monkee Mike Pontificates
+Monkee Tripper Spot # 1 (Davy Jones) - KHJ, Los Angeles, 9/7/66|Monkee Tripper Spot # 1 - KHJ, Los Angeles, 9/7/66
+Monkee Tripper Spot # 2 (Mike Nesmith) - KHJ, Los Angeles, 9/7/66|Monkee Tripper Spot # 2 - KHJ, Los Angeles, 9/7/66
+Monkees Adult Stereo 8 Spot
+Monkees Kool-Aid Spot # 1
+Monkees Kool-Aid Spot # 2
+Monkee's Theme|The Monkees (Theme)|The Monkees
+Mother People
+Mr. Not-What-What
+Mr. Richland's Favorite Song
+Music Bridge (a.k.a. We'll Be Back in a Minute)|Music Bridge
+Music Bridge ''We'll Be Back in a Minute''
+Mustang
+My Community
+My Favorite Things
+My Share of the Sidewalk
+My Storybook of You
+Naked Permisson
+Naked Persimmon
+Never Enough
+Never Tell a Woman Yes
+O Little Town of Bethlehem
+Oh My My
+Oh Someone
+Oh, What a Night
+Oklahoma Backroom Dancer
+Omeday Man
+Omega
+Only the Fittest Shall Survive
+Opening Ceremony
+Opening Night
+Original Theme
+Our Own World
+Papa Jeam's Blues
+Party|The Party
+Penny Music
+Peppermint Twist
+Peter Gunn's Gun
+Peter Percival Patterson's Pet Pig Porky
+Peter Percival Patterson's Pet Pig Porky - Pleasant Valley Sunday
+Peter's Harpsichord
+Piedra de toque
+Pillow Time
+P.O. Box 9847|P. O. Box 9847
+Poll
+Poor Little Me
+Porpoise Song & Listen to the Band
+Porpoise Song {Theme from 'Head'}
+Prithee
+Propinquity (I've Just Begun to Care)|Propinquity
+Rainmaker
+Rainy Jane
+Randy Scouse Git, East Virginia
+Regional Girl
+Reunion Blues
+Rice Krispies Commercial
+Rockin Around the Christmas Tree
+Rosemarie|Rose Marie
+Rubberene
+Rudolph the Red Nosed Reindeer
+Run Away From Life
+Sally
+Same as a Jew...
+Save the Texas Prairie Chicken!
+Searching
+Secret Heart
+Setting Up the Studio for Randy Scouse Git
+Shades of Gray The Monkees
+Shake a Tail Feather
+Shake a Tailfeather
+Shake 'em Up
+Shake 'Em Up and Let 'Em Roll
+She Makes Me Laugh
+She'll Be There
+She's Movin' in With Rico
+She's So Far Out, She's In
+Shorty Blackwell
+Silent Night
+Silver Bells
+Since I Fell For You
+Since You Went Away
+Six-String Improvisation
+Smile
+Snowfall
+So Goes Love
+So How's by You
+Solfeggietto
+Some of Shelley's Blues
+Some of Shelly's Blues
+Something in the Morning
+Soy un creyente
+Special Announcement
+St. Matthew
+Storybook of You
+String for My Kite|A String for My Kite
+Strolling Troubadours
+Studio Chatter
+Sugar Man
+Sunny Girlfriend The Monkees
+Superstitious
+Supplicio
+Swami—Plus Strings|Swami|Swami - Plus Strings (Ken Thorne)
+Tear the Top Off My Head
+Tear the Top Right Off My Head|Tear the Top Right of My Head
+Teeny Tiny Gnome
+Tell Me Love
+Tentatively|Tentatively (a.k.a. Can You Dig It)
+Terrifying
+Texas Prairie Chicken
+Thank You My Friend
+That Was Then, This Is Now
+That's What It's Like Loving You
+The Boy From Chelsea
+The Christmas Song
+The Crippled Lion
+The Day We Fall in Love
+The Girl I Knew Sometime
+The Girl I Left Behind Me Girl Named Love (acetate)|The Girl I Left Behind Me Girl Named Love|The Girl I Left Behind Me Girl Named Love (tape)
+The Girl That I Knew Somewhere
+The Good Earth
+. The in Sound With the Monkees
+The Last Thing on My Mind
+The Love You Got Inside
+The Monkees: 99 Pounds
+The Monkees chat to Jools Holland
+The New Recruit
+The Only Thing I Believe That's True
+The Poster
+The Song Was Pretty White...
+The Story of Rock and Roll
+Theme
+There's a Way (a.k.a. Just a Game)|There's a Way
+Thirteen Is Not Our Lucky Number
+This Day in Bethlehem
+This Just Doesn't Seem to Be My Day
+Ticket on a Ferry Ride
+Till Then
+Time and Time Again
+Toccata in D
+Tomorrow's Gonna Be Another Day
+Twelve-String Improvisation
+Two-Part Invention in F major
+Un paso gigante
+Unattended in the Dungeon
+Undecided
+Unlucky Stars
+Until It's Time for You to Go
+Untitled
+Unwrap You at Christmas
+Valerie
+War Games
+Wargames
+Wasn't Born to Follow
+We Were Made for Each Other
+We'll Be Back in a Minute
+We'll Be Back in a Minute #2
+What Am I Doing Hangin' 'round?
+What Am I Doing Hanging Around
+What Am I Doing Hanging Around The Monkees
+What Seems to Be the Trouble, Officer
+What Would Santa Do
+Whatever's Right
+When I Look Back at Christmas
+When Love Come Knockin' (At Your Door)|When Love Come Knockin'
+When Love Comes Knockin' (at Your Door)|When Love Comes Knockin'
+Where Has It All Gone
+While I Cried
+While I Cry
+White Christmas
+Who Are You?
+Who Are You - Relax
+Wind Up Man
+Wind-Up Man - Pyramid
+Winter Wonderland
+Wonderful Christmastime
+Words The Monkees
+Writing Wrongs
+Writings Wrongs
+Yardley Commercial
+You Bring the Summer
+You Can't Judge a Book by Looking at the Cover
+You Can't Judge a Book by the Cover
+You Can't Tie a Mustang Down|You Can't Tie a Mustang Down (previously unreleased)
+You Just May Be the One The Monkees
+You Look Weird, Peter
+You're So Good
+You're So Good to Me
+Yours Until Tomorrow
+Zor and Zam
+デイドリーム・ビリーバー

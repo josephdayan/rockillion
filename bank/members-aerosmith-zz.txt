@@ -1,0 +1,65 @@
+prompt: Name a past or present member of Aerosmith, ZZ Top, Heart or Cheap Trick.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Steven Tyler|Tyler|S. Tyler|Steven Tallarico|Stephen Victor Tallarico
+Joe Perry|Anthony Joseph Perry|Perry
+Billy Gibbons|William Frederick Gibbons|Billy F. Gibbons
+Dusty Hill|Joe Hill|Joe Michael Hill|Joseph Michael Hill
+Ann Wilson|Ann Dustin Wilson
+Frank Beard|Frank Lee Beard|Rube Beard
+Joey Kramer|Joseph Michael Kramer
+[2]
+Nancy Wilson
+Tom Hamilton|Thomas William Hamilton
+Brad Whitford|Bradley Ernest Whitford
+Gilby Clarke|Giby Clarke|Gilbert J. Clarke
+Mike Inez|Michael Allen Inez
+Jimmy Crespo
+Chuck Garric|Charles August Garric
+Rick Nielsen|Richard A. Nielsen|Richard Alan Nielsen
+Roger Fisher
+Ray Tabano
+Robin Zander|Robin W. Zander
+[3]
+Denny Carmassi|Dennis J. Carmassi
+Bun E. Carlos
+Elwood Francis
+Scott Olson|Scotty Olson
+Tom Petersson|Thomas John Peterson
+Mark Andes|Mark C. Andes
+Howard Leese|Howard Michael Leese
+Darian Sahanaja
+Ben Smith
+Billy Ethridge
+Brian Johnstone
+Chris Joyner
+Craig Bartock|Craig Steven Bartock
+Dan Mitchell
+Dan Rothchild
+Dan Walker
+Daxx Nielsen
+Denny Fongheiser
+Fernando Saunders
+Frank Cox
+John Hannah
+Jon Bayless
+[5]
+Rick Dufay
+[4]
+Buck Johnson|Burleigh Clyde Johnson
+Debbie Shair
+Kenneth Brian
+Kristian Attard
+Lanier Greig
+Melanie Taylor
+Michael Derosier|Mike Derosier
+Pete Comita|Peter Comita
+Phil Cristian
+Ric Markmann
+Rob Bailey|Robert Brandon Bailey
+Steve Fossen
+Tom Gimbel|Thomas Ellis Gimbel|Thom Gimbel
+Tom Kellock|Thomas C. Kellock

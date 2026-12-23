@@ -1,0 +1,536 @@
+prompt: Name a song by Heart or Stevie Nicks.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Barracuda|Baracuda
+Crazy on You
+Alone
+Magic Man
+Edge of Seventeen|The Edge of Seventeen|Edge of Seventeen (Just Like the White Winged Dove)
+These Dreams
+Stand Back|Stand Back (Morgan Page Vox)|Stand Back (Morgan Page dub)
+[2]
+Stop Draggin' My Heart Around
+Dreams|The Dreams
+Straight On
+Rooms on Fire|Rooms of Fire
+Dreamboat Annie|Dreamboat Annie (Fantasy Child)
+What About Love
+Leather and Lace|Leather and Lace (acapella chorus)|Leather and Lace (breakdown #1)|Leather and Lace (breakdown #2)|Leather and Lace (breakdown #3)|Leather and Lace (false start #1)|Leather and Lace (false start #3)|Leather and Lace (false start #4)|Leather and Lace (fragment)|Leather and Lace (overdub fragment)|Leather and Lace (w/ Don H)
+Never
+Kick It Out
+Love Alive
+Dog & Butterfly
+Heartless
+Outside the Rain
+Even It Up
+I Can't Wait
+Gold Dust Woman
+Rock and Roll|Rock 'n Roll
+Who Will You Run To
+All I Wanna Do Is Make Love to You
+Rhiannon|Rhiannon (2)
+Whole Lotta Trouble
+I Need to Know
+Beauty and the Beast
+Devil Delight|Devil's Delight
+[3]
+White Lightning & Wine
+Planets of the Universe|Planets of the Universe (Tracy Young Universal dub)
+Little Queen
+How Can I Refuse
+Landslide
+Nothin' at All|Nothing at All
+If Looks Could Kill
+Has Anyone Ever Written Anything for You
+Cook With Fire
+Magazine
+Misty Mountain Hop
+Black Dog
+High Time|High Times
+How Still My Love
+Silver Wheels
+Tell It Like It Is
+Without You
+Bebe Le Strange
+Sing Child
+Sleeping Angel
+Stairway to Heaven
+After the Glitter Fades
+Bella Donna
+Destiny
+Gold and Braid|Golden Braid
+Sara
+Silent Night
+If Anyone Falls
+Twisted
+Heaven
+How Deep It Goes
+Lost Angel
+No Spoken Word|No Spoken Word (Instrument/Backups)
+Soul of the Sea
+The Chain
+The Woman In Me
+Wild Child
+Allies
+City's Burning
+Stranded
+There's the Girl
+Alice
+Back to Avalon
+Dream of the Archer
+Garbo
+If You Were My Love
+Love Hurts
+Ring Them Bells
+Sand
+The Battle of Evermore|Battle of Evermore
+The Road Home
+The Wolf|Wolf
+Two Kinds of Love
+Long Way to Go
+Sometimes It's a Bitch
+(Love Me Like Music) I'll Be Your Song|I'll Be Your Song|I'll Be Your Song (Love Me Like Music)
+Bad Animals
+Blue Denim
+Dear Old America
+Enchanted
+[5]
+Mistral Wind
+[4]
+24 Karat Gold
+59 Crunch
+A Little Bit
+A Million Miles
+A Sexy Song
+All Eyes
+All I Want to Do Is Make Love to You
+All the Beautiful Worlds
+All Through the Night
+All We Need Is an Island
+Amber
+Ambush
+America
+American Girl
+Analogistic Warrior X
+Angel|Angel (Test Press)|Angels
+Annabel Lee
+Announcements
+Any Woman's Blues
+Anybody Out There
+Anything Is Possible
+Are You Mine
+At Last
+Avalon
+Baby Doll
+Band Intros
+Band on the Run
+Battle of the Dragon|Battle of the Dragon (w/ T. Petty)
+(Beat by) Jealousy|Jealousy
+Beautiful Broken
+Beautiful Ghost
+Beautiful People Beautiful Problems
+Beauty And The Beast - Live 1986
+Bebe
+Becoming Involved With John Stewart and the Song Gold
+Before Fleetwood Mac
+Belle Fleur
+Big Love
+Black on Black
+Black on Black II
+Blue Guitar
+Blue Lamp
+Blue Water|Blue Water (Unreleased)
+Bombay Sapphires
+Bootful of Beer
+Boppy's Back
+Borrowed (Re-Imagined)|Borrowed
+Break
+Break the Rock
+Bright Light Girl
+Call of the Wild
+Candlebright
+Can't Get Enough
+Carousel
+Castaway (2)|Castaway|Castaway (Unreleased)
+Cathouse Blues
+Cecelia
+Centerstage
+Cheaper Than Free
+Christmas Greeting
+Christmas Waits
+Circle Dance
+Closer to the Sun
+Corduroy Road
+Cotton Candy Land
+Crash Into Me
+Cruel Nights
+Cruel Tears
+Cry to Me
+Cry Wolf
+Crying in the Night|Cryin' in the Night (elect. ver.)|Cryin' in the Night
+Crystal
+Death Valley
+Desert Angel
+Desire
+Desire Walks On
+Dial the Number
+Docklands
+Doing the Best I Can
+Doing the Best That I Can
+Don Henley and the Highwaymen
+Don't Come Around Here No More
+Don't Look Down
+Down on Me
+Down the Nile
+Dreams - Extended Mix
+Dreams Mix
+Easy Target
+Ebony Eyes
+Edge of Midnight
+Edge of Seventeen Inspired
+Edge Of Seventeen - Live 1986
+Enough
+Every Day
+Everybody Loves You
+Fall From Grace
+Fallen From Grace
+Fallen Ones
+Fanatic
+Fast Time
+Fast Times
+Feels
+Find Your Way Back Home
+Fire Burning
+For What It's Worth
+For You On the 3 Birds of Rhiannon
+Forest of the Black Roses|Forest of the Black Roses (2)
+Four Sticks
+Free Fallin'
+Gate and Garden
+Ghosts
+Ghosts Are Gone
+Go On Cry
+Go Rest High On That Mountain
+Go Your Own Way
+God's Garden
+Going to California
+Gold
+Golden
+Goldfish and the Ladybug
+Good Vibrations
+Goodbye Blue Sky
+Greta
+Group Announcement
+Gypsy
+Hard Advice
+Has Anyone Ever Written
+Heart of Darkness
+Heavy Heart
+Hello, It's Me
+Hello Moonglow
+Her Duets
+Here Song
+Hey Darlin Darlin
+Hey You
+High Romance
+Hijinx
+Hit Single
+How Bella Donna Came to Be
+How Still My Love - Live 1986
+I Didn't Want to Need You
+I Don't Care
+I Give Up
+I Jump
+I Love You
+I Miss You
+I Need the Rain
+I Need To Know - Live 1986
+I Need You
+I need you to turn to
+I Need You to Turn to Me
+I Sing for the Things|I Sing for Things
+I Still Miss Someone (Blue Eyes)|I Still Miss Someone
+I Want You So Bad
+I Want Your World to Turn
+I Will Run to You
+If Anyone Falls in Love
+If I Were You
+If You Ever Did Believe
+(I'll) Never Stop Loving You|Never Stop Loving You
+I'm Fine
+Immigrant Song
+Imperial Hotel
+Impossible Task
+In the Cool
+In Walks the Night
+In Your Dreams
+Insider
+Inspiration
+Isolation
+It Takes a Long Time
+Italian Summer
+It's Been a Long Time
+It's Late
+It's Only Love
+It's So Easy
+I've Got the Music in Me
+Jackleg Man
+Jane
+Johnny Moon
+Julia
+Julia Her Best Friend
+Juliet
+Just Like a Woman
+Just the Wine
+Kashmir
+Kick It
+Kind of Woman|Kind of Woman (scaled down)
+Kind of Woman and Lindsey
+Knockin' Rockin'
+La mujer que hay en mi
+Lady
+Language of Love
+Lay Down Your Arms
+Learning to Fly
+Leather and Lace and Waylon Jennings
+Leather And Lace - Live 1986
+Led to One
+Let Me Count the Ways
+Letting Go
+Lighter Touch
+Listen to the Rain
+Listening
+Local Radio Commercial
+Love and War
+Love Came Down at Christmas
+Love Changes
+Love Don't Fail Me Now
+Love Is
+Love Is A Hard Game To Play|Love's a Hard Game to Play
+Love Is Like a River
+Love Mistake
+Love or Madness
+Love Reign O'er Me
+Love Song
+Lucky Day
+Mabel Normand
+Make Me
+Mashallah!
+Maybe I'm Amazed
+Maybe Love
+Maybe Love Will Change Your Mind
+Maybe This Christmas
+Mirror Mirror
+Mistaken Love|Mistaken Love (2)
+Mistral Wind 1
+Mistral Wind 2
+Mona Lisa and Mad Hatters
+Mona Lisas and Mad Hatters
+Moonlight (A Vampire's Dream)|Moonlight
+Mother Earth Blues
+Move On
+Mr. Tambourine Man
+My Crazy Head
+My Heart
+Nada One
+Needles and Pins
+Never Going Back Again
+New Orleans
+Nightbird
+No Light (Cut)|No Light
+No One Else on Earth 443
+No Other Love
+No Quarter
+Nobody Home
+Not Fade Away
+Nothing Ever Changes
+O Holy Night
+Oil
+Old Fashioned
+Oldest Story in the World|The Oldest Story in the World
+One More Big Time Rock And Roll Star
+One Word
+Only Love
+Ooh My Love
+Outside the Rain/Dreams
+Outside The Rain/Dreams - Live 1986
+Pennsylvania
+Perfect Stranger
+Pilot
+Please Come Home for Christmas
+POEM
+Poor Me
+Pre Show
+Prettiest Girl in the World
+Private Audition
+Prove You Wrong
+Queen City
+Radio Announcement
+Radio Announcer
+Rage
+Raised on You
+Rattlesnake Shake
+Real Tears
+Reconsider Me
+Red Velvet Car
+Remedy
+Remember Christmas
+Rhiannon - Live 1986
+Risin' Suspicion
+River Deep Mountain High
+Rock A Little|Rock a Little (Go Ahead Lily)
+Rock Deep (Vancouver)|Rock Deep
+Rockin'
+Rockin' Heaven Down
+Roll With It
+Rooster
+Rose Garden
+RSVP
+Rudolph the Red-Nosed Reindeer
+Sable on Blond
+Sable on Blonde
+Safronia's Mark
+Santa Claus Is Coming to Town
+Santa's Going South
+Say Hello
+Seasons
+Secret
+Secret Love
+See The World Go By
+She Loves Him Still
+She Still Believes
+Shell Shock
+Show Them the Way
+Silver Springs
+Silver Springs April '77 Kansas City
+Sister Honey
+Sister Wild Rose
+Sisters of the Moon (Test Press)|Sisters of the Moon
+Skin and Bones
+Skin to Skin
+Sleep Alone
+Smile at You (Unreleased)|Smile at You
+Smiling At You
+Soldier's Angel
+Some Become Strangers|Some Become Strangers (Instrument/Backgrounds)
+Somebody Stand by Me
+Something Exquisite
+Sorcerer
+Southern Accents
+Stand Back - Live 1986
+Starshine
+Stay Away
+Stephanie
+Stevie Nicks
+Still Got the Blues
+Still of the Night
+Stolen Car
+Stop Draggin' My Heart Around #1
+Stop Draggin' My Heart Around #2
+Stop Draggin' My Heart Around #3
+Stop Draggin' My Heart Around #4
+Stop Draggin' My Heart Around #5
+Stop Draggin' My Heart Around #6
+Stop Draggin' My Heart Around - Live 1986
+Storms
+Strait On
+Strange Euphoria
+Strange Night
+Strangers of the Heart
+Street Angel
+Street of Dreams
+Strong Enough
+Strong, Strong Wind
+Sunflower
+Sweet Darlin'
+Sweet Girl
+Sylvan Son
+Sylvan Song
+Talk 7
+Talk to Me
+Tall, Dark Handsome Stranger
+Te quedaras (en la mañana)|Te quedaras
+That Made Me Stronger
+That's Alright
+That's Alright #1
+That's Alright #2
+The Apartment Song
+The Dealer
+The Difficult Kind
+The Heat
+The Highwayman
+The Lawsuit
+The Lighthouse
+The Night
+The Nightmare
+The Ocean
+The One
+The Perfect Goodbye|Perfect Goodbye
+The Rain Song
+The River|River
+The Rover
+The Situation
+The Song Remains the Same
+The Story of I Don't Want to Know and Silver Spring
+The Tower|The Tower (breakdown #1)|The Tower (false start #1)
+The Way Back Machine
+The Will to Love
+The Witch
+There You Go
+Things
+Think About It
+Think About It #1
+Think About It #2
+Think About It #3
+Think About It and Christine McVie
+This Heart
+This Man Is Mine
+Thousand Days
+Together Now
+Tom Petty and Stop Draggin' My Heart Around
+Tombstone Blues
+Too Far From Texas
+Too Long a Time
+Touched by an Angel
+Tragedy of One's Own Soul
+Treat Me Well
+Trouble in Shangri-La
+Tusk
+Two
+Two Faces of Eve
+Two Silver Rings
+Unchained Melody
+Unconditional Love
+Under the Sky
+(Up on) Cherry Blossom Road|Cherry Blossom Road
+Vainglorious
+Violet & Blue
+Voodoo Doll
+Wait for an Answer
+Walkin' Good|Walking Good
+Watch Chain
+Watch Devil
+What Has Rock and Roll Ever Done for You
+What He Don't Know
+What Is and What Should Never Be
+Wheels
+When Will We Love Again
+Whenever I Call You "Friend"
+Wide Sargasso Sea
+Wild Heart
+Will You Be There (In the Morning)|Will You Be There
+Without A Leg To Stand On
+Without You #1
+Without You #2
+Would?
+WTF
+You Ain't So Tough
+You Can't Fix This
+You May Be the One
+Your Hand I Will Never Let It Go
+Your Long Journey
+You're the Voice
+Zingara

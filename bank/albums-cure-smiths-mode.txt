@@ -1,0 +1,616 @@
+prompt: Name an album by the Cure, the Smiths or Depeche Mode.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Violator|Violator (Deluxe)|Violator / The 12″ Singles|Violator: Limited Remix Edition
+Songs of Faith and Devotion|Songs of Faith and Devotion: Live|Songs of Faith and Devotion / The 12″ Singles|Songs of Faith and Devotion: Remix|Songs of Faith and Devotion: Strange Versions
+Sounds of the Universe|Sounds Of The Universe [Deluxe Box Set]|Sounds of the Universe (Bonus Track Version)|Sounds of the Universe / The 12″ Singles
+The Queen Is Dead|The Queen Is Dead (Deluxe Edition)|The Queen Is Dead (live)
+Disintegration|Disintegration: Live in Dallas
+Meat Is Murder|Meat Is Murder (2011 Remaster)
+[2]
+Spirit|Spirit / The 12″ Singles
+Strangeways, Here We Come
+Seventeen Seconds|Seventeen Seconds / Japanese Whispers
+The Smiths
+Pornography
+Three Imaginary Boys|Three Imaginary Boys / Pornography
+101|101 SACD|Live at the Passadena Rose Bowl
+Kiss Me Kiss Me Kiss Me
+Wish
+Faith
+Songs of a Lost World
+The Singles 81>85
+[3]
+The Top
+4:13 Dream|4:13 Dream: Live in Rome Oct 2008|Live in Rome Oct 2008
+Bloodflowers
+The Singles 86>98
+Wild Mood Swings
+The Cure|Half an Octopuss|The Cure: Essentials
+People Are People
+The Best of Depeche Mode, Volume 1|The Best of Depeche Mode|The Best of Depeche Mode, Volume 1: Remixes
+Japanese Whispers
+Boys Don't Cry|Boys Don't Cry / The Top
+Catching Up With Depeche Mode
+Mixed Up|Songs From a New Album: Mixed Up
+The World Won't Listen
+"Rank"
+Concert: The Cure Live|The Walk|Concert|Concert: The Cure Live / Curiosity: Cure Anomalies 1977-1984
+Paris
+Remixes 2: 81-11|Remixes 2. 81-11: Additional Mixes|Remixes 2
+Entreat
+Greatest Hits|The Greatest Hits
+Show
+Galore: The Singles 1987-1997|Galore
+Happily Ever After
+Join the Dots: B-Sides and Rarities|Join the Dots|Join the Dots: B-Sides & Rarities 1978>2001 The Fiction Years Sampler
+Standing on a Beach: The Singles|Staring at the Sea: The Singles|Standing on a Beach
+Tour of the Universe: Barcelona 20/21.11.09|Tour of the Universe
+Bestival Live 2011
+Touring the Angel: Live in Milan|Touring the Angel
+Hypnagogic States EP
+Festival 2005
+The Peel Sessions|The Peel Session|The Peel Sessions (1979-05-16)|The Peel Sessions (1980-03-10)|The Peel Sessions (1981-01-15)|The Peel Sessions (1982-01-04)|The Peel Sessions (1985-08-07)
+[5]
+Hatful of Hollow
+[4]
+1 ? of Time
+12-Inch Remixes by Jonathan McBride
+2в1: Deep (2008) + All Things New|2в1: Deep (2008) + All Things New (2008)
+2005 DM Remix Competition Entries
+23: Electronic Music
+38 Soulfingers - RExciter|38 Soulfingers
+3x3x3
+40 Live: Curætion-25 + Anniversary|40 Live
+41 Aliens
+# 44: Philly Strikes Back|# 44
+45 Rounds for You
+4play
+A Broken Frame|A Broken Frame / The 12″ Singles|A Broken Frame: Remixed
+A Broken Frame Remixed Again
+A Broken Frame Remixes
+A Clean Break
+A Grey City Under an Orange Sky 01
+A Grey City Under an Orange Sky 02: Level Two|A Grey City Under an Orange Sky 02
+A Grey City Under an Orange Sky 03: Third Dimension|A Grey City Under an Orange Sky 03
+A Grey City Under an Orange Sky 04: Are People People?|A Grey City Under an Orange Sky 04
+A Grey City Under an Orange Sky 05: Studio Dubs|A Grey City Under an Orange Sky 05
+A Grey City Under an Orange Sky 06: Get Connected|A Grey City Under an Orange Sky 06
+A Grey City Under an Orange Sky 07: Connection Time|A Grey City Under an Orange Sky 07
+A Grey City Under an Orange Sky 08: Hits From Above|A Grey City Under an Orange Sky 08
+A Grey City Under an Orange Sky 09
+A Grey City Under an Orange Sky 10: We Are Coming Back to You|A Grey City Under an Orange Sky 10
+A Grey City Under an Orange Sky 11: Freelove|A Grey City Under an Orange Sky 11
+A Grey City Under an Orange Sky 12: White Light|A Grey City Under an Orange Sky 12
+A Grey City Under an Orange Sky 13
+A Grey City Under an Orange Sky 14: Get Up Move Down|A Grey City Under an Orange Sky 14
+A Grey City Under an Orange Sky 15: The Damage Is Done|A Grey City Under an Orange Sky 15
+A Grey City Under an Orange Sky 16: Making History|A Grey City Under an Orange Sky 16
+A Grey City Under an Orange Sky 17: Out of Control|A Grey City Under an Orange Sky 17
+A Grey City Under an Orange Sky 18: Shining Night|A Grey City Under an Orange Sky 18
+A Grey City Under an Orange Sky 19: Party for a Living|A Grey City Under an Orange Sky 19
+A Grey City Under an Orange Sky 20: Inside Your Heaven|A Grey City Under an Orange Sky 20
+A Grey City Under an Orange Sky 21: People Are Everything|A Grey City Under an Orange Sky 21
+A Grey City Under an Orange Sky 22: Oberkorn|A Grey City Under an Orange Sky 22
+A Grey City Under an Orange Sky 23: Black Day|A Grey City Under an Orange Sky 23
+A Grey City Under an Orange Sky 24: Dirt|A Grey City Under an Orange Sky 24
+A Grey City Under an Orange Sky 25: Feel the Mode|A Grey City Under an Orange Sky 25
+A Grey City Under an Orange Sky 26: Black Halo|A Grey City Under an Orange Sky 26
+A Grey City Under an Orange Sky 27: Personal|A Grey City Under an Orange Sky 27
+A Grey City Under an Orange Sky 28: Close Enough?|A Grey City Under an Orange Sky 28
+A Grey City Under an Orange Sky 29: Painkiller|A Grey City Under an Orange Sky 29
+A Grey City Under an Orange Sky 30: Heaven Can Wait, Part I|A Grey City Under an Orange Sky 30
+A Grey City Under an Orange Sky 31: Heaven Can Wait, Part II|A Grey City Under an Orange Sky 31
+A Grey City Under an Orange Sky 32: Your Favourite Slave|A Grey City Under an Orange Sky 32
+A Grey City Under an Orange Sky 33: Subtile Chains|A Grey City Under an Orange Sky 33
+A Grey City Under an Orange Sky 34: To Faithfully Pursue|A Grey City Under an Orange Sky 34
+A Grey City Under an Orange Sky 35: Learnt to Expect|A Grey City Under an Orange Sky 35
+A Grey City Under an Orange Sky 36: Different Creeds|A Grey City Under an Orange Sky 36
+A Grey City Under an Orange Sky 37: That All Hope Is Gone|A Grey City Under an Orange Sky 37
+A Grey City Under an Orange Sky 38: Get Your Kicks|A Grey City Under an Orange Sky 38
+A Grey City Under an Orange Sky 39: Breathe Love|A Grey City Under an Orange Sky 39
+A Grey City Under an Orange Sky 40: Death Is Everywhere|A Grey City Under an Orange Sky 40|A Grey City Under an Orange Sky 40: Re-Construction Again
+A Grey City Under an Orange Sky 41: Welcome to My World|A Grey City Under an Orange Sky 41
+A Grey City Under an Orange Sky 42: Pull the Trigger|A Grey City Under an Orange Sky 42
+A Grey City Under an Orange Sky 43: Pain|A Grey City Under an Orange Sky 43
+A Grey City Under an Orange Sky 44: Spirit|A Grey City Under an Orange Sky 44|A Grey City Under an Orange Sky 44: Spirit(ual)
+A Grey City Under an Orange Sky 45
+A Grey City Under an Orange Sky 46: Last Goodbye|A Grey City Under an Orange Sky 46
+A Grey City Under an Orange Sky 47: Revolution|A Grey City Under an Orange Sky 47
+A Grey City Under an Orange Sky 48: Sad Melodies, Part 1|A Grey City Under an Orange Sky 48
+A Grey City Under an Orange Sky 49: Sad Melodies, Part 2|A Grey City Under an Orange Sky 49
+A Grey City Under an Orange Sky 50: Sad Melodies, Part 3|A Grey City Under an Orange Sky 50
+A Grey City Under an Orange Sky 51: Sad Melodies, Part 4|A Grey City Under an Orange Sky 51
+A Grey City Under an Orange Sky 52: The City Never Sleeps|A Grey City Under an Orange Sky 52
+A Nice Bit of Meat
+A Night Like This 2005 & 2008
+A Question of Time in Stockholm
+A Strange Collection, Part 1|A Strange Collection|A Strange Collection, Part 2
+A Thousand Virgins
+A Walk With the Cure
+Abstract, Volume 1|Abstract
+Accuracy|1981-10-12: Palais St. Sauveur, Lille, France
+Acoustic Daze
+Acoustic Hits
+Adore Me
+Agent Orange
+Alive & Well
+All Is Yellow, Hot, Hot, Hot.
+All Things New
+Alternative Medicine
+Alternative Rarities 1988-1989
+Amsterdam 1984
+Ancient B-Sides
+... And Dreams Come True in '92|1992-05-03: XFM Radio Studios, London, UK|London Lullaby: Live at Kilburn National Ballroom, London, May 3rd 1992
+Angels and Black Swarms
+Angels Heaven on 4T7
+Angels Played on 4T8
+Angels Walked in Line 4T9
+Anniversary: 1978-2018 Live in Hyde Park London|Anniversary
+Apocalypse Show
+Apologize 1999
+Apologize 2001
+Apologize 3000
+Apologize 4.0
+Apologize 50
+Apologize 6
+Apologize 77
+Apologize 9,9
+Arabian Dreams
+Asleep
+Assemblage
+B-sides
+B-Sides & Rarities
+B-Sides Collected
+Bare
+BBC Radio 2 in Concert
+BBC Radio 6 Session
+BBC Sessions|BBC Sessions (1983-1986)
+BBC Sessions From 1979 to 1983
+Beautiful Boys
+Before Love
+Best... I|Best
+...Best II
+Best Of
+Better Live Than Dead
+Beyond Remixes
+Big Muff / Photographic / Nodisco / Boys Say Go!|Big Muff
+Bite the Big Apple
+Black Celebration|Black Celebration / The 12″ Singles|Black Celebration: Black Nun Remixes
+Black Violation
+Blasphemous Dreams
+Bloodflower's Dreams
+Bloodsessions
+Box: Legendary Broadcast Recordings
+Boy Afraid
+Bridgehouse
+Broadcast Singles Tour Cologne 1998
+Carnage Dream
+Carnage Visors / Curiosity Anomalies|Curiosity: Anomalies 1977-1984|Carnage Visors
+Censors Wonderland, Volume 1|Censors Wonderland|Censors Wonderland, Volume 2
+Chronicles
+Classic Album Selection|Classic Album Selection (1979-1984)
+Classic Beats, Vol. 1: Classic Remixes|Classic Beats|Classic Beats, Volume 2
+Classic Techno Niagara Mixes, Volume 2|Classic Techno Niagara Mixes
+Classics. Rarities. Revelations.
+Cloned on Demand
+Close to You - Live in Werchter, Belgium '90|Close to You
+Coca Cola MTV Live, Piazza San Giovanni, Roma
+Collector's Kaleidoscope
+Coming Back to You
+Complete
+Construction Time Again|Construction Time Again / The 12″ Singles
+Cosmic Blues
+Cracked Reflection
+Curætion-25: From There to Here From Here to There|Curætion-25
+Cure Carnival
+Cured, Volume 1|Cured
+Dance Hits & Remixes
+Dance Remixes '99
+Dance Techno Remixes
+Dance With Octopuses
+Dancing in My Shoes
+Death in the Pool
+Decibelle Studios Session
+Deep
+Delta Machine|Delta Machine (Instrumentals)|Delta Machine / The 12″ Singles
+Delta Machine Remixes
+Demos & Outtakes
+Depeche (megamix) Behind the Mix! / Depeche (megamix) Strange Mix!|Depeche (megamix) Behind the Mix!
+Depeche Mode Exclusive Enhanced Sampler
+Depeche Mode: M|Depeche Mode
+Depmodey's Web Mega Dance Compilation
+Devotional
+Devotional Tour '93
+Difficult to Cure
+Digging in the Dirt|1998-08-22: 12th Bizarre Festival, Cologne, Germany
+Digital Razormaids|Digital Razormaids, Part 1
+Discotrax
+Disintegration Demos
+DJ Mix, Volume 3|DJ Mix
+DJ's Revenge - Digital Technology|DJ's Revenge
+dm 86>98 Live Cologne
+Doctor Robert's Surgery
+Dr. Robert and Mr. Smith
+Dream On: Remixed Album 2001|Dream On
+Eager to Be Held
+Early BBC Sessions: 1979-1985|Early BBC Sessions
+Early Live Performances 82-86
+Early Symptoms: The Demos|Early Symptoms
+Easy Cure
+Easy Cure 1st Demo|Easy Cure 1st Demo (1977-1978)
+Electric Picnic
+Elixir: The Senator Scratch & milliByte Mixes|Elixir
+Enjoy the Silence...
+Europe 1992 Wish Tour
+Everything Is Red, Lost My Head
+Excited Mixes, Vol. 6|Excited Mixes
+Exciter|Exciter / The 12″ Singles
+Exciter 2002
+Exciter 2003|Exciter 2003 (promo version)
+Exciter Remixes
+Exciting Frankfurt
+Extended & Remixed
+Extra Songs
+Fast Fashion, Volume 1|Fast Fashion|Fast Fashion, Volume 2
+First Time Around
+Five Live
+Five Swing Live
+Flowers
+Forbidden Fruits, Volume 2: Polished Gold|Forbidden Fruits|Forbidden Fruits: The Hedonist Mixes
+Forestglade '98
+Forgotten Tunes From the Ground
+Fourteen Delicious Drugs
+Fourty Sonic Integrations
+Freelove: Best of Selection 39|Freelove
+Friday I'm in Live '92
+From a Land Down Under
+From Beyond 4T6 DJ Remixes
+From Festival 2005|From Festival 2005 (live audio version)
+From the Edge of the Great Northwest
+From the One You Left Behind|From the One You Left Behind (Rarities + Obscurities)
+Full Moon Concert
+Fuse Rocks the Gardens: Live at Madison Square Garden|Fuse Rocks the Gardens
+Gifted Quacks
+Girls Don't Cry
+Glastonbury '90|Glastonbury Festival|1990-07-24: Europe 1990: Glastonbury Festival, Somerset, UK
+Gold Collection
+Gold Remixes
+Greatest Hit Singles
+Greatest Hits Rarities
+Greatest Hits, Vol. 1
+Greatest Hits, Vol. 2
+Groovy Kind of Love
+Gurten Festival
+Handsome Devils|The Handsome Devils
+Hang the DJ|Hang the DJ (Thrice!)
+Happiest Boys
+Happy Halloween NYC
+Headstar 27
+Heavens in Motion
+Here
+Highline to Lo-Fi Sessions
+Hit Collection 2000
+Hommage
+Hot Hot Hot
+Houston Night Volume 2|Houston Night|Houston Night, Volume 1
+How Soon Is Now 85 - Reissue 91|How Soon Is Now 85
+Human Cries: Live In Oxford, 1985|Human Cries
+I Suffer
+Imaginary Songs
+In Concert-354
+In Concert - 393|In Concert
+Inbetween Days
+InDaMix
+Inside Remixe 2
+Instrumentals
+Integration
+Intimately - Live Acoustic Paris La Scène|Intimately|Intimately - Live Acoustic Paris La Scène (23-11-2001)
+Itashi & Tandao Remixes
+Joe's Branding, Volume 1|Joe's Branding|Joe's Branding, Volume 3
+John Peel 1986
+John Peel Sessions 1979-1981
+Just Like Heaven|Disintegration (Five Imaginary Boys Live in Concert January 19, 1991)
+Kernfusion 10: Reloaded|Kernfusion 10
+Kernfusion 15
+Kernfusion 18
+Kernfusion 19
+Kernfusion 23
+Kernfusion 5: Special Edition|Kernfusion 5
+Killer Cure
+King Biscuit Flower Hour
+Kiss Me for Cure
+Kiss Me, Kiss Me, Kiss Me B-Sides
+Kiss Me Kiss Me Kiss Me Demos
+Kyoto Songs
+Little Violation Megamixes 1988-1990
+Live - 1984 February 14 - Norwich - University of East Anglia
+Live 1985-1986-1987 - BBC FM|Live 1985-1986-1987
+Live at Crocs Night Club June 27, 1981
+Live at de Melkweg|Live in Amsterdam - Melkweg, Netherlands, 12.12.1979
+Live at L'Olympia
+Live at Madison Square Garden 2016-06-18
+Live at the Electric Ballroom
+Live at the Wireless
+Live in Amsterdam 1983|Live in Amsterdam 1983 (Live)
+Live in Berlin
+Live in Derby Dec. 7th 1983 & Meerward, Amsterdam 1984
+Live in England
+Live in London '82
+Live in Madrid
+Live in Paris - The Exciter Tour 2001|Live in Paris
+Live Panic!!!
+LiVE SPiRiTS SOUNDTRACK|SPIRITS IN THE FOREST
+Los Angeles '85
+Lost Myself
+Lost Wishes
+Lost Wishes and Mixes
+Louder Than Bombs
+Love
+Love Ballads
+Mad Bob & the Screwtones
+Master & Servant
+Maxiblues Remixes
+Member's Revenge 11: Combative!|Member's Revenge 11
+Memento Mori|Memento Mori: Mexico City
+Message From Jupiter
+Millennium 33
+Misery Loves Company
+Mixator: DJ's Violation on Depeche Mode|Mixator
+Mixes and Remixes|Razor Rare, Volume 2: Remixes
+Mixes of a Lost World
+Mode on the Road
+MODE: The Definitive Depeche Mode Studio Collection|MODE
+Modern Times
+More of Mode
+More Then Rare
+Morrissey 1959-1986
+MTV History 2000
+MTV Unplugged
+Music for the Masses|Music for the Masses / The 12″ Singles
+Music for the Masses 2001: Remixes|Music for the Masses 2001
+Music for the Masses Limited Remix Edition
+Mysterious Mixes
+Negative Images
+Negative Images 2
+Netbeat
+Netbeat Second Edition
+Netherlands 1984 Dutch NPO Radio
+Never Feel the Silence
+Never Had No One Ever
+New Discowear: The Ultimate Collection of Lost Mixes & Goretrax|New Discowear
+New Life in the Netherlands
+New Remixed Mode
+New X-tended Remixes
+Nine Killers on Highway 28
+November 18, 1980, Cardiff University
+Oblivion
+Obscureties
+On Solo Ways
+On Television|On Television (1984-1987)
+One Million Virgins
+One Night in Paris
+Panic on the Streets of London
+Pantry Boy
+Paradiso
+Paramount Theater 1984|Paramount Theater 1984 (live radio broadcast)
+Parched Corn|1989-09-10: Shoreline Amphitheatre, Mountain View, CA, USA
+Personal Devotion, Vol. 1|Personal Devotion
+Philip's Modern Girl
+Pillbox Tales: 1977-1979|Pillbox Tales
+Plainsongs: The Prayer Tour '89|Plainsongs
+Play for Radio
+Play for Today|1980-05-24: Play for Today: Stokvishal, Arnheim, Netherlands
+Playing the Angel|Playing the Angel: Instrumentals|Playing the Angel / The 12″ Singles
+Playing the Angel Remixes|Playing the Angel Remixes, Volume 2
+Pornography Demos 81-82
+Pornography Tour 1982|À l'Olympia, Paris 7.6.1982|1982-06-07: M: Olympia, Paris, France
+Post Note Rarities 1
+Post Note Rarities 2
+Precious
+Primer
+Promotional
+Prozac Nation \\ 1
+Prozac Nation 2
+Pure Cure Compilation
+Radio Sampler
+Rare
+Rareties of Mode
+Rarities|Rarities: Demos Outtakes and Rehearsals
+Rarities and Demos
+Rarities, B-Sides & Instrumentals
+Rarities, B-Sides & the Beeb
+Razor Rare, Volume 1: Remixes|Razor Rare|Razor Rare, Volume 3: Demos
+Razormaid! The Customize Series II
+Reel Around the Fountain
+Reflections
+Refractions, Part 1|Refractions|Refractions, Part 2
+Remix: Amber|Remix|Remix: Green
+Remixes 24th: Now This Is Fun|Remixes 24th
+Remixes 3 - 81-25|Remixes 3
+Remixes 81-04
+Remixes CD
+Remixes for the Masses
+Remixes for the Masses 2020
+Remixes From the Heart|Remixes From the Heart - 1999
+Retrospective
+Rock'n Coke Music Festival
+Rose Remixes, Volume 1|Rose Remixes|Rose Remixes, Volume 2
+Royal Mixes, Volume 1|Royal Mixes|Royal Mixes, Volume 2
+Rusholme Ruffians Play at Home
+Sambrero, Volume 1|Sambrero
+See the Stars
+Selected B-Sides & Rarities
+Send Me the Pillow
+Sessions@AOL
+SF/H DM Sampler 04
+Shake Dog Shake
+Shame
+Shellfish's Advice
+Shoplifters From Manchester|Shoplifters From Manchester (brilliant outtakes, demos & specials)
+Show of a Lost World|Show of a Lost World (live in Troxy London 2024)
+Sideshow
+Singles
+Singles 1-6|DMBX1
+Singles 13-18|DMBX3
+Singles 19-24|DMBX4
+Singles 25-30|DMBX5
+Singles 31-36|DMBX6
+Singles 7-12|DMBX2
+Singles Collection
+Slashed With Lipstick
+So Much to Answer For
+So This Is America
+Some Boys Are Balder Than Others
+Some Great Reward|Same Great Reward|Some Great Reward / The 12″ Singles
+Some Great Reward Remixes
+Songs of a Live World: Troxy London MMXXIV|Songs of a Live World
+Songs of Fate and Distortion
+Sounds of Mode
+Speak & Spell|Speak & Spell / The 12″ Singles
+Speak & Spell Remixes
+Stained Glass Smile
+Stealers
+Stop Me
+Strange Attraction
+Strange Darlings: The Lost Song|Strange Darlings
+Strange Days
+Strange Mega Dance
+Strange / Strange Too|Strange
+Strawberry Kisses
+Studio Daze
+Studio Sessions & Bare Tracks
+Studio Sessions & Bare Tracks, Rev. 2
+Suffer Well
+Summer Tour '94 CD Sampler
+Supersoul Highway 37
+Sweet Torture|The Perfect Kiss|Torture
+Swinging Piggy in the Mirror
+Synth-Pop Explosion
+Synthetic Trip 42
+Teardrops and Temptations
+Television Set
+The 11th Strike
+The 12 1/2th Strike
+The 12″ Mixes
+The 12th Strike|The Twelfth Strike
+The 1985 European Tour
+The 19th Strike
+The 1st Strike: DJ's Revenge|The 1st Strike
+The 29th Strike: Spacer Remixes 1999|The 29th Strike
+The 6th Strike
+The 7th Strike
+The Art of Best Remixed Mode 81>02
+The Art of Chill Mode
+The Balearic Sound of The Cure
+The Black Sessions
+The Broadcast Collection 1979-1996
+The Broadcast Tour
+The Butterfly Collector
+The Classic Techno Mixes, Volume I|The Classic Techno Mixes
+The Complete B-Side Collection 1979-1989
+The Complete B-Side Collection 1987-1992
+The Complete Depeche Mode
+The Complete John Peel Sessions
+The Complete Picture
+The Cradle Snatchers
+The Cure in Orange|Sweet Talking Guy
+The Cure Live
+The David Jensen Sessions
+The Demo Tapes|The Demo Tapes (1977-1986)
+The Essential Jodo 901
+The Fifth Strike
+The Final Gig
+The Final Strike: No More Fucking Fakes|The Final Strike
+The First Violation by H Null
+The Fourth Strike
+The Funeral Party Now Began
+The Gothfather
+The Hand That Rocks the Cradle
+The Head on the Door
+The King Is Dead
+The Kissing Tour 1987
+The Laughing Soup Dish
+The Niagara Radiostation Mix
+The Rare Tracks on Vinyl / Unbroadcast BBC|The Rare Tracks on Vinyl|The Rare Tracks on Vinyl / Unbroadcast BBC (outtakes)
+The Real Rare Tracks
+The Remixes|The Remixes, Vol. Three|The Remixes, Volume 1
+The Remixes 81>85
+The Remixes 86>98
+The Second Strike
+The Secret Gig
+The Secret Remixer, Vol 2|The Secret Remixer
+The Singles 81>98
+The Singles 86>90
+The Singles and Remixes 1999
+The Singles Tour 86-98
+The Skinflutes Remixes|The Skinflutes Remixes Volume 2
+The Songs From the Past, Present & Future
+The Sound of The Smiths|The Sound of the Smiths (Deluxe, 2008 Remaster)
+The Special 10th Strike
+The Special 13th Strike: Sunshine Mixes|The Special 13th Strike
+The Special 14th Strike: Lust Mixes|The Special 14th Strike
+The Special 8th Strike
+The Special 9th Strike
+The Swing Tour '96 Barcelona
+The Third Strike
+The Top Studio Demos
+The Troy Hands Rocks The Cradle
+The Troy Tate Sessions: Soundsville Paul Source|The Troy Tate Sessions
+The Ultimate Ultra Remixes by ML. Gee, Part II|The Ultimate Ultra Remixes by ML. Gee
+The UltraTraxx Remixe
+The Unreleased Boxset
+The Very Best Of
+The Very Best of The Smiths
+The Videos 86>98|Videos 86>98 +
+The World of Sounds and Harmonie
+The World We Live In and Live In Hamburg
+There's More Besides, Volume 1|There's More Besides
+These Flowers Will Always Die
+This Charming Man
+To Die by Your Side
+Torn Down: Mixed Up Extras 2018|Torn Down
+Toys
+Tracker Mode: X-Tended vs. Dominatrix|Tracker Mode
+Trilogy
+Triumph der Lust: 13 Forbidden Fruits|Triumph der Lust
+Ultra|Ultra / The 12″ Singles|Ultra: Remixes by Ml. Gee
+Ultra Hot Art, Disc Three
+Ultra-Mega-Modes 1998
+Ultra Rare Remixes: The Mutebank Collection, Vol. 1|Ultra Rare Remixes|Ultra Rare Remixes: The Mutebank Collection, Vol. 10
+Ultra Rare Trax|Ultra Rare Trax, Volume 1|Ultra Rare Trax, Volume 2
+Ultra Rare Trax 6: Millennium Remixes|Ultra Rare Trax 6
+Ultra Rejoined
+Ultra Strike 20: Exciter Total|Ultra Strike 20
+Une nuit a la mode
+Unloveable
+Unplugged and More
+Unreleased Demos & Instrumentals
+U.S.A. 1992
+Venetian Dreams
+Video Singles Collection
+Violations
+Violator 2000
+Violator 2000 Reload
+Violator Live
+V.I.P. Remixes Afterparty
+Wake Me in the Dark
+Walking to the Shoreline, Part I|Summer Tour 1994|Walking to the Shoreline
+We Create a Monster: Special Remix Versions|We Create a Monster
+We Hate Rock 'n Roll
+Wembley Arena '89
+What Happened Behind the Door?
+When Love Is Enough
+White4 House3
+Wilde About The Smiths
+Wonderful Woman
+Wonderworld
+World Violation 1990: Live Radio Broadcast|World Violation 1990
+X Files, Vol. Two: Remixes|X Files
+X¹
+X²
+You Just Haven't Earned It Yet, Baby
+Zen

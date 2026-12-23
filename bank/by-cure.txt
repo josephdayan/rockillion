@@ -1,0 +1,413 @@
+prompt: Name a song by the Cure.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Boys Don't Cry|Boys Don't Cry (cut)
+A Forest|Forest|A Forest (encore)|A Forest (5.1)|A Forest (L'Amour ouf)|A Forest (Ultra Hot Razor cut)
+Friday I'm in Love|Friday I'm in Love (clicktrack)|Friday I'm in Love (Deus nos acuda)
+Lullaby
+Lovesong|Love Song
+Close to Me|Close to Me (cuts in)|Closer to Me
+Just Like Heaven|Just Like Heaven (5.1)
+[2]
+Killing an Arab|Killing an Arab (encore)|Killing an Arab (Speedy Jay rmx)|Killing an Arab (cuts off)
+The Walk|The Walk (Razormaid!)|Walk
+Fascination Street|Fascination Street (5.1)|Fascinaton Street|Fashination Street
+Charlotte Sometimes
+Pictures of You|Picture of You
+Let's Go to Bed
+In Between Days|Inbetween Days|In Between Days (5.1)
+Primary
+High
+Never Enough|Never Enough (5.1)|Never Enough (encore)
+Why Can't I Be You?|Why Can't Be You?
+10:15 Saturday Night|10.15 Saturday Night|10:15 Saturday Night (Statorius rmx)
+The Caterpillar|Caterpillar|The Catepillar
+Play for Today|Play for Today (5.1)
+The End of the World|End of the World|The End of the World (5.1)
+Mint Car
+Wrong Number
+Catch
+[3]
+One Hundred Years|One Hundered Years|One Hundred Years (5.1)|One Hundred Years (cut at the end)|One Hundred Years (interrupted)
+From the Edge of the Deep Green Sea|From the Edge of the Deep Green Sea (5.1)|From the Edge of the Geep Green Sea
+A Night Like This|A Night Like This (5.1)
+M
+Jumping Someone Else's Train|Jumpin' Someone Else's Train|Jumping on Someone Elses Train
+Disintegration|Disintegration (5.1)|Disintegration II
+Push|Push (5.1)
+Three Imaginary Boys|The Imaginary Boys
+Shake Dog Shake|Shake Dog Shake (5.1)|Shake Dog Shake (speaker before the show)
+A Letter to Elise|A Letter to Elise (911 rmx)
+If Only Tonight We Could Sleep|If Only Tonight We Could Sleep (5.1)
+Want
+The Hanging Garden|Hanging Garden
+In Your House
+Sleep When I'm Dead
+At Night|At Night (5.1)|At Night (tape flip at end)
+Plainsong|Plain Song|Plainsong (5.1)
+Grinding Halt|Grinding Halt (Itashi's Respect)|Grinding Halt (partial)
+Faith|Faith (5.1)
+End|End (5.1)
+Fire in Cairo|Fire in Cairo (Egyptian rmx)|Fire in Cario
+Maybe Someday|Maybe Someday (call out hook)
+Kyoto Song|The Kyoto Song
+Open|Open (5.1)
+Sinking
+alt.end|alt. end|alt.end (5.1)
+Accuracy
+Prayers for Rain|Prayer for Rain
+Forever|Forever (fades out)|Forevere
+The Kiss|The Kiss (5.1)
+Doing the Unstuck|Doin' the Unstuck
+Hot Hot Hot!!!
+Jupiter Crash
+The Perfect Boy|Perfect Boy
+Cold
+The Blood|The Blood (5.1)|The Blood (cuts in)
+Strange Attraction
+The Only One
+The Drowning Man|Drowning Man|The Drowning Man (5.1)
+The Figurehead|Figurehead|The Figurehead (5.1)
+The Lovecats|The Love Cats|Love Cats|Lovecats
+Dressing Up
+Trust
+Last Dance
+The Same Deep Water as You
+[5]
+A Strange Day|A Strange Day (5.1)
+[4]
+10:15|10.15
+100 Years
+17 Seconds
+2 Late
+'39'
+A Boy I Never Knew
+A Chain of Flowers
+A Few Hours After This...
+A Foolish Arrangement
+A Fragile Thing
+A Hand Inside My Mouth
+A Hundred Years
+A Japanese Dream|Japanese Dream
+A Man Inside My Mouth
+A Normal Story
+A Pink Dream
+A Reflection
+A Short Term Effect|Short Term Effect
+A Short Time Effect
+A Thousand Hours
+A Walk With The Cure
+A Wendy Band
+Abetabw
+Adonais
+Aerial
+Airlock: The Soundtrack
+All Cats Are Grey
+All I Ever Am
+All I Had to Do Is Kill Her
+All I Had to Do Was Kill Her
+All I Have to Do Is Kill Her
+All I Want
+All I Want to Do Is Kill Her
+All Kinds of Stuff
+All Mine
+Alone
+And Nothing Is Forever|And Nothing Is Forever (Trentemøller rework)
+Anniversary
+Another Day
+Another Journey by Train|Another Journey by Train (cut)
+Apart
+Ariel
+Audio Bio
+Audio Biography
+Babble
+Baby Rag Dog Book
+Back On
+Back Trax
+Bananafishbones|Bananafish Bones|Bannanafishbones
+Bare
+Before Three
+Bird Mad Girl
+Birdmad Girl|The Birdmad Girl
+Bloodflowers|Bloodflower
+Break
+Breathe
+Burn
+Carnage Visors
+Carnage Visors: The Soundtrack
+Cats Like Cheese|Cats Like Cheese (Give Me It)
+Close to Get Started
+Closedown|Close Down
+Closing Theme
+Cloudberry
+Club America
+Cold Colours|Cold Colours (Primary)
+Coming Up
+Cut
+Cut Here|Cut Here (CDROM video)
+Dance With Love
+Deep Green Sea
+Delirious Night
+Demise
+Descent
+Desperate Journalist|A Desperate Journalist (In an Ongoing Meaningful Review Situation)|A Desperate Journalist
+Do the Hansa
+Do You Wanna Touch
+Do You Wanna Touch Me (Oh Yeah)|Do You Wanna Touch Me
+Doctor's Orders
+Don't Believe a Word
+Doubt
+Down Under
+Dragon Hunters Theme
+Dredd Song
+Drone No Drone
+Drone:Nodrone
+Drowning
+Edge of the Deep Green Sea
+Elephant Song
+Encore 1
+Encore 2
+Encore 3
+Encore Noise
+Endsong
+Esten
+Exploding Head Syndrome
+Eyemou
+Faded Smiles
+Faded Smiles aka I Don't Know
+Fake|Fake (The Cure vinyl)
+Fear of Ghosts
+Fight
+Five
+Foxy Lady
+Freakshow
+Friday I'm in Love 1 (911 rmx)|Friday I'm in Love 1
+Friday I'm in Love 2
+Frogfish
+From the Edge...
+Funknnotfunk
+Give It to Me
+Give Me
+Give Me It
+Glastonbury 2019: Pyramid Stage (Sunday Headline)|Glastonbury 2019: Pyramid Stage
+Going Home Time
+Going Nowhere
+Gone!
+Half an Octopuss & Quadpus
+Halo
+Happy Birthday
+Happy Birthday, Simon
+Happy the Man|Happy the Man (cut at the beginning)
+Harold and Joe|Harold and Joe (Jonathan Ross Show)
+Heart Attack
+Hello Goodbye
+Hello I Love You|Hello I Love You (Jonathan Ross Show)|Hello, I Love You (Slight Return)
+Heroin Face
+Hey You!!!
+Home
+Homesick
+How Beautiful You Are
+I Can Never Say Goodbye|I Can Never Say Goodbye (Craven Faults rework)
+I Dig You
+(I Don't Know What's Going) On
+I Hate Rock and Roll|I Hate Rock 'n Roll
+I Just Need Myself
+I Want to Be a Tree
+I Want to Be Old
+Icing Sugar
+If Only Tonight...
+I'm a Cult Hero
+I'm Cold
+Innsbruck
+Innwood
+Interlude
+Into The Trees|Into the Trees (aka 'A Forest')
+Inwood
+It Can Be Never Be the Same
+It Can Never Be the Same
+It Used to Be Me
+It's a Shame
+It's Not You
+It's Over|It's Over (Baby Rag Dog Book)
+Japanese Whispers
+Judge Dredd
+Jumpin' on Somebody Else's Train
+just like tlc
+Just One Kiss
+Just Say Yes
+Killing an Arab / 10.15 Saturday Night
+Killing Another
+Labyrinth
+Lalala
+Lament
+Like Cockatoos|Like Cockatoos (cuts in)
+Lime Time
+Listen
+Lost
+Lost Flower
+Love
+Love Will Tear Us Apart
+Lulaby Eyes (MTV Mash)|Lulaby Eyes
+M (5.1)
+Make Me Bad vs. In Between Days
+Mansolidgone
+Meat Hook
+Meathook
+Merry Christmas Everybody
+Miss Van Gogh
+Mission Impossible
+Moon
+More Than This|More Than This (X-Files video Menu Extract)
+Mr Pink Eyes
+Multitrax Megamix
+Need Myself
+Never
+New Day
+New Forest
+No Heart
+Noheart
+Now Is the Time
+Numb
+NY Trip
+Object
+Ocean
+Off to Sleep
+Old England
+One 23 Four
+One More Time
+Other Voices
+Out of Mind
+Out of This World|Out of This Word
+Piggy in the Mirror
+Pillbox Tales
+Pirate Ships
+Plastic Passion|Plactic Passion
+Play
+Play With Me
+Please Come Home
+Please Project
+Pornography
+Possession
+Pre-Show
+Purple Haze
+Return
+Robert Says He Speaks Very Clearly
+Round & Round & Round|Round n' Round n' Round
+Sadacic
+Saturday Night
+Scared as You
+Screw
+Secrets
+See the Children
+See the Children, Fear the Children
+Seventeen Seconds|Seventeen Seccond
+Shiver and Shake|Shiver and Shake (5.1)
+Siamese Twins
+Side A
+Side B
+Signal to Noise|Signal to Noise (5.1)
+Sirensong
+Six Different Ways
+Sluvy
+Slvvy
+Snow in Summer
+So What
+Someone's Coming
+Speak My Language
+Spilt Milk
+Splintered in Her Head
+Split Milk
+Stand by Me
+Starnge Day
+Step Into the Light
+Stop Dead
+Strum
+Subway Song
+Sugar Girl
+Sweet Talkin' Guy (end credits)|Sweet Talkin' Guy
+Swing Change
+Switch
+T6
+T7
+T8
+Taking Off|Taking Off (video)
+Talking 2
+Tape
+Tape-Open
+Temptation
+Temptation Two (aka LGTB)|Temptation Two
+Thanks @ 40
+The 13th
+The Antidote Mega Mix
+The Baby Screams|Baby Screams|The Baby Screams (5.1)
+The Big Hand
+The Broken Promise
+The Cocktail Party
+The Cure Live
+The Double-Crossing of Two-Face Fred
+The Dragon Hunters Song
+The Dream
+The Empty World|Empty World
+The Exploding Boy
+The Faith Healer
+The Final Sound
+The Funeral Party|Funeral Party
+The Funeral Voices
+The Glove - Relax
+The Holy Hour|Holy Hour
+The Hungry Ghost|Hungry Ghost
+The Last Day of Summer
+The Loudest Sound|Loudest Sound
+The Perfect Girl
+The Promise
+The Real Snow White|Real Snow White
+The Reason Why
+The Reasons Why
+The Same Deep Water
+The Scream
+The Snakepit|Snakepit
+The Three Sisters|Three Sisters
+The Top
+The Two Chord Cool
+The Upstairs Room
+The Violin Song
+The Weedy Burton
+There Is No If...
+This Empty World
+This Here and Now With You
+This Is a Lie
+This Morning|This Morning (The Cure vinyl)
+This Twilight Garden
+Thong's Lullaby
+Three
+Throw Your Foot
+To the Sky
+To Wish Impossible Things
+Torture|Torture (interrupted)
+Trap
+Treasure
+Truth Goodness and Beauty
+Tuned Out on RTV5
+Underneath the Stars
+Untitled
+Us or Them|Us or Them (5.1)
+Uyea Sound
+Wailing Wall|The Wailing Wall
+Waiting
+Warsong
+Watching Me Fall
+Wendy Time
+Where the Birds Always Sing
+Why Can't I Be Me|Why Can't I Be Me? (Takin' Off B-side)
+Winter
+Without You
+World in My Eyes|World in My Eyes (Mode 2 Cure)
+World War
+You Really Got Me
+You Stayed...
+Young Americans
+Your God Is Fear
+You're So Happy!

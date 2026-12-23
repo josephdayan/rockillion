@@ -1,0 +1,300 @@
+prompt: Name a song by the Ramones.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+I Wanna Be Sedated
+Rockaway Beach|Rock Away Beach|Rockaway Beach (Power Station rough)|Rockway Beach
+Rock 'n' Roll High School|Rock'n'Roll High School|Rock and Roll High School|Rock'n Roll High School|Rock'n Roll Highscholl
+Blitzkrieg Bop|Blitzkreig Bop|Blitzkrieg Pop
+Sheena Is a Punk Rocker|Sheena Is Punk Rocker|Sheena Is a Punkrocker
+Pet Sematary|Pet Semetary
+[2]
+Surfin' Bird|Surfin'Bird|Surfing Bird
+California Sun
+I Wanna Be Your Boyfriend
+Teenage Lobotomy|Teenage Labotomy|Teenage Lobotomy (Mediasound rough)
+53rd & 3rd
+Do You Remember Rock 'n' Roll Radio?|Do You Remember Rock & Roll Radio|Do You Remember Rock'n'Roll Radio?
+Somebody Put Something in My Drink
+Judy Is a Punk|Judi Is a Punk
+Pinhead|Pin Head
+The KKK Took My Baby Away|KKK Took My Baby Away
+Beat on the Brat
+Gimme Gimme Shock Treatment
+Today Your Love, Tomorrow the World|Today Your Love Tommorrow the World
+Commando
+Cretin Hop|Cretan Hop|Cretin Hop (Power Station rough)
+I Don't Wanna Walk Around With You|I Don't Wanna Walk Around With You (incomplete)
+Let's Dance
+We're a Happy Family|We Are a Happy Family|We're a Happy Family (Power Station rough)
+[3]
+Listen to My Heart
+Suzy Is a Headbanger|Suzie Is a Head Banger|Suzy Is a Head Banger
+Glad to See You Go
+Now I Wanna Sniff Some Glue
+Havana Affair|Havanna Affair
+Swallow My Pride
+You're Gonna Kill That Girl
+I Don't Care
+I Believe in Miracles
+Chinese Rock|Chinese Rocks
+I Remember You
+Do You Wanna Dance?|Do Ya Wanna Dance|Do You Wanna Dance? (Mediasound rough)
+I Just Want to Have Something to Do
+Here Today, Gone Tomorrow|Here Today, Gone Tomorrow (Mediasound rough)
+I Don't Want You
+Go Mental
+Poison Heart
+She's the One
+I Wanna Be Well|I Wanna Be Well (Power Station rough)
+Oh Oh I Love Her So
+Wart Hog
+Needles and Pins|Needless & Pins
+Now I Wanna Be a Good Boy
+Psycho Therapy|Psychotherapy|Psycho Terapy
+Loudmouth|Loud Mouth
+Chainsaw|Chain Saw
+I'm Affected
+Carbona Not Glue
+Baby, I Love You
+Babysitter|Baby Sitter
+Durango 95
+I Don't Want to Grow Up
+I'm Against It
+Strength to Endure
+R.A.M.O.N.E.S.|The Ramones
+Don't Come Close
+I Can't Give You Anything|I Can't Give You Anything (Power Station rough)
+I Wanna Live
+We Want the Airwaves
+Censorshit
+I Don't Wanna Go Down to the Basement
+Animal Boy
+I Want You Around
+Spiderman|Spider-Man
+The Crusher|Crusher
+[5]
+Danny Says
+[4]
+1-2-3-4
+1969 (classic Stooges)|1969
+7-11
+7 and 7 Is
+A Punk Rock Christmas
+A Real Cool Time|Real Cool Time
+All Is Quiet at Eastern Front
+All Quiet at the Eastern Front
+All Screwed Up
+All the Way|All the Away
+All's Quiet on the Eastern Front|All's Quiet at the Eastern Front|All's Quiet on the Eastern Fron
+(And) I Don't Wanna Live This Life|I Don't Wanna Live This Life
+Anxiety
+Any Way You Want It|Anyway You Want It
+Apeman Hop
+Baby Say You Beg
+Bad Brain
+Bad Reputation
+Believe in Miracles
+Blank Generation
+Bonzo Goes to Bitburg|Bonzo Goes to Bittburg
+Boomerang
+Bop 'Til You Drop|Bop 'Till You Drop
+Born to Die in Berlin
+Bring It on Home to Me (Sam Cooke)|Bring It on Home to Me
+Bumming Along
+Bye Bye Baby
+Cabbies on Crack
+Can't Get You Outta My Mind
+Can't Seem to Make You Mine
+Chasing the Night
+Chatterbox
+Chop Suey
+C'mon Let's Go
+Come Back, Baby
+Come Back, She Cried A.K.A. I Walk Out
+Come On Let's Go
+Come on Now
+Cretin Family
+Crummy Stuff
+Danger Zone
+Daytime Dilemma (Dangers of Love)|Daytime Dilemma
+Death of Me
+Do you remember Rock...
+Do You Remember Rock'n Roll
+Do You Wanna Dance? / Baby Sitter
+Do You Want to Dance
+Don't Be So Strange
+Don't Bust My Chops
+Don't Come Close/She's the One/Go Mental
+Don't Go
+Drum
+Eat That Rat
+Endless Vacation
+Everytime I Eat Vegetables It Makes Me Think of You
+Fill My Cup
+Freak of Nature
+Garden of Serenity
+Gilligan
+Gimme Shock Treatment
+Gimmie My Steel Reserve
+Glad All Over
+Go Home Ann
+Go Lil' Camaro Go
+Gonna Kill That Girl
+Got a Lot to Say
+Got Alot to Say
+Hair of the Dog
+Happy Birthday Mr. Burns
+Have a Nice Day
+Have You Ever Seen the Rain
+Heidi Is a Head Case
+Heidi Is a Headcase
+Hey Ho, Let's Go
+High Gravity Lager
+High Risk Insurance
+Highest Trails Above
+Howling at the Moon (Sha-La-La)|Howling at the Moon
+Human Kind|Humankind
+I Am Seeing UFO's
+I Can't Be
+I Can't Control Myself
+I Can't Get You Out of My Mind
+I Can't Make It on Time
+I Don't Wanna Be Learned
+I Don't Wanna Be Learned/I Don't Wanna Be Tamed
+I Don't Wanna Go
+I Don't Wanna Grow Up
+I Don't Want to Go Down to the Basement
+I Don't Want to Live This Life (Anymore)|I Don't Want to Live This Life
+I Don't Want to Walk Around With You
+I Fought the Law
+I Got You Baby
+I Just Wanna Have Something to Do
+I Just Want Something to Do
+I Know Better Now
+I Lost My Mind
+I Love You
+I Need Your Love
+I Walk Out
+I Wanna Be a Good Boy
+I Wanted Everything
+I Wasn't Looking for Love
+I Won't Let It Happen
+I'd Love to Save the World
+Ignorance Is Bliss
+I'm Not Afraid of Life
+I'm Not an Answer
+I'm Not Jesus
+In the Park
+Indian Giver
+It's a Long Way Back
+It's a Long Way Back to Germany|It's a Long Way Back to Germany (U.K. B-side)
+It's Gonna Be Alright
+It's Not for Me to Know
+It's Not My Place|It's Not My Place (in the 9 to 5 World)
+Joey Ramone
+Journey to the Center of the Mind
+Judy Is a Punk Rocker
+Keeping Time
+Kicks to Try
+Know What I Got Here
+Learn to Listen
+Let's Go
+Life Goes On
+Life's a Gas
+Listen to the Heart
+Little Bit o' Soul
+Lobotomy
+Locket Love|Locket Love (Power Station rough)
+Love Kills|Love Kills (The Story of Sid & Nancy)
+Main Man
+Makin Monsters for My Friends
+Mama's Boy
+Mental Hell
+Merry Christmas|Merry Christmas (I Don't Wanna Fight Tonight)|Merry Christmas (I Don't Want to Fight Tonight)
+My Back Pages|My Black Pages
+My Brain Is Hanging Upside Down (Bonzo Goes to Bitburg)|My Brain Is Hanging Upside Down|Bonzo Goes to Bitburg (My Brain Is Hangin Upside Down)
+My-My Kind of Girl|My-My Kind of a Girl
+New Girl in Town
+No Go
+No One to Blame
+Nothing Can Change the Shape of the Things to Come
+On the Beach
+Out of Here
+Out of Time
+Outsider
+Palisades Park
+Pet Cemetery
+Pinhead - Live
+Planet Earth 1988
+Please Don't Leave
+Punishment Fits the Crime
+Questioningly
+Quick to Cut
+Ramona
+Ride
+Rock and Roll Radio|Rock 'n' Roll Radio
+Rock Beach
+Rockaway Beach - Live
+Rock'n Roll Highschool: Rock'n Roll High School
+Roots of Hatred
+Scattergun
+See My Way
+She Belongs to Me
+She's a Sensation
+Sitting in My Room
+Sleeping Troubles
+Slug
+Smash You
+Somebody Like Me
+Somebody to Love
+Something to Believe In
+Sonic Reducer
+Stares in This Town
+Street Fighting Man
+Substitute
+Surf City
+Surfin' Safari
+Take It as It Comes
+Take the Pain Away
+Talk 1
+Talk 2
+Talk 3
+Talk 4
+Talk 5
+The Good, the Bad & the Ugly
+The Job That Ate My Brain
+The Return of Jackie and Judy
+The Shape of Things to Come
+The Wonderful Widow of Eighteen Springs
+This Ain't Havana
+This Business Is Killing Me
+Time Bomb
+Time Has Come Today
+Today Your Love...
+Tomorrow She Goes Away
+Tonight
+Too Tough to Die
+Touring
+Unhappy Girl
+Wanna Be a Good Boy
+Weasel Face
+Weaselface
+We're Outta Here!
+What About Me
+What I Like About You
+What'd Ya Do?
+What's Your Game|What's Your Name
+When I Was Young
+Why Is It Always This Way?|Why Is It Alway This Way?|Why Is It Always the Way?
+Working It Over
+Worm Man
+Yea, Yea
+(You) Can't Say Anything Nice|Can't Say Anything Nice
+You Didn't Mean Anything to Me
+You Should Have Never Opened That Door|You Should Never Have Opened That Door
+You Sound Like You're Sick
+You're Not Fooling Me
+Zero Zero UFO

@@ -1,0 +1,223 @@
+prompt: Name an album by Slayer, Anthrax or Pantera.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Reign in Blood|Reign in Loud
+Cowboys From Hell|Cowboys From Hell: The Demos
+Seasons in the Abyss|Seasons in the Abyss / Reign in Blood
+Show No Mercy
+Divine Intervention
+God Hates Us All
+[2]
+Hell Awaits
+South of Heaven|South of Heaven (Live)
+World Painted Blood
+Among the Living
+Christ Illusion
+Far Beyond Driven
+Vulgar Display of Power|Vulgar Display of Power / Far Beyond Driven
+Diabolus in Musica
+Fistful of Metal|Fistful of Anthrax|Fistful of Metal / Armed and Dangerous
+Persistence of Time
+Spreading the Disease
+The Great Southern Trendkill
+[3]
+Repentless
+Sound of White Noise|Megaforce Records
+Stomp 442
+Undisputed Attitude
+Metal Magic|Metal Magic / Go for the Throat
+Reinventing the Steel
+State of Euphoria
+Volume 8: The Threat Is Real|Volume 8
+I Am the Night
+We've Come for You All|We've Come For You All / The Greater of Two Evils
+Worship Music
+Decade of Aggression Live|Live: Decade Of Aggression|Decade Of Aggression (disc 2)|Decade Of Aggression: Live (disc 1)
+For All Kings
+Haunting the Chapel
+Projects in the Jungle|Projects in the Jungle / I Am the Night
+Live Undead|Live Undead / Haunting the Chapel
+Official Live: 101 Proof|Official Live
+Soundtrack to the Apocalypse
+Attack of the Killer B's
+The Greater of Two Evils
+Live Intrusion
+Still Reigning
+War at the Warfield
+Armed and Dangerous
+Anthems
+Cursum perficio
+I'm the Man
+Penikufesin
+Music of Mass Destruction
+Live: The Island Years
+[5]
+Power Metal|Power Metal / Only Time Will Tell
+[4]
+102 Proof Unofficial Live in Buenos Aires 1998
+1984 - Live Lamours Brooklyn, NY 2.24.1984|1984
+3 Song Sampler|3 Tracks
+3 Vulgar Videos From Hell
+A Not So Vulgar Display of Power
+Aftershock: The Island Years 1985-1990|Aftershock
+Aggresive Perfector - Live in Nuremberg, June 14, 1985|Aggresive Perfector
+Alive 2
+Alive and Hostile
+Among the Living Tour - Birmingham, AL 10.11.1987|Among the Living Tour
+Anthrology: No Hit Wonders|Anthrology|Anthrology: No Hit Wonders (1985-1991)
+AOL Music Sessions 2010
+At the Big 4 Festival|At the Big 4 Festival (Gothenburg broadcast recording)
+Axe the Odeon Down
+Axedream
+B-Sides & Rarities
+Bacillus Anthracis Coveris and Besidicus
+Back in Blood
+Back in the Game
+Back to the Seasons in the Abyss
+Bloody Sunday
+Boys Keep Swinging
+Bringing The Noize To Offenbach
+Burnnn!
+Captors of Sin
+Catcher in the Marijuana
+Caught in a Mosh: BBC Live in Concert|Caught in a Mosh
+Chile on Hell
+Church of Slayton
+Colour Collection
+Crazy Sheep
+Crowded Tombs
+Cry Of Desperation|No Future Is Bright: Dallas '89 (Z-Rock)
+Dallas Live 1987 & 1989 - Remastered|Dallas Live 1987 & 1989
+Damnation's Edge: Live Buenos Aires '94|Damnation's Edge
+Dance of the Dead
+Darkness of Christ
+Darkness Reigns|Darkness Reigns (Live 1992)
+Dead Commander
+Def Jam Demo
+Demons Beyond the Cemetery Gate
+Devil's Disciples|1992-08-22: Monsters of Rock, Castle Donington, England, UK
+Diabolus in Musica Tour Sampler
+Diabolus in the East
+Die by the Sword
+Die For Pride|Die For Pride (Live 1992)
+Driven Downunder Tour '94: Souvenir Collection|Driven Downunder Tour '94
+Escape From the Studio '95
+Essential
+Eurockeennes de Belfort 2003
+European Carnage Tour 2011
+Evil Metal Demos
+Extended Versions
+Extreme Steel Plus
+Far Beyond Bootleg: Live From Donnington '94|Far Beyond Bootleg
+Far Beyond Live
+Final Concert in Europe: Stuttgart - Germany, 03/08/2019|Final Concert in Europe
+Four Cow-Boys From Hell
+Free B's
+French Connection
+From the Mixing Desk 1994
+Fucking Hostile Cowboys From Hell
+Greatest Hits
+Haunted Tapes - 1984 Demo & Concert|Haunted Tapes
+Hell Awaits Demos 1984
+Hellbound
+Hellbound III
+Hellbound IV
+History of Hostility
+Hostile Moments
+Icon
+In the Skin!
+Indians
+Inside Out
+Killing for a Living
+Kings Among Scotland
+Life's Paranoia
+live, 1992-06-27: Hollywood Palladium, Los Angeles, CA, USA|live, 1992-06-27
+Live 1993 a Vulgar Display at Newport
+Live & Alive
+Live at Dynamo Open Air 1998
+Live Beyond Driven
+Live Embassy Chicago IL 07.02.84
+Live From Sofia, Bulgaria
+Live in Boston
+Live in Genk
+Live in Hammersmith Odeon
+Live in Hell, Radio Broadcast Recording
+Live - Sonisphere Festival, Terra Vibe Park, Greece 24.06.2010
+Live USA|Going Underground
+Madhouse: The Very Best of Anthrax|Madhouse
+Marquee Awaits 1985
+Messe Painted Blood
+Metal Indians
+Metropolis, Montreal, Canada, April 10th, 1994
+Midnight Mass|Midnight Mass (Live 1993)
+Mind Control... Live|Mind Control
+Minneapolis, MN Jan 14 2006
+Monsters of Rock
+Monsters of Rock 1994: The Classic Buenos Aires Broadcast|Monsters of Rock 1994
+Moshers... 1986-1991|Moshers
+Mouth For War
+Nice Fuckin' Live
+Nicefukinliveshow
+Nocturnal Spectre|Nocturnal Spectre (rehearsal)
+Noize, Booze and Tattoos
+Obscure and Obscene
+Oidivnikufesin
+Original Album Series
+Pain
+Pantera
+Praise of Death
+Reign in Pain - Nottingham 1987|Reign in Pain
+Reign This Night|Reign This Night (Live 1984)
+Return of the Killer A's|A1-Killers
+Reunion 2005
+Rhino Hi-Five: Pantera|Rhino Hi-Five
+Rips Up Waldrock
+Road Rage: The 1992 Hollywood Palladium Broadcast|Road Rage
+San Fransico - The Stone - 23-08-1985|San Fransico
+Seasons of Aggression: The Best of Slayer|Seasons of Aggression
+Seeds of Horror
+Showdown
+Showdown, Dallas, Texas, July 21, St 1989 (Remastered)
+Slaughter in the North
+Slaughtered Show
+Slaytanic Comeback!
+Snapshot
+Sons of Satan: Rare Live and Rehearsal 1983|Sons of Satan
+Spirit in Black
+Spirits in Black
+Spitting Poison|At Stockholm They Sleep
+Srevocnikufesin NFC
+Summer 2003 EP
+Super Best|Classic Anthrax
+Support the Madmen
+Sure You're Right!
+Texas 1993
+The Collection
+The Complete Albums 1990-2000
+The Great Southern Outtakes
+The Hell With It
+The Hellish Years|The Hellish Years (Radio Broadcast Recordings)
+The Odeon, Birmingham: April 19th 1987|The Odeon, Birmingham
+The Pantera Collection
+The Repentless Killogy|The Repentless Killogy (Live at the Forum in Inglewood, CA)
+The Sickness Within
+The Singles 1991-1996
+The Story of Chron
+The Vinyl Conflict
+Thrash in Texas
+'Til Death Do Us Part...|Till Death Do Us Part
+Tour in U.S.A. 1992, 1993|Tour in U.S.A. 1992, 1993 (Remastered, Live On Broadcasting)
+Transmission Impossible
+Unofficial Hits
+Unscarred
+Vulgar Display at Buenos Aires
+Vulgar Live Power
+Wacken 2014
+Walk On The Wild Side
+War in Hollywood
+War With Death
+Wardance
+XL: MCMLXXXI - MMXXII|XL

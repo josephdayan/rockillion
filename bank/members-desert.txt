@@ -1,0 +1,43 @@
+prompt: Name a past or present member of Foo Fighters, Queens of the Stone Age or Kyuss.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Dave Grohl|David Eric Grohl|David Grohl|Dave Ghrol
+Taylor Hawkins|Oliver Hawkins|Oliver Taylor Hawkins
+Mark Lanegan|Lanegan Mark|Mark Lanagan|Mark William Lanegan|Mark Lanegan Band|Mark Lenegan
+Pat Smear
+Josh Homme|Joshua Michael Homme|Joshua Homme|Carlo von Sexron|Töôrnst Hülpft|Baby Duck
+Matt Cameron
+Nate Mendel|Nathan ‍Gregor ‍Mendel
+[2]
+Chris Shiflett|Christopher Aubrey Shiflett
+Josh Freese
+Nick Oliveri
+Joey Castillo
+John Garcia
+Troy Van Leeuwen
+Natasha Shneider|Наташа Шнайдер|Natasha Schneider|Natalia Mikhailovna Schneiderman
+Rami Jaffee
+Brant Bjork|Brant Bjork & the Bros|Brant Bjork & the Operators
+Franz Stahl
+Michael Shuman|Mikey Shuman|Michael Jay Shuman
+[3]
+Chris Goss
+Alain Johannes|Alain Moschulski|Alain Johannes Mociulski
+Dean Fertita|Dean Anthony Fertita
+Alfredo Hernández
+Scott Reeder
+Dave Catching|David Catching
+Jon Theodore|Theodore
+Mike Johnson
+Van Conner|Van Patrick Conner
+Chris Cockrell
+Brendon McNichol|Brendan McNichol
+Dan Druff
+Victor Indrizzo|Victor Endrizzio|Victor Indirizzo
+Gene Trautmann
+[5]
+William Goldsmith
+[4]

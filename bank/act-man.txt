@@ -1,0 +1,4237 @@
+prompt: Name a rock act with a man or a boy in its name.
+note: Any word for one: men, brothers, kings, guys…
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+The Beach Boys|Beach Boys, The|Beach Boys|beachboys|The Beachboys|tbb|Kenny & The Cadets|The California Legends|The Pendeltones
+Prince|The Love Symbol|Ƭ̵̬̊|(us 1) PRINCE|Joey Coco|The Symbol|Jamie Starr|T.A.F.K.A.P.|Symbol|Formerly Prince|O(+>)|Prince Rogers Nelson|♀♂
+King Crimson|King Krimson|King Crimson, with Jon Anderso
+Fall Out Boy|Fallout Boy|Frosty & The Nightmare Making Machine|Short Story, Unhappy Ending|Forget Me Not|FOB|Saved Latin
+Kings of Leon
+Beastie Boys|Beastie Boys-11|The Beasty Boys|Beasty Boys|Beastie Boys, The|Beastie Boys-01|The Beastie Boys|Beastie Boys - Sabotage
+Men at Work
+Manfred Mann|Mann|Manfred Mann '06|Manfred Sepse Lubowitz|Manfred Lubowitz|Mann, Manfred|Manfred Man|Mannfred Mann
+[2]
+HIM|HER|HIM (His Infernal Majesty)|His Infernal Majesty|Thulsa D
+Manowar|Man o' War
+The Allman Brothers Band|Allman Brothers Band|He Allman Brothers Band|Allman Brothers|The Allman Brothers|Allman Brothers Band, The|Alman Brothers|The Allmon Brothers|Allman|Allman Bros|Allman Bros Band|Allman Brother Band|Allmans
+Papa Roach
+Godspeed You! Black Emperor|God Speed You! Black Emperor|Godspeed|GYBE!|GY!BE|God's Pee
+The Everly Brothers|Every Brothers|The Everly Borthers|Everly Brothers, The|Everly Brothers|The Everley Brothers|Everly Bros
+Jon Lord|John Lord|John Douglas Lord|John "Jon" Douglas Lord
+Emperor|Emporer|W. Kaiser
+King Gizzard & the Lizard Wizard|KGLW|King Gizz|King Gizzard
+Mumford & Sons
+Jonas Brothers|The Jonas Brothers
+Carole King|Carol King|Carol Joan Klein
+The Doobie Brothers|The Doobie Bros.|Doobie Brothers|The Doobies|Dooby Brothers|The Doobie Brother|The Dobbie Brothers
+Lord of the Lost
+Kerry King|Kerry Ray King
+Mr. Big|Big, Mr|Mr.Big
+Aimee Mann|Aimee Man|Aimee Elizabeth Mann
+Portugal. The Man|Portugal. The Man and the Approaching AIRballoons
+Big Brother & the Holding Company|Janis Jopplin & Big Brother & Holding Co.|Big Brother and the Holding Co|Big Brother & the Holding Company feat. Janis Joplin|Big Brother and the Holding Company ft. Janis Joplin|Janis Joplin With Big Brother & the Holding Co.
+Electric Wizard|The Electric Wizard
+King Diamond
+Leningrad Cowboys|The Leningrad Cowboys|Lenigrad Cowboys|Lenningrad Cowboys
+Bill Haley and His Comets|Billy Haley & His Comets|Bill Haley and the Comets|Bill Haley y sus Cometas|Bill Haley with Haley's Comets|Bill Hayley and His Comets|Bill Halley and the Comets|Bill Haley's Comets
+Elle King|Tanner Elle Schneider|Tanner Schneider
+BOYS LIKE GIRLS|BOYSLIKEGIRLS
+Manfred Mann's Earth Band|Manfred Manns Earthband|Manfred Man's Earth Band|Manfred Mann´s Earth Band|Mannfred Manns Earth Band|Manfred Mann's Earth Band featuring Chris Thompson
+Strapping Young Lad|SYL
+Mr. Mister|Mister Mister|Mr.Mister
+Patty Duke|Anna Marie Duke|Anna Marie-Pearce|Patty Duke Astin|Patty Duke Austin
+Josh Homme|Joshua Michael Homme|Joshua Homme|Carlo von Sexron|Töôrnst Hülpft|Baby Duck
+[3]
+We the Kings
+Viagra Boys
+Buddy Guy|B. Guy|George Guy
+The Flower Kings|Flower Kings
+Mr.Children|Mr Children
+Father John Misty|Joshua Michael Tillman
+Boy George|George O'Dowd|George Alan O'Dowd
+Kaki King
+Badly Drawn Boy|Dadly Drawn Boy
+Electric Callboy|Eskimo Callboy
+Of Mice & Men
+Job for a Cowboy
+Dead Boys|The Dead Boys
+Man|The Manband
+Ed King|Edward Calhoun King
+Rival Sons
+Gary Lewis & the Playboys|Gery Lewis & the Playboys
+Men Without Hats
+Guy Berryman|Guy Rupert Berryman
+Xdinary Heroes
+Boysetsfire|Boy Sets Fire.|Boy Set Fire
+Protest the Hero|Happy Go Lucky
+MAN WITH A MISSION
+Uncle Acid & The Deadbeats
+The Whitest Boy Alive|Whitest Boy Alive
+Guy Fletcher|Guy Edward Fletcher|Guy E. Fletcher|Mervyn Guy Fletcher
+Ringo Starr & His All Starr Band
+The Flying Burrito Brothers|Flying Burrito Brothers|The Flying Burrito Bros.|The Flying Burito Brothers|Flying Burrito Bros.|Burrito Deluxe|The Burritos
+The Walkmen|Walkmen
+Hombres G
+Screaming Lord Sutch|Screamin' Lord Such|David Edward Sutch|David Sutch|3rd Earl of Harrow
+The Boys|The Yobs|Yobs The|Eero ja Jussi & The Boys|Jussi and The Boys|Eero & The Boys
+The Bellamy Brothers|Bellamy Borthers|Belamy Brothers|Bellamy Brothers
+Demons & Wizards|Blind Guardian & Iced Earth
+The Monks|Monks|The Torquays|Monks, The
+The Soft Boys|Soft Boys
+Sons of Apollo
+No-Man|No Man Is an Island (Except the Isle of Man)
+Wizard
+boy pablo|Nicolás Pablo Rivera Muñoz
+Fit for a King
+Mr. Bungle
+The Lords|New Lords|The New Lords
+Uncle Kracker|Uncle Cracker|Matthew Shafer|Matt Shafer
+Yawning Man
+Mr. Lordi
+The Lords of the New Church|Lords Of The New Church
+Thomas G:son|Thomas Gustafsson|Erik Thomas Gustafsson
+Northern Kings
+Sir Lord Baltimore
+Freddie King|Freddy King|Frederick Christian
+Fun Boy Three|Fun Boy 3|Fun Boy Tree|The Fun Boy Three|Funboy Three
+Hawksley Workman|Hawksley J. Workman|Ryan Matthew Corrigan
+Acid King
+Captain Beefheart & His Magic Band|Captain Beefhart and His Magic Band|Captain Beefheart and The Magic Band|Captain Beefheart and His Magi|Captain Beefheart|Capt. Beefheart
+Half Man Half Biscuit
+The Blood Brothers|Blood Brothers
+Los Lonely Boys
+Maylene and the Sons of Disaster
+The Fireman
+King 810|King810
+Pretty Boy Floyd
+The Men They Couldn't Hang|The Man They Couldn't Hang|Men They Couldn't Hang
+House of Lords
+King's X|The Edge|Sneak Preview
+Commander Cody & His Lost Planet Airmen|Commander Cody & His Lost Airmen|Commander Cody And The Lost Planet Airmen|Commander Cody
+Carl Mann|Carl Man
+Girls Against Boys|GVSB|Girls vs. Boys
+Old Man's Child|Requiem
+Les Cowboys Fringants|Cowboys Fringants
+Brother Firetribe
+King Charles|Charles Costa
+Sunburned Hand of the Man|Sun Burned Hand of the Man
+King Kobra
+George Duke|Georges Duke|Duke George|Dawilli Gonga
+Radio Birdman
+King-Show|筋肉少女帯|kin-show|Kinniku shojo tai|Kinniku shoujo tai|kinshou|kinsho|kinnikushoujotai
+Happy the Man
+Old Man Gloom
+Guy Evans|Guy Randolph Evans
+He Is Legend
+Man Man
+Bros
+Cowboy Junkies|The Cowboy Junkies
+King Gnu|Mrs.Vinci|Srv.Vinci
+Billy Boy Arnold|Billy Arnold|William Arnold|William "Billy Boy" Arnold
+Lord Belial
+Guy Garvey|Gus Garvey|Garvey
+abingdon boys school|abingdon boys school (abs)
+Claw Boys Claw|The Hipcats
+Brothers of Metal
+Duke Erikson|Douglas Elwin Erikson|Douglas Erikson
+Paice Ashton Lord|Paice, Aston, Lord|Paice Ashton & Lord
+Acid House Kings
+The Tielman Brothers
+Five Man Electrical Band|The Staccatos|Staccatos
+Guy Pratt|Guy Adam Pratt
+Stick Men
+Daddy Cool
+Guy Picciotto|Picciotto|Guy Charles Picciotto
+Tom Morello: The Nightwatchman|The Nightwatchman|The Nightwatchmen
+The Bollock Brothers|The Famous B. Brothers|Bollock Bros.
+Sons of Otis|Otis
+Devil Sold His Soul
+Bonnie "Prince" Billy|Bonnie 'Prince' Billie|Palace Music|Bonny Billy
+Men I Trust
+Mr. Irish Bastard
+Cherry Poppin' Daddies|Cherry Popping Daddies
+The Men
+Barry Mann|Barry Man|Barry Imberman|Buddy Brooks|Mann
+Man Is the Bastard
+ZAZEN BOYS
+Mark King
+The Mr. T Experience|Mr T Experience|MTX|The Mr. T Experiance|Mr. T Expierence|Mystery Experience
+Lords of Black
+Boy Kill Boy
+LORD
+Big Daddy Weave
+CC Cowboys
+Primitive Man
+The Sons of Champlin
+Garotos Podres
+King
+The Marcus King Band
+Son Lux
+Electric Boys
+Papa M
+The Ordinary Boys
+Sons and Daughters
+for KING & COUNTRY
+Goodbye Mr. Mackenzie|Goodbye Mr. McKenzie
+Hell Is for Heroes|Hell Is for Heros|Hell Is For Hereos
+The Felice Brothers|Felice Brothers
+Farmer Boys|The Farmer Boys
+King Buffalo
+The Walker Brothers|The Walker Bros.|Walker Brothers
+Boy & Bear
+Cowboy Mouth
+Sir Chloe
+The Avett Brothers
+Dark Side Cowboys|Dark Side Coyboys|Darkside Cowboys
+King Weed
+Sir Douglas Quintet|The Sir Douglas Quartet|Sir Douglas Quintett|Doug Sahm & The Sir Douglas Quintet
+The Macc Lads|Macc Lads
+Galactic Cowboys
+Hangman's Chair
+Man Overboard
+Prince Buster|Muhammed Yusef Ali|Cecil Bustamente Campbell|Price Buster|Jamaica Greatest
+Duke Special|Peter Wilson
+Dave King|David King
+King Creosote|Kwaing Creasite
+Son Volt|Sun Volt
+Cary Brothers|Carey Brothers
+King Kurt
+Shadowy Men on a Shadowy Planet
+The Duke Spirit
+The Chesterfield Kings|The Cutdowns|Chesterfield Kings
+Jon Foreman|Jon Foreman (Switchfoot)|Jonathan Foreman|Jonathan Mark Foreman
+Lich King
+Magokoro Brothers|真心ブラザーズ
+Pernice Brothers|Pernice Brothers, The|The Pernice Brothers
+King ov Hell|Tom Cato Visnes|Tom Visnes
+The Chambers Brothers|The Chamber Brothers
+Kottonmouth Kings|Kotton Mouth Kings|Kottonmouth Kingz|K.M.K.
+Big Boys|The Big Boys
+Amphibian Man
+I Was a King
+Ten Masked Men|10 Masked Men
+The Lords of Altamont
+Son of Dork
+[5]
+Man or Astro-Man?|Man ... or Astroman?|Is It ...
+[4]
+2 Lost Sons
+20 Seconds Falling Man
+3 Guys Never In
+3 Leaning Men|Three Leaning Men
+3 Man Band
+3 Men + Black
+3 Men Pissing in the Rain
+3 Minute Heroes
+3 Onany Boys
+3rd Men
+4 Guys From the Future
+5 Chinese Brothers|Five Chinese Brothers
+5 Gentlemen|Les Ambitieux|Les 5 Gentlemen
+764-HERO|764HERO
+7er Jungs
+7th Son
+90 Day Men|The 90 Day Men
+A Boy and his Box
+A Boy and His Tortoise
+A Bullet for Pretty Boy|A Bullet for a Pretty Boy
+A Company of Heroes
+A Fool & His Money
+A Good Man Goes To War
+A Hero a Fake
+A Hero Build
+A Hero for the World
+A Hero From a Thousand Paces
+A Hero's Fate
+A Lesson for a Hero
+A Man Called Sun
+A Man Named Onigumo
+A Young Man's Funeral
+About Wizards
+absinthe father
+Absolute Boyfriend
+Abysmal Lord
+Accident in Dad's Shovel
+Ace Bloke
+Acid Dad
+Acid Wizards From The Salt Mine|AWFTSM
+Acts of Man
+Adam & His Nuclear Rockets
+Adam & The King Bee
+Admiral Sir Cloudesley Shovell|The Admiral Sir Cloudesley Shovell
+Adopted Sons
+Adrian Duffy & The Mayo Brothers|Adrian Duffy & The Mayo Bros
+Adult Dude
+Afflicted Man|The Afflicted
+Age of Kings
+Ageless Males
+Agents of Man
+Agony Lords
+Aki Aleong and His Licorice Twisters
+Aki Aleong & His Teen Twenty
+Akira Ishikawa & His Group|石川晶とカウント・バッファローズ|Akira Ishikawa & His Count Buffalos
+Akira Miyazawa & His Midnight Partners|A.Miyazawa & His Midnight Partners
+Al Burnette & His Southern Swingsters
+Al Ferrier & His Boppin' Billies
+Al Ferrier & His New Boppin' Billies
+Alan Dean and His Problems
+Alan Tyler & The Lost Sons of Littlefield
+Alarma Man
+Alaska Cowboys
+Albert King|Albert Nelson
+Albert Lee & Hogan's Heroes
+Alden Holloway & His Prairie Riders
+Aleister Cowboy
+Alex Arrowsmith & His Pugs
+Alex Harvey and His Soul Band|The Alex Harvey Soul Band
+Alice In Menswear
+Alien Boy
+Alien Boys
+Alien Father
+Alix Combelle et son grand orchestre|Alix Combelle et son grand ensemble
+All Boro Kings
+All for the King
+All Kings Assembly
+All Mankind
+All the Madmen
+Alley-Cat Kings
+Almost Brothers Band
+Almost Dead Men
+Almost Kings
+Aloha Mr. Hand
+Alpaca Brothers
+Alpha Boy School
+Alpha Male Tea Party
+Altar Boys
+Alter Boys|The Alter Billies
+Altered Boys
+Alvarez Kings
+Alvin Crow and the Pleasant Valley Boys
+Amalgamated Sons of Rest
+Amazing Transparent Man
+Ame Son
+American Men
+American Princes
+Amoeba (raft boy)
+Among Brothers
+Amongst Heroes
+amy's boys
+Ancient Lord
+And His Voice Became
+Android Monk
+Angelika Mann|Lütte|die Lütte
+Angelo & His Egos
+Angry Son
+Animals & Men
+Annabelle Lord-Patey
+Anne Hero|An Hero
+Another Dead Hero
+Anti-Heroes
+Anytime Cowboy
+Apollo Hero
+Are They Brothers
+Are We Brothers?
+Ariel Kill Him
+Arise, Sir!
+Arlo Stenmit & His Hammerkids
+Armadillo King
+Army's Boys
+Arno de Cea & The Clockwork Wizards
+Arsène Hic et son orchestre d'empoisonneurs diplômés
+Arsonists vs. Firemen
+Art Boys Collection
+Arthur Smith & His Cracker-Jacks|Arthur Smith & Crackerjacks|Arthur "Guitar Boogie" Smith and His Cracker-Jacks
+Asbest Boys
+Ashes of a Fallen Hero
+Ashton & Lord
+Ashtray Boy|Astray Boy
+Astral Son
+Astral Wizard
+Astroid Boys
+Atom and His Package
+Atomic Boy
+Atta Boy
+Attack of the Mad Axeman
+Automatic Man
+Autopsy Boys
+Autumn Kings
+Awake Mankind
+Awesome Cool Dudes
+Axeman
+B Boys
+B*Movie Heroes
+Baboon King
+Baby Boys
+Bachelor
+Bachelor Girl|Bachlor Girl
+Bachelor Number One
+Bachelor Pad
+Bachelor's Grove
+Back Country Boys
+Backdoor Men
+Backseat Gentleman
+Backstienk Boys
+Bad Boy Eddy
+Bad Boyfriends
+Bad Boys
+Bad Boys Dance Party
+Bad Dudes
+Bad Guys
+Bad Karma Boy
+Bad Men
+Bad Nenndorf Boys
+Bad Wizard|The Bad Wizard
+Badd Boys
+Badtown Boys
+Balkun Brothers
+Balloon Guy
+Bam Bam Boys
+Baphomet Bro
+BARBEE BOYS|バービーボーイズ|BarbeeBoys
+Bargain Bin Heroes
+Barney Wilen and His Amazing Free Rock Band
+Basement Spaceman
+Bash Brothers
+Bastard Lord
+Bastard Son of Buddha|BSOB
+Bastard Sons of Apocalypse
+Bastard Sons of Johnny Cash
+Bat Boy
+Bathory Boys
+Batman
+Batman and Robin
+Bayside Kings
+B.B. King|BB. King & Friends|B.B. King Medley
+Be Cool Cowboy
+Bears Among Men
+Beastiality Boys|BxBx
+Beau Gents
+Bebo and the Goodtime Boys
+Bed Wettin' Bad Boys
+Behead the Prophet No Lord Shall Live|Behead the Prophet|Behead the Prophet N.L.S.L.
+Beige Eagle Boys
+Belfast Lads
+Belmont Playboys|The Belmont Playboys
+Bel's Boys
+Ben's Brother
+Benson Brothers
+Bernie Dieter and Dead Man Label
+Best Boy Electric
+Best Dad Ever
+Beta Boys
+Betty and the Boy
+Beyond Man
+Bhundu Boys|The Bhundu Boys|Bhundo Boys
+Big Band Of Brothers
+Big Bibls Brothers Band
+Big Boy
+Big Boy Bloater
+Big Boy Bloater and the Limits
+Big Boy Pete|Peter Miller
+Big Boy Tomato
+Big Brother
+Big Crow Pete & the Big Creek Boys
+Big Daddy|The Benzedrine Monks of Santo Domonica
+Big Daddy & Rockin' Combo
+Big Daddy Sun
+Big Daddy Wilson, Vanessa Collier, Si Cranstoun
+Big Daddy's Breakfast Voodoo
+Big Lad|Shitwife
+Big Sandy and His Fly-Rite Boys|Big Sandy & The Fly-Rite Boys
+Bikini Men
+Bill Ador et son orchestre
+Bill Crittenden & The Sweet Georgia Boys
+Bill Justis & His Orchestra|Bill Justice & His Orchestra|Bill Justis' Orchestra
+Bill Nelson and The Gentlemen Rocketeers
+Bill Nettles & His Dixie Blue Boys
+Bill Wyman's Bootleg Kings
+Bill Wyman's Rhythm Kings|Rhithm Kings
+Billie King
+Billionaire Boys Club|Billionaires Boys Club
+Billy and the Lost Boys
+Billy Boy on Poison
+Billy Bragg and the Blokes|Billy Brag & the Blokes
+Billy Guy|Frank Phillips
+Billy King & The Bad Bad Bad
+Billy Mann|William Hort Mann
+Billy Moffet's Playboy Club|Billy Moffett´s Playboy club|Billy Moffett's Playboy Club
+binary_boy
+Birdman Cult
+Birthday Boy
+Biscuit Boy
+Bitch Boys|Bitchboys|The Bitch Boys
+Bitter Man
+Björn J:son Lindh|Jayson Lindh|Björn Lindh
+BK & Dad
+Black Boys On Moped
+Black Guy Fawkes
+Black Hearted Brother
+Black King Cobra
+Black Lord
+Black Moon Boys
+Black Wizard
+Blackbeard Wizard
+Blackie and the Rodeo Kings
+Blame The Wizards
+Blaster the Rocket Boy
+Blaster the Rocket Man|Blaster The Rocker Man|Blaster the Rocketboy
+Blind Man Buff
+Blind Man Leading
+Blind Man's Daughter
+Blind Man's Tale
+Blind Mr. Jones
+Blitz Boys
+Blitzkrieg Boys
+Bloke Music
+Blood of Heroes
+Blood of Kings
+Blue Boy|The Blueboy|The Blue Boy
+Blue Crow Men
+Blue Eyed Sons
+Blue Man Group|CMP|Synaesthetic - Blue Man Group
+Blue Moon Boys
+Blue Powerade Boys
+Blue Valley Boys
+Blue Water Boy
+Blues Brother Castro
+Blues Brothers|Blues Brothers Band|Blues Brothers Band, The
+Blue's Men
+Blushing Boy
+Bo Candy and His Broken Hearts
+Bo Toliver & His Timers|Bo Tolliver & His Timers
+Boardroom Heroes
+Boat Man Love
+Bob and His Agents
+Bob Dawn & His Orchestra
+Bob Lord
+Bob Moore & His Orchestra
+Bob Ohiri & His Uhuru Sounds
+Bob Thiele and His New Happy Times Orchestra
+Bob Weir and Wolf Bros.
+Bobby Chandler and His Stardusters
+Bobby Long & His Satelites|Bobby Long & His Satellites
+Bobby Mahoney and the Seventh Son
+Bobby Swanson & His Sonics
+Bob's Your Uncle
+Bocephus King
+Bog Wizard
+Bogus Brothers
+Bolzplatz Heroes
+Bomb Blast Men
+Bone Man
+Bong Wizard
+Bongo Chico
+Bonus Boys
+Boogeyman
+boogieman
+Booji Boys
+Bookhouse Boys
+Boondall Boys
+Boots Brothers|Boots Bothers
+Boots Brown & His Blockbusters|Boots Brown & The Blockbusters
+Booze Brothers|The Booze Brothers|Les Booze Brothers
+Bop Brothers
+Boreal Sons
+Boss Brothers
+Bourbon Boys
+Bowery Boy Blue
+BOY
+Boy A/C
+Boy & His Rollin' Kids|Boy & His Rolling Kids
+Boy Azooga
+Boy Bloom
+Boy Castle
+Boy Crazy|Boycrazy
+Boy Crisis
+boy crush
+Boy Del Mundo|BdM|Boy Delmundo
+Boy Deluxe
+Boy Division
+Boy Dude
+Boy Eats Drum Machine
+Boy Eats Girl
+Boy Elroy
+Boy Friend
+Boy From Brazil
+Boy Golden
+Boy Harsher
+Boy Hits Car
+Boy in Love,
+Boy in Static
+Boy in the Shadows
+Boy Is Fiction
+Boy Jr.
+Boy Jumps Ship
+Boy Kills Wolf
+Boy King Islands
+Boy Meets Girl
+boy miez girl
+Boy Morgan
+Boy Names
+Boy Omega
+Boy On Guitar
+Boy Parts
+Boy Party
+Boy Problems
+Boy Scouts|Taylor Vick
+Boy Scouts of Annihilation
+Boy Things
+Boy Wonder
+Boy Wonders
+Boycott Mankind
+Boyd Bennett & His Rockets
+Boyfriend
+Boyfriend TV
+Boyfriends
+Boyfriend's Dead
+Boyish
+Boys
+Boys Boys
+Boys Brigade
+Boys Club|The Boys Club
+Boys Do Cry
+Boys Don't Cry
+Boys From Heaven
+Boys Go to Jupiter
+Boys in a Band
+Boys Life
+Boys Next Door
+Boys Night
+Boys Night Out|BoysNightOut
+Boys of Battle
+Boys of Fall
+Boys of Scandinavia
+Boys on Pills
+Boys On The Wall
+Boys Say Go
+Boys Who Say No
+Boys With Xray Eyes
+Boys Without Toys
+Boyzone|B-Zone|Boy Zone
+Brad Vickers and His Vestapolitans
+Brand New Heroes
+Brant Bjork and The Bros
+Brassknuckle Boys
+Brat Kings
+Brenda White-King|Brenda King|Brenda White
+Brewster Brothers|The Brewster Brothers
+Brian King
+bride and groom
+Brigada King Kong
+Bright Men of Learning
+Brigi Duke|Brígido Duque
+Broken Glass Heroes
+Broken Heroes
+Bronx Boys
+Brother
+Brother Against Brother
+Brother & Bones
+Brother Ape
+Brother Apollo
+Brother Beast
+Brother Brian, O.H.C.
+Brother Brick
+Brother Cane
+Brother Clyde
+Brother Danielson|Bro. Danielson
+Brother Dege|Dege Legg|David John Legg
+Brother Duke and the Deltas
+Brother Fox and The Tar Baby
+Brother/Ghost
+Brother Grimm|Dennis Grimm
+Brother Hawk
+Brother Henry
+Brother Husbands
+Brother Johnstone
+Brother JT
+Brother JT3
+Brother Lee and the Leather Jackals
+Brother Love|Brother Love and His Far Out Space Nuts|Brother Love and His Dark Horses
+Brother Noland
+Brother O' Brother|Brother O'Brother
+Brother Rutherford
+Brother Saturn
+Brother Simion
+Brother Sister Hex
+Brother Sports
+Brother Sun, Sister Moon
+Brother Sundance
+Brother Theodore
+Brother von Doom
+Brotherhood of Man|Brrotherhood of Man|The Brotherhood Of Men
+Brothers
+Brothers&Sisters|Sadie and Sonny
+Brothers' Blues
+Brothers Born
+Brothers Collateral
+Brother's Creeper
+Brothers Grim And The Blue Murders
+Brothers Grimm
+Brothers Grymn
+Brothers Horse
+Brothers In Crime
+Brothers in Law
+Brother's Keeper
+Brothers Moving
+Brothers n Arms
+Brothers of a Feather
+Brothers of Brazil
+Brothers of End
+Brothers of the Head
+Brothers of the Occult Sisterhood
+Brothers of the Sonic Cloth
+Brothers of the Southland
+Brothers Osborne
+Brothers Past
+Brothers Unlimited
+Brown Jacket Kings
+Buchanan Brothers
+Buck Brothers
+Buck Jones & His Rhythm Riders
+Bud Hunga and His Combo
+Bud Williams and His Smiling Buddies
+Buen Chico
+Buffalo Gay Men's Chorus
+Bugs Henderson and the Shuffle Kings
+Bukkake Boys
+Bully Boys
+Bumble B. Boy|Tom Harden
+bunny boy
+Bürdel King
+Burden Brothers
+Burden Man
+Burning Boy
+Burning Lord
+Burrito Brothers
+Buster Poindexter and His Banshees of Blue|Buster Poindexter & His Banchees of Blue|Buster Pointdexter and His Banshees of Blue
+But We Were Builders, Not Heroes!
+Butchamana and the Big Bang Brothers Band
+Butcher Boy
+Butcher Boys
+C-Men
+C2 & The Brothers Reed
+Cabin Boy Jumped Ship
+Cactus Cowboys
+Cadillac Hitmen
+Caesar and His Romans
+Campbell King
+Candle Wizard
+Cannibal Grandpa
+Capgun Heroes
+Captain Caveman
+Captain Groovy and His Bubblegum Army
+Careless Sons
+Carl King
+Carlos & his Coyotes
+Carousel Kings
+Casanova Frankenstein And The Disco Boys
+Casey Jones and His Engineers
+Casio Dad
+Casper Fandango And His Tiny Sick Tears
+Cassius King
+Cate Brothers|The Cate Brothers|The Cate Brothers Band
+Catholic Boys
+Cattivo And His Orchestra
+Caulfield and his Magical Violin
+Caveman
+Caveman & the Banshee
+Caveman Attack
+Caveman Cult
+Caveman Shoestore
+Cayman Kings
+Cecil Campbell & His Tennessee Ramblers
+Celestial Wizard|Solarfall
+Celso Blues Boy
+Cemetary Wizard Bong
+Chad King
+Chairman Youth
+Char-Man
+Charles River Valley Boys|The Charles River Valley Boys
+Charlie Adams & The Lone Star Playboys
+Charlie & The Wide Boys
+Chasing Paperboy
+Chemical Man
+CHIC BOY
+Chicano Batman
+Chico & The Gypsies|Chico & Les Gypsies|Chico & The Gipsies
+Chico Bestia
+Chico Magnetic Band
+Chico Science|Francisco de Assis França|Chico Vulgo
+Chico y Chica
+Chicos de Nazca
+Chloe & the Lonesome Cowboy
+Chlorine King
+Choco Boy
+Choir Boy
+Chris Daniels & the Kings
+Chris King & The Gutterballs
+Christian Businessmen
+Chrome Daddies
+Chuck Barr & The Playboys
+Chuck Berry and His Combo
+Chuck Hombre'
+Church of Man
+Cindy Mann
+Citizen King
+City Boy
+City Kings
+Clara Mann
+Clean Boys
+CLIFFORD THE DUKE
+Climbing Boys
+Clockwork Boys
+Cobra Man
+Codeine King
+Coffin Salesman
+Cold Mailman
+Colin Hicks & The Cabin Boys
+Color Kings
+Colored Rice Men
+Common Kings
+Concrete Caveman
+Confusion's Prince
+Congo Cowboys
+Conman
+Conservative Dad
+Conservative Man
+Contra Boys
+Cookie and His Cupcakes
+Cool Cavemen
+Cool Dad
+Cordelia's Dad
+Cory Chisel and the Wandering Sons
+Cosh Boys
+Country Boy Eddie With the Country Boy Eddie Show Band|Country Boy Eddie & His Show Band|Country Boy Eddie & Show Band
+Country Mike & the Boys
+Courtney King
+Cowboy
+Cowboy & Spin Girl|Cowboy And Spingirl
+Cowboy Boy
+Cowboy Clean
+Cowboy Curtis
+Cowboy Flying Saucer
+Cowboy Hunters
+Cowboy Indian Bear
+Cowboy Killers
+Cowboy Lovers
+Cowboy Machine
+Cowboy X|CowboyX
+Cowboys & Aliens
+Cowboys Became Folk Heroes
+Cowboys From Outerspace|Cowboys From Outer Space
+Cowboys International
+Cowboys on Dope
+Coyote Kings
+Coyote Men
+Craig's Brother
+Crash Kings
+Crawford Brothers|The Crawford Brothers
+Crazy Rhythm Daddies
+Criminal Hero
+Crimson Boy
+Crisis Man
+Crooked Brothers
+Cropped Men
+Crowe Boys
+Crown The King
+Crowned King
+Crownless King
+Crucial Dudes
+CRYSTAL KING|クリスタルキング|CRYSTALKING
+Cucumber Men
+Cuff the Duke
+Cult Hero
+Cult Heroes|Cult Heros
+Curious Boy Feelings
+Curse the Son
+Custom Kings
+Cut Glass Kings
+Cutting Up Men
+D-Boys
+DAD
+Dad and the Boys
+Dad Bod
+Dad Brains
+Dad Hats
+Dad Jokes
+DAD NOISES
+Dad Rock Anthem
+Dad Rocks!
+Dad Sports
+Dad Sweater
+Dad They Broke Me
+Dad Thighs
+Daddy
+Daddy Dewdrop|Dick Monda
+Daddy Dynamite
+Daddy Giljoteen
+Daddy Hate Box
+Daddy in His Deep Sleep
+Daddy Issues
+Daddy Kev|Kevin Marques Moo|Kevn Moo
+DADDY LONG LEGS
+Daddy Longhead
+Daddy Longlegs
+Daddy Maxfield
+Daddy Memphis
+Daddy No!
+Daddy Rocks|DR
+Daddy X|Thomas Bradford Xavier
+Daddy's Belt
+Daddy's Boy
+Daddy's Hands
+Dad's Porno Mag
+Daijiman Brothers Band|Daiji-man Brothers Band
+Dale Hawkins and His Escapades
+Dan Baird and the Sofa Kings
+Dan Hicks and His Hot Licks|Dan Hicks and the Hot Licks
+Dan Mariska and The Boys Choir
+Dan the Banjo Man
+Dandy Man
+Danger!Man
+Daniel Lloyd a Mr Pinc
+Daniele Stallone and His Loud Roll Shuffle
+Danny and His Flying Arrows
+Danny & The Fat Boys
+Danny & the Other Guys
+Danny Iida & Paradise King|ダニー飯田とパラダイスキング|Danny Iida and the Paradise King
+Danny Mann|Dany Mann
+Daphne Hero
+Dark Lord
+Dark Man Shadow
+Dave Alvin and The Guilty Men|David Albert Alvin
+Dave Monks
+Dave Stewart & His Rock Fabulous Orchestra
+Dave Stewart & The Spiritual Cowboys|Dave Stuart & Spiritual Cowboys|Dave Stewart, The Spiritual Cowboys
+David "Chico" Ryan|David-Allen Ryan
+David Devant and His Spirit Wife
+David Hanselmann & The Dudes
+David Thomas and His Legs
+David Thomas and Two Pale Boys
+Davie Jones & The King Bees|The King-Bees
+Dawn Of The Hero
+Day Old Man
+Day Warren and his Hot R&R Band
+Dead Cowboy's Sluts
+Dead End Boys
+Dead End Heroes
+Dead Heroes Club
+Dead King's Peace
+Dead Lord
+Dead Man
+Dead Man in Reno
+Dead Man Ray
+Dead Man Risen
+Dead Man Standing
+Dead Man Tells
+Dead Man Walking
+Dead Man Winter
+Dead Man's Band
+Dead Man's Chest
+Dead Man's Couch
+Dead Man's Dream
+Dead Man's Eyes
+Dead Man's Grief
+Dead Man's Hat
+Dead Man's Hill
+Dead Man's Party
+Dead Man's Shadow|Deadmans Shadow
+Dead Man's Switch
+Dead Man's Whiskey
+Dead Men Dreaming
+Dead Men Walking
+Dead Moon Lizard Kings
+Dead Sons
+Deadstring Brothers|The Deadstring Brothers
+Deaf Blokes
+Dear Boy
+Dear Mr. President
+Dear Mr. Time
+Death Monk
+Dee Dee King
+Deer Lord
+Delbert McClinton & Self-Made Men
+DELICATE BOYS
+Delphina Kings
+Demon & Wizard
+Demon King
+Den 12. mann
+Denny Guy
+Depiction of Man
+Deposed King
+Der durstige Mann
+Der Elektrische Mann
+Der feine Herr Soundso
+Der Herr Specktacoolär
+Der Moderne Man
+Des Garçons Ordinaires
+Des Man DeAblo
+Des Man Telers
+Desert Lord
+Destroy Boys
+Destruction of a King
+Devushkin Son
+Di Maggio Brothers
+Diagram Brothers|Diagram Bros
+Diaz Brothers
+Dice & The Acid Warrior Lord
+Dick Cowboy|迪克牛仔
+Dick Dale and His Del-Tones|Dick Dale & His Del-Toness|Dick Dale & The Del Tones
+Dick Dynamite and His Hot Lips|Cumulus
+Die Duke$ of the Mist|Dukes of the Mist
+Die Eis Boys
+Die, Emperor! Die!
+Die Liga der gewöhnlichen Gentlemen
+Die Like Gentlemen
+Die Männer
+Diesel Boy
+Diesel Dudes
+Diesel King
+Dildo Brothers
+Dileep Mann
+Dim Lords
+Diminished Men
+Dimmornas Bro
+Dinos Boys
+Dirt Wizard
+Dirty Kings
+DIRTY OLD MEN
+Dirty White Boy
+Dirty Work of Soul Brothers
+Discharming man
+Disco Tex and His Sex-O-Lettes|Disco Tex & His Sex|Disco Tex and the Sexo-Lettes
+Diss Guy
+Distant Brothers
+Ditch Wizard
+Dizzy Man's Band|The Dizzy Man's Band
+DJ Lord|Lord Aswod
+Doctor Father
+Doctor NoBot and His Anti-Automatons
+Dog in a Boy Suit
+Dog Lord
+Dog The Duke
+Dollar Bill and His One Man Band|Dollar Bill|Ian Bowerman
+Dollarstore Cowboys
+Don Lang and His Frantic Five|Don Lang & The Frantic Five
+Donald King With the Four Juniors and the Five Jays
+Donna Dunne & The Mystery Men
+Donny And The Mod Men
+Donut Lord
+Down Among the Dead Men
+Downfall of Mankind
+Downtown Boys
+Dr. Geek and The Cult of Men
+Dr. Snout & His Hogs of Rhythm
+Drafi Deutscher and His Magics|Drafi Deutscher's Magics|The Magics
+Drag King
+Dragon Lord|Dragonlord
+Dream Brother
+Dreamer & Son
+Dreamer Boy
+Dressed Like Boys
+Drgn King
+Drinking Boys and Girls Choir
+Dropout Kings
+Drowned Men
+Druid Lord
+Drunk Dad
+Drunk Motorcycle Boy
+drunk uncle
+Drunken Marksman
+Duane Eddy & His Orchestra
+Duane Eddy and His Rock-A-Billies|Duane Eddy and His Rockabillies
+Duck. Little Brother, Duck!
+Dude Aeronomy|Aeronomy
+Dude Jams
+Dude Love
+DUDE, MY DUDE
+Dude York
+DUDES
+Dudes Die
+DUKE|AnnNa
+Duke Evers
+Duke Garwood
+Duke Gray|Duke GrayFox
+Duke Jean Lee|이덕진
+Duke Jupiter
+Duke Nukem Forever|DNF
+Duke of Burlington
+Duke Squad
+Duke Yoni
+Dum Dum Boys
+DumDum Boys
+DUMP HIM
+Dust Lord|Dustlord
+Dustin Douglas & The Electric Gentlemen
+Dustman From Space
+Dusty Gray & His Rough Ridin' Ramblers
+Dutch Uncles
+Duvalby Brothers
+Dying Wizard
+Dylan Sevey & The Gentlemen
+Dynamite Boy
+Dysnea Boys
+Earl King|Early King|Earl King Johnson
+Early Man
+Earth Boy
+Eastside Boys
+Easy Big Fella|East Big Fella
+Ed Mann|Edward L. Mann, Jr.
+Eddie Bartell And His Dukes Of Rhythm
+Eddie King
+Eddie Reynolds and His Band
+Édouard Nenez et les Princes de Bretagne|Edouard Nenez & Les Princes De Bretagne|Edouard Nenez
+ee:man
+Eero Raittinen & The Noisy Kinda Men
+Egoist for Men
+Eh! Geoff Mann Band|A Geoff Mann Band|Eh!
+Eight Foot Manchild
+El Fantástico Hombre Bala
+El Hombre Burbuja
+El hombre de Pekín
+El Hombre Gancho
+El Hombre Linterna
+El Hombre Misterioso
+El Hombre Trajeado
+El Mister y los Marsupiales Extintos
+Elder Brother
+Electric Monk
+Elektrick Mann|Elektrickmann
+Eleventh He Reaches London
+Elias Rahbani and His Orchestra
+Ella & The Boys
+Emerald Lord
+Emmy Lou and the Rhythm Boys
+Emperor Belsebub
+Emperor Chung
+Emperor Guillotine
+Emperor Magus Caligula
+Emperor of Ice Cream
+Emperor X|Chad Matheny
+End of Mankind
+Enemy of Man
+Eric Sandmark and his Rumblers
+Eric Winstone & His Orchestra
+Esko Järvelä Epic Male Band
+Estes Brothers
+Eternal Boy
+Eternal Lord
+Every Good Boy
+Every Man and His Llama
+Every Man for Himself
+Every Man's Hero
+Every Mother's Son
+Evil Daddy Dirt
+Evoke Thy Lords
+Ex-Boyfriends
+Exit the King
+Expanding Man
+Extinction of Mankind
+F. D. Johnson and the Missouri Valley Boys|Frank Johnson And The Missouri Valley Boys
+Face Down Hero
+Fairchild Brothers
+Faith. No Man.
+Fake Boyfriend
+Fall of Man
+Falling Man
+False Brother
+family guy death scene comp
+Family Man
+Famous Boyfriend|The Famous Boyfriend
+Fang Wizard
+Fat Boy Delirium
+Fat Guy Wears Mystic Wolf Shirt|FGWMWS
+Fat Man Waving
+Father
+Father Befouled
+Father Deer Hands
+Father Dionysios Tabakis|π. Διονύσιος Ταμπάκης
+Father Figure
+Father Flamethrower
+Father Hennepin
+Father Ignorant
+Father Merrin
+Father Moo & The Black Sheep
+Father Moon
+Father Murphy
+Father of a Thousand Kids
+Father of Peace
+Father Pat Berkery
+Father Saturnus
+Father Sky
+Father Sky Mother Earth
+Father, Son, and the Holy Ghost
+Father Yod and the Source Family
+Father Yod and the Spirit of '76
+Fathers
+Fathers Day
+Father's Face
+Father's Milk
+Fats and His Cats
+Favourite Sons
+Fear of Little Men
+Fear of Men
+Fear the Lord
+Felicity Groom|Flick Groom
+Feral Lord
+Fifth Hour Hero
+Fight For Another Hero
+Filth of Mankind
+Filth Wizard
+Finchley Boys
+Fiori del Male
+Fire Man
+First Boy on the Moon
+First Men On The Sun
+Fisherman
+Fisherman's Horizon
+Fisted Mister
+Five Hungry Men
+Five O'Clock Heroes|The Five O'Clock Heroes|Five O'Clock Heros
+Flash Boys
+Florida Man
+Flying Balalaika Brothers
+Flying Dutchman
+Flying Matchstick Men
+Fog Father
+Folkes Brothers|The Folkes Brothers|Folkes Bros
+For Her I Can Be a Hero
+For I Am King|FIAK
+Forest King
+Forever Kings
+Forgotten Boys
+Forgotten King
+Fortunate Son
+Fortunate Sons
+Founding Fathers
+Four Day Hombre
+Four Minute Man
+Fragment King|壊れた王
+Frampton Brothers|The Frampton Brothers
+Francisco, el Hombre
+Francisco the Man
+François Guy
+Frank Hunter and His Orchestra
+Frankfurter Jungs
+Frankie and His Fingers
+Frankie and the Pool Boys
+Frankie Stein and His Ghouls
+Fred Flintstone and His Bedrock Beaters
+Fred i Son
+Freddie Bell & the Bell Boys|Freddy and Bell Boys|Freddie Bell & the Bellboys
+Freedom for King Kong|Marche ou Reve
+French Cowboy
+Friar Tuck & His Merrymen
+Fried Man
+Fugitive Wizard
+Funky Kings|Jack Tempchin and Funky Kings|The Funky Kings
+Funky Winston & His Individually Wrapped Fruit Pies
+Future Heroes
+Future Kings of Spain
+Future Old People Are Wizards|FOPAW
+Fuzz Lord
+FVCKN GUYS
+Gabriel Guy
+Gage Saylor and the Creekside Boys
+Gal & Lad
+Galactic Cowboy Orchestra
+Galileo Brothers
+Gang Wizard
+Ganimian & His Orientals
+Garbo's Celluloid Heroes
+Garçon fatal
+Garçons
+Garçons Coiffeurs
+Garlic Kings
+Garry Sherman & His Orchestra|Orquesta Garry Sherman|Orchestra Garry Sherman
+Gasoline Girls & Petrol Boys
+Gaston Bros
+Gathering of Kings
+Gay Cowboys in Bondage
+Gay Cum Daddies
+Gay Dad
+Gear Daddies
+Gee Bros|Geebros|The Goldstar Brothers
+Gem Boy|GemBOY
+Gene and The Gents
+Gene La Marr & His Blue Flames|Gene La Marr & The Blue Flames|Gene Lamarr and His Blue Flames
+Gene Summers & His Rebels
+Gene Vincent & His Blue Caps|Gene Vincent & the Blue Caps
+General Men
+Generous Men
+Gent
+Gentleman In War
+Gentleman Jesse|Gentleman Jesse Genteel
+Gentleman Jesse and His Men
+Gentleman Jim Mealey
+Gentleman Reg|Gentlemen Reg
+Gentleman Surfer
+Gentlemen Afterdark|Gentlemen After Dark
+Gentlemen Against Greed
+Gentlemen and Scholars
+Gentlemen Bleu
+Gentlemen Duke
+Gentlemen Hall
+Gentlemen of Horror
+Gentlemen of Japan
+Gentlemen of Verona
+Gentlemen Rogues
+Gentlemen Wild|The Gentlemen Wild
+Gents
+Geoff Mann
+George Duke vs E-S/L
+Get Him Eat Him
+GG King
+Ghost King
+Ghosts of Men
+Ghosts of Modern Man
+Giant Waste of Man
+Gibby Haynes and His Problem
+Gibson Bros.
+Gibson Brothers|The Gibson Brother|The Gibson Brothers
+Gill Brothers Band
+Girl/Boy|girlboy
+Girl Boy Moog
+Girlfriends and Boyfriends
+Glenn Honeycutt & The Poor Boys
+Glitter Wizard
+Glory Boys
+G'Nee and Her Kings
+Go West Young Man
+God Fires Man|Fires
+God Grows His Own
+God's Boyfriend
+GOMES THE HITMAN
+Good Boy
+Good Dog Happy Men|Good Dog Happy Man
+Good Looking Son
+Goodbye, Kings
+Goodtime Boys
+Gorilla Wizard
+Goy Boy McIlroy
+Gral Brothers
+Grammar Boys
+Gramma's Boyfriend
+Grandad Roberts and His Son Elvis|Grandad Robert And His Son Elvis
+Grandma's Boys
+Grandpa Candys|Čikine Bombone
+Grandpa Jack
+Grandpa's Ghost
+Grandpa's New Boyfriend
+Graves for The Fathers
+Great British Heroes|GBH
+Great Grandpa
+Great King Rat
+Greater Is He
+Green Head Man|Greenhead Man
+Green King
+Gregory Pepper & His Problems
+Groom
+Groom the Giant
+Groove Kings|The Groove Kings
+Grub Lord
+Guardians of Mankind
+Guillermo Scott Herren|Scott Heren
+Guitar Heroes
+Gully Boys
+Guy Allison|Guy Allison Steiner
+Guy and Yahel|גיא ויהל
+Guy Aubin
+Guy Blackman|This Side Of Bearable
+Guy Blakeslee
+Guy Carondel
+Guy Chadwick
+Guy Darrell
+Guy de Simpele|De Simpele
+Guy Fixsen
+Guy Forsyth|The Guy Forsyth Band
+Guy Fox
+Guy Gualtieri|Gual
+Guy Hatton
+Guy Jackson
+Guy King
+Guy Lacey
+Guy LeBlanc
+Guy Maddison
+Guy Manning
+Guy Mazig|גיא מזיג
+Guy McCoy Tormé|GMT
+Guy McDonough|Guy Gillis McDonough
+Guy Metcalfe
+Guy Mitchell|Guy Mitchel|Guy Michell
+Guy Moon|Guy Vernon Moon
+Guy Rhodes and The New Expressions
+Guy Skornik|Guy Jacques Skornik
+Guy Smiley
+Guy Speranza
+Guy Wathelet
+Guy's Family|ガイズファミリー
+Gypsy Wizard Queen
+Hairless Monk
+Hal Peters and his String Dusters
+Hal Peters and his Trio
+Halbstarke Jungs
+Half Brother
+Half Hearted Hero
+Half Man
+Halfway Kings
+Hammer King
+Handsome Hank and His Lonesome Boys|Handsome Hank and the Lonesome Boys
+Hang Him to the Scales
+Hangman
+Hangman Jury
+Hangman's Blood
+Hank and His Milkmen
+Hanson Brothers
+Happy Dead Man
+Happy Death Men
+Hardly Boys
+Hardly Heroes
+Harry Fontana and The Tennessee Tone Boys
+Harvest Sons
+Hats Off Gentlemen It's Adequate
+Hauli Bros|The Hauli Bros
+Have No Heroes
+Have You Seen This Boy
+hay king
+Haynes Boys
+He
+He 5
+He 6|히식스
+He Called Himself Jesus
+He Dark Age
+He Exists to Tempt Humans Toward Evil
+†he First Child|The First Child|REI
+He Is Watching Over Us
+He Is We
+He Knows|Form Subtract
+He Must Be Asleep
+He Said
+He Was a God
+He Was an Artist, She Was a Carpenter
+He Was Eaten by Owls
+He Who Would Swallow God
+He Whose Ox Is Gored
+He Yong|何勇
+Headless Heroes
+Heart Attack Man
+Heart of Man
+Hearts of All Men
+Heathen Kings
+Heavy Lord
+Henchman
+Henry Cording and His Original Rock and Roll Boys|Henry Cording with Big Mike and His Parisian Rockets|Henri Salvador et ses Rock and Roll
+HER & Kings County
+Here Lies Man
+Here's to the Heroes
+Herman Brood & His Wild Romance|The Wild Romance|Wild Romance
+Herman the German & Das Cowboy
+HERO
+Hero Destroyed
+Hero Dishonest
+Hero Fisher
+Hero Jr.
+Hero Magnus
+Heroes
+Heroes and Villains
+Heroes & Zeros|Heroes & Zeroes
+Heroes Are Forever
+Heroes Fall Last
+Heroes for Hire
+Heroes for Sale
+Heroes in the Snow
+Heroes Like Villains
+Heroes of Forgotten Kingdoms
+Heroes of Switzerland
+Heroes Of The Gauntlet
+Heroes Wear Red
+Hero's Fate
+Herr Container
+Herr der Qual
+Herr D.K.
+Herr Flamingo
+Herr Geisha & The Boobs
+Herr General
+Herr Jazz
+Herr Marmelad & hans skorpor
+Herr Nilsson
+Herr Paulsen und das Zeitproblem
+Herr Schmidt
+Herr Schwers
+Herr Simon Klemp|Simon Klemp
+Herren
+He's Dead, Jim
+He's My Brother She's My Sister
+He's Turning Blue
+Hey Mister!
+High School Football Heroes
+High Tone Son of a Bitch|HTSOB
+Him Kerosene
+Hipster Daddy-O & The Handgrenades|Hipster Daddy-O & The Hand Grenades|Hipster Daddy-o
+HIS
+His Boy Elroy
+His Clancyness|Jonathan Clancy
+His Electro Blue Voice
+His Hero Is Gone
+His Lordship
+His Masters Voice
+His Mischief
+His Name Is Alive|HNIA|Dead His Name Is Alive
+His Statue Falls
+His Witness
+Hitman
+Hitman's Heel
+Hitmen 3
+Hockey Dad
+Hogan's Heroes
+Hollie Helloms and The Rhythm Kings
+Hollow Boys
+Holocaust Lord
+Holsteiner Jungs
+Holy Boy|Victor Oluchukwu Ignatius
+Holy Sons
+Hombre 2000
+Hombre Malo
+Home Town Hero|Under the Influence of Giants
+Homem de Pedra
+Homem Em Catarse
+Homem Mau
+Hometown Heroes
+HOMME BLEU
+Honey & B-Boys
+Honey Boy
+Honeymoon Cowboys
+Hoodoo Lord
+Horny Hank and His Honky Handyman-Men
+Horse Lords
+Hosoi Bros
+Hosts of Lord
+House of Brothers
+House of Heroes
+Huey "Piano" Smith & His Clowns|Huey Smith 'Piano' & the Clowns|Huey 'Piano' Smith
+Humphrey Lyttelton and His Band
+Hunched Man
+Hundred Year Old Man|HYOM
+Hunx and His Punx
+Hurry Up, Brothers
+Husband
+husband&wife
+Husbands
+Husbands N Knives|Husbands and Knives
+Husky Boys
+Hyro the Hero|Hyron Fenton|Hyro da Hero
+I Am King
+I am no hero
+I Hate Heroes
+I Was a Cosmonaut Hero
+Ice Cream Boy
+Iceman Furniss Quartet
+Icky Boyfriends
+Icy Men
+Idiot Son
+Idle Sons
+If Heroes Should Fail
+II Guys from Petra
+Ike Turner & the Kings of Rhythm|Ike & Tina's Kings of Rhythm|Ike Turner's Kings of Rhythm
+Illustrated Man
+Incest Brothers
+Indus Valley Kings
+Insecure Men
+Intergalactic Funk Cowboy
+International Playboys|インターナショナル・プレイボーイズ
+Invisible Boy
+I.P. Son Group
+Iron Duke
+Iron Man
+Isle of Man
+It Boys!
+Italian Boyfriend
+Ivan King
+J. Mann
+J. Spaceman
+Jack the Lad
+Jackey Yoshikawa and his Blue Comets|ジャッキー吉川とブルー・コメッツ
+Jackie Brenston & His Delta Cats|Jackie Brenston and His Delta Kings|Jackie Brenston & The Delta Cats
+Jacquire King|Jaquire King
+Jacuzzi Boys
+Jade Emperor
+Jake Brennan and the Confidence Men
+Jake Calypso and His Red Rod
+James King and the Lonewolves|James King and the Lone Wolves
+James Mathus and His Knockdown Society|James Mathus Knockdown Society
+Jane Bond and The Undercover Men
+Jane Rose and The Deadend Boys
+Janne Haavisto & The Shubie Brothers
+Jarkka Rissanen & Sons of the Desert
+Jason Guy Smiley
+Jayne Huntsman
+Jean Daddy
+Jean Guy Lacroix
+Jean-Guy Ruff
+Jean-Luc Verna & ses Dum Dum Boys
+Jeannie & Her Boyfriends
+Jeff Mann
+Jerry Cole & His Spacemen
+Jerry Jerry & The Sons of Rhythm Orchestra
+Jerry King & the Rivertown Ramblers
+Jesse James and His Gang
+Jesus and His Judgemental Father
+Jesus Sons
+Jet Boys
+Jever Mountain Boys
+JILL-PRINCE
+Jim Scaparotti and TINMAN Project
+Jimmie Haskell & His Orchestra
+Jimmy & the Boys
+Jimmy Keith and His Shocky Horrors
+Jimmy Stayton and His Rocka-Bye Band|Jimmy Stayton with Morton & Honey
+Jimmy Winston & His Reflections
+Joe King
+Joe "King" Carrasco|Joseph Charles Teutsch
+Joe "King" Carrasco and El Molino
+Joe "King" Carrasco and The Crowns|Joe King Carrasco y las Coronas
+John Cate & The Van Gogh Brothers
+John Fahey & His Orchestra
+John Foreman
+John Fred & His Playboy Band|John Fred & Hiss Playboy Band|John Fred & the Play Boy Band
+John King|John Robert King|J. King
+John Lewis and His Rock and Roll Trio
+John Mann|John Fraser Mann
+John McDonald and the Mango Men
+John Schooley and His One Man Band
+John the Postman|Jonathan Ormrod|Jon the Postman
+Johnny and His Cellar Rockers
+Johnny and The G-Men
+Johnny Boy
+Johnny Cyrus and His Band of Ghosts.
+Johnny Dilks & His Visitacion Valley Boys
+Johnny Duncan & His Bluegrass Boys|Johnny Duncan and The Bluegrass Boys
+Johnny Football Hero
+Johnny J & The Hitmen
+Johnny Jones & The King Casuals
+Johnny Keating & The Z Men
+Johnny Law and the Pistol Packin' Daddies
+Johnny Manchild and the Poor Bastards
+Johnny Mastro and Mama's Boys
+Johnny the Boy
+Johnny Watson & His Night Owls
+Joli Garçon
+Jon King|Jonathan Michael King
+Jon Lord Blues Project
+Jonathan King|Johnathan King|Kenneth George King
+Jonathan Mann|Jonathan Matthew Mann|GameJew
+Jonnata Doll e os Garotos Solventes
+Jonny Nero Action Hero
+Jools Holland and His Millionaires
+Jools Holland & His Rhythm & Blues Orchestra|The Rhythm & Blues Orchestra|Jools Holland, his Rhythm & Bl
+Jordy King
+Jorma Kalenius & His Rock Devils|Jorma Kalenius orkestereineen
+Joseph Boys
+Juan Son
+Julia Hummer and Too Many Boys|Julia Hummer
+Julian LORIAN Prince|LORIAN
+Juliano Son
+July for Kings
+Jung Hyun and the Men|Shin Joong Hyun and the Men|Shin Jung Hyun and the Men
+Junge Dichter und Denker|JDD/Junge Dichter und Denker|JDD
+Junge Römer
+Jungle Brothers|Jungle Brothers -BF we house U|The Jungle Brothers
+Junk Son
+Kal Mann|Kalman Cohen
+Kåre & the Cavemen
+Karel Duba & His Big Beat Band|Karel Duba Orchestra|Orchestr Karla Duby
+Karl Groom
+Kate Tucker & the Sons of Sweden
+Kay Kay and His Weathered Underground
+Keene Brothers
+Keisuke & The Pin Boys Kuwata|桑田佳祐 & The Pin Boys
+Keminova Cowboys
+Kenny and Moe (The Blues Boys)
+Kentucky Boys
+Ketamine Wizard
+KEVIN MF KING
+Kevin Short & His Privates
+Kid Brother Collective
+KID KING|孩子王
+Kill the Con Man
+Kill the Man Who Questions
+Kill the sound guy
+Kill Your Boyfriend
+Killer Kings
+King Adora
+King and Queen of the Losers|KAQOT
+King Apathy|Thränenkind
+King Apparatus
+King Automatic
+King B-Rap|Tommy Falk
+King Bastard
+King Bee
+King Billy & The Marvelous
+King Biscuit
+King Biscuit Boy|King Biscuit Boy with the Ronnie Hawkins Band|King Biscuit Boy & The Ronnie Hawkins Band
+King Bison
+King Black Acid|King Black Acid and The Womb Star Orchestra
+King Blank
+King Bolete
+King Bong
+King Botfly
+KING BROTHERS
+King Brown
+King Buzzo
+King Calo Destroyer of Ships
+King Can
+King Candy
+King Cannons
+King Capisce
+King Catalyst
+King Catfish
+King Champion Sounds
+King Changó
+King Chiefs
+King Cig
+King Cobb Steelie
+King Coleman|Carlton Coleman
+King Company
+King Conquer
+King Creature
+King Crow
+King Cruel
+King Curtis & The Noble Knights
+King Deuce
+King Devil
+King Dick
+King Django
+King Drapes
+King Drive
+King Dude
+King Dunn
+King Earl Boogie Band
+King Ebu
+King Ern
+King Father Baboon
+King Fear
+King for a Day
+King Fossil
+King Fox
+King Friday
+King Furia
+King Gambrinus
+King George Discovery
+King Goat
+King Gorm|Gorm
+King Grey
+King Hannah
+King Harry
+King Harvest
+King Hatreds
+King Heathen
+King Heavy
+King Hobo
+King Howl|King Howl Quartet
+King Hüsky
+King Jack
+King James
+King Johnson
+King Køng
+King Karma
+King Karoshi
+King Khan|King Khan & His Lonesome Guitar|Blacksnake
+King Khan and the Shrines|King Kahn & the Shrines|King Khan and His Sensational Shrines
+King King
+King Kong
+King Kong 4
+King Kong Meuf
+King Kong Paradise|キング・コング・パラダイス
+King Kongs Deoroller
+King Krab
+King Krill
+King Krule
+King Legba & The Loas
+King Liar
+King Lizard
+King Llama
+King Loser
+King Louie
+King Louie One Man Band
+King Lui van Beethoven
+King Ly Chee
+King Mafrundi
+KiNG MALA|Areli Castro
+King Mammoth
+King Mastino
+King Me
+King Medicine
+King Midas
+King Misfit
+King Missile|King Missle|Dog Fly Religion
+King Moon and the Purple Tongues
+King Moonracer
+King Mothership
+King Mountain
+King Muff
+King Never
+King Niko
+King Nine
+King Nun
+King of Agogik
+King of Asgard
+King of Band
+King of Cats
+King of Clubz
+King of Conspiracy
+King of Culture
+King of Darkness
+King of Fools
+King of Foxes
+King of Hawaii
+King of Hearts
+King of Heck
+King of Kings
+King of None
+King of Nostalgia
+King of Nowhere
+King of Prussia
+King of Spain
+King of Tangents
+King of the Clowns
+King of the Dead
+King of the Slums
+King Of The World
+King on the River
+King Orange
+King Parrot
+King Phantom
+King Pink
+King Pleasure and the Biscuit Boys
+King Potenaz
+King Prawn
+King Princess|Mikaela Mullaney Strauss|Mikaela Straus
+King Punch
+King Putreak
+King Raam
+King Richard and The Knights
+King Richard's Sunday Best
+King Rocko Schamoni and the Explosions
+King Salami and The Cumberland Three
+King SandBox
+King Satan
+King Size|KingSize
+King Size Dick|Heinz Ganss|Kingsize Dick
+King Size Taylor and the Dominos|King Size Taylor and the Dominoes|Kingsize Taylor and the Dominos
+King Sized Pegasus
+King Slender
+King Snake Roost
+King Sound Quartet
+King Sparrow
+King Stingray
+King Straggler
+King Strang
+King Suffy Generator
+King Swamp
+King Tears
+King Theta
+King Tide
+King Trigger
+King Tuff
+King Tuts Revenge
+King Vulture
+King Wadada
+King Washington
+King Weasel
+King Weird
+King Whisker
+King Who
+King Wilkie
+King Wine
+King Witch
+King Woman
+King Wraith
+King Yosef|Tayves Yosef Pelletier
+King Zebra
+King Zog
+Kings
+Kings and Associates
+Kings and Comrades
+Kings & Pills
+King's Brothers
+King's Call
+King's Command
+Kings Destroy
+King's-Evil
+King's Girls
+Kings Kaleidoscope|Kings (MHM)
+Kings of Belgium
+Kings of Chaos
+Kings of Convenience|Kings of Convinience|King of Convenience
+Kings of Dark Disco
+Kings of Deceit
+Kings of Edelgran
+Kings of High Iron
+Kings Of Hong Kong
+Kings of Mercia
+Kings of Mississipi
+Kings of Modesty
+Kings of Rock
+Kings of Strings
+Kings of the Beach
+Kings of the Fucking Sea
+Kings of the Sun
+Kings of the Valley
+Kings Road
+King's Row
+King's Tonic
+Kings Winter
+Kisses for Kings
+Kit Mann
+Kitschen Boy
+Klak!son|Klakson
+Knauer Brothers
+Knife Man
+Knockout Kings
+KNOW MEN
+Konrad Plaickner & His Orchestra
+Krooked Kings
+Kr'shna Brothers
+Kukushkin son|Кукушкин сон
+Kult of The Wizard
+Kuśka Brothers
+L.A. Slum Lords|L. A. Slum Lords
+LAD|ラッド
+Lady Sir
+Ladyboy
+Lager Boys
+Lager Lads
+Lagoon Cowboys
+Lance King
+Larry and His Flask
+Larry Gatlin & the Gatlin Brothers Band|Larry Gatlin & the Gatlin Bros. Band|Larry Gatlin & the Gatlin Band
+Larry Williams and His Band
+Larry Wish & His Guys
+Laser the Boy
+Lassie n the Lads|LASSIE'N THE LADS
+Last Boy
+Last Breath Of Man
+Last Man in Europe
+Last Man Standing
+Last Son
+Last Years Hero
+Latin Playboys|The Latin Playboys
+Latvala Bros
+Laurence and the Slab Boys
+Law Of Man
+Lazer Boy
+Lazy Man's Load
+Le Coeur des Garçons
+Le King Set
+Le Man avec les lunettes
+Le Petit Prince
+Le Prince Harry
+Le Prince Miiaou|Maud-Élisa Mandeau
+le son de l'os
+League of XO Gentlemen
+Leather Daddy
+Lee Allen & His Band
+Lee Chubby King
+Left Brothers
+Lemon Boy
+Lena & The Slide Brothers
+Leo and the Dude
+Leonardo and His Impeccable Six
+Leopold and his Fiction
+Les Bon Hommes
+Les Cowboys étanches
+Les Fancy Boys|Fancy Boys|The Fancy Boys
+Les Garçons
+Les Garçons Bouchers
+Les Garçons Sauvages
+Les Mann
+Les Playboys
+Les Poubelles Boys
+Leslie Pereira & The Lazy Heroes
+Lesser Men
+Lewis Foreman|Hank Foreman
+Liege Lord
+Life of a Hero
+Lightnin' Guy
+Lightning Beat-Man
+Lightning Beat-Man & The Never Heard of 'Ems
+Like a Stuntman
+Likely Lads
+Lil' Boys Blue
+Lilac Boy
+Lilac Kings
+Link Wray & His Raymen|Ray Vernon & The Raymen|Link Wray & His Wraymen
+Linus and His Band
+Lionell Horrowitz and his Combo|Lionel Horrowitz and His Combo
+Lisa Mann
+Little Aron & The East Side River Boys
+Little Boy Blue & The Blue Boys
+Little Brother
+Little Fella
+Little Freddie King
+"Little Guy" & The Giants
+Little Man
+Little Man Tate
+Little Tony & His Brothers
+Lluvia De Heroes
+Local Hero
+Local Heroes SW9
+Local Mad Man
+London Cowboys
+Lonely Boy
+Lonely Kings
+Lonely London Lad
+Lonesome Cowboy Bill
+Long Boy
+Long Gone Daddy-O's
+Lonnie Donegan & His Skiffle Group|Lonnie Donnegan and his Skiffle Group|The Lonnie Donegan Skiffle Group
+Lonsdale Boys Club
+LOOK LOOK (dancing boys)
+Loonatic Son
+Lord 13
+Lord Agheros
+Lord Ahriman
+Lord Almighty
+Lord Astaroth
+Lord Bane
+Lord Bendtner
+Lord Beverly Moss & The Mossmen
+Lord Bishop Rocks
+Lord Black Death
+Lord Blasphemate
+Lord Brain
+Lord Buffalo
+Lord by Fire
+Lord Crow
+Lord Cut-Glass
+Lord Dahu
+Lord Dent & His Invaders
+Lord Distortion
+Lord Divine
+Lord Dying
+Lord Elephant
+Lord Ellis
+Lord Eva Braun
+Lord Fist
+Lord Flimnap
+Lord Foul
+Lord Fowl
+Lord Gasp
+LORD GAUDY|GAUDY|Jarrett El
+Lord Goblin
+Lord Gore
+Lord Gorgoroth
+Lord Gryphus
+Lord Gulliver
+Lord Helmet
+Lord Horoz
+Lord Howler
+Lord Humungus
+Lord Huron
+Lord Impaler
+Lord John White
+Lord Kaos
+Lord Kesseli and the Drums
+Lord Ketil
+Lord Kinbote
+Lord Loud
+Lord Luther
+Lord Machino
+Lord Mantis
+Lord Montague
+Lord Mortvm
+Lord Mountain
+Lord of Confusion
+Lord of Depression
+Lord of Doubts
+Lord of Mercy
+Lord of Mushrooms
+Lord of Pagathorn
+Lord of Putrefaction
+Lord of Solitude
+Lord of the Grave
+Lord Of The Void
+Lord of Tigers
+Lord of War
+Lord of Word and the Disciples of Bass
+Lord Phobos
+Lord Piggy
+Lord Poozix
+Lord Protector
+Lord Rot
+Lord Seth
+Lord Sin
+Lord Snow
+Lord Sonny the Unifier
+Lord Sterling
+Lord Summerisle
+Lord Sutch & Heavy Friends
+Lord Swans
+Lord Sword
+Lord Tanamo|Lord Tanimo
+Lord Tim|Tim Grose|Tim Ian Grose
+Lord Tracy
+Lord Troy
+Lord Vader
+Lord Vampyr|Alexander Lord Vampyr|Alex Lord Vampyr
+Lord Vampyr's Shadowsreign|Shadowsreign
+Lord Vapour
+Lord Velvet
+Lord Vicar
+Lord Vigo
+Lord Volture
+Lord Woland
+Lord Worm
+Lord Wrought
+Lord Youth
+Lords
+Lord's Family
+Lords of Acid|The Lords of Acid|LoA
+Lords of Beacon House
+Lords of Bukkake
+Lords of Decadence
+Lords of Dust
+Lords of Flesh
+Lords of Form
+Lords of Fuzz
+Lords of Light
+Lords of Lightspeed
+Lords of Mace
+Lords of Meat
+Lords of NWOBHM
+Lords of October
+Lords of Quarmall
+Lords of Salem
+Lords of Surf
+Lords of the Crimson Alliance
+Lords of the Mountain
+Lords Of The Northern Sky
+Lords of the Opium Church
+Lords of the Stone
+Lords of the Trident
+Lords of the Void
+Lords of Venus
+Los Apson Boys
+Los Chicos
+Los Crazy Boys
+Los Gibson Boys
+Los Hombres Del Diablo
+Los King's Boys
+Los Males del Mundo
+Lost Boys
+Lotto King Karl
+Lotto King Karl & Die Barmbek Dream Boys|Lotto King Karl & Die Barmbek Dreamboys
+Lotus Emperor
+Louis Jordan and His Tympany Five|Louis Jordan And His Tympani Five|Louis Jordan & the Tympany Five
+Louis Prince
+Loveless Sons
+Luc Hoffmann And His Orchestra
+Luc Hoffmann et son Orchestre
+Lucky Boys Confusion
+Lucy Kruger & The Lost Boys
+Luis Enriquez and His Electronic Men
+Luiz Fireball & The Good Lookin' Boys
+Luke Winslow-King
+LUNA & The Gents
+Lust of Men
+Lynn Pratt and His Rhythm Cats
+Machine Men
+Machines of Man
+Macho Boys
+Macho Man Randy Savage|Randy Savage|Randy Mario Poffo
+Mack Stevens and The Red Light Boys
+Mad Man Sugar
+Mad Man's Milk
+Mad Men
+Mad Monks
+Mad Show Boys
+Madman
+Madman's Lullaby
+Maffia Mr Huws
+Maggot King
+Magic Man
+Magick Brother & Mystic Sister
+Magick Brothers
+Mailman
+Mailman Land
+Make His Ribs Show
+Make Way for Man
+Male
+Male Blonding
+Male Bonding
+Male Factors
+Male Slut
+Mama's Bad Boys
+Mama's Boys
+Mammoth Weed Wizard Bastard|MWWB
+Man Alive
+Man Among Wolves
+Man as Plague
+Man Bai
+Man Called Shadow
+Man Can't Fly
+MAN-CAT
+Man Daitõrgul
+Man Doki Soulmates|ManDoki Soulmates
+Man Down
+Man eat Grass
+Man-Eaters
+Man Eating Lion
+Man Factory
+Man Forever
+Man From Missouri
+Man From Reno
+Man Go Fish
+Man Has a Mania
+Man in Gray
+Man in the Woods
+Man Is Not a Bird
+Man-Ka-Zam
+Man Klan
+Man Made
+Man Made Machine
+Man Made Origin
+Man Maid
+Man May Be
+Man Mountain
+Man Must Die
+Man o' Moon Faces
+MAN OF A THOUSAND FACES
+Man of Kin
+Man of Moon
+Man of Steel
+Man of the Year
+Man Oh Man!
+Man on Fire
+MAN ON MAN
+Man or Astro-man? Clone Project Alpha
+Man or Astro-man? Clone Project Gamma
+Man Or Maker
+Man Random
+Man Ray
+Man Scouts of America
+Man Sized Action
+Man Tau
+Man Tee Mans
+Man The Animal
+Man the Change
+Man the Lifeboats
+Man the Machetes
+Man the Mighty
+Man Under Zero Effort
+Man Unkind
+Man Vs. Humanity
+Man Will Surrender
+Man-Witch
+Man With Rope
+Man Without Country
+Man Without Plan|Man Without A Plan
+Man Without Wax
+Man/Woman/Chainsaw
+Man Years
+Manfred Mann Chapter Three|Manfred Mann's Chapter 3
+Manfred Mann's Plain Music
+MAnKInD
+Mankind Is Obsolete
+Mankind Liberation Front
+Mankind Must Be Destroyed
+Mankind's Devastation
+man.machine.industry|Man Machine Industry
+Männer am Meer
+Männer mit Hut
+MANNISH BOYS
+Man's Gin
+Man's Hate
+Man's Ruin
+Marcel et son orchestre|Marcel & Son Orchestre
+March of Heroes
+Marco Prince|Marc Prince|Marc Adjete You Prince
+Marcus King
+Margaret Helen King
+Marginal Man
+Marie et les Garçons
+Marigold King
+Mark Andrews & the Gents
+Mark Burgess and the Sons of God
+Mark Sandman
+Mark Steiner & His Problems
+Marky Ramone and the Speed Kings|Marky Ramone and the Speedkings
+Marmaduke Duke
+Married a Dead Man
+Marrison Duke
+Marrow of Man
+Marti Brom & Her Jet-Tone Boys
+Marty Stuart and His Fabulous Superlatives|Marty Stuart and the Fabulous Superlatives
+Marv Meredith and His Orchestra
+Mary and The Boy
+Mary Boys Band
+Mary King
+Mary Lou Lord
+Masaaki and his All Stars Wagon Hirao|平尾昌晃とオールスターズ・ワゴン|Masaaki Hirao and his All Stars Wagon
+Master Men
+Matchbox Heroes
+Matt Duke
+Matt King
+Matt King & The Dukes of St. Clair
+Matt Papa
+Maxx Mann
+McCauliffe Brothers Band
+me and him call it us
+Me and That Man
+Me vs Hero
+Mean Mr Mustard|Mean Mr.Mustard
+Mecki Mark Men|The Mecki Mark Men
+Medicine Boy
+Medicine Man
+Meet Uncle Hussain
+Meine Herren
+Mellified Man
+Melodicka Bros
+Melting Walkmen
+Melungeon Kings
+Melvern Taylor and His Fabulous Meltones|Melver Taylor and His Fabulous Meltones
+Melvis & His Gentlemen
+me.man.machine
+Memo Boy|Otto Benson
+Memories of a Dead Man
+Memories of an Old Man
+Memory Boy
+MEN|JD Samson & MEN
+Men Among Animals
+Men An Tol|MenAnTol
+Men and Camels
+Men and Mountains
+Men & Volts
+Men as Trees
+Men Eater
+Men From S.P.E.C.T.R.E.|The Men From S.P.E.C.T.R.E.
+Men From Vaikuntha
+Men in Search of the Perfect Weapon
+Men in Uniform
+Men o' Steel
+Men of Courage
+Men of Lake
+Men of Munga
+Men of the Wild Age
+Men of Unitus
+Men Oh Pause
+Men Without Pants|Royal Highness
+Men Women & Children
+Mennen Men
+Men's Recovery Project
+Men's Room
+Menswear|Menswe@r
+Mere Dead Men|M.D.M.
+Mere Man
+Meredith Brothers Band
+Mersey Men
+Messageros Killers Boys
+Metal Boys
+Meteor King
+Michael Bass And His Moderately Sized Orchestra
+Michael Guy Bowman
+Michael Men Project
+Michael's Uncle
+Mickey & The Snake Oil Boys
+Middle Aged Dad Jam Band|MadJam|MADJB
+Middle Brother
+Middleman
+Midwest Kings
+Mighty One Man Band
+Mike Adams at His Honest Weight
+Mike Bonanza & The Trailer Park Cowboys
+Mike Dunn & The Kings of New England
+Mike Furber & The Bowery Boys
+Mike Gent
+Mike Gunther & His Restless Souls
+Mikelangelo & The Black Sea Gentlemen
+Mikey Classic And His Lonesome Spur
+Mild Men
+Milkman
+Milltown Brothers|The Milltown Brothers
+Min & Klina-men|ミン&クリナメン|Min Hisako & Klinamen
+Minimal Man
+Minus Hero
+Minuteman
+Mirrors For Princes|Mirrors 4 Princes
+mis sueños son de tu adiós|mssdta
+Mister
+Mister Beatdown
+Mister Bigglesworth
+Mister Blank
+Mister Bones
+Mister Coffee
+Mister Dickson
+Mister Dude
+Mister Earthbound
+Mister F
+Mister Frizzle
+Mister Goblin
+Mister Heavenly
+Mister Jones
+Mister K.A.|Kristopher Richardson
+Mister Kite
+Mister Lonely
+Mister Loveless
+Mister Mangombia
+Mister Mat|Mathieu Guillou|Mr Mat
+Mister Metaphor
+Mister Milano
+Mister Misery
+Mister Monster
+Mister Moon
+Mister Neutron
+Mister Nobu
+Mister Peculiar
+Mister Pudding
+Mister Reborn
+Mister Risky
+Mister Robot
+Mister Salmon|Mr Salmon
+Mister Susan
+Mister Twister|Мистер Твистер
+Mister X
+Misuzu Boys Chorus|みすず児童合唱団
+Mo Brothers Band
+Mock the Mankind
+Mockingbird Brother
+Modern Brothers|摩登兄弟
+Modern Guy
+Modern Man
+Modern Sons
+Mojo & The Kitchen Brothers
+Mojo Wizard
+Momma's Boy
+Money & The Man
+Money Boy
+Monica + The Shy Boys
+Monk
+Monk & Neagle
+Monk Ernie
+Monk Parker
+Monkey Boy
+Monks of Doom|The Monks of Doom
+Monks of Mellonwah
+Monoxide Brothers
+Monster Dudes
+Montrose Man
+Moon Men
+Moon Mullican and His Showboys
+Moon Wizard
+Möped Lads
+Morbid Wizard
+More Machine Than Man
+Morgue Son
+Mortal Boy
+Moses Metro Man
+Mosquito King
+Mothman
+Mothman and the Thunderbirds
+Moto Boy
+Motor Boys Motor
+Motorcycle Boy
+Mountain Kings
+Mountain Man
+Mountain Men Anonymous
+Mountain Wizard Death Cult
+Movies With Heroes
+Mr.
+Mr Ad Infinitum
+Mr. Airplane Man
+Mr Alien
+Mr. Оч & His Root Boys
+Mr. And Mrs. Muffins
+Mr. Bad Luck
+Mr Bastard
+Mr Ben & the Bens
+Mr Bison
+Mr. Bloe
+Mr Blonde
+Mr. Blotto
+Mr. Bones
+Mr. Boom and the Boomlites
+Mr Booze|MrBooze
+Mr Boris
+Mr. Breathless|Marko Julkunen
+Mr. Brooks
+Mr. Bubble B.
+Mr. Bubble B. and the Coconuts
+Mr. Burns
+Mr. California and the State Police
+Mr. Carnivore
+Mr. Catra|MC Mister Catra|Wagner Domingues Costa
+Mr. Cesar & The Lucha Tones
+Mr. Cheez
+Mr. Crabman and The Seaweeds
+Mr. Crispy
+Mr. Crock
+Mr. D & The Fangs
+Mr. David Viner
+Mr. Day|Mister Day
+Mr. Deadly
+Mr. Death|MrDeath
+Mr. Denim
+Mr Dibs|Jonathan Darbyshire
+Mr Dick and the Flaccid Falangees
+Mr. Dinkles
+Mr. Doctor
+Mr. Dream
+Mr E Bear
+Mr. Ed Jumps the Gun|Mr.Ed Jump the Gun|Mr.Ed Jumps the Gun
+Mr. Ego
+Mr. Elevator & The Brain Hotel|Mr Elevator
+Mr. Epp & the Calculations
+Mr. F
+Mr. Fandango
+Mr. Fastfinger
+Mr Finn
+Mr Fist
+Mr Flood's Party
+Mr Floppy
+Mr. Fox
+Mr. Freak Ska
+Mr Galaxy
+Mr. Gavin's Meat Farm
+Mr. Gerrymanders
+Mr. GetMen
+Mr. Gil
+Mr. GnG
+mr. Gnome
+Mr. Greengenes
+Mr. Grindz
+Mr. Gyn
+Mr Happy Chainsaw
+Mr. Hate
+Mr. Heavy & Ms. Low
+Mr Hilter|Thomas Martiné
+Mr. Husband
+Mr. Hyde
+Mr. Hygh
+Mr International and the Getaway Gang
+Mr Jack
+Mr. Joint
+Mr. Jones and The Previous
+Mr. Kilombo
+Mr. Kite
+Mr. Lawrence|Merry Christmas Mr Lawrence
+Mr. Lewis & the Funeral 5
+Mr Liquorice|Michael John Chown|PK Chown
+Mr. Lucky and the Gamblers
+Mr. Lugosi
+Mr. Ma'am
+Mr. Mallorca
+Mr. Mannequin
+Mr Maps
+Mr Marcaille
+Mr. McMoney
+Mr. Mediocrity
+Mr. Mirainga|Mirainga
+Mr. Morbid & Melph
+Mr. Muthafuckin' eXquire|eXqo Bumaye|eXquire
+Mr Nipples & The Dangleberries
+Mr. Orange Undercover
+Mr. Payday
+Mr. Peppermint
+Mr. Perfect
+Mr. Pilz
+Mr. Plow
+Mr. Pollack
+Mr. Princess
+Mr. Protector
+Mr. Putiferio
+Mr. Quimby's Beard
+Mr R
+Mr. Radio
+Mr. Riopelle
+Mr. Russia
+Mr Sam & The Dednutz
+Mr. Science
+Mr. Shiraz
+Mr Shoes
+Mr. Sirius
+Mr. Smolin|Barry Smolin
+Mr. So & So
+Mr. Softheart
+mr sterile
+mr sterile Assembly
+Mr. Strange
+Mr. Teenage
+Mr. Toad
+Mr. Tube and the Flying Objects
+Mr Twin Sister|Twin Sister
+Mr. Underhill|Mr.Underhill
+Mr. Velocity Hopkins
+Mr. VonTone
+Mr. Walkie Talkie|Mr. Walkietalkie
+Mr. Wallace
+Mr. Weather
+Mr White
+Mr. White Noise
+Mr. Willis of Ohio
+Mr. Wright
+Mr. Wrong
+Mr Wu's Pigs
+Mr. Zero
+Mr. Zippy
+Mr Z'oob|Mr.Zoob
+Mr.82
+Mr.BIRDMAN
+Mr.ChickenHat Timers
+Mr.Deadman
+Mr.FanTastiC
+Mr.Goodbarz
+Mr.Henky
+Mr.Kitty|Mr. Kitty
+MR.Slade
+Mr.unknown
+MS MR|MRMR
+Munetaka Inoue and his Sharp Five|井上宗孝とシャープ・ファイヴ
+Murder King
+Mutant Boy & Solo
+Mutoid Man
+My Brother: The Ocean
+My Brother the Wind
+My Brother's Mother
+My Dad
+My Dad Is Dead
+My Dad Vs Yours
+My Father of Serpents
+My Hero Died Today
+My Hero Is Me
+My Little Brother
+My Man Friday
+My New Boyfriend
+My Son The Doctor
+My Son the Hurricane
+My Step Brother Can't Resist Me In Yoga Pants
+My Uncle the Wolf
+Mystere Man
+Mystery Dudes
+Mystic Sons
+Nøb Dylan and His Nøbsøletes
+NØ MAN
+Naked and the Boys
+Naked Monks
+Nameless King
+Nancy Boy
+Nanette Workman|Nanette Newman|Nanette Joan Workman
+Naomi King
+Nasal Boys
+Nasty Boys
+Natalia M. King|Nathalia M. King
+Natasha's Brother
+Nathan King
+National Heroes
+Native Sons
+Naughty Boy
+Neil McSweeney & The Gents
+Neko Case & Her Boyfriends
+Neo Boys|Neoboys
+Neo Prince
+Nervous Young Men
+Neutral Sons
+New Cowboy Builders
+New Man
+New Opera Hero
+New Radiant Storm King|New Radiant Strom Kings|NRSK
+New School Hero
+New Soul Cowboys
+New Town Kings
+New World Man
+Nice Guy Eddie
+NICE GUYS
+Nick Lowe & His Band
+Nick Lowe and His Cowboy Outfit
+Nick Piunti & The Complicated Men
+Nico Duportal & His Rhythm Dudes
+Night Soil Man
+Niña Coyote eta Chico Tornado
+Nine Sons of Dan
+No Bros
+No Hero
+No Kings
+No Kings Allowed
+No Man's Army
+No Man's Band
+No Man's Land
+No Man's Valley
+NO MEN
+No More Kings
+No-No Boy
+No One Hero
+No Sin Evades His Gaze
+No Sir I Won't
+Noble Son
+Nobodys Heroes|Nobodies Heroes
+Noir Boy George
+Nomad Son
+Non Newtonian Man
+Noori & His Dorpa Band
+Normie Rowe & The Playboys
+North Country Gentlemen
+North Hero
+North Side Kings|The North Side Kings
+Northern Lord
+Nosey Joe & The Pool Kings
+Not Quite Brothers
+Nowhere Boys
+Nowhere Brothers
+Nowhere Man and a Whiskey Girl
+Nox Boys
+N'Shukugawa BOYS|N'夙川BOYS
+NUCLEAR DUDES
+Nuclear Man
+Number One Son
+N.V. Boys
+O Emperor
+Oath of the Raven King
+Obsolete Mankind
+Octopus King
+Odd Man Out
+Oedipus and The Mama's Boys
+Of Cabbages and Kings
+Of Gentlemen & Cowards
+Of Man Not Of Machine
+Of Monsters and Men|Of Monster of Men
+Oh! Brothers|오! 부라더스
+Oh He Dead
+Oi Boys
+Oily Boys
+Oiz II Men|Ois II Men
+Okay Mann
+Old Boys
+Old Boys In Town
+Old Bros
+Old Grand Dad|オールド・グランド・ダッド
+Old Iron King
+Old King Cole Younger
+Old Man
+Old Man Lizard
+Old Man Luedecke|Chris Luedecke
+Old Man Markley
+Old Man of the Desert
+Old Man Pine
+Old Man River
+Old Man Wizard
+Old Man's Will
+old son
+Omega Man
+OMISORE BROTHERS
+On Call Heroes
+On the Might of Princes|otmop
+Onany Boys
+Once Upon a Dead Man
+One Bad Son
+ONE BOY OFFICIEL
+One Cool Guy
+One Dimensional Man
+One-Eared Boy
+One Last Hero
+One Man
+One Man and His Droid
+One Man Army
+One Man Army and the Undead Quartet
+One Man Boycott
+One Man Left
+One Man Romance
+One Man's Meat
+Onkel Kånkel & His Kånkelbär
+Only Living Boy
+Only Son
+Opium Lord
+Order of the Emperor
+Organes-frits man
+Östermalm Boys
+Other Men
+Other Men My Age
+Our Man in the Bronze Age
+Our Nameless Boy
+Ox.Eagle.Lion.Man.
+OZYMANDIAS (king of kings)
+Pac-Man Ate My Donut
+Pacman
+Paco Duke
+Palace of the King
+Pale King
+Pale Man Made
+Pamper the Madman
+Pancho and the Wizards
+Pandit Djadje & His Divine Guys
+PAPA
+Papa Brittle
+Papa John Creach|John Henry Creach
+Papa Jupe's T.C.
+Papa Kouyaté
+Papa Nebo
+Papa Odyssey
+Papa Pilko and The Binrats
+Papa Slide Band
+Papa Sprain
+Papa Topo
+Papa Vegas
+Papa vs Pretty
+Papa Watzke
+Papa Wheelie
+Papa Zoot Band
+Papa's Hausband
+Paper/Boy
+Paper Hero
+Paranoid Larry and his Imaginary Band
+Party Boys
+Pat Dull & His Media Whores
+Pataka Boys
+Patrik Tanner & The Faraway Men
+Paul King
+Paxton Boys
+Pay the Man
+Peace Brothers
+Pearl Brothers|パール兄弟|Pearl Kyoudai
+Peb Roc et ses Rocking Boys
+Pedro's Heavy Gentlemen|Pedro's Heavy Gentleman
+Peking Man
+Penetration The Lords of Porn Metal
+PENG☆KING|ぺんぐ☆王
+Penthouse Playboys
+Pepi Boys
+Pepper Kings
+Perishing Mankind
+Pernikoff Brothers
+Pershing Boys
+Pete Brown & His Battered Ornaments
+Pete Dale and The Beta Males
+Pete King
+Peter The Human Boy
+Petit Prince
+Phantom Lord
+Phil Campbell and the Bastard Sons|Phil Campbell and Sons|Phil Campbell and the B****** Sons
+Phil Haley And His Comments
+Phil King
+Picnic Boys
+Pilar Homem de Melo
+Pinball Wizard
+Pink Guys
+Pink Street Boys
+Pinochet Boys
+Pinto Bennett & The Famous Motel Cowboys
+Piss Shop Boys
+Pissed Boys
+Pivnoy Cowboy
+Pizza Boy.
+Plague Monks
+Plague of Mankind
+Planet of the Little Green Men
+Playboy Manbaby
+Playboys
+Poet and the One Man Band
+Poison Boys
+pool boy|Beth Common
+Pool Boys
+Poor Boys
+Poor Fellas
+Poor Man's Poison
+Poor Princes
+Poppy Wizard
+Postcard Boy|Garrett Seamans
+postman
+Preacher Boy
+Precious Fathers
+Pretty Boy Aaron
+Pretty Boy Floyd & The Gems
+Pretty Boy Thorson
+Pretty Boy Thorson and Lil' Happiness
+Pretty Boy Thorson & The Falling Angels
+Primitive Men
+Prince Buster's All Stars|Prince Buster and The Allstars|Buster All Stars
+Prince Daddy & The Hyena
+Prince Drama
+Prince Michael Jackson I|Prince Jackson|Michael Joseph Jackson, Jr.
+Prince of Assyria
+Prince of Failure
+Prince of Lilies
+Prince of the Blood
+Prince Perry|Perry Gladstone
+Prince Rama|Prince Rama of Ayodhya
+Prince Ringard|Jean-Claude Lalanne
+Prince Rupert's Drops
+Prince Theo
+Princes Chameaux
+Prodigal Sons
+Professor Caveman
+Proud City Fathers
+Prude Boys
+Pseudo Heroes|Psuedo Heros
+Psychic Emperor
+Pudenski Bros|Pudenski Brothers
+Punctured Tough Guy
+Push Kings|The Push Kings
+Puta Madre Brothers
+Putos Brother's Band
+Puzzle King
+Quiet Man
+R. Father and The Dashing Bastards
+Radar Bros.|Radar Brothers
+Radar Men From the Moon|RMFTM
+Radiator King
+Radioactive Man|Radioactiveman
+Rag Men
+Rainio Bros.
+Rally Boy
+Ralph Samantha & The Medicine Men
+Ramblin' Bones & His Bloody Agents
+Rambling Boys
+Ramona's First Evil Boyfriend
+Ramshackle Daddies
+Ramyn King
+Random Hero
+Rare Monk
+Rat Boy|Jordan Cardy|RATBOY
+Rat Boys
+Rat King
+Rat King World Champion
+Rat Lord
+Rattlesnake Men
+Raven Lord
+Ray Campi & His Rockabilly Rebels
+Ray Condo and His Hardrock Goners
+Ray Condo and His Ricochets
+Ray Wylie Hubbard & The Cowboy Twinkies
+Rayan Boy
+Raygun Cowboys
+Razzle Boys
+Rebel Son
+Rebel Wizard
+Red Moon Cowboy
+Red Wizard
+Redlight King
+Reg King|Reggie King
+Regarde les hommes tomber
+Reggae Cowboys
+Reginald Hitler Brothers
+Regular Boys
+Regular Guys
+Reign of Kings
+Relax Head Man
+Remu and His All Stars
+René and His Alligators
+Repo Man
+Repoman
+Resurrection Kings
+Revenge of the Psychotronic Man|Revenge of the Physcotronic Man|Revenge of the Pyschotronic Man
+Reverend Beat-Man|Beat Zeller|Lightning Beatman
+Reverend Beat-Man and the New Wave
+Reverend Beat-Man and the Un-Believers|Reverend Beat-Man & The Church Of Herpes
+Reverend Beat-Man and the Underground
+Reverend Bro Diddley and the Hips
+Reversal of Man
+Rg & His Honeybees
+Rhead Brothers
+Rhythm Kings
+Rich Hope and His Evil Doers
+Ricky Coyne and His Guitar Rockers
+Ricky King|Hans Lingenfelder
+Righteous Boy
+Riley McOwen & The Sleazy Rustic Boys
+Riot Monk
+Rising Sons
+Ritual King
+Rival Boys
+Rival Kings
+Rivendel Lords
+Road Kings|The Road Kings
+Roar of Heroes
+Roaring Boys
+Robert Byrd and His Birdies
+Robert Pollard and His Soft Rock Renegades
+Robertson Brothers|The Robertson Brothers
+Robin Williamson & His Merry Band
+Robot Lords of Tokyo|RLoT
+Roby Davis et son orchestre
+Roby Duke|Roby Ward Duke
+Rockin' Ichiro & Boogie Woogie Swing Boys
+Rockin' Lord Lee and The Outlaws
+Rocking Harry and Bros|Rockin' Harry and Bros
+Rocky & His Friends
+Rodeo Boy
+Rodeo Boys
+Rogue Male
+Rollo & King
+Rome Hero Foxes
+Ron Thompson & His Rowdy Guitar
+Ronnie Wood with his Wild Five
+Root Boy Slim
+Root Boy Slim & The Sex Change Band with The Rootettes
+Rory Justice & His Ubangi Rockers
+Rosemary's Sons
+Rough Cut Kings
+Roy Black With His Cannons|The Cannons
+Roy Duke
+Roy Hall & His Cohutta Mountain Boys
+Roy Hall and His Tennesse Rock-A-Billies
+Rude Boy George
+Rude Boy System
+Rude King
+Ruen Brothers
+Run Chico Run
+Run Golden Boys
+Runaway Brother
+Rust Kings
+Rustin Man
+Ryan Allen and His Extra Arms
+Ryan Seaman
+Sacred Cowboys
+Sacred Son
+Sad Boys
+Sad Boys Club
+Sakawa Boys
+Saksa Brothers
+Sakura merry-men|サクラメリーメン
+Salad Boys
+Salaried Man Club|Salariedman Club
+Salesman
+Sam & His Rocking Five|Sam & The Rocking Five|The Twistin' Guys
+Sandman
+Sandman Sleeps
+Sandman Viper Command
+Sandra Barry & The Boys
+Sanguinary Emperor
+Santa Semeli and the Monks
+Santana Brothers
+Sarah King
+SASEBO BROTHERS
+Satan's Revenge on Mankind|SxRxOxM
+Satan's Wizards
+Saturday Cowboys
+Saturday's Heroes
+Savage Man Savage Beast
+Sawtooth Monk
+SCAFULL KING|Seagull King
+Scared Weird Little Guys
+Schoolboy's Death Trio|Schoolboy's Death
+Schoolyard Heroes
+Science Man
+Scott Lucas & The Married Men
+Screaming Lord Sutch & the Savages|Screamin' Lord Sutch & The Savages
+Scud Mountain Boys
+Secuaces del Sir
+Selfish Sons
+Selim Lemouchi & His Enemies
+Selina Martin & the Vertical Brothers
+semi-attractive boy
+Sensitiv Southside Boy
+Serpent Lord
+Seventh Son
+Seventh Sons
+Sever The King
+Sex Magick Wizards
+Sex Wizard|S X \\V Z D|SXWZD
+Sexy Dad Joke
+Shadow King
+Shadow Mann
+Shadows Remember His Toil
+Shake it like a caveman
+Shaman y los hombres en llamas|Shaman y los hombres en shamas
+Shark Dad
+Sharon Jones and the Dap-Kings
+Sharp Young Men
+She & Him
+She-Male Trouble|Shemale Trouble
+She, Sir
+She's A Guy
+Shima & The Boys
+Shin He Yon
+Shiny Men
+Shoo Chain Brothers
+Shooting at Unarmed Men
+Shotgun Guy
+Shrinking Men
+Shy Boy
+Shy Boys|shyboys
+shy guy at the show
+Shy Guy Says
+Sick Old Man
+Sid King & The Five Strings
+Silence of the Old Man
+Silence The Father
+Simms Brothers Band
+Simon Joyner & The Fallen Men
+Since by Man
+Sinistral King
+Sir
+Sir Alick and the Phraser
+Sir Chime & The Lovers
+Sir Collapse
+Sir Deer|鹿先森乐队
+Sir Doug & the Texas Tornados
+Sir Elwood Duo
+Sir Elwoodin hiljaiset värit
+Sir Greggo
+Sir Hedgehog
+Sir Henry & His Butlers
+Sir James
+Sir Joe and The Maidens
+Sir Lord Von Raven|SLVR
+Sir. O
+Sir Pathétik|Raphaël Bérubé
+Sir Psyko and his Monsters
+Sir Raleigh & The Coupons
+Sir Reg
+Sir Robin & The Longbowmen
+Sir Simon|Sir Simon Battle
+Sir Sly
+Sir Synthesis
+Sir Veja
+Sir Walter Raleigh and the Tampa Jewels
+sir Was|Joel Wästberg
+Sir Winston & the Commons
+Sirocco Bros
+Sister,Brother
+Six Second Hero
+Skatt Bros.|Skatt Brothers|The Skatt Brothers
+Skeleton King
+Ski-King
+Sky King
+Skyway Man
+Slam & Howie and the Reserve Men
+Slamily Guy
+Slaughter for the Daddy
+Slaughter Lord
+Sleaze Lord
+Sleeping Rude Boy
+Slug Lord
+Slum Lord
+Slumber Lord
+Smalltown Heroes
+Smoker Dad
+Smokey & His Sister
+Smug Brothers
+Snake Father
+Snowman|スピラ・スピカ|Spira Spica
+Snowman Plan
+So Many Wizards
+Sofa King Killer
+Solar Sons
+Soledad Brothers
+Some Call Us Heroes
+Some Smoking Guys
+Sometimes King
+Son
+Son Ambulance
+Son Cesano
+Son Feci Bisiklet
+Son, Fire!
+Son Goku
+Son in Curse
+Son Kapital
+Son Little
+Son of a Bit!
+Son of a Bitch
+Son of a Lizard|Pijo
+Son of a Witch
+Son of Aurelius
+Son of Boar
+Son of Cain
+Son of Cormack
+Son of Dave
+Son of Dead Angels|SoDA
+Son of Jaguar
+Son of Jupiter
+Son of Man
+Son of Mourning
+Son of Sam
+Son of Science
+Son of Sorrow
+Son of the Morning
+Son of the Velvet Rat
+Son of Town Hall
+Son of Ugly
+Son Pascal
+Son Rompe Pera
+son son bentō bako|ソンソン弁当箱
+Son Soul Brothers
+Son Step
+Song and Dance Men
+Sonic Boy
+Sonic Lord
+Sonnier Brothers Band
+Sonny Boy Williamson|Alex "Rice" Miller|Alex Ford Miller
+Sonny West and his Sweet Rockin' Band
+Sonny West and the Rhythm Kings
+SONS
+Sons and Lovers
+Sons of a Wanted Man|SOAWM
+Sons of a Witch
+Sons of Abraham
+Sons of Aeon
+SONS OF ALL PUSSYS|S.O.A.P.
+Sons of Alpha Centauri
+Sons of an Illustrious Father
+Sons of Angels
+Sons of Apache
+Sons of Arrakis
+Sons of Azrael
+Sons of Balaur
+Sons of Bill
+sons of borr
+Sons of Buddha
+Sons of Butcher
+Sons of Cloda
+Sons of Crack Daniels
+Sons of Crom
+Sons of Cyrus
+Sons of Daughters
+Sons of Disaster
+Sons of Ditches
+Sons of Elvis
+Sons of Famine
+Sons of Freedom
+Sons of Geezora
+Sons of Ghidorah
+Sons of God
+Sons of Gulliver
+Sons Of Guns
+Sons of Hades
+Sons of Hercules|The Sons of Hercules
+Sons of Hippies
+Sons of Huns
+Sons of Ishmael
+Sons of Jonathas
+Sons of Kings
+Sons Of Kong
+Sons of Legion|SØL
+Sons of Liberty
+Sons of Lioth
+Sons Of London
+Sons of Magdalene
+Sons of Malarkey
+Sons of Maxwell
+Sons of Morpheus
+Sons of Neverland
+Sons of Nihil
+Sons of Node
+Sons of Noel and Adrian
+Sons of Northern Mist
+Sons Of Nothing
+Sons of O'Flaherty
+Sons of Poseidon
+Sons of Providence
+Sons of Ra
+Sons of Raphael
+Sons of Revelry
+Sons of Rico
+Sons of Sadism|S.O.S.
+Sons of Seasons
+Sons of Sevilla
+Sons of Silver
+Sons of Sorrow
+Sons of Sounds
+Sons of Sun|サンズ・オブ・サン
+Sons of Sylvia
+Sons of Tarantula
+Sons of Texas
+Sons of the Descent
+Sons of the Desert
+Sons of the East
+Sons of the Lighthouse
+Sons of the Patriots
+Sons of the Sea
+Sons of the Stone
+Sons of Thunder
+Sons of Vulcan
+SONS OF ZÖKU
+Sons on Fire
+Sons Ov Omega
+Sorority Boy
+Sorry Boys
+Soul Brothers
+South Island Son
+Southern Gentlemen
+Southern Sons
+Soy Cowboy
+Space Age Playboys
+Space Cowboys
+Space Ghost Cowboys
+Space-Man
+Space Wizard
+Spanic Boys
+Speaking the King's
+Sperm of Mankind
+Spice Boys
+Spider King
+Spiderman Pterodactyl
+Spitfire Boys
+Spodee Boy
+Sport of Kings
+Spottiswoode and His Enemies
+Spring King|Tarek Musa
+Spunky Monks
+St. Dad
+Stalwart Sons
+STAR MAN
+Star Room Boys|The Star Room Boys
+Starline Rhythm Boys
+Starman Jr.
+Step-Brother
+Stepford Husbands
+Stephen Hero
+Steve Stevens' Atomic Playboys
+Steve Strongman
+Steve 'The Scotsman' Harvey|Stephen Laurence Harvey|Steve Harvey
+Steve Turner and His Bad Ideas
+Steven King
+Stick Men With Ray Guns|Stickmen With Rayguns|Stick Men With Rayguns
+Sticky Boys|The Sticky Boys
+Stone Cold Boys
+Stone Emperor
+Stone Kings
+Stone Wizard
+Stoned Boys
+Stoner Kings
+Storm King
+Stove King
+Strange Guys
+Strange Men in Sheds With Spanners
+Stranger Kings
+Straw Man Army
+Street Fighting Man
+Ströer Bros.|Ströer Bros. & Fine|Ströer Duo
+Strong Island Boot Boys
+Stryker Brothers
+Stubborn Son
+Stuntman
+Stuntman 5
+Suck Lords
+Sugar Dandy And His Bottom Expander
+Sugar Wizard
+Sulky Boy
+Sumbu Brothers
+Sun King Ba
+Sun King Rising
+Sun of Man
+Sunset Sons
+Super 8-Bit Brothers
+Super Girl & Romantic Boys
+Super Grit Cowboy Band
+Super Hard Boys
+Super XX Man
+Superman Is Dead
+Supreme Lord
+Sure Boy
+Surf Cowboys
+Surgical Beat Bros
+Surrealistic Men
+Suspense Heroes Syndicate
+Sutherland Brothers & Quiver|Sountherland Brothers|The Sutherland Brothers and Quiver
+Sweet Daddy
+Swine King
+Swordsman
+Sympathy Wizard
+Syn City Cowboys
+T-Boys
+Taalbi Brothers
+Tacks, the Boy Disaster
+Tahiti Boy and the Palmtree Family
+Takako & CRAZY BOYS Shirai|白井貴子 & CRAZY BOYS|Takako Shirai and Crazy Boys
+Talkshow Boy
+Tall Boys
+Tall Tree 6ft Man
+Tall Young Men
+Tani Allen & His Tennessee Pals
+Tara King Th.|The Tara King Theory
+Tardy Brothers
+Tattooed Love Boys
+Taxi Caveman
+Tazio and Boy
+Tears of Mankind
+Teddy and His Patches|Teddy & Patches
+Teddy Boys
+Teddy Robin & the Playboys
+Tédio Boys
+Teenage Kings
+Temple King
+Ten Boy Summer
+Ten Foot Wizard
+Ten Inch Men
+Tense Men
+Terry O'Connel And His Pilots
+Texas King
+Th' Dudes
+That 1 Guy|That1Guy|Mike Silverman
+That Rock Guy
+The 3 Kings
+The 30 Year Men
+The 4 U & Him
+The A-Kings
+The Abbasi Brothers
+The Afternoon Gentlemen
+The All-Purpose Voltage Heroes
+The All Woman Brothers Band
+The Alley Kings
+The Almost Brothers
+The Alter Boys
+The Amazing Rondini Brothers
+The Amphibious Man
+The Anchor Boys
+The Anemic Boyfriends
+The Angry Cavemen
+The Angry Men
+The Antler King
+The Arrogant Sons of Bitches|Arrogant Sons of Bitches
+The Art of Mankind
+The Astronaut King
+The Atomic Men
+The August Sons
+The B-Movie Heroes
+The Back Alley Boys
+The Backdoor Men
+The Bacon Brothers
+The Bad Boys|ザ・バッド・ボーイズ
+The Bad Man
+The Badd Lads
+The Bar-Steward Sons of Val Doonican
+The Barefoot Brothers
+The Barnhill Boys
+The Baroque Brothers
+The Barr Brothers
+The Bastard Kings of Rock
+The Bastard Sons of Dioniso
+The Batfish Boys
+The Beat Boys
+The Biarritz Boys
+The Big Face and The Boogie Woogie Boogie Board Boys
+The Big Town Boys
+The Billy Cobham-George Duke Band|George M. Duke
+The Bird Doggin' Daddies
+the birdman
+The Black Wizards
+The Bleach Boys
+The Blithe Sons
+The Blitz Brothers
+The Blizzard King
+The Blokes
+The Blood Uncles
+The Bloody Irish Boys
+The Blue Moon Boys
+The Blue Ribbon Boys
+The Blues Brothers Souvenir Show
+The Bluesmen
+The Bony King of Nowhere|Bony King|Bram Vanparys
+The Boogie Kings
+The Boom Chucka Boys
+The Booze Boys
+The Bopper Brothers|The Bopper Brothers Band
+The Borstal Boys
+The Boston Boys
+The Boy
+The Boy and His Machine
+The Boy Bathing
+The Boy Blues
+The Boy Detective
+The Boy Hairdressers
+The Boy I Used To Be
+The Boy Least Likely To|The Boy Least Likely Too
+The Boy That Got Away
+The Boy Who Cried Wolf
+The Boy Will Drown
+The Boy With a Broken Leg
+The Boyfriends
+The Boyish Charms|Boyish Charms
+The Boys and Crash
+The Boys From New York City
+The Boys Next Door|The Birthday Party
+The Boys' Star Library
+The boys with the perpetual nervousness
+The Boys You Know
+The Brand New Men
+The Brazda Brothers
+The Broken Heroes
+The Brooklyn Cowboys
+The Bros. Landreth
+The Brother Kite
+The Brothers
+The Brothers & Sisters|Brothers & Sisters of Los Angeles|The Brothers and Sisters of Los Angeles
+The Brothers Bright
+The Brothers Brooks
+The Brothers Creeggan|Brothers Creeggan
+The Brothers Goon
+The Brothers Keg
+The Brothers Martin
+The Brothers Steve
+the Burrito Brothers
+The Cactus Brothers
+The Camacho Brothers
+The Carter Brothers
+The Cash Brothers|Cash Brothers
+The Cave Men
+The Cavemen
+The Cerny Brothers
+The Chainsaw Blues Cowboys
+The Chairman|董事長樂團
+The Chairman Dances
+The Chronicles of Father Robin
+The Coal Creek Boys
+The Coal Men
+The Cochran Brothers|Cochran Brothers
+The Coffis Brothers
+The Coitus Brothers
+The Como Brothers Band
+The Company of Men
+The Conway Brothers Hiccups Orchestra
+The Cool Hot Daddies
+The Cooper Brothers
+The Country Lads|Country Lads
+The Coward Brothers|Coward Brothers
+The Cowboy
+The Cowboys
+The Cowboys 'N' Indians|Cowboys 'N' Indians
+The Crow King and The Hardfingers
+The Crust Brothers
+The Cute Mario Bros
+The Cutthroat Brothers
+The 'D' Men
+The Dada Weatherman
+The Daddy-O's|The Daddy-O?s
+The Daddy Sisters
+The Dallas Boys
+The Dangerous Brothers
+The Day of Man as Man
+The Daybreak Boys
+The Dead Kings
+The Dead Playboys
+The Dean Brothers|The Deans
+The Deep River Boys|The Deeps|Deep River Boys
+The Del-Lords
+The Delgado Brothers
+The Denver Gentlemen
+The Desert Fathers
+The Devil's Sons
+The Dirty River Boys
+The Disc Golf King's
+The Doel Bros
+The Dolphin Brothers
+The Domino Kings
+The Doobie Brothers Revisited
+The Drugstore Cowboys
+The Drury Brothers
+The Ducky Boys|Ducky Boys
+The Dude|Dude
+The Dude of Life
+The Dudes
+The Duke
+The Duke & the King
+The Dum Dum Boys
+The Dunn Boys
+The Dust Brothers|Dust Brothers
+The Dutchess and the Duke
+The Electric Sons
+The Elephant Boys
+The Elvis Brothers
+The Everly Pregnant Brothers|Everly Pregnant Brothers
+The Ex-Husbands
+The Experience Brothers
+The Exploding Boy
+The Fabian's Boys
+The Fabulous Good Time Party Boys|The Fabbies
+The Fake Boys
+The Faragher Brothers
+The Farmer's Boys|Farmer's Boys|Farmers Boy
+The Farrell Bros.
+The Fat Man and Team Fat
+The Father of Serpents
+The Fighting Brothers McCarthy
+The Finn Brothers|Tim & Neil Finn
+The Fire Hydrant Men
+The Fish Brothers
+The Fleadh Cowboys
+The Floating Men
+The Flower Pot Men|Flowerpot Men|Flower Pot Man
+The Flowerpot Men
+The Flyin' Ryan Brothers
+The Flying Other Brothers Band
+The Flying Phantom & His Flaming Stars
+The Ford Brothers
+The Four Brothers|Four Brothers|The Four Brothers (Marshall Munhumumwe)
+The Four Just Men|Just Four Men
+The Four Kings
+The Fourth Man
+The Fowler Brothers
+The Fraternity of Man
+The Friction Brothers
+The Friday Night Boys
+The Fun Sons
+The Future Kings of England
+The Future Kings of Nowhere
+The Galactic Heroes
+The Gales Bros.
+The Gentle Men
+The Gentleman Losers
+The Gentlemen
+The Gentlemen's Agreement
+The Gentlemen's Agreements
+The Gents
+The Ginger Bread Men
+The Gingerbread Men
+The Glad Husbands
+The Glorious Sons
+The Goddamn Gentlemen
+The Golden Boys
+The Golinski Brothers
+The Good Boys
+The Good Brothers|The Goods
+The Good Guys
+The Goodnote Guys
+The Goon Mat and Lord Benardo
+The Gosdin Brothers
+The Gosh Guys
+The Goshorn Brothers
+The Grateful Dudes
+The Graves Brothers Deluxe
+The Graveyard Kings
+The Great He-Goat
+The Green Man
+The Grey Men
+The Gruberger Brothers
+The Guy Hamper Trio
+The Hand to Man Band
+The Hanged Man
+The Hedgehog Boys|THB
+The Hellbound Hitmen
+The Henchman School of Shooting
+The Hero Factor
+The Heroes
+The Herron Brothers
+The Hitman Blues Band
+The Hitmen|The Hit Men|Hitmen D.T.K.
+The Hollow Men
+The Hombres
+The Homens
+The Honest Men
+The Honky Tonk Cowboys
+The Horse He's Sick
+The Horton Brothers
+The Hudson Brothers
+The Hurdle Brothers
+The Husbands
+The Iceman Special
+The Incredible Mr. Freeze
+The Incredible Mr. Smith
+The Incredible Vickers Brothers
+The Insult That Made a Man Out of Mac
+The Isley Brothers|Iseley Brothers|Isley Bothers
+The Jack Brothers
+The Jackpot Golden Boys
+The James Boys
+The Johnson Brothers
+The Jolly Brothers
+The Jompson Brothers
+The Jordan Brothers
+The Kaplan Brothers
+The Keane Brothers
+The Kelele Brothers
+The Kentucky Boys|Gallow Birds
+The Kicker Boys
+The King
+The King Bains
+The King-Beats
+The King Biscuit Entertainers
+The King Blues
+The King Brothers
+The King Cobra
+The King Is Blind
+The King Khan & BBQ Show
+The King Khan Experience
+The King of France|King of France
+The King of Luxembourg
+The King of Mars
+The King of The Bees
+The Kings
+The Kings Machine
+The Kings of Frog Island
+The Kings of Infinite Space
+The Kings of Nuthin'
+The Kings of Oblivion
+The Kings Of Quarantine
+The Kings of Queen
+The King's Parade
+The Kings Seattle
+The Kronk Men
+The Kühn Brothers & The Mad Rockers
+The Kujo Kings
+The Ladies and Gentlemen|Small Sins|The Ladies and Gentlemen (Canada)
+The Lads
+The Last Hard Men
+The Last Hombres
+The League of Gentlemen|League of Gentlemen|Robert Fripp & the League of Gentlemen
+The Leather Boy|Milan Radenkovich
+The Lee Kings|Lee Kings
+The Legendary Stardust Cowboy|The Lengendary Stardust Cowboy
+The LeRoi Brothers|Le Roi Brothers|LeRoi Brothers
+The Liberty Lads
+The Lionheart Brothers|Lionheart Brothers
+The Little Boy Blues|Little Boy Blues
+The Little Brothers
+The Little Heroes|Little Heroes
+The Littlest Man Band
+The Lone Madman
+The Lonely Boys
+The Lonesome Heroes
+The Lord
+The Lord High Fixers
+The Lords of Algol
+The Lords of Thyme
+The Lord's Winning Team
+The Lost Boys
+The Low Kings
+The Luchs Brothers
+The Lustre Kings|Lustre Kings
+The Macadamia Brothers
+The MacDonald Bros|The Macs|The MacDonald Brothers
+The Madden Brothers|Good Charlotte
+The Maddox Brothers & Rose|Maddox Brothers and Rose|Maddox Bros & Rose
+The Madmen
+The Magic Wizard Band
+The Male Idiot Theory - MIT
+The Male Nurse
+The Man
+The Man and The Lake
+The Man-Eating Tree
+The Man From Delmonte
+The Man From Managra
+The Man From RavCon
+The Man From the Moon
+The Man Himself
+The Man I Fell in Love With
+The Man in the Moon
+The Manchester Playboys
+The Maness Brothers
+The Manish Boys
+The Mark of Man
+The Marked Men|Marked Men
+The Marlboro Men
+The Married Monk
+The Marshall Brothers Band
+The Masterless Men
+The Mattless Boys
+The Matys Bros.|The Matty's Brothers|Martys Brothers
+The McAdams Brothers
+The McCluskey Brothers
+The Megaton Men
+The Mello-Kings|The Mellowkings|Mello-Kings
+The Memphis Murder Men
+The Men in Gray Suits
+The Men That Will Not Be Blamed for Nothing
+The Middlenight Men
+The Midnight Kings
+The Midnight Sons
+The Mighty Orchid King
+The Milkman Conspiracy
+The Milkman's Union
+The Miniature Men
+The Minute Men
+The Miracle Men
+The Misery Men
+The Missing Paperboy
+The Mojo Men|Mojo Men|Mojo
+The Mono Men|Monomen|Mono Men
+The Montgolfier Brothers|Montgolfier Brothers
+The Mothman Curse
+The Motorcycle Boy
+The Mountain King
+The Mountain Man
+The Mr. Albert Show
+The Muffin Men
+The Mustard Men
+THE NAMPA BOYS
+The Nearly Brothers
+The Needy Sons
+The Neon Boys
+The Neon Madmen
+The Nervous Fellas
+The New Tweedy Bros|The New Tweedy Brothers
+The Nice Boys
+The Nice Men
+The Nimmo Brothers
+The Noisy Boys
+The Nutty Boys|Nutty Boys a.k.a. Crunch!|Nutty Boys
+The Oblong Boys
+The Old Man & The Sea
+The Old Man Dinner Band
+The Omega Men
+The One Armed Man
+The Only Sons
+The Orange Man Theory
+The Ormsby Brothers
+The Paley Brothers|Paley Brothers
+The Paperboys|Paperboys
+The Parachute Men
+The Parka Kings|Parka Kings
+The Partland Brothers|Partland Brothers
+The Party Boys
+The Payroll Boys
+The Peckham Cowboys
+The Pelaco Bros|The Pelaco Brothers
+The Penitent Man
+The Perc meets the Hidden Gentleman|The Perc Meets the Hidden Gendleman
+The Phantom Cowboys|Phantom Cowboys
+The Phenomenological Boys
+The Philosopher Kings|Philosopher Kings
+The Piano Men
+The Piltdown Men|Piltdown Man
+The Piney Ridge Boys
+The Pipe Brothers Project
+The Playboys|Australian Playboys
+The Playboys of Edinburg|Poe
+The Playground Boys
+The Polar Boys
+The Pontiac Brothers
+The Portnoy Brothers|PORTNOY
+The Poster Boy
+The Postman Syndrome|Postman Syndrome, The
+The Princes
+The Prodigal Sons
+The Prom Kings
+The Promise Hero
+The Psychotic Monks
+The Quasi Kings
+The Queen Kings
+The Quick & Easy Boys
+The Quicksilver Kings
+The Ramirez Brothers
+The Raunchous Brothers
+The Razor Boys
+The Real Heroes|Real Heroes
+The Red King
+The Reefer Wizard
+The Reno Brothers
+The Rest of The Guys
+The Rhythm Boys
+The Ricky Kings
+The Righteous Brothers|The Righteous Bros|The Righteous Borthers
+The Riotous Brothers
+The River Boys
+The Riviera Playboys
+The Roach Bros
+The Rock Heroes
+The Rocking Boys
+The Rodeo Boys
+The Rosewood Brothers
+The Rosslyn Mountain Boys
+The Round Up Boys|The Roundup Boys
+The Running Man
+The $1000 Playboys|The 1000 Dollar Playboys|The thousand Dollar Playboys
+The Salesman
+The Sangam Boys
+The Schoolboys
+The Scorpio Brothers
+The Screech Boys
+The Second Sons
+The Setting Son
+the sexy grandpa collective
+The Shadeless Emperor
+The Shady Brothers
+THE SHINING WIZARD|ザ・シャイニングウィザード
+The Shy Guys
+The Sick Man of Europe
+The Silent Boys
+The Silver Wizard Project
+The Silvery Boys
+The Sir Finks|Sir Finks
+The Sir William Hills
+The Sissy Boys
+The Skinner Brothers
+The Sky Kings|Four Wheel Drive
+The Slaughterhouse Brothers
+The Slickee Boys|Slickee Boys
+The Slim Kings
+The Sloppy Boys
+The Small Brothers
+The Smash Brothers|The Smash Bros.
+The Snazzy Boys
+The Soledad Brothers|The Soledad Bros
+The Son of P.M.
+The Sons
+The Sons of Adam
+The Sons of Barbee Doll
+The Sons Of Mod
+The Sons of Saturn
+The Sons of Talion
+THE SPACE COWBOYS
+The Spampinato Brothers
+The Sportsman Club
+The Sprague Brothers
+The Staehely Brothers
+The Star Men
+The Staton Brothers
+The Steven Prince Band
+The Stick Men
+The Strange Boys|Strange Boys
+The Suede Brothers
+The Suicide Kings
+The Sullivan Brothers
+The Superman Revenge Squad Band
+The Sutherland Brothers Band|Sutherland Brothers|The Sutherland Brothers
+The Swan King
+The Swell Fellas
+The Swell Guys
+The Talbot Brothers
+The Talbott Brothers
+The Teddy Boys
+The Teen Kings|Roy Orbison & The Teen Kings|Roy Orbison & Teen Kings
+The Telephone Man
+The Tennessee Boys
+The Teskey Brothers
+The Texas Gentlemen
+The Thin Man
+The Third Man
+The Tiberian Sons
+The Tiki Men
+The Tiller Boys
+The Tin Man
+The Toler Bros.
+THE TOMBOYS|NoName
+The Town Heroes
+The Trouble With Boys
+The Ugly Kings
+The Uncle Tims
+The Union of a Man and a Woman
+The United Sons of Toil
+The Valparaiso Men's Chorus
+The Vaughan Brothers|Vaughn Brothers|Stevie Ray Vaughan & Jimmie Vaughan
+The Volk Brothers
+The Ward Brothers|Ward Brothers
+The Warner Brothers
+The Watchman
+The Water Brothers Band
+The Waterfall King
+The Weatherman
+The Webb Brothers|Webb Brothers
+The Wheel Men
+The Whipping Boys
+The Wibbley Brothers
+The Wiitala Brothers
+The Wild Boys
+The Wilful Boys
+The Williams Brothers
+The Wise Man's Fear
+The Wizard
+The Wizards
+The Wizards From Kansas
+The Wizards of Delight
+The Wizards of Winter
+The Wolfe Brothers
+The Wolverton Brothers|The Wolverton Bros.
+The Wong Boys
+The Wood Brothers
+The Woolen Men
+The Wounded Kings
+The X-Men
+The Year of Our Lord
+The Yellow River Boys
+The Yes-Men
+The Young Brothers|TYB
+The Young Dudes
+The Young Lords
+The Z Men
+The Zabari Brothers|האחים צברי
+The Zany Guys
+Thee Martian Boyfriends
+Thee Plague of Gentlemen
+Them Coulee Boys
+Them Dew-Good Boy$
+Therapies Son
+These Animal Men
+These Guys These Guys
+Thin Men
+Third Man Theme
+Thirsty Guys
+This Boy Wonders
+This Drowning Man
+This Frontier Needs Heroes
+This Hero Dies
+This Is Daddy Long Legs
+Thomas and the Work-Men
+Thomas et son groupe Électrogène
+Thomas Helmig Brothers
+Those Darn Touchy Feely Guys
+Those Guys
+Thou Art Lord
+Three in One Gentleman Suit
+Three Kings High
+THREE LIGHTS DOWN KINGS
+Three Man Army
+Three Man Cannon
+Three Monks
+Three Stoned Men
+Thunder Lord
+Tides of Man
+Tien Yin Men
+Tight Bro's From Way Back When
+Tiki Cowboys
+Timmy and the Lords of the Underworld
+Tip The Milkman
+Tip Top Daddies
+Titan Go King's|チタン合金ズ
+To Each His Own|TEHO
+To Kill a King
+To My Boy
+Toilet Boys|The Toilet Boys
+Toilet Dad
+Tokow Boys
+TOKYO HEROES
+Tokyo Kid Brothers|東京キッドブラザース
+Tom and Boot Boys|Tom & the Bootboys
+TOM and his Computer
+Tom King|Thomas Regis King
+Tom Lord-Alge
+Tomboy
+Tommy Boys
+Tommy's Heroes
+Tomorrows Son
+Tony Crombie & His Rockets
+Tony "Demolition Man" Dolan|Anthony Dolan|Demolition Man
+Too Late the Hero
+Tooter Boatman|William McCon Boatman Jr.
+Top Men
+Torn Boys
+Tourette Boys
+Tower of Dudes
+Towering Heroic Dudes
+Traci Lords|Lords, Traci|Tracy Lords
+Traci Lords Loves Noise
+Tractor Kings
+Trash Man
+Tremulous Monk|Tremulousmonk
+Tren Brothers
+Trendy Dad
+Tres Kings
+Trigger Kid & the Ending Man
+Trophy Dad
+Trouble Boys
+Truman Brothers
+Tuff Monks
+Tummy Boy|Jacob Andrews
+Turbo Wizard
+Turn Me On Dead Man
+Turnip King
+Turpentine Brothers
+Twin Brother
+Twin Wizard
+Two and a Half White Guys|2 half White Guys|two half White Guys
+Two Boys Alright
+Two Brothers
+Two Guys
+Two Man Advantage
+Two-Man Giant Squid
+Tyler King
+U-Men|The U-Men
+Ug & the Cavemen
+U.G. Man
+Un Homme Et Une Femme
+Uncanny X-Men
+Uncle Bad Touch
+Uncle Bard & The Dirty Bastards
+Uncle Bob
+Uncle Bonsai
+Uncle Bud's 'Lectrowood Experience
+Uncle Charles
+Uncle Deadly
+Uncle Dog
+Uncle Father
+Uncle Faust
+Uncle Fester
+Uncle Green
+Uncle Ho|Uncle Ho Deflowers Lunch
+Uncle Jed
+Uncle Jim
+Uncle Jim's Music
+Uncle Joe's Big Ol' Driver
+Uncle John
+Uncle John & Whitelock
+Uncle Leaf
+Uncle Lightnin'
+Uncle Luc
+Uncle Lucius
+Uncle Matt & Auntie Jen|Uncle Matt & Aunt Jenn
+Uncle Mingo
+Uncle Moe's Space Ranch
+Uncle Monsterface
+uncle pecos
+Uncle Pit
+Uncle Roman's Jetboat
+Uncle Sam
+Uncle Seth
+Uncle Slam
+Uncle Sound
+Uncle Tupelo
+Uncle Uncle
+Uncle Walt's Band
+Uncle Wiggly
+Uncle Woe
+Uncle Wormwood's Medicine Show
+Uncles of Groove
+Under His Eye
+under.his.eye
+Underwater Boys
+Unextraordinary Gentlemen
+Universe∞Man
+Urban Heroes
+Urban Monk
+Urban Surf Kings|The Urban Surf Kings
+Us Four Boys
+Useless Boys
+V-Mann Joe
+Valley Boys
+Valley of Kings
+Vegetable Men
+Venom Lords
+Verlorene Jungs
+Vic Volare and His Fabulous Volare Lounge Orchesetra
+Vidar Busk & His True Believers
+Village Man's Store|ビレッジマンズストア
+Vince Welnick's Missing Man Formation|Vince Welnick's' Missing
+Vinyl Kings
+Vitruvian Man
+Viv Prince|Vivian Martin Prince
+Viva Brother
+Void Emperor
+Void King
+Volcano Kings|Volcano King
+Von Hertzen Brothers
+Voodoo Acid Space Kings
+Vulture King
+Vulture Lord
+Waco Brothers|Waco Brothers, The
+Wailing Andy & His Electric Mothers
+Waldo the Dog Faced Boy
+Walking Men
+Wall Brothers
+Walter Brown & His Band
+Walter Clevenger & The Dairy Kings|Walter Clevenger & The Daily Kings
+Walter Mitty and His Makeshift Orchestra
+Walter Rootsie and his Blue Connection
+War-Lord
+Warden and His Fugitives
+Warmoon Lord
+Warn The Duke
+Warren Franklin & The Founding Fathers
+Warren Scott & The Memphis Playboys
+Warsaw Poland Bros.|Warsaw Poland Brothers|Warsaw
+Waste Man
+Waste Mankind
+Watchman
+Watermelon Men
+Wax Heroes
+Wax Wizard
+Waya Boy
+Wayne County and the Back Street Boys
+Wayward Sons
+we are The Last Men on Earth
+We Killed Him
+We Stood Like Kings
+We Were Gentlemen
+Weary Wizards Federation
+Wednesday Night Heroes
+Weird Brother
+Wes King|King, Wes
+West Side Boys
+Westside Cowboy|West Side Cowboy
+Wet Man
+WHAT THE FUCK BRO!?|What the Heck Brother?|WTF BRO!?
+Wheeland Brothers
+Whipping Boy
+Whispering Sons
+White Boy and The Average Rat Band
+White Boys for Gay Jesus
+White Male Dumbinance
+White Trash Heroes
+Who's Your Favorite Son, God?
+Wide Boy Awake
+Wide Man
+Widow and the Son
+Widower
+"Wild Bill" & His Alabama Speed Steamers
+Wild Bob Burgos and His House Rockers
+Wild Boys
+Wild Man Fischer
+Wilde Jungs
+William "Brother" Woodman
+William Penn & His Pals
+Willie and the Poor Boys
+Willie Joe & His Unitar|Willie Joe Duncan|Willie Joe
+Willie King|W. King
+Wilson Bros.
+Wind in His Hair
+Wingman
+Wise Guys
+Witch King
+Wizard Bloody Wizard
+Wizard City
+Wizard Combat
+Wizard Dick
+Wizard Eye
+Wizard Eyes
+Wizard Fight
+Wizard Juice
+Wizard Master
+Wizard Must Die
+Wizard Rifle
+Wizard Smoke
+Wizard Solstice
+Wizard Tattoo
+Wizard Union
+Wizards
+Wizard's Convention
+Wizards of Firetop Mountain
+Wizards of Hazards
+Wizards of Kaos
+Wizards of Wiznan
+Wizard's Smoke
+Wizards Tell Lies
+Wodan Boys
+Wolf King
+Wolf Lord
+Wolf Wizard
+Wolfman|Peter Wolfe|Pete Wolfe
+Wolfman and the Airship Captain
+Wolfman and The Brimstone Boys
+Wolfman Chuck
+Wolfman Jack|Robert Weston Smith
+Wolle Kriwanek & Schulz Bros.
+Woodsman
+Woody Weatherman|Woodroe Weatherman
+Workin' Man Noise Unit
+Working Men's Club
+WORLD END MAN
+worlds greatest dad
+Wormwood Brothers
+Worried Man & Worried Boy
+Worried Men Skiffle Group|The Worried Men Skiffle Group
+Wound Man
+Woven Man
+Wow, We King!
+Wrong Boys
+X-Men
+X-Rated Cowboys
+Yarin Son Gündür|Eric Fabry
+Yawning Sons
+Yellow Dudes
+YELLOW KING STAR|yellowkingstar
+Yes Sir Boss
+Yoro King
+Young Boy
+Young Dudes
+Young Man
+Young Man in a Hurry
+Young Mister
+Young Rising Sons
+Your Boy Tony Braxton
+Your Broken Hero
+Your Hero
+Your Hero Falling
+Youth Man
+YR LAD
+Yuichi & The Hilltone Boys
+Zen Cowboys
+Zero Boys|The Zero Boys
+Zero to Hero

@@ -1,0 +1,409 @@
+prompt: Name a song by Scorpions.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Still Loving You|Still Lovin' You|Stil Loving You|Still Loving You (Concert Recife)|Still Loving You (Je t'aime encore)
+Wind of Change|Winds of Change|Wind of Change (Concert Recife)|Wind of Change (Playback)|Wind of Change (Russian)|Wind of change (Vientos nuevos)|Wind of change (Vientos nuevos) (Spanish)|Wing Of Change|Ветер Перемен (Wind of Changes)|Ветер Перемен
+Rock You Like a Hurricane|Rock You Like Hurricane|Rock You Like A Huricane|Rock You Like a Hurricane (Concert Recife)
+Send Me an Angel|Send Me and Angel
+Big City Nights|Big City Night|Big City Nights (Concert Recife)|Big City Nights (video)
+No One Like You|No One Likes You
+[2]
+The Zoo|The Zoo (not broadcast)
+Holiday|Holiday (Concert Recife)
+Blackout|Black Out|Blackout (Concert Recife)|Blackout (on stage)
+Rhythm of Love|Rhythm of Love (video)
+Under the Same Sun
+You and I
+In Trance
+Is There Anybody There?
+Can't Live Without You
+Loving You Sunday Morning
+When the Smoke Is Going Down
+Always Somewhere|Always Somethere|Always Somewhere (Concert Recife)
+Hit Between the Eyes
+Believe in Love|Believe in Love (Video)
+Bad Boys Running Wild|Bad Boy Running Wild|Bad Boys Running Wild (Concert Recife)
+Moment of Glory|Moment of Glory (encore)|Moment of Glory (director's cut)
+We'll Burn the Sky|We Will Burn the Sky
+Speedy's Coming|Speedy Is Coming
+[3]
+Born to Touch Your Feelings|Born to Touch Your Feeling|Born to Touch Your Felelings|Born to Touch Your Felings
+Tease Me Please Me|Tease Me Please|Tease Me, Please Me (Concert Manaus)
+Another Piece of Meat|Another Peace of Meat
+Lady Starlight
+Make It Real|Make It Real (Concert Manaus)|Make It Real (not broadcast)
+Coast to Coast
+Dynamite
+Passion Rules the Game
+Living for Tomorrow
+Lovedrive|Love Drive
+Catch Your Train
+Top of the Bill
+When You Came Into My Life|When You Came Into My Live
+Coming Home|Coming Home (Concert Recife)
+Raised on Rock
+Alien Nation
+Fly to the Rainbow
+White Dove
+Dark Lady
+Humanity|Humanity (Concert Manaus)
+Walking on the Edge
+Here in My Heart|Here in My Heart (Avec Zucchero)|Here in My Heart (directors cut)|Here in My Heat|Here in My Heat (director's cut)
+Hurricane 2000|Hurricane 2000 (director's cut)
+Robot Man
+Steamrock Fever
+Don't Believe Her|Don't Belive Her
+Polar Nights|Pollar Nights
+The Best Is Yet to Come
+Crazy World
+I'm Leaving You|I'm Leaving You (long)|I'm Leaving You (short)
+In Your Park
+Life's Like a River
+Sting in the Tail
+When Love Kills Love
+Can't Get Enough
+The Good Die Young
+Yellow Raven
+Long Tall Sally
+All Night Long
+Does Anyone Know|Does Any More Know
+Kojo No Tsuki|Kojo Notsuki|荒城の月
+Mysterious
+Virgin Killer
+Where the River Flows
+Woman
+[5]
+Pictured Life
+[4]
+1 Rock You Like a Hurricane
+10 Light Years Away
+321 (Concert Recife)|321
+60 Years!
+A Moment in a Million Years
+Across the Universe
+Action
+Aleyah
+All Day and All of the Night
+All for One
+Always Be With You
+American Girls
+Animal Magnetism
+Anytime (You Want It)|Anytime
+Are You the One
+Arizona
+As Soon as the Good Times Roll
+Ave Maria No Morro
+Back to You
+Backstage Queen
+Bad for Good
+Behind the Scenes
+Blood Too Hot|Blood Too Hot (snippet)
+Blue Dream
+Bolero
+Borderline|Borderline (snippet)
+Bubblicious
+Budweiser
+Busy Guys
+But the Best for You
+Call of the Wild
+Can You Feel It (snippet)|Can You Feel It
+Can't Explain
+Can't Get Enough, Part 1
+Can't Get Enough, Part 2
+Can't Live Without Your Love
+Catch Your Luck and Play
+Cause I Love You
+Children of the Revolution
+China White
+Close
+Cold
+Concerto in V
+Countdown
+Crazy Ride
+Crossfire
+Crossing Borders
+Crying Days
+Daddy's Girl
+Dancing in the Moonlight
+Dancing With the Moonlight
+Deadly Sting Suite
+Deady Sting Suite
+Deep and Dark|Deep and Dark (snippet)
+Delicate Dance (Matthias solo)|Delicate Dance
+Delirious
+Desert Song
+Destin
+Destiny
+Doctor Doctor
+Documentary
+Documentary - The Story of "Lovedrive"
+Don't Make No Promises (Your Body Can't Keep)|Don't Make No Promises
+Don't Make Promises (Your Body Can't Keep)|Don't Make Promises
+Don't Stop at the Top
+Don't Wait Too Long
+Dreamers
+Drifting Sun
+Drive
+Drum-Athenica Pitti vs. James
+Du bist so schmutzig
+Dust in the Wind|Dust in the Wind (Concert Recife)
+E Sará Perché (Spread Your Wings)|E Sará Perché
+Edge of Time
+E.P.K. - Die Scorpions in Beirut
+Evening Wind
+Every Minute Every Day
+Eye II Eye
+Eye of the Storm|Eye of the Storm (lyric video)
+Eye to Eye
+Face the Heat
+Falling in Love
+Far Away
+Fast and Furious
+First Sting Jam No. 1
+Fly People Fly
+Follow Your Heart (Klaus Solo)|Follow Your Heart
+Freshly Squeezed
+Fuchs geh' voran
+Gas in the Tank
+Get Your Love
+Going Out With a Bang|Going Out With a Bang (music video)
+Goung Out With a Bang
+Gypsy Life
+Hammersmith
+Hard Rockin' the Place
+Has This Project Changed the Way You Feel About Your Music?
+Hate to Be Nice
+Hell Cat
+Hello Josephine
+Heroes Don't Cry
+He's a Woman - She's a Man
+Hey You|Het You
+Hold Me Tight
+Hot and Cold
+Hound Dog
+Hour 1
+Hour I|Hour I (Concert Manaus)|Hour I (Concert Recife)
+House of Cards
+Hurricane
+Hurricane 2001
+I Can't Explain
+I Can't Get Enough
+I Wanted to Cry (but the Tears Wouldn't Come)|I Wanted to Cry
+I'm Going Mad|I'm Goin' Mad
+'In die Tiefe' mit Schlagzeuger James Kottak
+In Search for the Peace of Mine
+In Search of the Peace of Mind|In Search the Peace of Mind
+In the Flesh?
+In the Line of Fire
+Inheritance
+Is There Anybody Out There
+It All Depends
+I've Got to Be Free
+Kami O Shin Jiru
+Kicks After Six
+Kimi Ga Yo|Kimi Ga Yo (Japanese National Anthem)
+Kiss of Borrowed Time
+Klaus About Band Life in the Early '70s
+Klaus About Concerts in the USSR & 'Wind of Change'
+Klaus About First Musical Steps Abroad
+Klaus About His Passion for Music & The Last Five Years on the Road
+Klaus About Lineup Changes in 1978
+Klaus About Succes in the U.S.
+Klaus About the Future
+Klaus About the New Album
+Klaus About the Scorpions' Early Years
+Klaus Uber Akustik- & Unplugged-Projekte
+Klaus Uber Das Neue Album
+Klaus Uber Den Rock 'n' Roll-Traum Einer Internationalen Karriere
+Klaus Uber Erreichte Ziele & Die Zukunft
+Klaus Uber Konzerte in Der Udssr
+Klaus Uber Seinen Bandeinstieg Im Jahr 1969
+Klaus Uber 'Wind of Change'
+Knock 'em Dead
+Kottak Attack|Kottack Attack
+Ladies and Gentlemen
+Leave Me
+Let's Rock!
+Life Goes Around
+Life Is Too Short
+Light Years Away
+Living and Dying|Livin and Dying
+Living at Night
+Lonely Nights
+Lonesome Crow
+Longing for Fire
+Lorelei
+Love 'em or Leave 'em|Love 'em or Leave 'em (snippet)|Love'em or Leave'em
+Love Is Blind
+Love Is the Answer (Rudolf solo)|Love Is the Answer
+Love Is War
+Love of My Life
+Love on the Run
+Love Will Keep Us Alive
+Lust for Life
+Lust or Love|Lustor Love
+Making of Documentary
+(Marie's the Name) His Latest Flame|His Latest Flame
+Matthias About His Passion for Music & Joining the Band in 1978
+Matthias About 'Return to Forever'
+Matthias About 'Still Loving You'
+Matthias About Worldwide Succes
+Matthias Uber 'Return to Forever'
+Matthias Uber 'Still Loving You'
+Matthias Uber Weltweiten Erfolg
+Maybe I Maybe You|Maybe I Maybe You (snippet)
+Media Overkill
+Melrose Avenue
+Mind Like a Tree
+Mind Power
+Miracle
+Money And Fame
+Monsters Of Rock, Castle Donington 1980
+My City My Town
+Navy
+New Generation|New Generation (snippet)
+Night Lights
+Nightmare Avenue
+No Limit
+No Pain No Gain|No Pain No Gain (Concert Recife)
+Now!
+Obsession
+Oh Girl
+On the Road in America (documentary video)|On the Road in America
+One and One Is Three
+Only a Man
+Open Billboard
+Out Go the Lights
+Ov'em or Leav'em
+Over the Top
+Partners in Crime
+Peacemaker
+Photo Gallery
+Positive Forward
+Priscilla
+Prologue (Midnight in Moscow)|Prologue
+Ready to Sting
+Remember the Good Times|Remember the Good Times (snippet)
+Restless Man
+Restless Night
+Restless Nights
+Riders in the Sky
+Rock Believer
+Rock My Car
+Rock 'n' Roll Band|Rock'n'Roll Band
+Rock Will Never Die
+Rock Zone
+Rollin' Home
+Roots in My Boots
+Rubber Fucker
+Ruby Tuesday
+Rudolf About Founding the Band in 1965
+Rudolf About the Albums in the '70s
+Rudolf About the Creation of the New Album and 50th Band Anniversary
+Rudolf Uber Den Bandnamen 'Scorpions'
+Rudolf Uber Die Alben Der 70er
+Rudolf Uber Die Bandgrundung Im Jahr 1965
+Rudolf Uber Die Entstehung Des Neuen Albums Und 50 Jahre Scorpions
+Rudolf Uber Love, Peace & Rock 'n' Roll
+Running for the Plane
+Scorpions 31x "Q & A"
+Searching for the Rainbow
+Segment 4
+Segment One
+Segment One of the Show
+Segment Three
+Segment Three of the Show
+Segment Two
+Segment Two of the Show
+Seventh Sun
+Shapes of Things
+She Said|She Said (snippet)
+She's Knocking at My Door
+Shining of Your Soul
+Ship of Fools
+Shoot for Your Heart
+Shop-Besichtigung
+Sign of Hope
+Six String Sting
+Skywriter
+Slave Me
+SLY
+Someday Is Now (snippet)|Someday Is Now
+Someone to Touch
+Soul Behind the Face
+Spirit of Rock
+Start Me Up
+Stone in My Shoe
+Sugar Man
+Sun in My Hand|Sun in My Hands
+Suspender Love|Suspendered Love
+Tainted Love
+Taste of Love
+Taxman Woman
+The Cross
+The Future Never Dies|The Future Never Die
+The Game of Life|Game of Life
+The Language of My Heart
+The Riot of Your Time
+The Sail of Charon
+The Sails of Charon
+The Same Thrill
+The Scratch
+The Story of "Blackout"
+The Story of "Love at the First Sting"
+The Story Of Savage Amusements (Documentary)|The Story Of Savage Amusements
+The Story of "World Wide Live"
+The Temple of the King
+The World We Used to Know
+The Zoo 11 Alien Nation
+They Need a Million
+This Is My Song
+This Time
+Through My Eyes|Through My Eyes (snippet)
+Thunder and Lightning
+Time
+Time Will Call Your Name
+Tin Soldier
+To Be No. 1|To Be No. 1 (Making Of)|To Be N° 1
+To Be Number 1
+To Be With You in Heaven
+To Russia With Love and Other Savage Amusements
+Too Far
+Turn You On
+Twentieth Century Man
+Unholy Alliance
+Unleash the Beast
+Videomessage
+Viento de cambio
+We Built This House|We Built This House (lyric video)|We Built This House (music video)
+We Don't Own the World
+We Let It Rock
+We Let It Rock... You Let It Roll
+We Were Born to Fly
+We Will Rise Again
+Wenn es richtig losgeht
+What Does It Mean to Be a Scorpion?
+What U Give U Get Back
+What You Give You Get Back
+When and How Did This Project Start? Where Did the Idea Come From
+When I Lay My Bones to Rest
+When the Smoke Is Getting Down
+When the Truth Is a Lie
+When Tomorrow Comes
+When You Know
+Who We Are
+Who's the Girl on Guest Vocals?
+Why Have You Come Here to Make the Recording?
+Wild Child
+World of Change
+Yellow Butterfly
+You Are the Champion|You Are the Champion (Homage to Michael Schumacher)
+You Give Me All I Need
+You Give Me What I Need
+Your Last Song
+Your Light
+You're Lovin' Me to Death
+Все още те обичам

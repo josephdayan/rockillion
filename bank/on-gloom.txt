@@ -1,0 +1,16 @@
+prompt: Name a song on Unknown Pleasures, The Queen Is Dead or Disintegration.
+note: Joy Division 1979, the Smiths 1986, the Cure 1989.
+kind: title
+group: songs
+source: original track listings
+rejects: Love Will Tear Us Apart; Friday I'm in Love; Boys Don't Cry; This Charming Man; How Soon Is Now?; Transmission; Atmosphere; Just Like Heaven; Panic; Close to Me; Heaven Knows I'm Miserable Now; Digital; A Forest
+[1]
+There Is a Light That Never Goes Out; Lovesong; Bigmouth Strikes Again; Lullaby; Pictures of You
+[2]
+She's Lost Control; Disorder; The Boy With the Thorn in His Side; The Queen Is Dead|Take Me Back to Dear Old Blighty; Fascination Street; Shadowplay; Some Girls Are Bigger Than Others
+[3]
+New Dawn Fades; Day of the Lords; Insight; Interzone; Cemetry Gates|Cemetery Gates; Frankly, Mr. Shankly; I Know It's Over; Plainsong; Prayers for Rain; Disintegration; Homesick; Untitled; Last Dance; The Same Deep Water as You; Closedown
+[4]
+Candidate; Wilderness; I Remember Nothing; Vicar in a Tutu
+[5]
+Never Had No One Ever

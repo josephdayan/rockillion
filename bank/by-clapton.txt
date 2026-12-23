@@ -1,0 +1,1605 @@
+prompt: Name a song by Eric Clapton, Cream or Derek and the Dominos.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Wonderful Tonight|Wonderful Tonight (cut in)|Wonderfull Tonight|Wonferful Tonight
+Tears in Heaven|Tears in Heaven (#2)
+Sunshine of Your Love|Sunshine of Your Love (extract)|Sunshide of Your Love|Sunshine of Your Live|The Sunshine of Your Love
+White Room
+Layla|Layla (electric)|Layla (Opel)|Layla (incl drum solo)|Layla (includes power outage at location)|Layla (piano exit)
+I Shot The Sheriff|I Shot the Sherrif|I Shot the Sheriff (full length)|I shot the Sheriff (Ausschnitt)
+Cocaine
+Crossroads|Cross Road|Crossorads|Crossroads (incl. Squeeze My Lemon)|Crossroads (incomplete)|Crossroads (missing beginning)
+[2]
+After Midnight
+Lay Down Sally|Lay Down Sally (incomplete, fade-in)|Laydown Sally
+I Feel Free|I Feel Fee|I Fell Free
+Let it Rain
+Tales of Brave Ulysses|Tales of Brave Ulysees|Tale of Brave Ulysses
+Blues Power|Blues Power (10-23 early show)|Blues Power (2nd show)|Blues Power (encore)|Blues Power (fragment)|Blues Power (incomplete)
+My Father's Eyes|My Father's Eyes (#1)|My Father's Eyes (#2)|My Father's Eyes (false start)|My Father Eyes
+Strange Brew|Strange Bow
+Pretending
+Toad|Toad (Almost Complete)|Toad (inc)
+Key to the Highway|Keys to the Highway|Key to the Highway (10-23 late show)|Key to the Highway (continued)|Key to the Highway (missing beginning)
+Can't Find My Way Home
+Tearing Us Apart|Tearin' Us Apart
+Old Love|Old Love (Ec & Robert Cray)
+Running on Faith
+Further on Up the Road|Further Pn up the Road|Further on Up the Road (cut)
+I'm so glad|I'm So Glad (Incomplete)
+Bad Love|Bad Love (overdubbed)
+Tell the Truth|Tell the Truth (backing jam)|Tell the Truth (jam 1)|Tell the Truth (jam 2)
+Before You Accuse Me|Before You Excuse Me
+Forever Man|Forever Man (How Many Times?)|Forever Man (How Many Times?) (Fletch's Buildup dub)|Forever Man (incomplete, last verse only)
+Snake Drive|Snack Drive|Snake Driver
+Double Trouble
+Choker|Chocker|The Choker
+[3]
+Have You Ever Loved a Woman|Have You Ever Loved a Woman (Blues in C)|Have You Ever Loved a Woman (10-23 late show)|Have You Ever Loved a Women
+Draggin' My Tail|Dragging My Tail|Draggin' My Tale|Draggin'My Tail|Draiggin' My Tail
+Spoonful|Spoonful (inc)
+Wrapping Paper
+Tribute to Elmore
+Five Long Years|Five Long Yers|Five long Years (Ausschnitt)
+Hoochie Coochie Man|Hoochi Coochie Man|Hootchie Coochie Man
+Freight Loader|Freightloader|Freight Leader
+Same Old Blues
+Sweet Wine
+Let It Grow
+N.S.U.
+West Coast Idea|Westcoast Idea|Wet Coast Idea
+Bell Bottom Blues|Bell Bottom Blues (continued)|Bell Bottomed Blues
+Holy Mother|Holly Mother
+Knockin' on Heaven's Door|Knocking on Heaven's Door
+Got to Get Better in a Little While|Got to Get Better in a Little While (10-24 late show)
+Presence of the Lord|Presence of Lord|Presence of the Lord (10-23 late show)
+Nobody Knows You When You're Down and Out|Nobody Know You (When You Are Down and Out)|Nobody Know You|Nobody Know You When You're Down and Out|Nobody Knows You When You're Down and Out (2nd show)|Nobody Knows You When Your Down and Out
+Motherless Children|Motherless Children (jam)
+Politician|Poltician
+Traintime|Train Time|Trantime
+Little Queen of Spades
+Little Wing|Little Wing (10-23 early show)|Little Wing (2nd show)
+Tulsa Time
+Sleepy Time Time
+Worried Life Blues|Worried Live Blues
+Sitting on top of the World|Sittin' on the Top of the World|Sitting on the Top of the World|Sittin' on Top of the World|Sitting on Top of the World (inc)
+Early in the Morning
+Rollin' and Tumblin'|Rollin' and Tumbling|Rolling and Tumbling
+SWLABR|SWALABR -
+Why Does Love Got to Be So Sad|Why Does Love Go to Be So Sad|Why Does Love Got to Be So Sad (10-23 early show)|Why Does Love Got to Be So Sad (2nd show)|Why Does Love Got to Be So Said
+Behind the Mask
+We're Going Wrong
+Going Down Slow|Goin' Down Slow
+She's Waiting
+Motherless Child
+Miss You
+Malted Milk|Malted Milk (#2)
+Circus Left Town|The Circus Left Town
+I Wish You Would
+Miles Road|Miles Roads
+Steppin' Out|Stepping Out
+Bottle of Red Wine|Bottle of Red Wine (10-24 late show)
+Change the World
+Driftin'|Driftin' (cut)
+Louise|Louise (Louise Blues)|Louise (Lousie Blues)
+Sign Language|Sigh Language
+Deserted Cities of the Heart|Deserted Citys of the Heart
+Hello Old Friend|Hello Old Friends
+Ramblin' on My Mind|Rambling on My Mind
+Born Under a Bad Sign|Born Under a Bad Sign (phase corrected)
+For Your Love
+Lawdy Mama
+Got to Hurry|Got the Hurry
+It Hurts Me Too|(When Things Go Wrong) It Hurts Me Too|(When Things Go Wrong) It Hurts Me Too (jam)
+Outside Woman Blues|Outside Woman Blu
+River of Tears
+Sweet Home Chicago
+No Alibis|No Alabis|No Alibies
+[5]
+Badge|Badge (2nd show)
+[4]
+1999 "After New Year's Eve" TV Program
+23 Hours Too Long
+24 Nights: Blues
+24 Nights: Orchestral
+24 Nights: Rock
+2nd U.S. Tour
+32-20
+32-20 Blues
+4:30 AM (Apparently They Were Traveling Abroad)|4:30 AM|4:30 Am (Apparently They Were Travelling Abroad)
+4:30am (Apparently They Were Travelling Abroad)|4:30am
+4:33 Am (Running Shoes)|4:33 Am
+4:33am (Running Shoes)|4:33am
+4:37 Am
+4:37am
+4:39 Am
+4:39am
+4:41 Am (Sexual Revolution)|4:41 Am|4:41am (Sexual Revolution)
+4:47 Am (The Remains of Our Love)|4:47 Am|4:47am (The Remains of Our Love)
+4:50 Am (Go Fishing)|4:50 Am|4:50am (Go Fishing)
+4:56 Am|4:56am
+4:58 Am (Dunroamin, Duncarin, Dunlivin)|4:58 Am|4:58am (Dunroamin, Duncarin, Dunlivin)
+4 Until Late
+.44
+44 Blues
+5:01 AM (The Pros and Cons of Hitch Hiking)|5:01 AM
+5:01am (The Pro's and Con's of Hitch Hiking)|5:01am
+5:06 AM (Every Stranger's Eyes)|5:06 AM
+5:06am (Every Strangers Eyes)|5:06am
+5:11 AM (The Moment of Clarity)|5:11 AM
+5:11am (The Moment of Clarity)|5:11am
+A Certain Girl|Certain Girl
+A Day in the Life
+A Little Bit of Christmas Love
+A Man of Many Words
+A Regular Circus
+A Remark You Made|Remark You Made
+A Spoon Is Just a Spoon
+Adios mi corason
+Adios mi corazon
+Ain't Going Down
+Ain't Gone 'n Give Up on Love (5.1 Channel)|Ain't Gone 'n Give Up on Love
+Ain't Gone 'n Give Up on Your Love
+Ain't Gonna Stand for It
+Ain't Nobody's Bisiness
+Ain't Nobody's Bizness
+Ain't Nobody's Business
+Ain't Nobody's Business If I Do
+Ain't That Lovin' You|Ain't That Loving You
+Air Base
+Alabama Woman Blues
+Albert Hall Compilation
+Alberta
+Alberta, Alberta
+All Along the Watchtower
+All Night Long|All Night Long (Derek's Boogie)
+All of Me
+All Our Past Time
+All Our Past Times
+All Our Pastimes
+All Out Past Times
+All Those Years Ago
+All Your Love|All Your Love (I Miss Loving)
+Als ich mit sechzehn
+Als ich nach England zurückkam
+Als Melia und ich im Herbst 2000
+Als wir Im Frühsommer 1968
+Altar Rock
+Always on My Mind
+Am nächsten Tag schaute ich
+Amanda
+Angel
+Annie Had a Baby
+Announcement
+Another Ticket
+Any Way You Look at It
+Anyday|Any Day
+Anyone for Tennis
+Anything for Your Love
+Anytime for You
+Anyway the Wind Blows
+Apache-Smooth
+Approach to White Light
+Armour Piercing Bullets
+Around the World
+As You Said
+Audience Noise
+August Was a Heavy Month
+Aumba
+Autumn Leaves
+Awaiting on You All
+Away in a Manger (Once in Royal David's City)|Away in a Manger
+Baby Don't Worry
+Baby Don't You Do It
+Baby Train
+Back Home
+Back Home Selections From Olympic Studios
+Back in the High Life
+Backyard Blues
+Bad Boy
+Bad Influence
+Band Intros
+Barcelona
+Barrelhouse Blues
+Batuka
+Beautiful Thing
+Beauty Queen
+Been on the Road Too Long
+Behind-the-Scenes Footage
+Behind the Sun
+Believe in Life
+Ben Takes the Apartment
+Bernard Jenkins
+Better Make It Through Today
+Better Watch Yourself
+Beware of Darkness
+Big Block
+Big Boss Man
+Big River
+Big Road Blues
+Bike Ride
+Black Cat Bone
+Black Magic Woman
+Black Rose
+Black Summer Rain
+Blow Wind Blow
+Blowin' in the Wind
+Blue Condition
+Blue Eyes Blue
+Blue Moon
+Blue Moon of Kentucky
+Blue Rainbow
+Blue Suede Shoes
+Blueberry Hill
+Bluebird
+Blues
+Blues All Day Long|Blues All Day Long (Blues Leave Me Alone)|The Blues All Day Long
+Blues Before Sunrise|Blues Before Sunrise (cut)
+Blues Breakers: John Mayall with Eric
+Blues for the Feeling
+Blues in A
+Blues Instrumental
+Blues Jam in D minor
+Blues Jam in F minor
+Blues Leave Me Alone
+Bo Diddley
+Bomber's Moon
+Boogie Chillen
+Boogie Chilun
+Boogle Chillen'
+Boom Boom|Boom Boom (Out Goes the Light)
+Bootleg
+Border Song
+Bored
+Born in Time
+Born to Lose
+Born to Rock
+Born Under a Bad Sign #1
+Born Under a Bad Sign #2
+Born Under a Bad Sign #3
+Brain Damage
+Brand New Second Hand
+Break Up of Band
+Breaking Point
+Brian's Favorite
+Bridge
+Bright Lights, Big City
+Broken Down
+Broken Hearted
+Brothers in Arms
+Brown Bird
+Brown Sugar
+Built for Comfort
+Burial
+Burning Joshua
+Burning of the Midnight Lamp
+Busy Baby Montage
+Bye Bye Bird
+Cajun Moon
+Call Me the Breeze
+Camp Montage
+Candle in the Wind
+Can't Hold Out Much Longer
+Can't Judge a Book by Looking at the Cover
+Can't Judge Nobody
+Can't Let You Do It
+Careless Love
+Carinval to Rio
+Carnival
+Carnival in Rio
+Carnival to Rio
+Carrying Rika on the Beach
+Catch Me If You Can
+Catch the Blues
+Cat's Squirrel|Cat's Squirrell|Cat Squirrel
+Cause We Ended as Lovers
+Cause We're Ended as Lovers
+Cause We've Ended as Lovers
+Cell Phone
+Cemetery
+Cerebal
+Champagne & Reefer
+Change of Address
+Change of Adress
+Changing Times|Changing Times (II)
+Charlie's Take
+Chase
+Cheer Down
+Chinatown Chase
+Chinese Food
+Chinese Prison
+Chocolate
+Christmas Blues
+Christmas in My Hometown
+Christmas Tears
+Christmas Without You
+Circus
+Circus Has Left Town|Circus Has Left the Town|The Circus Has Left Town
+City Blues
+City That Care Forgot
+Clapton Introduced Keith Richards as His Blood Brother
+Clapton's Symphony
+Close to Home
+Closing
+Cloud 9
+Cloud Nine
+Coke Deal
+Cold Turkey
+Come and Love Me
+Come Back Baby
+Come In My Kitchen
+Come On and Love Me
+Come On in My Kitchen
+Come Rain or Come Shine
+Come Together
+Comin' Home|Coming Home
+Communinon
+Communion
+Communion - End Title
+Communion Main Title
+Concert Lobby
+Concerto for Electric Guitar
+Concerto for Electric Guitar #1
+Concerto for Electric Guitar 1st Movement
+Concerto for Electric Guitar #2
+Concerto for Electric Guitar 2nd Movement
+Concerto for Electric Guitar 2st Movement
+Concerto for Electric Guitar, Part 1
+Concerto for Electric Guitar, Part 2
+Corrine, Corrina
+Country Bikin'
+Country Boy
+Country Jail
+Country Jail Blues
+Country Life
+County Jail|The County Jail
+County Jail Blues
+Crazy Country Hop
+Cream - Their Fully Authorised Story
+Cream's Formation
+Cross This Town
+Crosscut Saw|Cross Cut Saw
+Crossroad Blues
+Crossroads #1
+Crossroads #2
+Cry for Me
+Cryin'
+Cryin' Christmas Tears
+Crying Eyes
+Cut Your Head
+Cypress Grove
+Dance the Night Away
+Danger
+Daniel
+Danny Boy
+Dark Horse
+Das letzte Blind Faith Konzert
+Days of Old
+Dead End Road
+Dear Mr. Fantasy
+Devil Road
+Devil's Radio
+Devil's Road
+Diamonds Made From Rain
+Did Somebody Make a Fool Out of You
+Die Aufnahmen zu 461 Ocean Boulevard
+Die Aufnahmen zu den Songs
+Die ersten Monate nach Conors Tod
+Die letzten zehn Jahre waren die besten meines Lebens
+Difficult Kind
+Dirty City
+Discovering Something New
+Dixie
+Dixie Fried
+DJ Talk - Outside Woman Blues
+Do the Do
+Dobro #1
+Dobro #2
+Dobro I
+Dobro II
+Dobro Jam 1 (Give Me Strength 1)|Dobro Jam 1
+Dobro Jam 2 (Give Me Strength 2)|Dobro Jam 2
+Doing That Scrapyard Thing
+Don't Blame Me
+Don't Cry Sister
+Don't Go to Strangers
+Don't Knock My Love
+Don't Know What to Do
+Don't Know Which Way to Go
+Don't Know Why
+Don't Let Me Be Lonely Tonight
+Don't Say You Don't Love Me
+Don't Think Twice
+Don't Think Twice, It's All Right
+Don't Think Twice, It's Alright
+Don't Turn Your Back
+Don't Wait
+Don't Want No Woman
+Double Crossin' Time
+Down by the River Side
+Down in the Boots
+Down in the Bottom
+Dreaming
+Dreams
+Drifitn
+Driftin' Blues|Drifting Blues
+Drive to Dealer's House
+Drive to Shipyard
+Drums of Passion (Jingo)|Drums of Passion
+Early in This Morniing
+Easy Now
+Eclipse
+Edge of Darkness
+Eight Miles High
+Ein paar Wochen später lief ich Pattie
+Ein seit langem gehegter Plan
+Eine Zeit lang war ich ganz zufrieden
+Empty Nest
+End
+End Credits (Motherless Child)|End Credits
+Epilogue
+Epiphany at the Bistro
+Eric After Hour Blues
+Eric After Hours Blues
+Eric's Blues
+Eric's MC
+Escape from Northmoor
+Evangelina
+Every Day I Have the Blues
+Every Day I've Got the Blues
+Every Little Thing
+Every Time I Sing the Blues
+Everybody Loves a Winner
+Everybody Loves You
+Everybody, Nobody
+Everybody Ought to Change Sometimes
+Everybody Ought to Make a Change
+Everybody Oughta Make a Change
+Everybody's Got to Change
+Everyday I Have the Blues
+Everyday Will Be Like a Holiday
+Everything I Love in This Bed
+Everything Will Be Alright
+Everything You Need
+Everything's Going to Be Alright
+Everything's Gonna Be Alright
+Everytime You Go Away
+Evil
+Evil Heated You
+Eyesight to the Blind
+Fall Like Rain
+Fallstaff Beer
+Fallstaff Beer Spot
+Falstaff Beer
+Falstaff Beer Commercial
+Falstaff Beer Commercial #1
+Falstaff Beer Commercial #2
+Falstaff Beer Spot
+Falstuff Beer Commercial
+Family Bed
+Farther On
+Farther On Up the Road
+Farther Up the Road
+Father's Eyes
+Feelin' Alright
+Fight The Good Fight
+Fighting
+Final Fight
+Find Myself
+Firing Range
+Fish on the Sand
+Floating Bridge
+Fly Free
+Fool Like Me
+Fool Like You
+Fools Like Me
+Fool's Paradise
+For Love on Christmas Day
+For Until Late
+Forever
+Fort Worth
+Forty-Four
+Four Fathers
+Four Until Late
+Fourty-Four
+Frank Gore war zwanzig
+Freedom
+Freeing Slaves
+Freeway Chase
+Freight Train
+Freighter
+Fresh Cream
+From Four Until Late
+From Until Late
+Full House
+Further On Down the Road
+Game's Up
+General's Car
+Georgia
+Georgia on My Mind
+Get Ourselves Together
+Get Ready
+Getting Acquainted
+Getting Acquainted 2 (Too Late)|Getting Acquainted 2
+Getting Back to Molly
+Gimme Some Lovin'
+Gin House
+Gin House Blues
+Ginger wollte, dass der Manager
+Give Me Love (Give Me Peace on Earth)|Give Me Love
+Give Me One More Reason
+Give Me One Reason
+Give Me Strength|Give Me Strength (Dobro 1)
+Glad
+Go Out and Make It Happen
+God Judges Us by Our Scars
+Goin' Away Baby|Going Away Baby
+Goin' Down the Road Feelin' Bad|Going Down the Road Feeling Bad
+Going Away|Goin' Away
+Going Back to My Roots
+Going Down
+Going Up Going Down
+Gold Devil Road
+Golden Ring
+Golden Slumbers
+Gonna Shoot You Right Down (Boom Boom)|Gonna Shoot You Right Down
+Good Morning Little Schoolgirl
+Good Night Irene
+Goodnight Irene
+Goodnight Rika
+Got a Rock and Roll Heart
+Got Love If You Want It
+Got My Mind Set on You
+Got My Mojo Working
+Got to Get Better in a Little
+Got You on My Mind
+Gotta Get Over
+Grab the Cat
+Grammy Awards 1986
+Grand Illusion
+Greyhound Bus
+Groaning the Blues|Groanin' the Blues
+Groovin'
+Groupie (Superstar)|Groupie
+Gypsy
+Had to Cry Today
+Hall of Fame
+Hands of the Saints
+Happy Birthday|Happy Birthday (to Bill Murray)
+Happy Birthday Steve!
+Happy Birthday to Sylvia
+Hard Time Blues
+Hard Times
+Hard Times Blues
+Hard to Thrill
+Haunting Rudd
+Have a Cigar
+Have You Heard
+Have You Loved a Woman
+Have Yourself a Merry Little Christmas
+Heads in Georgia
+Heart Full of Soul
+Heart of a Child
+Heaven
+Heaven Is One Step Away
+Helicopter
+Hell at Home
+Hell Hound on My Trail
+Help Me Up
+Help the Poor
+Here but I'm Gone|Here but I'm Gone (taping issues)
+Here Comes the Sun
+Here It Is
+Here 'T Is
+Here 'Tis
+Here's to the Next 150!
+Hey Hey
+Hey Jude
+Hey Lawdy Mama
+Hey Man
+Hey Now Princess
+Hey You
+Hideaway
+High
+High Heel Sneakers
+High Time We Went
+Higher Ground
+Higher Love
+Higher Power
+Highway 49
+Hold Me Lord
+Hold On
+Hold On I'm Coming
+Holiday Talk
+Home for the Holidays
+Home Lovin'
+Homeboy
+Honey Don't
+Honey in Your Hips
+Hoochie Coochie
+Hoodoo Man
+Hospital Food
+Hound Dog
+House Fight
+How Could We Know
+How Deep Is the Ocean
+How Long
+How Long Blues
+How Long Blues, Come Back Baby
+How Many Times
+Howling for My Baby
+Hung Up on Your Love
+Hungry
+Hungry for Love
+Hurt So Bad
+Hurts Me Too
+I Ain't Gonna Stand for It
+I Ain't Got You
+I Am Yours
+I Belong to You
+I Can Wait
+I Can't Hold Out
+I Can't Hold Out Much Longer
+I Can't Judge Nobody
+I Can't Stand It
+I Don't Care No More
+I Don't Know Why
+I Don't Wanna Do It
+I Don't Wanna Go on With You Like That
+I Don't Want to Discuss It
+I Dreamed I Saw St. Augustine
+I Feel Feel
+I Feel Fine #1
+I Feel Fine #2
+I Found Love|I Found a Love
+I Found Love #1
+I Found Love #2
+I Found Love #3
+I Found Love #4
+(I) Get Lost|Get Lost|(I) Get Lost (Yost Lost & Found dub)
+I Go Back Home
+I Got Love If You Want It
+I Got My Mojo Working
+I Got the Same Old Blues
+I Got the Same Old Blues Again
+I Got to Find My Baby
+I Guess That's Why They Call It the Blues
+I Hate the Kirbys
+I Hear You Knocking
+I Just Wanna Make Love to You
+I Just Want to Make Love to You
+I Looked Away
+I See a Man Downstairs
+I Shall Be Released
+I Think I Love You Too Much
+I Wanna Be
+I Wanna Little Girl
+I Wanna Make Love to You
+I Want a Little Girl
+I Want to Know
+I Want to Take You Higher
+I Want to Tell You
+I Was Fooled
+I Will Be There
+I Wish I Would
+I Wish You Were Here
+Ice Cream
+Ich landete auf der St. Bede's
+Ich verbrachte einen Monat in Behandlung
+I'd Love to Say I Love You
+I'd Rather Go Blind
+Idiot Wind
+If
+If I Could Change the World
+If I Don't Be There by Morning
+If I Had Posession Over Judgment Day
+If I Had Possession Over Judgement
+If I Had Possession Over Judgement Day
+If I Needed Someone
+If Paradise Is Half as Nice
+If You Wanna Rock 'n' Roll
+Igziabeher (Let Jah Be Praised)|Igziabeher
+Iko Iko
+I'll Be Alright
+I'll Be Seeing You
+I'll Be There (If You Ever Want Me)|I'll Be There
+I'll Make Love to You
+I'll Make Love to You Anytime
+I'm a Man
+Im April 2006 verzog ich mich nach Frankreich
+I'm Coming Home
+Im Frühjahr 1976 kehrte ich
+I'm Going Left
+I'm Gonna Cut Your Head
+I'm Gonna Move to the Outskirts of Town
+Im Januar 1963 verabredete ich mich
+Im Mai begannen die Proben
+I'm Not B.B. King
+I'm So Glad - Part 1
+I'm So Glad - Part 2
+I'm Still Here
+I'm Still Standing
+I'm Too Good for You
+I'm Tore Down
+I'm Your Hoochie Coochie Man
+I'm Your Wick Doktor
+I'm Your Witch Doctor
+I'm Your Witchdoctor
+In Amerika wurde die Single I Feel Free
+In Case You Hadn't Noticed
+In den Monaten vor Loris
+In meinem Verhalten entdeckte ich
+in the Air Tonight
+In the Flesh
+In the Presence of the Lord #1
+In the Presence of the Lord #2
+Induction
+Innocent Times
+Inroducing Roger Forrester
+Inroduction
+Inside of Me
+Instrumental
+Instrumental #1
+Instrumental #2
+Instrumental #3
+Instrumental #4
+Instrumental Jam 1
+Instrumental Jam 2
+Instrumental Session
+Interlude
+Intermezzo
+Int'l Blues Players Anthem
+Is My Love
+Isn't It a Pity
+It All Depends
+It Feels Good
+It Makes No Difference
+It Takes a Lot to Laugh, It Takes a Train to Cry
+It's All Over Now, Baby Blue
+It's Always Blues
+It's Christmas
+It's Easy
+It's Eric Clapton's Birthday
+It's Hard to Find
+It's Hard to Find a Friend
+It's in the Way That You Use It
+It's in the Way You Use It
+It's My Life Baby
+It's Probably Me
+It's So Hard #1
+It's So Hard #2
+Its Still Called the Blues
+It's Too Late|It's Too Late (To Be Sorry)
+I've Been Abused
+I've Been All Day
+I've Been Trying
+I've Got a Rock 'n' Roll Heart|I've Got a Rock & Roll Heart
+I've Got My Mojo Working
+I've Had Good Times
+I've Told You for the Last Time
+Jail Bait
+Jam 1
+Jam 2
+Jam #3
+Jam #4
+Jam #5
+Jam 6
+Jam I
+Jam II
+Jam III
+Jam in E
+Jam in E #1
+Jam in E #2
+Jam in F
+Jam IV
+Jam IX
+Jam Session
+Jam V
+Jam VI
+Jam VII
+Jam VIII
+Jam X
+Jamming
+Jeff's Blues
+Jesus Is Just Alright
+Jim's Song
+Jingle Bells (In Memory of Avicii)|Jingle Bells
+Jingo
+Joe Turner's Blues
+Johnnie's Boogie
+Johnny
+Johnny Guitar
+Joliet Bound
+Judgement Day
+Just a Closer Walk With Thee
+Just Like a Prisoner
+Just Walkin' in the Rain
+Kansas City
+Keep A-Knockin'
+Keep Love on the Moon
+Keep On Growing
+Keith Moon Interlude
+Kerry
+Ketchy Shuby
+Key Change Blues
+Key to Love
+Kidman
+Kidman Blues|Kid Man Blues
+Killing Floor|The Killing Floor
+Kind Hearted Woman
+Kind Hearted Woman Blues
+Kindhearted Woman Blues
+Knock on Wood
+Knowbody Knows You
+Kristen and Jim
+Ku Attacks
+Kuschty Rye
+l
+L.A. Breakdown
+La La Song
+La musique en revue
+Labio Dental Fricative
+Lady From Verona
+Lady of Verona
+Last Fair Deal Gone Down
+Last Night
+Last Will and Testament
+Lawdy Miss Clawdy
+Lead Me On|Lead on Me
+Leavin' Town
+Led Boots
+Legalize It
+Leo
+Leopard-Skin Pill-Box Hat
+Let It Down
+Let It Rain Reprise
+Let It Rock
+Let It Roll
+Let Me Love You
+Let Me Love You Baby
+Let the Good Times Roll
+Let's Go Fishing
+Let's Go to Chow Fun
+Let's Talk It Over
+Lies
+Lifeboat
+Lights Are on but Nobody's Home
+Little Brown Bird
+Little by Little
+Little Girl
+Little Man, You've Had a Busy Day
+Little Queenie|Little Queenie (encore)|Little Queenie (incomplete)
+Little Rachel
+Little Red Rooster
+Locker Room
+Lonely Stranger
+Lonely Strangers
+Lonely Years
+Lonesome
+Lonesome and a Long Way From Home
+Lonesome Christmas
+Lonesome Road Blues
+Long Distance Call
+Long Hard Road
+Long Tall Sally
+Long Time Comin'
+Look Over Yonder
+Looking at the Rain
+Lorna - A Quiet Evening by the Fire
+Losing Hand
+Lost and Found
+Love and Happiness
+Love Can Build a Bridge
+Love Comes to Everyone
+Love Don't Love Nobody
+Love in Vain
+Love in Venice
+Love Me Please
+Love Minus Zero
+Love Minus Zero - No Limit
+Lovin' You Lovin' Me
+Loving You Is Sweeter Than Ever
+Loving Your Lovin'
+Low Down
+Low Down Dirty Blues
+Mabel
+Magnolia
+Main Theme
+Main Title
+Mainline Florid
+Mainline Florida
+Makes a Noise
+Malted Milk Blues
+Man in Love
+Man of the World
+Man Overboard
+Marcel Returns
+Marcus
+Marcy Levi on Stage
+Marriage Talk
+Marry You
+Matchbox
+Matchbox #1
+Matchbox #2
+Matchbox #3
+May You Never
+Maybe Baby
+MC
+Me and the Devil Blues
+Mean Old Frisco
+Mean Old Frisco Blues
+Mean Old World
+Mean Woman Blues
+Meet Again
+Meet Martin Riggs
+Meet Me #1
+Meet Me #2
+Meet Me #3
+Meet Me at the Bottom
+Meet Me (Down at the Bottom)|Meet Me|Meet Me (in the Bottom)
+Meet Your New Partner
+Merry Christmas Baby
+Message to My Son
+Midland Maniac
+Midnight Hour Blues
+Milkcow Blues
+Milkcow Calf Blues
+Milkcow's Calf Blues
+Misfortune
+Missing Person
+Mississippi Blues
+Mister Downchild
+Misty Roses
+Modern Girl
+Money
+Money for Nothing
+Money Honey
+Moon River
+Mother's Children Have a Hard Time
+Mother's Lament
+Move on Down the Line
+Mr. Joshua
+Mulholland Chase
+Murdoch's Men
+Murtaugh to the Rescue
+Museum Scene
+My Baby Specialize
+My Baby Specializes
+My Back Page
+My Back Pages
+My Definition of Blues
+My Favorite Mistake
+My Guitar Gently Weeps
+My Sweet Lord
+My Time After a While
+My Time After Awhile
+My Very Good Friend the Milkman
+Mystery Train
+N. S. U.
+Nach dem Auseinanderbrechen von Cream
+Nach der Schule trafen wir uns
+Nachdem wir nun tatsächlich
+Não leve a mal
+Napule è
+Natural Ball
+Needs His Woman
+Nell und ich waren zu diesem Zeitpunkt
+Never Make You Cry
+New Recruit
+New York City Blues
+Next Time to See Her
+Next Time You See Her
+Night Life
+Night Train to Memphis
+Nightclub
+No Big Hurry
+No Face, No Name, No Number
+No One Knows
+No One to Depend On
+No Sympathy
+no title
+Nobody Home
+Nobody Knows Like I Know
+Nobody Knows When You're Down and Out
+Nobody Knows You
+Nobody Loves You When You Are Down and Out
+Nobody Loves You When You're Down and Out
+None of Us Are Free
+None of Us as Tree
+Noodling
+Northmoor
+Not Answerable Any More
+Not Dark Yet
+Not Gon' Cry
+Nothing 24 Seconds
+Nothing but the Whole Wide World
+Obituary
+Oh How I Miss My Baby's Love
+Old Brown Joe
+Old Brown Shoe
+On My Way to Georgia
+On Top of the World
+One Chance
+One Day
+One Jump Ahead
+One More Chance
+One Night
+One Night With You
+One of Those Days
+One Track Mind
+One Woman
+Only You Know and I Know
+Open World
+Opening
+Opening Sound Effect
+Opposite
+Opposites
+Ordinary Morning
+Our Love Is Fading
+Our Love Is Here to Stay
+Out of the Blue
+Out on The Water Coast
+Out on the Watercoast
+Outroduction
+Outside Help
+Over the Rainbow
+Oxford Circus
+Paint It, Black|Paint it Black (aka Painted Black)
+Paper Round
+Party
+Passing the Time
+Passing the Time a.k.a. "Scatterfaragus"
+Pattie zu drohen, war sinnlos
+Peace in Our Time
+Peaches and Diesel
+Pearly Queen
+Peggy Sue
+Peter Gunn Theme
+Phone Booth
+Picture on a Wall
+Piece of My Heart
+Piggies
+Pigmy
+Pigs on the Wing
+Pigs on the Wing, Part 1
+Pilgrim
+Play the Blues
+Playing in the Dirt
+Please Be With Me
+Please Mr Lofton
+Plug Me In
+Plum
+Politician, Pt. 1
+Politician, Pt. 2
+Pompous Fool
+Poor Boy
+Poor Elijah
+Porno Tape
+Positively
+Pound and Stomps
+Pounds and Stomps
+Pour Your Love on Me
+Prayer of a Child
+Pre-Cream
+Preludin Fugue
+Pressed Rat and Wart Hog
+Pressed Rat and Warthog
+Pressure Drop
+Pretty Blue Eyes
+Pretty Girl
+Promise Land
+Promises
+Pros & Cons of Hitch Hiking, Part 1
+Pros & Cons of Hitch Hiking, Part 2
+Pros & Cons of Hitch Hiking, Part 3
+Pros & Cons of Hitch Hiking, Part 4
+Pros & Cons of Hitch Hiking, Part 5
+Pros & Cons of Hitch Hiking, Part 6
+Purple Rain
+Put It Where You Want It
+Put Your Cat Clothes On
+Putty in Your Hands|Putty
+Quantify
+Queen of Spades
+Questions
+Rainy Day Women #12 & 35
+Ramblin
+Ramblin On My Mind & Have You Ever Loved A Woman
+Real Mother for Ya
+Realization
+Reconsider Baby
+Reptile
+Respectable
+Revolution
+Rich Man's Blues
+Ride the River
+Riding With the King
+Riggs
+Riggs and Rog
+Riggs and Roger
+Riggs Falls
+Riggs Gets Shot
+Riggs on Table
+Riggs' Shoulder
+Right Now
+Right Now 1
+Right Now 2
+Right Place, Wrong Time
+Rita Mae
+River Runs Deep
+Road Song
+Roadrunner
+Roberta
+Rock and Roll Heart|Rock 'n' Roll Heart
+Rock and Roll Records
+Rock Me
+Rock Me Baby
+Rockin' Chair|Rocking Chair
+Rockin' Daddy
+Rodeo Man
+Rog and Riggs Confront
+Roger
+Roger's Boat
+Roll It
+Roll It Over|Roll It Over (2nd show)
+Roll On
+Roll Over Beethoven
+Romeo and Juliet
+Ron's Take
+Rose hatte zwar schon
+Route 66
+Ruby
+Ruby's Loft
+Run|Run (incomplete)
+Run Baby Run
+Run Back to Your Side
+Run Home to Me
+Run So Far
+Runaway Train
+Running of Fair
+Rural Renewal
+Rush
+Ruthie
+Sacrifice
+Sad Sad Day
+Sad Songs (Say So Much)|Sad Songs
+Sam Hall
+Same Thing
+San Francisco Bay Blues|San Francisco Bay Blues (false start)|San Francisco Bay Blues (#1)
+Santa Claus Is Coming to Town
+Saturday Night's Alright for Fighting
+Say Hello to Billie Jean
+Say What You Will
+Scapegoat
+Schon als kleiner Junge
+Schon von Anfang an spielte Musik
+Second Nature
+Second Site
+See What Love Can Do
+Sending Me Angels
+Señor (Tales of Yankee Power)|Señor
+Sensitive Kind
+Sentimental Moments
+Set the Controls for the Heart of the Sun
+Setting Me Up
+Seven Days
+Sex war die einzige Ablenkung
+Shake Drive
+Shake Your Money Maker
+Shape I'm In|The Shape I'm In
+Shapes of Things
+She Is So Respectable
+She Just Dove
+She Loves You
+She Rides
+She's Gone
+She's in Love With a Rodeo Man
+She's So Respectable
+Ships in the Night
+Shoot Out
+Shreveport Stomp
+Sick and Tired
+Sick at Heart|Sick at the Heart (without piano)|Sick at the Heart
+Signe|Signe (#1)|Signe (#2)
+Silent Drive to Camp
+Silent Night
+Silver Rain
+Since You Said Goodbye
+Sing Along
+Singalong
+Singin' the Blues|Singing the Blues
+Sinner's Prayer
+Six Strings Down|Six Strings Down (5.1 Channel)
+Slaves
+Sleeping in the Ground
+Slogans
+Slow Down Linda
+Slowdown Sunrise
+Slunky
+Smile
+Smokestack Lightning|Smokestack Lightnin'
+Smoking Gun
+Snake Lake Blues|Snake Lake Blues (Major Key)|Snake Lake Blues (Minor Key)
+Snake Lane Blues
+Snake Leg Blues (major)|Snake Leg Blues|Snake Leg Blues (minor)
+Snakes
+Snippets
+Snippets II
+Snippets III
+So Many Roads
+So Many Roads, So Many Trains
+So Sad (To Watch Good Love Go Bad)|So Sad
+So Tired
+S.O.B. Knows Where I Live|S.O.B. Knows Where I Live (orchestra only)
+Solid Rock
+Solo by Eric Clapton
+Some Day
+Somebody Ease My Troublin' Mind
+Somebody's Knockin on My Door
+Somebody's Knocking|Somebody's Knockin'
+Someday
+Someday After a While|Someday After Awhile
+Someday Baby
+Someone Like You
+Someone, Someone
+Something
+Something About You
+Something Is Wrong
+Something Is Wrong With My Baby
+Something on Your Mind
+Something Special|Somethin' Special
+Something Wrong With My Baby
+Something You Got|Something You Got (jam)
+Something's Happening
+Somewhere Over the Rainbow
+Son & Sylvia
+Son of Apache
+Songbird
+Sosehr ich Pattie damals
+Soul Sacrifice
+Special Life
+Spider Jiving
+Spike's Theme
+Spiral
+Split Decision
+Spoonfool
+Spoonful, Part I
+Spoonful, Part II
+Sporting Life Blues
+SRV Shuffle|SRV Shuffle (5.1 Channel)
+St. James Infirmary
+Stagger Lee
+Stairway to Heaven
+Stand and Deliver
+Standin' Round Crying|Standin' Round Cryin'
+Standing Around Crying|Standin' Around Cryin'|Standin' Around Crying
+Starbound
+Stars, Strays and Ashtrays
+Station Radi-O-Love (Play That Melody)|Station Radi-O-Love
+Steady Rollin' Man|Steady Rolling Man
+Steeled Blues
+Stick an Stones
+Still Got the Blues
+Still I'm Sad
+Stilt House Falls
+Stone Free
+Stones in My Passway
+Stop Breakin' Down
+Stop Breakin' Down Blues
+Storm of Worry
+Stormy Monday|Storm Monday
+Stormy Monday #1
+Stormy Monday #2
+Stormy Monday Blues
+Stormy Wednesday (Monday)|Stormy Wednesday
+Strange Brew - Ausschnitt
+Stranger Blues
+Stratus
+Stroll On
+Such a Night
+Sugar Sweet
+Suicide
+Sultans of Swing
+Sun Is Shining
+Sunshine of My Love
+Sunshine of Your Intergalactive Love
+Sunshine of Your Love #1
+Sunshine of Your Love #2
+Sunshine of Your Love #3
+Sunshine of Your Love #4
+Sunshine of Your Love #5
+Sunshine of Your Love #6
+Superman Inside
+Sweet Home Chicago #1
+Sweet Home Chicago #2
+Sweet Little Angel
+Sweet Little Lisa
+Sweet Little Rock and Roller
+Sweet Music
+Sweet Sixteen
+Sweet Sixteen Interlude
+Sweet Wine, Part 1
+Sweet Wine, Part 2
+Sweet Wine, Part 3
+Swing Low Sweet Chariot
+Taboo
+T'Ain't Nobody's Bizness
+Take a Chance
+Take a Little Walk With Me
+Take a Trip
+Take It Back
+Take It Easy
+Take It Easy Baby
+Take Me to the River
+Talk
+Talk 2
+Talk 8
+Talkin' About You
+Tal's Solo With Jeff
+Tangled in Love
+Taxman
+Teach Me to Be Your Woman
+Tearing Us Apart #1
+Tearing Us Apart #2
+Tearing Us Apart #3
+Tearing Us Apart #4
+Tearing Us Apart #5
+Tears in Heaven - Ausschnitt
+Teasin'
+Telephone Blues
+Television
+Tell Me Mama
+Tell Me That You Love Me
+Ten Long Years
+Tender Love|Tender Love (incomplete master)
+Tenho Sede
+Tequila
+Terraplane
+Terraplane Blues
+Thanks for the Pepperoni
+That Is What My Man Is For
+That Kind of Woman
+That Kinda Woman
+That's All Right
+That's Alright
+That's Alright Mama
+That's No Way to Get Along
+That's What My Man Is For
+That's Why They Call It the Blues
+The Bear
+The Birth of Rock 'n' Roll
+The Call
+The Calling
+The Child Will Fly
+The Clearout
+The Coffee Song|Coffee Song
+The Core|The Core (cut in)
+The Dealer
+The Desert
+The Embassy
+The First Time I Met the Blues|First Time I Met the Blues
+The Folks Who Live on the Hill
+The Girl in the Pith Helmet
+The Great Music Desaster
+The Guitar Has Changed
+The Gunner's Dream
+The Hit
+The Hunsacker Story
+The James Bond Theme
+The Jumper
+The Last Piece
+The Last Time
+The Moment of Clarity
+The Old Man and Me
+The Payoff
+The Peeper
+The Pump
+The Rebels
+The Red Rooster
+The Rumor Starts
+The Shape You're In
+The Sky Is Crying
+The Stilt House
+The Things I Used to Do
+The Things That I Used to Do
+The Thrill Is Gone
+The Times They Are a-Changin'
+The Van Theme I
+The Van Theme II
+The Warmth of the Sun
+The Water Is Wide|Water Is Wide
+The Weapon
+The Weight
+The World Is Waiting for the Sunrise
+Them Changes
+Theme From a Movie That Never Happened (orchestral)|Theme From a Movie That Never Happened
+There Ain't No Money
+They Call It Stormy Monday
+They Call Me the Breeze
+They're Red Hot
+They've Got My Daughter
+Things Get Better
+Third Degree
+This Has Gotta Stop
+Thorn Tree in the Garden
+Those Were the Days
+Three Little Girls
+Three O'clock Blues
+Thugz Mansion
+Thunder and Lightning
+Tick Tock|Tick Tock (5.1 Channel)
+Ticket First
+Till I See You Again
+Till Your Well Runs Dry
+Time
+Time for a Change
+Tipitina
+To Make Somebody Happy
+To Tell the Truth
+Told You for the Last Time
+Tombstone Blues
+Too Bad
+Too Much Monkey Business
+Tops
+Tore Down
+Touching Feet Under the Covers
+Tough Luck Blues
+Tracks and Lines
+Train 444
+Train Kept a Rolling|Train Kept a Rollin
+Train to Nowhere
+Training
+Training Jam 1
+Training Jam 2
+Traveli' Alone
+Travelin' Alone
+Travelin' Light
+Traveling Riverside Blues
+Travelling East
+Travelling Riverside Blues
+Tried to Make the Devil Mad
+Trouble in Mind
+Try a Little Tenderness
+Tuba Tune
+Twenty Three Hours Too Long
+Twist and Shout
+Two Young Lovers
+Um diese Zeit traf ich John Mayall
+Un piccolo aiuto
+Uncle Benny's Restaurant
+Underwater Fight
+Underwater Fight Concludes
+Unissued Jam Version 1
+Unissued Jam Version 2
+Unissued Jam Version 3
+Unissued Jam Version 4 (BostonGold raw tape)|Unissued Jam Version 4
+Unknown|Unknown (electric)
+Untitled Instrument
+Untitled Instrumental
+Untitled Instrumental #1
+Untitled Instrumental #2
+Very Special Christmas TV Broadcast
+Visit to the Mortician
+Visit to the Ranch
+Voice of a Child
+Voodoo Chile
+Wah Wah
+Walk Away
+Walk of Life
+Walk On By
+Walk Out in the Rain
+Walkin' Blues|Walking Blues
+Walkin' Down the Road
+Walkin' the Dog
+Wallkin' Biues
+Wang-Dang-Doodle
+Wanna Make Love
+Wanna Make Love to You
+Want to Take You Higher
+Watch Out for Lucy
+Watch Yourself
+Watcha Gonna Do #1
+Watcha Gonna Do #2
+Watching the River Flow
+Water on the Ground
+Wee Wee Baby
+Wee Wee Hours
+Weeping Willow
+Weird of Hermiston
+Weird of Hermiston take 2
+Welcome to the Machine
+Well All Right
+Well Alright
+Wenn ich jetzt über die Jahre nach Hazelden
+We're All the Way
+We're Leaving
+We've Been Told (Jesus Is Coming Soon)|We've Been Told
+What a Bringdown
+What a Shame
+What a Woman
+What Is Life
+What Would I Do #1
+What Would I Do #2
+What Would I Do #3
+What Would I Do Without You
+Whatcha Gonna Do
+When I Still Had You
+When My Heart Beats Like a Hammer
+When Somebody Thinks You're Wonderful
+When Something Is Wrong With My Baby
+When the Levee Crashes Down
+(When Things Go Wrong) It Hurts Me Too #1|It Hurts Me Too #1
+(When Things Go Wrong) It Hurts Me Too #2|It Hurts Me Too #2
+When This War Is Over
+When You Got a Good Friend
+When You've Got a Good Friend
+Where There's a Will, There's a Way
+Where Were You
+While My Guitar Gently Weeps
+While You See a Chance
+White Christmas
+White My Guitar Gently Weeps
+White Snake
+Whiter Shade of Pale
+Who Am I Telling You?
+Who Do You Love
+Whole Lotta Shakin'
+Whole Lotta Shakin' Goin' On
+Who's Lovin You Tonight|Who's Loving You Tonight
+Who's Talking
+Why Can't We Live Together
+Why Does Love Have to Be Sad
+Why Does Love Have to Be So Sad?
+Why Must I Cry
+Wild Takes
+Will Gaines
+Will It Go Round in Circles
+Will the Circle Be Unbroken
+Willie and the Hand Jive
+Willie and the Hand Jive Get Ready
+Willie and the Hand Jive/Mainline Florida
+Wir spielten abwechselnd in
+Wir starteten unsere professionelle
+Wish You Were Here
+Wish You Would
+With a Little Help From My Friends
+Women Are Smarter
+Wonderful Tonight - Ausschnitt
+Wonderful World|A Wonderful World
+Won't Somebody Tell Me
+World of Pain
+Worreid About My Baby
+Worried Life Blues 1
+Worried Life Blues #2
+Worry Worry Interlude
+Worry, Worry, Worry
+Writing From Another World
+Writing Montage
+Wrong No More
+Wyler is Shot
+Yer Blues
+Yes, I Love You
+You Always Hurt the One You Love
+You Are So Beautiful
+You Belong to Me
+You Better Watch Yourself
+You Can Have Her
+You Can't Judge a Book by Its Cover
+You Can't Judge a Book by Looking at the Cover
+You Don't Know Like I Know
+You Don't Love Me
+You Make Me Feel
+You Must Believe Me
+You Need Love
+You Need Your Love
+You Never Know
+You Were There
+You Win Again
+You'll Never Walk Alone
+Your One and Only Man
+Your True Love
+You've Changed
+(You've Got to) Love Her With a Feeling|Love Her With a Feeling

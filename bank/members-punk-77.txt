@@ -1,0 +1,49 @@
+prompt: Name a past or present member of the Clash, the Sex Pistols or the Damned.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Sid Vicious|John Simon Ritchie
+John Lydon|Johnny Rotten|Johnny 'Rotten' Lydon|John Joseph Lydon
+Joe Strummer
+Steve Jones|Stephen Philip Jones|Stephen Jones
+Mick Jones|Jones (GB 1) Mick|Michael Geoffrey Jones
+Paul Simonon|Simonon Paul Gustave
+Glen Matlock
+[2]
+Paul Cook|Paul "Croydon" Cook|Paul Thomas Cook
+Lemmy Kilmister|Lemmy|Ian Fraser Kilmister|Ian Fraser Willis|Ian Willis
+Topper Headon|Headon Nicholas Bowen|Nicholas Bowen Headon
+Terry Chimes|Tory Crimes
+Captain Sensible|Capain Sensible|Capitain Sensible|Raymond Ian Burns|Ray Burns
+Patricia Morrison
+Dave Vanian|David Vanian|Dave Lett
+Brian James|Bryan James|Brian Robertson
+Jon Moss|Jonathan Aubrey Moss
+Pete Howard
+Rat Scabies|Christopher John Millar|Chris Millar
+[3]
+Nick Sheppard
+Vince White
+Paul Gray
+Algy Ward|Alasdair Ward|Alasdair Mackie Ward
+Bryn Merrick
+Lu Edmonds
+Monty Oxymoron|Monty Oxymoron Milton|Laurence Burrow|Monty Oxy moron|Montgomery Gillan|Monty The Moron
+Moose Harris|Jason James Harris
+Stu West|Stuart West
+Roman Jugg
+Alan Lee Shaw
+Garrie Dreadful
+Kris Dollimore
+Paul Shepley|Paul "Shirley" Shepley
+Pinch
+Gary Holton|Gary Frederick Holton
+Henry Badowski
+Dave Berk|David Batchelor|Dave Batchelor|Dave Burke|D.S. Berk
+Spike T. Smith|Spikey T. Smith
+Warren Renfrow
+[5]
+Keith Levene|Julian Keith Levene
+[4]

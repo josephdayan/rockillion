@@ -1,0 +1,564 @@
+prompt: Name an album by Nirvana, Pearl Jam, Soundgarden or Alice in Chains.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Nevermind|Nevermind (Super Deluxe Edition)|Nevermind (30th Anniversary Super Deluxe)|Nevermind / All Apologies
+Bleach|Bleach: Deluxe Edition
+In Utero|In Utero (30th Anniversary Super Deluxe)|Alternate Albini Mix
+MTV Unplugged in New York|MTV Unplugged In New York (Live)
+Ten|Ten (Fan-Made Deluxe Edition)
+Dirt|Dirt (Chopped Not Slopped by DJ Lil Steve)|Dirt / Facelift|Dirt / MTV Unplugged
+[2]
+Incesticide|Incesticide / In Utero
+Superunknown
+Facelift|Facelift / Dirt / Alice in Chains
+Vs.
+Binaural
+Alice in Chains
+Badmotorfinger|Badmotorfinger / SOMMS
+No Code
+Vitalogy
+Yield
+Down on the Upside
+From the Muddy Banks of the Wishkah
+[3]
+Louder Than Love
+Pearl Jam|The Avocado Album|Pearl Jam (2017 Mix)|Pearl Jam - Evolution Gold Box Set [US]|Pearl Jam - Evolution Gold Box Set [US] [4CD]
+Riot Act
+Black Gives Way to Blue
+Nirvana|Greatest Hits|Greatest Hits (Chopped Not Slopped by DJ Lil Steve)
+Hormoaning: Exclusive Australian '92 Tour EP|Hormoaning
+Jar of Flies|Jar of Flies (Chopped Not Slopped by DJ Lil Steve)|Jar of Flies / Facelift / Dirt|Jar of Flies / Sap
+Lightning Bolt
+Backspacer
+Blew
+The Devil Put Dinosaurs Here
+King Animal
+Rainier Fog
+Live at Reading
+With the Lights Out
+Gigaton
+Dark Matter
+MTV Unplugged|Unplugged|MTV Unplugged 1992
+Sap|Sap (Chopped Not Slopped by DJ Lil Steve)
+Sliver: The Best of the Box|Sliver|Sliver - The Radio Special
+We Die Young|We Die Young: Live
+A-Sides
+Live
+Nothing Safe: The Best of the Box|Nothing Safe
+Rearviewmirror|Rearviewmirror (Greatest Hits 1991-2003)|Rearview Mirror|Rearview Mirror (live)
+The Essential Alice in Chains
+Music Bank
+Screaming Life / Fopp|Screaming Life
+Live on Two Legs|Live on Ten Legs
+Lost Dogs|Lost Dogs: Rarities and B Sides
+[5]
+Ultramega OK
+[4]
+09-01-00 Philadelphia Pennsylvania Disc 2
+10 From Ten Radio Sampler
+1988 1st Demo
+1989: Louder: Whiskey-A-Go-Go, Los Angeles, CA, USA|1989
+1989 Publisher Demos
+1993: Come and Save Me: Paris, France|1993
+×2: Facelift / Alice in Chains
+2000 Rarities
+2001: Acoustic and Rare|2001
+2009 Philadelphia Spectrum Box Set
+5 Alive
+'94 Broadcast Session|'94 Broadcast Session (Live)
+A Night in the Life
+A Season in Hell, Part 2|A Season in Hell|A Season in Hell, Part One
+A Tribute to the Vaselines
+Abducted in the Land of Deli Tray
+About a Girl: Nirvana Recordings|About a Girl
+Academy NY 1992
+Accoustic Pollution
+Acoustic EP
+Acoustic in Mountainview, CA
+Acoustic Songbook
+Across America
+Act of Love
+Against
+Ain't Nothing to Do|Ain't Nothing to Do (live)
+Aladdin Las Vegas:1993 Radio Broadcast
+Alive|Alive (Rare radio & TV Broadcasts)|Alive: Live In Atlanta, Georgia USA 4/3/94
+Alive in Atlanta: Live at Fox Theatre 1994|Alive in Atlanta
+Alive in the Superunknown
+Alive on Stage
+All Acoustically|Come as You Are|Live 1994
+All Night Thing
+Almost Everything - The BBC Sessions|Almost Everything
+Alternate Versions
+And the Pearls Sweep
+Angry Love Vol. 2|Angry Love|Angry Love Vol. 3
+Animal|Animal (live)|Animal: Live In Los Angeles, USA 1993
+At The Hollywood Palladium|1990-08-17: At the Hollywood Palladium: The Palladium, Hollywood, CA, USA|1990-08-17: Blew: The Palladium, Hollywood, CA, USA
+Atlanta Jamming
+Atlanta The Date Before
+B-Side Themselves
+Bad Dream
+Badmotorfinger + Superunknown|Badmotorfinger / Superunknown
+Banned For Life|Bienvenue Au Plat Pays
+Beautiful Demise|1993-10-26: Something in Milwaukee: MECCA Auditorium, Milwaukee, WI, USA|1993-10-26: Up in Smoke: MECCA Auditorium, Milwaukee, WI, USA (disc 1)
+Beauty and Power EP
+Before and After the Storm
+Before the Doors: Live on I-5|Before the Doors
+Before We Ever Minded|Early Single Collection, Volume 1
+Best Tour
+Beyond
+Beyond This Mortal Coil
+Big Dumb Sex: Live in Boston Jan 1990|Big Dumb Sex
+Bite This
+Bizarre Tale
+Black|Black (live)
+Black and White
+Bleach Sessions
+Bleed the Freak|Bleed the Freak (American radio broadcast)
+Blood: Live In USA 5/11/93|Blood|Blood: Live In USA 5/11/93 (Part Two)
+Blow Up the Outside
+Boot!
+Breed: The Nevermind Sessions|Breed
+Bridge School Benefit 1999
+Brisbane Entertainment Center, Brisbane, Australia
+Brixton
+Broadcasts|The Best Broadcast Sessions|The Broadcasts
+Broke Our Mirrors
+Broken|1993-12-14: Super Golden Radio Shows: Salem Armory, Salem, OR, USA|1993-12-14: Broken: Salem Armory, Salem, OR, USA
+Building Bridges: Acoustic Shows 1999|Building Bridges
+Cash Cow
+Chained to the Studio
+Chapters
+Checkpoint Charlie
+Children of Novelty
+Chinese Box Set
+Christmas Singles
+Christmas Singles 1991-2009
+Come Together
+Coming Down Heavy
+Compilation Remastered FM 1991-1992|Compilation Remastered FM 1991-1992 (remastered, live on Broadcasting)
+Complete Cover Versions
+Completely Unplugged: The Acoustic Broadcast|Completely Unplugged
+Construction 95
+Contra
+Coverin'
+Covering 'em Selves
+Covering Them
+Covers
+Covers 1995
+Cracker
+Crown of Thorns
+Damage Nouveau|Damage Nouveau (Live Radio Broadcast)
+DEEP: 2000|DEEP|DEEP: 2003
+Deep Through the Years
+Definitive Collection
+Demo
+Dirt & Sap
+Dirty Rhythm
+Dirty Toy Town
+Discover
+Discover Beyond
+Discover Further
+Discover More
+Disgraceland|Disgraceland (Live 1992)
+Dissident|Dissident (Live in Atlanta)|Dissident: Live At The Fox Theatre, Atlanta 1994 Vs. Tour
+Dive Into Hole
+Down on a Saturday Night
+Down Under
+Down Under '92
+Down Under Again
+Down With Me
+Downer
+Dressed For Success|1991-10-12: Revolutionary Debris: Cabaret Metro, Chicago, IL, USA|1991-10-12: Jesus Doesn't Want Me: Cabaret Metro, Chicago, IL, USA
+Dynamic Live
+Early Nirvana
+Early Ten: Demos & Roughs|Early Ten
+Echo of Miles: Scattered Tracks Across the Path|Echo of Miles|Echo of Miles: The Originals
+Eddie Sings The Doors
+Eddie Who?
+Elmo
+Empty Canvas|Empty Canvas (live 1994)
+Europe 1991|1991-11-17: Europe 1991: Bloom, Mezzago, Italy
+Europe '93
+Even Flow|Even Flow (live)
+Evolution 1985 - 1993|Evolution 1985|Evolution 1985 - 1994 Gold Box Set
+Fallout|Fallout (Live)
+Fatal Attraction
+Fecal Matter
+Fecal Matter and Other Crap
+Fight|Fight (for Your Cause)
+First American Concert
+First Avenue Club|1991-10-14: First Avenue Club: First Avenue Club, Minneapolis, MN, USA
+First Live Show
+Five Against One|Five Against One (Demos for Vs. album)
+Five Alive
+Five and Live
+Five Tracks From the New Album
+Flashpoint
+FM Broadcast: Alice in Chains & Pearl Jam|FM Broadcast|FM Broadcast: Pearl Jam & Nirvana
+Fopp
+Foreshocks
+Forever Gold
+Formaldehyde 3: We're Not Gonna Take It|Formaldehyde 3
+Fortissimo
+Freak
+Freak Show: California Broadcasts 1990 & 1992|Freak Show
+Free Land
+Free World
+Fresh Deadly Rarities
+Gardenheads
+Gems & Rhinestones: 2009 Australasian Tour|Gems & Rhinestones
+Get Out of L.A.
+Give Way
+Gold
+Golden Collection
+Golden Collection 2000
+Greatest Hits Broadcast Collection
+Greatest Hits Live & Assorted Rarities
+Greatest Songs
+Green Habit Compilation 1.1
+Grunge Is Dead
+Hairspray Queen|Hairspray Queen (Live)
+Hallucinogenic Recipe|Hallucinogenic Recipe (disc 3: Eddie Vedder Solo)
+Hands All Over: Radio Broadcast 1990|Hands All Over
+Heart Shaped Box, Volume 1|Heart Shaped Box|Heart Shaped Box, Volume 2
+Heroin
+Hit Collection
+Hollywood 1992
+Hollywood Palladium 1991: Westwood One FM Broadcast|Hollywood Palladium 1991
+Household Drugs... and Other Hits|Household Drugs
+How All Started...
+Hunger Strike
+I Can't Live
+I Got A Feeling|I Got A Feeling (Live London 28.2.92)
+I Hate Myself and I Want to Die|I Hate Myself and I Want to Die (Rarities Album)
+Icon
+In & Out of the Cage
+In Bloom Collection
+In Bloom: The Live Collection|In Bloom
+...In Blunderland
+In Extremis: Nirvana Remixed|In Extremis
+In Los Angeles
+In Memory of "Kurdt Kobain"
+In Memory of "Kurdt Kobain" 2
+In Rock We Trust
+In Santiago
+In the Raw
+In Utero Demos|Out of the Womb: In Utero Demos|Tribute to Kurt Cobain, Volume 2: In Utero Demos
+In Utero First Week Recordings
+Indian Summer
+Into the Black
+It Aint Like That|It Aint Like That (live)
+It's Better to Burn Out Than to Fade Away...
+Jeremy: Live In USA 5/11/93|Jeremy|Jeremy: Live In USA 5/11/93 (Part One)
+Johnny Steroid's Last Show
+Kaos Theory
+Keep on Rockin' in a Free World
+Keys To Success
+King Animal Demos
+Kurko|Choice Is Yours (Live 1992)|1992-10-30: Kurko: Estadio José Amalfitani, Buenos Aires, Argentina
+Last Exit
+Leer|1992-06-26: Leer: Roskilde Festival, Roskilde, Denmark
+Legacy 1988-1994
+Let's Play Two: Live at Wrigley Field|Let's Play Two
+Limited Single Rare Tracks
+Live & Alive, Vol. 1|Live & Alive|Live & Alive, Vol. 2
+Live and Demo(n)s
+Live and Loud
+Live and Studio
+Live & Unchained
+Live and Vital
+Live at Easy Street
+Live At Pinkpop '92
+Live at Rock Am Ring
+Live at the Fox Theatre, Atlanta GA. April 3 1994
+Live at the Garden
+Live at the Gorge 05/06
+Live at the House of Blues
+Live at the Orpheum Theater
+Live at The Palladium
+Live at the Palladium Hollywood 1992
+Live at the Paramount
+Live at Third Man Records
+Live Chicago • 1992
+Live Facelift
+Live From the Artists Den
+Live From the END 107.7
+Live from the Warehouse
+Live in Charlotte 1991
+Live in Chicago
+Live in Chicago 05.16.2006
+Live in Chile 2005
+Live in Germany 1990
+Live in Japan
+Live in NYC: 12/31/92|Live in NYC
+Live in Oakland October 8th 1992
+Live in Paris
+Live in Rome
+Live On Air|Live on Air (Legendary F.M. Broadcast)
+Live on I-5
+Live On Stage FM Broadcasts - Lollapalooza Festival 22nd July 1992|Live On Stage FM Broadcasts|Live On Stage FM Broadcasts - Paradise Rock Club 21st January 1990
+Live Performance
+Live Rarities|Live Rarities - Live USA 1994
+Live! Tonight! Sold Out!!
+Live USA
+Live, Vol. 1
+Lollapalooza 1992
+Lollapalooza 2007
+Lollapalooza '92
+Loose Ends
+Los Angeles 1990
+Lost Dog Rescue
+Louder
+Louder Than Love & BadMotorFinger
+Loudest Love
+Love And Trust
+Love Hate Live
+Love Us Loudly
+Man in the Box|Man in the Box (American radio broadcast)
+Masquerade|Masquerade (live Boston '90)
+Mega Sounds
+Mesmerize
+Mindblower
+Mindriot
+Mixed and Unreleased Material
+Moist Vagina
+Moist Vagina II
+Momma Son
+Monkeywrench Radio
+Monyana
+Moonlight on Vermont
+More Lost Dogs
+More Pearls of Wisdom
+MTV Unplugged, Kaufman Astoria Studios, New York, March 16th, 1992
+Mudfeast
+Never the Same Thing
+Nevermind Sessions
+Nevermind...Well, Whatever Version
+New Orleans 1992
+New Songs
+New Songs III
+Nightland
+Nirvana Live
+No Avail
+No Fuckin' Messiah
+No Fuckin' Messiah 2
+No One Here Get's Out Alive|No One Here Get's Out Alive (live Washington Oct. 93)
+No Recess
+Norway 1994
+Not by Elmo: Another Box|Not by Elmo
+Not for You: Rare Radio & TV Broadcasts|Not for You
+Old Wounds|Old Wounds (Live 1989)
+Omega Paradise
+On the Box: The Television Appearances|On the Box
+On Tour
+One Way Needle
+Original Album Classics
+Original B-Sides & Rarities
+Outcesticide 2022: Resurrection|Outcesticide 2022
+Outcesticide 2026
+Outcesticide 6: A Mess of Blues|Outcesticide 6
+Outcesticide Box Set
+Outcesticide: In Memory of Kurt Cobain|Outcesticide, Volume 1|Unhappy
+Outcesticide IV: Rape of the Vaults|Outcesticide, Volume 7|Rare Tracks, Volume IV
+Outcesticide V: Disintegration|Outcesticide V
+Pack of 4
+Pain
+Palladium
+Paradigm|Paradigm (live)
+Patriots
+Pay to Play
+Pearl Jam '95
+Pearl Jam Live at Cabaret Metro, Chicago, 1992 (FM Broadcast) Vol. 3|Pearl Jam Live at Cabaret Metro, Chicago, 1992 (FM Broadcast)
+Pearl Jam Live Vol. 1|Pearl Jam Live|Pearl Jam Live Vol. 2
+Pearl Jam on Tour: Live Broadcast 1993|Pearl Jam on Tour
+Pearl Jam Twenty|PJ20
+Pearls
+Pearls of Wisdom
+Peel Sessions
+Pinkpop 2000
+Plugged / Unplugged|Plugged|Plugged and Unplugged
+Praça Da Apoteose, Rio De Janeiro, Brazil, January 22nd, 1993
+Precious Rarities
+Preternatural Other Plane: 2006 Australian Tour Compilation|Preternatural Other Plane
+Private Radio
+Pulled the Covers...
+Put the Money Down
+Put You Down: Alice in Chains Recordings|Put You Down
+Radio Broadcast Live: American Radio Broadcast|Radio Broadcast Live
+Radio Starz: Pearl Jam Karaoke Anthology|Radio Starz
+Radio Transmissions 1995-2000
+Rare Studio Tracks 1991
+Rare Take & Tracks, Volume 1|Rare Take & Tracks|Rare Take & Tracks, Volume 2
+Rare Tracks|Rare Tracks, Volume I|Rare Tracks, Volume II
+Rare Tracks II
+Rare Traxx
+Rare Unreleased
+Rarefied & Live
+Rarities
+Rarities Unreleased Cuts
+Raw Power
+Remixes
+R.I.P.
+Road Rage
+Rock and Roll Hall of Fame Introduction
+Rock You Tonight
+Rooster
+Rough Avocado
+Rough Mixes 4-26-91
+Rough Tapes|Rough Tapes (Bleeding Years)
+San Diego '95
+Satanoscillatemymetallicsonatas
+Saturday Night Not So Live
+Saturday Night Sonic Attack
+Savage Messiah
+Scoop Volume 1: Ten Era|Scoop|Scoop Volume 2: 1993-1998
+Sea of Sorrow
+Seattle Connection, Part 1|Seattle Connection
+Seattle Grunge Years
+Seattle, WA 08/08/2018
+Seattle, WA 08/10/2018
+Secret Gig
+Secret Songs: The Unreleased Album|Secret Songs
+See You Soon
+Selections From Lost Dogs
+Selections From With the Lights Out
+Self Pollution Radio
+Seventh Heaven
+Sheep
+Sickman|Sickman (live)
+Singles
+Smells Best...
+Smells Like...|1989-11-22: Out of the Blue: U4 Club, Vienna, Austria|1989-11-22: Play the Fucking Guitar, Man!!: U4 Club, Vienna, Austria
+Smells Like Cover Versions
+Smells Like Nirvana
+Smells Like Punk Spirit
+Soldier Field, Chicago 1995
+Soldier of Love|Soldier of Love: Songs That Shaped Us
+Somewhere
+Songs from the Superunknown
+Soundgarden
+Soundgarden's Garden
+Spin the Black Circle: Live in Seattle '95|Spin the Black Circle|Spin the Black Circle (live)
+State Of Love And Trust: Legendary FM Broadcast 1992|State Of Love And Trust|State of Love and Trust (live)
+Stolen Prayers
+Stray Cats
+Sub Pop Sessions
+Suffocate|Suffocate (Live 1991)
+Sunshine
+Supermotorfinger
+Surfer Eddie's Sunshine State
+Swarm
+Sweet Alice
+Tasty White Powder
+Telephantasm|Telephantasm (Deluxe Edition)
+Ten Live
+Ten: The Rough Mixes
+Ten / Vs
+The Accoustic Series
+The Back Catalogue
+The BBC Sessions 1989-91
+The Best of
+The Best of Alice in Chains
+The Best of Nirvana
+The Best of Pearl Jam Live
+The Broadcast Archives
+The Broadcast Collection 1987-1993
+The Broadcasts 1992
+The Chosen Rejects
+The Classic Album Selection
+The Complete Holiday Singles
+The Complete Radio Sessions|Outcesticide, Volume 3
+The Concerts in Italy
+The Demotapes|The Demotapes (1988-1990)
+The Dirtiest Live
+The Elmo Collection: A Better Box|The Elmo Collection
+The Eternal Legacy
+The Final Solution: Outcesticide III|Outcesticide, Volume 5|The Final Solution
+The Full Discover Package
+The Garden Grows
+The Ghost of Seattle: The TV EP, Volume 1|The Ghost of Seattle
+The Golden Unplugged Album
+The Gossman Project
+The Jam Machine
+The Kids Are Alright
+The Last of Us
+The Legends of the XXth Century
+The Live Cover E.P.
+The Lunatic Is in My Head
+The Needle & the Damage Done: Outcesticide II|Outcesticide, Volume 2|The Needle & the Damage Done
+The Nirvana EP
+The Rare Broadcast Recordings
+The Rest of the Box
+The Secrect Gig
+The Sermon on the Mount
+The Treehouse Tapes
+The Triple J Broadcast... And More Rare and Unreleased Tracks|The Triple J Broadcast
+The Triple Platinum EP
+The Ultimate Best of Pearl Jam
+The Ultimate Collection, Volume 1|The Ultimate Collection|The Ultimate Collection, Volume 2
+The Ultimate Outcesticide
+The Unfinished Album + The Complete MTV's Unplugged
+The Versus Sessions
+The Very Best
+The Very Best Of
+The Very Best of Nirvana Broadcasting Live: The Radio Vaults Vol. 1|The Very Best of Nirvana Broadcasting Live|The Very Best of Nirvana Broadcasting Live: The Radio Vaults Vol. 2
+The Very Best of Pearl Jam: In Concert on Air 1992-1995|The Very Best of Pearl Jam
+The Wall|The Wall (Berlin, Germany, 1996-11-03)
+The Way Back to Seattle
+The World Is in Chains
+Them Bones
+Tilburg 1993
+Too Many Faces!
+Total Fucking Godhead
+Tour 2004 Rarities
+Transmission Impossible
+Trust No One
+Turnaround
+Twilight of the Gods
+Ultra Rare Trax, Volume 1|Ultra Rare Trax|Ultra Rare Trax, Volume 2
+Ultramegaunknown
+Unchained Demos
+Uncovered
+Under The Covers
+Under the Knife
+Universal Version: The Complete B-Sides & MTV Unplugged|Universal Version
+Unplugged & Undrugged
+Unplugged Import
+Unplugged...And A Little Plugged
+Unrelease - Bootleg Collection|Unrelease
+Unreleased Tracks
+Unsurpassed Bastards
+U.S.A. 1993
+U.S.A./Europe 1992
+Va Te Faire Enculer
+Vault #1: 1992-01-17: Moore Theater, Seattle, WA, USA|Vault #1
+Vault #10: 2014-10-17: iWireless Center, Moline, IL, USA|Vault #10
+Vault #2: 2007-08-02: Vic Theater, Chicago, IL, USA|Vault #2
+Vault #3: 1998-09-19: Constitution Hall, Washington, DC|Vault #3
+Vault #4: 2000-05-10: Mt. Baker Theater, Bellingham, WA, USA|Vault #4
+Vault #5: 1993-11-30: Aladdin Theater, Las Vegas, NV, USA|1993-11-30 - Live at Aladdin Theater, Las Vegas, USA|Vault #5
+Vault #6: 1998-07-13: Great Western Forum, Inglewood, CA, USA|Vault #6
+Vault #7: 1995-07-11: Soldier Field, Chicago, IL, USA|Vault #7
+Vault #8: 2005-08-29: Adams Center, Missoula, MT, USA|Vault #8
+Vault #9: 1993-12-08: Mercer Arena, Seattle, WA, USA|Vault #9
+Vedder Me
+Verse Chorus Verse
+Versus the World
+Very Fucking Rare
+Virgin Songs
+Volume 1 - Live USA|Volume 1
+Vortical
+Vs. and Vitalogy
+Vs. / Vitalogy Radio Sampler
+Wasted
+We're Jamming
+Whiplash
+Wipeout
+Wired
+Working Class Heroes
+World Without End
+Worldwide Mix 2006
+XXII II MCMXCIV|1994-02-22: American Electric Tour: Palaghiaccio di Marino, Rome, Italy|1994-02-22: Europe 1994: Palaghiaccio di Marino, Rome, Italy

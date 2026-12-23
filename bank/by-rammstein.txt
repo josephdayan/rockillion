@@ -1,0 +1,209 @@
+prompt: Name a song by Rammstein.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Du Hast|Du hast (Commercial)|Du hast (live, 2005-06-03: CLUB CITTA', Kawasaki, Japan) (5.1)|Du hast (live, 2005-07-23: Arènes de Nîmes, Nîmes, France) (5.1)|Du hast (playback)
+Sonne|Sonne (live, 2005-02: Brixton Academy, London, UK) (5.1)|Sonne (live, 2005-07-23: Arènes de Nîmes, Nîmes, France) (5.1)
+Engel|Engel (Ausschnitt)
+Ich will|Ich will (live, 2005-07-23: Arènes de Nîmes, Nîmes, France) (5.1)
+Amerika|Amerika (live, 2005-07-23: Arènes de Nîmes, Nîmes, France) (5.1)
+Mein Teil|Mein Teil (live, 2005-06-03: CLUB CITTA', Kawasaki, Japan) (5.1)|Mein Teil (live, 2005-07-23: Arènes de Nîmes, Nîmes, France) (5.1)
+Deutschland|Deutschland (a cappella - no female)|Deutschland (a cappella)|Deutschland (unmastered - no female)|Deutschland (unmastered)
+[2]
+Du riechst so gut|Du riechst so gut (1)|Du riechst so gut (2) (Migräne-RMX)|Du riechst so gut (3) (Migräne-RMX)|Du riechst so gut (Olaf-Bruhn-RMX von Bobo in the White House)|Du riechst so gut (Sascha Moser-RMX von Bobo in the White House)|Du riescht so gut
+Feuer frei!|Feuer frei! (live, 2005-02: Brixton Academy, London, UK) (5.1)|Feuer frei! (live, 2005-07-23: Arènes de Nîmes, Nîmes, France) (5.1)
+Keine Lust|Keine Lust (live, 2005-07-23: Arènes de Nîmes, Nîmes, France) (5.1)
+Seemann
+Ohne Dich|Ohne dich (live, 2005-02: Brixton Academy, London, UK) (5.1)|Ohne dich (live, 2005-06-03: CLUB CITTA', Kawasaki, Japan) (5.1)|Ohne dich (live, 2005-07-23: Arènes de Nîmes, Nîmes, France) (5.1)
+Pussy|Pussy (uncensored)
+Benzin|Benzin (live, 2005-07-23: Arènes de Nîmes, Nîmes, France) (5.1)
+Mutter|Mutter (Commercial)
+Asche zu Asche|Asche zu Asche (Official Lyric Video)|Asche zu Asche (video clip)
+Links 2 3 4|Links 2 3 4 (Dezembro)|Links 2-3-4 (Commercial)|Links 2-3-4 (live, 2005-07-23: Arènes de Nîmes, Nîmes, France) (5.1)
+Ich tu dir weh
+Haifisch
+Mann gegen Mann
+Stripped|Stripped (1)|Stripped (2)|Stripped (live, 2005-07-23: Arènes de Nîmes, Nîmes, France) (5.1)
+Rosenrot
+Radio
+Mein Land
+Rammstein|Rammstein (2) (Eskimos&Egypt-RMX)|Rammstein (live, 2005-07-23: Arènes de Nîmes, Nîmes, France) (5.1)|Rammstein (video clip)
+[3]
+Ausländer
+Zeit|Zeit (Official Video)
+Das Modell|Das Model
+Sehnsucht|Sehnsucht (live, 2005-07-23: Arènes de Nîmes, Nîmes, France) (5.1)
+Mein Herz brennt|Mein Herz brennt (Boyz Noize RMX)|Mein Herz brennt (Orchesterlied V)
+Bück dich|Bück dich (Official Lyric Video)|Bück dich (video clip)
+Zick Zack|Zick Zack (Official Video)
+Spiel mit mir
+Heirate mich
+Wollt ihr das Bett in Flammen sehen?|Wollt ihr das Bett in Flammen sehen? (video clip)
+Bestrafe mich
+Rein raus|Rein raus (live, 2005-02: Brixton Academy, London, UK) (5.1)
+Tier
+Weißes Fleisch|Weisses Fleisch
+Adieu|Adieu (official video)
+Laichzeit
+Dicke Titten|Dicke Titten (Official Video)
+Los|Los (Trailer) (live, 2005-06-03: CLUB CITTA', Kawasaki, Japan) (5.1)|Los (live, 2005-07-23: Arènes de Nîmes, Nîmes, France) (5.1)|Los (trailer)
+Rammlied
+Alter Mann
+Der Meister
+Spieluhr
+Adios
+Morgenstern|Morgenstern (live, 2005-07-23: Arènes de Nîmes, Nîmes, France) (5.1)
+Nebel
+Angst|Angst (Official Video)
+Frühling in Paris
+Moskau|Moskau (Official Lyric Video)
+Reise, Reise|Reise, Reise (Official Lyric Video)|Reise, Reise (live, 2005-07-23: Arènes de Nîmes, Nîmes, France) (5.1)
+Stein Um Stein|Stein Auf Stein
+Eifersucht
+Herzeleid|Herzeleid (1)|Herzeleid (2)
+Zwitter
+Das alte Leid
+Wilder Wein
+Du riechst so gut '98
+Roter Sand
+Amour
+B********|B******** (no drums)
+Dalai Lama
+Halleluja|Hallelujah
+Pet Sematary|Pet Cemetary|Pet Semetary
+Waidmanns Heil|Waidmanns Heil (Official Lyric Video)
+Wiener Blut
+Donaukinder|Donaukinder (unofficial video)
+[5]
+Klavier
+[4]
+5/4
+A troubled Youth Song
+Achtung Blitzkrieg!
+Angel
+Armee der Tristen
+Asche
+Barbie Girl
+Biest
+Blade Theme
+Blutige Risse
+Böse Leidenschaft (Heirate mich)|Böse Leidenschaft
+Claudia
+Credits
+Crocodile Gene's Song
+Das Tier - Der Fellfrosch
+Der Seemann
+Diamant
+Die Flut
+Die Wahrheit (Der Meister)|Die Wahrheit
+DJ Set Deutschland
+Documentary: Anakonda im Netz
+Du Hast Instrumental Remix
+Ein Lied
+Engelschöre (tape, incl. audience)|Engelschöre
+Feuer und Wasser
+Feuerräder
+Final Fantasy X
+Fleisch|Fleisch (Weißes Fleisch)
+Flugzeuglärm
+Führe mich
+Für immer
+Gib mir deine Augen
+Giftig
+Glückwünsche zum 30. Jubiläum der Puhdys
+Gratulation Rammstein
+Halleluja remix 2
+Hallelujah My Beast
+Hallo Hallo
+Hallomann
+Halt
+Heil Adolf Hitler
+Helden
+Hilf mir
+Ich sehe was
+Ja und nein (Herzeleid)|Ja und nein
+Jeder lacht
+Kokain
+Komm in mein Boot (Seemann)|Komm in mein Boot
+Küss mich (Fellfrosch)|Küss mich
+Leg mir die Ketten an (Feuerräder)|Leg mir die Ketten an
+Liebe ist für alle da
+Lied Uber Die Beunruhigte
+Lied über die beunruhigte Jugend
+Lied von der unruhevollen Jugend
+Liese
+Lügen
+Making of
+Making of Amerika
+Making of Benzin
+Making of Du riechst so gut
+Making of Engel
+Making of Feuer frei!
+Making of Haifisch
+Making of Ich tu dir weh
+Making of Keine Lust
+Making of Liebe ist für alle da
+Making of Mann gegen Mann
+Making of Mein Herz brennt
+Making of Mein Land
+Making of Mein Teil
+Making of Mutter
+Making of Ohne dich
+Making of Pussy
+Making of Rammstein
+Making of Rosenrot
+Making of Seemann
+Making of Stripped
+Making of the Album "Reise, Reise"
+Matrose
+Mehr
+Meine Tränen
+Mix 2001
+Mortal Kombat Annihilation
+Music for the Royal Fireworks
+My Name
+My Name Is (Rammstein & Eminem)|My Name Is
+Nie mehr (Das alte Leid)|Nie mehr
+Ohne Dich (Mina Harker's Version) - Remix By Laibach|Ohne Dich - Remix By Laibach
+OK
+P***Y
+Poison Tree
+Puppe|Puppe (Official Lyric Video)
+Ramm 4
+Rammstein at Night
+Rammstein Computerspiel für Windows
+Rammstein in Amerika
+Rammstein In The House (Timewriter Rmx)|Rammstein In The House
+Rata de Dos Patas
+Reise-Mix
+Sadist
+Sandmann
+Satan
+Schnappi on steroids
+Schwarz
+Schwarzes Glas|Schwarzes Glass
+Seid bereit
+Serbia
+Sex|Sex (Official Lyric Video)
+Smurf
+Spring
+Stirb nicht vor mir (Don't Die Before I Do)|Stirb nicht vor mir
+Switter
+Tattoo
+Te quiero puta!|Te quiero puta! (Official Lyric Video)
+Tiefer gelegt
+Tool Rammstein
+Vater's Minimix
+Vergiss uns nicht
+Waidmanns Heil/Liebe ist für alle da
+Was ich liebe|Was ich liebe (Official Lyric Video)
+Weit weg
+White Flesh
+Wo bist du
+Would You Do Me a Fever?
+Wut Will Nicht Streben
+You hate|You Hate (Du Hast)
+Zeig dich|Zeig dich (Official Lyric Video)
+Zerstören

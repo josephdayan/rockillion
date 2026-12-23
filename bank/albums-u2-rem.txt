@@ -1,0 +1,499 @@
+prompt: Name an album by U2 or R.E.M..
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+The Joshua Tree|Live at Madison Square Garden
+Boy
+Achtung Baby|Achtung Baby (30th Anniversary Edition)|Achtung Baby / Zooropa|Achtung Baby: Collection
+October
+All That You Can't Leave Behind|All That You Can't Leave Behind: Collection
+How to Dismantle an Atomic Bomb|How To Re-Assemble An Atomic Bomb
+[2]
+No Line on the Horizon|Linear|No Line On The Horizon: Promotional Tour: February/March 2009
+War
+The Unforgettable Fire|The Unforgettable Fire / The Million Dollar Hotel
+Pop
+Zooropa|Zooropa: Collection
+Songs of Innocence
+Automatic for the People
+Green|Green / Monster
+Out of Time
+Songs of Experience
+Document|Document / Lifes Rich Pageant
+Murmur|Murmur (deluxe edition)
+[3]
+Monster
+Up
+Accelerate
+Rattle and Hum|U2 Rattle and Hum|Rattle and Hum (digitally remastered outtakes)|Rattle and Hum: The Collection
+Lifes Rich Pageant
+New Adventures in Hi-Fi
+Reckoning|Reckoning (deluxe edition)|Reckoning: Live at the Olympia
+Around the Sun
+Reveal
+Under a Blood Red Sky
+Collapse Into Now
+U218 Singles
+Songs of Surrender
+Wide Awake in America
+Eponymous
+Carnaval de Luz
+Chronic Town|Chronic Town / Murmur
+Dead Letter Office
+The Best of 1980-1990|The Best of 1980-1990 & B-Sides
+The Best of 1990-2000|The Best of 1990-2000 & B-Sides
+In Time: The Best of R.E.M. 1988-2003|In Time
+Numb
+Three
+7
+Days of Ash EP
+Popmart: Live From Mexico City|Popmart
+The Complete U2
+U2 Go Home: Live From Slane Castle, Ireland|U2 Go Home
+U2.COMmunication|Communication
+And I Feel Fine... The Best of the I.R.S. Years 1982-1987|And I Feel Fine
+[5]
+Fables of the Reconstruction|Reconstruction of the Fables
+[4]
+1-800-U2 Live
+100% Pop Rock
+18 Videos
+1987‒09‒18: Boston Garden, Boston, MA, USA|1987‒09‒18
+1991 Studio Sessions
+2 Days in Rome
+2 Sides Live
+20 Years of R.E.M.
+20 Years: The Definitive Covers' Story From 1979 to 1999|20 Years
+20th Century Boys, Volume 1|20th Century Boys|20th Century Boys, Volume 2
+3-D Dance Mixes
+360° Tour 2010-10-08: Stadio Olimpico - Rome, Italy|360° Tour 2010-10-08
+360° Tour Live in Sheffield 2009
+5 Songs From R.E.M. Live at the Olympia
+A Collection of Greatest Hits
+A Joyful Noise: In Time With R.E.M.|A Joyful Noise
+Accoustic Series
+Achtung Baby 30 Live
+Achtung Live
+Acoustic Songs
+Acoustic TV
+All I Want Is U2
+All of This Can Be Yours
+All That They Have Left Behind
+All the Best
+Amazing Grace
+American Acoustic Tour 1991
+An Electric Company on Stage
+Aneurysm '95
+Animal's Attractions
+Another Time, Another Place|Another Time, Another Place: Live at the Marquee London 1980
+Anything Is Possible
+Apple: Remixes for Next Generation|Apple|Apple: U2 Remixes for Propoganda
+Apricot: Remixes for Next Generation|Apricot
+Artificial Horizon
+At Live Aid
+At the Beeb
+Back to Rockville
+Banana: Remixes for Propaganda|Banana
+BBC Classic in Concert: Live at Rock City, Nottingham 1984|BBC Classic in Concert
+Beautiful Day
+Beautiful Day in Paris
+Before the Legend Started
+Begin the Begin
+Best Ballads
+Best of '93 Tour
+Best of Live, Vol. 1|Best of Live|Best of Live, Vol. 2
+Best of the Songs
+Black Session
+Blackberry: Remixes for Next Generation|Blackberry
+Blue
+Blueberry: U2 Fruitleg Remixes Not for Propaganda|Blueberry
+Bono Works at McGonagles
+Box
+Boysenberry: U2 Fruitleg Remixes Not for Propaganda|Boysenberry
+Carnival of Sorts
+Cassette Set
+Catholic or Protestant
+Cherry Remixes
+Children of the Revolution
+Chokecherry
+Cinnamon: U2 Duets for Spicelegs|Cinnamon|Cinnamon: U2 Duets for Spicelegs (not for Propaganda)
+Classic In Concert: Live at the Hammersmith Palais 1982|Classic In Concert
+Clementine: Remixes Not for Propoganda|Clementine
+Cocoa: Duets: U2 Duets for Spicelegs|Cocoa|Cocoa: Duets: U2 Duets for Spicelegs (Not for Propoganda)
+Coconut: U2 Fruitleg Remixes Not for Propoganda|Coconut
+Coexist
+Coffee: Duets: U2 Duets for Spicelegs|Coffee|Coffee: Duets: U2 Duets for Spicelegs (Not for Propaganda)
+Collapse Into Now Sampler
+Collection|The Collection
+Complete Rarities - I.R.S. 1982-1987|Complete Rarities
+Complete Studio Albums 1988-1996
+Complete Studio Albums 1998-2011
+Complete Warner Bros. Rarities 1988-2011
+Contract Demos|Shadows and Tall Trees: The Early Demos
+Cover of Love
+Coverin', Vol II|Coverin'
+Covering 'Em
+Covering Them
+Cranberry: U2 Fruitleg Remixes Not for Propaganda|Cranberry
+Dates: U2 Fruitleg Remixes Not for Propoganda|Dates
+Denver 117
+Don't Try This at Home
+Dragonfruit: Remixes Not for Propoganda|Dragonfruit
+Dreaming in Paradise|Dreaming in Paradise (1983 live radio broadcast)
+Drive
+Driving to Midnight Mass
+Duals
+Duets
+Early Demos
+Earthquake in Rome
+Easter Lily EP
+Eight 5 7 9 Baby
+Electric Warriors: The Real Ultra Rare Tracks, Vol. II|Electric Warriors
+Electronic
+Elevate Your Mind 2
+Elevation 2001 / U2 Live From Boston|Elevation 2001
+Elevation 32: Toronto|Elevation 32
+Elevation Berlin
+Elevation Tour 2001|Elevation Tour 2001 (Live from Boston)
+En Vivo: Edition Limitada|En Vivo
+Especial, Volume 1|Especial
+Essential R.E.M.: R.E.M. in the Attic|Essential R.E.M.|Essential R.E.M.: R.E.M. in the Attic (Alternative Recordings 1985-89)
+Excavation
+Excerpts From Rattle and Hum
+Exit
+Exit Paris
+eXPERIENCE + iNNOCENCE: Live in Berlin|eXPERIENCE + iNNOCENCE|iNNOCENCE + eXPERIENCE: Live in Paris
+Fan Club & Christmas Funtime
+Faraway, So Close
+Feel the Noise: The Other Show|Feel the Noise
+File Under Kudzu
+Fire
+First Night in Paris
+Four at Four
+Four Wild Irish Roses|Four Wild Irish Roses, Part 2
+Freak Marmalade
+Freedom of the Spirits
+From the Ground Up - Edge's Picks From U2360°|From the Ground Up|From the Ground Up - Edge's Picks From U2360° (bonus downloads)
+Funtime
+Future Needs A Big Kiss
+Gated Community
+Ginger: U2 Duets for Spicelegs|Ginger|Ginger: U2 Duets for Spicelegs (for Bradley William - not for Propaganda)
+Gloria|Gloria (Vol. 4)
+Go Home - Live at Slane Castle|Go Home
+God Part II
+Gold
+Gold Collection
+Governor Mecham & MLK
+Grapefruit: U2 Fruitleg Remixes Not for Propoganda|Grapefruit
+Grapes: Remixes for Propaganda|Grapes
+Great Woods
+Greatest Hits
+Greatest Hits 2000
+Greatest Hits Live
+Greatest Songs
+Greengage
+Half a World Away|Half a World Away (live acoustic 1991)
+Hasta la Vista Baby! Live From Mexico City
+Have You Ever Heard This?
+Heart Beat
+Heart-Shaped Show
+Heil München !
+Higher Ground
+History
+Hitting the Note
+How to Dismantle an Atom Bomb: Collection|How to Dismantle an Atom Bomb
+How to Launch an Atomic Bomb
+I Believe in Father Christmas EP
+In Rio 2001
+In the Wood
+In View: The Best of R.E.M. 1988-2003|In View
+International Radio Session
+Into the Light
+It's R.E.M. Jim... But Not as We Know Them|It's R.E.M. Jim
+It's the End of the World... As We Know It!!|It's the End of the World
+iTunes Live From London
+iTunes Originals: R.E.M.|iTunes Originals
+IX|R.E.M.IX
+Jesus Was a Cool Guy
+KCRW FM Broadcast Santa Monica 3rd April 1991, Part One|KCRW FM Broadcast Santa Monica 3rd April 1991|KCRW FM Broadcast Santa Monica 3rd April 1991, Part Two
+Keeping the Faith, Volume 2: 1984-1988|Keeping the Faith
+Kings of the Castle
+Kiwi: Remixes for Propaganda|Kiwi
+Las Vegas
+Last Night of PopMart
+Last Night on Earth
+Legend of Rock
+Lime: U2 Fruitleg Remixes Not for Propoganda|Lime
+Listen Harder
+Little America|Little America (live)
+Live|Live (Unapproved)|R.E.M. Live
+Live & Alive, Vol. 2|Live & Alive|Live & Alive, Volume 1
+Live at McCabe's Guitar Shop
+Live at the Apollo for One Night Only
+Live at the Borderline 1991
+Live at the Olympia
+Live at the Zoo Station
+Live Collection
+Live From Austin TX
+Live From Boston 1981
+Live From Paris
+Live From the Pyramid Stage, Glastonbury Festival, June 25, 1999
+Live From Tokio. Joshua Tree Tour 2019
+Live From Under the Brooklyn Bridge
+Live Georgia 1992
+Live in Athens 1992
+Live in Cologne 1997|Live in Cologne 1997 (July 27th)
+Live in Concert
+Live in Germany 1985
+Live in Greensboro
+Live in Paris: The Joshua Tree Tour 2017|Live in Paris
+Live Monster
+Live on WLIR
+Live Orlando 1989
+Live Radio 2000
+Live Songs of Innocence + Experience
+Live USA
+Live, Vol. 2
+Live, Vol. 3
+Losing My Religion, Volume 3|Losing My Religion|Losing My Religion, Volume 3 (Unauthorised live)
+Love Is Blindness
+Love: Live From the Point Depot|New Year's Concert|Love
+Low
+Luxembourg Rock Hall
+Lychee
+Lychees: Remixes: U2 Fruitleg Remixes Not for Propoganda|Lychees
+Made in Stade
+Mandarin: U2 Fruitleg Remixes Not for Propaganda|Mandarin
+Mango: Remixes for Propaganda|Mango
+Mart Attack
+Melon & More|More Melon: More Remixes for Propaganda|More Melon
+Melon: Remixes for Propaganda|Melon
+Mexico City - Southern Accents|Mexico City
+MexiMofo
+Miami
+Miami Elevation Concert
+Miss Sarajevo|Miss Sarajevo (Live in Bosnia 9/27/97)
+M.L.K.
+Monster Live EP
+More Discotheque
+More Than Love
+Mountains & Deserts
+Mountains in a Blue Sky Denver
+MTV History 2000
+MTV Unplugged
+MTV Unplugged 2
+MTV Unplugged 2001
+MTV's 'Unplugged' Acoustic Set Feb '91
+Muchas gracias México
+Mulberry 2: U2 Fruitleg Remixes Not for Propaganda|Mulberry 2
+Mulberry: U2 Fruitleg Remixes Not for Propaganda|Mulberry
+New Hope on the Horizon
+New Horizon
+Nightswimming: Greatest Hits Live|Nightswimming
+No. 8 Demos & Outtakes
+Not Bad for No Tour
+October 1991
+Olympiastadion 2009
+One Live Baby
+Opening Night Vancouver "30 Years and I Still Can't Play Harmonica"
+Orange: Remixes for Propaganda|Orange
+Original Album Series
+Orlando Arena. April 30th 1989
+Outside Broadcast
+Pageantry
+Pale Blue Eyes: Live American Radio Broadcast|Pale Blue Eyes
+Papaya: Remixes for Propaganda|Papaya
+Part Lies, Part Heart, Part Truth, Part Garbage: 1982-2011|Part Lies
+Party at Tiffany
+Passengers
+Peach: Remixes for Next Generation|Peach
+Pear: U2 Fruitleg Remixes Not for Propaganda|Pear
+Perfect Circle|1989-04-29 & 30: Gravity/Perfect Circle: Westwood One Radio
+Perfect Square
+Philadelphia 1984
+Philadelphia Special
+Pineapple: Remixes for Propaganda|Pineapple
+Playing the Daltons: The Definitive Acoustic Collection|Playing the Daltons
+Please: PopHeart Live EP|Please
+Plum: U2 Fruitleg Remixes Not for Propaganda|Plum
+Pomegranate: Duets: U2 Fruitleg Remixes Not for Propaganda|Pomegranate
+Pop: Collection
+Pop Goes Dutch|Pop Goes Dutch (Rotterdam 1997)
+Pop in Mexico City
+Pop Mart Tour '97
+Pop Mart Tour Live in Buenos Aires|Pop Mart Tour Live in Buenos Aires 2
+Pop Screen
+Pop Song Live
+Pop Songs 89-95
+Pop Songs 89-99
+Popmart Live
+Popmart Sampler
+Potato: U2 Fruitleg Remixes Not for Propaganda|Potato
+Precious Rarities
+President
+Pretty Persuasion|Pretty Persuasion (live)|Pretty Persuasion: FM Broadcast Live in Orlando, Florida, April 30th, 1989
+Previous Day
+Pride|Pride (vol. 2)|Pride - the Classic Hits Recorded Live in Chicago
+Radio Dreamtime
+Radio Free Europe
+Radio Free Europe 2025
+Radio Free Europe Live
+Radio Zooropa - Live USA 1993|Radio Zooropa
+Rapid Eye Movement Anthology
+Rare Collection Singles B-Sides
+Rare Frequencies
+Rarities and B-Sides
+Raspberry: Remixes for Next Generation|Raspberry
+Reality in Colour
+Reckoning Spotify Sampler
+Red Light
+R.E.M. at the BBC
+R.E.M. Unplugged
+Remixes From the '90s
+Remnants: The Complete Rarities Collection 1981-2004|Remnants
+R.E.M.'s Top Forty Playlist|R.E.M.'s Top Forty Playlist (according to Berry, Buck, Mills and Stipe)
+REVOLUTION
+Rhythmic Studio Demos
+Ride Your Wild Horses
+Right on Target|Right on Target (1984 live broadcast)
+Road Movie
+Rock and Roll Stars
+Rock's Hottest Ticket, Volume 2|Rock's Hottest Ticket
+Rotterdam Connection
+Rubber Ball And Liquor
+Santa Monica 1991
+Save The Yuppies
+Seattle 1989 + Acoustic 1991
+Seconds
+Sharks in the High Chair
+Singleactiongreen
+Singles Collected
+Songs for a Green World
+Soul Preacher
+Spanish Eyes
+Special Collection 1980-1987
+Stab It & Steer It
+Stampede
+Standing Room Only
+Star Fruit: U2 Fruitleg Remixes Not for Propaganda|Star Fruit
+Start to Breathe, Vol. 2|Start to Breathe|Start to Breathe, Vol. 2 (the ultimate unplugged album)
+Stop the Traffic: Rock & Roll|Stop the Traffic
+Strawberry: Remixes for Next Generation|Strawberry
+Street Mission
+Streets of Millionaires
+Summer of Love|Summer of Love (remixes)
+SURRENDER 40 SONGS, ONE PLAYLIST
+Tangerine: U2 Fruitleg Remixes Not for Propaganda|Tangerine
+Tear Down the Walls
+T.G.I.F.
+That Hits 2014
+The Achtung Baby Working Tapes
+The Achtung Sessions
+The Automatic Box
+The Best of 1980-2000
+The Best of R.E.M.
+The Best of R.E.M. at the BBC
+The Best of U2
+The Blinding Light
+The Broadcast Archives
+The Complete Christmas Singles Collection 1989-2001
+The Complete Tour Rarities
+The Complete Unplugged Show
+The Concert: Red Rocks|The Concert
+The Dream
+The Dream Come True
+The Essential Demos: Volume One|The Essential Demos
+The Eternal Remixes
+The Europa EP
+The Everlasting Love|The Everlasting Love (New and Best)
+The Eye of the Fly|The Eye Of The Fly (Live)
+The Golden "Unplugged" Album
+The Greatest '99
+The Greatest Hits Collection
+The Greatest Hits Collection 1998
+The Greatest Show on Earth
+The Lost Broadcasts, Volume 1|The Lost Broadcasts, Vol. One|The Lost Broadcasts
+The New Word, Volume 1|The New Word|The New Word, Volume 1 (1979-1983)
+The Originals
+The Other Side of Elevation
+The Real Ultra Rare Tracks
+The Reconstructed Joshua Tree
+The Saints Are Coming: Greatest Hits|The Saints Are Coming
+The Silent Side of U2
+The Songs of R.E.M.
+The Spirit of Radio|The Spirit of Radio (Classic Broadcast Recordings)|The Spirit of Radio (live)
+The Story So Far
+The Strength of the Youth
+The Times Presents R.E.M. Live in Dublin
+The Ultimate 7″ & 12″ Collection, Part I|The Ultimate 7″ & 12″ Collection|The Ultimate 7″ & 12″ Collection, Part II
+The Ultimate Acoustic Collection
+The Ultimate Collection
+The Ultra Rare Trax 2
+The Unforgettable Night
+The Unforgettable Show
+The Very Best
+The Very Best of R.E.M.
+The Virtual Road - Live at Red Rocks: Under a Blood Red Sky EP|The Virtual Road|The Virtual Road - PopMart Live From Mexico City EP
+The Wake-Up Bomb
+The Working Tapes
+Thinking About U2
+Third Night Berlin "Happy Birthday Malala"
+This Is It!
+Those Were the Days
+Tibetan Freedom Concert: Prisoners of Conscience|Tibetan Freedom Concert
+Time of Outtakes
+Tokyo: Last Night at the Zoo|Tokyo
+Tomatoes: U2 Fruitleg Remixes Not for Propaganda|Tomatoes
+Tracks From the '90s
+Trilogy
+Trip Through Your Wires
+Two Hearts and Other Strange Things
+Two Hearts Beat as One / Sunday Bloody Sunday|Two Hearts Beat as One
+Tyrone's Athens 1981
+U2
+U2 1982 U.K. Tour
+U2 Exclusive CD!
+U2 Greatest Hits 2001
+U2 Live at the Taboo Club, Scarborough
+U2: Medium, Rare & Remastered
+U2 Popmart - Miss Sarajevo|U2 Popmart
+U2000+
+U22: A 22 Track Live Collection From U2360°
+U2360° at the Rose Bowl
+Ultra Rare Trax|Ultra Rare Trax, Volume 3
+Unplugged 1991
+Unplugged 2001
+Unplugged: The Complete 1991 and 2001 Sessions|Unplugged
+Unreleased
+Unreleased & Rare
+Unreleased & Rare 2004
+Unreleased Live LP
+Uplink - MTV Live|Uplink
+Vancouver 2005
+Vancouver Rehearsal Tapes - May 10, 2003|Vancouver Rehearsal Tapes
+Vertigo 2005//U2 Live From Chicago|Vertigo 2005 // Live From Chicago
+Vertigo in Mexico City
+Voices From Home
+Wanted
+We Are Having a Heavenly Time!
+We Are Hope Despite the Times
+We Will Follow
+Welcome to Boston
+Wembley Station
+Werchter Festival
+When We We're Young
+White Sapote: Remixes Not for Propaganda|White Sapote
+Who Is the Devil?
+Wide Awake in Europe
+World Ballads Collection
+Zoo TV: Live From Sydney|Zoo Live From Sydney 2006|Zoo TV Live
+ZOO TV Live in Dublin, 1993 EP
+Zoo TV Tour
+Zoocoustic
+Zoomerang Live Down Under
+Zooropa 1993: 50.000 Fans at the Zoo TV Party|Zooropa 1993|Zooropa 1993: Live in Dublin
+Zooropa '93
+Zooropa Down Under
+Zooropa Tour - CD 3|Zooropa Tour

@@ -1,0 +1,16 @@
+prompt: Name a song on Synchronicity, Brothers in Arms or So.
+note: The Police 1983, Dire Straits 1985, Peter Gabriel 1986.
+kind: title
+group: songs
+source: original track listings
+rejects: Roxanne; Sultans of Swing; Message in a Bottle; Solsbury Hill; Games Without Frontiers; Romeo and Juliet; Don't Stand So Close to Me; Shock the Monkey; Every Little Thing She Does Is Magic; Private Investigations; Biko; Telegraph Road
+[1]
+Every Breath You Take; Money for Nothing; Sledgehammer; Brothers in Arms; Walk of Life
+[2]
+Wrapped Around Your Finger; King of Pain; So Far Away; Big Time; In Your Eyes; Don't Give Up; Red Rain; Synchronicity II
+[3]
+Your Latest Trick; Why Worry; Ride Across the River; Mercy Street; That Voice Again; Tea in the Sahara; Synchronicity I; Walking in Your Footsteps; Murder by Numbers
+[4]
+The Man's Too Strong; One World; O My God; Mother; We Do What We're Told (Milgram's 37)|We Do What We're Told|Milgram's 37; This Is the Picture (Excellent Birds)|This Is the Picture|Excellent Birds
+[5]
+Miss Gradenko

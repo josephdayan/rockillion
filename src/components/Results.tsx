@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import type { QuestionDef } from '../data/types';
-import { ARCHIVE_DAYS, ARCHIVE_PRICE } from '../game/config';
+import { ARCHIVE_PRICE } from '../game/config';
 import { boardFor } from '../game/engine';
-import { dateOfDay, formatCountdown, formatLongDate, msUntilNextDay } from '../game/dates';
+import { dateOfDay, formatCountdown, formatLongDate, msUntilNextDay, pastDays } from '../game/dates';
 import type { Grade } from '../game/scoring';
 import { DEPTHS, TIER_ORDER, formatPoints, score } from '../game/scoring';
 import { share, shareText } from '../game/share';
@@ -170,7 +170,7 @@ export function Results({ day, today, play, questions, unlocked, onToast }: Prop
           <Icon name={unlocked ? 'archive' : 'lock'} />
           <span>
             <b>Keep playing</b>
-            {unlocked ? `The last ${ARCHIVE_DAYS} days are in your archive` : `Play the last ${ARCHIVE_DAYS} days for ${ARCHIVE_PRICE}`}
+            {unlocked ? `The last ${pastDays(today)} days are in your archive` : `Play the last ${pastDays(today)} days for ${ARCHIVE_PRICE}`}
           </span>
           <Icon name="arrow" />
         </a>

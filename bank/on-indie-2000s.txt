@@ -1,0 +1,16 @@
+prompt: Name a song on Is This It, Hot Fuss or Whatever People Say I Am, That's What I'm Not.
+note: The Strokes 2001, the Killers 2004, Arctic Monkeys 2006.
+kind: title
+group: songs
+source: original track listings
+rejects: Reptilia; When You Were Young; Human; Do I Wanna Know?; Fluorescent Adolescent; You Only Live Once; 505; R U Mine?; 12:51; Brianstorm; Read My Mind; Leave Before the Lights Come On
+[1]
+Mr. Brightside; I Bet You Look Good on the Dancefloor; Last Nite; Somebody Told Me
+[2]
+When the Sun Goes Down; Someday; Hard to Explain; All These Things That I've Done; Smile Like You Mean It; Is This It; Mardy Bum; Fake Tales of San Francisco
+[3]
+The Modern Age; Barely Legal; New York City Cops; Take It or Leave It; Soma; Jenny Was a Friend of Mine; Change Your Mind; A Certain Romance; Dancing Shoes; The View From the Afternoon; Still Take You Home; Midnight Show; Alone, Together; Trying Your Luck; Andy, You're a Star; On Top
+[4]
+When It Started; Believe Me Natalie; Everything Will Be Alright; You Probably Couldn't See for the Lights but You Were Staring Straight at Me|You Probably Couldn't See for the Lights; Riot Van; Red Light Indicates Doors Are Secured; From the Ritz to the Rubble; Glamorous Indie Rock & Roll
+[5]
+Perhaps Vampires Is a Bit Strong But...|Perhaps Vampires Is a Bit Strong

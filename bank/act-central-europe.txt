@@ -1,0 +1,9159 @@
+prompt: Name a rock act from Poland, Czechia, Hungary, Greece, Turkey or the Balkans.
+note: Romania, Bulgaria and Slovakia count too.
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+rejects: The Beatles; Queen; The Doors; Elvis Presley; Bob Dylan; Freddie Mercury; The Rolling Stones; Avril Lavigne; Paramore; David Bowie; Lana Del Rey; Motörhead; Jimi Hendrix; John Lennon; Metallica; Pink Floyd; Lordi; Johnny Depp; Led Zeppelin; Linkin Park; Nirvana; U2; Iron Maiden; Elton John; Shakira; Red Hot Chili Peppers; Coldplay; Nightwish; AC/DC; Ozzy Osbourne; Paul McCartney; Ringo Starr; Bruce Springsteen; Frank Zappa; Black Sabbath; Green Day; Rammstein; The Who; Eric Clapton; Janis Joplin; Radiohead; Guns N' Roses; Deep Purple; Chuck Berry; Bon Jovi; KISS; George Harrison; MILEY; Aerosmith; Muse; Megadeth; Bryan Adams; Jim Morrison; Carpenters; Thirty Seconds to Mars; Chester Bennington; The Beach Boys; Sting; Pearl Jam; The Clash; Oasis; Phil Collins; Dire Straits; Judas Priest; Michael Jackson; Brian May; Alanis Morissette; The Cure; Neil Young; Scorpions; Nine Inch Nails; Alice Cooper; Joe Cocker; Eagles; Yoko Ono; Arctic Monkeys; System of a Down; Marilyn Manson; Duran Duran; Bono; Patti Smith; The Velvet Underground; David Gilmour; Korn; Sex Pistols; Genesis; Kate Bush; Fleetwood Mac; Ramones; James Hetfield; Alice in Chains; Victor Tsoi; Keith Richards; My Chemical Romance; Evanescence; Peter Gabriel; R.E.M.; Madonna; Slipknot; Lou Reed; Roger Waters; The Killers; Limp Bizkit; The Cranberries; Slayer; Rod Stewart; blink-182; Lenny Kravitz; Soundgarden; Foo Fighters; Blur; Iggy Pop; Jimmy Page; Courtney Love; Burzum; Robert Plant; Creedence Clearwater Revival; Maroon 5; Carlos Santana; Olivia Rodrigo; Sigur Rós; Yes; The Smiths; Syd Barrett; Joy Division; Bonnie Tyler; Buddy Holly; Def Leppard; Tool; Rage Against the Machine; Tori Amos; Lacuna Coil; Dream Theater; Deftones; The White Stripes; The Police; The Smashing Pumpkins; Simon & Garfunkel; John Cale; Prince; Franz Ferdinand; Blondie; Billy Joel; Måneskin; Jack Black; ABBA; Serj Tankian; Robbie Williams; Roy Orbison; Nickelback; The Offspring; Jon Bon Jovi; Sum 41; Sid Vicious; Sonic Youth; Avenged Sevenfold; Pantera; Cher; Weezer; Imagine Dragons; Bruce Dickinson; Selena Gomez; Anggun; Uriah Heep; Rush; The Kinks; Sinéad O'Connor; Pussy Riot; Valery Yakovlevich Leontiev; Lynyrd Skynyrd; Kino; The Strokes; Talking Heads; Jefferson Airplane; Apocalyptica; Sepultura; Tina Turner; Sabaton; John Mayer; Opeth; King Crimson; Dave Grohl; Jethro Tull; Mayhem; Roger Taylor; Helloween; Children of Bodom; Beck; Morrissey; Meat Loaf; Fall Out Boy; Lorde; Bring Me the Horizon; Dimmu Borgir; Chris Cornell; Gary Moore; twenty one pilots; HIM; Van Halen; Nina Hagen; ZZ Top; Disturbed; Europe; James Blunt; Hayley Williams; Florence + the Machine; Lars Ulrich; Chris Martin; Depeche Mode; Mick Jagger; Ronnie James Dio; Demi Lovato; Chris Rea; Anthrax; Billie Joe Armstrong; Stevie Nicks; Arcade Fire; Within Temptation; Queens of the Stone Age; Amy Lee; Grateful Dead; Zemfira; Jeff Beck; Toto; Faith No More; Placebo; Little Richard; Venom; Death; Slash; Elvis Costello; Kurt Cobain; Garbage; Billy Idol; PJ Harvey; Johnny Hallyday; Mark Knopfler; Manowar; Siouxsie and the Banshees; The Mars Volta; Snow Patrol; Jerry Lee Lewis; Kings of Leon; The Moody Blues; Pixies; Amy Macdonald; No Doubt; Tarja; Keane; Tokio Hotel; Cream; Björk; Bathory; New Order; Steven Tyler; Joe Satriani; The Rasmus; Tom Petty; Eddie Vedder; Katy Perry; Kirk Hammett; In Flames; Pete Townshend; Boston; Dark Tranquillity; Tame Impala; The Animals; Elliott Smith; Brian Wilson; Mötley Crüe; Cannibal Corpse; Electric Light Orchestra; Whitesnake; Dave Mustaine; Axl Rose; Amon Amarth; Yusuf Islam; Arch Enemy; Epica; Bullet for My Valentine; Dead Can Dance; Tears for Fears; Ian Gillan; Deborah Harry; My Bloody Valentine; X JAPAN; Rob Zombie; Art Garfunkel; MGMT; OneRepublic; Journey; Fiona Apple; Johnny Cash; Liam Gallagher; Noel Gallagher; Cocteau Twins; Edward Van Halen; Leonard Cohen; Bad Religion; Incubus; The Allman Brothers Band; Steve Vai; Panic! at the Disco; Jack White; Gary Numan; INXS; Supertramp; Papa Roach; Blind Guardian; Bauhaus; Melanie Martinez; Emerson, Lake & Palmer; Santana; Gojira; P!nk; Bryan Ferry; The Byrds; Manic Street Preachers; Joan Jett; Cradle of Filth; Mogwai; Kreator; BABYMETAL; Chicago; Nick Cave; John Lydon; Rainbow; 3 Doors Down; Porcupine Tree; Céline Dion; Yngwie Malmsteen; Accept; Darkthrone; David Coverdale; Anthony Kiedis; John Deacon; James Taylor; 5 Seconds of Summer; Status Quo; Beastie Boys; The Black Keys; Stratovarius; Audioslave; Sonata Arctica; Carcass; The Cardigans; Pat Benatar; One Direction; Foreigner; Bloc Party; Roxette; Finn Wolfhard; John Frusciante; Bill Haley; The Stooges; Napalm Death; Ghost; Richard Wright; Van Morrison; Godspeed You! Black Emperor; Nick Mason; Tony Iommi; Suzi Quatro; Marianne Faithfull; Ritchie Blackmore; Korpiklaani; Crosby, Stills, Nash & Young; Neil Diamond; WILLOW; Mike Shinoda; Krist Novoselic; The Jimi Hendrix Experience; Travis; Cliff Burton; The Yardbirds; David Byrne; Buckethead; Machine Head; The Corrs; NOFX; Dead Kennedys; Anathema; Hole; Bob Geldof; Bonnie Raitt; The Everly Brothers; Godsmack; Trent Reznor; Lemmy Kilmister; Glenn Frey; Flea; Pulp; Roxy Music; Blue Öyster Cult; Slowdive; Three Days Grace
+[1]
+Behemoth
+Laibach
+Vader
+Barış Manço|Baris Manco|Bairs Manco|Mehmet Barış Manço
+Rotting Christ
+Omega|Omega Redstar|Omega Együttes
+Aphrodite's Child
+Vangelis|Vangelis Papathanassiou|Vangellis|Papathanassiou, Vangelis|Vangelis Q. Papathanassiou|E. Papathanassiou|Vangelis O. Papathanassiou|Papathanassiou|Evángelos Odysséas Papathanassíou|Efangelos Odysseas Papathanasiou
+[2]
+Ewa Farna|Ewa Chobot
+Demis Roussos|Demis Russos|Demis Rousos|A. V. Roussos|Demis Roussous|Dennis Roussos|Artemios Ventouris-Roussos|Demis (cantante)
+Emir Kusturica|Emir Nemanja Kusturica|Nemanja Kusturica
+Budka Suflera
+Bijelo dugme
+Czesław Niemen|Czeslaw Niemen|Czeslaw Wydrzycki|Czesław Wydrzycki|Czesław Juliusz Wydrzycki|Niemen|Czesław Juliusz Niemen-Wydrzycki
+Baby Lasagna|Marko Purišić
+Maryla Rodowicz|Maria Antonina Rodowicz|Maryla Rodowicz Trio|Maryla Rodowicz Und Ihre Gruppe
+Riverside|The Riverside
+Marek Grechuta
+Septicflesh|Septic Flesh
+Lady Pank
+mor ve ötesi
+Doda|Dorota Rabczewska|Doda Rabczewska|Dorota Aqualiteja Rabczewska
+Decapitated
+Goran Bregović|Goran Bregovik|Goran Bregovich
+Cem Karaca|Cem Baba|Muhtar Cem Karaca
+Let 3|Let3
+Vukašin Brajić
+Erkin Koray
+Graveland
+AWS
+Lindita|Lindita Halimi|Linda Halimi
+Josipa Lisac
+Mgła|Mgla
+Ektomorf
+Lavina|Lavina (band)
+maNga
+Teoman|Fazlı Teoman Yakupoglu|Teoman Yakupoglu
+Intelligent Music Project|Intelligent Music Project II|Intelligent Music Project III|Intelligent Music Project IV|Intelligent Music Project V|Intelligent Music Project I|Intelligent Music
+[3]
+Elvir Laković Laka|Elvir Laković|Laka
+Voltaj
+Riblja Čorba
+Adrian Lulgjuraj
+Ekatarina Velika|EKV|Ekatarina|E. K. V.
+Divlje jagode
+Republika
+Dino Jelusick|Dino Jelusić|Dino Jelusik
+Vlatko Ilievski
+Locomotiv GT|Lokomotiv GT|Locomotive GT|LGT
+Bledar Sejko
+Bora Đorđević|Borisav Đorđević|Bora Čorba|Borisav Bora Đorđević
+Rambo Amadeus|Rambo Amadeus Svjetski Mega Car|Nagib Fazlić Nagon|RASMC|Antonije Pušić
+Električni orgazam|Electric Orgasm|Elektryczny Orgazm|ElOrg
+Negură Bunget|Wiccan Rede
+Firewind|Fire wind|Between Heaven and Hell
+Željko Bebek|Želimir Bebek|Bebek
+Leb i sol
+Siddharta|Sidharta
+Athena
+Acid Drinkers
+Batushka|Батюшка|Krzysztof Drabikowski|Darkfuneral
+Dino Merlin|Dino Dervišhalidović|Edin Dervišhalidović
+Kult
+Parni valjak|Steam Roller
+Paweł Mąciwoda|Paweł Mąciwoda Jastrzębski|Pawel Maciwoda
+Kâzım Koyuncu|Kazim Koyuncu
+Plavi orkestar
+Kabát|Kabátä
+She Past Away
+Master|Speckmann Project
+Edip Akbayram|Ahmet Edip Akbayram
+Hladno pivo
+Myslovitz
+Crvena jabuka
+Artrosis
+Maanam
+Hate
+Kora|Olga Jackowska|Olga Aleksandra Sipowicz|Olga Aleksandra Ostrowska|Olga Aleksandra Jackowska|Kora Jackowska|Olga Ostrowska|Olga Sipowicz
+Natalia Barbu
+Dalriada|Dalriadia|Echo of Dalriada
+Edda Művek|Edda|Edda Works
+Gus G.|Kostantinos Karamitroudis|Kostas Karamitroudis
+Master's Hammer
+Tublatanka
+Czerwone Gitary|Die Roten Gitarren|Rote Gitarren|The Red Guitars
+Vesania
+Đorđe Balašević|Djordje Balasevic|Dorde Balasevic
+Kerber
+Dawid Podsiadło|ZERØ|Dawid Henryk Podsiadło
+Daniel Landa|ZITO
+T.Love|T. Love|Teenage Love Alternative|T.Love Alternative
+Indexi|Indeksi
+Thy Catafalque
+SBB
+On Thorns I Lay
+Tadeusz Nalepa|Nalepa
+Tulia
+XIII. století
+Zdob și Zdub|Zdob shi Zdub|Zdob Zi Zdub|Zdod-Si-Zdub
+Joker Out
+Armia
+Idoli|VIS Idoli
+Pidżama Porno
+Agnieszka Chylińska|Agnieszka Barbara Chylińska
+Maria Peszek|Maria Awaria|Maria Teresa Peszek
+Yüksek Sadakat
+Pentagram|Mezarkabul
+Manntra
+Sergej Ćetković
+Nina Kraljić
+KSU
+Paddy and the Rats
+Elán
+Dezerter
+Skaldowie|Die Skalden|Skalden
+Grzegorz Ciechowski|Grzegorz z Ciechowa|Grzegorz Zbigniew Ciechowski
+The Analogs
+Dionysis Savopoulos|Διονύσης Σαββόπουλος|Dionysis Savvopoulos|Dionisis Savvopoulos
+Partibrejkers|Partybreakers|Party Breakers|Parti Brejkers
+Turbo
+Srebrna krila|Silver Wings|Krila
+Emre Aydın|Emre Aydin
+Duman
+Happysad
+Moğollar|The Mogol|Les Mogol
+Mladen Vojičić|Tifa
+Pokolgép
+Olympic|Olympic Big-Beat|Five Travellers
+Galija
+Lunatic Soul
+George Dalaras|Γιώργος Νταλάρας|George Dalares|Giwrgos Ntalaras|Yorgos Dalaras|George Dallaras|Giorgos Dalaras|Yorgos Ntalaras
+After Crying
+Magica
+Łzy|Lzy
+Astarte
+Root
+Siekiera|Axe|Trafo
+Elysion
+Elektryczne Gitary
+Orhan Gencebay
+Michał Szpak|Miszanel|Miszel|Michał Jakub Szpak
+Regina|Grupa Regina|Group Regina|Regina Kogoj|Irena Jalšovec|Irena Kogoj
+Silent Stream of Godless Elegy|SSoGE
+MFÖ|Mazhar Fuat Ozkan|MFÖ (Mazhar Fuat Özkan)
+Vlado Kreslin
+Honor
+Nightfall
+Kovács Kati|Kati Kovacs|Katalin Anna Sarolta Kovács
+Šarlo Akrobata
+Ákos|Akosh|Kovács Ákos|Akos Kovacs
+Koza Mostra
+Milan Mladenović
+Shturcite|Щурците|Shturtsite
+Tony Cetinski|Toni Cetinski|Anthony Cetinski
+Villagers of Ioannina City|V.I.C
+Pavlos Sidiropoulos|Παύλος Σιδηρόπουλος|Paylos Sidhropoulos|Paulos Sidiropoulos
+Pankrti
+Grup Yorum
+Marta Jandová|Marta Verner
+Presser Gábor|DJ Bumbo|Gabor Presser
+Lačni Franz|Lačni Franc
+Ronnie Romero|Ronald Romero
+Tři sestry|TØI SESTRY|3 sestry|TYi sestry
+Branimir Štulić
+Atomsko sklonište|Atomic Shelter
+Bikini|Hova-Lett Nagyfero Bikini
+Necromantia
+Suicidal Angels
+Next Time
+Fikret Kızılok|Fikret Kizilok
+Attila Csihar
+Eugent Bushpepa|Gent Bushpepa
+Miro Šmajda|Max J Mai|Miroslav Smajda
+Nexhmije Pagarusha
+Auróra
+Renata Przemyk
+Tormentor
+Yaşar Kurt
+Hungária
+Kıraç|Kirac
+Infected Rain
+Visací zámek
+Vasilis Papakonstantinou|Βασίλης Παπακωνσταντίνου|Âáóßëçò Ðáðáêùíóôáíôßíïõ|Basilhs Papakonstantinoy|Basilis Papaconstantinou|Vasilis Papakwnstantinou|Vasilis Papakonstadinou|Vassilis Papakonstantinou
+Barış Akarsu|Baris Akarsu
+Celeste Buckingham|Celeste Rizvana Buckingham
+Boris Novković|Boris Novković Crorec Official
+Almôra
+Komety
+Blue Effect|Modrý Efekt|M. Efekt|The Blue Effect|The Special Blue Effect
+Horkýže Slíže|Horkyze Slyze
+Nergal|Adam Darski|Adam Nergal Darski|Adam Michał Darski
+Zabranjeno pušenje
+Selda Bağcan|Havva Selda Bağcan
+Chinaski
+Vypsaná fiXa
+Hey
+Kispál és a Borz
+Infernum
+P. Mobil
+Peter Lovšin
+Sakis Tolis|Athanasios Tolis|Thanasis Tolis
+KAT
+1000mods|1000 Mods
+Aleksandra Slađana Milošević|Sladjana Milosević|S.Milošević|Aleksandra Slađana Milošević Hagadone
+Michal Pavlíček
+Arakain
+Holograf
+Václav Noid Bárta|Václav Bárta|Noid
+Breakout
+[5]
+The Plastic People of the Universe|PPU
+[4]
+###
+±0
+0N0
+10 Code
+100°C
+100 Derece
+100 múch|Sto múch
+100 TVarzy Grzybiarzy
+1000 Bombs
+1000bombs
+1000facez
+110
+-123 min.|Mínus 123 minut|-123min.
+1389
+13Rituals
+13th Draft
+15 50
+1550
+1965
+1984
+1X Band|1 X Band|1 x bend
+2 Headed Dogs
+2-L8|2L8
+2 plus 1|Dwa plus Jeden|2+1
+2002 GR
+21. Peron
+21 Vek
+２１Ａ
+2227
+25 Jesuses Of Fear
+2CELLOS|2 Cellos
+2H+
+2PU
+2Tm2,3|2 Tm 2,3|2Tm2
+2Wings|2 Wings|2W
+3 Hürel|3 Hur-el|3 Urel
+30Y
+32Bastards
+33 Lovers
+357
+37 Black
+3AD
+3B|Bibi, best Boy, Bongo
+3CITY Stompers
+3Fold Pain
+4 Szmery
+40 synów i 30 wnuków jeżdżących na 70 oślętach
+45Rats
+4Bitten
+4LT.
+52 Hertz Whale
+666
+6.Cadde
+7 Mladih
+7-Odds
+7 Rainbows in Exile
+71TonMan
+72DR
+747
+7AM
+80 Kalibre
+88
+8m/s
+92|Grupa 92
+9.7 Richter
+997
+[::]|sqbracketdotdotdotdotsqbracket|square bracket dot dot dot dot square bracket
+A-64|A64
+A Banquet
+A Borrowing Kid Generation
+A Diadem of Dead Stars
+A Gram Trip
+A Group of Crows
+A-Gun's Basement
+A Maci
+A Monkey Shine
+A-Tomiq Project|Tomáš Škvrna
+A Victim of Society
+A Void Eternal
+...Aaaarrghh...
+Aabsynthum
+Aamon
+Aarmaroth Nathrath
+Aasgard
+Abaddon
+Abaházi Csaba
+Abbie Falls
+Abbildungen Varieté
+ABC|Grupa ABC
+Aberdar
+Abergaz
+Aberrancy
+Aberration
+Abhor
+Abhorrence
+Abhorrent Cabaret
+Abhorrent Funeral
+Abhoth
+Abigail
+ABiS
+Abnormal Inhumane
+Abnormala
+Abnormyndeffect
+Abolish
+Abolizion
+Abominated
+Abonos
+Abortion|F.O.D.|Face of Death
+Above Aurora
+Abra
+Abraxas
+Abs Conditus|Konrad Turula|Obscenus Aryanhord
+Abscess
+Absent
+Absent Distance
+Absinthe Green
+Absolut
+Absque Cor
+Abstract
+Abstract Essence
+Abstraction
+Absurd
+Absurdoom
+Absynth
+Abused Majesty
+Abusiveness
+Abysal
+Abyss Gazes
+Abyss, Watching Me
+Abyssus
+Aca Lukas|Aleksandar Vuksanovic
+Accent
+Accident
+Accra Minoa
+Accursed
+Acedia
+Achachak
+Achelous
+Acherontas|Αχέροντας
+Achromasia
+Achsar
+Acid Baby Jesus
+Acid Death
+Acid Hags
+Acid Mammoth
+Acid Phase
+Acid Rain
+Acid Row
+Acidsloth
+Acoasma
+Acrimonious
+Acroholia
+Acrosome
+Across The Moment
+Act of Denial
+Action
+Actus Septem
+Acute Mind
+A.D.|Ψ.Χ.|Psi.Chi.
+Ad Astra
+Ad Calendas Graecas
+Ad Hoc
+Ad Nihilium
+AD Stúdió
+Ada Milea
+Adacta
+ADAM|ΛΔΛΜ
+Adam Bartnikiewicz
+Adam Berces
+Adam Ďurica
+Adam Marszałkowski
+Adam Repucha
+Adam Sandosa
+Adam the World
+Adam Whittaker
+Adamlar
+Adânc
+Adastia
+Addiction
+Adelina Ismajli|Adelina Ismaili
+Adept
+ADHD Syndrom
+Adhuk
+Adi Manolovici
+Adi Smolar
+Adieksodo|Αδιέξοδο
+Adina Dimitriu
+Adolf Plays the Jazz
+Adonai Atrophia
+Ador Dorath
+Adrala
+Adrian Bărar
+Adrian Berinde
+Adrian Ivanițchi
+Adrian Kowanek
+Adrian Kulik
+Adrian Pleșca|Artanu|Artan
+Adrian Sărmășan
+Adrian T. Bell
+Adrian Tăbăcaru
+Adrijana Baković
+Adultery
+Advena
+Aegnor
+Aegonia
+Aenaon
+Aenthropy|Ænthropy
+Aeon Aphelion
+Aeon Blank
+Aeon of Eternal
+Aeon Winds
+Aeons In Solitude
+Aerodrom
+Aether
+Aetherian
+Aetherius Obscuritas
+Afet Serenay
+Affliction
+Afotička Zona
+Afromental
+After...
+After Blues
+After Death Alone|Alone
+After Dusk
+After Oblivion
+After Rain
+AFTERNOON
+AG Flek
+Agalirept
+Agan
+Agapanthos|Αγάπανθος
+Agatus
+Age of Agony
+Age of Nemesis
+Age of Storm
+Agelast
+Ageless Wisdom
+Aggelos Skordilis|Άγγελος Σκορδίλης
+Aggrevil
+Agmen
+Agnes Vein
+Agnieszka Górecka
+Agnus Dei
+Agony
+Agony Conscience
+Agora
+agoriastonilio|αγόριαstonilio
+Agos|ΑΓΟΣ
+Ağrı Dağı Efsanesi
+Agressiva 69
+Agressiva 88
+Agropop
+Aguares
+Ahat|Ахат
+Aherusia
+Ahimsa
+Ahmed má hlad
+Ahret Dev
+Ahrimah
+Ahriman
+Ahu Kelesoglu|Ahu
+Ahumado Granujo
+Aima|Αίμα
+Aimoptysi
+Aine Reevs
+AION
+Aiqëhahirit
+Airged L'amh
+Aiskander
+A.J. Kaufmann|Adam Tomasz Majdecki-Janicki|Adam Jan Kaufmann
+Ajs Nigrutin|Ajzak|Čavo Ledeni
+AK47
+Akantha
+Akbaba
+Akchay
+Akcióegység
+Akela
+Łąki Łan
+Aki Rahimovski|Aleksandar Rahimovski
+Akimbo Roots
+Akis Tourkogiorgis|Άκης Τουρκογιώργης
+Ako Doma
+Akral Necrosis
+Akritas|Ακρίτας
+Akron
+Akrotheism
+Akrunant
+Akurat
+Al Sirat
+Ala
+Alameda|Alameda 4|Alameda 3
+Alameda Duo
+Alapi István
+Alastor
+Alatyr
+Albert Černý
+Albert Romanutti
+Albion
+Alcestice
+Alchemist
+Alchimistes|Αλχημιστές
+Alcohol
+Alcoholica
+Alea Iacta Est
+Alek Fiuk
+Aleksandar Makedonski
+Aleksandar Petrunov|Александър Петрунов
+Aleksandar Randjelović
+Aleksander Korecki
+Aleksander Mežek|Alexander Mezek|Aleksander John
+Aleksandra Djelmash|Aleksandra Đelmaš
+Aleksandra Pileva
+Alen
+Alen Islamović|Alija Islamović
+Aleph א
+Aleš Brichta|Aleš Brychta
+Aleš Brichta Project
+Aleš Brichta Trio
+Aleš Ulm
+Alex Bratu
+Alexandra Căpitănescu
+Alexandrina
+Alexandros Perros & The Lone Stars
+Alexandru Andrieș
+Alfapop|Tir na n'Og
+Algor
+Algorithm ov Void
+Alhana
+Alhena
+Ali Ibn Rachid
+Alia Tempora
+Alians
+Alias
+Alibabki|Ali Babki
+Alice
+Alice in a Nightmare
+Alice Nellis
+Alicetea
+Alicja Majewska
+Alien Lizard
+Alien Mustangs
+Alien Sleeper Ships
+Alienation Mental
+Alinian
+Alisa
+Alitor
+Alive She Died
+Aljas Kúszóbab
+Alkatraz
+Alkehol
+Alkinoos Ioannidis|Αλκίνοος Ιωαννίδης|Alkinoos Ioannidhs
+Alkiviadis Konstantopoulos|Αλκιβιάδης Κωνσταντόπουλος
+All Bandits
+All but One
+All My Sins
+All Stars Osvajači|Osvajači All Stars
+All the Fury
+Allan Mikušek
+Alles
+Allochiria
+Almighty Sathanas
+Almost Heaven
+AlmostRage
+Alnestabs
+Alo!Stari
+Alogia
+Alperen Ünal|Alperen Remzi Ünal
+Alpha Dog
+Alt TC|ΑΛΤ TC
+altan
+Altar
+Altar of the Stag
+Altars Ablaze
+Alter Ego
+Alter Self
+Alternativ Quartet
+Alternosfera
+Althea Corpus
+ALVAREZ
+Alvin és a Mókusok
+Alžběta
+Am Fost La Munte Și Mi-a Plăcut
+Amajlija
+Amaranth
+Amarok
+Amaryllis
+Amasunzu
+AMAYB
+Amazeroth
+Ambasadori
+Amber Dogs
+Amber Smith
+Ambra
+Ambrotos
+AMD
+Amel Ćurić
+AmetriA
+Amici
+Amila
+Amken
+Amniac
+Amnis Nihili
+Amok|Αμόκ
+Amon|Amon Goeth|Amon Göth
+Amon Din
+Among The Lights
+AmongRuins|Among Ruins
+Amorbital
+Ampacity
+Amper Nico
+Ampoule Andario
+An Theos
+Ana Bajčić Buić
+Ana Ćurčin
+Ana Popović
+Ana Pupedan|Ante Upedanten Banda|Anademski pupevski pulpet
+Ana Stanić
+Anaboth
+Anacreon
+Anal Stench
+Anal Veritas
+Analena
+Analizator
+Analog
+Ananke
+Anarhia
+Anastasia|Анастасија
+Anastasios Vougiatzis|Τάσος Βουγιατζής|TaSOS
+Anastasis
+Anatol
+Anatolian Weapons
+Anawa
+Ancestral Volkhves
+Anchorless Bodies
+Ancient Lament
+and all i can say is
+Anda Călugăreanu|Anca Miranda Călugăreanu
+Andersen
+Andrea Rost
+Andrea Rottin
+Andreas Mikroutsikos|Ανδρέας Μικρούτσικος
+Andreas Tsoukalas|Ανδρέας Τσουκαλάς
+Andrei Găluț
+Andrej Šeban
+Andrej Šifrer
+Android
+Andromeda Space Ritual
+Andrzej i Eliza
+Andrzej Kupczyk
+Andrzej Kurylewicz
+Andrzej Lampert
+Andrzej Mogielnicki
+Andrzej Nowak
+Andrzej Zaucha
+Andrzej Zieliński|Andrzej Aleksander Zieliński
+Andy
+Aneta Langerová
+Angakkut
+Angel Reaper
+Angelmora
+Angelo Michajlov
+Angelo Perlepes' Mystery
+Angel's Arcana
+Angel's Decay
+Anger Dose
+Angerseed
+Angrenost
+Angrrsth
+Angstridden|Svarte Krieg
+Anguish Sublime
+Ania|Ανία
+Ania Rusowicz
+Anica Dobra
+Anichti Thalassa|Ανοιχτή Θάλασσα
+Anima
+Anima Damnata|Damned Soul
+Animal Drive
+Animal Hate
+AnimaTe
+Animatori|The Animatori
+Anja Orthodox
+Anja Rupel
+Ankh
+Ankou
+Anlipnes
+Anna and the Barbies
+Anna Brachaczek
+Anna K|Lucianna Krecarová
+Annalist
+Anne M. Christiansen
+Annie Darko
+Anorimoi
+Anoxia
+Ansambel Roka Žlindre|Ansambel Žlindre|Ansambel Žlindra
+Antares
+Antenat
+Anthimos Apostolis|Apostolis Antymos
+Anthology
+ANTI...|ΑΝΤΙ...
+Anti Otpad
+Anti Recesija
+Anti Tank Nun
+Antibiotika|Антибиотика
+Antichrist
+Anticreation
+Antidotum
+Antidrasi|Αντίδραση
+Antiflesh
+Antigama
+Antigen
+Antisemitex
+Antisilence
+ANTISOCIAL SKILLS
+Antitude
+Anton Vezuv
+Antonis T.
+Antonis Tourkogiorgis|Αντώνης Τουρκογιώργης|Tony George
+Antract
+Antūmbra
+Anty Klerykał
+Anxius
+Aornos
+Apartmanlar
+Apaşlar
+Apatheia
+Apatia
+Apatridi
+Aperion|aperionn
+Apex
+Aphellium
+Apocalips
+Apocalypse
+Apocalyptic Leaders
+Apogheum
+Apognosis
+Apokalipszis Árnyék
+Apolitistoi|Απολίτιστοι
+aPolók
+Apontes|Απόντες|Apodes
+Apoplexy
+Apostate.
+Apostol
+Appalling Spawn
+Appendix
+April
+April Weeps
+A.P.S.F.
+Apsolutno Romanticno
+Apteka
+Aquilla
+Arbitrage
+Arc Gotic
+Arcadian Child
+Arch Daeva
+Arch of Hell
+Archaic
+Archaos
+Arche
+Archemoron
+Archeon
+Archívum|A.M.F.
+Arctic Dreams
+Arda Yıldırım
+Area|Ареа
+Argema
+Arhangel
+Arhont
+Ari Barokas
+Aries
+Aries Musimon
+Aritmija
+Arka Noego
+Arkona
+Arlon
+Armageddon Rev 16:16
+Armagedon
+Armagh
+Armatus
+Armed Death
+Armija spasa
+Árnyak
+Around The Fire
+Arouse the Darkness
+Arpyian Horde
+Arrakis
+Arrayan Path|Arryan Path
+ARRM
+Ars Magna Umbrae
+Ars Triplex
+Arshenic
+Art Diktator
+Art of Illusion
+Art of Parties
+Art of Simplicity
+Artan Lili
+Arthar
+Arthedain
+Artical|Mike Dimareli Artical
+Artificial Eden
+Artisian
+Artur Gadowski
+Artur Kempa
+Artur Malik
+Artur Rojek
+Arxi tou telous|Αρχή του τέλους
+Aryan Art
+Aryman
+Arzén
+Asım Can Gündüz|Awesome John
+As Night Falls
+Asafated
+Ascending Olympus
+Asemic
+Asena Özçetin
+Aseroe
+Asgaard
+Asgard
+Ashaena
+Ashen Chalice
+Ashes
+Ashes of Nothing
+Ashes You Leave
+Ashine
+Ashlar
+Aslı|Aslı Gökyokuş|Asli Gokyokus
+Asmodeus
+Asomatic
+Asperger
+Asphalt Horsemen
+asphinal
+Asphodel
+Ass to Mouth
+Assal
+Assesor|Assessor
+Assimilated Transdimensionalization
+Astarot
+Asterise
+Astharoth
+asthma
+Astora
+Astral
+Astral Emersion
+Astral Fungus Cult
+Astral Nomad
+Astray
+Astris Lapsus
+Astrokot
+Asylum
+At Domine
+Atanas
+Ataraxia
+Atari Terror
+Atavism
+Aten
+Ater Era
+Athe
+Atheist Rap
+Athenian Tragedy
+Atheria
+Athos
+Atlantis
+Atlas|Атлас
+Atmosfear
+Atom Juice
+Atomic
+Atomic Playboyz
+Atopia|Ατοπία
+Atrakcyjny Kazimierz
+Atrate
+Atrocious
+Atrocious Filth
+Atrophia Red Sun
+Atropine
+Atropos
+Atrox Trauma
+Attack of Rage
+Attalû
+AttaXic
+Attitudes to Human Extinction
+Audionerve
+Audiosvora
+Augen X
+Aūkels
+Auriel's Bow
+Auriferous Flame
+Aurium
+Autobus
+Autogeni Trening
+Automaton
+Autophagia
+Autopsia
+Autostop
+Autumn, Leaves, Scars
+Autumn Machinery
+Autumn Nostalgie
+Autumn Twilight
+Avatar
+Avatar of Hate
+Avaton|Άβατον
+Avenger|Astaroth
+Aviaries
+Avicularia
+Đavoli|Davoli
+Avtomobili|Automobili
+Avven
+Awake
+Awake & Gallo
+Awakeness
+Awantura
+Awe
+Awrizis
+AXE CRAZY
+AXiS
+AYA
+Aya RL
+AYD
+Ayden
+Aydilge|Andac Aydilge Sarp|Aydilge Sarp
+ayglo
+Aykan Ilkan
+Aylin Aslım|Aylin Aslım ve Tayfası|Aylin Aslim ve Tayfasi
+Ayna
+Ayşe Saran
+Ayyuka
+Azaghal
+Azarak
+Azarath
+Azathoth
+Azazel
+Azbest
+Azels Mountain
+Azelsgard
+Azok a fiúk
+Azotox
+Azra
+Azyl P
+Azzaya
+Błękitny Nosorożec
+B the First
+B4
+Baaba Kulka
+Baalberith
+Baba Zula|Babazula
+Babalet
+Babayaga Ojo
+Babe
+Babel Trio
+Babis Stokas|Μπάμπης Στόκας|Babis Stokis
+Babu Król
+Babushka
+Babuszka
+Baby Guru
+Babyface Clan
+Babylon Tree
+Babylona|Βαβυλώνα|Vavylona
+BACCHANALIA
+Bacchius|Βάκχειος|Bakxeios
+Bacily
+backbone
+Background Noise Suppression
+Backstage
+Baćuška
+Bad High
+Bad Karma Boy
+Bad Light District
+Bad Movies
+Baddy Band
+Badem
+Baden-Baden
+Badluck
+Badmingtons
+Baestien
+Bag of Nails
+Bagatur
+Bagno
+Bağzıları|Bagzilari
+Bahadır Genç
+Baildsa
+Bajaga|Momčilo Bajagić
+Bajaga i Instruktori|Bajaga & Instruktori|Instruktori
+Bajar
+Bajm
+Bajone
+Bajonet
+Bajzel
+Bakflip
+BÁL
+Balaclava
+Baladesert
+Balan
+Balans
+Balázs Fecó|Balázs Ferenc
+Balázsovits Edit
+Balina
+Balkan
+Balkan Fanatik
+Ballady i Romanse
+Ballbreaker
+Ballsqueezer
+Balta
+Bam Bam Bam
+Banana
+Band in the Pit
+Banda i Wanda
+Bandista
+Bandit
+Banditi
+Bandjeez
+Bane Jelić
+Bane Krstić
+Bang Bang
+Banisher
+Bank
+Bankrupt
+Bantha Rider
+Barabi Blues Band|Бараби блус бенд
+Barackca
+Baraka
+Baran İmamoğlu
+Barbar Punk
+Barbaro
+Barbarous Pomerania
+Barbears
+Barbed Wire
+Barbie's Dead
+Bardowie
+Bare Infinity
+Barel Rock
+Barflies
+Barlas|Barlas Eşber Erinç
+Barnodaj
+Barricade
+Barrus
+Bartłomiej Krysiuk|Bart Krysiuk
+Barter
+Bartosz Marmol
+Basarabian Hills
+Bass-ta
+Bastard Disco
+Bastard Sword
+Bastion
+Bastis
+Bat Signal
+Batalion
+Batalion d'Amour
+Battle Symphony
+Battleroar
+Batuhan Mutlugil
+Bauagan
+Bay Platin|Cem Kurupatlıcan
+Bayt Gadol
+Bazar
+Bazooka
+BBP
+Beamship
+Bearfood
+Beat Dis
+Beatrice|Nagy Feró és a Beatrice
+Beauty Free
+Bebi Dol
+Bednja
+Beer Goggles
+Begerith
+Begnagrad
+Begotten Silence
+BegUsToStop
+Behavior
+Beheaded
+Beheading Machine
+Bele vrane
+Belegost
+Beleth
+Belgarath
+Beli Tržaški Breg
+Believe
+Belith
+Belliciste
+Belligerence
+Belmondo
+Belzebong
+Belzebuth
+Bemibek
+BENAN BEYATA
+Bence Ambrus
+Beneath the Storm
+Benjaming Band
+Benkő László
+Beowulf
+Bérczesi Róbert
+Berdnturtle
+Bere Gratis
+Bereczki Zoltán
+Bergendy
+Beri Beri
+Berke Hatipoğlu
+Berke Özgümüş
+Berlin Manson
+Berlinski zid
+Bernays Propaganda
+Berosszulás
+Bert & Friends
+Bertuğ Cemil
+Besatt
+Beseda
+Besides
+Besna
+Bestial Raids
+Bête Noire
+B.E.T.H
+Bethor
+Beton
+Betrayer
+Better Person
+Betty Boop
+Between the Planets
+Bexa Lala|Anton Doda
+Beyond Abyss
+Beyond Life
+Beyond the Event Horizon|BTEH
+Beyond This Earth
+Bez
+Bez ladu a skladu
+Bez Reszty
+Bezdan
+Bezkresy
+Bezobrazno Zeleno
+.bHP
+Biała Armia
+Bialy Protest
+Biber
+BibliBan
+Bielizna
+Biesy
+BiFF
+Big Bibls Brothers Band
+Big Boss|Jiří Valter|Jiří BigBoss Valter
+Big Cyc
+Big Day
+Big Fat Mama
+Big Foot Mama
+Bilety Do Kontroli|BdK
+Biljana Krstić|Bilja Krstić
+Biljana Obradovic Bixy
+Billie and the Kids
+Billog
+Billy Andol
+Billy Barman
+Billy Rudin
+Billysi|Billy's Private Parking
+Binaural Frenzied
+Bio-Cancer
+Biophobia
+Biorobot
+Biotoxic Warfare
+Bipolar Disorder
+Birthday Kicks
+Birthmark|Cuore Nero
+Birthward '82
+Bisect
+Bisera Veletanlić
+Bisquit
+Bitamina
+BITCH&CHIPS
+Bitch Boys
+Bitchcraft
+Bitipatibi
+Bizarni Brlog Zvoka
+Bizarre Embalming
+Bizarre of Brutality
+Bizony
+Biztonsági Tanács
+BlaBla
+Black Altar
+Black and Shadows
+Black Bile
+Black Blood Invocation
+Black Blood of the Earth
+Black Cat
+Black Cat Collective
+Black Cat Tongue
+Black Clover
+Black Cult
+Black Diamond
+Black Fate
+Black Flame
+Black Hat Bones
+Black Hill
+Black Hole Constellation
+Black Hosts
+Black:I
+Black JuJu
+Black Leaves
+Black Metallica
+Black Omen
+black particles
+Black Philip
+Black Rain
+Black River
+Black Sails
+Black Smoke
+Black Soul Horde
+Black Stone Machine
+Black Sun Dreamer|BlackSunDreamer
+Black Sword Thunder Attack
+Black Tundra
+Black Turmoil
+Black Velvet Band
+Black Winter
+Blackbeers
+Blackdrawn
+Blackhoney|Black Honey
+Blackhorned Saga|Lathspell
+Blacklight
+Blackmail
+Blackosh
+Blackout
+Blackriders
+BlackSheep
+Blade Loki
+Blade Of Terror
+Bladestorm
+Blahalouisiana
+Blaine L. Reininger|Blaine Leslie Reininger|Blaine Reininger
+Blåk Monastery
+Bläkken
+Blame
+Blame Canada
+Blame Kandinsky
+Blameworthy Warlock
+Blank Veins
+Blasphemous Cremation
+Blasted Pancreas
+Blasteroid
+Blauka
+Blaxy Girls
+Blaze of Perdition
+Bleak Revelation
+Bleeding Art
+Bleeding Black
+Blenders
+Blight By Defeat
+Blind God
+Blind Myself
+Blind Salvation
+Blind Sun
+Blindead
+Blindead 23
+Blitz Union
+Blitzkrieg
+Blizard
+Blizborz
+Blla Blla Blla...
+Block Out
+Blog 27|Blog27|B27
+Blok13
+Blood Is the Harvest
+Blood Moon
+Bloodgalaxy
+Bloodlust
+Bloodrush
+Bloodthirst
+Bloodway
+Bloody Butcher
+Bloody Diarrhoea
+Bloody Holly and the Ricketz
+Bloody Woody|Jędrzej Proch|Blah D
+Blu Net|The New Carringtons
+Blue Balls Effect
+Blue Cimbal
+Blue Light
+Blue Screen öf Death
+Blues & Rock
+Blues Company
+Blues for Neighbors
+Bluesmobile Band|The Bluesmobile|Tadeusz Pocieszyński & The Bluesmobile
+BluVinil
+Bluz Mašina
+Blynd
+BNNT
+Bo!|Bojana Bulatović
+Boa
+BOB BLEEDY
+Bob Katsionis|Robert Babis Katsionis|Babis "Bob" Katsionis
+Bobr & Motýl
+Boci
+Bódi László
+Bogalj
+Bogdan Kondracki
+Bogdan Olewicz|Bogusław Olewicz
+Bogunov
+Bohem
+Bohema
+Bohemia
+Bohemian Betyars
+Bohemija
+Bohemyst
+Bohuslav Ondráček
+Böiler
+Bojan Pečar
+Bokka
+Bokomolech
+Bolero
+Bolesno Grinje
+Bolg
+Bóm Wakacje w Rzymie
+Bomb Shell
+Bombaj štampa
+BomBarďák
+Bombarder
+Bombarderi
+Bombe
+Bon Bon
+Bonaster
+Bone Rave
+Bonebreaker
+Bongsilisk
+Bonzai
+Boo
+Boom-Boom
+Boomerang
+Boomstate
+Bootstroke
+Booze Serpent
+Bordo
+Boris Gudzhunov|Борис Гуджунов|Boris Goudjounov
+Boris Leiner
+Boris Soltariyski|Борис Солтарийски
+Born for Slaughter
+Born Of Hate
+Bornholm
+BORU
+Böse
+Bosquito
+Bourboulia|Μπουρμπούλια
+Boy
+Boye
+BoZaN
+Bozhidara Simeonova|Божидара Симеонова
+Braća Left
+Bracia|Bracia Cugowscy
+Braco Doblekar|Jožef Doblekar
+Bractwo Stali
+Braindogs
+Brains
+Brainstorm
+Brainswitch
+Brak
+Braník
+Braňo Alex
+Braquemard
+BRAT|БРАТ
+BRAThANKI
+Bratři Ebenové|Ebenové
+Bratři Orffové
+Braveride
+Breath After Coma
+Breathelast
+Bregove dere
+BREN
+Brezno
+Bridge to Solace
+Brigád
+Brigand
+Bright Light
+Bright Ophidia
+BrightSide.
+Britof
+Britzolitses|Μπριτζολίτσες
+Brkovi
+Brodka|Monika Brodka|Monika Maria Brodka
+Bródy János
+Broken Betty
+Broken Glasses
+Broken Heart
+Broken Lock
+Broken Sticks
+Broken.45
+Bromans
+Brontosaurus
+Bronz
+Brown
+Brüdny Skürwiel
+Bruno Benetton Free Band
+Bruno Schulz
+Bruno Wątpliwy
+Brutally Deceased
+Brutart
+Brutus
+Brygada Kryzys
+B.S.P.
+BTM
+B.T.R.|Б.Т.Р.
+Buđenje|Budenje Band
+Bubituzak
+Buč Kesidi
+Bucium
+Bucovina
+Buczyfer
+Büddah
+Buddhist Bubblegum
+Budoár Staré Dámy
+Budzy i Trupia Czaszka|Trupia Czaszka
+Buka za decu
+Bukanýři
+Bulbulators
+Buldog
+Buldogi
+Buldok
+Buldožer
+Bülent Ortaçgil
+Bulevar
+Bulutsuzluk Özlemi
+Bunalım|Grup Bunalım
+Bungula
+Bunker 13
+Bunkier
+Burak Gürpınar
+Burak Güven
+Burgundy Grapes
+Burial Hordes
+Burial Invocation
+Burn the Sun
+Burning Creation
+Burning Full Throttle
+Burning Sky
+Burning Sun
+Burnout
+Bury Our Own
+Bury What's Left
+Burzsoá Nyugdíjasok
+BUS
+But|Бут
+Butcher The Impostor
+Butterfly Trajectory
+Button Hackers
+Buty
+Butyric Acid
+Büyük Ev Ablukada
+BUZ
+Buža
+Buzu Squat
+Buzz' Ayaz
+By the Spirits
+byron
+C & K Vocal
+Çığrışım
+C:Real
+Cała Góra Barwinków|Cala Gora Barwinkow
+Cabaret Grey
+Cacadou Look
+Cactus Fields
+Cactus Jack
+Čad
+Cadaver Coils
+Cadavrul
+Caedes Cruenta
+Caedo
+Caelestia
+C.A.F.B.|Cops Are fucking Bastards
+Caffeine Mit Cocaine
+Cageheart
+Caglar Hepterlikci
+Çağrı Dayı|Dayı
+Cahit Oben Dörtlüsü
+Caldera
+Cales
+Caliber Morrison|Bura Georgel Emilio
+Calibos
+California
+Caligo
+Călin Pop
+Call System
+Call Tracy
+CALLIOPE
+Calm the Fire
+Calth
+Calyces
+Cameleon
+Camioane'n Mulțime
+Çamur
+Can Koç
+Cancer Void
+Candida
+Candle>Light|Candle Over Light
+Candlelight
+Cane
+Čankišou
+Canon|Grupul Canon
+Cansel
+Cansu Koç
+Can't Fake Nature
+Cantate Domino
+Canubis
+Canvasser
+Čao Portorož
+Cape Fear
+Capricornus
+Captain Average
+Caravela
+Carcerous
+Carcharoth
+Cardinal Point
+Cargo
+Cargo Lift
+Carla's Dreams
+Carmen
+Carnal
+Carnal Disfigurement
+Carnal Dread
+Carnaval|Pinocchio Pinchball
+Carnophage
+Carpatia Castle
+Carrion
+Carrion of Torrent
+Carrion Sky
+Carson Coma
+Carthage
+Cascabel
+Casketgarden
+Cassidy's Brewery
+Castet
+Castrum
+Casus Belli
+Catafalque
+Catapult the Sun
+Catastrofy
+Catena
+Catharsis
+Cathedral In Flames
+Cathleen
+Cause of Honour
+Cave Blind
+Cave Ritual
+Cease of Breeding
+Ceca Slavković|Svetlana Slavković
+Čechomor|Czechomor|Cechomor and Jaz Coleman
+Cedamus
+CEITREI
+Cela nr 3
+Celebration
+Celejbreation
+Celelalte Cuvinte
+Celestial Bridge
+Celestial Rite
+Célio Azevedo
+Cellearius
+Celtefog
+Cem Adrian
+Cem Bahtiyar
+Cemetery of Scream|Cemetary of Scream
+Cemil Özeren
+Cemiyette Pişiyorum
+Cenazede Erekteyim
+Cengiz Baysal
+Cenk Durmazel
+Cenk Ünnü
+Cenotaph
+Cenozoa
+Censored Sound
+Center za dehumanizacijo|C.Z.D.
+Centuria
+Centurion
+Cerber
+Cerebral Concussion
+Cerebral Turbulency
+Cerebrum
+Ceremony of Silence
+#ČERNÁ
+Černobog
+Čerstvě natřeno
+Certain Demise
+České Srdce
+CETI
+Ceuthonymus
+Cezary "Cezar" Augustynowicz
+CF98
+Chłopcy z Placu Broni|Chlopcy Z Placu Broni
+Chain Cult
+Chain Reaction
+Chained and Desperate
+CHAINS
+Chainsaw
+Chainsaw For Birthday
+Chainsword
+Chainwind Ritual
+Changing Skins
+Chanid
+Chaos Blood|Terminator
+Chaos Insignia
+Chaos Remains
+Chaosbaphomet
+Chaoscraft
+Chaoshorde
+Chaosstar
+Chaotic End|Χαοτικό Τέλος
+Chaplin's Dream
+Charlie|Horváth Károly|Karoly Horvath
+Charlie Straight
+Chasm
+Chassis
+Chateau
+Chebe
+CHEE-PSY
+Cheetah Lee
+Chemia
+Chemical Exposure
+Cherkezi United
+ChickenFly
+Chickn
+Chikara
+Chiki liki tu-a|Chiki Liki Tua
+Chili My
+Chilli
+Chinese Basement
+Chipper
+Chirurgia
+Chlad
+Chochoły
+Chocolate Spoon
+Choke City
+Choked by Own Vomits|CHOV
+Chopin Died
+Chopstick Suicide
+Choris Mellon|Χωρίς Μέλλον
+Choroszcz
+Chors
+Christ Agony
+Christ the Insane
+Christgory
+Christian Epidemic
+Christian Munteanu
+Christoffear
+Christos Callow
+Christos Dantis|Χρήστος Δάντης|Xristos Dantis
+Christos Kyriazis|Χρήστος Κυριαζής|Christos Kiriazis
+Christos Thiveos|Χρήστος Θηβαίος
+Chromatic Point
+Chromatic Sequence
+Chronic Herbal Influence
+Chronosphere
+Chrust
+Chrysos Calva
+Chui
+Chupacabras
+Church of Man
+Church of the Sea
+Chylińska
+Ciccada
+Cici Kızlar
+Cidesphere
+Cień
+Çilekeş
+Cinemon
+Cinerarium
+Cineres
+Cinis
+Cipő és a Lány
+Circa Șapte
+Circassian
+Circus Caravan
+Cirguz
+Ciroza Jetre
+Ciryam
+Ciśnienie
+Citron
+Citrus Blossom
+Cityscape Drawn in Black Ink
+CiviC RebelS
+Clairvoyance
+Clan
+Claps for Caroline
+Clarent Blade
+Claro Que No
+Classica
+Clayfeet
+Claymore
+Claymorean
+Clean Slate
+Clinical
+Clitgore
+Clock Machine
+Closer
+Closterkeller
+Clou
+Cloud Theory
+Clouds
+Clown
+Clue
+Coals
+Cochise
+Cockwaffles
+Cocotier
+Cocotte Minute
+COD
+Codru
+Coffinfish
+Cog
+CO.IN.
+Cojones
+Cold Cold Nights
+Cold Dezert
+Cold Empty Universe
+Cold Passion
+Cold Therapy
+Coldair
+Collage
+Collegium Musicum
+Color
+Colorfactory
+ColorStar
+Colosalist
+Colt
+Coma
+Combo FH
+Come With Reverse
+Cometele
+Comma
+Common I
+Como Esta Loco
+Compact|Compact 5|Compact C
+Conan's First Date
+Concorde|Konkord
+Concrete
+Concrete Brutal
+Concubia Nocte
+Condemnatio Cristi
+Condemnation
+Condorii Negri
+Conexiuni
+Conflict 88|Conflict Eighty Eight|Conflict
+Confront
+Confusion
+Congenital Anomalies
+Congulus
+Consecration
+Constant Nausea
+Constantine
+Constantinos Kilazoglou|Konstantinos Kilazoglou
+Consume
+Contempt|Desecrator
+Contenders
+Continoom
+Contra Boys
+Contra Contra
+Contra Limit
+Contrast
+Contrastic
+Controlled Existence
+Convent
+Convicted
+Conviction
+Convixion
+Cool Den
+Cool Head Klan
+Cool Kids of Death|CKOD
+Coral
+Core
+Corneliu Stroe
+Corona
+Corozone
+Corpse
+Corpsemangle
+Corruption
+Corvina
+Corvus
+Cosmic Carnage
+Cosmic Plunge
+Cosmin Neagu
+Cosmoveillance
+Costas Bigalis|Κώστας Μπίγαλης
+Costas Dourountzis
+Costi Cămărășan
+Costi Ioniță|Constantin Ioniță|Costi
+Couleur Locale
+Counter Clockwise
+Country Beat Jiřího Brabce
+Cove
+Čovek bez sluha
+Čovek Vuk
+Coven Clash
+Coyote's Arrow
+CPG
+Cpt. Nefos|Cpt. Neφos|Captain Nefos
+cpt.pirx
+Craang
+Cragataska
+Cranial Carnage
+Craniotomy
+Crash
+Crash & Ride
+Crashlander
+Creation of Death
+creativeguitarist
+Cree
+Creepy Willie
+Cremaster
+Cremate
+Cremation
+Crepusculum
+Cresset
+Crew
+Cri-Gri
+Crimson Sorrow
+Crionic|Sailor
+Crionics
+Crippled Fox
+Crippling Madness
+CRISM
+Cristi Gram
+Cristian Minculescu
+Cristian Pațurcă|Cristi Paturca
+Cristina Benyő
+Critical Acclaim
+Critical Mass
+Crna Barbi
+Crni biseri
+Crno Perje
+Cross
+Cross Borns
+Crossband
+Crossbones
+Crossfire
+Crosswind
+Crow Black Dream
+Crucifiction
+Crudez
+Cruentus
+Crush
+Crusher
+Cry of Silence
+Cryptic Nebula
+Cryptic Rites
+Cryptic Tales
+Cryptophobism
+Crystal|The Crystals
+Crystal Lake
+Crystal Tears
+Crystal Viper
+Crystal Winds
+CRYSTALEX|Alexandros Akritopoulos
+Csaba Szigeti
+Cseh Tamás
+Cserháti István
+Csókolom
+CSSABA
+Cthonic Aura
+Cthonium
+Cthulhu Rites
+Cthulhuss
+Cuba de Zoo
+Cube
+Cube-[X]
+Čudežna polja|Čudežna polja
+Cult of Eibon
+Cult of Fire
+Cult of Orpist
+Cultes des Ghoules
+Cultum Interitum
+Cupola
+Curcuma
+Curly Heads
+Cursebinder
+Cursed Blood
+CuTnPaStE
+Cutterred Flesh|Cuttered Flesh
+Čuvari stvari
+Čuvari Svirala
+Cvinger
+Cvlt of Grace
+Cyanna
+Cyanna Mercury
+Cyber Hate
+Cyber Hell
+Cybernetic Spin
+Cygański Wiatr
+CygnosiC
+Cynicism Management
+Cynthia Witthoft
+Cyphre Louis
+Cytrus
+Czaar
+Czan
+CZAQU
+Czarno-Czarni
+Czarnobyl Zdrój
+Czarny Ziutek Z Killerami
+Czechoslovakia
+Czerwone Kościoły
+Czerwono-Czarni
+Czesław Mozil
+Czesław Śpiewa|Tesco Value
+Cziglán István
+Czort
+czosnEk
+Czterech
+Czyszy|DJ Czyszy
+Dødsferd|Dodsferd
+D-Fact
+D. Nagy Lajos
+D2|D_2
+Da Capo
+Da Phenomena
+Dado Topić|Adolf Topić
+Daggerspawn
+Dagorath
+Da'Hakan|Onat Yigit|Yiğit Onat
+Dakhma
+Dakrya
+Daleka obala
+Dalibor Janda
+Daliborovo Granje
+Dalkhu
+Daltones
+Damiens
+Damin Gambit
+Damir Avdić|Diplomatz
+Damir Imamović's Sevdah Takht
+Damir Urban
+Damirah
+Damjan Pejcinoski|Дамјан Пејчиноски
+Damnable
+Damnation
+Damned Creed
+Damned Prophet
+Damned Spirits' Dance|Dsd
+Damon Systema
+Damyana
+Dan Andrei Aldea|Vladimir Dan Andrei Aldea
+Dan Bădulescu
+Dan Bárta|Daniel Barta|Daniel Bárta a Illustratosphere
+Dan Bittman|Pușu|Dănutz SRL
+Dan Chebac
+Dan D
+Dan Kaufman
+Dan Zorilă
+Dance
+Dance On Glass
+Dance or Die!!!
+Dancing Deadlips
+Danco Sazdov
+DANdadaDAN
+Dandelion Children
+Danger Angel
+Danger Drive
+Daniel|Danijel Popović|Milan Popović
+Daniel Eliseev Project
+Daniel Forró
+Daniel Iancu
+Daniel Spaleniak
+Danse Macabre
+Dara
+Daray|Dariusz Brzozowski|Datay
+Darchon
+Dargor
+Dargoron
+Daria Zawiałow|Daria Barbara Zawiałow|Daria Barbara Kaczmarek
+Dariusz Malejonek
+Dark Æclipse
+Dark Fury
+Dark Gamballe
+Dark Legion
+Dark Letter
+Dark Messiah
+Dark Nightmare
+Dark Nova
+Dark Opera
+Dark Poetry
+Dark Prophecies
+Dark Ritual
+Dark Seal
+Dark Souls Day
+Dark Storm
+Darken My Grief
+Darkest Oath
+Darkflight
+Darklight
+Darklon
+Darko Jelčić
+Darko Radovanović
+Darko Rundek
+Darko Rundek & Cargo Orkestar|Darko Rundek & Cargo Orkester
+Darkphase
+Darkstorm
+Darkthule
+Darkwood Dub
+Darzamat
+Dáša Fon Fľaša
+Data Fragments
+Datûra
+Daudwood
+Daughters of Atlas
+Dave Van Detta
+David Deyl
+David Koller
+David Maxim Micic
+David Stypka
+David's Sister
+Davor Viduka
+Davorin Bogović
+Davová psychóza
+Dawid Tyszkowski
+Dawnstar
+Daylight Misery
+Days of Confusion
+Dažd
+Daze
+D.B.O.
+D'Boys
+D'Chymnyz
+DDR
+de Bill Heads
+De Facto
+De Łindows|De Lindows
+De Mono|DeMono
+De Profundis
+De Sades
+De Strojfisz
+Dead by Dawn
+Dead Congregation
+Dead Daniels
+Dead Dog's Howl
+Dead Elephant
+Dead Ideas
+Dead Infection
+Dead Man's Band
+Dead Man's Dream
+Dead Man's Hat
+Dead Monuments
+Dead Raven Choir
+Dead Sidewalkers
+Dead Sirens
+Deadline
+Deadlock
+Deadly Firend
+Deadly Mosh
+Deadscape
+Deadspeak
+Deaf Radio
+Deafness
+Deák Bill Blues Band
+Deák Bill Gyula
+Dean Pavlovski
+Death by Love
+Death Courier
+Death Crusade
+Death Denied
+Death From Above
+Death Has Spoken
+Death Karma
+Death Like Mass
+Death Oath
+Death Project
+Death Reapers
+Death Row
+Death Sea
+Death Sentence
+Death Strike
+Death Warrant
+Deathcamp Project
+Deathcircle
+Deathcrop Valley
+DeathEpoch
+Deathevn
+Deathreat
+Deathspawn
+Deathstar
+Deathstorm
+Deathstruck
+Deathsyndrome
+Deathvalves
+Deathville
+Debeli precjednik
+Debreczeni Ferenc|Debreceni Ferenc
+Debustrol
+Deca loših muzičara|DLM
+Decay
+Decaying Purity
+Decease
+December's Fire
+Deception
+Decimation
+Decipher
+Deck Janiels
+Decomposed
+Deconstructing Sequence
+Decontrolled
+Dee Facto
+deely|Tomasz Huczek
+Deen|Fuad Backović
+Deep Ditch
+Deep Sweden
+DEEPER
+Deer in the Headlights
+Defekt
+Defekt Muzgó|Defekt Mózgu
+Defektno Efektni
+Defilade
+Défilé des âmes
+Defloracja
+Degenerate Mind
+Deggial|Badragath
+Degragore
+Dehydrated
+Deified Shreds
+Deisidaemonia
+Deivos
+Dekadent
+Delator
+Delaware
+Delayed Ejaculation
+Delete the Mass
+Deli Gömleği
+Delia Poparad
+Delial
+Delight
+DEMENT
+Demented Retarded
+Dementor
+Demether
+Demetrio Stratos|Efstratios Dimitriou|Demetrio Statos
+Demir Demirkan
+Demirayak
+Demise
+Demist
+Demiurg
+Demjén Ferenc|Ferenc Demjén
+Demolition Group
+Demolition Train
+Demolka
+Demonic Slaughter
+Demonic Temple
+Demonism
+Demonlord
+Demoralize
+Demoted
+DENAT THC
+Dendrites
+Denevér
+Denis & Denis
+Denis Pauna
+Denisa Čajkovičová
+Deniz Yılmaz
+Dentes
+Deocamdată
+Dephosphorus
+Deposed King
+Depressive Disorder
+Depresszió
+Depresy
+Depresy Mouse
+Deprived
+Deprived of Salvation
+Depths Above
+Depths of Depravity
+Der Marabu|Marabu
+Der Stürmer
+Deratizéři
+Dereš
+Dervişan
+Desant
+Descend into Despair
+Descending
+Desdemona
+Desecrate
+Desecrated Dreams
+Deseti brat
+Desire for Sorrow
+Desmod
+Desolate
+Desolation
+Desperado
+Despina Olympiou|Δέσποινα Ολυμπίου
+Despise
+Despised Kids
+Despite Everything
+Despondancing
+Despot|Деспот
+Destiny
+Destroy Earth
+Destroyers
+Destroying Divinity
+Destruction of Orion
+Destructive Explosion of Anal Garland
+Deszcz
+Dethrone the Corrupted
+Deths
+Děti Deště
+DeTonacjA
+Detonátor
+Detonator666|Detonator 666
+Detroit Groove Gang
+Deus Ex Machina|Deus X Machina|Deus Ex Macina
+Deus Mortem
+Deuter
+Devastathor
+Devathorn
+Deverova chyba
+Deviance
+DEVIL
+Devil Flower Mantis
+Devilish Impressions
+Devilpriest
+Devil's Emissary
+Devil's Island
+Devilyn
+Deviser
+Devitza
+Devoured Elysium
+DeWaiters
+Dexter Ward
+Dezinfekce
+Dezinformácia
+Dežo Ursiny
+Dežo Ursiny & Ivan Štrpka
+DG 307|Dg.307|Diagnóza 307
+Dharma
+Diablery
+Diablo in Alpujarras
+Diabolical Principles
+Diabolical Raw|Diabolical
+Diabolism
+Diabolizer
+Diabolos Rising
+Diadem
+Diafana Krina|Διάφανα Κρίνα
+Diamond Dust
+Diana Express|Диана Експрес|Diana Ekspres
+Diary of Affliction
+Dick O'Brass
+Dick4Dick|D4D
+Dickless Tracy
+Dicky B. Hardy
+Dictator
+Dida Drăgan|Didina Alexandra Drăgan
+Die el. Eleffant!?
+Die Rote Erde
+=DIE YOUNG=
+Diecold
+Dies Irae
+Diesel Cindy
+Different Light
+Diftery
+Digital Shadows
+Diken
+Diktátor
+Dimension Eleven
+Dimholt
+Dimidium Mei
+Dimitar Semov
+Dimitar Voev|Димитър Воев
+Dimitirs & Efdemones, Oi Mitsotakis|Δημήτρης μητσοτάκης και Οι Ευδαίμονες
+Dimitra Galani|Δήμητρα Γαλάνη
+Dimitri's Bats|Dimitri Bats
+Dimitris James Basdanis
+Dimitris Kanellopoulos|Δημήτρης Κανελλόπουλος
+Dimitris Karras|Δημήτρης Καρράς
+Dimitris Katis|Δημήτρης Κατής|Dimitrios Katis
+Dimitris Korgialas|Dimitri Korgiala
+Dimitris Ladas|Δημήτρης Λαδάς
+Dimitris Mitsotakis|Δημήτρης Μητσοτάκης
+Dimitris Panagopoulos|Δημήτρης Παναγόπουλος
+Dimitris Papaspyropoulos|Δημήτρης Παπασπυρόπουλος|Dimitris Papaspiropoulos
+Dimitris Poulikakos|Δημήτρης Πουλικάκος
+Dimlight
+Dimmi Argus
+Dimness Through Infinity
+Dimonsium Chaotic
+Dimos Anastasiadis|Δήμος Αναστασιάδης
+Din Brad
+Dinamit
+Dinar Bandosu
+Dinçer
+Dinel Tollea
+Dio Perkins
+Diona Dimm
+Dionisis Shinas|Διονύσης Σχοινάς
+Dira Mortis
+Direc-t
+Direcția 5
+Direktori
+Dirtmusic|Dirt Music|Chris Eckman, Hugo Race, Chris Brokaw
+Dirty Blondes
+Dirty Fuse
+Dirty Shirt
+Dirty Wombs
+Disaster
+Disaster Area
+Disciplin A Kitschme|Disciplina kičme
+Discoballs
+Discordia
+Disease
+Disembowel
+Disembowled
+Disenthrall Denied
+Diseptic
+Disfigured Corpse
+Disharmony
+Dishearten
+Dishönor
+Dishonored
+Dishumanity
+Disillusion
+Disloyal
+Dismaed
+Dismorphia
+Disperse
+Dissected
+Dissenter
+Dissolution
+Dissolved
+Dissolving of Prodigy
+Dissonance
+Distant Dream
+Distant Look
+Distant Shapes
+Distorted Force
+Distorted Image
+Distorted Reflections
+Distortion of Perception
+Distress
+Distrüster
+Dithyramvos
+Diuna
+Divine Element
+Divine Muzak
+Divine Sovereign
+Divine Weep
+Diviner
+Division
+Division by Zero
+Divje jezero
+Divlji Anđeli
+Divokej Bill
+Dizz D'Ark
+Dizziness
+DiZZY DiZIGN
+D.J. & the Wootchyak
+Djabe
+DMT
+DNO
+Do Not Trust Robots
+Do Řady!
+Dobri Isak
+DOBS|Dobromir Yordanov Vasilev|Dobromir Vasilev
+Doctor P. P.|Doctor P.P.
+Doesn't Frogs
+Dog in Confusion
+Doga
+Doğaç Titiz
+Doğan Duru
+Doghouse
+Dogma Inc.
+Dogman
+Dogs in Kavala
+Doktor Spira i Ljudska Bića
+Dol Ammad
+Dola
+Dolhai Attila
+Dolly Bus Band
+Dolu Kadehi Ters Tut
+Dom Zły
+Domain
+Domenica
+Dominance
+Domination Inc.
+Dominion of Suffering
+Dominium
+Domino
+Domus Occultis
+Don Mentony Band|Don Mentoni Blues Band
+Doni i Momchil|Дони и Момчил
+Donna Ares|Azra Kolaković
+Donor
+Doomas
+Doombringer
+Doomnezeu
+Doomocracy
+Doomsday Astronaut
+Doomster Reich
+Dope Default
+Dopelord
+Dordeduh
+Dorian
+Dorian Gray
+Dorian Shroom
+Dorin Liviu Zaharia|Ciabi Zaharia|Chubby Zaharia
+Dormant Ordeal
+Dorota Nvotová|Dorota Láberová-Nvotová
+Dorothy
+Dört X Dört|4x4
+Doru Stănculescu
+Douglas
+Down for Whatever
+Down to Hell
+Downtown Association
+Downwinder
+Dr. Bloodmoney
+dr fleischman
+Dr. Hackenbush
+Dr. Huckenbush
+Dr Max
+Dr Misio
+Dr. Nele Karajlić|Nenad Janković|Nelle Karajlić
+Dr. Psyhead
+Dr. Skull
+Dr. Zero
+Draconic
+Dracovallis|Krastyo Jordanov
+Dracula
+Dragica
+Drago Mislej|Mef
+Drago Mlinarec
+Dragomir Mihajlović
+Dragon
+Dragon Skull
+Dragonfly
+Dragoria
+Drain of Impurity
+Drakar
+Drakon Ho Megas
+Drama
+Drama Noir
+Dramachine
+Draugveil
+Draut
+Drawing
+Dražen Ričl
+Dread Astaire
+Dreadful Relic
+dreadful.scythe
+Dreadnought
+Dreadrott
+Dream of the Sun
+Dream System
+Dreamer's Seal
+Dreamgrave
+DreamLongDead
+Dreams After Death
+DreamTone
+Dreare
+dreDDup
+Drek u pest
+Dren Mullafetahu
+Drevored
+Dreyelands
+Drifter
+Drinking Skull
+DRIP EU
+dr.no|Dr No
+Droid
+Droid Sector Decay
+DROM
+Drone Hunter
+Drop Dead
+Drown In Your Venom
+Drown My Day
+Drugi Dan
+Drugi način
+Drum'n'Zez
+Drunk High Jinks
+Drunk Jackals
+Drunkard
+Drünken Bastards
+Društvo mrtvih pesnikov
+Društvo Prisječavalaca Boljih Dana
+Du-Du-A
+Dual-Coma
+Dubioza Kolektiv|Dubioza
+Dubravka Jusić
+Duch Czerni
+Ductape
+Duhovi
+Dukla vozovna
+Dunaj
+Dungaree
+Dungeon Crypt
+Dunkelheit
+Dunraven
+Duo "DD"
+Duobetic Homunkulus
+Durthang
+Durul Gence
+Dury Dava
+Dusk
+Dusk Watch
+Duskburn
+Dustborn
+Dustynation
+Dva minuta mržnje|2 Minuta Mrznje
+Dvorac
+Dvouletá Fáma
+Dybbuk
+Dyfër
+Dying in the Woods|Полуврак
+Dying Passion
+Dying Wish
+Dymytry|DM3
+Dysanchely
+Dysthymia
+Dystopia
+Dytikes Synikies|Δυτικές Συνοικίες|Dytikes Synoikies
+Dywizjon
+Dža ili Bu
+Dżamble
+Dżem
+Džem od šipka
+Dženan Lončarević
+Dzieci Kapitana Klossa
+Dzieci Prezesa
+Dzikusy
+Džukele
+E
+E-an-na
+E!E
+E-play
+e/Wire
+Eagleheart
+Eardelete
+EARS
+Earth of Distrust
+Earth Plague
+East
+East-Ra
+Easy Rider
+Eat My Teeth
+Łeb Prosiaka
+Eblis
+Ebola
+Echidna
+Echo
+Echo Train
+Echoes of Decay
+Echoes of Eon
+Echoes of Yul
+Echoteka
+Echt!
+Eclipse
+Eclipse of the Sun
+Eclipsis
+Ectoplasma
+ectratis
+Edain
+Eddie
+Eddie Dark
+Edelweiss|Matango
+Eden
+Eden Demise
+Edis İlhan
+Ediz Hafızoğlu
+Edo Klena
+Edyta Bartosiewicz|Y.O.U.
+Edyta Geppert|Edyta Gepert
+Eerie
+Eflatun
+Egaheer
+Egészséges Fejbőr
+Egggore
+EGO - Project
+Egoera
+Egoist
+egsun
+Egzekuthor
+Egzekwie
+Egzema
+Egzul
+EiLEMA
+Einher
+Einleitungszeit
+Einsamkeit
+Eintritt
+Eiserne Faust
+Eke Buba
+Ekeinos + Ekeinos|Εκείνος + Εκείνος
+EKG
+Ekin Topaloğlu
+Ektos Elenhou|Εκτός Ελέγχου
+El Banda
+El Dupa|El Doopa|El Dojpa
+Ela Orleans
+Eldingar
+Electric Feat
+Electro Charged
+Electrocute
+Electroshock
+Eleftheria Arvanitaki|Ελευθερία Αρβανιτάκη|Eleutheria Arvanitaki
+Elegis
+Elektrick Mann|Elektrickmann
+Elektrobus
+Elelef|Ελελεύ
+Elemental
+Eleni Foureira|Ελένη Φουρέιρα
+Elevators
+Eleven Drops to Sink Into
+Eleventh Ray
+Elgibbor
+Elias Zaikos|Ηλίας Ζάικος
+Elit Osztag
+Elita 5|Elita Five
+Eliteboys
+Eliza Stark & The Dappers
+Ellhnistan|Ελληνιστάν
+Elli Kokkinou|Έλλη Κοκκίνου|¸ëëç Êïêêßíïõ
+Elusive God
+Elvira Rahić
+Elvis Deluxe
+Elvis J. Kurtović
+Elvis Jackson
+Elysium
+eM
+EMAA
+Emasculator
+Emaskülatör
+Embalmed
+Embarla Firgasto
+Ember
+Embers
+Embertears|Ember Tears
+Embitter
+Embolism
+Embrace of Thorns
+Embrace the Darkness
+Embrional
+Embryectomy
+Emerald
+Emerald Dream
+Emerald Sun
+Emeric Imre
+Emeric Set
+Emi Path
+Emigranci
+E.M.I.L.
+Emil Kindlein
+Emir Can İğrek
+Emir Ersoy
+Emir Hot
+Emir Kusturica & The No Smoking Orchestra|Black Cat White Cat Orchestra|The No Smoking Orchestra
+Empatic
+Emphasis
+Empheris
+Empire of the Moon
+Empty Frame
+Empty Guns
+Empty Playground
+Emrah Karaca
+Emre Altuğ
+Emrei's
+En Face
+En Garde
+Én meg az Ének
+En Plo|Εν Πλω
+En Psychro
+Enchanted Hunters
+Enclave
+End
+End Cycle
+Endelecheia|Ενδελέχεια|ÅíäåëÝ÷åéá
+Endless
+Endlichkeit
+Endsight
+Endymion
+Enej
+Enema Shower
+Enemy Inside
+Enemy of Reality
+Engin Yörükoğlu
+Engraver
+Engulfed
+Enikő Szilágyi
+enjoii
+Enjoy Sarma
+Ennoven
+Enochian
+Enough!
+Ensanguinate
+Enshadowed|Nocternity Enshadowed|Sacrificial
+Enter the Vortex
+Enth
+Enthrallment
+Enthymion
+Entity Unknown
+Entrails
+Entreat.
+Entropia
+Entuziaștii
+Epadun
+EphemeraL|EphemeraL Skg
+Ephemeral Echoes
+Ephilexia
+Epicardiectomy
+Epidemia
+Epidemija
+Epilog
+Epithanatios Ronchos|Επιθανάτιος Ρόγχος|Epithanatios Roghos
+Epitome
+Epizod|Епизод
+Epure|Cruor Ignis
+Epy de Mye
+Equirhodont
+Er kwadrat
+Er Malak|Ер Малък
+Era Divina
+Era of Fear
+Erbatur Çavuşoğlu
+Ercan Yilmaz|canymany
+Erdem Yener
+Erdész Róbert
+Erebos
+Eren Sarı
+Erevos Aenaon
+Erhan Güleryüz
+Erik AV
+Erik Sumo Band
+Eris
+Erkölcsi Mozsdo
+Erkut Taçkın|Erkut Tackin
+Erogene Zone
+Erredupizer
+Ersen Dinleten|Ersen
+Ersen ve Dadaşlar
+Értéktelen
+Eruption
+Erytrosy
+Érzés
+Esazlesa
+Esc Key
+ESC Life
+Escalator
+Escapism
+Eschaton
+Esgaroth
+Esqarial
+ESSENCE
+Esti Kornél
+Estve
+Et Cetera
+Et Moriemur
+ETA
+Etc...|Vladimír Mišík & Etc...band
+Eteritus
+Eternal Deformity
+Eternal Fire
+Eternich
+Ethbaal
+Ethelyn
+Ethereal
+Ethereal Travel
+Ette Enaka
+Etterna
+Eugen Mihăescu
+Eugene Tooms
+Euphrosyne|Euphrosyne Project
+Európa Kiadó
+European Mantra
+Europica
+Euthanasia
+Eva Braun
+Eva Máziková
+Evangelist
+Evazija
+Everdead
+Everguest
+Evermind
+Eversame
+Eversor
+Everwood
+Evgenios Dermitasoglou|Ευγένιος Δερμιτάσογλου
+Evil
+Evil Dead
+Evil Machine
+Evilfeast
+Evil's Tears
+Evolucija
+Ewa Braun
+EWA KOC
+Ewelina Flinta
+Ewelina Lisowska
+Ewiniar
+Ex Anima
+Ex Humans
+Ex-Tip|Extip
+EXAEETH|EXÆE|EXAEE
+Exaltation
+Exarsis|Exarcis
+Excalibur
+Excelsior
+Exesa
+Exhilarating Nekrosis
+Exhumation
+Exhumator|Ексхуматор
+Exile
+Exiled
+Exist
+Exit
+Exit Oz
+Exlibris
+Exmisja
+Exodus
+Exomnia
+Exorcist
+Exorcizphobia|Deathmarch
+Exoristoi|Εξόριστοι|Banished
+Exotic
+ExoVibea
+Expectations
+Expedition Delta
+Experimental Q2
+Experimental Quintet|Experimental Q
+Expert Medicine
+Extázis
+Extensa
+Exterior Palnet
+Extreme Deformity
+Extreme Smoke 57
+Extreme Violence
+Extremum
+Exul
+Eye Cue
+Eye for an Eye
+Eye of Void
+Eyecontact
+Eyedrops
+Eyesburn
+Ezginin Günlüğü
+F32
+Faak Am See
+Fabrika
+Fabryka
+Face Off
+Faceless God
+Facepalm Death
+Faded Remembrance
+Fadheit
+Fading Colours|Fading Colors
+Fading Echoes
+Fading Tapes
+Faeces
+Fagyhamu|Moon Clan
+Fahrenheit
+Fair Weather Friends
+Fairuz Derin Bulut
+Fairyport Convent
+Fakofbolan
+Falanster
+Falarek Band
+Falešný obvinění
+FalKKonE
+Fall
+Fallen Arise
+False Reality
+Familija
+Fantastikoi Hxoi
+Fanthrash
+Fantom
+Fantomi
+FAR
+FARA
+Fără Zahăr
+Faragó 'Judy' István
+Faraoni
+FARBA
+Farben Lehre
+Farcry
+Farel Gott
+Fasıl-ı Jazz
+Fast Food Orchestra
+Fast Forward
+FAT
+Fat Mama Sex
+Fat Old Donald
+Fatal Error
+Fatal Punishment
+Fate
+Father
+Father Dionysios Tabakis|π. Διονύσιος Ταμπάκης
+Fatigue
+Fatih Erdemci
+Fatma Turgut
+Fatme|Φατμέ
+Fatum
+Faunlet
+Faust
+Faust Again
+FDK
+FDS|Fin de siècle
+Fear Condition
+Fear of Dog|F.O.D.
+February
+Fecal Body Incorporated
+Fed Horses
+Feeble Minded
+Feedback
+Feel
+Feel a Curse
+Feeling
+Fehér Törvény
+Fejes Endre
+Felicjan Andrzejczak
+Felivers
+Fell Omen
+Felon
+Félperc|Tibrus István
+Felső Tízezer
+Fenyő Miklós
+Ferat
+Ferenc Szabó
+Feridun Düzağaç
+Ferit Tunçer
+Ferman Akgül
+Fermata
+Ferosity
+Fetish Section
+Fetor
+FEUD
+Feyyaz Yiğit
+FFN
+Fiasko
+Fiction
+Fields of Locust
+Fiendish Nymph
+Fight Back
+FiHa
+Fikri Karayel
+Filip Pągowski
+Filip Wałcerz
+Filipinki
+Filippos Pliatsikas|Φίλιππος Πλιάτσικας
+Film
+Film Noir
+Filter Ego
+Filth of Mankind
+Final Six
+Final Warning
+Final Words of Sorrow
+Fink Tree
+Finnugor
+FiNSKA
+Fioletowe Płyny Zdrowotne|Fjoletowe Płyny Zdrowotne
+Fioretti
+Fire
+Firebirds
+Firkin
+Firlith
+Firma
+Firn
+Fish!
+Fish Basket
+Fiskalni račun
+Fisz|Bartosz Waglewski|Bartek "Fisz" Waglewski
+Fitnes
+Five Wounds
+Fizbers
+Fjellvind
+Fjord
+Fjordovi
+Flacăra Folk '73
+Flaka Krelani
+Flame of War
+Flamecore
+Flamengo
+Flamethrower
+Flaming Cocks
+Flamingo|Plameňáci
+Flapjack
+Flare
+Fleet goes North
+Fleret
+Flesh Rodeo
+Fleshless
+Fleshworld
+Fliptop Box
+Flirrt|Flirt
+Floare Albastră
+Florea Pirvan|Hogea
+Florian Din Transilvania
+Florin Barbu
+Florin Săsărman
+Flört|Kim Bunlar?
+Flower and Pines
+Flowers of Romance|The Flowers of Romance
+Fluid Underground
+Flummox
+Fluorel tačkaš
+Fluturi Pe Asfalt
+FNC Diverzant
+F.O. System|F.O.System
+F.O.B.
+Focul Viu
+Foghorn
+Fogland
+Föhn
+Foileton
+Foivos Delivorias|Φοίβος Δεληβοριάς|FIVOS
+Folder
+FOMO
+Fondatsiyata|Фондацията
+Fonetyka
+Fonográf
+Fonoptikon|Stefanos Konstantinidis
+Fonovel
+Fontas Athanasiou
+Fool in the Box
+For the Wicked
+Forbidden Noise
+Forbidden Seed
+Force Union
+Forceps
+Forest
+Forest Silence
+Forest Whispers
+Forever Storm
+Forgotten
+Forgotten Silence
+Form Of Existence
+Forma
+Formacja Nieżywych Schabuff|F.N.S.
+Formless Terror
+Formorket
+Forrest Jump
+Forsaken Memoriam
+Fort BS
+Fortress
+Fortress of the Pearl
+Fortress Under Siege
+Forward Music Quintet
+Foryan
+Fossil Flame
+Foto
+Fotoness
+Found in the Basement
+Fovitron
+F.P.B.|IV. cenová skupina|Fourth Price Band
+Fractalize
+Fragile Vastness
+Fraktura mozga
+Framauro
+Françesk Radi
+Francis Picabia
+František Ringo Čech
+František Sahula
+František Štorm
+Franz Dreadhunter|Dariusz Adamczyk
+Freddy Onofrei
+Free Faces
+Free Fall
+Free Level
+Freebird
+Freedom Candlemaker
+Freerock Saints
+Fregatura
+Fren
+Frenzee
+Frequencies
+FreshFabrik|Fresh Fabrik
+Freude
+Frezzas
+Fright Night
+Frightful
+From Beyond
+From the Depths of Mexico
+From the Sky
+Frondibus
+Frontier Guards
+Frontside
+Frost
+Frown
+Frozen Forest
+Frozen Hope
+Frozen Poppyhead
+Frozen Scars
+Frozen Tears
+Frozen Winds
+Frozen Wreath
+FSB|ФСБ|Formation Studio Balkanton
+Fuat Güner
+Fuel Eater
+Fulgurum
+Full Fuzz Experience
+Full House Brew Crew
+FullChad Ivan
+Fullmoon
+Fullmoon Sorcery
+Function Store
+Funda Arar
+Funebre
+Funebre Inferi
+Funebrum
+Funeral Cult
+Funeral Depression
+Funeral Revolt
+Funeral Storm|Raven Throne
+Funeral Vision
+Fürgerókalábak
+Furia
+Fuse 07
+Futurum
+Fuzzing Nation
+Fuzzole
+Fuzzrider
+Fvck_Kvlt
+FxPxOx|F.P.O.
+g#Drén
+Ga-Ga
+Ga-Ga Zielone Żabki
+Gábor Egyházi
+Gabriel Cotabiță|Gabi Cotabiță
+Gabriel Graves
+Gabriel Sucea
+Gabriela Kulka|Gaba Kulka|Gabriela Konstancja Kulka-Stajewska
+Gaia Mesiah
+Galadriel
+Galaxisok|Szabó Benedek és a Galaxisok
+Galaxy of Flesh
+Galla Miklós
+Gallai Péter
+Gallileous
+Gallower
+Gallows Tree
+Gammadion
+Gamostavrik 666
+Gandi|Bartosz Walczak|casualGandi
+Gândul Mâței|Gûndul Ìûöåi
+G'aol-e Dānā
+Gaping Chasm
+Garabonciás
+Garavi Sokak
+Garáž|Garage a Tony Ducháček
+Garbage Display
+Garbage Disposal
+Garbate Aniołki
+Garden of Sadness
+Gardenia
+Gargantua
+Gasper22|Dominik Stoklasa
+Gates of Shadows
+Gatlin
+Gattaca
+Gattch
+Gatuzo
+Gauner
+Gauntlet's Sword
+Gay Anniversary
+Gaye Su Akyol
+Gazorpazorp
+Gazuama Sinchartchas
+Gdańskie Lwy
+Gdzie Cikwiaty
+Gece
+Gece Yolcuları
+Gecinyelő
+Géczi Erika
+Gego
+Gemini
+Gemini Act
+Generał Skalski
+Generacija Bez Budućnosti|GBB
+Generál|Generál Együttes
+General Offensive
+Genia tou Chaous|Γενιά του Χάους|GENIA TOY XAOYS
+Genna apo Kolo|Γέννα από Κώλο
+Gentihaa
+Genune
+George & Beatovens|G & B
+George Baicea Electric Blues Band
+George Dorn Screams
+George Gakis
+George Gaudy
+George Kollias|Georgios Kollias
+Georgi Markov|Георги Марков
+Georgi Minchev|Георги Минчев
+Georgina Tarasiuk
+Gerdesits Ferenc
+Germinal
+Gesarol
+GEttNER
+Gevende
+Gheorghe Gheorghiu
+Ghone
+Ghost Season
+Ghost Toast
+Ghostland
+Ghymes|Ghýmes Együttes
+Giannis Aggelakas|Γιάννης Αγγελάκας|Yannis Aggelakas
+Giannis Giokarinis|Γιάννης Γιοκαρίνης
+Giannis Logothetis|Γιάννης Λογοθέτης
+Giannis Miliokas|Γιάννης Μηλιώκας
+Giannis Savidakis|Γιάννης Σαββιδάκης|Giannis Savvidakis
+Giannis Spathas|Γιάννης Σπάθας|John Spathas
+Giannis Vardis|Γιάννης Βαρδής|ÃÉÁÍÍÇÓ ÂÁÑÄÇÓ
+Giant Horizon
+Gibonni|Zlatan Stipišić
+Gidó és a Fáraó
+Gidófalvy Attila
+Gil Dobrică
+Gillespie
+GIMECORE
+Giorgos & Mavroi Kykloi Tsigos|Γιώργος Τσίγκος & Οι Μαύροι Κύκλοι|Giorgos Tsigos & Mavroi Kykloi
+Giorgos Dimitriadis kai oi Mikroi Iroes|Γιώργος Δημητριάδης και οι Μικροί Ήρωες
+Giorgos Karadimos|Γιώργος Καραδήμος
+Giorgos Margaritis|Γιώργος Μαργαρίτης
+Giorgos Martos|Γιώργος Μάρτος
+Giorgos Romanos|Γιώργος Ρωμανός
+Giorgos Sambanis|Γιώργος Σαμπάνης
+Give It Life
+Give Up to Failure
+Gizem Berk
+Glaca|Piotr Magdi Mohamed
+Gladiator
+Glasovete|Гласовете
+Glass
+Glass Island|Wojciech Pielużek
+Glib
+Glista
+Gloomy Sunday
+Glowworm
+GM49
+Gnida
+Gnoj
+Gnosti Agnosti|Γνωστοί Άγνωστοι
+Gnu
+GO
+Goat Synagogue
+Goatcraft
+Goatmare & the HellSpades
+Goatvomit
+Goblin Daycare
+Goblini
+Godbud
+Goddess
+godfater.
+Godknows
+Godless
+Godless Truth
+Godot Youth
+God's Bow
+God's Own Prototype
+Godslaying Hellblast
+Godsleep
+Godzina Zero
+Goetia
+Goetic Equivalent
+Gökalp Baykal
+Gökalp Ergen
+Gökçe|Gökçe Dinçer Gençer
+Gökçen Kaynatan
+Göksel
+Golden Life
+Golden Nugget
+Golec uOrkiestra|Golec Orkiestra
+Golgotha
+Gomgoma
+Gomora
+gonebynow
+Gonoba
+Gontyna Kry
+Good Freddy
+Goodbye Bedouin
+Goodbye to Gravity
+Goosła
+Goragorja
+Goran Bare
+Goran Šepa
+Goran Trajkoski
+Gordi
+Gore Dimension
+Gori Ussi Winnetou|Gori Uši Winnetou
+Goribor
+Gorilla
+Görkem Karabudak
+Gormoth
+Gortal
+Gorycz
+Got No Soul
+Gothart
+Gothic
+Government Flu
+Gównoprawda
+Goya
+GOZD
+Grab
+Grabaż
+Grabek
+GRACE
+Gracia
+Gracja
+Grad
+Gradska
+Gradski mačori
+Gramofone
+Grand Mexican Warlock
+Grande Fox
+Grandemonium
+Grapefruit Astronauts
+Gravewards
+Gravitysays_I
+Grč
+Great Drunkards
+Greedhale
+Greedy Invalid
+Green Asylum
+Green Dragon
+Green Goblins
+Green Prophet
+Green Shepherd
+Green Ties
+Green Yeti
+Greier
+Gren
+Grendel
+Gretta
+Grey Gallows
+Greynbownes
+Gride
+Grief Circle
+GRIM DAZE
+Grimaze
+Grimlord
+Grimoir
+Grimus
+Grin
+Grinded Grin
+Gripe
+Gripin
+Gristle Hammer
+Grium
+Griva
+Grivtag
+Grizu
+Grodek
+Grom
+Groovehouse
+Grossmember
+Grotesque Ceremonium
+Grover|Γκρόβερ|GKROBER
+Gru
+Gruhak
+Grup '74
+Grup Gündoğarken|Gündogarken
+Grup Karnaval
+Grup Munzur
+Grup Vitamin
+Grupa 220
+Grupa I
+Grupa Stress
+Grupi Jericho
+Gruzja
+Grymheart
+Grzegorz Kupczyk
+Grzegorz Markowski
+Grzegorz Skawiński
+Grzegorz Stróżniak
+Grzmot W Nocniku
+Guernica y Luno
+Guess Why
+Guinea Pig
+Gulag|Γκούλαγκ
+GUNPUSSY
+Gunshee
+Gunslinger's Bride
+Guppy Fish
+Gurthang
+Gus Drax
+Gustafi
+Gustave Tiger
+Gutek|Piotr "Gutek" Gutkowski
+Gutierez
+Gutswamp
+Gutted
+Gutted Corpse
+Gužva u 16-ercu|Gužva u 16ercu
+Gwendydd
+Gynoid
+Gyöngyvér
+György Molnár|Molnár György
+Gyötrelem
+Gypo Circus
+Hænesy
+H.407
+Ha-Dwa-O!
+Hadean Cult
+Hadži prodane duše
+Haemorrhage
+Haftasonu
+hai
+Haiku Garden
+Hail Spirit Noir
+Hajduk
+Hajduk Stanko i Jataci
+Hak Attak
+Hakan Çağlar
+Hakan Kurşun
+Hakan Utangaç
+Hakka Muggies
+(halál,orgazmus)
+Half Gramme of Soma
+Halina Frąckowiak
+HALK
+Halo
+Halo of Miasma
+Halocraft
+Halper László
+Haluk Levent|Haluk Acil
+Hamo & Tribute 2 Love
+Hamulec
+Hana a Petr Ulrychovi
+Hańba!
+Hand of Fate
+Hände
+Hangöver
+Hank Rosse & The Light Beyond|The Light Beyond
+Hans Knall
+Haos
+Haossaa
+Haotiki Diastasi|Χαοτική Διάσταση
+Hapka & Horáček
+Happy End
+Happy Ol' McWeasel
+Happy Pills
+Happy Pussy
+Hara
+Harag
+Haramiler
+Harangozó Teréz|Harangozó Terézia Mária Rózsa|Teréz Harangozó
+Harap alb
+Haratacze
+Hard
+Hard Core Poznań|HCP
+Hard Driver
+Hardal
+Hardton
+Hardway
+Hare!
+Hari Mata Hari|Hara Mata Hari
+Hari Varešanović|Hajrudin Varešanović
+Haris Alexiou|Χάρις Αλεξίου|Xaroula Aleksiou
+Haris & Panos Katsimihas|Χάρης & Πάνος Κατσιμίχας|Xaris & Panos Katsimixas
+Harlej
+Harlem
+Harmasar
+Harnen Elektra
+Harun Tekin|Sami Harun Tekin
+Harvester
+Hasan Cihat Örter
+Hashiya
+Hasmody
+Hat Trick|Χατ Τρικ
+Hate Control|H8CTRL
+Hate Manifesto
+Hateful
+Hatifnats
+Hatóságilag Tilos
+Haunted Cenotaph
+Haunted Crucifix
+Hauntologist
+Haustor
+Havária
+Havarija
+Have No Clue
+Havenward
+Havoc|Mateusz Maurycy Śmierzchalski|Mateusz Śmierzchalski
+Hay Stealthy
+Hayko Cepkin
+Haymaker
+Hayvanlar Alemi|Hayvanat Bahcesi
+Hazael
+Hazard
+Hazy Hill
+Hazy Sea
+Head Cleaner
+Head On
+Headleaders
+Headless
+HeadQuake
+HeadUp
+Heartlapse
+Heaven Street Seven|HS7
+Heavensore
+Heavier Than Broken Hearts
+Heaving Earth
+Heavy Les Wanted
+Heavy Sky
+Hecatomb
+Hecatoncheir
+Hedone
+Hedonistic Noise
+Hefeystos
+Hegemone
+Hegemony
+Hegeroth
+Heiden
+Heihaizi
+Heima
+Heinrich|Filip Hałucha
+Hekátē
+Hel Pyre
+Helaine Vis
+Helak
+Heldentod
+Helem nejse
+Helena Růžičková
+Helenine oči
+Helgast
+Hell-Born
+Hell on Earth
+Hell Poemer
+Hellcats
+Hellcrawler
+Helldiver
+Hellena
+Hellfire
+HellFuck
+Hellhaim
+HellHaven
+Hellias
+Hellisheaven
+Hellrider
+Hell's Coronation
+Hellsodomy
+Hellspawn
+Hellsword
+Helmutova stříkačka
+Hentai Corporation
+Heptagram
+Her Highness
+Her Own World
+Hercules
+Here
+Here and Everywhere
+Here On Earth
+Heretic Cult Redeemer
+Heretique
+Herida Profunda
+Herjalf
+Herman Rarebell
+Herman's Wolf Band
+Hermaphrodit
+Hermetic Evolution
+Hermh
+Heroina
+Herouvim|Χερουβείμ|Cherouvim
+Herpes Distress
+Herr General
+He's Turning Blue
+Hesperyd|Gore|Tsugomori
+Hesus Attor
+HétköznaPI CSalódások
+Hex
+Hexenaltar
+Hexenwood
+Hey! Douglas
+Hic Et Nunc
+Hic Sunt Dracones
+Hidden in the Basement
+Hidden Scars
+Hidden World
+Hiena
+Hieronymus Dream
+Hierophant's Descent
+HIGH&DRYs
+High on Vigers
+High Priest's Incense
+High Purity
+Highfly
+Highlight Kenosis
+Highway
+Highway Zero
+Higiena
+Hildr Valkyrie
+Himonas|Χειμώνας
+Hipgnosis
+HiPoKaMP projekt
+Hiroszyma
+Hiša
+Hish N' Band
+Hissing Fauna
+Historica
+Histos
+Hisztéria
+HIV
+Hizbut Jámm
+Hladolet
+Hledání
+Hm...
+Hnisavý Proces
+Hołd
+HOBA
+Hobo
+Hobo Blues Band|HBB
+Hogg
+Hollow Shift
+Hollywood Rose
+HOLOGRAMME
+Holographic Human Element
+Holomráz
+Holotropic
+Holy Death
+Holy Monitor
+Holy Peaks
+Home Conflict
+Homeless Art
+Homo Iratus
+Homo Twist
+Homomilitia
+Honeybadger
+Honeybeast
+Hooligans
+Hool's Attack
+HOPE
+Hope Springs Eternal
+Hope to Find
+Hopes
+Hor
+Horda
+Hore
+Horis Peridereo|Χωρίς Περιδέραιο
+Horizon's End
+Horký Dech Jany Koubkové
+Horn Impaler
+Horrified
+Horrocious
+Horror Vacui
+Horrorgraphy
+Horrorscope
+Horrorshow
+Horrorthrone
+Horska chata
+Horytnica
+Hosenfefer
+Hostage
+Hostal Handshake
+Hostia
+Hostile
+Hot Water
+Houba
+Houk
+Houpací koně
+House Anxiety
+House Of Death
+Hovercraft
+How Yes No
+Hrabia
+Hrdinové nové fronty|HNF
+Hrdza
+Hrid
+Hrmülja
+Hromosvod
+Hromovlad
+HRONOTOR
+Hruba
+hspdn
+Hudba Praha|Hudba Praha Band
+hug or handshake
+HUGAYZ
+Human
+Human Error
+Human Fault
+Human Magnet
+Human Putrefaction
+Human Serpent
+Human Steel
+Humanity Zero
+Humbaba
+Hungarica
+Hunok
+Hunter
+Hurry, Eskimo
+Hurt
+Hush A Note (In Chaos)
+Huta Plastiku
+HVAST
+Hydra
+Hydrogen
+Hyenism
+HYLAS
+Hyperborean Desire
+Hyperial
+Hypnos
+Hypnosaur
+Hypnotic Nausea
+Hypnotic Scenery
+Hypnotical
+Hypnotized
+Hypodil|Хиподил|Hipodil
+Hysteria
+Ił-62|Il-62
+I am no hero
+I Fovi tou Prigipa|Οι φόβοι του πρίγκηπα
+I Hate Fridays
+I Hope You Suffer
+I miss you
+I REFUSE
+Iam Nothe|Spyreas Sid
+Iamdisease
+IAMONE
+Ian Mortuus|Ian Mortus
+Iarmarock
+Icarus Down
+I.C.E.
+Ich Troje
+Ichor
+Icon of God
+Ideas
+IDEM
+Idmon's Aegis
+Időgép
+Iglu
+Ignominious
+Ignominous
+Ignu
+Igra Staklenih Perli
+Igralom
+Igric
+Iguman
+Ihász Gábor
+Ihoglykaimia|Ηχογλυκαιμία
+İhtiyaç Molası|Ihtiyac Molasi
+III Kategorija
+Ikarus
+İlhan İrem
+Ilie Stepan
+Illegal Operation
+Illés
+Illtempered
+Illuminati
+Illusion
+Illusions Play
+Iluzjon
+I'm Dorothy
+Imago Metus
+Imitation Zone
+Immemoratus
+Immensity
+Immer
+Immortal Hammer
+Immortal Tears
+Immortallity
+Impade
+Impenetrable Darkness
+Imperator
+Imperium Infernalis
+Implosion
+Implosions
+Impuls
+Impulsealer
+Imre Poniklo|Poniklo|Poniklo Imre
+IMT Smile
+IMTM
+In Absentia
+In & Out
+In Between
+In Dakhma
+In Flagrante Delicto
+In from the Cold
+In Heaven
+In Memory
+In-Sane
+In Spite
+In the Abyss
+In the Attic|InTheAttic
+In The Court Of A Broken Flesh
+In The Depth Of Night
+In the Go
+In Twilight's Embrace
+In2Elements
+Ina Urbanová|Jiřina Urbanová
+Inactive Messiah
+Inanes
+Inanition
+Inbreed Aborted Divinity
+Incantamentum
+Incarnated
+incarNations
+Incest
+Incineration
+Incinerator
+Inclusion
+Incognita Sperans
+Indian Fall
+Indicium
+Indietake
+Indigo
+Indios Bravos
+Induction
+Indukti
+Indust Bag
+Iné kafe
+Inercja
+Inexistenz
+Infectator com
+Infected
+Infected Mind
+Infectus
+Infekcja
+Infer
+Infernal Carnage
+Infernal Flame
+Infernal Tenebra
+Infernal War|Infernal SS
+Inferno|Zbigniew Robert Promiński
+Infest
+Infidel
+Infinite Corridor
+Infracrvena
+Ingenium
+Inglorious
+Ingrowing
+Inhibis
+Inhibitions
+Inhuman Depravity
+Inhumanization
+Inia Dinia
+Injekting Khaos
+Injury
+INK
+Inkwizycja
+Inner Fear
+Inner Nocturne
+Inner Strive
+Innercity Ensemble
+innerinnerlife
+InnerSphere
+InnerWish|Inner Wish
+Innocens
+Innocent Spell
+Insane
+Insania
+Insanity Cult
+Insect Radio
+Insepultus
+Insidius
+Insistent
+Instant Boner
+Insult Authority
+Intense
+Interceptor
+Interitus
+Interitus Dei
+Interpunkce
+Interstellar
+Intervalle Bizzare
+Interzis
+Intim Torna Illegál
+Into The Gore
+Into the Zoid
+Intospace
+Intra Nigrum
+Introitus
+Invader
+Invalidi uma
+Inveracity
+Inverne
+Inverted
+Invisible Hate
+Invocation|The Invocation
+Invoided
+Ioan Gyuri Pascu
+Ionel "Ioniță" Manole|Ioniță|Ioniță Manole
+Ions
+Iowa Super Soccer
+Iperyt
+IRA
+Iraklis kai Lernea Ydra|Ηρακλής και Λερναία Ύδρα
+Iraklis Triantafyllidis|Ηρακλής Τριανταφυλλίδης
+ireBorn
+Irek Dudek|Ireneusz Dudek
+İrem
+İrem Candar
+Irena Jarocka
+Ireneusz Loth
+Irgalom
+IRIS
+Irish Stew of Sindidun
+Iron Maidnem
+Iron Steel
+Iron Youth
+Ironbound
+Isacaarum
+Isaias Matiaba|Ησαΐας Ματιάμπα
+Isceald
+iseeclouds
+Isen
+Iskaz
+Iskre
+Island
+Isles Of Goto
+Isolert
+Isten Háta Mögött
+It Burns
+It Lies Within
+Itan Ine ke tha ine|Ήταν Είναι Και Θα Είναι
+Ithaqua
+Iubaris
+Iuvenes
+Ivan & the Parazol
+Ivan Bierhanzl
+Ivan Csudai
+Ivan Maksimović
+Ivan Tásler
+Ivan Vdović|VD
+Ivan Zak
+Ivo Vrba
+Izabela Trojanowska|Izabela Ludwika Trojanowska|Izabela Ludwika Schütz
+Izazov
+Izbor
+iZLET|Braća Kumerle
+Izrod
+Izvir
+Izzy and the Black Trees
+Izzy Waan
+J-24
+J. Kriste, Master of Disguise
+J. Walkers
+Jablkoň
+Jacek Cygan|Jacek Antoni Cygan
+Jacek Królik
+Jacek Krzaklewski
+Jacek Kuderski
+Jacek Lachowicz
+Jacek Skubikowski
+Jacek Szymkiewicz
+Jacek Zieliński
+Jack
+Jack Daniels Overdrive|J.D. Overdrive|J. D. Overdrive
+Jacko Brango
+Jacks Full
+Jacques Houdek|Željko Houdek
+JAD
+Jadranka Stojaković|Yadoranka|Jadranka
+Jagabab
+Jagar Tharn
+Jah Cuzzi
+Jais
+Jakob Kobal
+Jaksi Taksi
+Jakub Šlampa
+Jakub Tirco
+Jakub Załęski
+Jakub Żytecki
+Jakubysko
+Jakuzi
+Jamal
+James Dead
+Jamie Winchester & Róbert Hrutka
+Jamka
+Ján Boleslav Kladivo
+Jan Borysewicz|Jan Bo
+Jan Hrubý
+Jan Korbička
+Jan Kowalski
+Ján Lehotský
+Jan Nový|Jan Cimbura Nový|Cimbura
+Jan Sahara Hedl
+Jan Spálený
+Jana Kirschner
+Jana Kratochvílová
+Jane Doe
+Janek Ledecký
+Janez Bončina|Janez Bončina Benč|Benč
+Jani Hace
+Jani Kovačič
+Janusz Frychel
+Janusz Hryniewicz
+Janusz Panasewicz|Jan Panasewicz
+Janusz Radek
+Jarboli
+Jardier
+Jarek Filgas
+Jarek Michalski
+Jargon
+Jaromír 99 & The Bombers
+Jarosław Baran
+Jaro.Slav|Jarek Szubrycht|Jarosław Szubrycht
+Jaroslav Filip|J. Filip|Jaro Filip
+Jaroslav Wykrent
+Jarret
+Jarun
+Jary Oddział Zamknięty
+Jasmine Kelly
+Jasna Gospić
+Jasná páka
+Jastreb
+Jaw Bones
+Jazz Q|Martin Kratochvil's Jazz Q|Martin Kratochvíl & Jazz Q
+Jazzékiel
+Jazzombie
+Jazzy
+Je Bez Chuti
+Jedino rešenje
+Jędrzej Wise
+Jef Maarawi
+Jegulja
+Jégzivatar
+Jelen
+Jelonek|Michał Jelonek
+Jenner
+Jericho
+Jerusalem
+Jerz Igor
+Jerzy Antczak|Georgius
+Jessica Bell|Jessica Carmen Bell
+Ještě jsme se nedohodli
+Jesus Chrysler Suicide|JesusChryslerSuicide
+Jesus Rodriguez|Jesus Rodrigues
+Jet Black
+Jet Black Diamonds
+Jewy Sabatay
+Ježišovi Pivo Nelej
+JFT
+Jig-Ai
+Jigokü
+Jimmy Panousis|Τζίμης Πανούσης|Tzimis Panousis
+Jindra Kejak
+Jinx
+Jinxy Von D'Ers
+Jiří Grossmann
+Jiří Korn
+Jirí Křivka
+Jiří Růžička
+Jiří Schelinger
+Jiří Stárek
+Job Karma
+Joe Karafiát|Josef Karafiát|Joe Carnation
+Jogos Önvédelem
+Johanbrauer
+John F. Doe
+John Revolta
+Johnny in the Jungle
+Johnson's Paradox
+Jolly Jackers
+Jolly Rogers
+Jonasz Gubera
+Jonathan
+Joni Aliçka
+Jordan Reyne
+Jornada del Muerto
+Josef Kappl|Joschi Kappl|Jo Kappl
+Josef Zíma
+Joseph Magazine
+Josip A Lisac
+Jóvilágvan
+Józef Skrzek
+Jožo Ráž
+József Laux
+József Takács
+Judas Conspiracy Theory
+Jude
+Juga
+Juggler
+JugoBeat|Anel Halilagić|Jugo Beat
+juju bruju
+JukeBox
+Júlia Hečková
+Julia Marcell|Julia Górniewicz
+Julian Konstantinov
+Julijan Boban
+Jump Rock Band
+June Turns Black|JTB
+Junkies
+JunkYard 69
+Jupiter Fungus
+Juraj Griglák
+Juraj Holéci|Tauro
+Jurica Matutinović Mat
+Jurica Pađen
+Jurislav Stublić Jura
+Jutott Neki
+Jutro Wieczorem
+Juventus
+Kırık Çizgi
+Kırkbinsinek
+Kırmızı
+Kły
+K2
+Kaan Tangöze
+Kabanos
+Kâbus
+Kacperczyk
+Kada
+Kada Ad Libitum
+Kadinelia
+Kaera Vane
+Kafabindünya
+kafka.
+Kafrillion
+Kal
+Kalabrian Syndrome
+Kalamari
+Kalapács
+Kalapács és az Akusztika
+Kalapács József
+Kalben
+Kalesony Boga Wojny
+Kalin Tonev
+Kaliopi|Grupa Kaliopi
+kalle
+Kalpa
+Kalt Vindur
+Kalte Nacht
+KAM
+Kameleoni
+Kameniak
+Kamil Jasmín|Kamil Jasmín Band|KJB
+Kamil Střihavka
+Kampec Dolores
+Kamyki
+Kana Kana
+Kancelarya
+Kanda Kodža i Nebojša
+Kandaon
+Kandar
+Kannustaa
+Kaos
+Kaoskult
+Kaoz
+Kapela|Kapela "Pieczarki"
+Kapetan Leshi
+Kapitan Bongo
+Kapitan DA
+Kapnos|Καπνός
+Kappa
+Kaptan Kadavra
+Kar
+Karabély
+Karácsony János
+Karakedi
+kara'lamalar
+Karamela
+Karapaks
+Karate Musiq
+Karburo
+Karcer
+Kardaşlar
+Karel Černoch
+Karel Duba & His Big Beat Band|Karel Duba Orchestra|Orchestr Karla Duby
+Karel Horký
+Karel Kahovec
+Karel Novak
+Karel Zich
+Kargo
+Kárhozat
+Karin Stanek
+Karizma
+Karlo Corusa
+Karlowy Vary
+Karmacoma
+Karmageddon
+Karmic Thread
+Karne
+Karolina Cicha
+Karolina Kozak|Karolina Maria Kozak
+Karpates Omos
+Karpathia
+Karpathian Relict|Orthodox
+Kárpátia
+Karpatské chrbáty
+Karpina
+Karthago
+Kartzer|Carcer
+Kasa Chorych
+Kasetína|Κασετίνα
+Kasia i Wojtek
+Kasia Lins|Katarzyna Agata Zielińska
+Kasia Stankiewicz
+Kasia Wilk|Katarzyna Wilk
+Kaśka Sochacka
+Kasper|KaspeЯ
+kast.
+Kastores|Κάστορες
+Kastracja
+Kastrator
+KAT & Roman Kostrzewski
+Kata Fantasian Ygieis|Κατά Φαντασίαν Υγιείς
+Katachthon
+Kátai Tamás|Tamás Kátai
+Kataklizma zvuka
+Katapult
+Katarina II|EKV
+Katarína Knechtová
+Katarína Koščová|Katka Koščová
+Katarzyna Groniec|Kasia Groniec
+Katavasia
+Kataxu
+Katedra
+Katerine Duska
+Katharos XIII
+Katie Caulfield
+Kato|Adam Svatoš|Deph
+Kató Zoltán
+Katona Klári|Klári Katona
+Katorga
+KATRAN
+Kaukázus
+Kaviar Kavalier
+Kawałek Kulki
+Kawir|Kaveiros
+Kay Be|Konstantin Beshkov
+Kayanis
+Kaygısızlar|Barış Manço & Kaygısızlar|Kaygisizlar
+Kazachstán
+Kazal
+Kazik Na Żywo|kaenżet|knż
+Kazik Staszewski|Kazik
+Kazna Za Uši
+KBO!
+Kciuk
+Keep It Real
+keep rockin'
+Keeper of Dreams
+Kefaleo 24|Κεφάλαιο 24
+Keira Is You
+Keks
+Kelthuz
+Kelthuzzar
+Kemerov
+Kempes
+KENSHIRO+
+Kentaur
+KerecseN
+Kerem Kabadayı
+Kerem Özyeğen
+Keresztes Ildikó
+Keresztes Ildikó Band
+Kerim Çaplı
+Kern
+Kern András
+Kerozin
+Kesmeşeker
+Kess Rouge
+Ketha
+Kevel
+Kex
+KFT
+Khadaver
+Khaöz
+Khara
+Kharon
+Kheamos
+Khepra
+Khirki
+Khoraja
+Kicking Nerve
+Kidius Shredius Maximus|Deniel Pavlovskiy
+Kidney Black
+Kiégett föld
+Kies
+KIISA
+Kiki Lesendrić|Zoran Lesendrić
+Kilhets
+Kill With Hate
+Killchain
+Killed a Fox
+Killed to Death
+KillerSick
+Killjoy
+Kilwater
+kim ki o
+Kimnowak
+King Mountain
+Kingdom
+Kinoklub
+Kinsky
+Kir
+Kira
+Kiril Bojkov|Кирил Божков
+Kiril Marichkov|Кирил Маричков
+Kirkut-Koncept
+Kiscsillag
+Kisfalussy Bálint
+Kiss Forever Band
+Kiss - Gidófalvy Band
+Kisszabó Gábor
+Kistehén tánczenekar|Kistehén|Little Cow
+Kistvaen
+Kitrina Podilata|Κίτρινα Ποδήλατα
+Kiwi Flash
+Kiyazami
+Kladivo, konj in voda
+Klan
+Klar
+Klaus Mitffoch|Klauss Mittwoch|Klaus Mit Foch
+Klimt|Antoni Budziński
+Klinika
+Klips ve Onlar
+KLT by WHITEMAN
+Klub Winx
+KMKZ
+Knight Errant
+KNO
+Knock Nevis
+Koala Voice
+Kobiety
+Kobong
+Kóbor János|János Kóbor
+Kobranocka|Latający Pisuar
+Kocka Crew
+Kofe-in
+Koh
+Kohana
+Kohn
+Kohout plaší smrt
+KOIKOI
+Kök
+Kokkinià
+Kolaboranci
+Kolac
+Kolibri
+Kolja i Grobovlasnici
+Kollár Attila
+Kolowrat
+Kolp
+Kolpa
+Koltay Gergely
+Komajota
+Komár László
+Komáromi István
+Kombajn Do Zbierania Kur Po Wioskach
+Kombi
+Kombii
+Komodina 3|Κομοδίνα 3
+Komora 91
+Kon
+Konflikt
+Koniec Świata
+Königreichssaal
+Konkwista 88
+Konstantin Markov|Константин Марков
+Kontlar
+Kontradikshn
+Kontraritam
+Kontrol|Контрол
+Kontrola W.
+Kontroll Csoport
+Kooba Tercu
+Koós János
+Korai Öröm
+Korál
+Koray Candemir
+Korba
+Korben Dallas
+Kore. Ydro.|Κόρε. Ύδρο.|Kore. Idro.
+Korijenje Vječnosti
+Korium
+Kormorán
+Kornelije Kovač
+Korni Grupa
+Koronal
+Korozija
+Korozy
+Korrigan
+Korsarz
+Kortez
+Kosa Ostra
+Kosmetyki Mrs. Pinki
+Kosmos
+Kosmovorous
+Kostas A. Kontos
+Kostas Ganoselis|Κώστας Γανωσέλης
+Kostas Karalis|Κώστας Καράλης
+Kostas New Progrram
+Kostas Tournas|Κώστας Τουρνάς
+Kostek Joriadis|Kostek Yoriadis|Konstanty Joriadis
+Kovadlina
+Kőváry Zoltán
+Kowalski
+Kowalsky meg a Vega
+Kozeljnik
+Kozma Orsolya|Kozma Orsi
+Kozmetika
+Kozmik Yıkım
+Kozmosz
+Krabathor
+Krainauts
+Krajiny Hmly
+Kraljevski apartman
+Kram
+Krama
+Kramp
+Krampüs
+Krang
+Kratos
+Krausberry
+Krause
+Kreation Kodex
+Kreon
+Kres
+Kretens
+Kreton|LittleSweetLoli|Flan-chan
+Krew
+Kreyson
+Kriegsmaschine|KSM
+Krilat i beo
+Krio de Morto
+Kriptidi
+Kristen
+Kritická situace
+KriZ|Krzysztof Zieliński
+Krlja
+Król|Błażej Król
+Krolok
+Kromheim
+Kronik
+Kronika
+Krúbi|6608XI|Grúbi
+Krucipüsk
+Kruk
+Krunoslav 'Kićo' Slabinac|Kićo|Stefan Andric
+Krusher
+Kruz Roudi
+KRV
+Krv u stolici
+Krvnik
+Kryn
+Krypta Nicestwa
+Krypton
+Kryptor
+Kryštof
+Krystyna Prońko
+Krystyna Stolarska
+Kryształ
+Kryzys
+Krzak
+Krzta
+Krzycz
+Krzysztof
+Krzysztof Cugowski|Krzystof Cugowski
+Krzysztof Daukszewicz
+Krzysztof Grabowski|Krzysiek Grabowski
+Krzysztof Jaryczewski
+Krzysztof Klenczon
+Krzysztof Ostrowski
+Krzysztof Raczkowski|Docent|DoctorDrum
+Krzysztof Słowikowski
+Krzysztof Wałecki
+Krzysztof Zalewski|Zalef|Krzysztof Zalewski-Brejdygant
+Kto Nie Kocha Pieszczocha
+Kto To
+Kuba Sienkiewicz
+Kubaterra
+KUD Idijoti
+Kuğu
+Kukovecz Gábor
+Kuky Band|KukyBand|Kuky Gang
+Kula Ognia
+Kuln|Кълн
+Kulp
+Kult of Taurus
+Kult Ofenzivy
+Kult Perunov
+Kulturka
+Kumdan Kaleler
+Kumka Olik
+Kumm
+KUPA
+Kurban
+Kurhan
+Kurtalan Ekspres|Kurtalan Express
+Kurtizány z 25. avenue
+Kurtuluş
+Kury
+Kuśka Brothers
+Kuzle
+Kvadrat
+Kvartet 4M|Vokalni kvartet 4M|The 4 M's
+Kvele
+Květoslav Dolejší|Slávek Dolejší
+Květy
+Kvintet A-B-C|A-B-C|Angel Vladković Group ABC
+Kwartet ProForma
+Kwiat Jabłoni
+L-4
+LØVTE
+L4
+La Aferra
+La Fortunjeros
+La Strada
+La Tulipe Noire
+Laboratorija zvuka|Laboratorija
+Lachrymose
+Laco Lučenič
+Lacrima
+Ladislav Křížek
+Lady Electric
+Lady Gaza
+Lagzın Urug
+Lahar
+Ľahká múza
+Lajky
+Lajos Som
+Lakis Papadopoulos|Λάκης Παπαδόπουλος
+Lalalar
+LAM
+Lamashtu
+Lan/cet
+Landmine Spring
+Language.Sex.Violence
+Laniena Mentis
+Lao Che
+Lara Baruca|Lara-B
+Lara Di Lara
+Larry Gus
+Larve
+Las Trumien
+Last Chance
+Last Day in Wonderland
+Last Encounter
+Last Expedition
+Last Hope
+Last Rizla
+Last Strike
+LastDayHere|Last Day Here
+Lastryko
+Laufer
+Laura Stoica
+Laurel Path
+Lavrentis Machairitsas|Λαυρέντης Μαχαιρίτσας|Lavrentis Maxairitsas
+Lazy Man's Load
+LD 50
+Le Page
+Le Panic
+Le Payaco
+Le serpentine
+Leaf
+Leander Kills
+Leander Rising
+Leash Eye
+Least Concern
+LeatherFrank
+Leatherhead
+Leatherwitch
+Leaving Tomorrow
+Lebowski
+Lech Janerka|Lech Andrzej Janerka
+Lednik
+Leecher
+Leechfeast
+Leeloojamais
+Lefki Symphonia|Λευκή Συμφωνία
+Left Hand Path
+Legacy of Blood
+Legalize Crime
+Legion
+Legion of Doom
+Legion Twierdzy Wrocław|LTW
+Leichengott|LHG
+Leiru
+Lej Mi Pół
+Lęk
+Lelee
+LEM
+Lemegethon
+Lemonade Influence
+Lemonostifel
+Lemurian Folk Songs
+Leniwiec
+Lenka Dusilová
+Lenka Filipová|L. Filipová|Lenka Filipowa
+Lenny Valentino
+Leo Iorga
+Lepillantóküllő
+Lepra
+Leprosy
+Les Bigos
+Les Misérables
+Lešek Semelka
+Leshy
+Leśne Licho
+Less Is Lessie
+Lessdress
+Leszek Nowak
+Let See Thin
+Leteći odred
+Leteči potepuhi
+Lethal Saint
+Lethargy
+Letní kapela
+Lets Grow
+Letters From Silence
+Letu štuke
+Lety Mimo
+Leviathan
+LeVioN
+Lexx Project
+Leyla The Band
+Libido Blume
+Libra
+Lichens
+Licho
+Lida Halkiadaki|Λήδα Χαλκιαδάκη
+Lidérc
+LiE
+Lifewreck
+like june sky
+Likno
+Lili Ivanova|Лили Иванова|Lily Ivanova
+Lili Marléne
+Lilium Artis
+Lilla Veneda
+Lily of the Valley
+Lim Smrad in Žila
+Limbo
+Limboski|Michał P. Limboski
+Limetal
+Limit
+Limp
+Limpin Express
+Line
+Link der Wasser
+Lion Shepherd
+Lipali
+Liquid Gasoline
+Liquid Supercharge
+Lira Vega
+Lit Me Up
+Litha
+Litis|Λήτης|Nikolaos Sanos
+Litis + Trik|Λήτης + Τρυκ
+Litrosis
+Little Wing
+Liturgy of Desecration
+Livergga
+Livin Fire
+Living Under Drones
+Liviu Negru
+Liviu Tudan
+Livores Mortis
+Lizar
+Lizard
+Lizardia
+Lizards Exist
+Ljuba Ninković|Ljubomir Ninković
+Ljuska
+Lloth
+Loathfinder
+Loathing
+Loathsome
+Lobogó
+Locatarii
+Lockdown
+Locust on the Saddle
+Logička greška
+Loka
+Lolek
+Lombard
+Londyn
+Lonesome October
+Long Dumb Voices
+Longhare
+Longital
+Longshots
+Lonker See
+Looming Titties
+Loonypark
+Lord
+Lord 13
+Lord Impaler
+Lord Vader
+Lorein
+Lorien
+Loš Primjer
+L.O.S.T.
+Lost Bodies|The Lost Bodies
+Lost Propelleros
+Lost Society
+Lost Soul|Los Soul|Hades
+Lostbone
+Lotto
+Lotus Circle
+Lotus Emperor
+Loud Silence
+Loukas Sideras
+Lousyd
+Louvener
+Lovasi András
+Love De Vice
+Love History
+Love Hunters
+Lovecrose
+Low Fen
+Low Heat
+Low Peak Charlie
+Low Standards
+Low Texture
+Lower Cut
+Lozano|Лозано
+L.S.H.P
+L.S.S.A.H.
+L.Stadt|L-stadt
+Lu
+Lublanski psi|Lublanska psi
+Lublau
+Luboš Andršt|Andrst Lubos
+Luboš Pospíšil|Lubomír Pospíšil
+Lucie
+Lucifer Effect
+Lucifer's Child
+Lucy Dreamin'
+Ludmila Podubecká
+Ludola
+Ludovik Material
+Ludwig Ludwig
+Lugburz
+Luka Belani
+Luka Šulić
+Lukier
+Lukin Gábor
+LULU Suicide
+Lumberjack
+Lumpersi
+Lumpex'75
+Luna
+Luna Ad Noctum
+Luna amară
+Luna Negra
+Luna Obscura
+Lunapar
+Lunar mgc
+Lunar Spells
+Lunarmare
+Lunatic Gods|Bestialit
+Lunatic Medlar
+Lungs
+LUNO
+Lupe
+Lupu' Cel Rău
+lütfen beni öldürmeyin|Egehan
+Lutke
+Luty
+Luul
+Lüüp
+Lux Mortuum
+Lux Occulta
+Lux Perpetua
+Luxtorpeda
+LUZERi
+Lvmen
+Lycanthrope
+Lycanthrophy|Lycanthropy
+Lykaionas
+Lykathea Aflame|Lykathé
+Lykauges
+Lynch
+LYRRE
+Lyssa Kakia
+LZ
+M. B. Morris
+M. Harvey Bee
+M. Kaan Menekşe
+Młot Na Czarownice|Mlot Na Czarownice
+Mørkhet
+Młynarski plays Młynarski
+M7
+Małgorzata Ostrowska
+Macabrum
+Mach of the Year
+Machiavellian God
+Machina Baphometa
+Machine Driven Sun
+Machine Mouse
+Maciej Balcar
+Maciej Cieślak
+Maciej Gładysz
+Maciej Kowalski
+Maciej Meller|Maciek Meller
+Maciek Dragon Wielki
+Mad
+M.A.D: Goya
+Mad John the Wise
+Mădălin Voicu
+Madame
+Made By Zero
+Made in Poland
+Made of Hate
+madebygrey
+Madhouse
+Madhouse Express
+Madleaf
+Madnes Blues
+Mádra
+Maegi
+Maelström
+Maessorr Structorr
+Mafia
+MAG
+Magazin
+Magda Pușkaș
+Magdalena Meisel|Magdalena Ewa Meisel-Gacka
+Magga Ginco
+Magic de Spell
+Magilum
+Magma
+Magma Rise
+Magna Cum Laude
+Magneton
+Magnifico
+Magnus
+Magor
+Mahagon
+Mahakala
+Maja Konarska
+Maja Odžaklijevska|Maja Odžaklievska
+Majerovy brzdové tabulky
+Majestat
+Majestic
+Majka Jeżowska|Maria Zofia Jeżowska
+Majke
+Major Kong
+Majster Kat
+Makadam
+Makar Čudra
+Make Believe
+Make Mama Proud
+Makowiecki Band
+Makrothumia
+Malac
+Malarze i Żołnierze
+Malazlar
+Malefic Order
+Malehookers
+Malformation
+Malhotra
+Mali bogovi
+Malignant
+Malignant Tumour
+Mališa Bahat
+Malkuth
+Mallephyr
+Malokarpatan
+Malorshiga
+Malt
+Maltum
+Maltworm
+Malum in Se
+Máma Bubo
+Mama Selita
+Mammock
+Mammuten
+Mamusiu Ratuj
+Mamut
+Man Down
+Man o' Moon Faces
+Mānbryne
+Manchester
+Mancu
+Mandrage
+Manekeni
+Manheim
+Maniac Butcher
+Manic Sinners
+Manipulation
+Manofon
+Manolis Aggelakis|Μανώλης Αγγελάκης
+Manolis Famellos|Μανώλης Φάμελλος
+Manolis Famellos & Oi Podilates|Μανώλης Φάμελλος και οι Ποδηλάτες
+Manon meurt
+Manos Xidous|Μάνος Ξυδούς
+Manslaughter
+Manuş Baba
+mar del mar
+Marathon
+Marauder
+Marax
+Marblebog
+Marcel Gidote's Holy Crab
+Marčelo|Marchelo|Marko Šelić
+Marcelo Radulovich
+March to Die
+.Marchewa
+Marcin|Marcin Patrzałek
+Marcin Ciempiel
+Marcin Pospieszalski
+Marcin Rozynek
+Marcin Rygiel|Martin|Sun (XVIIII)
+Marcin Świetlicki
+Mardom
+Marek Ałaszewski|Marek Jarosław Ałaszewski
+Marek Brezovský
+Marek Eben
+Marek Jackowski
+Marek Pająk|Spider
+Marek Piekarczyk
+Marek Raduli
+Marek Ztracený|Miroslav Slodičák
+Marg Lotfabadi|Mearaj Tabasilotfabadi|mearaj tabasi
+Margita Stefanović
+Marhule
+Maria Dimitriadi|Μαρία Δημητριάδη|Maria Dhmhtriadh
+Maria Gheorghiu
+Maria Loves Me|MLM|Maria Me Voli
+Marica
+Marie April
+Marie Rottrová
+Marijan Ban
+Marijan Brkić|Marijan Brkić Brk
+Marijan Maliković
+Marika Gombitová
+Marin Manole|Marius
+Marina Revue
+Marino Legovič
+Mario Marzidovšek
+Mario Sabev|Буги Барабата|Bugi Barabata
+Marios Iliopoulos
+Mariusz Duda
+Mariusz Jan Gosiński|Teloacherr EwiluZ
+Marked As An Enemy
+Market
+Markie Morávková
+Marko Brecelj
+Marko Greyhound|Marko Krstevski
+Marko Tolja
+Marlen Angelidou|Marie Helena Madeleine Angelides|Marlain Angelides
+Maro Markellou|Μάρω Μαρκέλλου
+Maromaro
+Maršali
+Marsis
+Marsquake
+Marsyas
+Marta Gabriel
+Martha a Tena Elefteriadu
+Martin Bórik
+Martin Ďurinda
+Martin Krpan
+Martin Kučaj
+Martin "Marthus" Škaroupka|Marthus|Martin Škaroupka
+Martin Němec
+Marțolea
+Martwa Aura
+Martyna Jakubowicz
+Martyna Załoga
+Martyr
+Martyrmachine
+Marvyanaka
+Mary and The Boy
+Mary and the Highwalkers
+Mary Boys Band
+Mary Komasa
+Mary Rose
+Mary's Flower Superhead
+Masachist
+Masaker
+Másfél
+Masharik
+Másik János
+Mašinko
+Mask of Prospero
+Maskes|Μάσκες
+Maskott
+Mass Culture
+Mass Genocide Process
+Mass Infection
+Mass Insanity
+Mass Kotki|Masskotki
+MasseMord
+Massola
+Massriot
+Master Men
+Master's Voice
+Mastilo|Мастило
+Mastiphal
+Mastix
+Mastomah|Necrophagous
+MAT
+M.A.T Project
+Matej Šetinc|Mato Šetinc|Knez Atula
+Matelot
+Mater Monstifera
+Mateusz Pospieszalski|Mateusz Marian Pospieszalski|Mateo
+Mather
+Matisse
+Maťkovia
+Matthias von Stumberger
+Matúš 'Saki' Szakal
+Mátyás Attila
+Maurice Aladjem|Морис Аладжем
+Maurycy Stefanowicz|Mauser
+Mavi Işıklar|Mavi Isiklar
+Mavi Sakal|Mavisakal|Echo '83
+Mavri Magioneza|Μαύρη Μαγιονέζα
+Maw
+Max i Kelner
+Max Oazo
+May Result
+Maya
+Maypole
+Maze of Sound
+Mazhar Alanson
+Mazhar ve Fuat
+MAZOHA
+Mazuku
+MCH Band
+Me and That Man
+Me As Well
+Mean Messiah
+Meat House Chicago I.R.A.
+Mech|Stephen Rippy, David Rippy and Kevin McMullan
+Mechanism
+Meden Agan
+Medico Peste
+Medieval Demon
+Medium
+Medooza|Wizzory|Medooza 27
+Medusa
+Meduzer
+Mefisto
+Megazetor
+MEHMET BULUN
+Mehmet Erdem
+Mehometh
+Mel Camino
+Mela Koteluk|Malwina Koteluk|Nela Paloma
+Melan Selas
+Melancholy Pessimism
+Melanholiki
+Melina Aslanidou|Μελίνα Ασλανίδου
+Melis Danişmend
+Melisa
+Melkor
+Meller Gołyźniak Duda
+Mellow Lizard
+Melting Dice
+Meluniblis
+Meluses
+Memorain
+Memoria
+Memoriam
+Men of the Wild Age
+Menace
+Meneapneontes
+Mental Architects
+Mentality
+Mentally Defiled
+Mentally Parasites
+Mentor|ΜΕΝΤΩΡ
+Mephistophelian
+Mephitic Grave
+Mercedes Band
+Merciless Crucifixion
+Merciless Death
+Mercy's Dirge
+Merge Conflict
+Meridian Blank
+Merkabah
+Merkfolk
+Merlin
+Merry's Funeral
+Merudia
+Mery Spolsky|Maria Ewa Żak|Mery Sposky
+Meshum
+Męskie Granie Orkiestra|Męskie Granie Orkiestra 2015|Męskie Granie Orkiestra 2016
+Mesmerized
+Mess Age
+Messerschmitt
+Messier 13|Messier Thirteen
+Meșterii Rock
+Metak
+Metal Lady|Bíró Ica
+Metalhead
+Metalinda
+Metallus
+Metalsteel
+Metalwings
+Metamorfizm
+METEO
+Meteora
+Methadone Skies
+Methismena Ksotika|Μεθυσμένα Ξωτικά
+Methyl Orange
+Metin Türkcan
+MetKa
+Metro
+Metro Decay
+Metrock
+Metropol|Metropol Group
+Metropolis
+Metropolit
+Metus
+Metuzalem
+Mex
+MFT
+MG Psychopata
+MHV
+Mi2
+Miasmal Sabbath
+Miasme
+micAmic
+Michał Łapaj
+Michał Grymuza
+Michał Kiełbasa
+Michał Pietrzak
+Michał Łysejko|Młody
+Michael Kocáb
+Michal Hrůza|Michael Hrůza
+Michal Prokop|Prokop Michal
+Michal Prokop & Framus Five|Michal Prokop & Framus 5|Michal Prokop / Framus Five
+Michalis Emirlis|Μιχάλης Εμιρλής|Mixalis Emirlis
+Middle Fingers
+Middlemist Red
+Midheaven|Stredneba
+Midnight Dreamer
+Midnight Rain
+MIEA
+Mieczysław Jurecki|Mietek Jurecki
+Mietall Waluś
+Miezul Nopții
+Mig 21
+Mihael Plantak
+Mihaela Marinova|Михаела Маринова
+Mihai Mărgineanu
+Mihalis Rakincis|Μιχάλης Ρακιντζής|Michalis Rakintzis
+Mihály Ráduly
+Mihály Tamás
+MIIST
+Mike Godoroja
+Miki Jevremović|Miodrag Jevremović
+Miki Petkovski
+Miklós Felkai|Felkai Miklós Ferenc
+Mikrofonija
+Mikrowafle
+Mila Cloud
+Miladojka Youneed
+Milan Hlavsa|Mejla Hlavsa
+Milan Steigerwald
+Milczenie Owiec
+Mile Kekin
+Milena|Милена|Milena Slavova
+Milena Čomagić
+Milena Zahrynowská
+Milić Vukašinović
+Miligram
+Militia
+Milivoj Culibrk
+Millenium
+Millenniumi Földalatti Vasútvonal
+Million Hollers
+Millko
+Miloš Doležal|Miloš Dodo Doležal|Dodo
+Miloš Jelić|Милош Јелић
+Miloš Meier
+Milosz Is Dead
+Miltiadis Paschalidis|Μιλτιάδης Πασχαλίδης|Miltos Pasxalidis
+Miltos Marathon
+Mincing Fury and Guttural Clamour of Queer Decay|Mincing Fury and Guttural Clamour of the Queer Decay
+Mind Teardown
+Mind the Step
+Mind1
+Mindfields
+Mindless Violence
+Mindrun
+MindthreaT
+Mindwork
+Minerva
+Minerva Superduty
+Mini|Török Ádám és a Mini
+minimál Bogart
+Minimal Dog
+Minority|The Minority
+Minority Sound
+Minstrel's Gallery
+Minus Cway
+Minus One|Marianne's Wish
+Mira Kubasińska
+Miracle
+Miraj
+Miranda Cartel
+Miraż
+Mircea Baniciu|M. Baniciu
+Mircea Bodolan
+Mircea Florian
+Mircea Vintilă|M. Vintila
+Mirosław Gil
+Mirosław Jędras
+Miroslav Kefurt & Rhythmusgruppe|Miroslav Kefurt And His Rhythmic Group
+Miroslav Škoro
+Miroslav Žbirka|Meky Žbirka|Miro Žbirka
+Mirror Glimpse
+Miša Aleksić|Miroslav Aleksić
+Misanthropic Rage
+Miserea
+Miserium
+Misery Crown
+Miskinler
+Miss Katakomba
+Misscatylove
+Misscore
+Misstress
+Mist
+Mist of Nihil
+Misteria
+Mistral
+Mistress of the Dead
+Mistrz Allegro
+Misty Route
+Misuse
+Mitar Subotić|Mitar Subotić-Suba
+Mitesers
+Mithat Can Özer
+Mivedantal
+Mizar|Мизар
+Mižerija
+Mjut
+Mladen Bodalec
+Mladen Burnać
+Mladen Dragović
+Mladi levi
+Mňága a Žďorp|Mňága & Žďorp
+Moanaa
+Moaning Silence
+Mobilmánia|Mobil Mánia
+Möbius
+Moby Dick
+Mock the Mankind
+Modal Quintet
+Model|A due Carmen
+Modern Day Babylon
+Modern Folk Üçlüsü
+Modesty
+Modrý Tanky
+Modul
+Modus
+Moeror
+Mohó Sapiens
+moin moin
+Moist Device
+Moist Wanted
+Moja Adrenalina
+mola mola
+Mold
+Mold of Tree
+Molested Divinity
+Molisma
+Moloch Letalis
+Molokai
+Momcheta s Kubinki|Момчета с кубинки
+Monasterial Crypt
+Monasterium
+Mondial
+Monica Rhodes
+Monika
+Monkey Cave
+Monod|Fotis Sarros
+Monohrom
+monoLight
+Monolith|Монолит
+Monolith of Decay
+Monopol
+Monoteizm Co-Existence
+Monovine
+Monowi Twins
+Monsieur Minimal|Christos Tsitroudis
+MonsterGod
+Monstrum
+Montaz|Μοντάζ
+Mood
+MoodMan
+Moon
+Moonfog
+Moonglare
+Moonlight
+Moonlight Meadow
+Moonlight Sky
+Moonrise
+Moonstone
+Moonthoth
+Moontower
+Moonveil Arcana (Ioanna Merisioti)
+Moř
+Mor Krom Kinski III
+MoRA
+Mora sti Fotia|Μωρά στη Φωτιά|Mwra sti Fwtia
+Moral
+Morana
+Moras živeti drugačije
+Morava
+Moravius
+Moravská zima
+Morawski Waglewski Nowicki Hołdys
+Mörbid Carnage
+Morbid Execution
+Morbid Silence
+Morbid Vision
+Morbid Winds
+Morbider
+Morbus Mortifer
+Morčata na útěku
+Mord'A'Stigmata
+Mordbrann
+Mordhell
+Mordloch
+Mordor
+Mordum
+More Experience
+Morfina
+Morgain
+Morgan Morrison
+Mörghuul
+Morgue Son
+Morhana
+Mori Nojan
+Moribund Oblivion
+Morior Axis
+Moriorr
+Morkera
+Morkr
+Morna
+Mornië Utúlië
+M.O.R.O.N.
+Moron's Morons
+Morowe
+Morpheus Tales
+Morphine Social Club
+Morrath
+Mors Silens
+Morświn
+M.O.R.T.
+Mortal Cabinet
+Mortal Kombat
+Mortar
+Mortem Atra
+Morthus
+Mortifilia
+Mortify
+Morywa
+Mosh-Pit Justice
+Moshead
+MosherZ
+Moshion
+Moskwa
+Mosquito
+Mossgiver
+Mother of Millions
+Mother Turtle
+Motherfaster
+Mothermound
+Mothership Mercury
+Motivo 4
+Motorová Prdel
+Motus|Motus vita est
+Mount
+Mountain of Misery
+Mournblade
+Mourners
+Mournful Moon
+Mournful Night
+Mousikes Taxiarhies|Μουσικές Ταξιαρχίες
+Movement of Static
+Moving as a Giant
+Moyra
+Možpit
+Mple|Μπλε|Ble
+Mr Booze|MrBooze
+Mr. Gil
+Mr. Joint
+Mr. Pollack
+Mr. VonTone
+Mr Z'oob|Mr.Zoob
+Mramor
+MRFY
+Mrs. Columbo
+MRTVI
+Mrtvi kanal
+M.S.
+MSHAA
+Mucha
+Muchy
+Mud Factory
+Muddy
+Muddy Roots
+Mudfield
+Muirthemne
+Muka
+Müller Péter Sziámi AndFriends
+MULTIVÝSKYT|T&Z
+Mümin Sarıkaya
+MuN
+Můra
+Murat Göğebakan
+Murat İlkan
+Murat Kekilli|Murat Kekili
+Murat Yılmazyıldırım|Murat Yilmazyildirim
+Murder Inc.
+Murder King
+Murder Made God
+Muri Enikő
+Murmur
+Murphies
+Mururoa
+musicformessier
+Mussorgski
+Mustafa Kaya
+Mustafa Özkent
+Mustafa Özkent ve Orkestrası|Mustafa Ozkent ve Orkestrasi
+Mustang
+Mutaf
+Mutilation
+MüuT
+Muzyka Końca Lata
+My Drunken Haze
+My Excuse
+My Infinite Kingdom
+My o vlkoch
+My Own Abyss
+My Riot
+My Wet Calvin
+Mycena
+Mýdlo
+Myopia
+Myotis Treble
+Myronas Stratis|Μύρωνας Στρατής
+Mystery Gang
+Mysthicon
+Mystic Rites
+Mystic.30
+Mystras
+Mythopoeia
+N A O
+Na lepem prijazni
+Na Stromy
+Naamah
+Nabod!
+Naci Oğuz
+Načo názov
+Nadihr
+NadimaČ
+Nadir
+Nadiwrath
+Nadoraz
+Nadsvest
+Naer Mataron
+Nagły Atak Spawacza
+Nagasaky|Matej Nádaský
+Nagy Feró
+NahemiA
+Nahoru po schodišti dolů band
+Nahum
+Nailed Nazarene
+Naio Ssaion
+Naive Dreams
+Naked Brown
+Nalyssa Green
+NAMA|ΝΑΜΑ
+Nameless Creations
+NAMIK KC
+Nammoth
+Nan Elmoth
+Nanking
+NANOT
+Napoleon Boulevard
+Napra
+NapShoT
+Nar|Нар
+Nar Mataron
+Narbo Dacal
+Narcosis
+Narkoleptik
+Narkvlt
+Narrenshyff
+Narrenwind
+Narttu|Nartu|Bitch
+Nascent
+Nasratä
+Našrot
+Nassos Conqueso
+Nasty Ratz
+Nasty Whores
+Natalia Lesz
+Natalia Sikora
+Natálie Kocábová
+Natriletno kolobarjenje s praho
+Natural Disasters
+Natural Fear
+Naumachia
+Nautilus
+Nav
+Navy ne obećava
+Naxatras
+Nazan Öncel|Nazan Oencel
+NBG
+N'Cheezed
+Neal Cassady
+Neardeath
+nebizengin
+Neca Falk|Marjetka Falk
+Nechayevschina
+Neck Sprain
+Necro
+Necro Forest
+Necrobiosis|Terminator
+Necrochakal
+Necrocock
+Necrocranium
+Necroheresy
+Necromancy
+Necromantical Invocation
+Necrophilisma
+Necrophobic
+Necropsy
+Necroratory
+Necrostrigis
+Necrotomy
+Necrotum
+Necrovile
+Necrovorous
+Need
+Needful Things
+Needless
+Nefarious
+Nefarious Vermin
+Negative|Negativ
+Negatyw
+Negentropy
+Negligence
+Negligent Collateral Collapse
+Negradonna|Negra Donna
+Nejat Yavaşoğulları|Nejat Yavasogullari
+Nekhrah
+Nekkrofukk
+Nekosené Lúky
+Nekriki Sigi|Νεκρική Σιγή
+Nekron|Jerasimos Polykandriotis
+Nekropsi
+Nellcôtes
+Nemanja Kojić|Coyote|Nemanja 'Coyote' Kojić
+Nemere
+Nemesis
+Németh Alajos
+Nemezis
+Nemi pesnik
+Nemoguće vruće
+Nemrael
+Nemrud
+Nenad Radulović
+Nenavist
+Neno Belan|Nenad Belan
+Neo
+Neo Retros
+Neoheresy|Hellveto
+Neolith
+Neolithic
+Neon Mud
+Neon Vojnik
+Neoplanti
+Neoplast
+:nepaal
+Neperia
+Neprijatelj Prelazi Zeku
+Neptune is Dead
+Neptune's Desert
+Nera
+NeraNature
+Nerve Flower
+Nervous SS
+Nervozni poštar
+Neshorn
+Nest of Plagues
+Netherfell
+Nethescerial
+Nettlethrone
+Neuma
+NeuOberschlesien
+Neuromist
+Neuronia
+Neuropa
+Neuropathia
+Neurotech
+Neurotic
+Neurotic Machinery
+Neurotica
+Nev|Nevzat Doğansoy
+Nevaloth
+Neven
+Never
+Nevergreen
+Neverland
+Neverne bebe
+New Age
+New Budapest
+New Century Classics
+New Day Rise
+New generation|Нова генерация|Nova Generacia
+New Level Empire
+New Zero God
+Newborn
+NeWBReeD
+Nex Carnis
+Next to Nothing
+Next Victim
+Nexus
+Nexus Imperium
+Neyse
+Nhaavah
+Ničim Izazvan
+Nick Marinovich|Nick Marino
+Nickolas G.
+Nicola
+Nicolae Covaci|Nicu Covaci
+Nicu Alifantis|N. Alifantis
+Nicu Vladimir
+Niebiesko-Czarni
+NieBoNie
+Niechęć
+Niedergang
+Niemoc
+Niemota
+Niet
+Niflungar
+Nigel Foxxe's Inc
+Night Before the End
+Night Jump
+Night Mistress
+Night of the World
+Night Shift
+Nightbound
+Nightbreed
+Nightly Gale
+Nightmare
+Nightsky Bequest
+Nightstalker
+Nightwork
+Nigredo
+Nigrum Ignis Circuli
+Nihasa
+Nihil
+Nihil Quest
+Nihilism
+Nihilsect
+Nihilvm
+Nikander
+Nikki Louder
+Nikola Čuturilo
+Nikola Pejaković Kolja
+Nikola Zorić
+Nikolas Asimos|Νικόλας Άσιμος
+NIKOLA'S CAGE
+Nikos Engonopoulos|Νίκος Εγγονόπουλος
+Nikos Ioakimidis|Νίκος Ιωακειμίδης
+Nikos Kalomoiris
+Nikos Karvelas|Νίκος Καρβέλας
+Nikos Portokaloglou|Νίκος Πορτοκάλογλου
+Nikos Yannatos|Νίκος Γιαννάτος
+Nikos Ziogalas|Νίκος Ζιώγαλας
+Niktkolwiek
+Nina Bulatovix
+Nina Pušlar
+Nine Books
+Ninpulators
+Nipenthis
+Niphates
+Nirnaeth
+Niteris
+nlp|Matt Loftin
+No
+No Abuse
+No Choice!
+No Clear Mind
+No Control
+No Face No Case
+No Fake Bone
+No God Rhetoric
+No Hand Path
+No Heaven Awaits Us
+No Land
+No Limits
+No Man's Land
+No Name
+No Name Nation
+No No Instigator
+NO!NO!NO!
+No Promises
+No Se
+No Thanx
+No To Co
+No Values
+Nobody Knows
+Noč
+Nocadeň|Noc a deň
+Nochnoy Dozor
+Nocne Szczury
+Nocny Kochanek
+Nocrul
+Nocta
+Nocternity
+Noctiferia
+Nocturn
+Nocturnal Invocation
+Nocturnal Mind
+Nocturnal Vomit
+Nocturnal Werewolf|Nocturnal Worship
+NOD
+Noibla
+Noise Nest
+Noise Promotion Company
+Noise River
+Noisebleed
+Noisemoth
+Nokaut
+NOKO
+Nokti
+Nola
+Nomad
+Nomad Disco
+Nomega
+Nomenmortis
+Non Opus Dei
+Non President
+Non Stop
+Non Violent Communication
+NoName
+None
+None Other
+Nonsanto
+Nonsense
+NorbertO Sr
+Norden
+Nordor
+Nori Geometrici
+Norina Radovan
+Normalsi
+Norms
+North
+Northern Revival
+Northland
+Nospeedlimit
+Nostradamos|Νοστράδαμος
+Nostradamus
+Nostrum
+Nosurfatu
+NOT
+Nothing Thrives
+Notorica
+Nova Prospect
+Nová Růže
+Novembar
+November 2nd
+November Might Be Fine
+Novy|Marcin Nowak
+Nów
+Nowy Ład
+Nox
+Nox Formulae
+Noxious
+npobu
+nreAson
+NTEKA
+Ntelirio|Ντελίριο
+Ntinos Sadikis|Ντίνος Σαδίκης
+Nu
+Nuck Chorris Gang
+Nuclear Holocaust
+Nuclear Terror
+Nuclear Vomit
+Nuclear Winter
+Nude
+Nükleer Başlıklı Kız
+Nula|Нула
+nulajednanulanula
+Nulla Osta
+Null'O'Zero
+Númenor
+Nurt
+Nuummite
+N.V.Ú.
+Nyctophilia
+Nyers
+Nygmalion|Nigromantia
+Nyia
+Nyne
+Nyomor
+O!Kult
+Oaken
+Oath
+Oberschlesien
+Objektif
+Obliterate
+Obojeni program
+Oboroh
+OBRASQi
+Obšar
+Obscure Sphinx
+Obscurity
+Obsecration
+Obsidian Mantra
+Obsidian Sea
+Obsidian Shell
+Obskuritatem
+Obstruction
+Obywatel G.C.|Citizen G.C.
+Occult Stereo
+Occultum
+Óceán
+Ocean of Grief
+Oceandvst|OCEAN DuST|OCEAN DVST
+Ocho Macho
+Ochra Spirocheti|Ωχρά Σπειροχαίτη
+Oči Vlka
+Octave|Octavian Teodorescu
+October Light
+Octopussy
+Oculos
+OD Band
+Odd Crew
+Oddplay
+Oddział Zamknięty
+Odes of Ecstasy
+Odium Humani Generis
+Odpadki Civilizacije
+Odpisani
+Odraza
+Odrodzenie 88
+Odwet
+Odwet 88
+Odyssea
+Odyssey
+Odzew
+Oedip Piaf
+Offender
+Offertorium
+OffTopic
+Ogdens'
+Ogród Wyobraźni
+Ogün Sanlısoy|Saim Ogün Sanlısoy
+Oh.
+Ohtar
+Ohyda
+oi Episkeptes|οι Επισκέπτες|O Giannis Aggelakas kai oi Episkeptes
+Oigăn
+Oira 317|Oira317|Oira Threeoneseven
+Ojczulek
+OK Band
+OK, stop
+Okay Temiz
+OKGP
+Okl's Fruitloops
+Oko
+Okres
+Okrütnik
+Oktobar 1864
+Oktor
+Okwaho
+Ola Geppert|Birim|Aleksandra Geppert
+Olaf Deriglasoff|Olaf Deriglassoff
+Olaf Olafsonn and the Big Bad Trip
+Oláh Ibolya
+Old Boys
+Old Breakout
+Old Firm
+Old Serpent
+Old Spice
+Old Tomb
+Oldblood
+Oldenwood
+Oldu O Zaman
+Olethrio Rigma|Ολέθριο Ρήγμα
+Olga Lounová
+Oliver Mandić
+Olivija
+Oly.|Aleksandra Komsta
+Olympic '64
+om la luna
+OME
+Omega Diatribe
+Omega Lithium
+Omega Monolith
+Omega Sun
+Omen
+Ömer Çavmak
+Omihli|Ομίχλη
+Omnibus
+Omramøryth
+On Wings
+On Your Horizon
+o.n.a.|O. N. A.
+Onany Boys
+Onar|Όναρ
+Once upon a winter
+Ondrej Ďurica
+Ondřej Hejma
+Ondřej Kyas
+Ondřej Soldán
+One Hour Before the Trip
+One Leg Mary
+One Man
+One Million Bulgarians
+One More Page
+One of These Days
+One Year Delay
+ÖNésÖN
+Onkel Zbyndas Winterrock|OZW
+Onok
+ONTA
+Onurr
+OOBE
+Opća opasnost
+Open Access
+Open Fire
+Opened Paradise
+Openspace
+Opertus
+Ophidian
+Ophidian Coil
+Opium Warlock
+Opla
+Opollo
+Opoziția
+Optical Sun
+Optimal Problem
+Opus
+Đorđe Miljenović
+Ora Miden|Όρα Μηδέν
+Oranżada
+Orchestra
+Order of the Black Jacket
+Order of the Black Skull
+Order of the Ebon Hand
+Ordinary Brainwash
+Ordinul Negru
+Ordo Sanguinis Noctis
+Ördögárok
+Oremus
+Orenda
+Orestis Ntantos|Ορέστης Ντάντος
+Orexi gia tipota|Όρεξη για τίποτα
+Organized Chaos
+Organizm
+Orhan Atasoy
+Óriás
+Orient Fall
+Origin Lost
+Orion|Tomasz Wróblewski|AnubiSS
+ORIONES|ΩΡΙΩΝΕΣ
+Orion's Reign
+Orisma|Kelidis Dimitris
+Ork
+Orkiestra Ósmego Dnia
+Orkrist
+Orlek
+Orlík
+Orlok & The Rocking Ghouls
+Đornata
+Ornis
+Örökség
+Öröm
+Oros
+Orphanage Named Earth
+Örs
+Ortel
+Ortsul
+Os
+Osama Alkohaly
+Osculum Infame
+Oseledets'|Оселедець
+Osjan
+Oskoma
+Osmi putnik
+Osotögari
+Ossian
+Ossuary
+O.S.T.
+Ostava|Остава
+Osvajači
+Ota Petřina|Otakar Petřina
+Otcovy děti
+Othalan
+Otras
+Otroci socializma
+Otrovna Kristina
+Oumua
+Out of Control
+Out of the Earth
+Out of Tune
+Outlaw
+Outliers
+Outloud
+Outre
+Over the Under
+Over the Voids...
+Overdream
+Overdrive
+Overflow
+Ovidiu Anton|O. Anton
+Owls Woods Graves|Owl Woods Graves
+Oxajo
+Oxhole
+OXY.GEN
+Oya & Bora
+Oyate
+Ozan Çam
+Ozan Kotra
+Ozan Tügen
+Özgür Can Öney
+Ozgy
+Ozirisz
+Özlem Tekin
+OzNor
+Öztürk İlmaz
+P´Jays
+Pađen band
+Pačess
+Pacifica
+Pacino
+PACT
+Paddy's All Stars
+Padmé
+Padot na Vizantija|Падот на Византија
+Paediatrician
+Paenil Era
+Pagan
+Pagan Forest
+Pagan Megalith
+Pagan Spirit
+Pagliacci
+Paidi Travma|Παιδί Τραύμα
+Paimonia
+Painout
+Painthing
+Paksi Endre
+Pál Utcai Fiúk|PUF
+Pale Mannequin
+Palm Desert
+Palmetta
+Palmiyeler
+Pamela|Pamela Spence|Pamela Aslı Spence
+Pan Pan|Panayiotis Pantazis
+Panøpsis
+Pan-Ra
+Panacea
+Panda
+Pandemia
+Pandemic
+Pandemic Outbreak
+Pandemonium
+Pandora's Box|P. Box
+Pandrador
+Pangs of Remorse
+Panikk
+Panikos|Πανικός
+Panksapka
+Panna Marzena i Bizony
+Pannónia
+Pannonia Allstars Ska Orchestra|PASO|Panonia Allstar Ska Orchestra
+Pannonium Orchester
+Panos Mouzourakis|Πάνος Μουζουράκης
+Panos Savvopoulos|Πάνος Σαββόπουλος
+Panta Rhei
+Pantelis Dimitriadis|Παντελής Δημητριάδης
+Pantokrator|Пантократор
+Pantommind
+Panx Poutana
+Panx Romana
+Panychida
+Panzerfaust
+Papacoast & The Blinders
+Paperplanes
+Paprika Korps
+Papushka
+Para
+Para Wino
+Paradoks
+Paraf
+Paragon Zero
+Paragoria
+Paraliza Buđenja
+Paralysis
+Paranoia
+Paranoia's Broken Machine
+Paranoid Reverb
+Paranoir
+ParanoisE
+Paraphrenia
+Paraplanner
+Pardon
+Paristetris|Paris Tetris
+Parlag
+Parlament
+Parliament Attack
+Parnaie
+Parricide
+Parthenogenesis|Παρθενογένεσις
+Partia
+Pasărea Rock
+Pascal
+Pasi
+Passengers In Panic
+Passive Aggressive
+Past
+Pasta Machine
+Pasta ZZ|Pasta Zizi
+Paszternák Károly
+Pataky Attila
+Patareni
+Path to Ixtab
+Pathfinder
+Pathologist
+Pathology Stench
+Patologicum
+Patriarcha
+Patriarkh|Патриархъ
+Patrola
+Patron Requiem
+Patrycja Markowska
+Patryk Pietrzak
+Pauk
+Paul Ciuci
+Paul Giuclea|Pășălan
+Paul Prisada
+Păunița Ionescu
+Pavel
+Pavel Bartoň
+Pavel Fajt
+Pavel Váně
+Pavel Zajíček
+Paveu Ostrovsky
+Pavilionul 32
+Pavla Kapitánová
+Pavla Milcová
+Pavlína Filipovská
+Pavlos Pavlidis|Παύλος Παυλίδης
+Pavol Hammel|Pavol Hamel
+Paweł Domagała
+Paweł Jaroszewicz
+Paweł Krulikowski
+Paweł Kukiz|Pawel Kukiz|Paweł Piotr Kukiz
+Paweł Przyborowski
+Paweł Szmajduch
+PAWLIE POIZN|Pavel Čejka|Lil Pawlie
+Pazdera György
+Październik
+Peach Pit
+Pearl In Wine
+Pectus
+Peha|Peha & Karmen Pál-Baláž
+Peki Pele
+Pekinška patka
+Peloma Bokiou|Πελόμα Μποκιού
+pembe
+Pembe Fil
+Pemod
+Pempti Kasta|Πέμπτη Κάστα
+Penitenziagite
+Penny Dreadful
+Penny Lane
+Penthos
+People of the Black Circle
+Pepel in kri
+Pepi Rössler
+Percival
+Percival Schuttenbach
+Perdition
+Père-Lachaise
+Perfecitizen
+Perfect|Perfekt
+Perfect Beauty
+Perfect Faith
+Perfect Mess
+Perfect Symmetry
+Perihelion|Neochrome|Neokhrome
+Pero Defformero
+Perper
+Perpetium Mobile
+Perseas Rizos
+Persecutory
+Persecvtor
+Persona Grata
+Persona Non Grata
+Personal Insult
+persons from porlock
+Perterricrepus
+Perunica
+Perunwit
+Perversist
+Perversity
+Peshata
+Pessimist
+Peter Bič Project
+Peter Blaise
+Peter Lipa|Peter Löwy
+Peter Nagy
+Peter Pan
+Peter Slavov|Петър Славов
+Péterfy Bori & Love Band
+Petia Buiuklieva|Петя Буюклиева
+Petit Nuage Noir
+Petr Fiala
+Petr Hošek|Blackie
+Petr Janda
+Petr Kolář
+Petr Košťál
+Petr Novák
+Petr Spálený
+Petra Janů|Jana Petrů
+Petrale
+Petrit Augustini|Aeternus
+Petrol
+Petros Christo|Petros Christodoulidis|Petros Christodoylidis
+Petros Theotokatos|Πέτρος Θεοτοκάτος
+Petros Tserpelis
+Peyk
+Phantasma
+Phantasmagoria
+Phantom Mistress
+Phedora
+Phil Shöenfelt & Southern Cross
+Philadelphia
+Philosophers
+Phlebotomy
+Phoenix|Transsylvania Phoenix|Formația Phoenix
+Phoenix RT
+PHOS|ΦΩΣ
+Phosgene Girls
+Phrenia
+Phuturoid
+Pičke Vrište
+Piersi|Piersi & Kazik Staszewski|Kukiz i Piersi
+P.I.F.|Patriots In Fashion
+Pigs Parlament
+Pigsty
+Piknik
+Pilich Und Funk
+Pilli Bebek
+Pilot Voyager
+Piloti
+Pilsner Oiquell
+PIN
+Pinhani
+PINHOLES
+Pinkroom
+Pinn Dropp
+Pio|Piofli|divin0
+Piołun
+Piorun
+Piotr Bajus
+Piotr Banach
+Piotr Bukartyk
+Piotr Bukowski
+Piotr Cugowski
+Piotr Kozieradzki
+Piotr Lisiecki
+Piotr Martuś
+Piotr Łojek
+Piotr Rogucki|Roguc
+Piotr Łukaszewski
+Piotr Weltrowski
+Piotr Wiwczarek|Peter|Piotr Paweł Wiwczarek
+Piotr Zander
+Pipes and Pints
+Pips, Chips & Videoclips
+PiR2|ΠR2|TTR2
+Piramis
+Pirates of the Pubs
+Piss Crystals
+Pissed Cunt
+Pisstolero
+Pistol cu capse
+Pisuar
+Pitch Black Process
+Pitohui
+Pivo
+Plaga
+Plagiat199
+Plague
+Plague Bearer
+Plague Called Humanity
+Plague Patrol
+Plague Porter
+Plane Parades
+Planet of Zeus
+Planetdamage|Planet Damage
+PlanetNone
+Planleft
+Plàsi
+Plastic Flowers
+Plastika
+Plata o Plomo
+Plateau
+Platon Karataev
+Plava Trava Zaborava
+Plavo
+Playground Noise
+Playgrounded
+Please the Trees
+plein de vie.
+Pleń
+Pleroma
+Plexis
+Pliš
+P.L.J. Band
+Plug&Play
+Plug'n'Play
+Plus Mínus|Plusminus
+Pluto
+PMG Kolektiv
+P.M.S.
+PNDC
+Pneuma
+PNS
+Po' metra crijeva
+Pocket Palma|Side Project
+Poduene Blues Band|Подуене блус бенд
+Podwórkowi Chuligani
+Poem
+Poerocks
+Poesis|Grupul Poesis
+Poetrip|oana & banda
+Pogavranjen
+Pogodno|Pogodno gra Fochmann'a
+Pogotowie Seksualne
+Pogrzebion
+Poguba
+Pohřební kapela
+Pohromadě na přehradě
+Poison Heart
+Poison Ivy
+Poker Face
+Pokle
+Polanie
+Polaroid Buffalo Club
+Polemic
+Poli Genova|Поли Генова|Poli Plamenova Genova
+Polish Metal Alliance
+Poll
+Pomaranča
+Pomelo Chess Society
+Pomroe
+Pondělníci
+Ponoćni kauboj
+Pop Design
+Pop Mašina
+Poparzeni Kawą Trzy
+Popiół
+Popioły
+Poppy Seed Grinder
+Popravcí Vrch
+Porcelain Dancer
+Porenut
+Porky Vagina
+Porno Club for Whores in Bohemia
+Pornografia
+Poroniec
+Porphyria
+Porto Morto
+Poslednja igra leptira
+Posslust
+Post-It
+Post Lovers
+Post Regiment
+Postcards From Arkham
+Postea
+Poster-iti
+Postmortal
+Pothead
+Potop
+Potty Umbrella
+Power Crue
+Power Flower
+Power of Trinity
+Power Plant
+Powerdrive
+Požár mlýna
+Pozvakowski
+Prąd
+Pragu' De Sus
+Prague Conspiracy
+Prague Ska Conspiracy
+Praise the Sun
+Praselizer
+Prav
+Prawda
+Prawe Skrzydło
+Prawo Do Jazdy
+Pražský výběr|Pražský Výběr Michaela Kocába|Elektrovox
+Predmestje
+Pregnant Whale Pain
+Preludium
+Premier
+Presing|Pressing
+Prezrti
+Priessnitz
+Priesticide Lust
+Primal Cult
+Primarna
+Primeval Mass
+Primitive Dread
+Prince of Lilies
+Principality of Hell
+Prins Obi
+Prismojeni profesorji bluesa
+Privateer
+Prizma
+PRL
+Prljavi Inspektor Blaža I Kljunovi
+Prljavo kazalište
+Pro Arte
+Pro Musica
+proAge
+Problemi
+Proces
+Procesor Plus
+Process
+Proch
+Próchno
+Proconsul
+Prodigal Earth
+Profanum
+Profeci
+Profesor Lefebvre
+Profili Profili
+Proghma-C
+Prognan
+Prognózis
+Progres 2
+Progres-Pokrok
+Progresiv TM
+Progress of Inhumanity
+Prohod
+Proin Stylitis
+Project Arcadia
+Projekt LR
+Projektil
+Proklet
+Prokurator
+Proleće
+Proletariat
+Proletaryat
+Proleter
+Prometheus
+Pronic Zanic
+Propaganda
+Prophecy
+Prorok
+Prosector
+Prosectura
+Prospect
+Protean Shield
+Protein
+Protest
+Protheus|Jan Macků
+Proudpilot
+Prouza
+Proviđenje
+Provokacija
+proxzi|Kacper Maciej Kolan
+Prozac Cyber
+Prúdy
+Prügelknabe
+Průmyslová Smrt
+Pry
+Prząśniczki
+Przyzwoitość
+P.S.
+Psevdanor
+Psí vojáci
+Psihomodo Pop
+Psofioi Korioi|Ψόφιοι Κοριοί|Psofii Korii
+Psy Wojny
+Psycada
+Psychedelic Source Records
+Psychedelic Trips to Death
+Psycho Choke
+Psycho Mutants
+Psycho Symphony
+Psychocukier
+Psychoformalina
+Psychomafia
+Psychonaut
+Psychoneurosis
+Psychoparadox
+Psychopath
+Psycorepaths
+Psycrence
+Psyhoes
+Psylocybia
+Ptaky
+Pudding Fields
+Püdelsi
+Puding pani Elvisovej
+Pudzian Band
+Pukla bruka
+Pulczesar
+Punched Orange
+Punčke
+Punishment
+Punk Floid
+Punk Funk Genius
+Punto
+Pure
+Pure Impact
+Purnama
+Purple Caravan
+Purple Dino
+Purple Overdose
+PurpleHaze Ensemble
+Pustki
+Pustota
+Puta Volcano
+Putred
+Putrefied Genitalia
+Putrefilth
+Putrid Evil
+P.V.J.S.
+Pyopoesy
+Pyorrhoea
+Pyx Lax|Πυξ Λαξ|Pu3La3
+QSS
+Qualia and the Five Ancestors of the Great Maryland Kingdom
+Quantum Drive
+Quasarborn
+Queens of Everything
+Quercus
+Quidam
+Quiet Quiet Quiet|Quiet³|Quietquietquiet
+Quimby
+Quo Vadis
+Quod Massacre
+Quorum
+QWiFF
+R06
+RABB
+Rabies
+Racija
+Rade Šerbedžija
+Radiation
+Radical din val
+Radical Noise
+Radics Béla
+Radim Hladík
+Radio Zoo
+Radnička Kontrola
+Radogost
+Radojka Šverko|Radoyka|Radojka
+Radomir Mihajlović|Točak
+Rafał Matuszak
+Rafał "Rasta" Piotrowski
+rafael
+Rafal
+rag
+Rag Dolls
+Rage of Romance
+Ragehammer
+RagenHeart
+Rager
+Raggafaya
+Raggradarh
+Raging Death
+Raiders of the Lost Arcade
+Rain Delay
+Raincarnation
+Raining Pleasure
+Rainyard
+Raizing Hell|Razing Hell
+Rajko Kojić
+Rakı
+Rale
+Rallia Christidou|Ραλλία Χρηστίδου
+Ramchat
+Ramirez
+Ramzes & the Hooligans
+Rani mraz
+Ransom Call
+Raped Valkyrja
+Rapid Force
+Rapture
+Rareș Bîrsan|Ryan Miller
+Rascal
+Rascal Whack
+Rashit
+Rat Boys
+Ratatam
+Rattlesquad
+Raven Woods
+Ravencult
+Ravendusk
+Ravenmoon Sanctuary
+Raw Deal
+Raw Plastic
+Raw Poison
+Raw Silk
+Răzbunare
+Razlog ZA
+Razor 88|Razor
+Razvalina
+Reactor
+Reactor7x|Reactor 7X
+Realita
+Realm of Algol
+Realm of Wolves
+Realma
+Realms of Chaos
+Reanimator
+Reason
+Rebeka
+Rebizandt
+Reborn
+Reconvalescent
+Recrimination
+Recydywa
+Red Baron Band
+Red Crap
+Red Five Point Star
+Red Frame
+Red Hot Chili Peppers Revival
+Red Mist
+Red Qua
+Red Scalp
+Red Sun
+Red Union
+Redakcja
+Redd
+Redemptor
+Redenik
+Redeye Caravan
+Redrum
+REDZED
+Reek of Shits
+Rees
+Reflection Black
+Reflections of Internal Rain
+Reflex
+Reflexion
+Reflexy
+Refore
+Refrend
+Refuser
+Regressverbot
+Regret the End
+Regulus
+Rehearsed Dreams
+Rei's Kisses|Rei Starkiss
+Rejestracja
+Rejuvenation
+Release The Long Ships
+Released Anger
+Remain in Light
+Remedy
+Remek
+Remmirath
+Remnants of Flesh
+Rendez-Vous
+Renton
+Repetitor
+Replica
+Replika
+Replikas
+Repression Release
+Reptilians From Andromeda
+Republic
+Requiem
+Rés
+Res Nullius
+Residuos Mentales
+Reșița Rocks
+Rest in Dust
+Rest in Haste
+Resurgency
+Reszta Pokolenia
+R.E.T.
+Retorsion
+Retro School Band
+Retrospective
+Return to Innocence
+Revenge
+Reverend Hellbastard
+Reverz Park
+Révész Sándor
+Review|Ревю
+Revive
+Revolted Masses
+Revolucja|Jacek Dewódzki & Revolucja
+Rewizja
+Rex Ilusivii
+Rezerwat
+Rezonansa
+Rezystencja
+Ørganek|Organek
+Rh+
+Rhetorica
+Rhodium
+Rhythm Sophie|Sophie
+Ria
+RIAD|Riad Charawani
+Ribbons Of Euphoria
+Ribogzi
+Richard Müller|R.Müller|Maly princ
+Richard Scheufler
+Richter Band|Pavel Richter Band
+Ricsárdgír
+Riddle of Meander
+Riff
+Riff Driven Mammoth
+Rifftree
+Rififi|Ριφιφί
+Rift Away
+Right?
+Rigma
+Ringišpil
+Ringlorn
+Riot Monk
+Ripping Wounds
+Risabov
+Rise Die Repeat
+Rise of Day
+Risen Siren
+Rising Dream
+RIT
+Ritam nereda
+Rites of Daath
+Ritual Lair
+Ritual Spell
+River Flows Reverse
+River of Lust
+River of Stone
+Rivers Like Veins
+Road
+Roadhog
+RoadkillSoda|Roadkill Soda
+Roata
+robe
+Robert Chojnacki
+Robert Gawliński
+Robert Janson
+Robert Kasprzycki
+Robert Kropop
+Robert "Litza" Friedrich|Robert Friedrich
+Robert Pieculewicz|Steve Allen
+Robert Srzednicki|Robert Srzedniccy
+Robin and the Backstabbers
+Robo Grigorov
+Robo Simko
+Robotek|Goran Atanasovski
+Roboti|The Roboti-Five Up|VIS Roboti
+Rochelle, Rochelle
+Rock the Opera
+RockA
+Rockabella
+RockBand
+Rocket Bunny
+RockING
+Rockstars Not Dead
+Rocktenors
+Rodama|Ροδάμα
+Rodes|Ρόδες
+Rodion G.A.
+Rodion Roşca|Rodion Ladislau Roşca
+Rodoljub Vulović|Роки Вуловић|Roki Vulović
+Rodus Merte
+Rok Agresori
+Rok mašina
+Rok'n'Band
+Roland KAROSI|KAROSI Roland|KAROSI
+Rollin' Dice
+Rolls Frakció|"R" Frakció|D. Nagy és a Frakció
+ROLO
+Roman Dragoun
+Roman Horký
+Roman Kostrzewski|Roman Ryszard Kostrzewski
+Romanticii
+Romantične Boje
+Romantikus Erőszak
+Rómeó vérzik
+Romuald i Roman
+Romuald Lipko
+Roncsipar
+Ronit Bergman
+Room of the Mad Robots
+Roots Cafe
+Rootwater
+Rope
+Rope in Forest
+Rosa Nocturna
+Rosa Parks|Roza Parks
+Rosary
+Rosegarden Funeral of Sores
+Roses of Thieves
+Rosey Blue
+Rosk
+Roșu și negru
+Rotary
+Rothadás
+Rotheads
+RoToR
+Rottenatomy
+Rottin' Green
+Rotting Flesh
+Rous
+Routes
+Routes of Neptune
+Rovnou Chodbou
+Roxa
+Roy & Ádám
+Rozbujane Betoniary
+Róże Europy
+Rozpor
+Rózsaszín Bombázók
+RSC
+RSM
+Rubens
+Rubicon
+Rubik's Cube
+Rubufaso Mukufo
+rubycone
+Rudá Lůza
+Rudán Joe
+Rudé Kostry
+Rudi Bučar
+Ruin of Hedonism|Slavigrom
+Ruined Families
+Ruinissimple
+Rum Smugglers
+Run Over Dogs
+Runaway Devils
+Rundek & Ekipa
+Runeshard
+Runika
+Rush to Relax
+Rushi Vidinliev|Руши Видинлиев|Rushi Videnliev
+Rusted Brain
+Rusted Teeth
+Rusty Bonez
+Rusty Head
+R.U.T.A.|Ruch Utopii, Transcendencji, Anarchii|Reakcyjna Unia Terrorystyczno Artystowska
+Rutka Laskier
+Ružno Pače
+Rúzsa Magdolna|Magdi Rúzsa|Rúzsa Magdi
+Rybičky 48
+Ryszard Olesiński
+Ryszard Riedel
+Ryszard Sygitowicz
+Ryszard Tymański|Tymon Tymański|Ryszard Waldemar Tymański
+Ryvertone
+rzeczy niepokój
+-S-
+Sławomir|Sławomir Paweł Zapała
+Sławomir Łosowski
+Sławomir Wolski
+S-Modell
+Słodki Całus Od Buby
+Słowa We Krwi|Slowa We Krwi
+Sørgelig
+S vremena na vreme
+Saade
+Saatleri Ayarlama Enstitüsü
+Sabhankra
+Sabrax|Alexander Petrov
+SACHER
+Sacral Rage
+Sacramental Blood
+Sacred Blood
+Sacred Outcry
+Sacrilegium
+Sacrimonia
+Sacrimony
+Sacriversum
+Sacro
+Sacrum
+Sad
+Sad Wings
+Saddayah
+SadDoLLs|Sad Dolls
+Sadhus: The Smoking Community
+Safak Serez
+Šaht
+Saiga
+Saint Nicotine
+SAINT VENGEUR
+Saints & Sinners
+Šajzerbiterlemon
+Sakareller
+Sakatat
+Sakin
+Sakis Boulas|Σάκης Μπουλάς
+Sakis Dovolis Trio
+Salamandra
+Salieri
+Salto
+Saltus
+Salut
+Salvia
+Sam
+Šamanovo zboží
+Sami
+Samm734|Samuel Leško
+Sammath Naur
+Samokhin Band
+Samomor
+Samotar
+Samrt
+Samsara
+Samsation
+Samuel Baron
+Samuel Blues
+San Di Ego
+sanah|Ayreen|Zuzanna Irena Jurczak
+Sanatorium
+Sanctorum
+Sanctuar
+Sanctus Hexe
+Sanctus Iuda
+Sandaless
+Sandbreaker
+Sándor Cziránku
+Sane
+Sangre Eterna
+Sanity
+Sanity Control
+Sanjalice
+Šank Rock|Shank Rock|Šankrock
+Šanov|Šanov 1|Šanov I.
+Sapık İnek
+Sapma Payı
+Sara Chmiel-Gromala
+Sara Renar
+Saratan
+Sarcasm
+Sarcastic
+Sarcastic Terror
+Sarcoma
+Sarhan Kubeisi
+Šarijanata
+Sarinvomit
+Saritap
+Sarmalele reci
+S.A.R.S.
+Sarvari
+Saša Radulović|Saša Novak Radulović
+SAT Stoicizmo
+S.A.T.A.N.
+Satan Panonski
+Satanchist
+Satanic Army
+Satanic Legion of Death
+Satan's Rejects
+Satan's Wrath
+Satellite
+Satellite Beaver
+Satellites
+Sator Marte
+Satorinaut
+Saturn Bar
+Satyr
+Sauer Adler|Säure Adler
+Sauerkraut
+Saule
+Sauron
+Sautrus
+Savana
+Savaoth
+Savoy
+Savra ton vasilikon dromon|Σαύρα των βασιλικών δρόμων
+Savura
+Sax
+Say Why
+Scabbard
+Scaffold
+Scampolo
+Scar of the Sun
+Scar Process
+Scaramanga
+Scarecrow
+Scarlet
+Scarlet Aura
+Scarlet Moon
+Scenery
+Sceptic
+Schaderian
+Schema
+Schimbul 3
+Schismatic
+Schismopathic
+Schistosoma
+Schizma
+Schröttersburg
+Ścianka
+Science Killer
+Ścigani
+Scoria
+Scream Maker
+Screaming dEAD Balloons
+Scuffy Dogs
+Scysja
+Scythe
+Sea Vine
+Seaborn
+Sead Lipovača
+Seagulls Insane and Swans Deceased Mining Out the Void
+Sear Bliss
+Seas on the Moon
+Seasonal
+Šeban & Rózsa & Buntaj
+Sebastians
+Sebastien
+Sebia
+Şebnem Ferah|Şebo
+Second Age
+Seconday
+Secret Illusion
+Secret Postcards
+Sect
+Sectesy
+Section Brain
+Sector Illusion
+Sedat Gülcü
+Sedem Minút Strachu|7MS
+Sedes
+Sedmina
+Seduce The Heaven
+See You In Hell
+Seedium
+Seeing Sunrise
+Seer of the Void
+Seine
+Sekhmet
+SEKRECY
+Seksendört|Hacettepe|Grup 84
+Selaterion
+Selbstmord
+Selection
+Selefice
+Self-Hatred
+Selim Işık
+Selimhan Kalkan
+Seljačka Buna
+Sell Out
+Selofan
+Semen of the Sun
+Semmi Komoly
+Semnal M
+Semper Mors
+Sena Şener
+Senata Fox
+Senator
+Sencezium
+Sendwitch
+Senki
+Senshi
+Separated Skies
+Sephiroth
+Sépie Z Hor
+Sepsis
+September
+Septica
+Septicemia
+Septuagint
+Ser Un Peyjalero
+Serdar Ateşer
+Serement
+Serenity Broken
+Serhat
+Serkan Çağrı
+Serkan Çeliköz
+Serkan Özgen
+Serotonin Zero
+Serpent Noir
+Serpent of Old
+Serpentine
+Serpentine Creation
+Sestatee|Sebastian Swigon
+Seth|Patryk Dominik Sztyber|He got issued
+Seth.Ect
+Seven
+Seven Mouldy Figs
+Seven That Spells
+Sevengill
+Seventh Passion
+Seventh Station
+Severals
+Severus
+Sevi
+Sex Action
+Sex Pula Pistol|SEXPULAPISTOL|SPP
+Sexbomba
+Sexepil|Sex-E-Pil
+Sexit
+SexMag
+Sexycutts
+Sfinx
+Shade
+Shaderwan Code
+Shadow in the Darkness
+Shadow Universe
+Shadow Warrior
+ShadowIcon
+Shadowmass
+Shadows Land
+Shagreen
+Shakin' Dudi|Ireneusz Dudek
+Shambless
+Shamrock
+Shards Beneath My Skin
+Sharp Ties
+Sharzall
+Shatter
+Shattered Hope
+Shayd|Krystian Chorążewicz
+She
+She Loves Pablo
+She Tames Chaos
+Sheeva Yoga
+Shell Beach
+Shellwoy
+Shibalba
+Shine
+Ship o Fools
+Shiptarian Darkness
+Shit Infested Roach Human Carcass
+Shizophrenia
+Shock Absorber
+Shodan
+Shoplifters
+Short Reports
+Shout
+Shpat Kasapi
+Shrapnel
+SHTOS
+Shut Up
+Siax
+Sicitur Adastra
+Sick Destroyer
+Sick Sinus Syndrome
+SickBreed
+Sickening Horror
+Siculicidium
+Siddhartha
+Siddhi
+Sideral
+Siderean|Teleport
+Sidney Polak|Jarosław Polak
+SIDrip Alliance
+Sierść
+Sifon
+Sigismund
+Sigmatropic
+Signal|Сигнал
+Signal Lost
+Signum Regis
+Signum Triste
+Sikasa
+Sikter
+Silence
+Silence and Agony
+Silent Island
+Silent Oath
+Silent Winter
+Silente
+SILENTlive
+Silikon Fest
+Silkof Grove
+Sillyboy's Ghost Relatives
+Siluete
+Silûetler
+Silva Nigra
+Silvam Obscurum
+Silver Rocket
+Silver Samurai
+Silver Touch
+Simargal
+Simplify
+Sin of God
+Sinan Erkoç
+Sincarnate
+Sincron
+Sinestezija
+Sing Sing
+Siniša Vuco|Vuco
+Sink
+sinks
+Sinners Moon
+Sinus
+Sirens Chant
+Sirrah
+Sishiva
+Sistematsko uništavanje sistema
+SitiS
+Sitzpinker
+Siva Six
+Six Degrees of Separation
+Six Is the God's Number
+Six Pack
+Six Steps Above The Earth
+SiXforNinE
+Sixteen
+SKAGS
+Skampararas
+Skankan
+Skary Face
+Skarz
+Skawalker
+Skiba|Krzysztof Skiba
+Skinny Patrini
+Škofja Loka
+Skogen
+Skon
+Skore
+Skorpió
+Skowyt|Akowyt
+Skrol
+Skroń
+Škrtice
+Skubas|Sqbass|Radosław Skubaja
+Skullbong
+Skulld
+Skullthrone
+Skunx
+Skwar
+Škwor
+Sky Hook
+SkyEye
+Skyfar
+Skylia
+SL Theory
+Slaktgrav
+Slalom
+Slamó
+Slamovits István
+Slashing Death
+Slať
+Slaughter
+Slaughterday
+Slaughtered Priest
+Slaughtergrave
+Sláva Kunst Orchestra
+Slavcho Nikolov|Славчо Николов
+Slavebreed
+Slavecrushing Tyrant
+Slávek Janoušek
+Slavi Trifonov & Ku-Ku Bend|Слави Трифонов и Ку-Ку Бенд
+Slavko Ivančić|Slavoljub Ivančić
+Slavland
+Slavogorje
+Sleazy RoXxX
+Sleazy Sweet
+Sleep Summit
+Sleepin Pillow
+Sleepstream
+Sleepyheads
+Slight Layers, Predictions
+Slikna
+Slng|Сленг
+Slniečko
+Slobodná Európa|Slobodka
+Slon in Sadež
+Slotergreiv
+Slother
+Slough of Despair
+Slovenska gruda
+Slow Erase
+Slug Salt Lava
+Slund
+Sluníčko
+Slut
+SLZA
+Smacked
+Smak
+Smallman
+Smar SW
+Smartxbomb
+Smashed Face
+Smashing Dumplings
+Śmierć Kliniczna
+Smile
+Smiley|Andrei-Tiberiu Maria|Andrei Maria
+Smirenie
+Smoke
+Smoke Rites
+Smokedown
+Smokes of Krakatau
+Smokin Dame
+Smola a Hrušky
+SMRT
+Snøgg|Black Trail|█████████████
+Snails|FurioSnails
+Snajper
+Snake Eater
+Snake Eyes
+Snake Thursday
+Snakebite
+Snakeheart
+Sněť
+Snovi
+So Slow
+Social Reject
+Social Scream
+Socos
+Socrates Drank the Conium
+Sodality|Sodalicja
+Soffi
+Soil
+Sokoli
+Sokólski|Grzegorz Sokólski
+Solar Trip
+Solar Yeti
+Solarfall
+Solaris
+Solaris Fusion
+Solfernus
+Solipsism
+Solis in Antris
+Solitary Sabred
+Solitude
+Solomon Bob
+Sóma
+Somanaut
+Something's Wrong
+Somló Tamás|Tamás Somló
+Somniate
+Somnus Aeternus
+Somrak
+Son Feci Bisiklet
+Son of a Lizard|Pijo
+Sonar
+Sonar Blips
+SONAST!C
+Sonata Antartika
+Sonatic
+Sonic Entity
+Sonic Noir
+Sons of a Witch
+Sons of Hades
+SOOKArag
+Söralátét
+Sorath
+Sordid Pink|Destiny Potato
+Sores
+Sorrowful Angels
+Sorrows Path
+Sorry...
+Sorry Boys
+Sotiris Lagonikas
+Soul Collector
+Soul Massacre
+Soul Sacrifice
+Soulcarrion
+Soulskinner
+Soulsteal
+Soulwave
+Sound Pollution
+Soundforged
+Sounds Like the End of the World
+Soundtruck
+South of No North
+Southern Comfort
+Southern Special
+Southpaw
+Sovrag
+Sözer Sepetçi
+Space Blanket
+Space Cadet
+Space Eater
+Space Needle
+Space Rhino
+Space Slavery
+Spacement
+Spaceslug|Space Slug
+Spada
+Spalni Mesta|Спални Места
+Sparagmos
+Spasm
+Spear of Teuta
+Special Providence
+Species
+Spectra Noir
+Spectral
+Spectral Corruption
+Spectral Lore
+Speculum
+Speechless
+Speedblow
+Spektar
+Spektrvm
+Spenót
+Sperm of Mankind
+Sphere
+Spider's Web
+SPIN
+Spínací Špendlík
+Spinal Cord
+Spineless Fuckers
+Spinners
+Spions
+Spiral
+Spiral Meth
+Spiralmaze
+Spirit of 84
+SpiritBell
+Spiritual Pyrotechnics
+Spitalul de Urgență
+Spitfire
+Spitfish
+Splendor
+Splin
+SPOIWO
+Spooko
+SPRAY
+.springofdrownedpanda.
+SPS
+Spüolus
+Sputnici
+Spyridoula|Σπυριδούλα
+Squash Bowels
+Srđan Branković
+Srđan Jul
+Srce
+Srd
+Srebrnite Grivni|Сребърните Гривни
+Srečna mladina
+Srogość
+SS-20
+S.S.F.
+St. Mincer
+Stabos
+Staffa|Stanislav Vasilev
+Stagnation Is Death
+Stahlgeist
+Stainless Steel
+Stains of Amber
+Stamatis Ioannou|Σταμάτης Ιωάννου
+Stamatis Mesimeris|Σταμάτης Μεσημέρης
+Stan Borys
+Stan Miłości i Zaufania
+Stan Oskarżenia
+Stand Your Ground
+Stangarigel
+Stanioli|Станиоли
+Stanislav Procházka
+Stanislav Slanev|Стенли|Stanislav Slanev - Stenli
+Stanislav Trifonov|Слави Tрифонов|Slavi Trifonov
+Star Mace
+Star Queen
+Stara Rzeka
+Stardrive
+Stardust
+Stare Dobre Małżeństwo|Stare Dobrze Małżeństwo|SDM
+Starless Void
+Starsabout
+Start|Старт
+StartTheMonkey
+Stary Las
+Starzy Singers
+State Urge
+Stathis Drogosis|Στάθης Δρογώσης
+Statico
+Statues in Motion
+Stavros Logaridis|Σταύρος Λογαρίδης
+Steamroller Assault
+Steel Anchor
+Steel Arctus
+Ștefan Bănică, Jr.
+Stefan Certic
+Stefan Petanovski
+Stefan Sendecki
+Stefan Valdobrev|Стефан Вълдобрев
+Stefanos Rokos|Στέφανος Ρόκος
+Stelios Anatolitis|Στέλιος Ανατολίτης
+Stelios Rokkos|Στέλιος Ρόκκος|Stelios Rokoò
+Stelios Vrachiologlou|Στέλιος Βραχιόλογλου
+Stella|Σtella|Stella Chronopoulou
+Stellar Serenity
+Stellvris
+Stench of Virginity
+Step
+Stepan Project
+Stereomilk
+Stereosister
+Steve Sniff|MentalSniff|David Kůs
+Stevie Whisper
+Stheno
+Stidljiva ljubičica
+Stigma
+Stigma '90|Στίγμα '90
+Stigmata Diaboli
+Stijene
+Still Dusk
+Stillborn
+Stillborn Virtue|Davidian
+Stíny plamenů
+Štirje pravi dedci
+Sto % bawełny
+Sto zvířat|Sto Zivrat
+Stoker
+Stolen Lives
+Stone Age Mammoth
+Stone Cream
+Stone Cult
+Stone Fixion
+Stone Heart
+Stone Leaders
+Stone Sober
+Stonebride
+Stonebringer
+Stoned Jean
+Stoned River
+Stoned Spirit
+StoneDaze
+Stonehenge
+StoneLight
+Stonerror
+Stonila
+Stonus
+Storm
+Strachy na Lachy|SNL|Grabaż i Strachy Na Lachy
+Strafi|Στράφι
+Strahor
+Straight Hate
+Straight Jackin
+Straight Mickey And The Boyz
+Straighthate
+Strajk
+Strajkacki Odbor|Штрајкачки Одбор
+Stranci
+Stranded in Dog City
+Strandhogg
+Strange Clouds
+Strangers In My House
+Stratégia
+Strawberry Pills
+Stray Dogg
+Stray Gods
+Stray Radio
+Stray Train
+Street Terror
+Strefa Zagrożenia
+Strelnikoff
+Streptococcus Pyogenes
+Stress
+Stribog
+Strider
+Stridulum
+Strigoi
+String Demons
+Stripeless Zebra
+Strive for More
+Stroggylo Kitrino|Στρογγυλό Κίτρινο|Strollulo Kitrino
+Stromboli
+StrommoussHeld
+Stronghold Guardian
+Strychno|Στρύχνο
+Strzępy
+Stubborn
+Stuka
+Stula Rock
+Stupor
+Stutthof
+Stvannyr
+Stworz
+Stygian Oath
+Stygian Path
+Suat Armağan Koçak
+Suat Soyyiğit
+Subfire
+Subject Lost|Moonspotter|Petr Adamec
+Sublunar
+Subscale
+Subscribe
+Subterfuge
+Subterraneans
+Suchotnik
+Suffer Age
+Suffer Yourself
+Suffering Astrid
+Suffering Mind
+Suffocate
+Sufle
+Sugar Factory
+Sugar for the Pill
+Sugarloaf
+Suicide
+Suicidium
+Sulferon
+Sülfür Ensemble
+Sulphuric Night
+Sumptuastic
+Sun of Nothing|Son of Nothing
+Sunburst
+Suncokret
+Šund
+Sundrinker
+Sunflower Caravan
+Sungazers
+sun.has.cancer
+Sunnata
+Sunny Baldzi|Sunny Μπαλτζή
+Sunrise
+SunS
+Sunset in the 12th House
+Sunshine
+Sunsin
+Sunwheel|Sunweed
+Super Girl & Romantic Boys
+Super Grouper
+Super s karamelom
+Super Stereo
+Super Vintage
+Superbutt
+Supergroup
+Superhiks
+Supermarket
+Supermoon
+Supernaut
+Supernem
+SuperPuma
+Supershooters
+Supersoul
+Superstition
+Support Lesbiens|Support Lesbians
+Supremacy
+Supreme Lord
+Supreme Void
+SUR
+Sur Austru
+Sûr Solo Project
+Surface
+Surgical Dissection
+Surma
+Surowa Generacja
+Survolaj
+Susy
+Šutnja
+SUTON
+Svar
+Svarog
+Svartalfar
+Svarte
+Svartgren
+Svartulven
+Švehlík
+Svet
+Svině!
+Svoid
+Swamp
+Swamp Dukes
+Swarm
+Sweet Noise
+Sweety Kitty
+Świat Czarownic
+Świetliki
+Switchface
+Swordfishtrombones
+Swordsman
+Sylvanshine
+Sylvester Levay|Levai|S. Levai
+Symbiosis
+Symbolic
+Symfobia
+Symforia
+Symphonity
+Symphony of Death
+Symphony of Symbols
+Symphress
+Syn Ze Șase Tri
+SYNAPSE
+Synchropath
+Syncopy
+Syndrom Paryski
+Syndrom Samazvanca
+Synitheis Ypoptoi|Συνήθεις Ύποπτοι
+Synkopy 61
+Synteleia
+Synthetic Blast
+Synthetic Scar
+Synthetiki|Συνθετικοί
+Syrgjyn
+Syridas
+Syrius
+Syrius Legacy
+Sytris
+Szabó Balázs Bandája
+Szabó Eszter
+Szabó Leslie
+Szekeres Tamás|Szekeres Tamás Kálmán|Tamás Szekeres
+Szelest Spadających Papierków
+Szepty i krzyki|INNI, Projekt LR|iNNi & Projekt LR
+Szfinx
+Sziámi
+Szíjártó Zsolt
+Szinetár Dóra
+Szklane Oczy
+Sznur
+Szörényi Levente
+Szörényi Szabolcs
+Szron
+Sztorm 68
+Sztywny Pal Azji
+Szwadron 97
+Szymon Wydra
+Szymon Wydra & Carpe Diem
+Tını
+ta Fota pou svinoun|Τα φώτα που σβήνουν
+Ta paichnidia tou Iliou|Τα παιχνίδια του Ήλιου
+Ta Xylina Spathia|Τα Ξύλινα Σπαθιά|Ta Xulina Spathia
+Tabu
+Tabula Smaragdina
+Tachion-X
+Tadeusz Woźniak
+Tagma
+Taine
+Taje skal
+Takáts Tamás Blues Band
+Take The Tides
+Takis Barbagalas
+Tako
+tale of diffusion
+Tales of Dark
+Tales of Evening
+Tales of the Old
+Taleteller
+Talha Kaya
+Talisman
+Talitha Qumi
+Talking Pictures
+Talkshow
+Tamam Shod
+Tamás Geza Albert
+Tamás Vastag
+Tampon
+Taner Öngür
+Tango With Lions
+Tangra|Тангра
+Tania Kikidi|Τάνια Κικίδη
+Tanja
+Tankcsapda|Tanktrap
+Tankman
+Tankograd
+Tapetum Lucidum XIX
+Țapinarii
+Tár
+Taraban
+Taranis
+Tardive Dyskinesia
+Tarifes Nomades
+Tarkan Çakır
+Tárkány Művek
+Tarpan
+Tartarum|Khrysaor
+Tartarus Depth
+Tasos Grous|Τάσος Γκρους
+Tass
+Tata Bojs|Tatabojs
+Tatiana Stepa
+Tatir
+Tátrai Band
+Tátrai Tibor
+Taurus EX-T 25 75 82
+TÁVOL
+Taxi
+Taxi Caveman
+Taylor
+T.B. Tračeri
+TBA
+TBGISO
+tcheichan
+TDK|ТДК
+Te|Те
+Tea Break
+Team
+Tears of Styrbjørn
+Teatro fatal
+Tedd Deireadh
+Teenage Lobotomy
+Teens
+teepee
+Teeth Like Knives|Wayne Goodchild
+TEETO
+Tehace
+Tekno
+Telefon
+Telegram
+Telemama
+Telex
+Telma
+Temniak
+Temnohor
+Temora
+Temple Desecration
+Temple of Decay
+Temple of Evil
+Temple of Gnosis
+Temple of Katharsis
+Temple of the Mist
+Tenants
+Tenebres
+Tenebris
+Tengri
+Tengs Lengs
+Teraborsuk|Dynamix
+Tereskova
+Tergum Ambulare
+Termites|Τερμίτες
+Termiti
+Terra Tenebrae
+Terrapin
+Terravore
+Terrestrial Hospice
+Terrific Sunday
+Terrordome
+Terrordrome
+Terrorfront
+Terrörhammer
+Teška industrija
+Tęskno
+Tesstimony
+Test
+Testimony
+Testor
+Tet
+Teth
+Tezaura
+Thalarion
+Thalassa
+Thalidomide
+Thanasis Dzingovic|Θανάσης Dzingovic
+Thanasis Gkaifyllias|Θανάσης Γκαϊφύλλιας
+Thanasis Papakonstantinou|Θανάσης Παπακωνσταντίνου|8anashs Papakwnstantinou
+Thanatonaut
+Thanos Anestopoulos|Θάνος Ανεστόπουλος
+Thaw
+The 4 Levels of Existence|Τα 4 Επίπεδα της Ύπαρξης|Ta 4 Epipeda tis Yparxis
+the abyss inside us|Nikos Togaridis
+The Adekaem
+The Agony
+The Amsterdams
+The Anal Treatment XXX-Perience|ATXXX
+The Ape Collective
+The Aphotic Strain
+The Atavists
+The Away Days
+The Ayılar
+The Babies
+The Bambi Molesters|Bambi Molesters|The Bambi Molestors
+The Band LINE
+The Bayonets
+The Beast Within
+The Beat Fleet|T.B.F.
+The Beatles Revival
+The Bedlam
+The Beggars|Οι Ζητιάνοι
+The Biebers
+The Bill
+The Bill / Zmaza
+The Bipolar Disorder Project
+The Bite
+The Black Monolith
+The Black Swells
+The Black Tabasco Project|The Black Tabasco
+The Black Tapes
+The Blind Siberian
+The Bloodcult
+The Bloody Earth
+The BlueMoon Projects
+The Bonnie Nettles
+The Boogie Town
+The Boy
+The Boy Who Cried Wolf
+The Bridge
+The Brush
+The Butchers
+The Callas
+The Canyon Observer
+The Car Is on Fire|TCIOF
+The Carbonfools
+The Cardinals
+The Case
+The Cellmates
+The Chancers
+The Charms
+The Children of the Oldness|Τα Παιδιά της Παλαιότητας|Ta Pedia tis Paleotitas
+The Climb
+The Colorblinds
+The Contradiction
+The Corona Lantern
+The Corpse
+The Crams
+The Crooner
+The Crucifier|Crucifier
+The Curf
+The Cuts
+The Cyclist Conspiracy
+The Damnation Project
+The Damrockers
+The Dead Goats
+The Desperate Mind
+The Device
+The Devil's Trade
+The Dibidus
+The Dive
+The Dog
+The Dragons
+The Drain
+The Dreamer
+The Drinkers
+The Ducky Boyz
+The Earthbound
+The Ecstasy of Saint Theresa|EOST|The Ectasy of Saint Theresa
+The :Egocentrics
+The Elysian Fields|Elysian Fields|Desulphurize
+The End
+The Envlps
+The Eternal Suffering
+The Fantastic Terrors
+The Farewell Reason
+The Father of Serpents
+The Fialky
+The Fight
+The Flood
+The Flow|Flow..
+The Fog
+The Forminx
+The Freak Folk of Mangrovia
+The Freelancers
+The Frictions
+The Frost
+The Frozen North
+The Fruitcakes
+The Futile Mating Tactics
+The Gang
+The Gates of Sinn
+The Gentle Art of Cooking People
+The Girls
+The Gits
+The Graves
+The Great Black Shark
+The Grenma
+The Hag
+The Headhunters
+The Hell
+The Hellfreaks
+The Hollow Dolly
+The Hospital Flowers
+The Hourglass
+The Howling Eye
+The Humans
+The Hunkies
+The Idols
+The Ills
+The Illusion Fades
+The Immigrants
+The Invisible Surfers
+The Jack
+The Jesterdays
+The Jive Rockets
+The Jovian Kid|Quentin North
+The Jupiter Kids
+The Karnsteins
+The Kingdom of Peace
+The Kryptonite Sparks
+The Kuguars
+The Last Charge
+The Last Days of Jesus
+The Last Drive
+The Leavers
+The Living Dead Army
+The Local Blue
+The Lollipops
+The Low Spark
+The Lynch
+The Madcap
+The Magic Carpathians Project|Magic Carpathians Project|Karpaty Magiczne
+The Magnum Force|Magnum Force
+The Magus
+The Man From Managra
+The Margins
+The Martians
+The Matadors
+The Materia
+The Mighty N
+The Mirrors
+The Miskeys
+The Mono Jacks
+The Moog
+The Moon in June
+The Motiff
+The Mushrooms
+The Naives
+The Neunikneš
+The New Horizons
+The No Futures
+The No-Mads
+The Noise Figures
+The Obala
+The Ocean Front
+The Olympians
+The Ophelia's Garden
+The Overjoyed
+The Paranoid
+The Penetrators
+The Perfect Name
+The Periods.
+The Poise Rite
+The Polar Opposites
+The Poster Boy
+The Primes
+The Prisoners|The Prisoners CRO
+The Progress Organization
+The Prostitutes
+The Public
+The Puzzle
+The Qualitons
+The Rain I Bleed
+The Ralph
+The Randen
+The Red Shoes
+The Reporters
+The Rest
+The Revenge Project
+The Right Hand Is Doomed to Blacken
+The Ringo Jets
+The Riot
+The Road Miles
+The Rock Band
+The Rocket Dogz
+The Rockets|Jive Rockets
+The Rockin' Dead
+The Rookles
+The Rosewood Brothers
+The Rubber Soul Project
+The Ryszard Kramarski Project
+The Saint Moving Hills
+The Same River
+The Sandals
+The Sarcophagus
+The Saturday Tea
+The Screaming Fly
+The Servants of Mephistofelis
+The Sexy Christians
+The Shadeless Emperor
+The shadows of the road
+The Sign
+The Silent Rage
+The Silent Wedding
+The Silver Shine
+The Sixpounder
+The Skelters
+The Snails
+The Sombrofons
+The Soulmen
+The Sound Explosion
+The Southern Oracle
+The Space Huns
+The Spouds
+The Steams
+The Stone|Stone to Flesh
+The Stormies|Stormies
+The Stubs
+The Sun of Greece
+The Swan Bride
+The Syntetic
+The Tap Tap
+The Temple
+The Theatre Workshop Band
+The Thirteenth Sun
+The Tower
+The Trousers
+The Truth Is Out There
+The Tumor Called Marla
+The Unbending Trees
+The Unborn
+The Vagina Lips
+The Verbiage
+The Villions
+The Void
+The Vulcan Itch
+The Washing Machine
+The Wax Road
+The White Kites
+The You and What Army Faction
+theavezz
+Thee Floods
+Thee Holy Strangers
+Thee Melomen
+Their Methlab
+Thel
+Thelemite
+Them Moose Rush
+Them Pulp Criminals
+Thema Eleven
+Themgoroth
+Thempest
+Thenemis
+Theodore
+Theodore Ziras
+Theodosia Tsatsou|Θεοδοσία Τσάτσου
+Therange Freak
+Therapist
+There.
+These Winds Are Not Hope
+Thesis
+Thing
+Third Decade
+Third Degree
+Third Planet
+Thirst
+This Cold
+This Is Nowhere
+This Wind Brought Fire
+Thlipsis|Θλίψις
+Thompson|Marko Perkovic
+Thor's Hammer
+Thou Art Lord
+Thought Converter
+Thrashfire
+Thrax Punks
+Three Lices and A Molly
+Three Way Plane
+Three Wishes
+Thrill
+Thrilos
+ThroaTTwisteR
+Throneum|Throne
+Through Infinity
+Thrown to the Sun
+Thunder Way|Thander Uej|Thunderway
+Thunderbabies
+Thunderbolt
+Thunderstorm
+Thunderwar
+Thurthul
+Thy Darkened Shade
+Thy Disease
+Thy Flesh
+Thy Worshiper
+Thymics
+Thyrathen
+Tiansen
+Tiarah
+Tiarra
+Tibet
+Tichá dohoda
+Tickle the Sage
+Tidal Dreams
+Tidal Pull
+Tidal Shock
+Tidal Yield
+Tide
+Tides From Nebula
+Tiger Skull
+Tiho Orlić
+Tiil Sum
+Till We Drop
+Tilt|Czad Komando Tilt
+Tim Fialka|Games & Metal|Tsimafei Fialka
+Tim J Mat
+Time
+Time of Tales
+Time To Express
+Timpuri Noi
+Tina Rupčić
+Tinkara Kovač|Tinkara
+Titan Crusher
+Titanic
+Titanium
+Titkolt Ellenállás|Secret Resistance
+Titus
+Tizenhét
+Tkivo
+tlen|тлен
+Tleskač
+Tlustá Berta
+TNK
+T.N.T.
+To Plokami tou Karcharia|Το Πλοκάμι του Καρχαρία|To Plokami tou Karharia
+To Psygeio Psygeio|Το Ψυγείο Ψυγείο
+Tobacco Bones
+TOBC
+Todeslicht
+Toh Kay
+Toldy Mária|Mária Toldy
+Tolga Kahraman
+Tolstoys
+Tom Saivon|Tomáš Novák
+Toma Bebić|Tomislav Bebić
+Tomáš Klus|Tomáš Klus a jeho Cílová Skupina|Tomáš Klus, Cílová Skupina
+Tomáš Kočko
+Tomasz Adamski|Tomasz „Dzwon" Adamski
+Tomasz Budzyński|Tomasz „Budzy" Budzyński
+Tomasz Halicki
+Tomasz Lipnicki|Tomasz Lipa Lipnicki
+Tomasz Rejek|Reyash
+Tomasz Zeliszewski
+Tomaž Domicelj
+Tomaž Pengov
+Tomb|Μνήμα|mniee-ma
+Tomb Of...
+Tomb of Time
+Tomcat
+Tome of the Unreplenished
+Tomek Lipiński|Tomasz Lipiński
+Tomi Sovilj i njegove siluete
+Tompox
+Tomusz
+Tonči Huljić
+Tongue
+Tonika|Тоника
+Tony Ducháček & Garage|Garage
+Tony Montano|Velibor Miljković
+!T.O.O.H.!|The Obliteration of Humanity|Devastator
+Top Stripper
+Topper Harley
+Torc
+Torka
+Torment
+Tormentia
+Torn From Earth
+Torn From the Womb
+Tornádo Lue
+Török Ádám
+Toronto
+Törr
+Torrax
+Tortharry
+Tortuga
+Tortura
+Torture of Hypocrisy
+TÖRZS
+Toše Proeski|Тоше Проески|Toše
+Total Proces
+Totální nasazení
+Totalni Promašaj
+Totem
+Totenmesse
+Totentanz
+Tóth Bagi Csaba
+Tóth Gabi|Tóth Gabriella|Gabriella Toth
+Toughness
+Toulouse Lautrec
+Tourist
+Towards the Unknown
+Towary Zastępcze
+Tower|Gothic Flowers
+Toxic Bonkers
+Toxic Serosity
+Toxic Trash
+Toxicdeath
+Toyen
+Toygar Işıklı
+Tožibabe
+TPN 25
+Traband
+Trabant
+Tracriomy
+Trąd
+Trade Mark
+Traffic Junky
+Tragedis
+Tragedy Begins
+Trailer Park Girl
+Traktor
+Tramp Key
+Tranquilizer
+Transceatla
+Transcendence
+Transcending Bizarre?
+Transgresja
+Transhunter
+Transmission Zero
+Transsexdisco
+Trash Candy
+Trauma
+Träume
+Trautenberk
+Travellers
+Travka
+Trawnik
+Treff
+Tremor
+Trespass
+Tri Kubíky Osiky
+Triász
+Trichu
+Trijumf
+Triko
+Trio Dag|Dag
+Trio Tekke
+Tripes|Τρύπες|Trypes
+Trist
+Tristana
+Tristessa|Maria Kolokouri
+tristixia
+Triumfall
+Triumph, Genus
+Triumpher
+Trivan
+Trivial Thorn
+Trny & Žiletky
+Trobecove krušne peći
+Trocki
+Troja
+Trollech
+Trompka Pompka
+Trooper
+Trottel|Der Trottel|Die Trottel
+Trotyl
+Trubadurzy
+Truchło Strzygi
+Trüciciel
+Truda
+True
+trujące kwiaty
+Trula Koalicija
+Trullie
+Trup
+Trupa Trupa
+TRUS!
+Trybuna Brudu
+Trymheim
+TRYP
+Trysth
+Trzy Korony
+Trzynasta w Samo Południe
+TSA
+Tsar Pluh|Цар Плъх
+TSMED|Tu scis me esse Diabolum
+Tsop
+Tsopana Rave|Τσοπάνα Rave
+TTI-21
+TUANA
+Tuber
+Tudor
+Tudor Gheorghe
+Tudósok|Az Igaz Tudósok|A Jugoszláviai Tudósok
+Tuff Enuff
+Tummo
+Tunel
+Tunyogi Rock Band
+Turbo trans turisti|Turisti
+Túrin Turambar
+Turpista
+Turquoise
+Turulvér
+Tús Nua
+Tutti Frutti Band|Tutti Frutti
+Tűzkerék xT
+Tűzmadár
+tvnalad|tunalad
+Twierdza
+Twilight
+Twisted Rod
+Twisted Truth
+Twister
+Two Games Joined
+Two Stupid Dogz|2 Stupid Dogz
+Tymon & the Transistors|Tymon & Transistors
+Typhoid
+Typhus
+Tyrada
+Tyrant Goatgaldrakona
+TZB|To Zas Bude
+TZN Xenna
+Tzouran Tzouran
+U škripcu
+U.B.R.
+Đubrivo
+U.B.T.
+Ucigan
+üçnoktabir|Üç Nokta Bir
+Udånde
+UDAV
+UDG
+Ueldes
+Uerberos
+Ugatha Christie
+Ugly Shadows
+Ugory
+Łukasz Jeleniewski
+Łukasz Zagrobelny
+Ukć
+U.K.N.D.
+Ukor
+Ukryte Zalety Systemu
+Ulaş Nikbay
+Ulcer
+Uliczny Opryszek
+Üllői úti Fuck|Üllõi úti fá:k
+Ultimat
+Ultimate Blowup
+Ultimatum
+Uluru
+Uma Thurman
+Umakart
+Umay Umay
+Umbrella For Tears
+Umbrtka
+Umor
+UMT
+Umut Adan
+Umut Arabacı
+Umut Kaya
+Umut Turhan
+Unborn
+Unborn Suffer
+Unclean
+Undecided
+Under The Sun
+Undercode
+Underdose
+Underground
+Undermost
+Undertaker
+Undertakers
+Undertaking|Undertacking
+undertheskin
+Undertong
+Undish
+Undoer
+Undone
+UnFaced
+Unfallen
+Unfit Ass.|Unfit Association
+Unholy Archangel
+Unholy Ritual
+Union
+Uniqplan
+Unison Effect
+Universal Hippies
+Universe
+Universe217|Universe 217
+Unkilled Worker
+Unlated
+Unleashing My Demons
+Unlit Matches
+Unlogic Skill
+Ünlü|Grup Ünlü
+Unlumination
+Unstrung Harp
+UnSun|Unseen
+Untervoid
+Until Rain|Theimeurgía
+UP!
+Up To Eleven
+Upon Revival
+Upon the Altar
+Upside Down
+UR
+Uranus Space Club
+Urban & 4
+Urfaust
+Urge
+Urgh!
+Urkoros
+Urlo Negro
+Urma
+Urna
+Urschullum
+Urstaat
+Ursus Quaver
+Urszula|Urszula Kasprzak|Urszula Beata Kasprzak
+Urtar
+Useless
+Useme
+Ushala
+Usurum
+Uthopia
+Utolsó Hullám
+Utopia
+Utopian Semantics
+Utvara
+Uulliata Digir
+Už jsme doma|UJD|Uzjsme Doma
+Uzemljenje
+Uziel
+Uzrujan
+V' Moto-Rock
+V okovih
+V0NT
+V'73
+Vacantfield
+Václav Hrabě
+Václav Neckář
+Vacuum
+Vacuum(x)
+Vad Fruttik
+Vae Solis
+Vae Victis
+vaexir
+Vaginality
+Vágtázó Csodaszarvas
+Vágtázó Halottkémek|Galloping Coroners|Rasende Leichenbeschauer
+Valdi Moder
+Valdi Totev|Валди Тотев
+Valefor
+Valentino
+Valeo|Marcin Walenczykowski
+Valerinne
+Valeriu Sterian|Vali Sterian|Valeriu Octavian Sterian
+Valeriu Sterian și Compania de sunet
+Valhalla
+Valia Kalda|Βάλια Κάλντα
+Validor
+Valkenrag
+VALMAR
+Valor
+Valovi
+Valpourgia nyxta|Βαλπουργία νύχτα
+Valter brani Sarajevo
+Vama
+Vampiri
+Van Gogh
+Vanaheim
+Vandaal
+VanDerCris
+Vane
+Vangelis Germanos|Βαγγέλης Γερμανός|Vagelis Germanos
+Vanguard
+Vanity
+Vanja Sky
+Vanja Stojković|Vanja Lesić Stojković|Ivanka Stojković
+Vank
+Vanna|Ivana Ranilović-Vrdoljak
+Vanta
+Vanya Shtereva|Ваня Щерева
+Varathron|Varathon
+Vârcolac
+Varga Miklós
+Vargnatt
+Variété
+Varius Manx
+Varmia
+Vartra
+Vaseline Children
+Vasil Georgiev|Васко Кръпката|Vasko Krapkata
+Vasile Șeicaru|V. Seicaru
+Vasilis Kazoulis|Βασίλης Καζούλλης|Vasilis Kazoullis
+Vašo Patejdl|Václav Patejdl
+Vass/Katsionis
+Vassia Zacharopoulou|Βάσια Ζαχαροπούλου
+Vassilis Lekkas|Βασίλης Λέκκας|Vasilis Lekas
+Vastag Csaba
+Vastrabant
+Vatra
+Vatreni Poljubac
+Vavoura Band
+Včera bylo pozdě
+Veér
+Vega
+Vegan Mosquitoes
+Vegas
+Vehemencia
+Vehement Thrower
+Vehementer
+Veinen
+Veintears
+Veldes
+Veles
+Velesar
+Velian
+Veliki prezir
+Veljanov|Veljanou
+Vello Leaf
+Velm
+Velvet Seal
+Velvet Thorns
+Vena Valley
+Vendetta
+Venedae
+Venefica
+Venflon
+Ventil RG
+Venus
+Vér
+Věra Špinarová
+Verbal Delirium
+Verbalni Delikt
+Verdeleth
+Verecundia
+Verka|Верка|Werk.A
+Vermingod
+Vermisst
+Vermona Kids
+Verso
+Versus
+Vérszerződés
+Vérzivatar
+Veselin Marinov|Веселин Маринов
+Vesna
+Vespa
+Vesselin Vesselinov|Веселин Веселинов
+Veštac
+Vetëvrakh
+Vetroplach
+VH2
+Via Dacă
+Via Mistica|Via Mystica
+VIA Talas
+viaEntropia
+Vibrant
+Vicious Knights
+Víčko
+Vicko Milatović
+Vicky Haritou|Βίκυ Χαρίτου
+Victim Of Truth
+Victim Yield
+Victimized
+Victor Socaciu|V. Socaciu
+Victoria Halkiti|Βικτώρια Χαλκίτη
+Victoria Terziiska|Виктория Терзийска
+Victory Vain
+Vida Rock Band
+Vidámpark
+Video
+Videosex
+Vidiek
+Vidoja Božinović
+Vigilance
+Viki and Flirt|Viki És A Flört|Viki & Flört
+Vikidál Gyula
+Viktor Sodoma
+Viktorija|Snežana Mišković
+Vile Disgust
+Vile Species
+Vilém Čok
+Vili Resnik
+Villa 21|Villa21
+Villy Kavaldzhiev|Вили Кавалджиев
+Vim Patior
+Vincze Lilla
+Vinders
+Vintage
+Violent Definition
+Violent Dirge
+Violet General|Виолетов Генерал|General Violet
+Virgin
+Virgin Snatch
+Virrasztók
+Virus
+Virus of Koch
+VIS Limunada
+V.IS. Pavúci
+Vision Days
+Visions of Tondal
+Vița de Vie
+Vitacit
+Vitek|Witold Franciszek Kiełtyka
+Vítkovo kvarteto
+Vito Bambino|Mateusz Dopieralski
+Vitus Danza
+Vivaldi Metal Project
+Vivisect
+Vizelj
+Vízöntő
+Vještice
+Vlada Divljan|Vlado Divljan
+Vláďa Šafránek|Vladimír Šafránek
+Vladimír Kulhánek|Guma|Vladimír Guma Kulhánek
+Vladimír Mišík
+Vladimír Padrůněk
+Vladimír Pavelka
+Vladimír Václavek
+Vladko|Vladislav Michev
+Vlado Georgiev|Vladimir Georgiev
+Vlassis Bonatsos|Βλάσσης Μπονάτσος
+Vlasta Popić
+Vlasta Průchová
+Vlasta Redl
+Vlasta Třešňák|Vlastimil Třešňák
+Vlastislav Matoušek
+Vlatko Stefanovski|Viatko Stefanovski
+Vložte kočku
+Vltava
+VOAK
+Vodka Juniors
+VO.I.D|VO·I·D
+Void Droid
+Void Era
+Void Forger
+Void Odyssey
+Void Prayer
+Voidfire
+Voidhanger
+Vokkr
+Vokodlok
+Volant
+Vole
+Volt Ritual
+Voltaj '88
+Voluptas
+Volver
+Volvox
+Vomitile
+Vonavibe
+Voo Voo|Voovoo
+VooDoo
+Voodoo Garden
+Voragoth
+Vorii|Βόρειοι
+Vorkuta
+Vörös István|Vörös István és a Prognózis
+Vorphalack
+Vortex Unit|The Crypt|The Cryptosy
+Vorus
+Votchi
+Votum
+Vox Interium
+Vox T
+Voyvoda
+Vrač
+Vrag
+Vrani Volosa
+Vrasësinerëzve
+Vratislav Brabenec
+Vril-Orden
+Vrisak generacije
+Vrkolak
+V.T.Marvin
+Vulnus
+Vûlom
+Vultur
+Vulvathrone
+Vuneny
+Vunk
+Vuvr|Výzkumný ústav vodních radostí
+VVATUSHKA
+VVhile
+V.V.I.A.
+vvilderness|Wilderness
+VVVLV
+Włochaty|Wlochaty
+W Ramionach Wiedźmy
+Wacław Kiełtyka|Vogg|Devil (XV)
+Waganci
+Wahehe
+Walda Gang
+Waldemar Tkaczyk
+Walek Dzedzej
+Walfad
+Walk-Choc-Ice
+Walking Stone Giants
+Wall of Sleep
+Wampyre ShadowWolf
+Wampyrinacht
+Wanastowi vjecy
+Wańka Wstańka
+W.A.N.T.E.D.
+War
+War Dance
+War Engine
+War for War
+War Messiah
+Warbell
+Warcorpse
+Wardrum
+Warfist
+Wargoat
+Wargrinder
+Warhlack
+Warhymn
+Warm Shelter
+Warrior Path
+Warsaw Dolls
+Wartime
+Wastage
+Wastefall
+Wasteland
+Watch My Dying|WMD
+Watching ME FALL
+Wattican Punk Ballet
+Wawele
+WAYD
+Wąż
+WC
+We Can't Sleep at Night
+We Five
+We Watch Clouds
+W.E.B.
+Wędrowcy~Tułacze~Zbiegi|Duszę Wypuścił
+Wędrujący Wiatr
+Weedcraft
+Weedow
+Weedpecker
+Weeping Willow
+Weevil
+Weird Tales
+Weird Totem
+Wellblott|Wellbott
+Wellhello
+Wellington
+Welur
+Wendigo
+we.own.the.sky
+Werefox
+Weresoul
+Werewolf
+Weronika Zbieg
+Werwolf 77
+Wesele
+W.F.D.D.
+Whalesong
+Whatever End
+Whatever Penguins
+Wheady Mile
+Whereswilder
+Whisky
+Whispering Woods
+Whispers Circle
+White Crosses
+White Devils
+White Mahala
+White Molya
+White Tower
+White Walls
+Whitecube
+Who is Maiko
+Whtevr|Nick Whtevr|Whtever
+Why Stakla
+Wiatraki
+Wiatyk
+Wicher
+Wicked Ways
+Wickeda|Уикеда|Wikeda
+Widek
+Większy Obciach
+Wielki Las
+Wieloryb
+Wieże Fabryk
+Wij
+Wikluh Sky|Skaj Vikler|Sky Wikluh
+Wilcy
+Wilczyca
+Wild Rose
+Wild Souls
+Wild Tides
+Wilki
+Will-o-the wisp
+William Dunst|Dunszt Vilmos
+Winds of Hyperborea
+Winds of Nowhere
+Wine Fault
+Wingless
+Winter Blackness
+Winter Blasphemer
+Winter Crescent
+Winter Eternal
+Winter Flame
+Wintergods
+Winterheart
+Wintermoon
+Winter's Verge
+Winter's Wail
+Wintershadows
+Wipe Away
+Wisdom
+Wishing Well
+Witch
+Witch Hammer
+Witchcraft
+Witchcrawl
+Witchcurse
+WitcheR
+Witchfuck
+Witchmaster
+Witchtrap
+Withered Husk
+Within Destruction
+Within Progress
+Within Silence
+Without Face
+Witness
+Wittek Mária|Mária Wittek
+WNDKR
+WNS
+W.O.24
+Wodorost
+Wohnout
+Wojciech Ciuraj
+Wojciech Cugowski
+Wojciech Hoffmann
+Wojciech Korda|Wojtek Korda
+Wojciech Powaga
+Wojciech Waglewski
+Wojciech Wąsowicz|Pig
+Wojciech Wojda
+Wojnar
+Wojtek Mazolewski|Wojciech Mazolewski|Wojciech Rafał Mazolewski
+Wojtek Pilichowski Band
+Wojtyła
+Wolf at Seven|Wolf at Se7en|Wolfe at 7
+Wolf Spider|Wolfspider
+Wolfarian
+Wolfenburg
+Wolfenhords
+Wolfhowl
+Wolfnacht
+Wolfram
+Wolf's Hunger|Altair's Stone
+Wolf's Moon
+Wolftribe
+Wollongong
+Wolna Grupa Bukowina
+Womb of Decay
+Wonky Doll and the Echo
+Woo Boo Doo
+Woodghost
+Woodstock Barbie
+Woody Alien
+World, Interrupted
+Wormgod
+Wormhog
+Worship
+Wothrosch
+Woundysoul|Adam Škrobák
+Woygn
+Wrath Division
+Wrath of Fate
+Wrathblade
+Wstręt
+WU-HAE
+Wunder Bar
+Wyrm
+WYX
+X Mandarina Duck
+Xantotol
+Xaos Oblivion|Oblivion
+XatziFrageta|ΧατζηΦραγκέτα
+Xavier Baumaxa|Xavi|Lubomír Tichý
+Xaxakes
+XAXAXA|ХАХАХА
+Xenia
+Xenophobia
+Xeper
+XificurK
+Xindl X|Ondřej Ládek
+XL Sisters
+XOAN
+xRISALEx
+XSKULL8
+Xwîn
+Yırtık Uçurtma
+Ya Hozna
+Yabancılar|Yabancilar
+Yadac
+Yağmur Sarıgül
+Yamazaki|Rakovics Benedek
+Yanichka Nushi
+Yardburn
+Yarost Krasota|Ярость Красота
+Yasemin Mori
+Yaşlı Amca
+Yaşru
+Yatsu
+Yattering
+Yavor Roussinoff|Явор Русинов|Yavor Roussinov
+Yavuz Çetin
+Yavuzcan Çetin
+Łydka Grubasa
+Ydrogono 3|Υδρογόνο 3
+Yeah!
+yeednoo
+Yellow Spots
+Yeltsin's Atomic Orchestra
+Yenisei
+Yerçekimi
+Yeşildam
+Yesterdays
+Yfel 1710
+Ygfan
+ygzok
+Yianneis
+Yiannis Ioannou|Γιάννης Ιωάννου
+YokaShin
+Yoth Iria
+Youlie
+Your Hand In Mine
+Yovel
+YOX
+Ypogeia Revmata|Υπόγεια Ρεύματα|Ypogeia Reymata
+Łyse Pały
+Ysigim
+Łysina Lenina
+Ytivarg
+Yu Generacija
+YU Grupa
+YU Rock Misija|Yugoslavia
+Yugopolis
+Yugoton
+Yusuf Demirkol
+yüzkırkiki|142|yuzkirkiki
+Yüzyüzeyken Konuşuruz
+YVA|Iva Yankulova|Iva Iankulova
+Yvonne Přenosilová
+YYYY -:)
+Z Kopce
+Złodzieje Rowerów
+Złota Jesień
+Zørormr
+Zørza
+Za Siódmą Górą
+Za trest
+Łza Zeschniętej Róży
+Zabili Mi Żółwia
+Zablujena generacija
+zabrahana
+Začiatok konca
+Zacier
+Zadruga
+Zafer Dilek
+Zafer Şanlı
+Zagušljivi dim
+Zaimus
+Zak Stefanou|Ζακ Στεφάνου
+Zaklonišče prepeva
+Zakon Żebrzących
+Zakopower
+zalagasper|Zala Kralj & Gašper Šantl
+Zalatnay Sarolta|Sarolta Zalatnay|Zacher Sarolta
+Zalia|Julia Izabella Zarzecka
+Žamboši
+Zammorian
+Zana|Grupa Zana
+ZanderHaus
+Zanzibar
+Zaporozsec
+Zaratus
+Zaratustra
+Zaria
+Zártosztály
+Zavar
+ZAYN
+ZBB
+Zbeer
+Zbigniew Hołdys|Hołdys
+Zbogom Brus Li
+Zbrucz
+Zbyněk Drda
+Zbyszek Kraszewski|Zbigniew Kraszewski
+Zcerneboh
+Zdenda Zesratý|Zdenda Zesr4tý|DEADBYMORNING
+Zdenka Kovačiček
+Zdenka Vučković
+Zdíša
+Zdrada Iskariota
+Zdravko Čolić
+Zdrowa Woda
+Zebra
+Zebra Type 1
+ZEMETRAS
+Zemětřesení
+Zemětřesení 2
+Zeměžluč
+Zemial
+Zen
+Zenek Grabowski|Zenek Kupatasa|Sebastian Grabowski
+ŽeneKese
+Zenith|Zenith Belgrade|Zenith Serbia
+Zenith Maudlin
+Zeno Machine
+Žentour
+Zephyrous
+Zero Gain
+Zerostring
+Zerova
+Zespół Sztylety
+Žeteoci
+ZEVK.|Bragiler
+Zexon 5
+zgazime
+Zgnilizna
+Zi de Zi
+Zifir
+Zilion|Ζήλιον
+Zima
+zimno
+Zimogroz
+Živé kvety
+Živo Blato
+Ziyo
+Zlatni Akordi
+Zlatni dečaci
+Zlatni prsti
+Zloslut
+Zlurad
+ZMAR
+Zmarłym
+Zmelkoow
+Zmijevik
+Zmora
+Zmyrna
+Znamię
+Znich
+Znouzectnost|Znouzecnost|ZNC
+Z.O.B.
+Zoči Voči
+Zofos
+Zoltán Bókai
+Zombie Attack
+Zombie Girlfriend
+Zombiero Martìn
+Zombirysm Sadist
+Zóna A
+Zona B
+Zoo
+Zorall
+Zorán|Zoran Stevanović|Sztevanovity Zorán
+Zoran Cvetković|Zoran Cvetković Zok
+Zoran Predin
+Zord
+Zorz Pilali|Ζωρζ Πιλαλί
+ZOS
+Žrec
+Zrní
+Zsuzsa Cserháti
+Ztvörki
+Zuby nehty
+Zuch Kazik
+Zuğaşi Berepe
+Zurvan
+Zuzana Smatanová
+Zvezdolet|Звездолет
+Zvíře jménem Podzim
+Zvoncekova Bilježnica
+Zwłoki
+Zwidy
+Zygmunt "Muniek" Marek Staszczyk|Zygmunt Staszczyk|Muniek
+Zygote
+Zyrion
+Zyrit
+Żywiołak|Zywiolak
+Z'ZI Labor
+Αίμα Καί Ανάσα
+Ανυπόφοροι
+Αστέρης Διάττοντας
+αστρογόνο
+Βουκολική Διαταραχή
+Δαίδαλος
+Δάρνακες
+Δημήτρης Βασαλάκης
+Δύσκολη Στιγμή
+ΜΑΡΟΥΣΚΑ
+Μι-άσμα
+ΜΠΑΤΟΥΣΚΑ
+Πάολα
+Πάρκινσονς
+Παροξυσμός
+Σείριος Σαββαΐδης
+Τα Ακάρεα
+Τέλμα
+ΦΑΚΑ
+Φυγάδες
+Χρήστος Γαλανόπουλος
+Χωρίς Θάνατο
+Група Жигули
+Дичо Христов
+Загубена дестинация
+Клас
+Последно повикване
+Силуэт тишины
+Тоталштета
+██████|wedonthaveaname|NIC (WE-DONT-HAVE-A-NAME)

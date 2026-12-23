@@ -1,0 +1,159 @@
+prompt: Name a song by Dire Straits.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Money for Nothing|Money for Nothin (Giant Booty)|Money for Nothin|Money for Nothin (MATT NEUX BOOTLEG)|Money for Nothing (Danny Byrd bootleg)
+Brothers in Arms|Brother in Arms
+Romeo and Juliet|Romeo And Juliette|Romeo and Juilet
+Sultans of Swing|Sultans of Swing (redux)|Sultan Of Swing|Sultans of Swing (REDO)
+Walk of Life|Walk of Live|Walk of Love
+So Far Away
+[2]
+Your Latest Trick|Your Lastest Trick
+Private Investigations|Privat Investigations|Private Investigation
+Tunnel of Love|Tunnel of Life|Tunnel of Love I|Tunnel of Love II|Tunnel of love (playback)
+Calling Elvis
+Lady Writer
+Telegraph Road
+On Every Street
+Heavy Fuel
+Expresso Love
+Solid Rock
+The Bug
+Twisting by the Pool|Twistin' by the Pool
+Down to the Waterline|Donwn to the Waterline|Down by the Waterline|Down the Waterline
+Wild West End|Wild Westend
+Two Young Lovers
+Ride Across the River|Ride Accross the River
+Skateaway
+You and Your Friend
+[3]
+Six Blade Knife
+Water of Love
+Eastbound Train
+Why Worry|Why Worry (Fritz von Runte Redesign)
+Lions
+Once Upon a Time in the West|One Upon a Time in the West
+In the Gallery
+News
+One World
+Going Home|Going Home (Local Hero)|Goin' Home|Local Hero - Going Home
+Southbound Again|Southbound Again (Flying Mojito Bros Refrito)|Southbound Train
+Flashing for Money|Flashin for Money
+Where Do You Think You're Going?|Where Do You Think You're Goin
+Industrial Disease|Industrail Disease
+Love Over Gold
+The Man's Too Strong|Man's Too Strong|The Man Is Too Strong
+Portobello Belle|Potobello Belle
+Iron Hand
+Fade to Black
+When It Comes to You
+Ticket to Heaven
+Planet of New Orleans|Planet New Orleans
+What's the Matter Baby
+Angel of Mercy
+My Parties
+Setting Me Up
+Wonderful Tonight
+How Long
+Les Boys
+Real Girl
+Single Handed Sailor
+I Think I Love You Too Much
+If I Had You
+What's the Matter
+Final Words
+Hand in Hand
+Making Movies
+Waltzing Matilda|Waltzing Mathilda
+Wild Theme|Wild Theme (Local Hero)|Local Hero - Wild Theme
+Going Home - Theme From 'Local Hero'
+Kingdom Come|Kingdom Come (b-side)
+Nadine
+Think I Love You Too Much
+What's the Matter With You Baby|Baby, What's the Matter With You
+Bernadette
+[5]
+Follow Me Home
+[4]
+A Fistful of Ice Cream
+Acoustic Pieces of Songs
+Badges
+Badges, Posters, Stickers, T-Shirts
+BBC Arena
+Beverly Hillbillies (Money for Nothing)|Beverly Hillbillies
+Big River
+Cannibals
+Chet Atkins Documentary
+Classic Instrumental
+Cocaine
+Comfort
+Communiqué
+Credits
+Espresso Love
+Extro
+Feel Like Going Home
+Ghost of Faffner Hall
+Go Rest High on That Mountain
+Good Morning Little Schoolgirl
+House of the Rising Sun
+I Think I Love You
+I'll See You in My Dreams
+Imagine
+In My Car
+In Private and in Public 1
+In Private and in Public 2
+In Private and in Public 3
+In the West
+It Never Rains
+It's Been a While
+Joy
+Keep on Knocking
+Let It Be
+Local Hero
+Long Highway|The Long Highway|The Long Highway (unreleased)
+Love
+Mark Knopfler and Jeff Baxter
+Mark Knopfler and Jeff Baxter, 1991
+Mark Knopfler Speeach
+Me and My Friends|Me and My Friend
+Millionaire Blues|Millionaire Blues (b-side)
+Money for Moving
+Move It Away
+Newcastle Interlude
+Ole, Ole
+Onde Upon a Time
+One World + Romeo & Juliet
+Romeo & Juliet, Part 1
+Romeo & Juliet, Part 2
+Roots - Part One
+Roots - Part Two
+Ruby Wax Song
+Secondary Waltz
+Southbound
+Studio Sessions From Arena
+Studio sessions from Arena 1980
+Talk
+Telegraph Road (Live) Remix|Telegraph Road Remix
+That's Alright Mama
+That's Where I Belong
+Theme From Going Home
+Theme From 'Local Hero'
+This Was My Love
+Title Sequence
+Tunnel of Love, Part 1
+Tunnel of Love, Part 2
+Tunnel of Love, Pt. 1
+Tunnel of Love, Pt. 2
+Twist en la piscina
+Two Brothers and a Stranger
+Two Skinny Kids
+Unknown Jam #1
+Unknown Jam #2
+Unknown Title
+Voices That Care
+West West End
+Young Lovers
+Your Own Sweet Way

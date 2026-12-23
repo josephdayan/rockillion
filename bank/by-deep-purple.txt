@@ -1,0 +1,496 @@
+prompt: Name a song by Deep Purple.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Smoke on the Water|Smoke in the Water|Smoke on the Water (5.1-Surround)|Smoke on the Water (California Jam)|Smoke on the Water (Dolby Atmos)|Smoke on the Water (Jon Lord & Yngwie Malmsteen)|Smoke on the Water (official clip)
+Highway Star|Highway Star (5.1-Surround)|Highway Star (Dolby Atmos)|Highway Star (inc Not Fade Away)
+Black Night|Blacknight|Тёмная ночь
+Hush|Hush (Playboy After Dark)|Hush (The Reflex revision)|Hush (vsn four)|Hush (vsn one)
+Perfect Strangers|Perfect Stranger
+Burn|Burn (California Jam)
+Child in Time|Chid In Time|Child in Time (5.1-Surround)|Child in Time (Dolby Atmos)
+[2]
+Strange Kind of Woman|Strange Kind of Woman (5.1-Surround)|Strange Kind of Woman (Dolby Atmos)|Strange Kinda Woman
+Speed King
+Space Truckin'|Space Trucking|Space Truckin' (5.1-Surround)|Space Truckin' (Dolby Atmos)|Space Truckin' (conclusion)|Space Truckin' (continued)|Space Truckin' (solo to end only)|Spacy Truckin
+Lazy|Lazy (incl. drum solo)|Lazy (5.1-Surround)|Lazy (Dolby Atmos)|Lazy (Japanese B-side)|Lazy (inc. Ian Paice drum solo)|Lazy (inc. drum solo)|Lazy (including Ian Paice Drum Solo)|Lazy (including drum solo)
+When a Blind Man Cries|When a Blindman Cries|When the Blind Man Cries
+Fireball|Fire Ball
+Never Before|Never before (Ausschnitt)
+Sometimes I Feel Like Screaming|Sometimes I Feel Like Screamin|Sometimes I Feel Like Streaming
+The Mule|The Mule (5.1-Surround)|The Mule (Dolby Atmos)|The Mule (Drum Solo)
+Maybe I'm a Leo|Maybe I'm Leo
+Mandrake Root|Mandrake Rrot
+Mistreated|Mistreated (interpolating Rock Me Baby)
+Soldier of Fortune
+Woman From Tokyo|Woman From Tokio|Woman From Toyko|Woman From Tokyo (ending)|Woman From Tokyo (opening)|Woman from Tokio (Rockbühne)
+Kentucky Woman
+Knocking at Your Back Door|Knocking at Your Backdoor|Knockin' at Your Back Door|Knocking on Your Back Door|Knockin' at Your Backdoor
+Wring That Neck
+Stormbringer
+[3]
+Into the Fire
+Lucille
+Ted the Mechanic
+No One Came
+Hey Joe
+You Keep On Moving
+Fools
+Anya
+And the Address
+The Battle Rages On|The Battle Rage On|The Battles Rages On
+Hard Lovin' Man|Hard Lovin' Woman
+Might Just Take Your Life
+Call of the Wild
+Paint It Black
+You Fool No One|You Fool No One (Interpol. the Mule)|You Fool No One (incl. 'Lazy' & 'The Mule')
+Emmaretta|Emmeretta
+Mary Long
+Bloodsucker|Blood Sucker|Bludsucker
+Vincent Price|Vincent Price (video)
+Anyone's Daughter
+Hey Cisco
+Lady Double Dealer
+Help|Help (French A-side)
+Uncommon Man
+Watching the Sky
+Bird Has Flown|The Bird Has Flown
+Bad Attitude
+Demon's Eye
+Nobody's Home
+A Twist in the Tale|Twist in the Tale
+Contact Lost
+Difficult to Cure
+Hallelujah|Halleluja|Hallelujah (I Am the Preacher)
+Love Child
+Rapture of the Deep
+Anthem
+Under the Gun
+Above and Beyond
+Dead or Alive
+Hell to Pay
+Lady Luck
+Lay Down, Stay Down
+Love Conquers All
+No No No
+River Deep, Mountain High
+[5]
+Pictures of Home|Picture of Home|Pictures of Home (incl. Jon Lord solo)
+[4]
+30 Minute Concert: Burn
+30 Minute Concert: Highway Star
+30 Minute Concert: Love Child
+30 Minute Concert: Smoke on the Water
+30 Minute Concert: You Keep On Moving
+'69
+7 and 7 Is
+7th Heaven
+"A" 200
+A Band Down Under Documentary
+A Band on A
+A Band on a Band
+A Band on a Record Company
+A Band on a Song
+A Band on "Abandon"
+A Band on Anything & Everything
+A Band on Music
+A Bit on the Side
+A Castle Full of Rascals
+A Gypsy's Kiss|Gypsy's Kiss|A Gipsy's Kiss
+A Simple Song
+A Touch Away
+Abandon EPK
+About the Album
+Access All Areas
+All I Got Is You
+All the Time in the World
+Almost Human
+Announcement for Concerto, Group and Orchestra
+Any Fool Know That
+Any Fule Kno That
+Après vous
+April
+April, Part I
+April, Pt. 1
+Arrival at Airport
+Arrogant Boy
+Back to Back
+Backwards Piano
+Bananas
+Beethoven
+Beethoven's Ninth
+Before Time Began
+Behind the Scenes Footage
+Behind the Scenes Photoshoot
+Beware
+Beyond the Album
+Birds of Prey
+Black & White
+Bleeding Obvious
+Blind
+Blood From a Stone
+Blues Forever
+Bodyline
+Breakfast in Bed
+Burn the Worlds Greatest Album
+Can't Turn You Loose
+Cascades
+Cascades: I'm Not Your Lover
+Cascades: I'm Not Your Lover Now
+Chasing Shadows
+Clearly Quite Absurd
+Closing Note
+Closing Notes
+Comin' Home
+Concerto for Group and Orchestra: First Movement: Moderato - Allegro
+Concerto for Group and Orchestra: I. Moderato - Allegro
+Concerto for Group and Orchestra: II. Andante
+Concerto for Group and Orchestra: III. Vivace - Presto
+Concerto for Group & Orchestra Mov.2
+Concerto for Group & Orchestra Movement 2
+Concerto for Group and Orchestra: Movement I|Concerto for the Group and Orchestra - Movement I
+Concerto for Group and Orchestra: Movement II
+Concerto for Group and Orchestra - Movement III
+Concerto for Group and Orchestra, Part 1
+Concerto for Group and Orchestra, Part 2
+Concerto for Group & Orchestra, Part 3
+Concerto for Group and Orchestra, Part 4
+Concerto for Group and Orchestra, Part 5
+Concerto for Group and Orchestra, Part 6
+Concerto for Group and Orchestra, Part 7
+Concerto for Group and Orchestra, Part 8
+Concerto for Group and Orchestra: Second Movement
+Concerto for Group and Orchestra: Second Movement: Andante|Concerto for Group and Orchestra: Second Movement (Part 1): Andante
+Concerto for Group and Orchestra: Third Movement
+Concerto for Group and Orchestra: Third Movement: Vivace - Presto
+Concerto Movement 1
+Concerto Movement 2
+Concerto Movement 3
+Concerto Third Movement Reprise
+Corky - The Recording Engineer
+Coronarias Redig
+Cry Free
+Dance to the Rock & Roll (jam)|Dance to the Rock & Roll
+Dancing in My Sleep
+David Coverdale
+Dealer
+Deep Purple
+Deep Purple - Live at Hellfest 2017 - Full Performance
+Deep Purple Overture
+Deep Purple Reflections
+Diablo
+Dick Pimple
+Dixie Chicken
+Documentary
+Doing It Tonight
+Don't Hold Your Breath
+Don't Let Go
+Don't Make Me Happy
+Drifter|The Drifter
+Drop the Weapon
+Drum Solo/Mandrake Root
+Drums Improv.
+DVD Jukebox
+Emeretta
+End Credits
+Evil Louie
+Exposition
+Extraña clase de mujer
+Fault Line
+Fever Dreams
+Fingers to the Bone
+Fire, Ice & Dynamite
+Fire in the Basement
+Fireball Writing Session
+First Movement
+First Sign of Madness
+Flight of the Rat
+Fortuneteller
+Freedom
+From Here to inFinite
+From Here to Infinite - The Movie
+Georgia on My Mind|Georgia on My Mind (Long Beach 76)
+German Television Appearances
+Germany 1972
+Get Me Outta Here
+Gettin' Tighter|Getting Tighter
+Gettin' Tighter: 80 Minute Music Documentary
+Gipsy
+Girls Like That
+Going Down
+Goodnight Vienna
+Grabsplatter
+Guilt Trippin'
+Guinnesis
+Guitar Improv.
+Guitar Improvisation
+Guitar Solo (Steve Morse)|Guitar Solo
+Gunga Din
+Hard Road|Hard Road (Wring That Neck)|Wring That Neck (Hard Road)
+Haunted
+Hey Bop A Re Bop
+Hey Boppa Re Bop
+High Ball Shooter
+Highlander
+Hip Boots
+Hold On
+Holy Man
+Homeward Strut
+House of Pain
+Hungarian Instr. Dance
+Hungry Daze
+I Got Nothing for You (jam)|I Got Nothing for You
+I Got You Babe
+I Got Your Number
+I Need Love
+Ian Gillan
+Ian Paice
+If I Don't Be There by Morning
+If I Were You
+If You Love Me Woman (jam)|If You Love Me Woman
+I'll Catch You
+(I'm a) Roadrunner|Roadrunner
+I'm Alone
+I'm Going Down
+I'm Saying Nothin'
+I'm So Glad
+In Conversation
+In Rock
+In the Hall of the Mountain King
+In Their Own Words
+Incue: Music & "Ian Gillan Has Had a Very Busy Musical"
+Incue: "We're Back With Bassist Roger Glover, "
+Incue: "Westwood One Presents: Deep Purple, Off the Record"
+Instrumental World Tour
+It'll Be Me
+It's All Over
+Jack Ruby
+Jam Stew|Jam Stew (John Stew)
+Jenny Take a Ride!
+Jessica's Bra
+John Stew
+Johnny's Band
+Johnny's Band Documentary
+Jon Lord
+Jon Lord Discusses "Hush"
+Junkyard Blues
+Keyboard Improv.
+Keyboard Improvisation
+King of Dreams
+Kiss Tomorrow Goodbye
+Kneel and Pray
+Lady Double
+Lalena
+Laze
+Lazy Sod
+Let the Good Times Roll
+Lick It Up
+Listen, Learn, Read On
+Living Wreck|Living Wreck (vsn two)
+Long Time Gone
+Loosen My Strings
+Love Don't Mean a Thing
+Love Help Me
+Love Is All|Love Is All (at the Butterfly Ball)
+Lucifer
+Machine Head
+Mad Dog
+"Made in Japan"
+Made in Japan - The Rise of Deep Purple Mk II
+Man Alive
+Mandrake Root, Part I
+Mandrake Root, Part II
+Mars, the Bringer of War
+Mean Streak
+Mitzi Dupree
+Mixed Alive
+Money Talks
+MTV
+Mujer de Tokio
+My New Movie
+Nasty Piece of Work
+Never a Word
+No Money to Burn
+No Need to Shout
+Not Responsible
+Nothing at All
+Now You're Talkin'
+Nunca antes
+Oh No No No
+Oh Well
+Old-Fangled Thing
+On Top of the World
+One Man's Meat
+One More Rainy Day
+One Night in Vegas
+Ooo
+Opening
+Organ Improvisation
+Original Video Edit (full show)|Original Video Edit
+Our Lady
+Out of Hand
+Outcue: "Executive Producer, Norm Pattiz" Music Out
+Outcue: "On Deep Purple, Off the Record"
+Outcue "On the Road Next, Off the Record"
+Outcue: "On the Westwood One Radio Network"
+Overture
+Owed to "G"
+Painted Horse
+Paradise Bar
+Perfect Strangers With Jon Lord
+Perpendicular Waltz
+Piano Insert
+Picture of Innocence
+Pictured Within
+Pictures of You
+Pirate Blues (jam)|Pirate Blues
+Place in Line
+Playground
+Pop-Up DVD
+Portable Door
+Prelude:Happiness
+Previews
+Program #193 Air Week of 1/12/75
+Program #257
+Quiza yo sea de leo
+Rainbow in the Dark
+Ramshackle Man
+Rat Bat Blue
+Razzle Dazzle
+Remission Possible
+Ricochet
+Ritchie Blackmore
+Ritchie's Blues
+Roadhouse Blues
+Rockin' Pneumonia and the Boogie Woogie Flu
+Roger Glover
+Roger Glover and Bob Ezrin in Conversation
+Rosa's Cantina
+Sacred Land
+Sail Away
+Sail Away Riff
+Same in L.A.
+San Paulo Tune
+Satch Boogie
+Say You Love Me
+Scriblin' Gib'rish
+Second Movement
+Segment Five - Ian Gillan
+Segment Four - Ian Paice
+Segment One - Jon Lord
+Segment Six - Close of Show
+Segment Three - Roger Glover
+Segment Two - Ritchie Blackmore
+Seventh Heaven
+Shadows
+Shapes of Things
+Sharp Shooter
+She Was
+Shield|The Shield
+Short Blues
+Show Me
+Silver Tongue
+Simple Folk
+Sitting in a Dream
+Sixty-Nine
+Slow Down Sister
+Slow Train
+Smoke on My Mega-Mix
+Smoke on the Water 2K18
+Smoke on the Water 'Director's Cut'
+Smooth Dancer
+Solitaire
+Somebody Stole My Guitar
+Son of Alerik
+Soon Forgotten
+Space Truckin', Part 1
+Splat!
+Statesboro' Blues
+Step by Step
+Steve Morse's Riff Parade
+Strangeways
+Studio chat (1)|Studio chat|Studio chat (2)
+Studio Footage 1990
+Summertime Blues
+Sun Goes Down
+Super 8 Crew Recording
+Super Trouper
+Swiss Yodel
+That's Why God Is Singing the Blues
+The Aviator|Aviator
+The Battle of New Orleans
+The Beating of Wings
+The Bird Has Flow
+The Cut Runs Deep|The Cut Runs Deep (incl. Hush)
+The Early Years
+The End of Deep Purple
+The Gemini Suite: I. Guitar, Organ
+The Gemini Suite: II. Voice, Bass
+The Gemini Suite: III. Drums, Finale
+The Gypsy|Gypsy
+The Last of the Long Jams (jam)|The Last of the Long Jams
+The Long Way Around
+The Long Way Round
+The Lunatic
+The Making of Turn to Crime
+The Noise Abatement Society Tapes
+The Only Horse in Town
+The Orange Juice Song
+The Painter|The Painter (vsn two)
+The Power of the Moon
+The Purpendicular Waltz|Purpendicular Waltz
+The Revolution
+The Rider
+The Spanish Archer
+The Surprising
+The Unwritten Law
+The Well-Dressed Guitar|Well-Dressed Guitar
+Things I Never Said
+Third Call
+This Time Around
+Throw My Bones
+Time for Bedlam
+Time to Kill
+Toccata
+Tommy Bolin
+Too Much Fun
+Too Much Is Not Enough
+Track by Track
+Triskaidekaphobia
+Truth Hurts
+Tune Up
+Turandot: "Nessun dorma"
+Up the Wall
+Vavoom: Ted the Mechanic
+Via Miami
+Wait a While
+Walk On
+Wasted Sunsets
+Watching the River Flow
+We Can Work It Out
+Weirdistan
+We're All the Same in the Dark
+What the What
+What's Goin' On Here
+Whatsername
+White Room
+Why Didn't Rosemary?
+Wicked Ways
+Wild Dogs
+Wnen a Blind Man Cries
+Wrong Man
+Yodel Powercut
+You Can't Do It Right
+You Fool No One: Reprise
+You Fool No One - The Mule
+Zuordnungsaufgabe: Musikstile: Highway Star (Ausschnitt) - Rockmusik|Zuordnungsaufgabe: Musikstile: Highway Star - Rockmusik
+Zuperzapper
+Дым над водой
+Звезда шоссе
+Космические путешествия
+Странная женщина
+Целувката на циганката
+Черная ночь
+Шаровая молния

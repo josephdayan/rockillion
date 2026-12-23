@@ -1,0 +1,41 @@
+prompt: Name a past or present member of the Beatles, Queen, Led Zeppelin or Pink Floyd.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+John Lennon|Musketeer Gripweed & The Third Troop|Dad|Rev. Fred Ghurkin|Kaptain Kundalini|Joel Nohnn|Lhennj Ono|Dr. Winston O'Boogie|Hon. John St. John Johnson|John O'Cean|Dr. Dream|J. Lennon|Dwarf McDougal
+Freddie Mercury|Freddy Mercury|Frederick Mercury
+Paul McCartney|Sir James Paul McCartney|James Paul McCartney|Paul Mc Cartney|Apollo C. Vermouth|Paul Ramon|Pecan Army Cult|Pete Mitchell|Racy Tune Clamp|Superweed|Bernard Webb|Tuna Cycle Pram|McCARTNEY, Paul
+George Harrison|Nelson Wilbury|Spike Wilbury|George Harrison and Friends|George Harrysong|G. Harrison|George Harrison MBE
+Ringo Starr|Richard Starkey|Sir Ringo Starr
+Brian May|Brian Harold May|B. May
+Roger Waters|Waters|George Roger Waters
+[2]
+Jimmy Page|Jimmy Page & Friends|Jimi Page|James Patrick Page|James Page
+David Gilmour|Gilmour|David Jon Gilmour|David Gilmore|Dave Gilmour|D. Gilmour
+Robert Plant|Robert Anthony Plant|Plant
+Syd Barrett|Syd Barret|Roger Keith Barrett
+Roger Taylor|Roger Meddows-Taylor|TAYLOR ROGER MEDDOWS
+John Deacon|John Decon|DEACON JOHN RICHARD|Jon Decon
+John Bonham
+Nick Mason|Nicholas Berkeley Mason|MASON Nick|Nicky Mason|Mason
+Pete Best|Peter Best|Randolph Peter Best
+Richard Wright|Wright|Richard William Wright|Ricky Wright|Rick Wright|Wright, Rick
+John Paul Jones|John Baldwin|John Paul Lones
+[3]
+Chas Newby
+Dick Parry|Richard Parry
+Snowy White|Terence Charles White
+Guy Pratt|Guy Adam Pratt
+Norman Chapman
+Mike Grose
+Jimmie Nicol|Jimmy Nichol|Jimmy Nicol|James George
+Scott Page
+Barry Mitchell
+Doug Bogie|Doug Fogie
+Tommy Moore
+Nobs
+[5]
+Stuart Sutcliffe|Stuart Fergusson Victor Sutcliffe
+[4]

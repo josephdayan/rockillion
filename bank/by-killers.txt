@@ -1,0 +1,242 @@
+prompt: Name a song by the Killers.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Mr. Brightside|Mr Brightside (Marco V Treatment)|Mr. Brightside (The Lindbergh Palace dub)|Mr Bright Side|Mr Brightside (Split)|Mr Brightside (enhanced video section)|Mr. Brightside (Jacques Lu Cont's Thin White Duke dub)|Mr. Brightside (One World: Together at Home)|Mr. Brightside (Thin White Duke Dub)
+Somebody Told Me|Somebody Told Me (Josh Harris dub)|Somebody Told Me (Josh Harris full club)|Somebody Told Me (King Unique Frogger dub)
+Human|Human (Thin White Duke dub)|Human (Abbey Road)|Human (Pink Noise dub)|Human (Sky HD)
+When You Were Young|When You Were Young (Abbey Road)|When You Were Young (Jacques Lu Cont's Thin White Duke dub)|When You Were Young (Jacques Lu Cont's Thin White Duke)|When You Were Young (Jaques Lu Cont's Thin White Duke Radioedit)|When You Were Young (Lindberg Palace dub)|When You Were Young (interlude)|When You Were Young (no jump)
+All These Things That I've Done|All These Thing That I've Done|All These Things That I've Done (call out)|All the Things That I've Done
+Read My Mind|Read My Mind (Abbey Road)|Red My Mind
+[2]
+Spaceman|Spaceman (Max Jackson dub)|Spaceman (Piano Snippet)
+Runaways|Runaway
+For Reasons Unknown|For Reasons Unkown
+Bones
+Jenny Was a Friend of Mine|Jenny (That Slut) Was a Friend of Mine
+A Dustland Fairytale|A Dustland Fairytale (Abbey Road)
+Smile Like You Mean It
+Shot at the Night
+Miss Atomic Bomb
+The Man|The Man (abridged)|The Man (cut)
+Midnight Show
+The Way It Was
+On Top
+Run for Cover
+Glamorous Indie Rock & Roll|Glamorous Indie Rock 'n' Roll
+Caution|Caution (One World: Together at Home)|Caution (Rut Segue)|Caution (Wasatch style)|Caution (abridged)
+Sam's Town
+Under the Gun
+[3]
+A Great Big Sled
+Andy, You're a Star
+Shadowplay
+Change Your Mind|Change You Mind
+My Own Soul's Warning
+Bling (Confession of a King)|Bling|Bling (Confessions of a King)
+Enterlude
+The Calling
+boy
+Here With Me
+Dying Breed
+This Is Your Life
+Runaway Horses|Runaway Horses (abridged)|Runaway Horses II
+All These Things I've Done
+Don't Shoot Me Santa|Don't Shoot Me Santa (video)
+Believe Me Natalie
+Joy Ride
+My List
+Who Let You Go
+Blowback
+Cody|Cody (abridged)
+Desperate
+Exitlude
+From Here On Out
+I Can't Stay
+Just Another Girl
+Running Towards a Place|Running Toward a Place
+The World We Live In|World We Live In
+This River Is Wild|The River Is Wild
+Land of the Free
+Boots
+Christmas in L.A.
+Be Still
+Bright Lights
+Everything Will Be Alright|Everything Will Be Allright
+In Another Life|In Another Life (abridged)
+In The Car Outside|In the Car Outside (abridged)
+Jenny
+Losing Touch
+Pressure Machine|Pressure Machine (abridged)
+Quiet Town|Quiet Town (abridged)
+Replaceable
+Romeo and Juliet
+Rut|Rut (Segue)
+Sleepwalker|Sleepwalker (abridged)
+[5]
+Tranquilize
+[4]
+A Crippling Blow
+A Little Respect
+A Matter of Time
+A Pirate Looks at Forty
+A Superspreader Event
+A White Demon Love Song
+All the Pretty Faces
+All These Things That I've
+American Girl
+American Girl/Free Fallin'
+Audience
+Bad Moon Rising
+Badlands
+Battle Born
+Battle Born Tour
+Born to Run
+Can't Help Falling in Love
+Can't Take My Eyes Off You
+Carry Me Home
+Causing A Fuss
+Caution/Band Intros
+C'est la vie
+Closing Comments
+Coming Out
+Confronted Human
+Crystle
+Daddy's Eyes
+Deadlines and Commitments
+Desperate Things|Desperate Things (abridged)
+Dirt Sledding
+Disarm
+Disturbia vs Somebody Told Me
+Don't Fence Me In
+Dustland
+Enterlude/When You Were Young
+Fire in Bone
+Flesh and Bone
+Forever Young
+Forget About What I Said
+Four Winds
+Get My Shit Together
+Get Trashed
+Glastonbury 2004: New Tent (Saturday)|Glastonbury 2004: New Tent
+Glastonbury Festival 2017: John Peel Stage (Sunday)|Glastonbury Festival 2017: John Peel Stage
+Go All the Way
+Go Your Own Way
+Goatsucker
+Goodnight, Travel Well
+Happy Birthday Guadalupe
+Have All the Songs Been Written?
+Heart of a Girl
+Home Means Navada
+Hot fuss
+Hotel California
+I Feel It in My Bones
+I Think We're Alone Now
+I Want My Heart Back
+I Want to Hold Your Hand
+I'll Be Home for Christmas
+Imploding the Mirage|Imploding the Mirage (Apple Music film)
+In a Little While
+In My Life
+Indie Rock & Roll|Indie Rock 'n' Roll
+Intermission
+Invention And Inspiration
+Is This Where the Nuggets Play?
+I've Got This Feeling
+Joel the Lump of Coal
+Joseph, Better You Than Me
+Leave the Bourbon on the Shelf
+Leaving Las Vegas
+Legal Strife
+Life to Come
+Lightning Fields
+Luck Be a Lady
+Mona Lisas and Mad Hatters
+Money on Straight
+Moon River
+Moonage Daydream
+Move Away
+Mr Breakside (Future Funk Squad Bootleg of Mr Brightside)|Mr Breakside
+My God
+My Kind of Town
+Neon Tiger
+O, Sad American Night
+Obstacle 1
+Oh Yeah, by the Way
+Old Man Jimmy (Is Soon to Die)|Old Man Jimmy
+On Top/Time
+Out of My Mind
+Pale Blue Eyes
+Peace of Mind
+Prize Fighter
+Questions with the Capitan
+Read My Damaged Mind
+Revival Of Fortune
+Revival Of Sound
+Riot Of Rifts
+Ruby, Don't Take Your Love to Town
+Sam's Town Open
+Seismic Influence
+Show You How
+Side
+Smile Like You Mean It vs. Last Friday Night (T.G.I.F.)|Smile Like You Mean It vs. Last Friday Night
+Soft Surrender (Where Is She)|Soft Surrender|Where Is She (Soft Surrender)
+Some Kind of Love
+Some of Them a Bawl
+Somebody Broke Me
+Somebody Stole Your Beat
+Somebody Told Me vs. I Was Made for Loving You
+Somebody Told Me vs Pjanoo
+Somebody Warped Kernkraft 400
+Sophomore Sensation
+Spaceship Adventure
+Spirit
+Starlight
+Stereo of Lies
+Swagger Of Synthesisers
+Sweet Talk
+Terrible Thing|Terrible Thing (abridged)
+The Ballad of Michael Valentine|Ballad of Michael Valentine
+The Bucket
+The Cowboys Christmas Ball
+The First Time Ever I Saw Your Face|First Time Ever I Saw Your Face
+The Getting By|The Getting By (abridged)|The Getting By II
+The Getting By III
+The Good Ones
+The Killers - Mr Brightside / Reading Festival 2023
+The Killers on Pressure Machine
+The Real Personalities
+The Rising Tide
+The Waiting
+The Whole of the Moon
+There Is a Light That Never Goes Out
+These Things That I've Done
+This Charming Man
+Those Cigarettes
+Tidal Wave
+Time
+Tyson Vs. Douglas
+Ultra Violet (Light My Way)|Ultra Violet
+Uncle Johnny|Uncle Jonny
+Use Somebody
+video
+Viva La Brightside!
+Waiting for Love
+We Did It in the Name of Love
+Wembley Song
+West Hills|West Hills (abridged)|West Hills II
+West Hills III
+When the Dreams Run Dry
+Where Is She|Where Is She? (Unreleased)
+Where the White Boys Dance
+Why Do I Keep Counting?
+Why Don't You Find Out
+Why Don't You Find Out for Yourself
+Wonderful Wonderful
+Wonderwall
+You Just Haven't Earned It Yet, Baby
+You Were Always on My Mind
+Your Side of Town
+Zombie Hands

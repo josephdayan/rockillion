@@ -1,0 +1,322 @@
+prompt: Name an album by Rammstein, Scorpions or Kraftwerk.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Herzeleid|Herzeleid (XXV Anniversary Edition - Remastered)
+Mutter
+Reise, Reise
+Rosenrot
+Sehnsucht
+Liebe ist für alle da|Liebe ist für alle da (Special Edition)
+[2]
+Virgin Killer
+Crazy World|Crazy World: Recording Live During Wind of Change Tour 1991
+Live aus Berlin|Golden Live Superhits '99
+Love at First Sting|Love At First Sting (50th Anniversary Deluxe Edition)|Love at First Sting / Blackout / Lovedrive
+[Rammstein]|[unbetitelt]|[untitled]
+Lonesome Crow|Lonesome Crow / Lovedrive
+Autobahn
+Blackout|Blackout (50th Anniversary Deluxe Edition)|Blackout / Lovedrive / Animal Magnetism
+In Trance|In Trance / Fly to the Rainbow|In Trance / Virgin Killer|Axe Killer Warrior's Set|Virgin Killer / In Trance
+Lovedrive
+Zeit
+Moment of Glory|Moment of Glory: Live
+[3]
+Taken by Force|Taken By Force / Tokyo Tapes|Taken by Force / Virgin Killer
+Animal Magnetism
+Sting in the Tail
+Unbreakable|Unbreakable / Sting in the Tail
+Humanity: Hour I|Humanity
+Made in Germany 1995-2011|Made In Germany 1995 - 2011 (Special Edition)
+Savage Amusement|Savage Amusement (50th Anniversary Deluxe Edition)
+Völkerball
+Eye II Eye|Eye II Eye / Pure Instinct
+Face the Heat|Face the Heat / Crazy World
+Pure Instinct
+Kraftwerk 2|Kraftwerk 2 / Ralph and Florian
+Comeblack|Comeblack / Acoustica
+Ralf & Florian
+Return to Forever|Return to Forever (Tour Edition)
+Tokyo Tapes
+Kraftwerk|Kraftwerk: The Very Best|Kraftwerk: Man-Nature-Technology
+World Wide Live|World Wide Live (50th Anniversary Deluxe Edition)|World Wide Live / Gold Ballads|World Wide Live / Savage Amusement / Best of Rockers 'n' Ballads
+Acoustica|Acoustica / Moment of Glory
+Rock Believer
+Live Bites
+Best of Rockers 'n' Ballads
+Best of Scorpions|Best of Scorpions, Volume 2|Best of Scorpions: Green Series|The Best of Scorpions
+In Amerika
+Live at Wacken Open Air 2006
+Bad for Good: The Very Best of Scorpions|Bad for Good
+MTV Unplugged in Athens
+Still Loving You|Still Loving You: The Best Of
+20th Century Masters: The Millennium Collection: The Best of Scorpions|20th Century Masters
+Box of Scorpions
+[5]
+Fly to the Rainbow
+[4]
+02.10.2009 - Essen Grugahalle|02.10.2009
+1-Track Demo
+25 Best Songs
+3-D 12345678
+3-D The Catalogue|3-D Der Katalog
+3 Original Album Classics
+3-Track Demo
+4-Song Sampler From The Forthcoming Album "Mutter"
+4-Track Demo
+5/4|5/4 (B-sides)
+50th Anniversary Deluxe Editions
+6 Rough-Mixes / 3 Mixes|6 Rough-Mixes
+6-Track Demo
+A Savage Crazy World
+Aerodynamik / Expo 2000 Remix|Aerodynamik
+Aktivität-In-Rom
+All Gold Ballads
+All Night Long
+All Stars Presents: Rammstein|All Stars Presents
+All Time Hits 1980-2002
+Always Somewhere - The Story of Scorpions|Always Somewhere
+Am Anfang war das Feuer
+Amazonia: Live in the Jungle|Amazonia
+Amsterdam in Flammen...
+An Atelier
+Arbeiten・Works・Œuvres
+At the Cirkus
+Attack!
+Ballads
+Ballads & Rock Songs
+Believe in Love
+Best|Best: Rhythm of Love|The Best
+Best 2
+Best 2000
+Best Ballads|The Best Ballads
+Best of the Ballads
+Best Robotron
+Best Selection
+Big City Nights|Big City Nights / Face the Heat
+Blutmond|The Remix Album 2002
+Born to Touch Your Feelings|Born to Touch Your Feelings: Best of Rock Ballads
+Boxset
+Brachiale Gewalt
+Brachialste Gewalt
+Brain to Midi
+Central Passage
+Classic Bites
+Classics
+Coffret 4 CD
+Collection Studio Album 1972-2010
+Coming Home Live
+Computers in Love
+Computersinfonien
+Computerwelt|Computer World|Computer World / Electric Cafe
+Concert Classics
+Crazy World Tour Live... Berlin 1991|Crazy World Tour Live
+Das Spiel mit dem Feuer
+Deadliest Stings - Greatest Hits|Deadliest Stings
+Deadly Sting|Deadly Sting: The Mercury Years
+Dem Regen
+Der musikalische Staub
+Der Robotmix
+Deutsche Wertarbeit
+Diamond Collection
+Die Beste
+Die Klassik Werks, Volume 3|Die Klassik Werks
+Die Mensch·Maschine|The Man·Machine|The Man Machine / Radio-Activity
+Die Reise beginnt
+Die Rückkehr der Mensch-Maschine|Die Rückkehr der Mensch-Maschine (Return of the Man-Machine)
+Die Schwarze Tanzen|Die Schwarze Tanzen (Remix Album)
+Die Scwarze Tanzen 2
+Doppelalbum
+Düsseldorf Philipshalle 31 10 1991
+Dynamo Deutschland
+Early Hits
+Electric Cafe|Techno Pop
+Electronic Hits
+Elektro Kinetik
+Energie
+Enregistrée
+Euphoria
+European Tour 1991-92
+Exceller 8
+Exclusive Collection
+Expo2000
+Extras
+Eye to Eye
+Face the Heat Tour
+Farewell Tour 2010 / 2011|Farewell Tour 2010
+Feuer Frei
+First Sting
+Forever and a Day
+Forever Gold Ballads
+From the First Sting
+Frühwerke
+Gentle Power: Best of the Ballads|Gentle Power
+Gold|Gold: The Ultimate Collection
+Gold Ballads|Gold Ballads / Lovedrive / Savage Amusement|Golden Ballads
+Gold Collection
+Golden Collection|The Golden Collection
+Golden Collection 2000
+Grand Collection
+Greatest Ballads
+Greatest Hits|The Greatest Hits
+Greatest Hits: Early Years
+Halleluya: The Very Best of 2001|Halleluya
+Heineken Music Hall 2001|Heineken Music Hall 2001 Amsterdam
+Herzeleid Demos 93-94
+"Herzeleid" Instrumentals
+He's a Woman - She's a Man|He's a Woman
+Heute Abend
+Hit Collection
+Hit Collection 2000
+Holiday: Still Loving You|Holiday
+Hot & Hard
+Hot & Heavy
+Hot & Slow: The Best of the Ballads|Hot & Slow|Hot & Slow: Best Masters of the 70's
+Hurricane Rock
+Hyper Cerebral Machine
+Icon
+Icon 2
+Ihr wollt doch auch
+Im Reich der Sonne
+In No Time: Live 1974|In No Time
+In Stahlgewittern
+In the Studio - Deadly Sting Best Of: Pt. 1|In the Studio
+Infected Brain
+K4: Bremen Radio 1971
+Kein Engel
+King Biscuit Radio 1975
+Kling und Klang: Live a Milano 1991|Kling und Klang
+Klingklang Archaeology 1970-1973
+Köln brennt
+Kraftwerk 1 / Kraftwerk 2|Kraftwerk 1
+Kraftwerk Collection
+Kraftwerk vs. Yello: Electronic Landscapes|Kraftwerk vs. Yello: The Razormaid Mixes|Kraftwerk vs. Yello
+La Selection Best Of
+Legends of Rock
+Lichtspielhaus
+Live|Scorpions Live
+Live 2011: Get Your Sting & Blackout|Live 2011
+Live at the Max: Amsterdam 1997|Live at the Max
+Live in Dallas, 1 May 1975
+Live in Köln 1971
+Live in Mexico City
+Live in Munich 2012
+Live in Paris 1976 / Live in Utrecht 1981|Live in Paris 1976
+Live in Prague
+Live in Spain: Lorca Rock 2003|Live in Spain
+Live in Tokyo 1979
+Luton Hoo Estate 1997
+Megamix
+Minimum-Maximum|Minimum - Maximum (live)
+Monsters of Rock 1980
+MTV Music History
+Musik wie Munition
+Mutter 2003|Mutter 2003 (Remixes)
+Mutter Remix
+Mutter "The Best"
+Muttertag
+Neue Version
+New Best Ballads
+New Collection
+Nippon Numbers: Live at Nakano Sun Plaza|Nippon Numbers
+No.1's
+Non Stop, Live in Stockholm 1991
+Numbers|Numbers / Computer World / Radioactivity
+One Night in Vienna
+Oscillator
+Paris
+Pictured Life: All the Best|Pictured Life
+Pinkpop 2002
+Platinum Ballads
+Platinum Collection 2000: Greatest Hits|Platinum Collection 2000
+Platinum Rock
+Pop Und Avantgarde
+Propheten der Apokalypse|1997-08-17: Bizarre Sehnsucht: Butzweilerhof, Cologne, Germany
+Radio-Aktivität|Radio-Activity
+Radio aus Berlin
+Radio Bremen 1971
+Rare Tracks & Singles|Rare Tracks and Singles Vol. 2
+Raritäten: 1994-2012|Raritäten
+Re-Werked Remix
+Rebuilt in Ninetytwo, Part One|Rebuilt in Ninetytwo|Rebuilt in Ninetytwo, Part Two
+Remixes
+Rhythm of Love
+Robotronik Übermensch
+Rock Galaxy
+Rock Hology Rock Sessions
+Rock You Like a Hurricane
+Rockers
+Romantic Ballads
+Sad but True
+Schöne neue Welt ...: Re-Mix, Re-Model|Schöne neue Welt ...
+Scorpions
+Scorps Bite Back
+Sélection 2 CD
+September in the East
+Singles Collection '99
+Soest Live
+Special Edition Gold
+Städtereisen: Dortmund|Städtereisen|Städtereisen: Frankfurt
+Star Profile
+Still in Trance
+Still Loving You 2
+Still Loving You 3
+Super Golden Radio Shows 10: Live in Cologne 1975|Super Golden Radio Shows 10
+Superstar Concert Series
+Taken B-Side
+The Best 5.1
+The Best Of
+The Best of Kraftwerk
+The Best Rock n' Ballad
+The Catalogue|Der Katalog
+The Continental Drift
+The Essential
+The Fairfield Four|The Fairfield Four (UK Broadcast 1975)
+The Final Sting Radio Special
+The First DJ Edition
+The Man-Machine Recreated
+The Millennium Collection|The Millenium Collection
+The Mix
+The Model / Showroom Dummies|The Model|The Model: Retrospective 1975-1978
+The Music of Scorpions
+The Platinum Collection
+The Real Sting
+The Remix
+The Scorpion
+The Very Best of Rammstein
+The Very Best of Scorpions
+The Videos
+The Warfield Theater Soundboard
+Three Originals The Capitol Years
+To Russia With Love and Other Savage Amusements
+Toccata Electronica
+Totes Fleisch 1994-1998|Totes Fleisch 1994-1998 (Überarbeitete Version)
+Tour de France Soundtracks|Tour de France
+Toyko 1981 / Radio Transmission|Toyko 1981
+Trans Europa Express|Trans-Europa Express (2009 Remaster, German Version)
+Transmission Impossible
+Tribal Gathering
+Ultra Rare Tracks
+Ultra Rare Trax|Ultra Rare Trax, Volume 2
+Ultra Rare Traxx 2
+Ultra Rare Traxx 3
+Unsichtbarer Stein
+Vater Remix
+Verbrannte Erde
+Verbranntes Fleisch
+Video Collection
+Videos 1995-2012
+Virtu Ex Machina
+Vor uns Metropolis
+Wasserreise
+Werke
+Wind of Change
+World Hits
+XXI
+XXI Klavier
+xXx
+XXXIII
+Zeitreise - Reisezeit|Zeitreise
+ZKM Live October, 18th 1997 Multimediale 5

@@ -1,0 +1,258 @@
+prompt: Name an album by Joy Division, New Order or Talking Heads.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Unknown Pleasures|Unknown Pleasures (Digital Master)
+Closer|Closer / Unknown Pleasures
+Remain in Light
+Talking Heads: 77|Talking Heads
+Fear of Music
+More Songs About Buildings and Food
+[2]
+Low-Life|Low-Life (2015 Remaster)|Low-Life (2022 Digital Master)
+Little Creatures
+Speaking in Tongues
+Power, Corruption & Lies|Power Corruption and Lies (2015 Remaster)
+Technique|Technique (2015 Remaster)
+Brotherhood|Brotherhood Collector's Edition|Brotherhood (1986)|Brotherhood (2015 Remaster)|Brotherhood (2024 Digital Master)
+Get Ready
+Lost Sirens
+Waiting for the Sirens' Call
+Music Complete|Complete Music|Music Complete: Remix EP
+True Stories
+Still|Still : collector's edition|Still (Collection)
+[3]
+Substance|1977-1980|Substance II
+An Ideal for Living
+Substance 1987|Substance (2023 Expanded / Reissue)|Substance (Expanded Reissue)
+The Peel Sessions|Peel Sessions|The Peel Sessions (26.1.81)
+Permanent: Joy Division 1995|Permanent
+Preston 28 February 1980
+Heart and Soul
+Les Bains Douches 18 December 1979
+Stop Making Sense
+The Complete BBC Recordings
+The Name of This Band Is Talking Heads
+Total: From Joy Division to New Order|Total
+BBC Radio 1 Live in Concert
+Martin Hannett's Personal Mixes
+The Best of Joy Division
+Get Ready Premix|Get Ready Premix (mastered)
+Greek Theatre
+Missing Links Vol. 1|Missing Links
+Naked
+Popular Favorites: Sand in the Vaseline|Popular Favorites
+Republic|Republic (2015 Remaster)
+Retro|Retro (Limited Edition Bonus Disc)
+Singularity
+The Archives: Classic Broadcast Recordings|The Archives
+The Best of Talking Heads
+International
+Once in a Lifetime|Once in a Lifetime: The Best Of|Once in a Livetime|Once in a Livetime (live at Montreux Jazz Festival 1982)
+Tutti Frutti
+Bonus Rarities and Outtakes
+In Session
+[5]
+Movement|Movement (2015 Remaster)
+[4]
+06 21 82
+12″ × 12: New Order Vinyl Campaign|12″ × 12
+12X12 Campaign Vol. 1|12X12 Campaign
+12x12 Original Remixes
+1988 Demos & Rehearsals: Real World Studios, Bath, England|1988 Demos & Rehearsals
+20 Years of New Order
+220481
+3 16
+5 Tracks
+511
+60 Miles an Hour Tour EP
+A Collection|The Collection
+A Journey That Leads to the Sun
+A Recycle Sample
+Acid House Mixes By 808 State
+All Gods Angels Beware
+All the Lyrics
+An Evening With...
+Atrocity Exhibition: Live in Paris, December 18th, 1979|Atrocity Exhibition|The Atrocity Exhibition
+Aus grauer Städte Mauern
+Back to Mine: New Order|Back to Mine
+Basement Tapes 80-84
+Be a Rebel|Be a Rebel (Remixes, Pt. 1)
+Before & After - The BBC Sessions|Before & After
+Best Remixes
+Birmingham 12
+Bizarre Love Triangle / Jetstream / Shellshock / Thieves Like Us|Bizarre Love Triangle|Bizarre Love Triangle / Round and Round / True Faith / Fine Time
+Blue Monday|Blue Monday (Hawtin mix - alternate version 2)
+Blue Order (Mega-mix) / Bonus Bronski Beats|Blue Order (Mega-mix)
+Boarding House San Francisco Ca. September 16, 1978
+Boston Tea Party|Boston Tea Party (live)
+Boulevard of Broken Dreams
+CBS Demos 1975
+Ceremony
+Ceremony EP
+Chosen Time
+Closer to the Unknown
+Coasters 83
+Complete Studio Recordings
+Confused Dreams
+Confusion / Everything's Gone Green / Waiting for the Sirens' Call|Confusion
+Dance to the Radio
+Dante's Inferno
+Dead Souls: Studio Rarities and Live Recordings 1979-1980|Dead Souls
+Death Trip
+Desert
+Desperation Takes Hold
+Die kalten Winde des Winters
+Dreams Never End
+Education Entertainment Recreation
+Electric Music
+Electro House Mixes
+Electronic Ecstasy
+Elegia|Elegia / 5-8-6 / The Him
+Emitting Diode
+Essential
+Eternal
+Europe 1993
+Excellent
+Excerpts From 'Recycle'
+Expansion
+Extra Order
+Falling Upwards|Falling Upwards (live 1979)
+FM Broadcasts
+Form and Substance - The Dark Side|Form and Substance|Form and Substance: The Bright Side
+Fractured Box
+Further Pumped
+Further Transmissions
+Get Ready Premix Companion
+Gimme Heads!
+Good Evening, We're Joy Division
+Götterdämmerung
+Greatest Hits
+Grieving in the Shadows
+Gruftgesänge
+Heads in Dallas
+Heart of Darkness
+Heartbeat
+Hollywood
+House of Dolls
+Houston, Texas, Opry House 12 Dec 1978 Fm
+I'm Not Afraid Anymore
+In Completion
+In Hindsight II: Razormaid Remixes|In Hindsight II
+In Hindsight: Razormaid Remixes|In Hindsight
+In Memory
+In Order
+In the Studio With Martin Hannett
+Incubation
+Inside the Line
+International 2
+It's Not Yesterday|It's Not Yesterday (live Hempstead '78 WLIR broadcast)
+iTunes Originals
+Joy Division|Joy Division / New Order Collection|Joy Division: The Complete Studio Recordings 1977-1981
+Komackino
+Krafty / Jetstream|Krafty
+Last Order
+Le Palace Paris France
+Le Terme
+Leftovers
+Leigh Rock Festival
+Let the Movie Begin
+Live Altrincham
+Live at Bestival 2012
+Live at Lyceum Ballroom, London
+Live at the Apollo Manchester October 1979
+Live at The London Troxy
+Live at the Rainbow Theatre
+Live at University of London Union, Feb. 8, 1980
+Live at WCOZ 77
+Live Chicago 1978
+Live in Amsterdam 1980
+Live in Blackpool 1979
+Live in Glasgow
+Live in Los Angeles 1986
+Live in Paris
+Live in Roma
+Live on Tour
+Live Technique July 5, 1989 Cleveland, OH
+Live Transmissions
+Live USA
+Living in the Ice Age: The Classic Radio Broadcast|Living in the Ice Age
+Lost Treasures
+Memories Can't Wait
+Misplaced|Misplaced (rare and unreleased rehearsals 1977-1980)
+Morituri Te Salutant
+Natures Way
+New Order Presents Be Music
+NewOrder
+∑(No,12k,Lg,17Mif) New Order + Liam Gillick: So It Goes..|∑(No,12k,Lg,17Mif) New Order + Liam Gillick
+No More Ceremonies
+NOMC15
+Ohio
+Osaka 1985
+Out of Order
+Outtakes, Demos & Alternates
+Paradiso
+Pearl Harbor!
+Performance|Don't Take No Chances
+Psycho Killers Live: 1977-1979|Psycho Killers Live
+Pumped Full of Drugs|1985-05-02: Shinjuku Koseinenkin Hall, Tokyo, Japan
+Radio
+Radio Waves 1978-1983: Psycho Killers, Vol. 2|Radio Waves 1978-1983|Radio Waves 1978-1983: Psycho Killers, Vol. 2 (Live)
+Rare 12″ Mixes
+Refractured Box One
+'Remain in Light' Unreleased Outtakes
+Remains
+Rewards of Labour
+Rome Concert 1980
+Roots|1979-07-11: Roots Club, Leeds, England, UK
+Same as It Ever Was
+Sand in the Vaseline - Popular Favorites: 1984-1992|Sand in the Vaseline
+Saratoga Psycho
+Selections From Talking Heads: Once in a Lifetime|Selections From Talking Heads|Selections From Talking Heads: Once in a Lifetime (Box Set)
+Shadowplay
+Silence
+Singles
+Someone Controls Electric Guitar
+Stay Hungry: Talking Heads Recordings|Stay Hungry
+Subculture / State of the Nation / I Told You So|Subculture
+Substance Abuse 1994
+Substance Abuse II
+Tentative Decisions: Demos & Live|Tentative Decisions
+Testament
+That'll Be the End|That'll Be the End (live at the Ajanta Cinema, Derby, UK, April 19th, 1980)
+(The Best & the Rest of) New Order
+(The Best of) New Order|(The Rest of) New Order|(The Rest of) NewOrder
+The Day of the Lords
+The End
+The Good Thing|The Good Thing: Talking Heads
+The Grey Assembly
+The Marble Index
+The Moonlight Club
+The Name of This Band Member Is Chris
+The Name of This Band Member Is David
+The Name of This Band Member Is Jerry
+The Name of This Band Member Is Tina
+The Originals
+The Peter Saville Show Soundtrack
+The Psycho Killers / The Secret Lives of Tina Weymouth|The Psycho Killers
+The Warning Signs
+The Womad Festival 20.7.85
+Their Way of Life
+They Keep Calling Me
+Tokyo 1987 2nd Night
+Transmission Impossible
+True Creature|True Creature (1984 demos)
+True Faith
+True Stories Soundtrack
+Try to Cure Yourself
+TVLKINGHEVDITS
+Ultra Rare Trax
+Unreleased Album RCA Demo
+Untitled
+Walk Away... in Silence|Walk Away
+Warsaw Demos & Odd Sessions
+Warsaw Studio Demos: 1978 & 1979|Warsaw Studio Demos
+Western Works Demos 9·7·80
+Winter Gardens

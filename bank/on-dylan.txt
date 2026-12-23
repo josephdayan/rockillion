@@ -1,0 +1,16 @@
+prompt: Name a song on Highway 61 Revisited, Blonde on Blonde or Blood on the Tracks.
+note: Bob Dylan, 1965, 1966 and 1975.
+kind: title
+group: songs
+source: original track listings
+rejects: Blowin' in the Wind; Mr. Tambourine Man; Knockin' on Heaven's Door; Hurricane; The Times They Are A-Changin'; Subterranean Homesick Blues; All Along the Watchtower; Lay, Lady, Lay; Positively 4th Street; Forever Young; Maggie's Farm; It's All Over Now, Baby Blue
+[1]
+Like a Rolling Stone; Tangled Up in Blue; Just Like a Woman; Highway 61 Revisited
+[2]
+I Want You; Desolation Row; Visions of Johanna; Simple Twist of Fate; Shelter From the Storm; Rainy Day Women #12 & 35|Rainy Day Women|Everybody Must Get Stoned; Ballad of a Thin Man; Idiot Wind
+[3]
+Sad Eyed Lady of the Lowlands; Leopard-Skin Pill-Box Hat; Stuck Inside of Mobile With the Memphis Blues Again|Stuck Inside of Mobile|Memphis Blues Again; Queen Jane Approximately; Just Like Tom Thumb's Blues; Tombstone Blues; It Takes a Lot to Laugh, It Takes a Train to Cry|It Takes a Lot to Laugh; Lily, Rosemary and the Jack of Hearts; Buckets of Rain; You're a Big Girl Now; You're Gonna Make Me Lonesome When You Go; If You See Her, Say Hello
+[4]
+From a Buick 6; Pledging My Time; One of Us Must Know (Sooner or Later)|One of Us Must Know|Sooner or Later; Most Likely You Go Your Way and I'll Go Mine|Most Likely You Go Your Way; Temporary Like Achilles; Absolutely Sweet Marie; Fourth Time Around|4th Time Around; Obviously Five Believers|Obviously 5 Believers
+[5]
+Meet Me in the Morning

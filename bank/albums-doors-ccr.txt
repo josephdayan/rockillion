@@ -1,0 +1,301 @@
+prompt: Name an album by the Doors or Creedence Clearwater Revival.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+The Doors|Elektra|The Doors (50th anniversary deluxe edition)|Light My Fire|50th Anniversary Deluxe Edition|The Doors: Music From The Original Motion Picture|The Doors - Original Soundtrack Recording|The Doors (Show Bizz)|The Doors - First Demos 1965|The Doors - First Demos 1965 (World Pacific Studios)|The Doors: 1967-1971
+Strange Days
+Morrison Hotel|Morrison Hotel (50th Anniversary Deluxe Edition)
+The Soft Parade
+Waiting for the Sun|The Doors/Waiting for the Sun|Waiting for the Sun / L.A. Woman
+L.A. Woman|L.A. Woman: The Workshop Sessions
+[2]
+Full Circle
+Absolutely Live
+Cosmo's Factory
+Green River|Green River / Willy and the Poor Boys
+Willy and the Poor Boys|Willy and the Poor Boys / Cosmo's Factory
+Bayou Country
+Pendulum
+Creedence Clearwater Revival|Creedence Clearwater Revival, Volume 1|Creedence Clearwater Revival, Volume 2
+Mardi Gras
+Alive, She Cried
+13
+Live at the Hollywood Bowl
+[3]
+Weird Scenes Inside the Gold Mine
+In Concert
+Live in Europe|Live in Europe: 1968
+The Best of The Doors|Best of The Doors|The Best of The Doors, Vol. 2
+Chronicle: The 20 Greatest Hits|Chronicle Vol. 1|Chronicle|Chronicle, Volume Two
+Live in Boston 1970
+The Concert
+The Doors Box Set|The Doors Box Set, Part 1|The Doors Box Set, Part 2
+Bright Midnight: Live in America|Bright Midnight
+Legacy: The Absolute Best|Legacy
+Essential Rarities
+The Very Best of The Doors|The Very Best of the Doors (Bonus Track Version)
+Creedence Gold
+Live in Detroit
+The Complete Studio Recordings
+Bad Moon Rising: The Best of Creedence Clearwater Revival|Bad Moon Rising|Bad Moon Rising: Best II|Bad Moon Rising: Shadows on the Bayou|Bad Moon Rising: The Collection
+Boot Yer Butt
+Creedence Country
+Live at the Aquarius Theatre: The Second Performance|Live at the Aquarius Theatre|Live at the Aquarius Theatre: The First Performance
+More Creedence Gold
+Perception
+Rollin' on the River
+The Best of Creedence Clearwater Revival|Best Of|Creedence Clearwater Revival - Best Of|Best of Creedence Clearwater Revival|The Best Of
+Vinyl Box
+A Collection
+At the Movies
+Greatest Hits|The Greatest Hits
+Live at the Matrix 1967
+Live in Philadelphia '70
+Stockholm '68
+[5]
+Other Voices|Other Voices / Full Circle
+[4]
+16 Exitos
+16 Klassiker
+1968 / 1969|1968
+1969 Box Set
+1970: One Hundred Minutes: Vancouver, BC, Canada|1970
+20 Golden Greats
+22 Golden Classics
+24 Carat
+25 grandes exitos
+36 All-Time Greatest Hits
+40th Anniversary Edition Sampler
+7 CD—Collection
+Absolute Originals
+Absolutely Rare
+Alabama Song
+All Time Greatest Hits
+All Time Hits
+Anniversary
+Anniversary II: The Ultimate Collection|Anniversary II
+Anthology
+Apocalypse Now
+Aragon Ballroom, Chicago, July 21st, 1972
+As 20 Mais
+Autumn Life|Autumn Life (Matrix 67)
+Back in Town|Back in Town (live)
+Backdoor Man|Backdoor Man (Seattle 1970)
+Backstage and Dangerous: The Private Rehearsal|Backstage and Dangerous
+Behind Closed Doors: The Rarities|Behind Closed Doors
+Best
+Blues Before Sunrise: The Black Angel's Death Song|Blues Before Sunrise
+Born on the Bayou
+Broadcast
+Build me a woman
+Cajun Rockers
+Canadian Night
+C.C.R. Best 20
+Celebration
+Chooglin'
+Chronicle & Chronicle Volume Two|Chronicle & Chronicle
+Classic Airwaves: The Best of Creedence Broadcasting Live|Classic Airwaves
+Classic Rock: Creedence Clearwater Revival|Classic Rock
+Classics Cover 1967-1970
+Classics Live 1967/1968
+Classics Live 1970
+Colección 5 estrellas
+Collected
+Collection I.
+Collection II
+Concert Series Live
+Covers the Classics
+Crawling King Snakes
+Creedence Clearwater Revival 21st Anniversary: The Ultimate Collection|Creedence Clearwater Revival 21st Anniversary
+Creedence Clearwater Revival at the Royal Albert Hall|Creedence Clearwater Revival at the Royal Albert Hall (April 14, 1970)
+Creedence Clearwater Revival Featuring John Fogerty
+Creedence Collection, Vol. 1 + Vol. 2|Creedence Collection|Creedence Collection, Vol. 3 + Vol. 4
+Curated by Record Store Day
+Dallas Memorial Auditorium 1968
+Definitive Collection
+Down on the Corner
+FM Broadcast Creedence Clearwater Revival & Fleetwood Mac
+Forever: 36 Greatest Hits|Forever
+Forever Legends
+Four Closed Doors
+Freedom Man: The Doors in 1970|Freedom Man
+From the Inside|From the Inside (Live and Unreleased)
+Go Insane
+Gold
+Gold Collection
+Golden Ballads
+Golden Collection 2000
+Golden Rock Classics
+Grand Collection
+Greatest Hits volume 1
+Greatest Hits, Volume 2
+Greatest Hits, Volume 3
+Heartland Music Presents Creedence Clearwater Revival
+Hello, I Love You: The Doors|Hello, I Love You
+Hey Tonight
+Hit Collection 2000
+Hits Album
+Hot Stuff
+House of Blues
+If It Ain't One Thing, It's Another
+Infinite 45RPM Box Set
+Infinite Box Set
+Inside Creedence Clearwater Revival
+Jam Session With Booker T. Jones at Fantasy Studio, CA, 1970
+Keep On Chooglin'
+KSAN FM 1971: Live Radio Broadcast|KSAN FM 1971
+La légende de Creedence
+Last Exit
+Last Exit to L'America
+Legendary FM Broadcasts - The Filmore West 4th July|Legendary FM Broadcasts|Legendary FM Broadcasts - The Filmore West 4th July (KSAN-FM Broadcast )
+Legendary Master Pieces
+Light My Fire, Live 1967-1972
+Limitless and Free
+Liquid Night
+Live at Fillmore West
+Live at Gladsaxe TV Studio 1968
+Live at Konserthuset, Stockholm, September 20, 1968
+Live at Seattle Center Coliseum 1970
+Live at the Bowl '68
+Live at the Isle of Wight Festival 1970
+Live at the Matrix
+Live at the Matrix in Los Angeles in March 1967
+Live at the Roundhouse 06-09-1968|Live at the Roundhouse 06-09-1968 (late show)
+Live at Woodstock
+Live Bakersfield CA August 21, 1970
+Live Creedence
+Live in Bakersfield, August 21, 1970
+Live in Copenhagen
+Live in Germany
+Live in Hollywood: Highlights From the Aquarius Theatre Performances|Live in Hollywood
+Live in Los Angeles
+Live in New York
+Live in Pittsburgh 1970
+Live In San Francisco
+Live in Seattle 1970
+Live in Seattle, June 5th 1970
+Live in Stockholm 1968
+Live in Vancouver
+Live in Vancouver 1970
+Live to Air
+Live USA
+Lizard King|1970-05-05: Wanted - In The County of Dade|Lizard King (live in Seattle 5.6.70)
+London Fog 1966
+Looking out My Back Door
+Los grandes del rock 3: No Limits|No Limits|Los grandes del rock 3
+Love Death Travel
+Love Me Tender: Doors Studio Session 1969|Love Me Tender
+Love Me Two Times
+Lucifer Rising
+Matrix Live Recordings
+Memorial Coliseum, Dallas, July 9, 1968
+Missing Tapes
+Morrison
+Morrison Hotel Sessions
+Mr. Mojo Risin'
+Mystic Man: The Uncut Soft Parade Sessions 1968-69|Mystic Man
+New York Blues
+One Hundred Minutes: The Complete Vancouver Concert|One Hundred Minutes
+Opus Collection
+Paris Blues
+Platinum|Platinum, Volume II|Platinum: The Ultimate Collection
+Poems, Lyrics and Stories by James Douglas Morrison
+Proud Mary|Proud Mary: Best
+Really the Best
+Remixed and Ready
+Resurrection
+Rock Legends
+Rockin the Bayous
+Rockstars in Concert
+San Francisco 1967
+Scandinavian Collection
+Scattered Sun
+Séance
+Seattle 1970
+Seattle Center Coliseum 1970|Seattle Center Coliseum 1970 (live radio broadcast)
+Second to Last Time Ever Live
+Selections From the Forthcoming Box Set
+Set the Night on Fire|Set the Night on Fire: The Doors Bright Midnight Archives Concerts
+Singles Box: Japan Edition|Singles Box
+Sneaking Out the Backdoor
+Songs From Green River
+Special Collection
+Spirits|Spirits (live Chicago '72 WGLD broadcast)
+Star-Collection|Star-Collection: The Doors, Vol. 2|Star-Collection The Doors Volume 2
+Star Power: Creedence Clearwater Revival|Star Power
+Stockholm Serenade|Stockholm Serenade (The Legendary 1968 Swedish Broadcast)
+Strange Days 1967: A Work In Progress|Strange Days 1967|Strange Days 1967: A Work in Progress, Part 2
+Strange Nights of Stone
+Studio Outtakes, 1967-1970
+Summer Classics
+Summer of 69
+Super Stars Best Collection
+SuperDoors
+SUS 20 grandes exitos
+Ten Songs for You
+The 1969 Singles
+The Best of C.C.R.
+The Best Of - Vol.3
+The Bright Midnight Sampler
+The Broadcast Archives
+The Celebration of the Lizard
+The Complete Collection
+The Complete Hit Album, Volume 1|The Complete Hit Album|The Complete Hit Album, Volume 2
+The Complete Matrix Tapes|The Complete Matrix Tapes, Volume 1
+The Complete Stockholm '68 Tapes
+The Complete Stockholm Concert Sessions 1968
+The Complete Studio Albums
+The Creedence Clearwater Revival Collection
+The D21C Live in São Paulo
+The Doors and Guests: VH1 Storytellers|The Doors and Guests
+The Doors Anthology
+The Doors Dallas 1968
+The Doors Live|The Live Doors|The Live Doors (It Was More Than 20 Years Ago)
+The Doors of Heaven
+The Doors with Eddie Vedder
+The Easy Rider Generation in Concert
+The End
+The Fantastic Creedence Clearwater Story
+The Future Ain't What It Used to Be
+The Future Starts Here: The Essential Doors Hits|The Future Starts Here
+The History of Rock, Volume Seventeen|The History of Rock
+The Jams
+The Legends Collection
+The 'Look Behind' Collection
+The Matrix Tapes
+The Music From The Doors Are Open / From The Stones in the Park|The Music From The Doors Are Open
+The Origins
+The Other Side: Rarities, Demos & Live|The Other Side
+The Platinum Collection
+The Premier Collection
+The Riot Show
+The Risin' Wind|The Risin' Wind (live 1971)
+The Royal Albert Hall Concert 1970
+The Singles
+The Singles Collection
+The Soft Parade/Stripped
+The Stockholm Tapes
+The Studio Albums Sampler
+The Studio Recordings: Complete Discography|The Studio Recordings
+The Television Broadcasts Sessions 1967-1972
+The Ultimate Collection
+The Ultimate Creedence Clearwater Revival|Ultimate Creedence Clearwater Revival: Greatest Hits & All-Time Classics|Ultimate Creedence Clearwater Revival
+The Very Best
+The Very Best Of
+The Very Best of Creedence Clearwater Revival
+Transmission Impossible|Transmisssion Impossible
+Travelin' Band|Бродячий оркестр|Бродячий оркестр (Traveling Band)
+Turn Out the Lights
+TV Bleeding
+Unbound and Dangerous
+Vol 3: Green River / Cosmo's Factory|Vol 3
+Welcome to the Soft Parade
+West Coast Collection
+When the Music Is Over
+When the Music's Over
+When You're Strange: Songs From the Motion Picture|When You're Strange
+Wild Child
+Without a Safety Net: Demos, Live & Rare|Without a Safety Net
+Woodstock '69

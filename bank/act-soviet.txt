@@ -1,0 +1,6653 @@
+prompt: Name a rock act from Russia, Ukraine or anywhere else in the former Soviet Union.
+note: Bands or solo artists.
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+rejects: The Beatles; Queen; The Doors; Elvis Presley; Bob Dylan; Freddie Mercury; The Rolling Stones; Avril Lavigne; Paramore; David Bowie; Lana Del Rey; Motörhead; Jimi Hendrix; John Lennon; Metallica; Pink Floyd; Lordi; Johnny Depp; Led Zeppelin; Linkin Park; Nirvana; U2; Iron Maiden; Elton John; Shakira; Red Hot Chili Peppers; Coldplay; Nightwish; AC/DC; Ozzy Osbourne; Paul McCartney; Ringo Starr; Bruce Springsteen; Frank Zappa; Black Sabbath; Green Day; Rammstein; The Who; Eric Clapton; Janis Joplin; Radiohead; Guns N' Roses; Deep Purple; Chuck Berry; Bon Jovi; KISS; George Harrison; MILEY; Aerosmith; Muse; Megadeth; Bryan Adams; Jim Morrison; Carpenters; Thirty Seconds to Mars; Chester Bennington; The Beach Boys; Sting; Pearl Jam; The Clash; Oasis; Phil Collins; Dire Straits; Judas Priest; Michael Jackson; Brian May; Alanis Morissette; The Cure; Neil Young; Scorpions; Nine Inch Nails; Alice Cooper; Joe Cocker; Eagles; Yoko Ono; Arctic Monkeys; System of a Down; Marilyn Manson; Duran Duran; Bono; Patti Smith; The Velvet Underground; David Gilmour; Korn; Sex Pistols; Genesis; Kate Bush; Fleetwood Mac; Ramones; James Hetfield; Alice in Chains; Keith Richards; My Chemical Romance; Evanescence; Peter Gabriel; R.E.M.; Madonna; Slipknot; Lou Reed; Roger Waters; The Killers; Limp Bizkit; The Cranberries; Slayer; Rod Stewart; blink-182; Lenny Kravitz; Soundgarden; Foo Fighters; Blur; Iggy Pop; Jimmy Page; Courtney Love; Burzum; Robert Plant; Creedence Clearwater Revival; Maroon 5; Carlos Santana; Olivia Rodrigo; Sigur Rós; Yes; The Smiths; Syd Barrett; Joy Division; Bonnie Tyler; Buddy Holly; Def Leppard; Tool; Rage Against the Machine; Tori Amos; Lacuna Coil; Dream Theater; Deftones; The White Stripes; The Police; The Smashing Pumpkins; Simon & Garfunkel; John Cale; Prince; Franz Ferdinand; Blondie; Billy Joel; Måneskin; Jack Black; ABBA; Serj Tankian; Robbie Williams; Roy Orbison; Nickelback; The Offspring; Jon Bon Jovi; Sum 41; Sid Vicious; Sonic Youth; Avenged Sevenfold; Pantera; Cher; Weezer; Imagine Dragons; Bruce Dickinson; Selena Gomez; Anggun; Uriah Heep; Rush; The Kinks; Sinéad O'Connor; Lynyrd Skynyrd; The Strokes; Talking Heads; Jefferson Airplane; Apocalyptica; Sepultura; Tina Turner; Sabaton; John Mayer; Opeth; King Crimson; Dave Grohl; Jethro Tull; Mayhem; Roger Taylor; Helloween; Children of Bodom; Beck; Morrissey; Meat Loaf; Fall Out Boy; Lorde; Bring Me the Horizon; Dimmu Borgir; Chris Cornell; Gary Moore; twenty one pilots; HIM; Van Halen; Nina Hagen; ZZ Top; Disturbed; Europe; James Blunt; Hayley Williams; Florence + the Machine; Lars Ulrich; Chris Martin; Depeche Mode; Mick Jagger; Ronnie James Dio; Demi Lovato; Chris Rea; Anthrax; Billie Joe Armstrong; Stevie Nicks; Arcade Fire; Within Temptation; Queens of the Stone Age; Amy Lee; Grateful Dead; Jeff Beck; Toto; Faith No More; Placebo; Little Richard; Venom; Death; Slash; Elvis Costello; Kurt Cobain; Garbage; Billy Idol; PJ Harvey; Johnny Hallyday; Mark Knopfler; Manowar; Siouxsie and the Banshees; The Mars Volta; Snow Patrol; Jerry Lee Lewis; Kings of Leon; The Moody Blues; Pixies; Amy Macdonald; No Doubt; Tarja; Keane; Tokio Hotel; Cream; Björk; Bathory; New Order; Steven Tyler; Joe Satriani; The Rasmus; Tom Petty; Eddie Vedder; Katy Perry; Kirk Hammett; In Flames; Pete Townshend; Boston; Dark Tranquillity; Tame Impala; The Animals; Elliott Smith; Brian Wilson; Mötley Crüe; Cannibal Corpse; Electric Light Orchestra; Whitesnake; Dave Mustaine; Axl Rose; Amon Amarth; Yusuf Islam; Arch Enemy; Epica; Bullet for My Valentine; Dead Can Dance; Tears for Fears; Ian Gillan; Deborah Harry; My Bloody Valentine; X JAPAN; Rob Zombie; Art Garfunkel; MGMT; OneRepublic; Journey; Fiona Apple; Johnny Cash; Liam Gallagher; Noel Gallagher; Cocteau Twins; Edward Van Halen; Leonard Cohen; Bad Religion; Incubus; The Allman Brothers Band; Ewa Farna; Steve Vai; Panic! at the Disco; Jack White; Gary Numan; INXS; Supertramp; Papa Roach; Blind Guardian; Bauhaus; Melanie Martinez; Emerson, Lake & Palmer; Santana; Gojira; P!nk; Bryan Ferry; The Byrds; Manic Street Preachers; Joan Jett; Cradle of Filth; Mogwai; Behemoth; Kreator; BABYMETAL; Chicago; Nick Cave; John Lydon; Rainbow; 3 Doors Down; Porcupine Tree; Céline Dion; Yngwie Malmsteen; Accept; Darkthrone; David Coverdale; Anthony Kiedis; John Deacon; James Taylor; 5 Seconds of Summer; Status Quo; Beastie Boys; The Black Keys; Stratovarius; Audioslave; Sonata Arctica; Carcass; The Cardigans; Pat Benatar; One Direction; Foreigner; Bloc Party; Roxette; Finn Wolfhard; John Frusciante; Bill Haley; The Stooges; Napalm Death; Ghost; Richard Wright; Van Morrison; Godspeed You! Black Emperor; Nick Mason; Tony Iommi; Suzi Quatro; Marianne Faithfull; Ritchie Blackmore; Korpiklaani; Crosby, Stills, Nash & Young; Neil Diamond; WILLOW; Mike Shinoda; Krist Novoselic; The Jimi Hendrix Experience; Travis; Cliff Burton; The Yardbirds; David Byrne; Laibach; Buckethead; Machine Head; The Corrs; NOFX; Dead Kennedys; Anathema; Hole; Bob Geldof; Bonnie Raitt; The Everly Brothers; Godsmack; Trent Reznor; Lemmy Kilmister; Glenn Frey; Flea; Pulp; Roxy Music; Blue Öyster Cult; Slowdive; Three Days Grace
+[1]
+Pussy Riot
+Kino|Кино|Gruppa Kino|Êèíî|Garin i Giperboloidy
+Aria|Ария|Àðèÿ
+Okean Elzy|Океан Ельзи|Okean Elsi|Okean Elzi
+Molchat Doma|Молчат Дома
+t.A.T.u.|tatoo|taty|tattoo|this girl loves that girl
+Jinjer
+[2]
+Victor Tsoi|Виктор Цой|Viktor Coj|Viktor Tsoy|Viktor Tsoi|Victor Tsoy|Victor Choi|Viktor Robertovich Tsoi|Wiktor Robertowitsch Zoi|Wiktor Zoi|Viktor Robertovich Tsoj
+Valery Yakovlevich Leontiev|Валерий Леонтьев|Valery Leontiev|Valeriy Leontiev|Valeri Leontiev|Âàëåðèé Ëåîíòüåâ|Valery Yakovlevich Leontyev
+Zemfira|Земфира|Zemphira|Zemfira Talgatovna Ramazanova
+Sofiia Rotaru|София Ротару|Sofiya Rotaru|Sofia Mykhailivna Rotaru|Sofiia Mykhailivna Rotaru
+GrOb|Гражданская оборона|Grazhdanskaya Oborona|Civil Defense
+Arkona|Аркона
+THE ROOP
+DDT|ДДТ|ÄÄÒ
+Egor Letov|Егор Летов|Yegor Letov|Igor Fedorovich "Egor" Letov|Igor Fedorovich Letov|Igor Fyodorovich Letov|Igor Letov
+Vanilla Ninja
+Tanel Padar
+Grigory Leps|Григорий Лепс|Grigory Viktorovich Lepsveridze
+Nikolay Noskov|Николай Носков|Nikolay|Nikolai Ivanovich Noskov
+Sviatoslav Vakarchuk|Святослав Вакарчук|Svyatoslav Vakarchuk
+Agata Kristi|Агата Кристи|Agatha Christie
+BG|Борис Гребенщиков|Boris Grebenshchikov|Boris Grebenshikov|Boris Borisovich Grebenshchikov
+Aquarium|Аквариум|Àêâàðèóì|Aquarium and Boris Grebenschikov|Akvarium|Aquarium (group)
+Leningrad|Ленинград|Ëåíèíãðàä
+Yuri Shevchuk|Юрий Шевчук|Iouri Chevtchouk|Juri Julianowitsch Schewtschuk|Juri Schewtschuk|Yuri Yulianovich Shevchuk|Yury Shevchuk|Yury Yulianovich Shevchuk
+KiSh|Король и Шут|Korol' i shut|Êîðîëü è øóò|King and Jester
+Andrey Makarevich|Андрей Макаревич|Andrei Makarevich|Makarevich Andrej|Andrey Vadimovich Makarevich|Andreï Makarevitch|Andreï Vadimovitch Makarevitch
+Lyube|Любэ|Ljube|Lubeh|Lube
+Mumiy Troll|Мумий Тролль|Mumii Troll|Mumij Troll|Mumiy Trollx|Mummi Troll|Ìóìèé Òðîëëü
+Kerli|Kerli Kõiv
+Time Machine|Машина времени|Mashina Veremeni|Ìàøèíà âðåìåíè|Mashina Vremini|Mashina Vremeni|Maschina Wremeni
+Karolina Kuiek|Ани Лорак|Ani Lorak|Karolina Miroslavovna Kuek|Karolina Myroslavivna Kuiek|Karolina Myroslavivna Kuyek|Karolina Myroslavivna Kuek
+Bi-2|Би-2|B-2|Bi2
+Sektor Gaza|Сектор Газа|Sector gaza
+Yanka|Янка Дягилева|Yanka Dyagileva|Janka Diagilewa|Janka Djagileva|Yanka Diagileva|Yana Stanislavovna Dyagileva
+O.Torvald
+[3]
+Nautilus Pompilius|Nau|Nautilus Pompilus|Nautilus|NP|Ali Baba and the Forty Thieves
+Nokturnal Mortum
+Metsatöll
+Slot|Слот
+Drudkh
+Vopli Vidopliasova|Воплі Відоплясова|VV|Vopli Vidoplyasova|Vopli Vidopljasova|Vopli Vidopliassova
+Tracktor Bowling
+Julia Sanina|Юлія Саніна|Yuliia Bebko|Yuliia Oleksandrivna Bebko|Yuliia Sanina|Yuliya Sanina
+Splin|Сплин|Ñïëèí|Splean
+Alisa|Алиса|Alice
+Sergey Lazarev|Сергей Лазарев|Sergej Vjatsjeslavovitsj Lazarev|Sergey Vyacheslavovich Lazarev
+TAYANNA|Tatiana Reshetniak|Tatyana Reshetnyak|Tetyana Reshetnyak
+Tõnu Trubetsky|Tõnu Trubetski
+Naviband|NAVI
+Alina Orlova|A. Orlova|Alina Orlovskaja
+The Hardkiss
+Piknik|Пикник
+Alexander Bashlachev|Александр Башлачёв|Alexander Bashlachov|Aleksandr Bashlachev|Aleksandr Bashlachov|Alexander Nikolajewitsch Baschlatschow|Alexander Baschlatschow|Aleksandr Bashlachyov|Alexander Nikolaevich Bashlachev
+Lucifugum
+Dorians
+Judith|Юдифь|Youddiph
+Prāta Vētra|Brainstorm|Prātu Vētra
+Oleg Skripka|Олег Скрипка|Oleg Skrypka|Oleg Yuriyovych Skrypka|Oleg Yuryevich Skripka|Oleh Yuriyovych Skrypka
+Andrey Kuzmenko|Андрі́й Ві́кторович Кузьме́нко|Andrey Viktorovich Kuzmenko|Andrii Kuzmenko|Andrii Viktorovych Kuzmenko
+Petr Petrovich Elfimov|Пётр Елфимов|Petr Elfimov
+Katarsis
+Lumen
+The Shin|Shin
+Mamagama
+Igor Talkov|Игорь Тальков|Igor Vladimirovich Talkov
+Max Fadeev|Макс Фадеев|Maksim Aleksandrovich Fadeyev
+Julia Volkova|Julija Volkova|Yulya Volkova|Yulia Olegovna Volkova|Julia Olegovna Volkova|Julja Volkova|Yuliya Volkova|Julija Olegowna Wolkowa|Yulia Volkova|Yuliya Olegovna Volkova
+Lena Katina|Elena Katina|Elena Sergeevna Katina|Elena Sergeyevna Katina|Elena Sergejevna Katina
+Vennaskond|Ensemble Vennaskond
+Eldrine
+Gorky Park
+Yulia Savicheva|Юлия Савичева|Yulya Savicheva|Julja Savičeva|Julia Savicheva|Iulia Savicheva|Ûlâ Savičeva|Yulia Stanislavovna Savicheva
+Aleksandr Aleksandrovich Barykin|Александр Барыкин
+Nikolai Baskov|Николай Басков|Nikolay Baskov|Nicolai Baskov|Nikolay Victorovich Baskov|Nikolay Viktorovich Baskov|Nikolai Viktorovich Baskov
+Aleksandr Marshal|Александр Маршал|Alexander Marshal|Aleksandr Vitalyevich Minkov
+Slaughter to Prevail
+4Fun|4 Fun
+Psychonaut 4|P4
+Slava Butusov|Вячеслав Бутусов|Butusov Jupiter|Áóòóñîâ ÞÏèòåð|Vyacheslav Butusov|Vyacheslav Gennadievich Butusov|Vyacheslav Gennadyevich Butusov
+Anastasia Prikhodko|Анастасия Приходько
+Natalia Barbu
+Distemper
+Krematorij|Крематорий|Crematorium
+Sasha Malinin|Александр Малинин|Aleksander Malinin|Alexandr Malinin|Aleksandr Malinin|Alexandre Malinin|Alexander Malinin|Aleksandr Nikolaevich Malinin|Aleksandr Nikolayevich Malinin
+Valeriy Meladze|Валерий Меладзе|Âàëåðèé Ìåëàäçå|Valerii Meladze|Valery Meladze|V. Meladze|Valerian Meladze|Valerian Shotayevich Meladze|Valeriy Shotayevich Meladze
+Nadya Tolokno|Надежда Толоконникова|Nadya Tolokonnikova|Nadezhda Andreyevna Tolokonnikova|Nadezhda Tolokonnikova
+Nina Sublatti
+Garik Sukachov|Гарик Сукачёв|Garik Soukatchev|Igor Ivanovich Sukachyov|Igor Sukhachov
+Vladimir Kuzmin|Владимир Кузьмин|Vladimir Kouzmine|Wladimir Borissowitsch Kusmin|Wladimir Kusmin|Vladimir Borisovich Kuzmin
+Skyforger|Sky Forger
+Auction|АукцЫон|Àóêöûîí|Auktsion|Aukcyon|Auktyon
+Kroda|Крода
+Gor Sujyan
+Yat-Kha|Albert Kuvezin & Yat-Kha
+Sun Shadow|Тінь Сонця
+Boombox|Бумбокс
+Messer Chups
+Mika Newton|Мика Ньютон
+Hate Forest|Hate Forest (Ukraine)
+Amatory
+Zdob și Zdub|Zdob shi Zdub|Zdob Zi Zdub|Zdod-Si-Zdub
+Kristina Edmundovna Orbakayte|Кристина Орбакайте|Kristina Orbakayte|Kristina Orbkaitė
+J.M.K.E.
+Dilarə Kazımova|Dilara Kazimova
+ALEKSEEV|Mykyta Aleksieiev|Mykyta Volodymyrovych Aleksieiev|Nikita Alekseev
+Timati|Тимати|Timur Ildarovich Junusov|Timur Yunusov|Timur Ildarovich Yunusov
+Ivan Andreevich Urgant|Иван Ургант|Ivan Andreyevich Urgant
+Korrozia Metalla|Коррозия металла
+Maksim|МакSим|Maxi-M|Marina Sergeevna Abrosimova|Marina Maximova|Marina Sergeyevna Maximova
+Kipelov|Кипелов
+Skryabin|Скрябін|Skrjabin i Julija Lord
+Diana Arbenina|Диана Арбенина|Diana Sergeyevna Arbenina
+Melnitsa|Мельница|The Mill
+Mongol Shuudan|Монгол Шуудан
+Aleksandr Borisovich Gradsky|Александр Градский|Alexander Gradskiy|Alexander Gradsky|Alexander Borisovich Gradsky
+Tartak|Тартак
+Valeriya|Валерия|Âàëåðèÿ|Valeria|Alla Perfilova|Alla Yuryevna Perfilova
+Alkonost
+Otto Dix
+Mikhail Krug|Михаил Круг|Mikhail Vladimirovich Vorobyov
+Lyapis Trubetskoi|Ляпис Трубецкой|Lyapis Trubeckoy|Lyapis|Lyapis Trubetskoy|Ëÿïèñ
+Ranetki|Ранетки|Ranetki Girls
+Oleg Gazmanov|Олег Газманов|Oleg Mikhailovich Gazmanov|Oleg Mikhaylovich Gazmanov
+Andrius Pojavis|Andrius Leksas
+Elnur Hüseynov
+Pesnjary|Песняры|Belarusian State Ensemble "Pesnyary"|State pop ensemble "Pesnyary"|Vocal and instrumental ensemble "Pesnyary"
+Irina Aleksandrovna Allegrova|Ирина Аллегрова
+Lenna|Lenna Kuurmaa
+Sudden Lights
+Katya Chilly|Катя Chilly
+Night Snipers|Ночные Снайперы|Nochnye Snaipery|Íî÷íûå cíàéïåðû
+Dmitry Aleksandrovich Koldun|Дмитрий Колдун
+Ploho
+Peter Mamonov|Пётр Мамонов|Pyotr Nikolayevich Mamonov
+Sergey Konstantinovich Mavrin|Сергей Маврин|Sergei Mavrin
+Aleksandr Litvinov|Веня Д'ркин|Veniamin D'rkin|Venya D'rkin|Aleksandr Mikhaylovich Litvinov
+S.K.A.Y.|С.К.А.Й.
+Epidemia|Эпидемия|Epidemiya|Ýïèäåìèÿ
+Nogu Svelo!|Ногу свело!
+Ziferblat
+Zveri|Звери|Çâåðè|Zvery
+Buerak|Буерак
+N.R.M.
+Andrius Mamontovas|Andrius Mamontovas Viktoro
+Motorama
+Tornike Kipiani|თორნიკე ყიფიანი
+Flora Karimova|Flora Alakbar gizi Karimova|Flora Alakbar gyzy Karimova|Flora Kerimova|Flora Kərimova
+Glukoza|Глюк'oZa|Glykoza|Glucose
+Winny Puhh
+Tõnis Mägi|Mäx
+Pilot|Пилот|Ïèëîò
+Taras Hryhorovych Chubay|Тарас Чубай
+Vivienne Mort
+polnalyubvi|Marina Demeshchenko|Marina Valerievna Demeshchenko
+Yuri Antonov|Юрий Антонов|Juri Antonov|Yuri Mikhailovich Antonov|Yury Mikhaylovich Antonov
+Adaptation|Адаптация|Adaptatsija|Adaptacija|Adaptatsiya
+Dvar
+Tarakany!|Тараканы!
+Eduard Romanyuta|Ninguna|Eduard Eduardovych Romanyuta
+Aleksandr Rozenbaum|Александр Розенбаум|Alexander Rosenbaum|Alexsander Rosenbaum|Alexandr Rozenbaum|Alexander Rozenbaum|Aleksandr Yakovlevich Rozenbaum|Alexander Yakovlevich Rosenbaum
+Yuliya Dmitriyevna Chicherina|Юлия Чичерина|Yuliya Chicherina|Jūlija Čičerina
+Yuri Loza|Юрий Лоза|Yuriy Loza|Yury Loza|Yuriy Eduardovich Loza
+Chizh & Co|Чиж & Co
+Obtest
+Leonid Agutin|Леонид Агутин|Leonid Agoetin|Leonid Agoutine|Leonid Nikolayevich Agutin
+Infected Rain
+Stoned Jesus|Stone Jesus|Stoner Jesus
+Master|Мастер
+Novye Doma|Танок на майдані Конґо|TNMK|THMK|Tanok na majdani Kongo|Tanok na Maidani Kongo
+Dominia|Tentamentum
+Noize MC|Ivan Aleksandrovich Alekseev
+Lolita|Лолита|Lolita Markovna Milyavskaya|Lolita Markovna Gorelik
+IOWA
+Dolphin|Дельфин|Delfin
+Eugene Hütz|Yevhen Hudz|Yevhen Oleksandrovych Nikolaiev-Symonov
+Animal Jazz|Animal ДжаZ|Animal DzhaZ|Animal DjaZ
+Stigmata
+Terminaator
+Natalia Yuryevna Podolskaya|Наталья Подольская
+Anatoly Kelmi|Крис Кельми|Kris Kelmi|Chris Kelmi|Anatoli Arievich Kelmi|Anatoly Aryevich Kelmi
+Piret Järvis|Piret Järvis-Milder
+Armen Sergeyevich Grigoryan|Армен Григорян
+Arthur Meschian|Արթուր Մեսչյան
+Nike Borzov|Найк Борзов|Najk Borzov|Naik Borzov|Nayk Borzov
+Tatiana Bulanova|Татьяна Буланова|Tatyana Bulanova|Tanya Bulanova|Tatiana Ivanovna Bulanova|Tatyana Ivanovna Bulanova
+Chaif|Чайф|×àéô|Chayf
+Leonid Fyodorov|Леонид Фёдоров|Leonid Fedorow
+Dajte Tank (!)|Дайте танк (!)
+Albert Kuvezin|Альберт Кувезин|Albert Koevezin|Albert Budachievich Kuvezin|Albert Budachiyevich Kuvezin
+Poshlaya Molli|Пошлая Молли|Poshlaya Molly
+Sergey Trofimov|Сергей Трофимов|Òðîôèì|Trofim
+Welicoruss
+MonoKate|Катерина Павленко|Kateryna Pavlenko|Kateryna Anatoliivna Pavlenko
+Pelageja|Пелагея|Pelageya Sergeyevna Khanova|Pelageya Sergeyevna Telegina
+Pērkons|Grupa Jura Kulakova vadībā
+Skylė|Aistė Smilgevičiūtė ir Skylė
+Apelsin
+Linda|Линда|Svetlana Geiman|Svetlana Lvovna Geiman
+Catharsis
+Mgzavrebi|მგზავრები
+Spitfire
+Yura Khoy|Юрий «Хой» Клинских|Yuri "Hoy" Klinskikh|Yuriy "Khoi" Klinskih|Yuri Nikolayevich Klinskikh
+Yury Morozov|Юрий Морозов|Yuri Morozov
+Louna
+Chërnyi Lukich|Чёрный Лукич
+[5]
+Zvuki Mu|Звуки Му
+[4]
+#####|5diez|5 diez
++\\-|Plus\\Minus|±
+0%Mercury
+0.33 ml.|0.33 Мл
+0Kontrol|0K
+-1
+100 baltas dvēseles
+100 Let Oktyabrya|100 Лет Октября
+Ярче 1000 Солнц
+1000facez
+11:11
+12 Podvigov Nurkena|12 Подвигов Нуркена
+130 po vstrechnoy na starenkoy Vespa|130 по встречной на старенькой Vespa
+1310M
+13Lie
+1.5 kg|1.5 кг
+1812
+1914
+1ST.CONTACT
+21st Century Archetype
+25/17|2517
+Диагноз-27
+2nd Season
+2tie
+3,14...
+3 Passengers Left
+3000 Miles Up to Paradise|3000 миль до рая
+32 & Friends
+333DVL333
+33a|33ა
+3405
+38 попугаев
+417.3
+Психоз 4.48
+451°F
+4nothing
+4POST
+4scums
+5 Стихий
+5 Corners|5 Uglov
+5'nizza
+5R6
+600
+6000000000себя
+604V
+7 H.Target
+7 Ocean|7 Океан
+7 Pages of Silence
+7 pieauguši vīrieši|Pieauguši vīrieši
+70 cm³ of Your Chest
+7000$|$7000
+75|VIA-75
+Студия'78
+7.9
+7B|7Б|7-b
+7rasa|7раса|7 Rasa
+7Teen
+8452
+Небо#9
+промзона 96
+9Horizon
+9th rayon
+A Lesson for a Hero
+A Light in the Dark
+A-Mega|А-Мега
+A-Morality
+A Murmur
+a noend of mine
+A S T R A|Λ S T R Λ
+A Secret Ending
+A Tale Of Lacriel
+A Young Man's Funeral
+Aarsland
+Abandoned Elysium
+Aberrancy
+Abigorum
+Abnormal
+Abnormity
+Abnormyndeffect
+Abominable Putridity
+Abort Mozga|Аборт Мозга
+Aborted Fetus
+Above the Earth
+Above the Stars
+Abscessed
+Absence Betrayal
+Absenth
+Absidia
+Abstract Spirit
+Absurd|Абсурд
+Abutor Ensis
+Abyssfire
+Abysskvlt
+Abyssphere
+Accident
+Accursed
+Accursed Christ
+Acephala
+Achilles
+Acid Cøma
+Acid Swamp
+Across Silent Hearts
+Act of God
+Active Stenosis
+Acustiche
+Ad Gloriam
+Ad Libitum
+A.D.A
+Adaen
+Adana Project
+Adaptive Radiation
+Adarvirog|Адарвірог
+Adette
+Adfail
+Adler
+Ado|Адо
+Adolf Castle
+Adoniram
+Adrenalin|Адреналин
+Advent
+Advertising on the Channel of Dreams
+Adyta
+Aedra|Аэдра
+Aeiou
+Aella
+Aeon 9
+Aeon Aethereal
+Aeonus
+Aerofall
+Aesculeta
+Aesthesys
+Aesthetics Across the Color Line
+AFed Trio
+Affinazh|Аффинаж|Affinage
+AFTERME
+Age of Rage
+Age of Stones
+AGENT
+Agent M
+Agent Orange Bath Tank
+Aggressor
+Aghor
+Aglaomorpha
+Agnese
+Agruss
+Ahamoth Aeternus
+Ahmed Shad
+Ai Laika!
+Ai Mori
+Aida
+Aides
+Aigar Vals
+Aija Eriņa
+Ainars Virga|Ojārs|A.Virga
+Air Canda
+Airija
+Aisha
+AK69|AK-69
+AKADO
+Akane
+Akari
+Akcents
+Aklì
+Akmeņu dārzs
+Akoman|Funeral
+Akromusto
+Aktorių trio
+Akusma
+Akusticheskiy les|Акустический лес
+Akys
+Al-bus|Аль-Бус
+Alabama Joe
+Alai Oli
+Alan Waters
+Albert Anatolievich Potapkin|Альберт Потапкин
+Alcöhirð
+Alcotopia
+Alcyona
+Alec Yuzhny|Алик Южный
+Alec Yuzhny & the Funeral Band
+Alef
+Aleksandr Aleksin|Александр Алексин
+Aleksandr Anatolevich Khrabunov|Александр Храбунов
+Aleksandr Buinov|Александр Буйнов|Aleksandr Buynov
+Aleksandr Chernetskiy|Александр Чернецкий
+Aleksandr Demin|Александр Дёмин
+Aleksandr F. Sklyar|Александр Ф. Скляр
+Aleksandr Ivanov|Александр Иванов
+Aleksandr Konvinser|Александр Конвисер
+Aleksandr Korotov|Stæm Shortcake|Stem Shortcake
+Aleksandr Kussul|Александр Куссуль|Aleksandr Valterovich Kussel
+Aleksandr Laertsky|Александр Лаэртский|Alexandre Laertsky
+Aleksandr Liver|Александр Ливер
+Aleksandr L'vov|Александр Львов
+Aleksandr Lyapin|Александр Ляпин|Alexandr Lyapin
+Aleksandr Manyakin|Александр Манякин
+Aleksandr Morozov|Александр Морозов
+Aleksandr Nepomnyashchiy|Aleksandr Evgenyevich Nepomnyashchiy|Aleksandr Yevgenyevich Nepomnyashchy
+Aleksandr Pushnoy|Александр Пушной|Pushnoy.ru
+Aleksandr Sitkoveckiy|Александр Ситковецкий|Alexander Sitkovetsky
+Aleksandr Titov|Александр Титов|Alexandr Titov
+Aleksandr Tsoy|Александр Цой|Alexander Viktorovich Tsoi
+Aleksandra Špicberga
+Aleksandras Makejevas
+Aleksei Kortnev|Алексей Кортнев
+Aleksei Nuiia|Алексей Нуйя
+Aleksei Zubarev|Алексей Зубарев|Aleksej Pavlovich Zubarev
+Aleksej Rumjancev|Алексей Румянцев
+Aleksey Glyzin|Алексей Глызин
+Aleksey Korobkov|Алексей Коробков
+Aleksey Kostyushkin|Алексей Костюшкин
+Aleksey Mogilevsky|Алексей Могилевский
+Aleksey Rybnikov|Алексей Рыбников|Aleksej Rybnikov
+Aleksey Serov|Алексей Серов
+Aleksey Vishnya|Алексей Вишня
+Alena Vinnitskaya|Алёна Винницкая|Alene Vinnitsa
+Alex Kelman
+Alex Terrible|Aleksandr Shikolai
+Alex Yarmak|Oleksandr Yarmak
+Alexander "Cat" Lezhnev|Александр «Кот» Лежнёв
+Alexander Drobyazgin|Дробязгин А. В.
+Alexander Ivanov|Ivan|Aleksandr Viktorovich Ivanov
+Alexander Kibanov|Александр Кибанов
+Alexander Kirnitsky
+Alexander Kogan
+Alexander Kutikov|Александр Кутиков
+Alexander Nepomnyaschy|Александр Непомнящий
+Alexander Sherbina|Александр Щербина
+Alexander Vasilyev|Александр Васильев|Alexandre Vassiliev
+Alexander Zhurbin|Александр Журбин
+Alexandr Demeshko|Александр Демешко
+Alexandr Losev|Александр Лосев
+Alexandr Misko
+Alexandra Nikolayevna Pakhmutova|Александра Пахмутова|Alexandra Pakhmutova
+Alexandria
+Alexandrina
+Alexandrite
+Alexei Alexandrovich Yufkin|Алексей Страйк
+Alexei Bortnichuk|Алексей Бортничук
+Alexei Khvostenko|Алексей Хвостенко|Alexei Hvostenko
+Alexey Gorshenev|Алексей Горшенёв|GORSHENEV
+Alexey Kozlov|Алексей Козлов
+Alexey Makarevich|Алексей Макаревич
+Alexey Ostashev
+Alexey Suslov|ДЖЕЙМСИ
+Alfar
+Algirdas Kaušpėdas
+Alice Lo
+Alienation Cold
+Alina Gingertail
+Alina Grosu|Алина Гросу
+Alis P
+Alive Way
+All Against All
+All Day Long
+All I Could Bleed
+All the Cold
+All Tomorrow's Parties
+All Unspoken Words
+Allan Vainola|Al Vainola|Allan Annus
+Allegoria
+Alles Wird in Flammen Stehen
+Alley
+Alloffdream
+almost violence
+Almucantarat
+Almyth
+Alo Mattiisen
+AloeVera|АлоэВера
+Alone in the Mist
+Along Memories
+Alpha|Альфа|Alfa
+Alpha-Beta
+Altar of Woe
+Altarf|Альтарф
+Alternosfera
+Altorių Šešėliai
+Alum Alu
+Alumiinium, Sinu Sädelev Sõber
+Aluna|Alyonka Karas
+Alva
+Alvheim
+Al'Virius
+Alyans|Альянс
+Alyona Shvets|Алёна Швец|Alyona Sergeevna Shvetsova
+Alyona Sviridova|Алёна Свиридова
+Alyona Torganova|Алёна Торганова
+Amalgama
+Amalunga
+Ambassador21|Ambassador 21
+Ambehr
+Amber Platypus
+Ambiguitas
+Ambiguïté
+Ambivalence
+Ambrazura
+Amederia
+Ameli|Амели
+Amely Sky
+Amentia
+Amin'|Аминь
+Ammanas
+AmneZia
+AMONG THE ANTS
+Amorth
+Amper Alex Nico
+Amphibian Man
+Amputator
+Amurekimuri
+Amžius
+Ana Danch|Uliana Danchul|Uliana Latyk
+Anabioz
+Anacondaz
+Anadora
+Anagram to Anna
+ANAIT
+Anal Grind
+Anal Nosorog
+Anal Pus
+Anapilis
+Anarch
+Anarchowhistle
+Anastasia Kreslina|Анастасия Креслина|Anastasia Vadimovna Kreslina
+Anastasiya Makarevich|Анастасия Макаревич
+anastymoza|анастимоза
+Anatolii Krupnov|Анатолий Крупнов|Anatolii Krupnoff
+Anatoliy Evdokimenko|Анатолий Евдокименко
+Anatoly Gunitsky|Анатолий Гуницкий|Antatoliy Gunitskiy
+Anatoly Nikulin|Анатолий Никулин
+ANAZED
+Ance Krauze|A.Krauze
+Ancient Hatred
+Anckora
+and all i can say is
+And End...
+And From These Wounds
+Andem|Андем
+Anderson|Андерсон|The Anderson
+Andreevka
+Andrei Danilko|Андрей Данилко
+Andrei Derzhavin|Андрей Державин
+Andrei Smirnov|Андрей Смирнов
+Andrei Surotdinov|Андрей Суротдинов|Andrey Minhanovich Surotdinov
+Andrei Tropillo|Андрей Тропилло
+Andrei Vasil'yev|Андрей Васильев
+Andrei Zabludovskiy|Андрей Заблудовский
+Andres Valkonen
+Andrey Aleksin|Андрей Алексин|A.Aļeksins
+Andrey Boyko
+Andrey Kagadeyev|Андрей Кагадеев
+Andrey Khlyvnyuk|Андрій Хливнюк|Andriy Khlyvnyuk
+Andrey Kovalev|Андрей Ковалёв
+Andrey Muratov|Андрей Муратов
+Andrey Reznikov|Андрей Резников
+Andrey Romanov|Андрей Романов|Andrej Igorevich Romanov
+Andrey Samsonov|Андрей Самсонов
+Andrey Sapunov|Андрей Сапунов
+Andrey Shatunovsky|Андрей Шатуновский
+Andrey Shepelyov|Андрей Шепелёв
+Andrey Smirnov
+Andrey Vdovichenko|Андрей Вдовиченко
+Andrey Zaporozhets|Андрей Запорожец|Sun
+Andrii Sereda|Андрій Середа
+Andris Vilcāns
+Andy Madadian|Andy|Andranik Madadian
+Andzh
+Anfel
+Angel of Disease
+Angelic Milk
+Angelize Project
+Angels Around
+Angy Kreyda
+Aniara
+Animal Drama
+Animatsiya|АнимациЯ
+Animi Vultus
+Animia|Анимия
+Anise Project
+Ankhagram
+ANNA
+Anna Gertzen|Анна Герцен
+Anna Kaneelina|Anna Pärnoja
+Anna Kiara
+Anna Kijevā
+Anna Osipova|Анна Осипова (Сёмина)
+Anna Pingina|Анна Пингина
+Anna Polanski
+Anna Rudneva|Анна Руднева
+Anna Sergeyevna Kim|Анита Цой|Anita Tsoy
+Anna Vannā Kāpēc
+Anna Voronova
+Anna Yuryevna Pletnyova|Анна Плетнёва
+Anno Diaboli
+Annorkoth
+Anonüümne AK|Anonyymne AK
+Another Mask
+Another Side of the Mirror
+Anotherside
+Anri Volokhonski|Анри Волохонский
+Ans. Andur|Ans.Andur
+Ant|Ант
+Antesser
+Antethic
+Anthesteria
+Anthropolatri
+Anti
+Anti Pathique
+Antibiosis
+Antiglobalizator|Anti Globalizator
+Antikvariniai Kašpirovskio dantys
+Antimelodix
+Antimuzyka|Антимузыка
+Antis
+Antisystem
+AntiVirus
+Anton Maskeliade|Антон Маскелиаде|Anton Sergeev
+Anton Matezius
+Anton Nifantyev|Антон Нифантьев
+Anton Slepakov|Антон Слепаков
+Anton Vishnyakov|Антон Вишняков
+Anton Yakomulsky|Антон Якомульский
+ANTONKIREEV
+Antony Kalugin
+Antreib
+Antropophobia
+Antytila|Антитіла
+Anubi
+Anyutiny glandy|Анютины гланды
+Anžela|Anžela Adamovič-Gečienė
+Aortes
+A.P.|А.П.
+Aparāts
+Apēdājs
+Apelsinovoe bezobrazie|Апельсиновое безобразие
+Apes Vulgaris
+Aphoom Zhah
+Apocryphal
+Apodemus
+Apokalipsis
+Apokefale
+Apokryphos
+apollogaze
+Aposepsy
+Apostate
+Apple Pie
+Apraxia
+April or Nil
+April Rain
+April Sun
+APRS
+AP$ENT
+Apshell
+Apvedceļš|Grupa Apvedceļš
+Aq Bure|Ак Бүре
+ⒶRA
+Arachna Signorum
+Arax|Аракс
+Arbata
+Arbitrator
+Arbor Mortis
+Arcanar
+Arcane Grail
+Arcanorum Astrum
+Arcanum Sanctum
+Archetype of Ambivalence
+architecture vigilante orchestra|Архитектурный оркестр благодетели
+Archontes
+Arctic Palms
+Arda|Арда|Vozvrashenie Gosudarya
+Argharus
+Argir
+Arhideus
+Arhīvs|The Archives
+Arian Vaejah
+Arida Vortex|Vortex
+Aridnyk
+Ariel|Ariel Wright|IamDiclonius
+Arina Radio|АРИна РАДИО
+Arkady Khoralov|Аркадий Хоралов
+Arkaim|Аркаим
+Arklio Galia
+Arktida|Арктида
+Arktor
+Arlekin
+Arm Author
+Armaga
+Arnoldas Lukošius
+Around The World in 80 Days
+Around Train Station
+Arphael
+Arravis
+Arrkaim
+Ars de Er
+Ars Moriendi
+Ars Nocturna|Nocturne
+Ars Sacra
+Arsafes
+Arseniy Krestitel'|Арсений Креститель
+Artaniya|Артания
+Artek Electronica|Артек Электроника
+Artem Bemba
+Artem Vintour|Артём Винтур
+Artemesia
+ARTEMIEV
+Artemisia|Артемизия|@fantasymelodic-electronicm105
+Arterija|Артерия
+Arthur Berkut|Артур Беркут
+Artifer
+Artificum Nex
+Artjom Savitski
+Artsruni
+Artur Atsalamov|Артур Ацаламов
+Artur Berkut|Артур Беркут|Artur Vyacheslavovich Mikheev
+Artur Pirozhkov|Артур Пирожков|arthur pirozhkov
+Arus|Aroos|Arous
+Arvest
+Aryan Terrorism
+Arzamas-16|Арзамас-16
+Asgård
+Asguard
+Ashen Light
+Ashugh Bingyol|Garegin Araqelyan
+Asian Women on the Telephone|AWOTT
+Asklepia|Асклепия
+Asmodai|✞ λ₴MѺÐ∆I ✞
+Asmodey
+Asparez
+Aspergers
+Aspid|Аспид
+Aspirin Rose
+Assamalla
+Assenizator'ы
+Astarium
+Astel Oscora
+Asthenic Syn
+Asthme
+Astma|Астма
+astra|астра
+Astrocowboys
+Astrocry
+Astrofaes
+Astro'n'out
+Astrosail
+A'Studio|A Studio|Almata
+Asty
+Atakama
+Atalyja
+ATÅMA
+Atanor
+Łatanu
+Atariame
+Athymhormie
+Atika
+AtmAsfera
+Atoll Nerat
+Atomic Simao
+Atomica
+Atomique
+Aton Five
+Atonismen
+ATOW
+Atpharkfall
+Atra Hora
+Atra Mustum
+Au-Dessus
+Audrey Fall
+Auquid
+Aura|Аура
+Aura of Insane
+aurajoki
+Aurarey|Aurelija Plioplytė|Aurelija P.
+Auratom
+Aurora|88 Auroras
+Aurum Solis
+Austen
+Aut Mori
+Authority of Hate
+Autism
+Autistic Nursing Home|Дом престарелых аутистов|Home of Beautiful Austs
+Auto-de-fe
+Autobuss debesīs|Bus in the Sky
+Autodafé
+Autoignition
+Automatic Satisfiers|Автоматические удовлетворители|Avtomaticheskie Udovletvoriteli
+Autopsy Night
+Autopsy Will Show Vskrytie pokazhet|Вскрытие покажет
+Autoscan
+Autumn
+Autumn Rain Melancholy
+Autumn Woods
+Autumnal Discord
+Autumnia
+Autumn's Kingdom
+A.V.A.
+Avaddon
+AVANTGARDE
+AveNue
+Avers|Аверс
+AVIA|Авиа
+Avias
+Aviva Omnibus
+AVM Massacre
+Avoid
+Avramova!
+Avtograf|Автограф|Autograph
+AW 3.0
+Awaara
+Awakening Sun
+aXamit
+Axidance
+Axiomatic Dematerialization
+Aya|Aя
+Ayau
+Az|Азъ
+Azathoth Circle
+Azazello
+Azeroth
+Azgard
+Aziza Mukhamedova|Азиза|Aziza
+Azuth
+B Optimist
+ba.
+Baal Zebuth
+Baalsebub
+Babach|Ba-Bach
+Baby Stephanie
+Bachus
+Back Door to Asylum
+Backchat
+Backflow|Mary Jane
+Backstage Band
+Bad Apples
+bad bad roxanne
+Bad Influence
+Badalyk
+Badass Yuki
+Bagdadski Vor
+Bagna
+Bahroma
+Bakhyt-Kompot|Бахыт-Компот|Bahyt-kompot
+Balan
+Balance Interruption
+Balet|БАЛЕТ
+Balfor
+Balga
+Balin`s Tomb
+Baložu pilni pagalmi|Balozhu Pilni Pagalmi|BPP
+Balrog
+Baltic Crimson Bouquet
+Banana Bomb
+Bandersnatch
+Bansheerie
+Baradj
+Barbarity
+Barbariz
+Barbarossa
+BarBie LinGerie
+Barbra
+Bardo Splash|Zupski Rubin
+Barflies
+Barion
+Barkasth
+Bartky
+Basarabian Hills
+Bastärd
+Bastards
+Bastarth
+Batisfera
+BattleToads
+Batyr|Батыр
+Batyushka|Батюшка
+Bauer
+Baychimo
+Bāze 7|B7
+BCH|БЦХ
+B.D.Ö.|Beer Drinkers Orcestra
+Be Under Arms
+Beach Demons
+Beach Loss
+Beard & Chip
+Beat Devils
+Beautiful
+BecomingAPoet
+BEDA
+Bedless Bones|Kadri Sammel
+Bedre
+Bedroom Talks
+Bedwetters
+Beer Bear
+Beerocephals
+Beesadaptic|Адаптация пчёл
+Begotten
+Beheaded Zombie
+Behrosth
+Beladonna
+Belfast|Белфаст
+Beliy orel|Белый орёл|Beliy Oryol
+Belle Morte
+Bel'mes|Бельмеc
+Below the Sun
+Beltane
+Belye Flagi Zazhigaite Medlenno|Белые флаги зажигайте медленно
+Benson Brothers
+Benzobak|Бензобак
+Beorn
+Beprasmybė
+BER-LINN
+Bergrizen
+Bergtroll
+Berikoni|ბერიკონი
+Bērnības milicija
+Bernie Bandicoot
+Berrimor|Бэрримор
+Berry Trail
+Beskonechnaya Zima|Бесконечная зима
+Beskyd
+Bestia
+Bestial
+Bestial Deform
+Bestial Invasion
+Bestial Reviler
+Bestial Sight
+Bestraberto
+bet bet
+Beton|Бетон
+Between August and December
+Between Two Oceans
+Bewailer
+Beyond the Grave|Beyond Ye Grave
+Beyond the Structure
+beZ bileta
+Bez PVN
+Bezgodie|Безгодие
+Bezlad
+Bezmir
+Bicycles for Afghanistan
+Biezoknis
+Big End Bolt
+Big Fucking Gun
+Big Powermetal Show
+Big Toddler
+Bikes Against the Machine
+Bikini zona
+Biktima
+Bila Vezha|Біла Вежа
+Billy Novik|Билли Новик
+Billy's Band
+Bilshe|Більше
+Bimini
+Bingo Bandy Club
+Bioconstructor|Биоконструктор|Biokonstruktor
+Biocord|Біокорд
+BioHate
+Biopsyhoz
+Biorate
+Biotomy
+Biplan
+bird bone
+Birdy Oo
+Birgit Varjun
+Birtman|Биртман
+Bite The Goat
+Biting Elbows
+Bitrayer
+Bitter Loss
+Bix
+Bizarre
+Bizarrekult
+Bjarkan
+Bjarm
+BLСLVA
+BLAAAME
+Black Ace
+Black Aeon
+Black Art
+Black Ash
+Black Aspirin
+Black Astrology
+Black Balloon
+Black Berry Birds
+Black Bread Gone Mad
+Black Citrus
+Black Coffee|Чёрный кофе|Chernyi kofe
+Black Countess
+Black Death After Sonic Massacre
+Black Dust
+Black Flux
+Black Forest
+Black Goat
+Black Light District
+Black Opium
+Bläck Rokit
+black seed oil|масло черного тмина|black caraway oil
+Black Shadow
+Black Skills
+Black Spikes
+Black Warrior
+Black Wings|Чорні Крила
+Black Wood
+Blackcrowned
+Blackdeath|Draugwath|Black Draugwath
+Blackeye
+Blacklight Plague
+Blackness
+Blacksword
+Blackthorn
+Blacky
+Blade and Bath
+Blade of Death
+Blaine Rohmer
+Blame
+Blank
+Blankenberge
+Blast
+BlazerJacket
+Blazing Rust
+BLEDNYJ
+Bleeding
+Blind|Totally Blind Drunk Drivers
+Blind Dreams
+Blind Ivy
+Blind Rover
+Blind Seagull
+Blodsjord
+Blokkontroll
+Blondinka Ksyu|Блондинка КсЮ
+Blood Covenant
+Blood of Kingu
+Blood Pollution
+Bloodrain
+Bloody Heels|Bloody Hels
+Bloody Tears
+Blooms Corda
+Blues Cousins
+Blues League|Лига блюза
+BLUNT
+Blut Formicarium
+Blutfahne
+Boa|БОА
+Bobolenin
+Body Decomposition System|СИСТЕМА РАЗЛОЖЕНИЯ ТЕЛ
+Bog Morok
+BOGARADA|Artyom Bogarada
+Bojevilla
+Bokrag
+Bolalar
+Bolshevikov Legacy|Наследие Большевиков
+Bolt69|Болт69
+Bomg
+Bona Fides
+Bond s knopkoj|Бонд с кнопкой
+Boney NEM|Бони НЕМ
+Bongtower
+Bora
+Borax
+Bordge
+Boreal Wind
+Boris Burdaev|Борис Бурдаев
+Bork
+Borow
+Borowa MC
+Borshch|Борщ
+Borum
+Bosch's With You|Босх с тобой
+botanichesky sad
+Boys Do Cry
+Bozhya korovka|Божья коровка
+Bradi Cerebri Ectomia
+Braii
+Braindead
+Bråkin Bråk
+Brandenburg
+Branikald
+Branimir|Бранимир
+Bratya Grim|Братья Грим|Brothers Grim
+Bratya Makhno|Братья Махно
+Bravo|Браво|Áðàâî
+Bread and Wine
+Break My Fucking Sky|Break My F*cking Sky|BMFS
+Break The Bans
+Breath of Beherith
+Breath of Wind
+Breathing of Bones
+Bred s tribuny|Бред с трибуны
+Bredberi
+Breeding Ignorance
+Brem Stoker|Брем Стокер
+breskina
+Brigada S|Бригада С
+Brigadniy podryad|Бригадный подряд|Brigadnyj Podrjad
+Bright Falls
+Brigitte sans Bardot
+Brilliant Coldness
+Bristeil
+Britney Manson
+Britva|Бритва
+Broken Fist
+Brokenchord|Broken Chord
+BroniKoni
+Brud Krou
+Brudywr
+Brunettes Shoot Blondes|BSB
+Brutal Whiskers
+Brüte
+Brute Chant|BC Choir
+Brutto
+Bubamara Brass Band
+Bubble Gum
+Budsturga
+Bufihimat
+Bugle Call|Трубный зов|The Trumpet Call
+Buicide
+Bulat Syzdykov|Булат Сыздыков
+Bulavira
+Bunt Radi Bunta|Бунт Ради Бунта
+Bureviy|Буревій
+Burial Mist
+Burial Shades
+Burn Still
+Burned Time Machine
+Burrow
+Burshtyn
+Burying Place
+Butterfly Temple
+Buttness
+Buzhold
+BY CRY
+Bye Dead Horse
+Byed Boyz|Бэд Бойз|Bad Boyz
+Byes|БѢСЪ
+Bykhanov Sad|Быханов Сад
+Bylo podlo|Было подло
+ByoNoiseGenerator
+Bystreet
+Byt|Быт
+Bzik
+Cacophonics
+Caesar
+Caesarius
+Cage of Creation
+Cageyseetkaah
+Caligo
+Call us Колос
+Camp Crystal Lake
+Camphora Monobromata
+Candy Empire
+Cannibalistic Infancy
+Canonis
+Cantens Mortem
+Capellan
+Capitollium
+Careless Afterlife
+Carla's Dreams
+Carnage
+carnegiiiea|карнегия
+Carnifex
+Carnival|Карнавал|Karnaval
+Carnival Youth
+Casamatta
+Castletroy
+Catacomb
+Catacomb Abscess
+Catafalc
+Catalepsia
+Catapulta Airlines
+Catnap
+Cats Among Us
+Cats Never Die
+Cattle Extermination
+Caustic Vomit
+Cavandish
+Cavemode
+C.C.C.
+Celestial Crown
+Celestial Witchcraft
+Celetris
+Celibat|Целибат
+Celophys
+Cemeterial
+Cenobite
+Centr|Центр
+Central
+Centre El Muusa
+Cephalic Impurity
+Cepharea
+CERBER
+Chacha
+chaikasterh|чаикастерх
+Chamber of Torture
+Champanes
+Chaneys
+Change of Loyalty
+Changes
+Chaos Imbeciles
+Chaosact
+ChaosBringer
+Chaosfrost
+Charizma|Харизма
+Charm Of
+charrmander|чаррмандер
+Chas pik|Час пик
+Chasing Embers
+Chay vdvoyom|Чай вдвоём
+Chayki|чайки
+Che te nado?|Чё те надо?
+Cheap Response
+Cheboza|Чебоза
+Check the distortion
+Cheerful Depression
+Cheese People
+Chelsea|Челси
+Chernavsky/Matetsky Project|Чернавский/Матецкий Проджект
+Chernaya Rechka|Чёрная Речка
+Chernikovskaya Hata
+Cherniy Kuznets|Чёрный Кузнец
+Chernoburkv
+Chernolesie
+Chernostop|Черностоп
+Chernyi Obelisk|Чёрный обелиск|Chernyj Obelisk
+Cherry Lips
+Chervona rutta|Червона рутта
+Chi-Li|Чи-Ли
+Chicherina|Чичерина
+Chick 'n' Band
+Chikoi the Maid
+Children of the Gun
+Children's Medicine
+Chilli
+Chistyakov band|Чистяков бэнд
+Chkbns|Cheekbones
+Chloroform
+cho oresh?|чё орёшь?
+Choco Boy
+Cholbon|Чолбон
+Chomsky Chess Club
+Chorea
+Chris Noah|Krists Indrišonoks
+Christmass
+Chu
+Chudo-Judo|Чудо-Юдо
+Chungin|Indrek Spungin
+Chungin & The Strap-on Faggots
+Chur|Чур
+Chyornye ozyora|Чёрные озёра|Chernye Ozera
+Chyortovy kukly|Чёртовы куклы
+Chysta krynycya|Чиста Криниця
+Ciemra
+cigarRATS
+Cikuta
+Ciolkowska
+Cios
+Circle of Unexisted
+Circus Mircus
+Cist
+Cita attieksme
+Citadel
+Citrus
+City of the Lost
+Claire's Birthday|Ruffus
+Clangforge
+Clay Loam
+ClearCky
+Climbatica|Климбатика
+CLNИ
+Clockwork Times|Clock Work Times|CWT
+:/Close to Human/:
+Closed Room
+Cmetana Band|Сметана band
+CMLXXXVIII
+Coat
+Cobra
+C.O.D.
+Colaars
+Cold Comfort
+Cold Design
+Cold in May
+Cold of Tombstone
+Coldflame
+Coldrope
+Coldünya
+Collegium Accessor|Коллежский асессор|Collyegsky Assessor
+Collide
+Color Kings
+Colossus Form
+Colotyphus
+Colours of Bubbles
+Comatose Vigil
+Comatose Vigil A.K.
+Combat Shock
+Coming Soon
+COMPLETE!
+Con Brio
+Conflict|CONꟻLИCT
+Conjunctura|конъюнктура
+Connatural Terror
+Conscious Rot
+Constrained Ferocity
+Contaminated
+Contra La Contra
+Convince
+Coockoo
+Cookies
+Coprobaptized Cunthunter
+Coprohammer
+Cordolium
+corn wave
+Corpse|Corsair
+Corpse Worship
+Corpsecrator
+Corroded Realms
+Cosmic Jaguar
+Cosmic Letdown
+Cosmic Triggers
+Cosmonauts Day
+Cotard Syndrome|Синдром Котара
+couch surfing|кауч сёрфинг
+Couple
+COVID-19
+Cranial Bifurcation
+Cranial Osteotomy
+Crap|Отстой|Otstoy
+CRAZY Ri
+CREΛTORS
+Credo|Liepājas sērkociņu fabrikas vokāli-instrumentālais ansamblis|Kredo
+Crepuscularia
+Criminal State|Сriminal State
+Crimson Blue
+Crimson Caravan
+Crimson Crown
+Crimson Sails
+Crisis Dance
+Crispy Newspaper
+Critical Extravasation|Openmindead
+Crooked Mouth
+Cross Bringer
+CrossroadZ|Кроссроудз|Crossroads
+Crow Mother
+Crowd
+Crowd Control
+Crownear
+Crrombid Traxorm
+Cruci-Fiction
+Crucial Features
+Crucifuzz
+Crucify Me Gently
+Cruel Tie|All Tomorow's Parties
+Crunch
+Crusher
+Crust
+Crusted Trust
+Cryostatic Dream
+Crypt of Silence
+Cryptic Vomit
+Cryptica
+Crypticion
+Crypts of Despair
+Crystal Abyss
+Crystal Bridge
+Crystal Cloisters
+Crystayler|Kristailer
+CT2WTP
+Cthulhu Rise
+Cult Black Venus
+Cult Gringel
+Cult of Decay
+Culturist
+Cumdeo
+Cumshot
+Cunabula
+Cursed Nihil
+Cut Out Illusion
+Cutty Sark
+Cyber Baphomet
+Cydefect
+Cyllell
+Cystoblastosis
+Cytoparasitic
+Dругой Ветер
+DØRER
+D3ad_un1corn
+Da Voile
+Daat
+Dabasu Durovys
+Daemonium
+DaGamba
+Dagö
+Dahau Holidays
+Dai Darogu!|Дай дарогу!|Daj darohu!
+Dainos teatras
+Dak Houze
+Dakh Daughters
+DaKooka
+Dakota|Grupa "DAKOTA"
+Dālderi
+Dallas
+Damage Repair
+Dambis
+Dāmu pops
+Dan Deagh Wealcan
+Dance of Shadows
+Dance party. Dance! Dance!
+Daniel Levi|Daniel Levi Viinalass
+Daniel Shake
+Dargothar
+Daria Zaritskaya
+Dark Domination
+Dark Hunt
+Dark Interment
+Dark Matter Secret
+Dark Phenomenon
+Dark Princess
+Dark Ravage
+Dark Secret Love
+Dark Stronghold
+Dark the Keeper
+Dark Twin
+Dark Waters of My Soul
+Darkeater
+Darkman007
+Darktrance
+Darrva
+Das Schloss
+Dasha Medovaya|Даша Медовая
+Dasha Suvorova|Даша Суворова
+Data
+Date My Recovery
+Datura
+Daughter's Hand|Рука Дочери|Ruka Docheri
+David Fyodorovich Tukhmanov|Давид Тухманов
+Davron G'oipov|Davron Gaipov
+DAWAY!|Давай
+Dawn Dialogue
+Daydream Flights
+Daytona White
+Dboy
+Dead Furies
+Dead Man Tells
+Dead Point
+Dead Silence Hides My Cries
+Dead Wasteland
+Dead Way Enlightenment
+Deadens
+Deadheaven
+Deadkedы
+Deadmarsh
+Deadushki|Deadушки
+DeadXheaD
+Deadzone
+Deakon
+Death Metal Rabbits
+Death Nazar
+Death Vomit
+Deathbringer
+Deathcreeption
+Deathcrush
+Deathincarnation
+Deathmoor
+Deathonator
+DeathOrchestra
+Deathspawn
+Deathsquad
+Debosh|Дебош
+Debri|Дебри
+Decease
+Deceitome
+Deceptive
+Decomposition Guts
+Decomposition of Entrails
+Decrepit Cauldron
+Deep Down The Blue
+Deep Inside Us
+Deep Winter
+Defeatem
+Deferum Sacrum
+Defiant
+Deflexity
+Deform
+Deformity
+DefRage Reload|DefRage|California Condor
+Defunctus Astrum
+degid|дегид
+DEgITx
+Dehydrated Goat
+Deimos
+Dekabr|Декабрь
+Dekonstruktor
+Delfiny|Дельфины
+Délice
+Delirium
+Demid Tkachev|Демид
+Demon City Reaper
+Demon Project
+Demon Shinegami
+Demonibus
+Demons of Guillotine
+Den' Ksi|День Кси
+Den Marinkin|Дэн Маринкин
+Denis Тэ
+Denis Chernomorskij
+Denis Khromy`kh|Денис Хромых
+Denis Maydanov|Денис Майданов
+Denis Mazhukov|Денис Мажуков
+Denis Shvarts
+Denis Stoff|Denis Alexandrovich Shaforostov|Denys Shaforostov
+Denys Dudko|Денис Дудко|Denis Dudko
+Denys Hlinin|Денис Глінін
+Deodium
+Depicting Abysm
+Deplete
+Depo
+Depoo
+Deprecation
+Depression
+Deprivacija
+Deputat Baltiki|Депутат Балтики
+Der Finger
+Der Galgen
+Der Gerwelt
+Der Golem
+Der Steinkopf|Steinkopf
+Derevyannye kity|Деревянные киты|Wooden Whales
+Dergat!
+Dernier Martyr
+Derogation
+Descenery
+Descent
+Desert Gospel Machine
+Desert Priest
+Destroy Uranus
+Desynchronized
+Detach
+Detestor
+Deti|Дети
+Deti Nosferatu
+Detieti
+Detlef|Detlefs
+Detlef Zoo|Detlef's Zoo
+Detroit Hills
+Deus Sabaoth
+Devastating Sorrow
+Deviant Syndrome
+Deviation
+Deviator
+Device
+Devil Shoots Devil
+Devildom
+Devilgroth
+Deviltears
+Devlsy
+Devorator
+Di Di
+Di Mortales
+Diabolical North Klanum
+Diagens
+Dialogue|Диалог
+Diathra|Destiny
+Dice & The Acid Warrior Lord
+Dictaphone|Диктофон
+Dictator
+Diddley Dogs
+Didodub
+Die Fast and Decay
+Dies Irae
+Dieses
+Diffuzion
+Dig Me No Grave
+Digimortal
+://DIGITAL_SHOCK
+Dihaj|Diana Hacıyeva|Diana Hajiyeva
+DIIP
+Dikajee
+Dilemma
+dim
+Dimago
+Dimicandum
+Dimitriy Pavlovskiy's Powersquad|DP's PowerSquad
+Dinamik|Динамик
+Dinārs Gulbis
+Dionnysuss
+Dirty Bird 13
+Dis Orcus
+Dis Pater
+Disadaptive
+Disappeared Completely
+Discrucior
+Disdained Grace
+Disen Gage
+Disentomb
+Disforija
+Disgod
+Disgradation
+Disheartened
+Diskreetse Mango Trio
+Dismetry
+Dismyth
+diso.kognityvas
+Dispersive Light
+Displease
+Dissection
+Dissector
+Dissent
+Disséqué
+Dissimulation
+Distance
+Distant Light
+Distant Sun
+Distorted World
+Distress
+dity inzheneriv|діти інженерів
+D.I.V.|Д.И.В.
+D.I.V.A.|Д.И.В.А.
+Divided
+Divina Enema
+Divine Clarity
+Divul|Дивул
+Dix
+Dizzelhit
+DJ Bishop
+Dj Krankenwagen
+Djur
+Djura
+DK|ДК
+DK Energetyk|ДК Енергетик
+Dkharmakhaoz
+Dlina Volny
+Dmitri Varshavky|Дмитрий Варшавский
+Dmitriy Nikonov|Дмитрий Никонов
+Dmitry Chetvergov|Дмитрий Четвергов
+Dmitry Demyanenko
+Dmitry Kezhvatov|Дмитрий Кежватов
+Dmitry Khakimov|Дмитрий «Snake» Хакимов
+Dmitry Revyakin|Дмитрий Ревякин
+Dmitry Selivanov|Дмитрий Селиванов
+Dmitry Spirin|Дмитрий Спирин|Dmitriy Spirin
+Dmitry Varshavchik|Дмитрий Варшавчик
+DND|Dead Next Door|Big Whisky
+dno
+Do Mazhor|До мажор|Do Major
+Do Skonu|До Скону
+Dobeles zemessargi
+Dobry Molodtsy|Добры молодцы
+Doch' Monro i Kennedi|Дочь Монро и Кеннеди
+Dodmorke
+Dog Chasing Sun
+Dog Silent
+Dog Wave
+DoggySmile
+Dogma|Dogma.am
+Doktor Kinchev i gruppa Stil|Доктор Кинчев и группа Стиль
+Dollheads
+Dollores
+Dolorangst
+Dolores Haze
+Dominus Ira
+Domiy|Mariia Dovgauk
+Dons|Art Green|Art Singer
+Doomed City
+Doommaker Protocol
+Doömzday
+Door into Emptiness
+Dopemachine
+DoppelgängeR
+Dora|дора|Darya Sergeevna Shikhanova
+Dorgmooth
+Doroga Vodana|Дорога Водана
+Dorogi menyayut tsvet|ДМЦ|DMC
+Dorogoj dnevnik|Дорогой дневник
+Dos-Mukasan|Дос-Мукасан
+dosvidosh|досвидошь|dosvidoš'
+Dottie Danger
+Double Faced Eels|DFE|Doublefacedeels
+DOVAI|Dovydas Vaičiukynas
+Dovod|Довод|△○▽○△
+Downcross
+DoZa
+Dr Bormental|Доктор Борменталь
+Dr. Green
+Draft Rabbit
+DRAFYS
+Drag Me Out
+Dragni|Драгни
+Dragobrath
+Dragon's Tears
+Drama
+Dramamama
+Draw My Soul
+Dreadrealm
+Dream Mechanics
+DREAM ORGANIZATION
+Dream Science
+Dreamphish
+Dreams of Maya
+Drex Wiln
+DREZDEN
+Drift of Genes
+DRÖPDNÖ
+#dropsydies
+Dross Delnoch
+Drowa
+Druga rika|Друга ріка
+Drugger
+Drugly Cats
+Drugoe delo|Другое дело
+Drummatix
+Drunemeton|Heresiarch Seminary|Pagan Sanctuary
+Drunk Diver
+Druun
+Druzya|Друзья
+Dryados
+DrymbaDaDzyga|ДримбаДаДзиґа
+Dub Buk
+Duby-kolduny|Дубы-колдуны
+dudeontheguitar
+Duma|ДУМА
+Dumay sam|Думай сам
+Dun Dun
+Duna|Дюна
+Dunwich
+Duny
+Duodildo Vibrator
+DupleX
+D.U.R.A.K.
+Durnoe Vliyanie|Дурное Влияние
+Dust Heaven
+Dustar|Дустар
+Dutch Rudder|Голландский Штурвал
+Duvel
+Dva samolyota|2ва самолёта|Dva Samoleta
+Dvanov
+Dying
+Dying Blaze
+Dying Grotesque
+Dying Rose
+Dymna Lotva
+Dymna sumish|Димна суміш
+Dysphoria
+Dysthymia
+Dystonia
+Dzeltenie pastnieki|Dz. Pastnieki
+Dzelzs Vilka Jauno Jāņu Orķestris
+Dzelzs vilks
+Dzhizus|Джизус
+Dzhokonda|Джоконда
+dzhuna|Джуна
+DZIDZIO
+Dzieciuki
+Džiugas Širvys
+Dzmitryj Wajciuszkiewicz
+Džo projekts
+Džordana Butkutė
+Dzot|Дзот
+E. Kiper|Елена Кипер|Jelena Wladimirowna Kiper
+E=mc²
+eaglehaslanded
+Ease of Disgust
+East Trading Wang
+Easy Dizzy
+Echo of Emptiness
+Echoes and Signals
+Echosilence
+Eclipse
+Eclipse Hunter
+Eclipsed
+ED
+Ed9m
+Edasi
+Eddie Nashton
+Eden
+Edenian|Eternia
+Edgaras Lubys
+Edmunds Goldšteins|E. Goldšteins|E.Goldšteins
+Edoma
+Eduard Starkov|Эдуард Старков
+EEEda
+Eeva
+Efpix
+Efrem Grigorievich Amiramov|Ефрем Амирамов
+Ego Depths
+Ego†Error
+Egor Belkin|Егор Белкин
+Egor i Opizdenevshie|Егор и Опизденевшие|Opizdenevshie
+Egor Lappo
+Egor Solodovnikov|Егор Солодовников
+Egregious
+Egribor
+Eholow
+Ehwaz
+Eidol|Эйдол
+Eilean Mòr
+EIRGA
+EISENPULS
+Eisenwut
+Eisflammen
+Ekaterina Ryabova|Katya Ryabova
+Ekaterina Yashnikova|Екатерина Яшникова
+Ekklesiast|Екклесиаст|Åêêëåñèàñò
+Eko & Vinda Folio
+Ekranka|Экранка
+Elav Legend
+Eldenhor
+Elderblood
+Elderwind
+Elderwinter
+Electric Pussy
+Electricjezus
+Electroforez|Электрофорез
+Electroslabost|Электрослабость
+ELECTROTSOY|ЭЛЕКТРОЦОЙ|Elektrotsoy
+Elegy
+elegy of me
+Elektra
+Elektra Monsterz
+Elektricheskie partizany|Электрические партизаны
+Elektroklub|Электроклуб
+Elektron|Электрон
+elektrorebyata|электроребята
+Elektrozombi|Электрозомби
+Elektrum
+Elektryky|Електрики|Electricians
+Elena Neklyudova|Елена Неклюдова
+Elena Voynarovskaya|Елена Войнаровская
+Elephant|Элефант
+Elephant in My Room
+Elephant Opinions
+Elephants From Neptune
+Eleventh Vibration
+Eliit|Vaiko Eplik ja Eliit
+Eliminator
+ElisaDay
+Elka|Ёлка|Jolka
+Elkupe
+Ellada
+ellan
+éllia
+Elnio Rago Miškas
+Elpa
+Elvish Lemonade
+Elysium|Элизиум|elyzium
+Emanon
+Emberland
+Embers of Life
+Embodiment Elimination
+Embrace of Silence
+Emerald
+Emerald Mind|Diadema
+Emerald Night
+EMERGENCY
+Emil Laansoo
+Emīls Zilberts|E. Zilberts|E.Zilberts
+Emphasis
+Empire Satanicum
+Emptiness
+Emptiness Soul
+Empty Life
+Empty Shell
+Emptystare
+Ēnas|Grupa "Ēnas"
+ENAU
+ENCelt
+Enclave of Dreams|Анклав Снов|Anklav Snov
+Encono
+Пациend
+End Zone
+Endless Battle
+Endless Gloom
+Endless Journey
+Endlesshade
+Endname
+Energoblock
+Enijs Maiks|Annie Mike|E.Maiks
+Enine
+Ennui
+Ensslin
+Entrace
+Entropy Zero
+EORA
+Eoront
+Eozdis
+Eparchy of Evil|Епархия Зла
+Epicrise
+Epitimia
+Epoché
+Epoha|Эпоха
+Epolets
+Equipage
+Er. J. Orchestra|Er.J.Orchestra|Er.J. Orchestra
+Erai
+Erdve
+Eres'|Ересь|Yeres'
+Erih
+Ēriks Ķiģelis|Ē. Ķiģelis|Ē.Ķiģelis
+Eriti Kurva Muusika Ansambel
+Erkė Maiše
+Erkhrankung
+Errata
+Erro
+ERROR OF PRINCIPLE
+Eschatos
+Esgharioth
+Eshelon|Эшелон
+Esipram
+Eskapism
+Eskin
+Esli Mozhno|Если Можно
+ESSE
+Essence of Datum
+E.S.T.|Electro Shock Therapy|E. S. T.
+Esthetic Education
+Estoner
+Estrada Orchestra
+Eternal Genocide
+Eternal Snowfall
+Eternal Wanderers
+Eternally Scarred
+Ethereal Riffian
+ETHICA
+Ethir Anduin
+Ethology
+eto|это
+Eto elekrobus.|Это электробус.
+Etsykh
+Etternum
+Eugen Ray
+Eugene Rogachevsky|Євген Рогачевський
+Eugene "Sdwig" Zvidionny
+Eugene Sobolev|Евгений Соболев|Eugene aGGreSSor Sobolev
+Eugeniy Osin|Евгений Осин
+Euglena
+EUGN
+Euphoria
+Europagan
+Eutectica
+Evalakh
+Evangelivm
+Everlasting
+Everlost
+Every Time She Lied
+Everything Is Made in China|EIMIC
+Evestus
+Evgen_Jr
+Evgenii Fyodorov|Евгений Фёдоров
+Evgenij Viktorovich Chicherin
+Evgenika|Евгеника
+Evgeniy Egorov|Евгений Егоров|EGOROV
+Evgeniy Feklistov|Евгений Феклистов
+Evgeniy Kobylyanskiy|Евгений Кобылянский
+Evgeniy Margulis|Евгений Маргулис|Evgeniy Shulimovich Margulis
+Evgeniy Nikolaevich Pyanov|Махно|Makhno
+Evgeny Khavtan|Евгений Хавтан
+Evil Bear Boris
+Evil Cosmonaut
+Evil Keepers
+Evil Not Alone
+Evil Palace
+Evildozer
+Evilwinged
+Eviscerated Entrails
+Evoke Thy Lords
+Evoking Winds
+Ewert and The Two Dragons
+Exanimus
+Excruciation by Silence
+Exegutor
+EXEYE
+Eximperituserqethhzebibšiptugakkathšulweliarzaxułum|Eximperitus
+Exister
+Exit
+Experiment|Эксперимент
+Extermination Dismemberment
+Extravaganza
+Eyeless in Gaza
+Eyetofuk
+Eyrie
+EYRTH
+Ezkaton
+Ezophagothomia
+F[ei]K|Feik
+F_Noise
+F4Band
+Faberge band
+Face-X
+Facelift Deer
+Facilis Descensus Averni
+Fact You
+Fade Dreams
+Fahot|Олег Михайлюта
+Faith
+Fake Perfection
+Fakeholder
+Fakel|факел
+Faktor straha|Фактор страха
+Fakultet
+Falanga
+Fall From Reality
+Fall to November Sky...
+Fallcie
+Falling Into The Ocean
+FalseHate
+Fanarai
+FängörN
+Fanny Kaplan|Фанни Каплан
+Fantastika|Фантастика
+FAQ
+Faraday
+farforovye koty|фарфоровые коты
+Farrukh Karimovich Zakirov|Фаррух Закиров|Farrukh Karimovich Zokirov
+Faršas
+Fascist Culture Machina
+Fat Monsters
+Fatal
+Fatal Aim
+Fatal Band
+Fatal Error
+Fatal FE|Fail Emotions
+Fatum
+Fault Justification
+Fausttophel
+Fearlight
+Fedul Zhadny|Федул Жадный
+Feedback
+Feelament
+Fēlikss Ķiģelis|Fēliks Ķiģelis|F. Ķiģelis
+Festival'|Фестиваль
+Fferyllt
+Ffiper
+Fhtagn
+FIEND
+Fifty/Fifty
+Figi|Фиги
+FILTER CLITORS
+Filthy Flesh
+Filthy Rich Preacher
+Finish Me Off
+Finist
+Fiolet|Фіолет
+firejam
+FireLake
+Fires in the Distant North|Пожары на Дальнем Севере
+Firma-Odnodnevka|Фирма-однодневка
+First Aid|Скорая помощь
+First Night
+Firyuza|Фирюза
+Fix
+Fjords
+FLÆSH
+Flame
+Flamingo
+Flamorn
+Flash Voyage
+flatlines|Andrew Danilov|Kingston Myles
+Flatulence
+Flaying
+fleece flower
+Flegethon
+Fleshbomb
+Fleshgore
+Flëur
+FliT
+Florida|Флорида
+flowerdance
+Flyin Up
+Flying
+Flying Turtle
+Flymore
+Flynotes
+Foa-Hoka|Фоа-Хока
+Foible Instinct
+Foje
+Folkvang
+Follow The Compass
+Follow The White Rabbit
+Fomins & Kleins
+Fonoplane
+FONTAN|ФОНТАН
+Footstep
+For the Sake of Brevity
+For You.Earth
+Forces United
+Forcing to Suffer
+Forest
+forest hum
+Forest Shamans
+Forest Stream
+ForestGrave
+Forever Wasted
+Forfeit
+Forgive-Me-Not
+Forgot
+Forgotten Spirit
+Forgotten Sunrise
+FormatLess
+Forodwaith
+Forte
+Fortunae verbera
+Forum|Форум
+Four Minute Man
+Fourth Dimension
+Fox in Oil
+F.P.G.
+Fractalize
+Fragile
+Fragile Art
+Frailty
+FRANCO
+Frank Castle Gonna Break Your Neck!
+Frankie Animal
+Freakangel
+Freaks on Floor
+Free rowers
+Freelite
+FRENDZONA|ФРЕНДЗОНА
+frenk?|фрэнк?
+Friday's Deal
+Friends Will Be Friends
+Fright Night
+Frimaire
+frinstream
+Frog in an Airship|Жаба в дирижаблі
+Froglegs|Frog Legs
+From Us To Sunset
+FROMSKYTOABYSS
+FROM.UZ
+Frontcore|Vladyslav Smyrnov
+[F.R.O.S.T.]
+Frostlagte Måne
+Frostnatt
+Frozen Ocean
+Frozenwoods
+Fruktovij kefir|Фруктовый кефир
+F.R.Y.
+Fuck Shit Up
+Fuck Your Depression
+FUGAWZ
+Full Lungs
+Funeral Mess
+Funeral Oppression
+Funeral Speech
+Funeral Tears
+Funeral Tormently
+Funny Games|Забавные Игры
+[Für]
+Furva Ambiguitas
+Fusedmarc
+Futbol|Футбол
+Futurat
+Fuzzthrone
+FVCKN GUYS
+Fylgja
+Fyodor Chistyakov|Фёдор Чистяков
+Fyodor Svoloch|Фёдор Сволочь|Fedor Svolotch
+КОПЕНGАGЕН
+G-Hard
+Gagairon
+Galago Pat
+Galathea
+Galaxy|Галактика
+Galaxy Aflame
+Gally Ray|Галлі Рей
+Gamka|Germanas Daškevičius|Germanas Daškevičius Gamka
+Gândul Mâței|Gûndul Ìûöåi
+GanDuRas|ГанДуРас
+Gangrenated
+Gapochka|Гапочка
+Garage 50
+Garbanotas|Garbanotas Bosistas
+Garden Krist
+Garden of Stones
+Garik & Neprikasaemye Sukachev|Гарик Сукачёв и Неприкасаемые
+Garlic Kings
+Garmata Syndicate
+Garmskrik
+Gasoline Guns
+Gates of Chaos
+Gatis Ziema un Karaliskā Dekadence
+Gaujarts
+Gaya|Gaya Arutjunjan|Gaya Arutyunyan
+Gaz-66 Intrusion
+GAZON|ГАЗОН
+GDR|ГДР
+Gebrasy
+Geenimuuntelun
+Gefradah
+Gehängter Jude
+Gelid
+Gelida Obscuritas
+Gen-DOS
+GENA
+Gendarme
+Gene Pritsker
+General Fibrosis
+General Grievous
+Generator M
+Generic Doom Band Name|GDBN
+Genetix|Genetix Band
+Genialistid
+Geno Samuel|Genoine|Edvinas Grigonis
+Gentle Ropes
+George Crys.t.al
+George Will|Jurģis Narvils
+Geriht
+Get Cold
+Gherzen
+Ghornumn
+Ghost Hippies
+Ghosthill
+Ghostorm
+Ghostwood
+Ghoulchapel
+Ghoulio
+Giallo
+Giant Waves
+Gidrofobiya|Гидрофобия
+Gienek Loska
+Gigroma
+Gil'otina
+Ginger Wife
+Gintariniai Laikai
+gintė|Gintė Sičiūnaitė|Gin
+Giuseppe Perverdi big band
+Gjallarhorn
+GJan|Greta Jančytė|G. J.
+GjeldRune
+Glaswen
+Gleb Kolyadin|poloniumcubes
+Glintshake|ГШ
+Gloom|Глум
+Gloosh
+Glory Hunters
+GlossyTeria
+Gloves Off
+Glow
+Gmork
+GNEVS|ГНЕВС
+Gniot|Гнёт|Gnet
+Gnoomes
+Gnöt
+Gnus
+Go Down The Drain
+Goat Ripper
+Goatpreacher
+Goatreich
+Goatsmegma
+Goblin Mode Crew
+God & Guns
+God Syndrome
+GODDAMMIT
+GodHater
+Godo Yorke
+Gods Tower
+Godzadva|Годзадва
+Goebbels and the Plasmamammoths
+Goga Kopylov|Гога Копылов|Igor Kopylov
+Golden Age
+Goliard
+Golos Omeriki|Голос Омерики
+Golubyie Gitary|Голубые гитары
+Good Fucking Time|GxFxTx
+Good Jumper
+Goodbye Earth
+Goodtimes|Гудтаймс
+Goon Gun
+Gooos
+Goran Gora|Gorans Gora
+Goran Gora and the Yrs
+Gore Inhaler
+GoreBones
+Gorech
+Goregose
+Goresoerd
+Gorevenge
+Gorged Bile
+Gorgisheli
+Gorgon
+Gormenghast
+GORN|ГОРНъ
+Gornostai|Горностай
+Gorod 312|Город 312
+Gorshok|Михаил «Горшок» Горшенёв|Mihail Gorshenev
+Gortaigh
+Gosudar
+Gotanda
+Goverla|Говерла
+Grace Disgraced
+Gradatsiya
+Gradusy|Градусы
+Grai|Грай
+Grailight
+gran|грань
+Gran-Kurazh|Гран-КуражЪ
+Grandma's Smuzi
+Grassmeister|Грассмейстер
+Grauen
+Grav Morbus
+Grave Circles
+Grave Disgrace
+Graveflower
+Gravefrost
+Gravel
+Graveside
+Gravitsapa
+Gravity Rain
+Grayshapes
+Grazhdanin Topinambur|Громадянин Топінамбур
+Great Sorrow
+Grechka|Гречка
+Grēcīgie Partizāni
+Green Grey
+Green Novice
+Greenjolly|Grin Dzholi|Grindzholi
+GReeNOX
+Greg 'n' One Day
+Grenouer
+Grey Heaven Fall
+Grieved Sometime Valley
+Grigoriy Kolokutin|Григорий Колокутин
+Grigoriy Zontov
+Grima
+GrimFaith
+Grimorium Verum
+Grindmaster Dead
+Grindzilla
+Grizzly Knows No Remorse
+Groggy
+Grohoth
+Grom
+Gromm
+Gromyka|Громыка
+Grond
+Grosad
+Grotesque Sexuality
+Ground Beat
+Grupa Harijs
+Grupa Sigma|Sigma
+Gruppa Stasa Namina "Cvety"|Группа Стаса Намина «Цветы»
+Gruppa Zhenskogo Aykido|Группа Женского Айкидо
+grust200
+gu.
+Gudimov|Гудімов
+Guerilla Noir
+Gulag|Гулаг
+Gumilinski
+Gunārs Freidenfelds|G.Freidenfelds|G. Freidenfelds
+Gunārs Gaumigs|Gunārs Klāvs Gaumigs
+Gunārs Meijers|G.Meijers
+Gundars Mauševics
+Gunesh|Гунеш
+Gunnar Graps|Gunnar Graps-Grāfs
+Guntars Mucenieks|Muca|Guntars Mucinieks
+Guntars Račs|G. Račs|G.Račs
+Gust in Grief
+Guttural Injection
+Gvantsa Narim
+Gvido Linga|G.Linga|Gvido
+Gvorn
+Gyrfalcon
+Ha 100|На 100 Процентов Отмудоханная Бабуля
+Ha Lela
+Habitus
+hackedface
+Hadn dadn|Хадн дадн
+Hady|Брати Гадюкіни|Braty Hadiukiny
+Haeiresis
+Hagl
+Haissem
+Hakan Erol
+Halter
+Hame-LeoN|Хаме-леоН
+Hammerforce
+Hando Runnel
+Hans Helwinden
+Happy Death|Счастливая Смерть
+Happyendless
+Haralds Sīmanis|H. Sīmanis
+Harbor Cranes|Портовые краны
+Hard TON
+Harijs Ozols|H.Ozols
+Harmala
+Harmasar
+Hartyga|Хартыга
+Harvey Green
+Hash Dealer
+Hashtea
+Haspyd
+Hasswald
+Hatari!
+Hate In Hands
+Hate to State
+Hatebound
+Hateful Tomorrow
+Hatestorm
+Hatsue Kill
+Haunted
+Have No Heroes
+Hawkmoonmor
+Haydamaky|Гайдамаки
+Hazy Duo
+He Called Himself Jesus
+Headacheman
+Headroll
+HEARTFLAME
+Heaven Grey
+Heavenhill
+HeavenWraith
+HEAVS
+Heavy Gloom
+Heavy Metal Kids|HMKids
+Hedonistic Exility
+hehehe
+Heigo Mirka
+Heimdallr
+Helbrede
+Helēna Kozlova
+Helengard
+Helga
+Helium Jam|Хелиум Джем
+Hell Bruizes
+Hell:on
+Hell-Sing
+Hellbomb
+Hellcraft
+Hellhills
+Hellhookah
+Hellion
+Hellish Oblivion
+Hellraiser|Hellraizer
+Hellspin
+HELP!
+helpme
+Helvort
+HENNÉ
+Henny|Henrijs Eduards Mucenieks|Henrijs Mucenieks
+Herald
+Heresiarh
+Heresiarkhes
+Heruvim
+Hesher
+Hetero
+Hetman|Гетьман
+Hexenblatt
+Hexenmeister
+Hexenvomit
+Hidden Well
+Hieronymus Bosch
+Hightrees
+Higinsoni
+Hiholl
+Hiki
+Himera|Химера|Khimera
+Hiperbolė
+Hisstönend
+History of Fail
+Hloreine
+HMP?|How Much Personalities?
+HND
+Hoar Demigod
+Hoenir|Хёнир
+Hoggwash
+Hok-Key
+Hold My Borsch
+Holdaar
+Holodniy zvonok|Холодный звонок
+Holy Blood
+Holy Dragons
+Holy Lamb
+Holy Motors
+Holy Watts
+Homepage
+Homesick
+Homestay in Halifax
+Honey Power
+honeyfrequency
+Hope Dies Last
+Horonko Orchester|Хоронько Оркестр
+Horricane
+Horror Dance Squad
+Horror God
+Horyn
+Hospice
+Hospise
+Hospital
+Hostile Calm
+Hot Zex
+houmskillet bizquit
+Houston, We've Got Problems!
+Hovert
+Howling North
+H.Soror
+Hübriid
+Hugo
+Huiabella Fantastica
+Huj Zabej|Хуй забей
+Human Collapse
+Human Factor
+Human Ground
+Human Nihility
+Human Tetris
+Humanity
+Humlow of Pizza Killers
+hund|хунд
+Hunta|Hvnta
+Huskvarn|Husqarn|Husqvarn
+Hvøsch
+Hvangur|Хвангур
+Hvarna
+Hvergelmir
+Hvojnaja vjaz'|Хвойная вязь
+Hycz Orkestr|Гич Оркестр
+Hydrocele
+Hydrogen
+Hyggelig
+Hymenotomy
+Hyperion
+Hyperomm
+Hypertoad
+Hyphen Dash
+Hypnobaza|Гипнобаза
+Hypnobooster
+Hypnotical
+Hypnotzar
+Подмаркiн
+I am waiting for you last summer
+I Chaos
+I drug moy gruzovik|... и Друг Мой Грузовик|Ya I Drug Moj Gruzovik
+i glaza zelyonye I eti guby|и эти губы, и глаза зелёные
+I Know
+I Miss My Death
+I Will Kill Chita|IWKC
+Iad Uroboros
+IAMREY|Rimantas Žaldokas
+iamthemorning|i am the morning
+Ian Nikolenko|Ян Николенко
+Iblis Rising
+IC3PEAK|ICEPEAK|I SPEAK
+Ice 9
+Iced Warm
+Icewind Blast
+Icewind Tales
+Icon in Me|iMi
+Iconoclast
+Icy Men
+Id Rev|Septemberpunk|Idiootsuse Revolutsioon
+ID:Vision
+Idea Fix|Ideя Fix
+Сiemra
+Ieschure
+Ieva Akuratere|I. Akurātere|I.Akurātere
+I.F.K.
+Igelkott
+Ignea|Parallax
+Ignis
+Ignorabimus
+Igo|Igo (Rodrigo Fomins)
+Igor Chumychkin|Игорь Чумычкин
+Igor Dotsenko|Игорь Доценко
+Igor Garšnek|Igor Garshnek
+Igor Granin|Игорь Гранин|iGranin
+Igor Igorevich Matvienko|Игорь Матвиенко|I. Matvijenko
+Igor Khoroshev|Igor Petrovich Khoroshev
+Igor Kuschev|Игорь «Кущ» Кущев
+Igor Molchanov|Игорь Молчанов
+Igor Nikolayev|Игорь Николаев|Igor Nikolaev
+Igor Rasteriaev|Игорь Растеряев
+Igor Romanov|Игорь Романов
+Igor Sarukhanov|Игорь Саруханов|I.Suruhanov
+Igor Sklyar|Игорь Скляр
+Igor Tikhomirov|Игорь Тихомиров
+Igor Vdovin|Игорь Вдовин
+Igor Zhevtun|Игорь Жевтун
+Igor Zhirnov|Игорь Жирнов
+Igry|Игры
+[IH8P]
+Ikar|Икар
+ikh ne vernut' Te dni proshli|Те дни прошли, их не вернуть
+Ikotka|Икотка
+I.Lagutenko|Илья Лагутенко|Ilia Lagutenko
+Ildaruni
+Ildverden
+Iļģi
+Ili|Или
+Ilia Chort|Илья Чёрт|Il'ya Chert
+Ill Omened
+Illegal Ones
+Illidiance|S.C.A.R.D.|Sathanic Coil Arisus Rimmu Daemon
+Illomened
+Illumenium
+Illuminated Manuscripts
+Illusis
+Ilya Kalinnikov|Илья Калинников
+Ilya Orlov|Илья Орлов
+ILYTRON
+i'm coming
+I'm Fine
+Im Nebel
+Imandra
+Imandra Lake
+Imants Daksis
+Imants Kalniņš|Im. Kalniņš|I. Kalniņš
+Imants Vanzovičs|I. Vanzovičs
+Imitation
+Imja tvoej byvshej|имя твоей бывшей
+Impaler
+Imperfect World
+Imperial Age
+In a Lonely Place
+In a Nutshell
+In Death I Trust
+In My Despair
+In Search For
+In Spe
+In Tenebriz
+In Vision
+INAPRIL
+Ināra Rubīna|I.Rubīna|I. Rubīna
+INBoiler
+Incarnator
+incoil.
+Incomer
+Incrustator|Інкрустатор
+Indiga
+Indigo|Индиго
+Indigolapsed
+Individual Antagonism
+Indrek Patte
+IndyGo
+Infected
+Infectious Catheter Therapy
+Inferius Torment|IT
+Inferno
+Infestum
+Infiltration
+Infornal Fuck
+INFRONT
+Inga & Anush
+Ingus Baušķenieks|Ingus|I. Baušķenieks
+Inhumanity
+Initial Chaos
+InMargareth
+Inmortus
+Inna Linshenkevich|Инна Лишенкевич
+Inna Syberia
+Inna Zhelannaya|Инна Желанная
+Inner Drive
+Inner Missing
+Inner Suffering
+Innerside
+Inokentijs Mārpls
+Inopexia
+Inquisitor
+Insane Fantasy
+Insanis
+Insect Inside
+Inshyy Toy Samyy|Інший Той Самий
+Inside The Sound
+Insomnia Affair
+INSPIRA
+In.Stora|In Stora
+Instorm
+Instruktsiya po Oborone|Инструкция по Обороне
+Instruktsiya po vyzhivaniyu|Инструкция по выживанию
+Instrumental Heat & Shadow
+Intaliya|Инталия|Intaglio
+Intelligency
+Inter Arbores
+Interminable Corruptions
+Internal Damage
+Into the Fray
+intouchwithrobots|in touch|in touch with robots
+Intrepid
+Intruder Incorporated
+Invade my soul
+Invariant
+Invasion
+Invektiva
+inVerse
+Invertor
+Inzhener Los|инженер Лось
+I.Q. Zero
+Irina Nelson|Ирина Нельсон|Irina Tereshina
+Irina Ostrovskaya|Ирина Островская
+Iron Driver
+Iron Wave|Железный Поток|Iron Stream
+Irreversible Mechanism
+Is
+Isgherurd Morth
+Isheika|Ищейка
+Išjunk šviesą
+Iskrit
+Islandinside
+Ismiltar
+Ispanskiy Styd|ИСПАНСКИЙ СТЫД
+Istochnik|источник
+Itai the Maid
+Itakdalee
+Ithdabquth Qliphoth
+Itnia
+ITWILLBENOISE
+Iva Nova|Ива Нова
+Ivan Kaif|Иван-Кайф
+Ivan Oreschuk
+Ivan Vasilyev
+Ivanov Down
+IVATU|White Slaver
+Iveriya|Иверия
+Ivo Fomins|I.Fomins
+Ivo Grīsniņš-Grīslis
+Ivo Krustok
+Ivo Linna
+IVORYGOD
+iwantsummer
+Iyulskie dni|Июльские дни
+Izumrudniy Gorod|Изумрудный город
+Izverg
+J-Lobster|Jazzlobster
+Jäääär
+Jaak Joala|Jaks Joala
+Jack Action
+Jadira
+Jag Hare Pogo
+Jaga-Jaga Massacre
+Jahroom
+Jail Born Jane
+Jakarta Project
+Jakob Juhkam
+Jaloliddin Ahmadaliyev|Jaloliddin Ahmadaliev
+Jan Helsing
+Jana Kask
+Jane Air
+Jānis Strazds|J.Strazds
+Janpalach
+January's Dress
+JARS
+Jassa
+jau aušta
+Jauns Mēness|New Moon
+Jaunt
+Jautājums
+jautì
+Jaxy
+Jeeep|Maxim Gololobov
+Jekyll
+Jenny May
+Jenoth
+Jeronimas Milius
+Jessica Shy|Dzesika Syvokaite|Dzesika
+Jet Packs
+Jet Plane
+Jeunesse Epuration
+Jeza
+Jiheart
+Jim Arrow & The Anachrones|The Anacrones
+Jim Jams
+Jimmy's Last Song
+Jinn
+Jitters
+Joel Steinfeldt
+John Gält
+John Stuart Mill
+Johnny Roller
+Johnny Salamander|Jānis Gūža
+Joker|Джокер
+Jörr
+Joryj Kłoc
+JOUNT
+Joy at Rest
+Joyboy
+Joywcs
+Juice Oh Yeah
+Juke Box
+Julia Samoylova|Юлия Самойлова
+Jumis
+Jumprava
+Junior A
+Junk Riot
+Juodvarnis
+Jupiter Makes Me Scream
+Jurijs Konradi|Kone
+Juris Balodis|Juris
+Juris Pavītols|J. Pavītols|J.Pavītols
+Juris Simanovičs|Juris
+Jūrkant'
+Just Buried
+Just So Story
+Justin 3|Justinas Stanislovaitis
+Justinas Jarutis
+JZ Belle
+Kabalah
+Kabinet|Кабинет
+Kabloonak
+Kacheli|Качели
+KadaSarva
+Kadavereich
+Kaimiņi
+Kairi the Maid
+Kalandar|Каландар
+Kaldt
+Kalendae
+Kalendar|Календарь
+Kalevala|Калевала
+Kali-Yuga
+KALIEKE|Karina Vatyan|Calieke
+Kalinov Bridge|Калинов мост|Kalinov Most
+Kalju Terasmaa
+Kalle Vilpuu
+Kalli Talonpoika
+Kalm
+kalutaliksuak
+Kamaedzitca|Камаедзіца
+Kamaliya|Kamaliya Zahoor
+Kambodge
+Kamlath
+Kamni|Камни
+Kampen
+KAnDIs
+Kangaz Korva
+Kannabinõid
+Kantor Voy
+Kantsler Gi|Канцлер Ги
+Kaosophia
+Kapakmens
+Kapitan Nenavidit More|Капитан Ненавидит Море
+Karate!|Каратэ!
+Karcinoma
+Kardinal|Кардинал
+Kare Kauks
+Karelian Tomb
+Karfagen|Karfagan
+Karies|Кариес
+Karl-Erik Taukar
+Karl Khlamkin|Карл Хламкин
+Kārlis Auzāns|Charlie Lee|K. Auzāns
+Kārlis Būmeisters|Kazha|Kārlis Būmeistars
+Kārlis Kazāks|K.Kazāks
+Karlův Týn
+Karma Rassa
+Karna|Карна
+Kartikeya
+Kartul
+karusel dlya druzei|карусель для друзей
+Kasatka
+Kaschalot
+Kaseke
+kashchey
+Kashgar
+Kashtanka
+Käsi
+Kaspars Dimiters|K. Dimiters|K.Dimiters
+Kassett
+Kastete
+Katalepsy
+Kate NV|NV|Ekaterina Yuryevna Shilonosova
+Katedra
+Katharsis
+Katiny Slezki
+Katrin Siska
+Kaula Spanda
+Kaunas
+Kavagoe Sergey|Сергей Кавагоэ
+KAVver.
+Kawri's Whisper
+Kaxur
+Kayfokedy|Кайфокеды
+KAZKA
+Kažkur lyja
+Kazma-Kazma|Казма-Казма
+Kazuskoma|Казускома
+K.D. Expression|K. D. Expression
+KDRR
+Kedr Livanskiy
+keelse
+Keeris
+Këkht Aräkh|Yokai
+Kelder
+Kelpy's Laugh
+Ken Park
+Kene
+Kersn
+Ketamin
+Kevin Carter's Apology
+Kevin Marks
+Khalid El Bargoni
+Khamerman Znyshchuye Virusy|Хамерман Знищує Віруси
+Khandra
+Khaos Labyrinth
+Khashm
+Khillem
+Khladnovzor|Хладновзор
+Khmar|Хмарь
+Khmury
+Khohma|Хохма
+Kholostoy Vystrel|Холостой Выстрел|Holostoy Vystrel
+Khors
+Khragkh
+Khren|Хрен
+Khronop|Хроноп
+Khugo-Ugo|Хуго-Уго
+Kiauras Kibiras
+Kiborg|Киборг
+Kichi
+Kid Spectre
+Kids of the Streets|Kids of the Street
+Kids4Rock|Kids 4 Rock
+Kill me, Ace!|Убей меня, Эйс!
+Kill the Barber!|Keel the Barber!
+Killer Honda
+Killry
+Kim Breitburg|Ким Брейтбург
+Kimnata Grethen|Кімната Гретхен
+Kiosk|Киоск
+Kira Lao
+Kirill Nemolyaev|Кирилл Немоляев
+Kirill Pokrovsky|Кирилл Покровский|Kirill Pokrovski
+Kirov
+Kirov Reporting
+Kiroyumeto
+Kirpichi|Кирпичи
+kis-kis|кис-кис
+Kiskin' Zhar
+kiss×sis
+KIT-I
+Kitaygorod|Китайгород
+Kittypants
+Kjøttkvern
+ДЕ[kkk]ОДЕР
+Kladovest
+Klandestyn
+Klass|Класс
+Klever
+Klinika|Клініка
+Klowns
+klub lyubiteley muzyki|клуб любителей музыки
+Kluchi|Ключи
+K.M.
+Knifeman
+KNIGI
+Knjaz Varggoth
+Knyazhaya Pustyn|Княжая Пустынь
+KnyaZz|КняZz
+Koala Kamaji
+Kob|Кобь
+Koer
+Koffin
+Kogai
+Kogeru
+Kogorta|Когорта
+KOLA
+Kola Beldy|Кола Бельды
+Koldovstvo
+Kolibri|Колибри
+Kolir nochi|Колір ночі
+Kolizei|Колизей
+Kollekciya dney|Коллекция дней
+Kolo|Коло
+Koloss
+Kolovrat|Коловрат
+Kolumbus Kris
+Koma|Кома
+Koma Wetan
+Komatoz|Коматоз
+Komersanti|Ans. "Komersanti"
+Komissar|Комиссар
+Komitet okhrany tepla|Комитет охраны тепла
+Komnata kul'tury|Комната культуры
+komnatniy autist|комнатный аутист
+Kompas
+Komsomolsk|Комсомольск
+Komu Vnyz|Кому Вниз
+Konami
+Konec Leta|Конец лета
+Konec solnechnyh dnej|Конец солнечных дней
+Konets filma|Конец фильма
+Konstanten Grigoryev|Константэн Григорьев
+Konstantin Nikolskiy|Константин Никольский
+Konstantin Ryabinov|Константин «Кузя УО» Рябинов|Konstantin "Kuzya UO" Ryabinov
+Konstantin Shotayevich Meladze|Константин Меладзе|Konstantin Meladze
+Konstantin Stupin|Константин Ступин
+Konstantinas Lilas|Konstantinas Kiveris
+Kontor
+Kontrapanda
+Kontrol|КОНТРОЛЬ
+Kontrudar|Контрудар
+Köök
+Köömes
+Kooperativ Nishtyak|Кооператив Ништяк
+Kopalhen
+Kopli Otell
+Koreńzla
+Koridor|Коридор
+Korneev P.L.
+Korney|Корней
+Korni|Корни
+Korsika|Коrsика
+Kortofertos
+Korypheus
+koschei
+Kosmikud
+KOSMOPOLIS
+KOSMOSS
+Koster
+Kostia|Narada Artists (Kostia)|Konstantin Efimov
+Kostia Kinchev|Константин Кинчев|Konstantin Kinczew
+Kostnitsa
+Kotik|Котик
+Kotobus|Котобус
+Kõukude Tants
+Kovarski
+Kozak System
+Kozhany Olen|Кожаный Олень|K.O.
+Kraamola
+Kradenoe Solntse|Краденое солнце
+Krahnholm
+Krama|Крама
+Krambambula|Крамбамбуля|Krambambulya
+Krasnaya plesen|Красная плесень
+Krasniy Poluprozrachniy Chelovek|Красный Полупрозрачный Человек
+Krasnyye Maki|Красные маки
+Kraworath
+Kreatiivmootor
+Krest
+KRICHUSS
+Kriegopfer
+Kristaliis
+Kristallid
+Kristijonas Ribaitis
+Kristjan Kasearu
+Kristjan Kasearu & Paradise Crew
+Krobak
+Krovna
+Krsnī
+Krug|Круг
+Kruger
+Kruiz|Круиз|Cruise
+Kruk
+Krupskiy sotovarischi|Крупский сотоварищи
+Krvvla
+Kryazh|Кряжъ
+Kryhitka|Крихітка
+Kryhitka Tsahes|Крихітка Цахес
+Krynitza|Крыница
+Kryukokrest|Крюкокрест
+Kryvakryž
+Ksenia Fedorova|Ксения Фёдорова
+Ksilema|ксилема
+Kthona
+Kuaskio
+Kukerpillid
+Kuklachew & The Space Cats
+Kukryniksy|Кукрыниксы|Kukriniksy
+Kukuruza|Кукуруза
+Kukushkin son|Кукушкин сон
+Kuldne Trio
+Kulo
+kultodinochestva|культодиночества
+Kultura Kurenija|культура курения
+Kulturnaya Revolyutsiya|Культурная Революция
+Kulturnoe nasledie|Культурное наследие
+Kuma
+Kunzharyq|Kunjariq|Kunjarik
+Kuradi Saar
+Kurara|Курара
+Kurgaan
+Kurgan|ყორღანი
+Kuriraivo
+Kurjam
+Kurki|Курки
+Kursha
+Kurtki Kobeyna|Куртки Кобейна
+Kuvalda|Кувалда|Kuwalda
+Kvartal|Квартал
+kvitkis|квіткіс
+Kvltmor
+Kvorcheskiy Trizis|Кворческий Тризис
+Kwakwallica
+Kwing-Kungks
+Kyla Vėjas!
+KZOHH
+løn|Льон
+L Prospekt
+La Horsa Bianca
+La Shu|Ла Шу
+LAAVU
+Labvēlīgais tips|L.Tips|L. Tips
+Labyrinthus Stellarum
+Lack O' Blanco
+lack of Eoins
+Lactic Acid
+Ladushka|Ладушка
+Laika Virgin
+Laimas muzykanti|Laimas muzikanti
+Laime Pilnīga|The Happs
+Lair
+lakeside bird
+lalala bite me bitch
+Lama
+Lamant
+Lambton Worm
+Lamentations|Плач Єремії|Plach Yeremiji
+Lampasy|Лампасы
+Landyshi|Ландыши|Landishi
+Langenu
+Lantinor
+Lanzug
+Larisa Dolina|Лариса Долина|Larisa Aleksandrovna Kudelman
+Lärm
+Larof
+Laryogan|Ларъёган
+LaScala
+Lashblood|Lash
+Laskovyi Byk|Ласковый бык
+Last Battle
+Last Decline
+Last Fighter
+last past.
+Last Tanks in Paris|П.Т.В.П.|PTVP
+Last Trial
+Later
+Latexfauna
+Laudan
+Lauri Õunapuu
+Lautreamont
+Lauxnos
+Lav Eli|Լավ էլի
+Lava Invocator
+Lava Lite
+Lavon Volski|Лявон Вольскі|Leanid Arturavich Zeydel-Volski
+L'Duo
+Leaftrace
+Lebensabend
+Led R
+Leech
+Leere Gestalt
+Left Position
+Legend|Легенда|Legenda
+Legendarnye plastilinovye nogi|Легендарные пластилиновые ноги
+Legion|Легион
+Legion666|Легион666
+Lely45
+Lembe Lokk
+Lemon Joy
+Lemonday|Лемондэй
+Lena Perova|Лена Перова
+Lena Tret'yakova|Елена Третьякова
+Lenar Dellert
+Lenich & Kirya
+Lenin Was a Zombie
+Leonid Gutkin|Леонид Гуткин
+Lepra
+Leprous Vortex Sun
+Lera Kozlova|Лера Козлова
+Lera Masskva|Лера Массква
+Les Attitudes Spectrales
+Les Cinq
+Les Diamants
+Leshij|Леший
+Lesiar|Лесьяр
+Leslie Da Bass|LDB
+Less Gravity
+Letargy Dream
+Letay
+Lethality
+Lethargia
+letmedrown.
+Letnie vojny|Летние войны
+Leto V Gorode
+Letoymiraet
+Let's Panic
+Let`s Scare Jessica to Death
+Letuchiye Obez'yany|Летучие Обезьяны
+Leva Bi-2|Лёва Би-2|Leva Bi2
+Levithan
+Levon Vardanyan|Левон Варданян
+LezwieLiza
+L'Homme Absurde
+Liblikas
+Licehvat
+Licey|Лицей|Licei
+Lida|Lida Mudota
++Liekais svars-
+Liene Šomase|Lenii|Liene Šomase ( Lenii)
+Liepājas brāļi
+Life on Venus
+Life's Illusion
+Light?
+Liha
+Lihunik
+Likferd
+Lil Free|Dont Free:D
+LILII
+Lilleaken
+Limbo
+Limonadnyj Dzho|Лимонадный Джо
+Lindisfarne
+liner|лайнер
+Linffine|Skel Aner|LinTaowe
+Linga
+Liniya|Линия
+Linnu Tee
+Liquid Red
+Lisichkin Khleb|Лисичкин Хлеб
+Listaya Stranicy|Листая Страницы
+Litesound
+Little Bat and Kid Dead Head|Крошка Нетопырь и Малыш Мёртвая Голова
+Little Dead Bertha
+Little Fantastic Partner
+Little Tragedies
+Litvintroll
+Liveride
+Līvi|Liepājas pilsētas kultūras nama ansamblis
+Livinroom
+Livinston|Лівінстон
+Ljosazabojstwa
+ljubov'ju veny iskusav|любовью вены искусав
+Loa Loa
+Local Blood
+Local I
+Lock'n'Loud
+Loco Locals
+Locus Requiescat
+Löd
+Lode Runner
+Logo
+Loits
+lo.Krain
+Lola|Lola Yuldasheva
+Lolita Roskoša|Lota
+Lolitta London|Лолита Быстрова|Lolita Bystrova
+London Sadness
+Longesttirr
+LONO|ЛОНО
+Loon3y!
+Loose Grace
+Loqiemean
+LORA
+Lord Horoz
+Lord of Doubts
+Lord Poozix
+Lord Seth
+Lorelei
+Los Colorados|LosColoradosBand
+Lost Generation, Last Revolution
+LOST REVAN
+Lost World Band
+Lou|Лусинэ Геворкян|Lusine Gevorkyan
+Loudspeakers
+Louriet
+Love Fade
+Lovejoy, 1973
+Евгения Loverock
+Low Amo
+Löwen
+Lowfloor
+Lowriderz
+Lowry
+Ložnij vizov
+LP|LondonParis
+L.S.D. (Lucky Sun Day)
+LSP|ЛСП
+LU1JI
+Luarvik Luarvik
+lubber louie
+Lubov|Любовь
+Lucas Kane
+Luchshiy Samiy Den|Лучший Самый День
+Lucidvox
+Lucifer in the Sky With Diamonds
+Luctus
+Lugburz Sleed
+Lugovye mari|Луговые мари
+Lumberjack
+Luminis Insigne
+Luna
+Luna Aeterna
+Luna Vulgaris
+Lunae Ortus
+Lunar Funeral
+Lunar Hollow
+Lunar Portals of the Astral Mirror|LPotAM
+Lunatii
+Lunnaya prizma|Лунная призма
+Lureaway
+Lurmish
+Lurve
+Lustīgais blūmīzers
+Lutavierje|Лютавер'е
+Lutomysl|Лютомысл
+Luunn
+L'VO
+Lyapis-98|Ляпис-98
+Lycanthropy
+Lympha|Лимфа
+Lyngorna
+Lyudi oseni|Люди осени
+Lyudmila Barykina|Людмила Барыкина
+Lyudy-Romantyky|Люди-романтики|People Romantics
+Lyuta|Люта
+M-Artel|М-Артель
+M. Harvey Bee
+Mørkt Tre
+M-XVI
+Ma-Gu Plain
+Maandreja|Andrėja Marcinkevičiūtė
+Maarja Kivi|Maarja|Marya Roxx
+Maat Lander
+Macbeth
+Machete|Мачете
+Machined
+Machinerie Perfect
+M.A.D. Band
+Mad Dog|МЭD DОГ
+Mad Essence
+Mad Heads
+Mad Heads XL
+Mad Pilot
+Mad Show Boys
+Madjodo|Маджодо|Madzhodo
+Madlene
+Madrax
+Magellanovo Oblako|Магелланово Облако
+Magic bus to nowhere|Волшебный автобус в никуда
+Magiya reptiliy|Магия рептилий
+Magna mater|Магна матер
+Magnetic Band|GGG|Gunnar Graps Group
+Magnetic Storm
+Magnetic TarTrap
+Magnit|Магнит
+Magnituda|Магнитуда
+MaHA Rocks
+Mahavok
+Maikameikers
+Mainekk
+Majesty of Revival
+Major Arcana|Старшие Арканы
+Mak Eightman
+Make Like a Tree
+Make Me Famous
+MakeSense
+Maket|Макет
+Maksim "Agyl" Adrianov|Максим "Agyl" Адрианов
+Maksim Kotomtsev|Максим Котомцев
+Maksim Lapenko|Максим Лапенко
+Maksim Pokrovsky|Максим Покровский
+Maksim Samosvat|Максим Самосват
+Malbec|Мальбэк
+Male Factors
+Maleficis
+Maleficium Arungquilta
+Maleva
+Malinconia
+Malinen
+Malist
+Malo|мало
+Maltsev Anton
+Maltshishnik|Мальчишник
+Malvina|Мальвина
+Malysh Kamyu|Малыш Камю
+Mamulki Bend|Мамульки Bend
+Man Or Maker
+Manapart
+Manaraga
+Manatark
+mandarinaduck
+Mandragora
+Mandrazh|Мандраж
+Mandry|Мандри|Mandri
+Mang Ont
+Mangler
+Mango-Mango|Манго-Манго
+Manic Depression
+Manicure
+Manifesting Obscenity
+Mano Juodoji Sesuo
+Mantana|Мантана
+Manufactura|Мануфактура
+Many Moves Point
+Mapadelmundo
+Mara|Мара
+Marakesh
+Marana|Kamerkoris "Marana"
+Marco Polo|Марко Поло
+Mare Infinitum
+Margaret Thrasher
+Margarita Pushkina|Маргарита Пушкина
+Margit Viirma
+Mari-Leen
+Maria Katz|Маша Кац|Maria Lvovna Katz
+Maria-Regina|Мария-Режина
+Mariesena
+Mariia Kvitka|Марія Квітка
+Marija Burmaka|Марія Бурмака|Marichka Burmaka
+Marijonas Mikutavičius|Marijus Mikutavičius
+Marilyn Jurman
+Marina Kapuro|Марина Капуро|Marina Stanislavovna Kapuro
+Marina Khlebnikova|Марина Хлебникова
+Māris Lasmanis
+Māris Mihelsons|M. Mihelsons
+Māris Šverns|Šverns|M. Šverns
+Marius Salynas
+Marja Üldine
+Marjana Semkina
+Marju Länik
+Markiza|Маркиза
+Marko Atso
+Markov Soroka
+Markscheider Kunst|Mkunst
+Markus Rafael Nylund
+Markus Robam
+Markus Teeäär
+Marradery|Маррадёры
+Marry Me, Joseph
+Mars needs lovers|Марсу Нужны Любовники
+Marschak
+Marsel|Марсель
+Marta Prell
+Marta Ritova|Ritova
+Marten Kuningas
+Marten Vill
+Martovskiye Idy|Мартовские Иды
+Mary|Мері
+Mary King
+Māsas
+Masha i medvedi|Маша и медведи
+Masha Makarova|Маша Макарова
+Masha "Scream" Arihipova|Маша "Scream" Арихипова
+Mashmellow
+Mass Madness
+Mass of the Heretic
+Massenhinrichtung
+MASSFACE
+Mat Tereza|Мать Тереза
+Materic
+Коmatozz
+Matrossskaya tishina|Матросская тишина
+Matter of Essence
+Mattma|Мать-тьма
+Mauser
+Mausoleum
+Mavrik|Маврик
+Max & Hippoband Leonidov|Макс Леонидов & Hippoband
+Max Ivanov|Макс Ива́нов
+Max Rabbon
+Maxim Leonidov|Максим Леонидов
+Maxim Postelny|Максим Постельный
+Mayak|Маяк
+Maybe Baby|Мэйби Бэйби|Viktoriya Vladimirovna Lysyuk
+Mayya Kotovskaya|Майя Котовская
+Mazie Smirdīgie Kociņi
+MC Vspishkin|MC Вспышкин
+M.C.D.ead
+MDP
+Me, Myself and I
+Mea Vita
+Meaning Beside
+Mechanical Poet
+Mechtat|Мечтать
+Medoed.
+Medoi the Maid
+Megalith Levitation
+MegamasS
+Megamozg|Мегамозг
+Megapolis|Мегаполис
+Meie
+Mekhrdad Badi|Мехрдад Бади
+Melancholy
+Melankoli
+Melissa|Мелисса
+Mellow
+Melnigore
+Melody, Save Me
+MÉLOVIN|Kostyantyn Mykolayovych Bocharov
+MELTIDE
+Mėlyna
+Memorial
+Memorial domashnemu kotyonku|Мемориал домашнему котёнку
+Memorials
+ØMEN
+Mental Demise
+Mental Home
+Mental Slavery
+Mental Torment
+Menuets
+Meressin
+Merial
+Merili Varik
+Merknet
+Merlin
+Mertvye Osy|Мёртвые Осы
+Mertvyi Piven|Мертвий Півень
+Meschera|Мещера
+MESS
+Messaborah
+METI
+Metro Luminal
+Metrs
+Metzger
+Mice Eat The Moon
+Michael Fainshtain|Михаил Файнштейн-Васильев|Mikhail Fainshtein
+microcosmys
+Midnight Dance Studio
+Midnight Passage
+Mielavs un Pārcēlāji
+Mify|Мифы
+MIKAYA
+Mikayel Abazyan
+Mikhail Bashakov|Михаил Башаков|Bashakov
+Mikhail Borzykin|Михаил Борзыкин
+Mikhail Bublik|Михаил Бублик
+Mikhail Chernov|Михаил Чернов
+Mikhail Ivanovich Vladimirov|Михаил Владимиров
+Mikhail Nefyodov|Михаил Нефёдов
+Mikhail Tanich|Михаил Танич
+Mikhail Vasilyevich Naumenko|Майк Науменко
+Mikhail Zhitnyakov|Михаил Житняков
+Mikhail Zuev|Михаил Зуев
+Mikhalchenko Evgenii
+Mikk Tammepõld|Mick Tammepõld
+Mikronid
+Mild
+Milesmorales
+Miljardid
+Millenium
+Million Sins
+Minaret|Минарет
+Minas Morgul|Лютень|Luten'
+Mind Eclipse
+Mind Shredder
+Mind Structure
+Mindless Paradise
+Ministry of Echology
+Minuala
+Mirabilia
+Miras Jugunusov|Мирас Жугунусов|Miraz Jugunusov
+Mirèle
+Mirror Morionis
+Mirrored Lips
+MIRTL|МИРТЛ
+Misanthrofeel
+Misanthropic Art
+Misanthropic Planet
+Misanthropic Poetry
+Miscreant
+Misdeed
+Misericorde
+Misericordia
+Misha Mavashi|Миша Маваши
+Misha Panfilov
+Misscatylove
+Mission|Миссия
+Mission Jupiter
+Missis Garrison
+Missiya: Anticiklon|Миссия: Антициклон
+Missouri Quiet
+Mist Tower
+Mister Dickson
+Mister Robot
+Mister Twister|Мистер Твистер
+Mister X
+Mitrokhin's Master Band|Mitrohin Master Band
+Mitya Kuznetsov|Митя Кузнецов|Mitia Kuzniecov
+Mjød
+MKP No.1|МКП №1
+MLAW
+Mlekra
+Mnenie Down|Мнение Down@
+MniShek
+MNOTV
+Mo-lot-kh|М8Л8ТХ|M8l8th
+Moanhand
+Moby Dick|Моби Дик
+Model Povedeniya|Модель Поведения
+Moderix
+Modern-Rock Ensemble
+Modo|Instr. ans. "Modo"
+Mody|Моды
+.moeserdcesprava.|.моесердцесправа.
+Mofo|Mofo Superphone
+Moi NLO|Мои НЛО
+Moi rakety vverh|Мои Ракеты Вверх|Moj Rakety
+Mokrukha|Мокруха
+Molly Fancher
+Moloch
+Molot Vedim
+Molten Trail
+Mona de Bo
+monaco princess|принцесса монако
+Monastery Dead
+Monday Kicks
+Monetochka|Монеточка
+Monika Liu|Monika Liubinaitė
+Monika Pundziūtė|Moniqué|M. Pundziūtė
+monipula
+Monitor
+Mono|Моно|MOHO
+MONOLIZA
+Monro
+Monstercöuq
+Monsters Over Bangkok
+Montes Insania
+Montezuma's Revenge|Месть Монтесумы|MNTZM
+Monti Mekhanik|Монти Механик
+Montségur
+Monument
+Monumental Torment
+Mookha|Муха|Muha
+Moon Far Away
+Mooncake
+Moondweller
+Moongates Guardian
+Moonrise
+MoonWay
+Mooptheband
+Moqumentary
+Mor|Мор
+Mora Prokaza
+Moral Codex|Моральный Кодекс|Moral'niy Kodeks
+Moratory
+Morbid Dead
+Morbital
+Mordor
+MORE&RELSY|МОРЭ&РЭЛЬСЫ
+more oblakov
+More Than Talking
+More Yasnosti|Море Ясности
+Morfiy|Морфий
+morgendie
+Morgenstern
+MORIYA
+Moro Moro Land
+Morodh
+Moroi the Maid
+Morok
+Morphine Suffering
+Mört
+Mort Froide
+Mortal Vision
+Mortalium
+Mortalized
+Mortem
+Mortifer
+Mortified
+Morton
+Mortuary
+Morwan
+Mosaic|Мозаика
+Moscow Death Brigade
+Moska|Моська
+mostochki|мосточки
+Motanka
+Mother on Mondays
+Mother Witch|Mother Witch & Dead Water Ghosts
+Motherfathers
+Mother's Milk
+Motor-Roller
+Mourner
+Mournful Gust
+Movetöt
+Moy Drug Magnitofon|мой друг магнитофон
+Moyi lyubimiye igry|Мои любимые игры|My Favorite Games
+MPTRI|МПТРИ
+Mr. GetMen
+Mr. Lawrence|Merry Christmas Mr Lawrence
+Mrakobesie|Мракобесие
+Mramor|Мрамор
+Mr.Deadman
+MRKB
+MROH
+Mroja|Мроя
+ᛣ MROK ᛣ
+mtcrss|MTKPCC
+Muhammad Pedophile
+Mukka|МУККА|MYKKA
+Mulla
+Mul'tFil'my|МультFильмы
+Multipass
+Multiverse
+Mulyfication
+Munruthel
+Murakami|Мураками
+Murder
+Mushmellow
+Musia Totibadze|Муся Тотибадзе
+Music for Your Plants
+Music not for all
+Musicola|Мюзикола
+Muskulatura|Мускулатура
+Must Missa
+Mustelide
+Mutilate Myself
+Muusik Seif|Music Seif
+Muzika Dlya Gryzovich Liftov|Музыка для грузовых лифтов
+Mūzikas kolekcija
+Muzyka|Музыка
+Muzyka iz drugoi komnaty|Музыка из другой комнаты
+MY|МЫ
+My Aprils
+my clean fun!
+My Darkest Fury
+My Dog's a Cat
+My Forgotten God
+my friends are beautiful.
+My Granny's Red Flag Division|Краснознамённая дивизия имени моей бабушки|Red Banner Division Named After My Grandmother
+My Great Guilt
+My Hands Are Mosquitoes Kryptonite
+My Indifference to Silence
+My Last Melancholy
+My Lonely Sea
+My nature.|My nature artist|My nature music
+My Personal Murderer
+My Sister Spectre
+Mykhailo Hai|Михайло Хай
+Myllärit
+MYOMY
+Myron's Invention
+Mysteria Mortis
+Mystericon
+Mysterion Noctum
+Mystic Shores
+Mystic Storm
+MysticalGate|Mystical Gate
+MystTerra
+MYVERSAL
+N-616|N616
+[N]egative01|Negative01
+Na-Hag
+Na nozhah|На ножах
+Na rasputye|На распутье
+Na vy`zhzhennoj zemle|На выжженной земле
+Naadia|Наадя|Naadya
+NachClub
+Nadezhda Georgievna Babkina|Надежда Бабкина|Nadezhda Georgiyevna Babkina
+Nagart
+Nahash
+Nailhead Opossums
+Naite The Maid
+Naive|НАИВ|Íàèâ
+Nakka
+Nakonechnyi|Наконечный
+Namatjira
+Nameless
+Namgar
+Nancial
+Nano Synthetic
+Nargathrond
+Nargiz Zakirova|Наргиз Закирова|Nargiz Po'latovna Zokirova
+Narodnoe opolchenie|Народное ополчение
+Narrow Gate
+Narrow House
+Narthex
+Narwhal Tusk
+Nastezh|Настежь
+Nasty Dollz
+Nasty Taste
+Nastya|Настя
+Nastya Poleva|Настя Полева
+Natalia Buchynska|Наталія Бучинська|Natalia Buczynska
+Natalia Dzenkiv|Наталя Дзеньків
+Natalia Ilinichna Ionova|Наталья Ильинична Ионова|Natasha Ionova
+Natalia Yurievna Chumakova|Наталья Чумакова
+Nataliya Platitsyna|Наталия Платицына
+Natalka Karpa|Наталка Карпа
+Natisk|Натиск
+Native in Black
+nATo
+Natural Hotel For Insects
+Natural Spirit
+Naubât
+Nauseating
+Nava
+navernoe radost'|наверное радость
+Navjarmaahr
+navyblue
+Nazarbayev Terror Machine|Назарбаев террор машин
+Nazgulum
+Nazva
+Калеndари
+Ne Zhdali|Ne Zhadli
+Nebelwerfer
+Nebesa
+Nebiroth
+Nebo i zemlia|Небо и земля
+Nebo zdes'|Небо здесь
+Neborok|Неборок
+Nebula Orionis|M42
+Nebula VII|D010259|Memories Of The Past
+Nebulae Come Sweet
+Necrectomy
+Necro Strike|Nahuj Strike
+Necrocannibal
+Necrocannibalistic Vomitorium|Necrocannibalistic Vomitotium
+Necroflex
+Necrogenesis
+NecroK.I.L.L.Dozer|Necro Killdozer|Trigader
+Necrolatreia
+Necrom
+Necromorphic Irruption
+Necrophag
+Necropolis
+Necropsy Defecation
+Necrotic Cave
+Necrozzz
+Nedelya dobroty|Неделя доброты
+NEEDSHES
+NEFormat
+Negative Voice
+Neglected Fields
+NeilRonnie
+Nej
+Nekad
+Neko Nine
+NekRock
+Nekropol
+NELJUDI|Nelyudi|Ne Ljudi
+Nemdis
+Nemertines
+Nemirie
+Nemistade
+Nemo
+Nemra
+neNasty
+Nensi|Нэнси
+Neoandertals
+Neobardy|Необарды
+Neon Coffin|Неоновый Гроб
+Neon Valley KVlt
+Neonic Sundrive
+Neoretro|Неоретро
+Neorhythm
+Nepara|Непара
+Neptūns|Jāņa Lūsēna grupa
+Nervy|Нервы
+Neschastny Sluchai|Несчастный случай|Neschastniy Sluchay
+[NesCreator]
+Nesen
+М∆РИОNETK∆
+Neuro dubel|Нейро дюбель|Neurodubel
+NeurofilAi
+Neurogenic
+Neurologic Pathology
+Neuromancer
+Neuromist
+Neurosplit Prophet
+Neutral
+NEva|НЕва
+Neva River Rockets
+Nevasca
+Never Feel Again
+NeverDie
+Neverlove
+Neversmile
+Nevesis
+Nevid|Невидь
+Nevidimyj robot|Невидимый робот
+Nevsky Stompers
+NewLevel
+Next Door To Heaven
+Next Round
+Neyemia Grue
+Ni Slova
+Nice Melancholy Morning
+Nice Wings, Icarus!
+Nich|Ніч
+Nichevo horoshevo|Ничего хорошего
+Nichya|Ничья
+Nick Rock'n'Roll|Ник Рок-н-ролл
+Nicolai Copernicus|Николай Коперник
+Nidra
+Nielslens Lielsliens
+Niezgal
+Night Avenue|Ночной Проспект|Notchnoi Prospekt
+Night Dew Call
+Night of Samhain|Ночь Самайна
+Night on Fire
+Night Slasher
+Night. Street. Lantern.|Ночь. Улица. Фонарь.
+Nightly Mass
+Nightside Glance
+Nightspell
+Nihilism
+Nihilistikrypt
+NIIKosmetiki|НИИКосметики
+Nika Ganga
+Nika Kocharov|ნიკა კოჩაროვი
+Nikita Presnyakov|Никита Пресняков
+Nikita Zaycev|Никита Зайцев
+Nikky Blonde
+nikogo net doma|никого нет дома
+Nikola Tesla & Thee Coils
+Nikolai Arutyunov|Николай Арутюнов
+Nikolai Perminov|Николай Перминов
+Nikolay Gusev|Николай Гусев
+Nikolay Petrov|Николай Петров
+Nikolay Vyacheslavovich Rastorguyev|Николай Расторгуев|Nikolay Rastorguyev
+Nikow
+Nikto|NIIKTO
+NIMEA
+Nimphaion
+Nino Katamadze
+Nisantashi Primary School
+Nitberg
+Nitro|Нитро
+Nitro Injekzia
+Nitrous
+Nitroverts
+Niyaz Mansurovich Abdushev|Нияз Мансурович Абдюшев
+Nizkiz
+NKVD|Нквд
+No-Big-Silence|NBS
+No Emotions
+No Existence
+No Fun
+No Future
+No More Hope
+No One Else
+No Regrets
+NOAPOLOGY|Sershen&Zaritskaya
+Nochnaya Igroteka|Ночная Игротека
+Nocra
+Noctivagant
+Nocturnal Amentia
+Nogi Vinni-Puha|Ноги Винни-Пуха
+Noir
+Noir for Rachel
+Noise Resistance
+Noisemurder
+Nojus|Darius Mileris
+Nol|Ноль|Scrap
+Nola
+NOM|НОМ
+Nomans Land
+Non Skid
+Nonsun
+Nookie|Дария Ставрович
+Nora Bumbiere|N. Bumbiere
+Nora Plan
+Nord Frost
+Nordgeist
+nordløst
+Nordligblast
+Nordlumo
+Nord'N'Commander|Nord 'N' Commander
+Nordverg
+NordWitch
+Noromi Lucalen
+Norskian Anathium
+North Migration
+Nosferatos
+Nost
+notforme!
+NoThanx
+Nothing to Lose
+Nouvelle
+Nova Art
+Nova State Machine
+November Dreams
+Novocaine Mausoleum
+Novyi zavet|Новый завет|New Testament
+Nox Doloris
+Nozh Dlja Frau Mjuller|Нож Для Фрау Мюллер|Nozh Dlya Frau Müller
+Nozhevaya Draka v Telefonnoj Budke|Ножевая Драка в Телефонной Будке|NDvTB
+NRCO
+N.Tesla
+NU-NATION
+Nuclear Winter
+Nucleartid
+Nug
+Nuitville
+Nuki|Нуки
+Nullify Emplacement
+Nuno Zimas
+Nürnberg
+Nutyaš
+Nuvo
+Nycticorax
+NYL
+Nyrok City
+o t m e z|о т м е ж
+Палата №6
+ÖÄK
+Oaksenham
+Obe dve|Обе Две
+Obe-Rek|Обе-Рек
+Ob'ekt nasmeshek|Объект насмешек
+Obermaneken|Оберманекен
+Obiymy Doschu|Обійми Дощу
+Oblivion Machine
+Obrij|Обрій
+Obscure of Acacia
+Obscured
+Obscureviolence
+Obshchezhitie|Общежитие
+Obstoyatelstva|Обстоятельства
+Occoult Raas
+Occultus
+Ocean Districts
+Ocean Jet
+Ocean Ocean
+Ocean of Sorrow|Океан Печали
+Oceanfall
+Ocheretianyi Kit|Очеретяний Кіт
+Ocularis Infernum
+Odd Petals
+Odio Vestri
+Odradek Room
+Odyn V Kanoe|Один в каное|Alone in a canoe
+...of Celestial
+Of Noah
+Offertorium
+Offret
+Oghre
+Ognemöt
+Ognennaya muha|Огненная муха
+Ognivir
+OGNIVO|ОГНИВО
+Oh, Deer!
+O'Hamsters
+Ohvrikivi
+Okkervil
+Okolo Poludnya|Около Полудня
+okun|окунь
+Old Cat's Drama
+Old Chapel
+Old Scythia
+Old Sea and Mother Serpent|osams
+Old Silver Key
+Old Wainds
+Ole Lukkøye|Оле Лукойе|Ole Lukoje
+Oleg Chilap
+Oleg Garkusha|Олег Гаркуша
+Oleg Pissarenko
+Oleg Pissarenko Band
+Oleg Sudakov|Manager
+OLEGG|Олег Винник|Oleg Anatolyevich Vinnik
+Oleh Suk|Олег Сук
+Oleksandr Pipa|Олександр Піпа
+Olena Topolia|Олена Тополя
+Olesya Troyanskaya
+Olev Vestmann|O.Vestmann
+Olga Arefieva|Ольга Арефьева|Olga Aref'eva
+Olga Arefieva and Kovcheg|Ольга Арефьева и Ковчег
+Olga Kormuhina|Ольга Кормухина|Olga Kormuhhina
+Olga Pershina|Ольга Першина
+Olga Pulatova|Ольга Пулатова
+Olga Rozhdestvenskaya|Ольга Рождественская
+Olga Rozhnova|Ольга Рожнова
+Olga Stelmakh
+Olga Wladimirowna Telnowa|Olga Telnow|Leandra Ophelia Dax
+Olhava
+Olive Mess
+Oliver! Hey|Хей, Оливер!
+OLLIE|Oliver Mazurtšak|Oliver Mazurtshak
+Olše
+Olvi|Ольви
+Olya Borodkina|Оля Бородкіна|BORODKINA
+Omana
+Omela|Омела
+Ominous Scriptures
+Omnimar
+Omniverse
+On the Edge of the NetherRealm
+On-The-Go
+On Wave
+Once Upon
+One More Victim
+One Star Closer
+One Step To Kill
+oneirine
+Ongkara
+Onu Bella
+Onu Bella ja Öörahu|Onu Bella & Öörahu
+Onuka
+ooes|Elizaveta Sergeevna Ospennikova
+Oort
+Opaque Lucidity
+Opasniye sosedi|Опасные соседи
+Operation Plasticine|Операция Пластилин|Operatsiya plastelin
+Opium Owl
+Oprich|Опричь
+Optimus Prime
+Opus Pro
+OQJAV
+Orange House
+Oranžās Brīvdienas
+Orcish Blood
+Ord|Орд
+Orden Slavy|Орден Славы
+Ordo Templi Orientis
+Orelipoiss
+Orera|Орэра
+Orgasm Nostradamusa|Оргазм Нострадамуса
+Oriax
+Origami|Оригами
+ORION TRIP
+Orioni|Ориони
+Örk Bastards
+Orkestr Che|Оркестр Че
+Orkestr Kreolskogo Tango|Оркестр креольского танго
+Orkestr Trollja|Оркестръ Тролля
+Orkestrovaya Yama|Оркестровая Яма
+Oroboro
+Orthank
+Osen' moey zhizni|Осень моей жизни
+o'SKAr wild
+Osobye usloviya|Особые условия
+Oss Nebes
+Ossadogva
+Ossastorium
+Ossuary
+Ossuary Anex
+OT VINTA
+Otava Yo|Отава Ё
+Other Noises
+Otrazhenie|Отражение
+Otrazheniye|Отражение
+Otrechenie Petra|Отречение Петра
+Ott Lepland
+Otzepenevshiye|Оцепеневшие|Otsepenevshie
+Outcast|Ауткаст
+Outhetica
+Outloudz
+Outpost 11
+Ouu
+Overkill for Profit
+Owl Cries
+Owls` Catcher
+Ozhog|Ожог
+Ozoi The Maid
+Ozyora|ОЗЁРА
+Pa Vesh En
+Padla Bear Outfit
+Paean
+Pagan
+Pagan Reign
+Paganland
+Pagansarv
+Paha-Pau|Паха-Пау
+Paha Polly
+Painful Defloration
+Painful Memories
+Painstatic
+Pale Crow
+Pale Hands
+Pale Keeper
+Pale Trust
+Paliekant Žemę
+Palina|Palina Respublika
+Palindrom|Паліндром
+Palisad|Палисад
+Palms On Fire
+Pan Kifared|Пан Кіфаред
+Pancakes
+Pandora Snail
+Panel'ka|Панелька
+Panzertank
+Paper Clips
+Paper Wounds
+Papin Olympos|Папин Олимпос
+Para Bellvm|Para Bellum
+Para normalnyh|Пара Нормальних
+Parabol
+Paragrahv
+Paraline
+Paranoia
+Paranoiya i Angedoniya|Паранойя и Ангедония|Paranoia i Angedonia
+Parasites|Паразиты
+Parem
+Park Isskustv|Парк Искусств
+Park17
+Parks, Squares and Alleys
+Parricide
+Partiya|Партия
+Party Lions
+Partyzone
+pashya|пашя
+Paskal|Паскаль|Pavel Titov
+pasosh|пасош
+Passéisme
+pastghoster
+Pathetic I
+Pathway|Путь|Put'
+Pauca Verba
+Paul Kremleff
+Paul Udarov
+Paunochny Shlyah
+Pavel Artemiev|Павел Артемьев
+Pavel Fahrtdinov|Павел Фахртдинов
+Pavel Kashin|Павел Кашин
+Pavel Kizhuk
+Pavel Kuzin|Павел Кузин
+Pavel Usanov
+Pavel Yazyna|Павел Яцына
+Pavlo Hudimov|Павло Гудімов
+Pavlyuch|Sergej Pavlucenko
+pawspaws
+Payushchie Trusy|Пающіє труси
+Peach Gardens
+Pechora
+Pede
+Pedigree
+Peeter Volkonski
+Pekin Bike|Пекинский Велосипед
+Pekin Rou-Rou|Пекин Роу-Роу
+Peklo
+Pelagea|Пелагея|Pelageya
+Pelenai
+Penguinsmeat
+People Are Mechanisms
+Pep-see
+Pėr Proсūra
+Peredmova
+Peredvizhnye Hirosimy|Передвижные Хиросимы
+Peremotka|Перемотка
+PerfectHate
+Pergalė
+Perkalaba|Перкалаба
+PERMSKY KRAY
+Perverse Dependence
+Per'ya|Перья
+pesnja Zdravstvuj|Здравствуй, песня
+Pesnya Leysya|Лейся, песня
+Pesochek|Песочек
+Pest of a Child
+Pestilentia
+Pete Anderson|Pits Andersons
+Petersons Band|Band
+Petlia Pristrastiya|Петля Пристрастия
+Petlya Nesterova|Петля Нестерова
+Petro Cherniavskyi|Петро Чернявський
+Pettunud Kodanik
+Petunija|Agnėtė Petunija|Agnė Šiaulytė-Vaitkevičė
+Pevitsa Poreva
+Phantasm
+Phantasmagory
+Phantoccini
+Phantomass
+Phlegethon
+Phlox
+Phooey!
+Photos And Drinks|фото и напитки
+Phrenetix
+Pia Fraus
+Pianoboy|Pianoбой
+Pichalka|ПИ4АЛЬКА
+Piĉismo|Pichismo
+Picnic
+Pictures Inside Me
+Pienvedēja piedzīvojumi
+Pievos
+Pikchi!|ПИКЧИ!
+Piligrim|Пилигрим
+Piloty v dymu|Пилоты в дыму
+Pilvikud
+Pime
+Pincher
+Pine Ridge
+Pineblood
+Pines to Build Ships|корабельные сосны
+Pinkshinyultrablast
+Pinokkel
+PINS
+Pint of Stout
+Pionerlager' Pyl'naya Raduga|Пионерлагерь Пыльная Радуга
+PIRANHA
+Pirdienu Vitamīni
+Pirmais Kurss
+Pirockinez|Пирокинез
+Pissdeads
+Pivnoy Cowboy
+PiXxCld
+PK|Joosep Vau
+Pk Jazz Collective
+PLAKQSA
+Plamen|Пламень
+Plamen Mraka|Пламень Мрака
+Plamya|Пламя
+Plan Lomonosova|План Ломоносова
+Planet Bit
+Plastic Lorna
+Plastic Whore
+Plastica
+Platina
+PLATON MOROZOV
+Platskart|Плат$карт
+Plazma
+PLEASE
+PLEASE DANCE HELL BEAR
+Pled|Плед
+Plié
+Ploschad Vosstaniya|Площадь Восстания|Plosshad Vosstaniya
+Plumbeer
+PND|ПНД
+Pneumoslon|Пневмослон|Pnevmoslon
+Po nebu polunochi|По небу полуночи
+Pobeda
+Poccolus
+pochemu kommutator molchit|почему коммутатор молчит
+Pognali|Погнали
+Pogost
+Põhja Konn
+Pokerface
+Pol-Sed'mogo Noyabrya|Пол-Седьмого Ноября
+Poliarizuoti stiklai
+Polkovnik i odnopolchane|Полковник и однополчане
+Polska Radio One
+Poltergeist|Полтергейст
+Polusa|Полюса
+Polynove Pole|Полинове поле|Polinove Pole
+Polyphon|Consilium
+Pompeya
+Pop-mehanika|Поп-механика|Pop-Mechanika
+Popidiot
+Porno Elephant
+Pornofilmi|Порнофильмы
+Pornstone
+PORT(812)|ПОРТ(812)
+Portwave
+Posev|Посев
+Pospish Potom|Поспишь Потом
+Possimiste
+Postcryptum
+postGlobal
+Posthumous Blasphemer
+Postmortem
+Postup|Поступь
+Poteri.|Потери.
+Povalishin Division
+Powder! Go Away
+Power Street Attack
+Power Tale
+Poyasnitelnaya Zapiska|Пояснительная Записка
+Poyehali|Поехали|POEXXXALI
+Poyushchiye Gitary|Поющие гитары
+Pragmatik
+Pravda|Правда
+Praznik|Празник
+Precambrian
+Predicted
+Predsmertnaja Kadril|Предсмертная Кадриль
+Pree Tone
+Preface to the Dead Sea
+Premyer-Ministr|Премьер-министр|Prime Minister
+Prepinaki|Препинаки
+Pressor
+Preternatural
+Preztizh
+Prichal|Причал
+Priit Ustav|Näss
+Priklyucheniya Elektronikov|Приключения Электроников|Ïðèêëþ÷åíèÿ Ýëåêòðîíèêîâ
+Prime Alone
+Prime Orchestra
+Prime Time
+Princ Persii
+Princess of North Sudan
+Prism
+Private Radio
+Pro Inferi
+Prodavtsy-konsul'tanty|Продавцы-консультанты
+Professor Lebedinsky|Профессор Лебединский|Professor Lebedinskij
+Progress
+Project 444
+project:a
+Project Dekadenz
+Project Massacre
+Project NT
+Project U.L.A.
+prokrastinatsiya|прокрастинация
+Prominence
+Promyshlennaya arkhitektura|Промышленная архитектура
+Propaganda|Пропаганда
+Propashcha Syla|Пропаща сила
+Propeller
+Prorok Sunboy|Пророк Санбой|Gennadii Gerasimovich Chernetsov
+Proryv|Прорыв
+prospal.
+Pro'Spect
+Protean
+protivoten|противотень
+Provider
+provulok|Pereulok Pyatniskii
+Prozac|Прозак
+Prygay kiska|Прыгай Киска
+Prypyat|Прип'ять
+Przewalski's Ponies
+Psalm 666|Псалом 666
+Pseudogod
+psi flag|Пси Флаг
+Psilocybe Larvae
+Psionic Arc
+Psychea|Психея|Psiheja
+Psycho
+Psychoterror|Psühhoterror
+Psyrex
+Pudra|Pudraband|Pudragroup
+Pull Out an Eye
+Pulsar
+Punane Magneet-Lõvi
+Punk TV
+Punkentsefaliit
+Punktual'Ыкс
+Puppet Lane
+Pur:Pur
+PureFilth
+Purgen|Пурген
+Purple Fog Side
+Purulent Jacuzzi
+pušča|пуща
+Pushking
+pushner|пушнер
+pustosh
+Put Solnca|Путь Солнца
+Putnu balle
+Putrefied Cadaver
+Putrid Collector
+Putti|Путти
+P.V.A.
+Pyl'|Пыль
+Pyos i Gruppa|Пёс и группа
+Pyotr, muzykal'nyj kollektiv Nalich|Музыкальный коллектив Петра Налича|Peter Nalitch & Friends
+Pyotr Podgorodetsky|Пётр Подгородецкий
+Pyotr Samoylov|Пётр Самойлов
+Pyraweed
+Pyre
+pyrokinesis
+Pyton
+qarden
+Qarpa|Fucktychno Sami|Faktychno Sami
+Qonyratbay Fam
+Quadragesima|Квадраджесіма
+Quantum Loba
+Que Metal
+Quemmekh
+Quest Pistols|Qest Pistols
+Question Child
+Quintenza
+Quorum
+QuRoQ
+Ra|Ра
+Rabbit Leader
+Rabbota Ho|Раббота Хо
+Raccoon Washing Machine
+Rada & Ternovnik|Рада & Терновник
+Radar
+Radical Coma
+Radif Kashapov
+Radigost
+Radio Chacha|Radio Чача
+Radiomaniac
+radiotehnika
+Radogor
+Radosti net granic|Радости нет границ
+Ragor
+Ragtag
+Raimonda Vazdika|R.Vazdika|R. Vazdika
+Raimonds Eizenšmits|R.Eizenšmits
+Rain Tongue|Язык Дождя
+Rainday Station
+rainfuture
+Rainy Season|Сезон дождей
+Raivo Piirsalu
+Rajaajaja
+Rakoth
+Rampant Beast|Intoxicated
+Ramunė
+Ramyus
+Range of Dives
+Ranova|Ранова
+Raoul Kurvitz
+R.A.P.|Rāpuļi ar putniem
+Rape Tape
+Raped by Satan
+Rapsodiya|Рапсодия
+Rarog|Рарогъ
+Rasabasa|Rasa Basom
+Rashamba
+rasKatarsis
+Raskaty|Раскаты
+Raskayan'e|Раскаянье
+Raskolnikov
+Rasmus Rändvee
+Rasta
+Rasvumchorrsky
+Rat's Eyes
+RATS IN PARADISE
+Rattenfänger
+Rattler
+Rattlesnakes
+Raud-Ants
+Raul Vaigla
+Raven Dark
+Raven Said
+Raven Throne
+Raventale
+Raventhorn|Loud'n'Proud
+Raw Grip
+Raw Mud
+rawXman
+Raxa
+Ray
+Ray Of May
+Rayskie Ptici|Райские Птицы
+Raznye lyudi|Разные люди
+Razor Bois
+Razörschrieck
+re:public|Re.Public
+re-VENGEance
+Re123+
+Re1ikt
+Reabilitator
+Reactor
+Ready To Fight
+Reanima
+Reaper ov Silence|Sergey Stepanenko
+Rebel
+Rebel Riot
+Rebelheart
+Recovery_Station
+Red Card
+Red Eyed Hyena
+Red Iron Crow
+Red Shades
+REDCHINAWAVE
+Redneck Spaceship
+Reds'Cool|Oldschool
+Reel|Reel (Russian)
+Reflector
+Regine Ollsenn
+Regnat Horrendum
+Regredior
+Regressive
+Regurgitation Excrement
+Reido
+Reigani
+Reincremation
+Reinhardt|Рэйнхардт
+Reinis Jaunais
+Reiz
+Reka
+Relics of Humanity
+Relicts
+Relikta
+Remaining Warmth
+Remains
+Remix
+Remote
+René Maheu
+Renevich
+RENGARN
+renie cares
+Repentance
+Reportage
+Repus Tuto Matos
+Requiem
+Respekt
+Restless Mind
+Restless Oblivion
+Restrike
+Retsepti|რეცეპტი
+Return to Base
+Reusmarkt
+Revelation
+Revelations of Rain|Откровения дождя
+Reverb On Repeat
+Revive The Freedom
+Revolver|Револьвер
+Revontulet
+Rezul'tat'91|Результат'91
+rhads music
+Riff Action Family
+Riffmaster
+Rīgas viļņi
+Rinal' 78
+Risaew Schuchrat|Цикл Кребса
+Rise on Everest
+Risha
+Risin Sabotage
+Rita Trence|R. Trence|R.Trence
+Ritmika
+Ritual Front|Ритуальный Фронт
+Ritual Haze
+Ritual-RA|Ритуал-РА
+Ritual Service
+Ritual Suicide
+Riverain
+Riverline
+Roast Dog
+Roberts Gobziņš|R.Gobziņš|R. Gobziņš
+Robot Monsta
+Robots Don't Cry
+Robsn
+Rock-H
+Rock Hotel
+Rocket Rider
+Rodina|Родина
+Rodogost|Родогост
+Rodovest
+Rogatiy Kolokol|Рогатый КолоколЪ
+Rogatye trupoedy|Рогатые трупоеды
+Rogi Niglov
+Roheline Samet
+Roja
+Rok-atel'e|Рок-ателье
+Rok-ostrova|Рок-острова
+Roller Genoa
+Roma Zver|Рома Зверь
+Roman Lomovskiy
+Roman Neumoev|Роман Неумоев
+Roman Parygin|Роман Парыгин
+Roman Ryabtsev|Роман Рябцев
+Roman Saenko|Роман Саєнко
+Romanov Alexey|Алексей Романов
+Romario|Ромарио
+Romeo|Grupa Romeo
+Romero's Nation
+Romowe Rikoito
+Romualds Grīnblats|Romuald Grinblat
+Romuvos
+Rondo|Рондо
+Rooforest
+Röövel Ööbik|Röövelööbik
+Rosa Infra
+Rosa Linn
+Rossija|Россия|Rossiya
+Rossomahaar
+Rotten Toten
+Rotting Heaven
+Roughly Human
+Royce
+Roz Vitalis
+Rozhdestvo|Рождество
+Rozmainsky & Mikhaylov Project
+RSAC|Red Samara Automobile Club
+Ruben Kazar'yan|Рубен Казарьян
+Rubezhi|Рубежи
+Rubl'|Рубль
+RUBY GOON
+rubycone
+Rude Riot
+Ruht
+RUÍDOS
+Ruin
+Ruin!Ruins!
+Ruina
+Ruja
+RUKH
+Rundagor
+Runnica
+Rusia Shukiurava|Руся|Rusia
+RUSIIICK
+Ruslan Valonen|Руслан Валонен
+Russian Anonymous Choir|RAC
+Rust
+Rusted Nail
+Rusty Tea Makers
+Rūta MUR|Rūta Murinaitė|R. M.
+Rutenia|Рутенія|Ruthenia
+Ruthless Order
+Ruyan|Руян
+RVANINA|РВАНИНА
+RVANIY SFINKTER
+RvB|Руки'в Брюки|Ruki′V Bryuki
+Ryab|Рябь
+Rychagi Mashin|Rыchigy Mashыn
+RYE|Рожь|Rozh
+Søraxprod
+S6r6th6
+Sacrament
+sacréblue
+Sacrificia
+Sacrilegious Profanity
+S.A.D.|S•A•D
+Sad Alice Said|Alice in Wonderland
+Sad Moon Lion
+Sadael
+SadMe
+SadSvit
+Safety Dance
+Sagarah
+Saime
+[Saint]
+Saint Gooseberry
+Saint-Petersburg|Санкт-Петербург
+Sakura
+Salmiakki|Салмиакки
+Salome's Dance
+Salon Rasteniy|Салон Растений
+Salonansamblis "Auda"|Auda
+Salvador
+SAMADHI MAZE
+Samantha Smith|Саманта Смит
+Samata|Самата
+Samkha
+samobójstwo.
+Samotsvety|Самоцветы|VIA Samosvety
+Samra Rahimli|Səmra Rəhimli
+Samtsi Dronta|Самцы Дронта
+Samtsy|Самцы
+Sanatana
+SancheZ
+Sanctimony
+Sanctorium
+Sand 'n' Roll|Sand'n'Roll
+Sandarmoh
+Sandinista!
+Sansara|Сансара
+Santa Zapacka|S.Zapacka|S. Zapacka
+Santtu Karhu & Talvisovat
+Sapogi|САПОГИ
+SaprophyteS|SaphophyteS
+Sår
+Sarah Where Is My Tea
+Sarcoma
+sary
+Sasha Boole
+Sasha Chemerov|Саша Чемеров
+Sashko Polozhinsky|Сашко Положинський
+SatanaKozel|СатанаКозёл|Satana-Kozel
+SatanicDoll
+Satan's War Machine
+Satarial
+Satellite Dreams
+Satellites LV|Satellites.lv|The Satellites
+Sathanas Necrocunt
+Satory Seine|Айна Вильберг|AINA
+Satsura|Сацура
+Saturn's Husk
+Sauroctonos
+Šausmīgie rūķīši
+Savage Damage
+Save
+Save My Name
+Saving Daylight Remains
+Scalblood
+Scald
+S.C.A.L.P.
+Scarecrow
+Scared to Live
+Scarleth
+Scars 19
+Scartown
+Schanghai|Шанхай
+Schism|Схизма
+Schizogen
+Schizoid Bears
+Schmoltz
+Schoolgirl Upon Thy Corpse
+Schwarztag
+Schweinemaschinen
+Scofferlane
+scolly osis
+Scrambled Defuncts|Foetal Carnage
+Scream Creation
+Scream of Shadows
+Scriptonite|Скриптонит|Adil Oralbekovich Zhalelov
+Scrobiculus
+Sculptor
+Scumsters
+SCXR SOUL
+SDreamExplorerS|Soul Strings|Soul "DreamExplorer" Strings
+Sea of Despair
+Sea of Desperation
+Seaeye
+Seagall
+Seas on the Moon
+Seashell Whine
+Second to Sun
+Secrets of the Third Planet|S3P
+Sectarian Defacement
+Sectorial
+Sedativ|Sedative
+Seducer's Embrace
+Seecrees
+Segments Of Life
+Segor|Segør|Segør Erskine
+Seitar
+Seitsmes Meel
+Sekret|Секрет
+SelfDestroyer
+Selfshit
+Selga
+Selitra|Селитра
+Semargl
+Seminar|Семинар
+Sen Deni
+Senmuth
+Sensor
+Sentenced To Dissection
+Sentinel Sky
+Sepsis|Сепсис
+Septa
+Septic Anthem
+Septic Mind
+Septicopyemia
+Septory
+Serdce
+serdechko
+SerGa|СерьГа
+Sergei Chigrakov|Чиж|Sergey "Chizh" Chigrakov
+Sergei Kristovskii|Сергей Кристовский
+Sergei Letov|Сергей Летов|Sergey Letov
+Sergei Lusin
+Sergei Mazaev|Сергей Мазаев
+Sergei Shurakov|Сергей Щураков|Sergey Mihailovich Shurakov
+Sergey Babkin|Сергей Бабкин
+Sergey Batrakov
+Sergey Bobunets|Сергей Бобунец
+Sergey Boykov
+Sergey Chelobanov|Сергей Челобанов|Sergej Chelobanov
+Sergey Dudin|Сергей Дудин
+Sergey Dyachkov|Сергей Дьячков
+Sergey Dyuzhikov|Сергей Дюжиков
+Sergey Efimov|Сергей Ефимов
+Sergey Galanin|Сергей Галанин
+Sergey Kagadeyev|Сергей Кагадеев
+Sergey Kalugin|Сергей Калугин
+Sergey Khramchevich
+Sergey Kurehin|Сергей Курёхин|Sergej Kurehin
+Sergey Mikhalok|Сергей Михалок|Siarhei Mihalok
+Sergey Minaev|Сергей Минаев
+Sergey Navetniy|Сергей Наветный
+Sergey Patrushev|Сергей Патрушев
+Sergey Ryzhenko|Сергей Рыженко
+Sergey Sarychev|Сергей Сарычев
+Sergey Seljunin|Сергей Селюнин
+Sergey Shnurov|Сергей Шнуров|Sergej Shnurov
+Sergey Tupikin|Сергей Тупикин
+Sergey Voronov|Сергей Воронов
+Sergy Cherepikho|Сергий Черепихо
+Serhiy Okhrimchuk|Сергій Охрімчук
+Serpens
+Serpens Lvx
+Serpent Sferum
+Serpentary
+Serpentine Apostle
+Serpentrance
+Servey Vladimirovich Batrakov|Сергей Владимирович Батраков
+Sestā jūdze|6.Jūdze
+Seti|Сети|Cemu
+Setoml
+Seva Gakkel|Всеволод Гаккель|Vsevolod Gakkel
+Sevara Nazarkhan|Sevara Nazarxon|Sevara Nazarkham
+SevenSins|Seven Sins
+Sever|Север
+Severnoe leto|Северное лето
+Severnye vrata|Северные врата
+Severnyi Flot|Северный Флот
+Severo-Vostok|Северо-Восток
+Severoth
+S.E.X.
+Sex Blender
+sex.drugs.space
+SEXTUR
+Sexy Kill Device|S.K.D.
+SH
+Shades of the Past
+Shadow Host
+Shadowland
+Shadows Ground
+Shah
+Shajjm|Шаййм
+Shakti Loka
+Shalash band
+Shallow Rivers
+Shaman|Yaroslav Dronov|Yaroslav Yuryevich Dronov
+Shamayna
+Shana|ШANA
+Shanon
+shark's tears|акульи слёзы
+She Bit Her Lip
+She Cries
+Shelest Zapakhov|Шелест Запахов
+Shelton San
+Sherpa the Tiger
+Shexna
+Shibo
+Shimmerance
+Shine, My Boregarden
+Ships Fly Up
+SHIRRA
+Shit Rave
+Shitflowers
+Shiva Lingam
+Shiva the Destructor
+Shkola Roka|Школа рока
+Shkura
+Shluz|Шлюз
+Shmeli|Шмели|Shmely
+Shokalsky Revenge
+Shokran
+Shoot on Sight
+Shortparis
+Show Me a Dinosaur
+Show Trumena|Шоу Трумена
+Shower
+Shramy|Шрамы
+Shrezzers
+SHRNZ
+Shtabelya|Штабеля
+Shturm
+SHTYKNOZH|ШТЫКНОЖ
+Shuja
+Shura Bi-2|Шура Би-2|Aleksandr Uman
+SHWR|John's Shower Band
+SIA Radikal
+SIAM|Сергей Болдырев|СИАМ
+Šiaurės kryptis
+Sibentodt
+Siberian Meat Grinder
+Siberian Summer
+Sibtimes
+Sibyl Vane
+Sic!
+Sick
+Sick Solution
+Sickle of Dust
+Sickrites|Sick Rites
+Side of Despondency
+Side Step
+Sidechain Retreat
+Sidekut Slave
+Sideris Noctem
+Sidus Atrum
+Sidus Mortuorum
+Sieg
+Siege Golem
+Siela
+Sierpien
+Sieta
+signals in the sea
+signaturereverie
+Signs
+Signs Of Spring
+Siiri Sisask|Siiri
+SiJ
+Silence Kit
+Silence Lies Fear
+Silent Hysteria
+Silent Run
+Silent Woo Goore
+Silentis Nocere
+Silhouette
+Silverflame
+Silvern
+Silverwind
+Simfonicheskoe Kino|Симфоническое Кино
+Simfoniya Sumraka|Симфония Сумрака
+Simfoniya Uzhasa|Симфония Ужаса
+Simo Atso
+Simón
+Sin Deliverance
+Sinah
+Sinamort
+Sindrom vosmiklassnika|Синдром восьмиклассника
+Sinful
+Singer Vinger
+Sinobola
+Sinoptik
+sinX
+Sinyaya Ptitsa|Синяя птица
+SIOM
+Sipas
+Sīpoli
+Siren|Сирень
+Sirius Eclipse
+Sirotkin|Сироткин
+Sisters by Mistake
+Sisters on Wire
+Sisyphean
+Siuzanna|Сюзанна|Siuzanna Varnina
+Sivyj Yar|Сивый Яр
+Six-Pack Sunday
+Sixth Sense
+Siyanie|Сияние
+Sizor
+sizrs|сизрс
+Sjøtrollet
+Ska Faktor
+SkaChay|SkaЧай
+Skafandr
+Skalski
+Skameyka zapashykh|Скамейка запасных
+SKAMP
+SKAzka|СКАзка
+Skeleton Hand
+Skhivosani
+ɘSKiMo
+Skinhate
+Skipetr|Скипетр
+Skogur
+Skogyr
+Skolot|Сколот
+Skomorokhi|Скоморохи
+Skrap
+Skrik
+Skruta
+Skulls, Angels and Sluts
+Skumju akmeņi
+Skunk
+Skvara
+Skverna
+Skvortsy Stepanova|Скворцы Степанова|Stepanovs Starlings
+Sky Crypt
+Sky Diving Penguins
+Skyfall
+Skyforest
+Skyglow|Eyes of Skyglow
+Skylord
+Skyrockkk
+slackers ☂
+Slaughter for the Daddy
+Slava Zaderiy|Святослав Задерий
+Sledy|Следы
+Sleep City|Город Сна
+Sleep Dealer
+Sleeping Bear
+Sleeping Trains|Спящие поезда
+Sleepwalker
+Sleepy Door
+Slide-Fifty
+Slomanniy vozdukh|Сломанный воздух
+Slova-Parazity|Слова-паразиты
+Sly Foxes Voice
+Small Depo
+SMEH|СМЕХ
+Smekh Zeliboby|Смех Зелибобы
+Šmiercieslaŭ
+Smile to the Wind|Улыбайся Ветру
+Smilers|Hendrik Sal-Saller & Smilers|Smilers & Hendrik Sal-Saller
+Smoke of Isengard
+Smoug
+Smõuk
+Smouldering Anger
+SMOŬŽ
+Smurno
+Smyčka
+Smyslovye Gallutsinatsii|Смысловые галлюцинации|Smyslovye Gallyucinacii
+Snails|FurioSnails
+Snakerider
+Snel'|Снель
+ŠŅK
+snova ne uspel|снова не успел
+Snowborn
+Sny Bendzhamina|Сны Бенджамина|Benjamin's Dream
+Sny Matildy|Сны Матильды
+Sny tvoih mertvyh druzei|Сны твоих мёртвых друзей
+So Far as I Know
+Sobachiy Lie|Собачий Lie
+Sobbing Wind
+Social Discord
+Socialiniai Parazitai
+Sociasylum
+Soda Ocean
+Soerd
+Soft Blade
+Soft Harm
+Soft Suns
+Sohight & Cheevy
+Sõjaruun
+Sokyra Peruna|Сокира Перуна
+Solar
+Solar Blooms
+Solar Deity
+Solar Zero
+Solarian
+Solaris
+Soli Diaboli Gloria
+Sōlis Sanguis
+Solo Ansamblis
+Solomennye enoty|Соломенные еноты
+Solpuga|Сольпуга
+Solza Mist
+Somali Yacht Club
+Somma
+Somn
+Somnambulist
+Somnia
+Somnolent
+Son, Fire!
+Son Pascal
+Sona|Сона
+Sonic Death
+Sons of Northern Mist
+Sontse-Khmari|Сонце-Хмари
+Sonvá
+Sonya|Соня
+Soom
+Sopor
+Sõpruse Puiestee|Sõpruse pst|Sõpruse Puiestee Hillbillid
+Sorrow of Rain
+Sorrowful Knight
+Sorrowful Land
+Sorts
+Soso Pavliashvili|Сосо Павлиашвили|Iosib Pavliashvili
+sostoyaniye ptits|состояние птиц
+Soterios
+Soul Collector
+Soul Thrower
+SoulArise
+Soulcide
+Sound Wave
+SoundArcade|Sound Arcade
+Soundery|INFINITY²
+Sounds of Sputnik
+Soup Need Donuts
+Sova|Сова
+Sovvaļnīks
+Sozvezdie|Sozvezdиe|Trinadtsatoe sozvezdie
+Space-Man
+Space of Variations
+Space Principals
+Spasenie
+Spasibo|Спасибо
+Spaun
+Spawn
+Specter
+Spectral Planet
+Spell of Dark
+Spellbinder
+S.P.I.D.
+SPIRE
+Spirit of Night
+Spirit of Raven
+splosh|сплошь
+Splutter
+sportcafé
+Sportploshchadka|Спортплощадка
+Spring Winds
+Sraigės efektas
+Srub|Сруб
+SS-18
+SS Robot
+ssshhhiiittt!|shit shit shit!
+St. Cheatersburg|Saint Cheatersburg
+St. Kraut
+St. Theodore|St.Theodore|Nikita Theodorov
+St. Valentine's Day
+Staigvilas & Bačkus|Staigvilas ir Bačkus
+Stale Punch
+StaliNO
+stalo skuchno|стало скучно
+Stalwart
+Star Temple|Звёздный Храм
+Starchitect
+Starfounder
+Starified
+Stark Treiben
+Starov|Старов
+Starshy Sin
+Starsoup
+Start Up
+Starving Souls
+Staryy Priyatel'|Старый приятель
+Stas Baretsky|Стас Барецкий|Stanislav Valereyevich Baretsky
+Stas Koroliov|Стас Корольов
+Stas Namin|Стас Намин
+Stas Pjeha|Стас Пьеха
+Stas Shurins|Стас Шуринс
+stasyes|стасиес
+Station Dysthymia
+Statist
+Stay Away
+Stayer|Стайер
+Steam Jet
+Stella Arja
+Stella XXL
+Stelsi
+Stemfade
+Step to Freedom
+Stephano Goes Wrong
+Steppen Mack
+Sterbefall
+Stereo Siberia
+Stereopolina|Стереополина
+StGrk|Студия ГРЕК
+STIЯALNAYA MASHINA
+Stickoxydal
+Stielas Storhett
+Stigmatic Chorus
+Still Pluto
+Stillife
+Stina-Maria
+Stinger|Стингер
+STINX
+Stomach of a Whale
+Stone Cold Boys
+Stoned Boys
+Stoned Storm
+Stoneganj
+Stonehand
+Stonehenge
+Stonemongers
+Stoner Train
+Stonerhenge
+Stones & Holes
+stopkran|стопкран
+Stoptime|Стоптайм
+STORED REX
+Storhet av Morke
+Stormdiver
+Stormgrey
+Storming Darkness
+StormLand
+stoy!streljayut|стой!стреляют
+Stranguliatorius
+Strannye Igry|Странные игры
+Straytones
+Stream Change
+Strela Morfeya|Стрела Морфея
+Streych|Стрейч
+Strike
+Strike Back
+Strike Each Other
+STRUKTURA SHCHASTIA|СТРУКТУРА ЩАСТЯ
+Strup
+Stryvigor
+Stugeron Janssen|Стугерон Янссен
+Stuk bambuka v XI chasov|Стук бамбука в XI часов|Stuk bambuka v 11 chasov
+Stupeni|Ступени
+Šturm
+Suara
+Subbotnee Sumo|Субботнее Сумо
+Subrebels
+Subscum|Sub Scum
+Subsonic Voodoo
+Subwave
+Subway Porno
+Succubus
+Such a Beautiful Day|SABD
+Suffer in Paradise
+Sufferatory
+Suicide|Суицид
+Suicide of the Masses
+Süki
+Sukin Syn|СуКиН СыН
+Sukina Doch'|Сукина Дочь|Daughter of the bitch
+Sullen Guest
+SUMMER COMA
+Sun Devoured Earth
+Sun Eclipse
+Sun Q
+Sunchariot
+Sunchild
+Sundazer
+Süngehel
+Sunhenge
+Sunless Rise
+Sunrise
+Sunrise Auranaut
+SunSay
+Sunset Forsaken
+Sunwalter
+Super Besse
+Super Pink Moon
+Super Slinky
+Supergoats|Суперкозлы
+Superhuman
+Superlove
+Supermotozoids
+Supernova
+Supernova 1006
+Superyunost|Суперюность
+Suppuration
+Supruga
+Surganova & Orchestra|Сурганова и оркестр
+Surgent
+Surrealistic Surprise
+Surrogoat
+surroundXenemies
+Surtt
+Suspenders
+Suspense Heroes Syndicate
+Sutura Apparatus
+Suveniir
+SvaDaRa
+Svalbard
+Svarga|Сварга
+Svarog|Сварог
+Svart, Kaldt, Død
+Svart Kaos
+Svartby
+Svartstorm
+Svartthron
+Sverkai|Сверкай
+Sveta|Света
+Svetlana Karlikova-Shigal|Светлана Карликова-Шигал
+Svetlana Lazareva|Светлана Лазарева
+Svetlana Nazarenko
+Svetlana Surganova|Светлана Сурганова|Svetlana Yakovlevna Surganova
+SVETLANAS
+Svidanie|Свидание
+Svidetel'stvo o Smerti|Свидетельство О Смерти
+Svintsovyi tuman|Свинцовый туман
+Svinyi v kosmose|Свиньи в космосе
+Svjata Vatra
+SVO
+Svoboda vazhnee mody!|Свобода важнее моды!
+Svora
+svrm
+Swamplord
+Swarmhole
+Swarn
+±sweets: buy & suck»
+Swingles
+Syabry|Сябры
+Sybiont
+Symbolic State
+SYMD
+Symphonian
+Symphotheria
+Symptom
+Sympuls-E
+Synaxaria
+Syne|The Syne
+Synecdoche Montauk|Синекдоха Монток
+Synopsis
+Syntez DNK|Синтез DNK
+Synthesis
+Synthetisch Lebensform
+System Morgue
+T-34|Т-34
+Tømhet
+t-U.Bus
+Taak
+Tacit Fury
+Taiga
+Taigerbery
+Takeskogen
+taking your last chance
+Talamak
+Talbot
+Tales of Darknord
+Talnik|Тальник
+Talsur
+Tanator
+Tancy Minus|Танцы Минус
+Tangorodream
+Tankist
+Tantal
+Tapper
+Taras Petrynenko|Тарас Петриненко|Taras Harynaldovych Petrynenko
+Tardigrade Inferno
+Tarm
+Tartu Popi ja Roki Instituut
+Tarx
+Tatiana Snezhina|Татьяна Снежина|Tachianna Sunejina
+Tatyana Zykina|Татьяна Зыкина
+Tautvydas Nagorskas
+TAYNA|Тайна|Aleksei Zharov & TAYNA
+Tearfall
+Tears of Mankind
+Tears of Oblivion
+tears please|tearsplease
+Teatr Yada|Театр Яда
+Technology|Технология|Texnologia
+Tectum
+Teen Erection
+Teenage Manager
+Teitanfyre
+Telema
+Téléphone|Телефон
+Teletape
+Telewelle
+Telivizor|Телевизор
+Tember Blanche
+Temnee
+Temnozor|Темнозорь
+Temple of Demigod
+Tenochtitlan
+Tequilajazzz|Tequillajazz|Tequilajazz
+Teravmoon
+Terelya
+Terem Quartet|Терем-квартет|The Terem Quartet
+Teren
+Terminal Addiction
+Terpincode
+Terror Activator
+Tērvete
+Tesa
+Teufelsdom
+Teufelstanz
+Thanatomass
+Tharaphita|Ancestral Damnation
+The Agony Column
+The Air of Hiroshima
+The Antidepressants
+The Arrow
+The Bambir
+The Beach|ПЛЯЖ
+The Beautiful Day for Suicide|Second Sense
+The Beauty of Crying Star
+the BELKA
+The Best Pessimist
+The Black Sea
+The Blackmail
+The Bleak Engineers
+The Bojarski
+The Boondocks
+The Bottans
+The Bride of Changes
+The Briefing
+The Bright Insight
+The Burning Giraffe
+The Burns
+The Camusov
+The Cavestompers!
+The Chorts
+The Crossed
+The Curse of Wendigo
+The Daily Comics
+The Dartz|Dartz
+The Daunza Cause
+The Dead Friends
+The Dead President
+The Deadmens
+The Deegeedoils
+The Destroyers
+The Developers 1969|The Developers
+The Devil's Swamp
+The Doox
+The Dumbheads
+The Ecstatic Spells
+THE EMERGENT
+The End of Electronics|Конец Электроники
+The Extinct Dreams
+The Fabulist
+The Fabulous Fairies
+The Flowers of the Universe|The Flowers of Romance
+The Foxy Riders
+The Glass Beads
+The Gourishankar
+The Grand Astoria
+The Great Willows
+The Guitaraculas
+The Hatters
+The Heavy Crawls
+The Hobbit Shire
+The Hobos
+The Homeless Is Dead
+The House of the Last Lantern
+The Hundredth Monkey Effect
+The Hyde
+The Hypersliders
+The Hypnotunez
+The Hysteria
+The Imaginary Stigma
+The Independent
+The Initiation
+The Ink Twins
+The Jack Wood|Jack Wood
+The Karovas Milkshake
+The Korea|KOREA
+The Last Sighs of the Wind
+The Legendary Flower Punk
+The Light Year
+The Lost Sun
+The Lowlifes
+The Lust
+The Magnetix
+The Maneken
+The Mary Jane
+The Mascaron
+The Masquerade
+The Matrixx|Глеб Самойлоff & The Matrixx|Gleb Samoyloff and The Matrixx
+The Meantraitors
+The Mermaids of the Lipetsk Shed
+The Moon Mistress
+The Morningside
+The Movies
+The Nietzsche
+The Night
+the NIGHTCHILD
+The Nomad
+The Occult
+The Ogryzki|The ОгрыZки
+The OMY
+The Optical Sounds
+The Paints Of Past Memories
+The Parafin
+The Patience
+The Pauki|The Пауки
+The Peace Is There
+The Poseurs
+The Princes
+The Prophet
+The Quinsy
+The Raynbow
+The Re-Stoned
+The Reaction
+The Retuses
+The Rimestones
+The Riots
+The Room Without Sun
+The Rustling of Leaves
+The Screaming Brain
+The Shitheads
+The Sign of AmpersanD
+The Sins
+The Sixsters
+The Skys
+The Small
+The Someones
+The Souldiggers Band
+The Sound Poets|S.P.B.|Smaragda pilsētas burvji
+The Spirals
+The Sullen Route
+The Sun|Tanel Padar & The Sun
+The Sundial
+The Telnyuk Sisters|ТЕЛЬНЮК: Сестри|TELNYUK: Sestry
+The Thunderbeats
+The Troubled
+The True Nihilist
+The Tuberkuloited
+The Unholy Guests|The Unholy Guest
+The Universe
+The Unsleeping
+The Urgency
+The Vepri|The Вепри
+The Walls
+The Warp
+The Wax Road
+The Winter War in Tibet
+The Wise Guyz
+The Witch Said No
+The Witch Will Die Tomorrow
+The Worm Ouroboros|The Worm Ourobouros
+The Worst Is Yet to Come
+The Zombiecops
+theabc
+Theater Absurd|Театр Абсурда
+Thehappymask
+Thelema
+Them Furious Days
+Theodor Bastard
+Theogonia
+Theoroth
+Theosophy
+Therm.Eye.Flame
+Therr Maitz
+They Came From Visions
+tho'
+Thorn1
+Thou Shell of Death|TSoD
+Three Leg Dog
+Threes and Will
+Thrilliam Angels
+Thriumvirath
+Throcyte
+T.H.R.O.N.
+Throne Ov Extraterrestrials
+Thugs N Gothz|Thugs & Gothz
+Thunder Volt
+Thundercats
+Thunderdogs
+Thundertale
+Thunraz
+Thy Despair
+Thy Grave
+Thy Kingdom Ablaze
+Thy Repentance
+Ti, shcho padayut vhoru|Ті, що падають вгору
+TIGERBERRY
+Tiger'n'Woods
+Tigran Hamasyan
+Tijl Uilenspiegel|Тиль Уленшпигель
+TIK|ТІК
+Tik Tu
+tima ischet svet|тима ищет свет
+Time Heals Nothing
+Time-Out|Тайм-Аут
+Time to Live
+Timur Vedernikov|Тимур Ведерников
+Tintal
+Tip Top Tellix
+Tiran
+tired up
+TLM
+Tmbata
+TNVVNüM
+To Have Balls
+To Leave a Trace
+To the Limit
+tochka K
+Tochka Rosy|Точка росы
+Todestriebe
+Together!
+Tohir Sodiqov
+Toilet Dad
+T.O.K.
+TOKIO|Tokyo
+TOL|ТОЛ
+Tol Galen
+Toli Wild
+Tolmunud Mesipuu
+Toluca
+Tomas|Томас
+Tomb Veneration
+tom's diner
+TonqiXod
+Tõnu Pedaru
+Too Far East Is West
+Toomas Hendrik Ilves
+Toomas Vanem
+Top-Display!
+Tophet
+Torba-na-kruche|Торба-на-Круче
+Torf
+Torn Apart
+Tornaado
+Tornrot
+Toro Bravo
+Torrens Conscientium
+Toster|Тостер
+Tosya Chaikina|Тося Чайкина
+Total
+Total Angels Violence
+Total Despair
+Totally Obnoxious
+Totenkopf
+Totoro
+Totten Mechanismus
+Toupeye|Тупые
+Tovarisch|Товарищ|Tovarish
+Toy Gun Preachment
+Trachea
+Trad.Attack!|Sandra Sillamaa Trad.Attack|Trad Attack
+trafaret
+Traffic
+Tragedy in Hope
+Train Bandit|Les Trains Bandits|The Trains Bandits
+Train to Elsewhere
+tramvay 7 planet|трамвай 7 планет
+Trance of the Subconscious
+Transgender
+Transnadežnost'
+Trauma Moralis
+Traumatomy
+Travolta!
+Trawler
+Trek|Трек
+Trelleborg
+:tremor
+Tretia Khvylia|Третя Хвиля
+Tretya straja|Третья стража
+Treustye|Треустье
+Trevoga|Тревога
+Trewerum
+Tri 15|Три 15
+Tri dnya dozhdya|Три дня дождя
+Tri kresta|Три креста
+Triøxin
+Triangle Singular
+Tribes of the City
+Trigger
+Triinu Kivilaan
+Trip Inside Me
+Trip Wheels
+Triumfatum
+Trixter
+Trizna
+Trna
+Troitsa|Этна трыа Троіца
+Troll Gnyot El'|Тролль Гнёт Ель|Troll Bends Fir
+TROLLWALD
+Trubetskoy
+Trud|Труд
+True Tough
+Truepick
+Trupnokalibernyy Gnoyemot|Трупнокалиберный Гноемёт
+Trupnyi yad|Трупный яд
+Trust X
+Try to Rise
+TSAARS
+Tsathogguath|Xerbittert
+Tserili|წერილი
+Tsrvenih Tsvetova|црвених цветова
+Tsviakh|Цвях
+Tsygun
+Tsyrulnia|Цирюльня им. Котовского|Tsiryul'nya im. Kotovskogo
+TT34
+Tuljak
+Tumanniy ston|Туманный Стон
+Tumsa
+Tumulus
+TurboReanimacija
+TushkA|ТушкА
+Tuunbaq
+Tvangeste
+Tverd'|Твердь
+Tvoe oruzhie|Твоё оружие
+Tvorozhnoe ozero|Творожное озеро
+Twelves
+Twilight Garden|Сумеречный Сад
+Twilight Is Mine
+Twin Peaks|Твин Пикс
+Twin Rattler
+Two Wrongs
+Type V Blood|TV Blood|Type 5 Blood
+Typeled
+U-13
+U Kronakh
+U-Piter|Ю-Питер|Jupiter
+Udumbal
+Uģis Roze
+Ugly Snowflake
+Ugnėlakis
+U.K.|Ūdris & Kronbergs
+Ūkanose
+Ukronakh
+Uksusnik|Уксусник
+Uldis Ēlerts
+Uldis Stabulnieks|U. Stabulnieks|U.Stabulnieks
+Ulfdallir
+Ulitsa Vostok|Улица Восток
+Ultar|Deafknife
+Ultima Thule
+Ultimate Soldier
+Ultramelanhool
+Ulvdalir
+Ulvegr
+Ul'yi|Ульи|Ulji
+Ulytau|Ұлытау
+UMA
+Uma2rman|Umaturman|Uma Thurman
+umiumi
+Umka|Умка
+UN/T
+uncle pecos
+Unconform
+Under
+Under Marié
+Under the Scythe
+underBWE
+Underwood|Ундервуд|Undervud
+Undisclosed Vibrations
+Undo Creation
+Ungern
+Ungrace
+Unholy Night
+Unholyath|Vestimenta Mortis|Blizzard
+UNIA
+Unicorn Parade
+Universe∞Man
+UNNPS|Увы, нам не поставили статуй
+Unokrysh|Унокрыш
+Unreal
+Until My Funerals Began
+Uphill Work
+Uprising
+Uranium Scrap
+Urboo|Mantas Urbonas
+Urethral Defecation
+Urker
+Urmas Alender
+Urskumug
+Ursula
+Urt
+uSSSy
+Uta|Юта
+Utburd
+Utehi Yunosti Bezumnoy|Утехи Юности Безумной
+Uterus
+Uteshenie|Утешение
+Uthopia
+Utro|Утро
+Utro v tebe|Утро в тебе
+Uvula|Увула
+Uzari
+Uznica sovesti|Узница совести
+ɐvǝɓ ǝıqнǝvǝε
+Vøvk|VOVK
+V3 Anus
+Va-Bank|Ва-Банкъ
+Va Rasa|Rasa Vaštakaitė
+Vacant Planet
+Vacum fatum|Вакум фатум
+Vadikan
+Vadim Glukhov|Вадим Глухов
+Vadim Kolganov|Вадим Колганов
+Vadim Kurylev|Вадим Курылёв|Vadim Yurievich Kurylev
+Vadim Samoilov|Вадим Самойлов|Samoylov
+Vadim Stepantsov|Вадим Степанцов
+Vagabond
+Vagonovozhatye|ВГНВЖ
+VagranD
+Vahan ARTSRUNI
+Vaiko Eplik|Vaiko Eplik ja Eliit
+Vaikus
+Vakhtanga Vodolad imeni Kikabidze|Водопад имени Вахтанга Кикабидзе
+Val Tvoar
+Valdis Atāls|Vladimirs Šatrovskis
+Valefar
+Valentin Strykalo|Валентин Стрыкало
+Valentyn Fedyshen|Валентин Федишен
+Valeri Barinov|Валерий Баринов
+Valeri Kirilov|Валерий Кирилов
+Valeri Syutkin|Валерий Сюткин|Valeriy Miladovich Syutkin
+Valeriy Didyula
+Valeriy Skoroded|Валерий Скородед
+Valery Alexandrovich Kipelov|Валерий Кипелов|Valery Aleksandrovich Kipelov
+Valery & the Greedies
+Valery Prikazchikov|Валерий Приказчиков
+Valhalla
+Valts Pūce|V.Pūce
+Vampyr|Вампырь
+Vanad Varjud
+VANAKAN
+Vandal|Вандал
+Väntorel|Keldriline heli
+Vapnatak|Вапнатак
+Vapor Hiemis
+Varang Nord
+Varavīksne
+Vargleide
+Variát
+Varshava shlyot telegrammy|Варшава шлёт телеграммы
+Varya Demidova|Варя Демидова
+Vasily Goncharov|Василий Гончаров
+Vasily K.|Василий К.|Vassily K.
+Vasily Richter
+Vasily Shabanov|Василий Шабанов
+Vasily Shumov|Василий Шумов
+Vassa Zheleznova|Васса Железнова
+Vasya Club|Вася Club
+Vasya Oblomov|Вася Обломов
+Vasya Vasin|Вася Васин
+Vdov'ya Pryazha|Вдовья Пряжа
+Vdvzh
+Vector of Underground
+Veda|Веда
+Vedmak
+Vedmarus|Вѣдьма
+Vedmin Krug
+VEDRAS
+Vegvisir
+VEiiLA
+Veiveris
+Veld
+Velikhan
+Velikije Luki
+Velnezers
+Velns viņu zin
+Velosiped do Tokio|Велосипед до Токио
+Velvet|Вельвеt
+Velvet Breasts
+Velvet Velour
+Vendel
+Venom Symbiote
+Venst
+Vera Brezhneva|Вера Брежнева|Vira Brezhneva
+Verasy|Верасы
+VERBA
+Verbludes
+Veresk
+Vergeltung
+Verine Pühapäev
+Vertical Alignment
+Verticals
+Verwüstung
+veshchivkartonnoikorobke|вещивкартоннойкоробке
+Vesna 310|Весна 310
+Vesna na ulice Karla Yuhana|Весна на улице Карла Юхана|K.U. Street Spring
+Vespercellos
+Vespero
+Vesssna
+Vesyolye rebyata|Весёлые ребята
+Vetche|Вече
+Veter Daemonaz
+Veter Vody|Ветер Воды|Waterwind
+Veturheim
+Vetvi
+Vevil|Вевил
+Vhore|Вхоре
+Vhorthax
+Via Dacă
+VIA "Kobza"|ВІА "Кобза"|Kobza
+Vice Versa
+Vicious Crusade
+Victim of Chance
+Victim Path
+Victor Go
+Victor Smolski|Viktor Smolskiy|Victor Dmitriyevich Smolski
+Victor Zinchuk|Виктор Зинчук|Viktor Ivanovič Zinčuk
+Victoria Vradiy|Віка Врадій
+Vietah
+Vigilia Mortum
+Vigrið
+Vika Yermolyeva|vkgoeswild|Viktoriya Yermolyeva
+Vikhr|Вихрь
+Viktor Morozov|Віктор Морозов
+Viktor Saltykov|Виктор Салтыков
+Viktor Sologub|Виктор Сологуб
+Viktor Vekshtein|Виктор Векштейн
+Viliam Lane
+Viljandi Guitar Trio
+Village Youth|Сельская молодёжь
+Villu Tamme|Villu Ants Tamme
+Vin de Mia Trix
+Vindbok
+Vinegar Into Pearl
+Vintergata
+Vinterkrig
+Vintregal
+Violence for Hurley
+Violent Bliss
+Violet Cold
+Violet Raymoor
+vioria
+Viper Inc.
+V.I.P.P. Basbočka
+Vir|Вирь
+Viralocide
+virgin death
+Virre
+Virvel av Morkerhatet
+Vis Vitalis|Вис Виталис
+Visceral Disorder
+Viselnik|Висельник
+Vismaz trīs vārdi
+Visokosnyiy god|Високосный год
+Vistery
+Vitalii` Demidenko|Виталий Александрович Демиденко
+Vitaly Vladimirov|Виталий Владимиров
+Vitamiin|Vitamin
+Viter
+Vitold
+Vivid X
+Vixerunt
+Viy|Вій|Vij
+Vjatšeslav Kobrin|Slavka Kobrin
+Vjuga
+Vklyuchay Mikrofon!|Включай Микрофон!
+Vlad Lullaby
+Vladduh
+Vladimir Begunov|Владимир Бегунов
+Vladimir Boluchevsky|Владимир Болучевский
+Vladimir Kharitonov|Владимир Харитонов
+Vladimir Kilesyov|Владимир Киселёв
+Vladimir Komarov|Владимир Комаров|Vladimir Andreyevich Komarov
+Vladimir Kotlyarov|Владимир Котляров|Wladimir Kotljarow
+Vladimir Kristovskii|Владимир Кристовский
+Vladimir Matetsky|Владимир Матецкий|Vladimir Matetski
+Vladimir Mulyavin|Владимир Мулявин|Vladimir Georgievich Mulyavin
+Vladimir Presnyakov|Владимир Пресняков
+Vladimir Semyonov|Владимир Семёнов
+Vladimir Shahrin|Владимир Шахрин
+Vladimir Shakhrin
+Vladimir Sigachev|Владимир Сигачёв
+Vladimir Volenko|Владимир Воленко
+Vladimir Volkov|Владимир Волков
+Vladimir Yermakov|Владимир Ермаков
+Vladislav Alexandrov|Владислав Александров
+VLNY
+Vmgnovenijah|Вмгновениях
+VMRE
+Voanerges|Воанергес
+Voditel Dlya Vera
+Vöedtæmhtëhactått
+Voiceks Voiska
+Voiceless Things
+Voiceless Void
+Voices of Grief
+Void Alchemy
+VOID3X87
+Voilok|Войлок
+Voj
+Vojstrau|Wartha
+Vokrug Fonarnogo Stolba|Вокруг Фонарного Столба
+Vol. A.D.|Vol.A.D.
+Volaj
+Vólan
+Volchok|Волчок
+Volga-Volga|Волга-Волга|Bolga-Bolga
+Volkolak|Волколак
+Volkosob|Волкособ
+Vollny|Воллны|Volny
+Volnaya staya|Вольная стая
+Volodimyr Tkachenko|Володимир Ткаченко
+Volosatoye Steklo|Волосатое стекло
+Volzhanka
+Vongrath
+Vonosonoloppus
+Voobrajaemie lyudi|Воображаемые люди
+Voodoo Band
+Voodoo Puppets
+Voog
+Vordan Karmir
+Vorongrai
+Vorozhden|Ворождень
+Vorvaň
+Voskreseniye|Воскресение
+Vosmaya Marta|Восьмая Марта
+Vostochnyy sindrom|Восточный синдром
+Vova Sinij|Вова Синий
+VP
+VR13
+Vranac
+Vrazek
+Vred|В.Р.ЕД.
+Vremya Akaciy|Время Акаций
+Vse stvoly|Все стволы
+VSP Projekt
+Vspolokh|Всполох
+Vtoroi Ka|Второй Ка
+Vtoroy etazh porazhayet|Второй этаж поражает
+VTTA
+Vulvulator
+VuRaj
+Vürst Trubetsky & J.M.K.E.
+vvait
+Vy Pole
+Vyacheslav Bykov|Вячеслав Быков|Vâčeslav Bykov
+Vyacheslav Grigoryevich Dobrynin|Вячеслав Добрынин
+Vyacheslav Igorevich Bobkov|Слава Бобков
+Vyacheslav Malezhik|Вячеслав Малежик
+Vyacheslav Petkun|Вячеслав Петкун
+Vyebi emu, Donatello!|Въеби ему, Донателло!
+Vyhod|Выход
+Vytauto Kernagio vadovaujamas ansamblis
+Vzryvaya Granitsy|Взрывая Границы|Explosion Limits
+W. Angel's Conquest|Conquest
+Wackhanalija
+Wagars
+Wakim in House of The Dead
+Walking Across Jupiter
+Walking Hawking
+Walknut
+Walters & Kazha|Valters un Kaža|Valters & Kaža
+Wampyric Bloodlust
+Wanderer
+War Of Shards|Война Осколков
+Warder
+Wardra
+Wasabi
+Wash My Cat
+Wasteland of Reality
+Wavepool Abortion
+Wave.X
+Wax Angel
+Way Station
+We Are Obscurity
+We Rise Again
+We Shine Every Night
+Weary Eyes
+Weedeous Mincer
+Weesp
+Wehrwolf|Whrwlf
+Welding Torture
+Weloveyouwinona
+Welteislehre
+Weo
+Wewelsburg
+weyysoon|ВЭЙСОН
+What We Feel
+When Alice Broke The Mirror
+When Autumn is Sad
+When My Authorities Fall|WMAF
+Where is Phantom?|Где Фантом?|Gde Fantom?
+While They Sleep
+WhiskeyJamBand
+Whispering Forest
+White Egregor
+White Sound
+White Sparks
+White Ward
+Whites Load
+Who Dies in Siberian Slush|WDISS
+Whoreanus
+W.H.W.Y
+Wicked Kingdom
+Wild Islands
+Wildorchid Murder|Убийство Дикой Орхидеи
+Wildways
+Will Cope
+Will of Hatred
+Willie Winkie|Вилли Винки
+Willow Farm|Vītolferma|Vītolu ferma
+Wind Hearse
+Windbruch
+WindRunners
+Winds With Hands
+Windswept
+Wine From Tears
+Wintaar|W
+Winter Depression
+Winter Grief
+Winter Night Overture
+Wintercult
+Wintermoon
+Wisdom of Shadows
+Wishdoomdark
+WitchcrafT
+Witchprayer|Spiritual Transformation
+Withered Land
+Withering of Moonlight
+Without God
+Without Limits|БЕЗ ОБМЕЖЕНЬ
+WLVS
+Woe Unto Me
+Wolfkrieg
+Wolfmare
+Wolfredt
+Wolfsangel
+Wolverine Blues
+Woman Based Mechanics|WBM Band|WBM
+Wombripper
+Won James Won
+Wonders of Nature
+Woodscream
+World Beyond
+Wormitorium
+Worthless Lament
+Wowod
+Wrath Is Evergreen
+Wrupk Urei
+WYYM
+X-box Murder
+X-Panda
+XARISTA
+Xe-NONE
+Xenoreceptor
+XESS
+XO XO
+Xxer
+Ya est'|Я есть
+Ya Videl Dyavola|Я видел дьявола
+Ya Ya Ya|ЯЯЯ
+Yablochnyi Spas|Яблочный Спас
+Yabloko|Яблоко
+Yah
+Yahwist
+YaineYa
+Yaitsi Faberge|ЯйцЫ Fаберже
+Yakui the Maid|YAKUITHEMAID
+yamekki
+Yamila
+Yana Veva
+Yanka i Velikie Oktyabri|Янка и Великие Октябри
+Yantarny Koprofil|Янтарный Копрофил
+Yantarnye slyozy|Янтарные слёзы|Amber Tears
+Yaqoobowitch
+Yar|Яр|Jar
+Yara-Ma
+yarche!?
+Yarek Ovich
+Yarga|Ярга
+Yarn|Ярн
+Yaroslav Maly|Ярослав Малый
+Yaşar Baxış
+Yashlyk|Яшлик|Yashlik
+Yawn Hic
+Yelena Yudanova|Елена Юданова
+Yermen Anti|Ермен Анти
+Yevgeny Belousov|Евгений Белоусов
+Yevgeny Kazantsev|Евгений Казанцев
+YGG
+Ylande
+Yolwolf
+Yoro King
+Yorsh|Йорш
+Yotsuya Kaidan
+YouCrane
+Young Georgian Lolitaz
+Young Tribe
+Youngbrother
+.Youngfox
+Your Ad Could Be Here
+Your Friends Polymers
+Your Inner God
+yourneck
+Ypres
+Yriel
+Ysho? Ysho!|Ышо? Ышо!
+YTBKV|yetbykov
+Y.Tsaler|Юрий Цалер|Yuriy Tsaler
+Yulia Teunikova|Юлия Теуникова
+Yuliya Kogan|Юлия Коган
+Yuliya Mikhalchik|Юлия Михальчик
+Yüra
+Yurcash|Юркеш|The Yurcash
+Yuri Naumov|Юрий Наумов|Yury Naumov
+Yurii Zdorenko|Юрій Здоренко
+Yuriy Gurzhy
+Yuriy Ilchenko|Юрий Ильченко
+Yuriy Kasparian|Юрий Каспарян|Juri Dmitrijewitsch Kasparjan
+Yuriy Khustochka|Юрій Хусточка|Iura Khustochka
+Yury Bogatenkov|Юрий Богатенков
+Yust|Юуст
+БеZумные Усилия
+Z-Scars
+Zabyl povzroslet'|Забыл повзрослеть
+Zacharovannye|Зачарованные
+Zachem|Зачем
+Zadacha troykh tel|Задача трёх тел
+Zagon dlya sobak|Загон для собак
+Zagovor|Заговор
+Zahir
+Zaķis
+Zaklon
+Zakritoe Predpriyatie|Закрытое Предприятие
+Žalvarinis
+Zane Gudrā
+Zapreshchennye barabanshchiki|Запрещённые барабанщики|Zapresyenyie Barabanshiki
+Zardoz|Зардоз
+Zarnica|Зарница
+ŽAS
+Zasrali solntse|Засрали солнце
+Zatemno|Затемно
+Zatmim|Затмим
+Zatochka|Заточка
+ZATON
+Zatukhaniye|Затухание
+Zavtrakkusto|Завтраккусто
+Zelionyi diadia u siorfery chiornoi dyry|Зелёный дядя u сёрферы чёрной дыры
+Zemfira Ramazanova|Земфира Рамазанова
+Zemliane|Земляне|Zemlyane
+Ženklas X
+Zenoxis
+Zerkalo|Зеркало
+Zero Degrees
+Zerokarma
+Zetetics
+Zetod
+Zgard
+Zhab|Жабъ
+Zhadan & Sobaki|Жадан і Собаки|Zhadan & the Dogs
+Zhanna Aguzarova|Жанна Агузарова|Aguzarova
+Zhanna Rozhdestvenskaya|Жанна Рождественская
+Zhenya Lyubich|Женя Любич|Jenia Lubich
+Zhenya Trofimov|Женя Трофимов
+Zhertvy Nauchnoy Fantastiki|Жертвы Научной Фантастики
+ZHIRNYJ BARSIK|ЖИРНЫЙ БАРСИК
+Zhmach
+Zhnets|Жнец
+Zhuki|Жуки
+Židrūns
+Zig Zag|Ārprāc
+Zigismunds Lorencs|Zigmunds Lorencs|Z. Lorencs
+ZigZag
+Žilvinas Sadauskas
+Zima|Зима
+Zimavsegda|Зимавсегда
+Zimniy Drakon|Зимний Дракон
+Zintnieks
+Zjenja Otradnaja
+Zlam
+ZLO
+Zlomrak|Зломрак
+Zlye Kukly
+Zlye Morozy|Злые Морозы
+Zmey Gorynich
+Źmicier Vajciuškievič|Зьміцер Вайцюшкевіч
+Zmrok
+Zoanthropy
+Zoch
+Zodiaks|Zodiac|Ansamblis Jāņa Lūsēna Vadībā
+Zoebeast
+Zoloto
+Zombie Attack
+Zombie Orchestra
+Zoopark|Зоопарк
+Zoosad|Зоосад
+Zoran Leleka Rock Group
+Zorg
+Zorge
+Zpoan Vtenz
+Zrada
+Zreet
+Zreti Istoe|Зрети Истое
+Zu Ye Fa
+Zubareus
+Zuko Zuko
+Zuname
+Zurdeimvar Gragz
+Zveroboy|Зверобой
+Zviryata Sufiny|Звірята Суфіни|Suphina's Little Beasts
+Zvonit nevejlivo|Звонить невежливо
+Zvukov
+Абсурд Патриотического Бунта
+авторефераты
+Автоспорт
+Автостопом по фазе сна
+Ада
+Александр Шеваловский
+Алексей Летуновский
+Алексей Осташев
+Алексей Понамарёв
+Алексей Чернышёв
+Алоэ
+Альбион
+альбом для рисования
+Амезарак
+Анальная Дисфункция Мозга
+Анастасия Спиридонова
+Ангел-Хранитель
+Англия
+Андрей Кустарёв
+Анна Ворфоломеева
+Ансамбль Христа Спасителя и Мать Сыра Земля
+АНТАЙТЛД
+Антон Лиссов
+АРКАДЬЮШКА
+Асферикс
+Бадди Психолли
+Бакурли
+Бандерлоги
+Барон
+Б.А.У.
+Берег Ялты
+Беспокойник
+Библиотека Просперо
+Билли Рубин
+Бледный
+БЛИЗКИЕ КОНТАКТЫ
+БОДИ
+Боевые колесницы Херсонеса
+Борис Чистый
+Братство Бобра
+Бритвы
+Брӱкс
+Будни
+Бумажные Тигры
+В Космос Верят!
+В Сраку Громадську Думку
+Валентин Флуоксетин
+Варххорн
+Варяг
+Ваянг
+Велеслава
+Вельд
+Веретрагор
+весна весна
+Вещие Ослы
+ВИА Думчино
+Виконт
+Владимир Ханутин
+Внезапный Сыч
+Вой
+Волны гасят ветер
+Волчий Источник
+Вперше Чую
+вроде родя
+Вудуъ
+Вывороть
+Выставка Дисторшн
+гардия
+Гевал
+Гекльберри
+Георг Кристалл
+Глаза Говорят Обратное
+Глюкі
+Гніт
+Говор Зорь
+Годы Спустя
+Голос Спадщини
+Голубые береты
+Горечь
+Граф Дракула
+Гробовая Доска
+Грома Глас
+Громоверж
+Группа «Тигры»
+Группа ГЗ
+группа грачь
+Группа НАШИ
+Группа Хмурый
+Гуцули
+даша онзероад
+ДВА ПЛЮС
+Девочки Не Хотят
+Девушка школьника
+День Триффидов
+Дефенестрація
+Джазус Крест
+Дивергентный Отряд
+Дисплей
+ДК Посторонних
+Дмитрий Владимирович Горелов
+Дмитрий Шагин
+До Востребования
+дождливый гражданин
+Дом Гнева
+Древород
+Дрём
+Дрыгва
+Дурная Кровь
+Дьяволиада
+Діма Корс
+Евгений Чичерин
+Еділ Хусаинов
+Жарок
+Женская Болезнь
+женская дисгармония
+Живые Журналы
+Заводь
+Загреб
+Зазеркалье
+Зарево
+Захряпа
+Зацикленность
+Звёзды
+злодей
+Зодчие
+Зубы
+Иван Васильев
+Игольчатый смех
+Игорь Ганькевич
+Игорь Куприянов
+Изжога
+Измор
+Изморозь
+ИЛ
+Импала
+Иной мир
+Инсургент
+Исходный Разрыв
+Кадия
+кадо
+Казённый унитаз
+КАКБЭ.
+Карамельный Узник
+Карданный вал
+Карма-пхала
+Кафе
+Каширский Кот
+КГБ
+Колдстрим
+Коллапс
+Колчак
+Колыбель Мэри Син
+Конторные
+Король Бород
+Космический Тюлень
+Кофе
+Кошка Сашка
+Крамола
+Крапива
+Красные Звёзды
+Кремация Бонифация
+Крылья
+ксюшенька.
+Кузя Уо И Христосы На Паперти
+Культура Раны
+Курс Кая
+Ламия
+Ленточка
+леша ипотекин
+Лешимрев
+Ливень
+Лидокаин
+лиз шерман
+липсум
+Лоскутник
+Луноход
+Людоед
+ЛЮТИК
+Лявоны
+Лінія Маннергейма
+Манагер и Опизденевшие
+Мария Архипова
+Матушка-Гусыня
+мать адреналин
+Меланхолиум
+Мелкор
+Мерзость
+Метка Каина
+Митьки
+Михаил Жидких
+мне стал мал мой зеленый свитер
+молчание
+Морок
+Мразь
+Мракобесы Весны
+МУТЬ
+мысли о содеянном
+Навь
+Надрыв
+Нате!
+Научный Сотрудник
+недоверие
+Нежеголь
+некондиция
+Неоновое Порно
+Неромантика
+несогласие
+Нечисть
+нож улыбочка
+Нокаут
+Ночная Трость
+НОЧЬ НАД МИРОМ
+Нюанс
+ОБРАЗ
+Озем
+Олександр Сидоренко
+Оловянные солдатики
+Оптимальный Вариант
+Оптимизм
+Остерегайтесь Подделок
+Отець
+ОТРУТА
+П/Н
+Павкашавет бантут
+Пангур Бан
+ПАНЕЛИЗМ
+Панк жлоб рок банда СГ (Сектор Газа)
+Панк Фракция Красных Бригад
+Партия безвластия
+Пацанский рэпчик до слёз
+Петля
+Пир Во Время Чумы
+Пирятин
+Побег
+ПОВЕДЕНИЕ ДВОЙКА
+Погост
+Пограничное состояние
+Поезд Родина
+Пожар в морге
+Пожары Пожары
+Позоры
+Покруч
+Полночь
+Полярная Сова
+Пора Кончать
+Последнее сопротивление
+последний вздох жако
+Последняя Вечеринка
+Поцелуй Бомжа
+ППВК
+Праздник
+предки отстой!
+примара
+принцесса шиповника
+Притон
+Проверочная линейка
+Провода
+проезд Чехова
+Прохор Алексеев
+Птица Си
+Пушпака
+Пятна Роршаха
+Радиоактивный Покемон
+раёк
+Райт
+Рассвет
+Рассол
+Реанимация
+Река
+Ретрием
+Ритуальные Услуги
+Рождение Ветра
+Рок-штат
+Русская Беспредметность
+Русский футбол
+Сабака
+Самі Свої
+Сантезия
+Свинопад
+Сергей Скачков
+Сергій Кузьмінський
+Сердце дурака
+Силуэт тишины
+Сильвер
+Симаргл
+Сказ
+Скверна Линия
+Скелеты в шкафу
+Скума
+Смерть команде Кусто
+Смута
+Со мною вот что
+Собачье сердце
+СОСЕДИ СТЕРПЯТ
+Союз
+Спал Не Боясь Снов
+спуск в тсж
+срокгордости
+Стабильность
+СТАРУХА
+СтатуС
+Стелла
+Страта
+Стыд
+Сумерки Человечества
+суперпозиция
+Сыны Грома
+Сільські Бидлюки
+Січгарт
+Твоё далеко
+твой тайный дневник
+Тело Раи
+ТёмныЙ МельниК
+Теория Хаоса
+Тёплая трасса
+Тетяна Труш
+Техногенетика
+Тимур Валеев
+Тихие улицы Греты Гарбо
+Тишь
+Только Последний День
+Топь
+Трутні
+Тяжёлый день
+Фиорд
+Фланелевая Рубашка
+Флорист
+Форт Росъ
+Хаш
+Хвиля Відчаю
+Хламида
+Хозяин снов
+Хозяйственное Мыло
+хороший день
+ЦВЕТНЫеСНЫ
+Цвіт кульбаби
+Церковь Детства
+Цыганята и Я с Ильича
+Черноплодь
+ЧёртоИван
+Чертополох
+Четвёртый Дуст
+Чокнутый Пропеллер
+шарм сс
+Штрих
+Шум останнього вітру
+Шуми
+шумные и угрожающие выходки
+Шумы Штормовых Широт
+Ыве Перфоратор
+Эйприл О'Нил
+Экзистенция
+Экстремист
+Электровишня
+Элессар
+эпатажность
+Эпос
+Эхо Тишины
+Я это уже видел
+Ять
+√|square root|zlomstr

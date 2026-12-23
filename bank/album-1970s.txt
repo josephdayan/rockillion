@@ -6,7 +6,7 @@ source: MusicBrainz, Wikidata (scripts/catalogue)
 A Night at the Opera
 The Dark Side of the Moon|The Dark Side Of The Moon (50th Anniversary)|The Dark Side Of The Moon (2011 Remastered Version)|The Dark Side of the Moon - Immersion Box Set|The Dark Side Of The Moon (Twentieth Anniversary Edition)
 The Wall|The Wall (DTS)|The Wall: Immersion Edition Promotional Sampler
-[Led Zeppelin IV]|ZoSo|Four Symbols|The Fourth Album|Runes
+Led Zeppelin IV|ZoSo|Four Symbols|The Fourth Album|Runes
 Paranoid|Paranoid - Remaster 2009|Paranoid (Remastered 2009)|Solid Gold Black Sabbath|Paranoid (Remastered)|Paranoid (2009 Remastered Version)|Paranoid (Digipak)
 Rumours|Rumours [35th Anniversary Edition]
 Hotel California|Hotel California (40th Anniversary Expanded Edition)

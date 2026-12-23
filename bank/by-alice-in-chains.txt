@@ -1,0 +1,147 @@
+prompt: Name a song by Alice in Chains.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Would?|Would (Chopped Not Slopped)
+Man in the Box|Man in the Box (Chopped Not Slopped)|Man in the Box (jam)
+Them Bones|Them Bones (Chopped Not Slopped)
+Rooster|Rooster (Chopped Not Slopped)
+No Excuses|No Excuses (Chopped Not Slopped)
+Down in a Hole|Down in a Hole (Chopped Not Slopped)
+Nutshell|Nutshell (Chopped Not Slopped)
+[2]
+Bleed the Freak
+Angry Chair|Angry Chair (Chopped Not Slopped)
+Sea of Sorrow|Sea of Sorrow (Reshoot)
+Heaven Beside You|Heaven Beside You (Chopped Not Slopped)
+Again|Again (Chopped Not Slopped)
+Junkhead|Junkhead (Chopped Not Slopped)
+Hate to Feel|Hate to Feel (Chopped Not Slopped)
+We Die Young
+Love, Hate, Love|Love Mate Love
+Dam That River|Dam That River (Chopped Not Slopped)
+It Ain't Like That
+Sickman|Sickman (Chopped Not Slopped)
+God Smack|God Smack (Chopped Not Slopped)
+Put You Down
+Sunshine
+Dirt|Dirt (Chopped Not Slopped)
+Grind|Grind (Chopped Not Slopped)
+Real Thing|The Real Thing
+[3]
+Got Me Wrong|Got Me Wrong (Chopped Not Slopped)
+Your Decision
+What the Hell Have I
+Brother|Brother (Chopped Not Slopped)
+Rain When I Die|Rain When I Die (Chopped Not Slopped)
+Get Born Again
+A Looking in View
+Check My Brain
+Over Now
+Killing Yourself
+Voices|Voices (Chopped Not Slopped)
+Queen of the Rodeo
+A Little Bitter
+Black Gives Way to Blue
+Frogs
+Hollow
+Stone
+I Stay Away|I Stay Away (Chopped Not Slopped)
+Fear the Voices
+Confusion
+I Can't Remember
+God Am
+Chemical Addiction
+Killer Is Me
+Don't Follow|Don't Follow (Chopped Not Slopped)
+Lesson Learned
+Never Fade
+Rainier Fog
+Right Turn|Right Turn (Chopped Not Slopped)
+So Far Under
+The One You Know|The One You Know (Chopped Not Slopped)
+Acid Bubble
+Brush Away
+Suffragette City
+Died
+Phantom Limb
+All I Am
+Am I Inside|Am I Inside (Chopped Not Slopped)
+Deaf Ears Blind Eyes
+Drone
+Fly
+Head Creeps
+I Know Somethin (Bout You)|I Know Somethin
+Love Song|Love Song (Chopped Not Slopped)
+Maybe
+[5]
+Sludge Factory
+[4]
+Ain't Like That
+All Secrets Known
+Another Brick in the Wall
+Another Hell
+(another tease)
+Barracuda
+Bite the Bullet
+Breath on a Window
+Can't Have You Blues
+Choke
+Credits
+Death Trap
+Duty Free|Duty Free (Bleed the Freak)
+Excerpts From: Sea of Sorrow, Bleed the Freak, Sunshine
+Fairies Wear Boots
+Fairytale Love Story
+Fuck You, Fuck You, Where's My Dick?
+Heartbreaker
+Home Video Footage #1
+Home Video Footage #10
+Home Video Footage #2
+Home Video Footage #3
+Home Video Footage #4
+Home Video Footage #5
+Home Video Footage #6
+Home Video Footage #7
+Home Video Footage #8
+Home Video Footage #9
+Hung on a Hook
+I Can't Have You Blues
+I Don't Care Anymore
+Iron Gland
+Kashmir
+KING 5 Documentary
+King of the Kats
+Lab Monkey
+Last of My Kind
+Lip Lock Rock
+Low Ceiling
+Lying Season
+Nothin' Song
+Over the Bridge
+Pretty Done
+Private Hell
+Program Start
+Red Giant
+Rotten Apple|Rotten Apple (Chopped Not Slopped)
+Scalpel
+Screwing Around
+Shame in You
+So Close
+Social Parasite
+Survival of the Fittest
+Survival of the Fittest + Would
+Sweet Home Alabama (tease)|Sweet Home Alabama
+Swing on This|Swing on This (Chopped Not Slopped)
+Take Her Out
+Tears
+The Devil Put Dinosaurs Here
+There's No Time
+This Is Mongol (Warrior Souls)|This Is Mongol
+Twist of Cain (Another Tease)|Twist of Cain
+Under the Hill
+Whale & Wasp|Whale & Wasp (Chopped Not Slopped)
+Whatcha Gonna Do
+When the Sun Rose Again

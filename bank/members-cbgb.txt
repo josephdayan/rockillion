@@ -1,0 +1,43 @@
+prompt: Name a past or present member of the Ramones, Blondie, Talking Heads or Television.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Deborah Harry|D.Harry|Debbie Harry
+David Byrne|D Byrne|David Bryne
+Joey Ramone|Jeffrey Ross Hyman|Jeffrey Hyman
+Dee Dee Ramone|Dee Dee Ramone I.C.L.C.
+Johnny Ramone|John Cummings
+Tommy Ramone
+Tina Weymouth|Martina Weymouth|Martina Michèle Weymouth
+[2]
+Clem Burke|Clement Burke|Clement Anthony Bozewski
+Tom Verlaine
+Ivan Král|Ivan Kraal
+C.J. Ramone
+Chris Stein|C.Stein
+Chris Frantz|Christopher Frantz|Charlton Christopher Frantz
+Richard Lloyd
+Jerry Harrison|J Harrison|Jeremiah Griffin Harrison|Harrison Jerry
+Fred Smith
+Gary Valentine
+Jimmy Destri|James Destri|James Desdri|Jimmy Desdri
+[3]
+Adrian Belew|Andrian Belew|Robert Steven Belew
+Billy Ficca
+Jimmy Rip
+Frank Infante|Frank William Infante
+Nigel Harrison|Nigel Douglas Harrison
+Matt Katz-Bohen|Matthew Jeremy Katz-Bohen
+Tommy Kessler
+Leigh Foxx
+Billy O'Connor
+Elvis Ramone
+Marky Ramone
+Paul Carbonara
+Richie Ramone
+Lynn Mabry
+[5]
+Richard Hell|Richard Meyers
+[4]

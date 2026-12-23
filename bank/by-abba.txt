@@ -1,0 +1,246 @@
+prompt: Name a song by ABBA.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Mamma Mia|Mama Mia|Mamma Mia (split screen)|Mamma Mia! (Playback)
+Dancing Queen|Dacing Queen|Dancing Queen (split screen)
+Waterloo|Waterloo (Eurovision Song Contest preview performance, SVT)|Waterloo (Jive 43)|Waterloo (Melodifestivalen performance I, SVT)|Waterloo (Melodifestivalen performance II, SVT)|Waterloo (incomplete)
+Fernando
+Take a Chance on Me|Take a Chance on Me (Star Parade, ZDF)
+The Winner Takes It All|The Winner Takes It All (Ausschnitt)|The Winner Takes It All (split screen)
+Chiquitita|Chiquitita (Music for UNICEF)|Chiquitita (300 Millones, TVE)|Chiquitita (Aplauso, TVE)|Chiquitita (EPDR)|Chiquitita (English)|Chiquitta
+Super Trouper
+Gimme! Gimme! Gimme!|Gimme Gimme Gimme (Maurice West Bootleg)|Gimme Gimme Gimme (unofficial Kygo remix) (etended)|Gimme! Gimme! Gimme! (A Man After Midnight) (split screen)|Gimme! Gimme! Gimme! (Dendix bootleg)|Gimme, Gimme, Gimme (A Shemale at Midnight)
+[2]
+Ring Ring|Ring Ring (Bara Du Slog En Signal)|Ring Ring (Spotlight, ORF)
+Does Your Mother Know
+So Long
+Rock Me
+Thank You for the Music
+Summer Night City|Summer Night City (1)
+Knowing Me, Knowing You
+The Name of the Game|The Name of the Game (ABBA Special, TBS)
+I Have a Dream
+Eagle
+Lay All Your Love on Me|Lay All Your Love on Me (EPR)
+Voulez-vous|Voulez-vous (A-Trak Bootleg)
+Hole in Your Soul|Hole in Your Soul (EPDR)|Hole on Your Soul
+I Do, I Do, I Do, I Do, I Do
+One of Us
+When I Kissed the Teacher
+Money, Money, Money|Money, Money, Money (split screen)
+On and On and On
+[3]
+Hasta Mañana
+Our Last Summer
+The Day Before You Came
+Happy New Year|Happy New Year (SVT)
+Honey Honey|Honey, Honey (Disco, ZDF)|Honey, Honey (Ein kessel buntes, fernsehen der DDR)|Honey, Honey (Spotlight, ORF)
+SOS
+When All Is Said and Done
+Tiger
+The Way Old Friends Do
+Love Isn't Easy|Love Isn't Easy (but It Sure Is Hard Enough)
+Under Attack
+International Sleeve Gallery
+Why Did It Have to Be Me
+One Man, One Woman|One Man on Woman
+Like an Angel Passing Through My Room
+Rock'n Roll Band|Rock 'n' Roll Band|Rock'n'Roll Band
+Bang-a-Boomerang
+I've Been Waiting for You
+If It Wasn't for the Nights|If It Wasn't for the Night
+That's Me
+Arrival
+Dum Dum Diddle
+Head Over Heels|Head Over Heals
+Intermezzo No. 1|Intermezzo No.1
+Kisses of Fire
+I'm a Marionette
+Angeleyes|Angel Eyes
+Felicidad|Felicidad (Happy New Year)
+Gracias Por La Música
+Me and I
+People Need Love|People Need Love (VI I Femman, SVT)
+Two for the Price of One|Two for the Price of One (Dick Cavett Meets ABBA)
+As Good as New
+Dance (While the Music Still Goes On)|Dance
+Estoy Soñando
+Gonna Sing You My Lovesong
+I Wonder (Departure)|I Wonder
+I'm Still Alive
+Just Like That|Just Like That (1)|Just Like That (2)
+King Kong Song
+Move On
+My Love, My Life
+My Mama Said
+Slipping Through My Fingers|Slipping Through My Fingers (Dick Cavett Meets ABBA)
+Andante, Andante
+[5]
+The Visitors|The Visitors (Crackin' Up)
+[4]
+ABBA in America, May 1978 (Rapport, SVT)|ABBA in America, May 1978
+ABBA in Australia (television special)|ABBA in Australia
+ABBA in London, February 1978
+ABBA in London, November 1976
+ABBA in London, November 1982
+ABBA in Stockholm, November 1982 (Nöjesmaskinen, SVT)|ABBA in Stockholm, November 1982
+ABBA in Switzerland
+ABBA Mania Odd Mix
+Abba Megamix
+ABBA Minimix
+ABBA on German TV (Show Express, ZDF)|ABBA on German TV
+ABBA on Tour in 1977 (Rapport, SVT)|ABBA on Tour in 1977
+ABBA - The Album Television Commercial I (UK)|ABBA - The Album Television Commercial I
+ABBA - The Album Television Commercial II (Australia)|ABBA - The Album Television Commercial II
+ABBA - The History (documentary)|ABBA - The History
+ABBA - The Video
+Abbacadabra Mix
+ABBA's 1976 Success - News Report (Rapport, SVT)|ABBA's 1976 Success - News Report
+ABBA's Greatest Mix (1)|ABBA's Greatest Mix|ABBA's Greatest Mix (2)
+Águila
+Åh, vilka tider
+Al andar
+Another Town, Another Train
+Arrival Television Commercial I (UK)|Arrival Television Commercial I
+Arrival Television Commercial II (UK)|Arrival Television Commercial II
+Baby
+Behind the Scenes 1978
+Besos de fuego (Kisses of Fire)|Besos de fuego
+Björn
+Bumblebee
+Burning My Bridges
+Cassandra
+Conociéndome, Conociéndote
+Crazy World
+Crying Over You
+¡Dame! ¡Dame! ¡Dame!
+Dance Megamix 2000
+Dancing Queen Recording Session (Mr Trendsetter, SVT)|Dancing Queen Recording Session
+Dirty Dancing Megamix
+Dirty Money
+Disillusion
+DJ Polar Remix
+DJ Skye Brooks
+Don't Shut Me Down
+Dream World
+Elaine
+En Hälsning Till Vara Parkarrangörer
+Every Good Man
+Free as a Bumble Bee
+From a Twinkling Star to a Passing Angel (demos)|From a Twinkling Star to a Passing Angel
+Gammal fäbodpsalm
+Get on the Carousel
+Gimme Darkness
+Gimme Gimme
+Gimmie Gimmie Gimmie
+Givin' a Little Bit More
+Greatest Hits
+Greatest Hits, Volume 2: Television Commercial I
+Greatest Hits, Volume 2: Television Commercial II
+Hamlet III, Part 1
+Hamlet III, Part 2
+Happy Christmas From the Stars
+Happy Hawaii|Happy Hawaii (Fremantle Media)
+Happy New Year 2009
+Happy New Year / Andante, Andante
+Happy New Year vs The Perfect Year
+He Is Your Brother
+Hej Gamle Man!
+Here Comes Rubie Jamie
+Hey Hey Helen
+Hey Musikant
+Hovas Vittne
+I Am an A
+I Am Just a Girl
+I Am the City
+I Can Be That Woman
+I Let the Music Speak
+I Saw It in the Mirror|I Saw in the Mirror
+I Still Have Faith in You
+It Wasn't for the Night
+Jag Är Blott En Man
+Just a Notion
+Keep an Eye on Dan
+La reina del baile
+Lay All Your Love
+Little Things
+London Wembley Arena
+Love Has It's Ways
+Lovelight|Love Light
+Lovers
+Made in Sweden - For Export (SVT)|Made in Sweden - For Export
+Mamma Mia vs Does Your Mother Know (Does Your Mother Mamma Mia)|Mamma Mia vs Does Your Mother Know
+Man in the Middle
+Man Vill Ju Leva Lite Dessemellan
+Me and Bobby and Bobby's Brother
+Mega Mix
+Merry-Go-Round
+Midnight Special
+National Advertisement
+Nina, Pretty Ballerina|Nina, Pretty Balerina
+No Doubt About It
+No Hay A Quien Culpar
+Not Bad at All
+Ode to Freedom
+Ojos de ángel (Angel Eyes)|Ojos de ángel
+On Top of Old Smokey
+One Way Love (EPDR)|One Way Love
+Opus 10
+Pick a Bale of Cotton
+Please Change Your Mind
+Polar Xmas Megamix
+Put On Your White Sombrero
+Recording ABBA - The Album (Gomorron Sverige, SVT)|Recording ABBA - The Album
+Reina danzante
+Rikky Rock'n'Roller
+Ring Ring Revealed (Låtarna som förändrade musiken, UR)|Ring Ring Revealed
+Rubber Ball Man
+S O S
+¿Sábe tu madre? (Does Your Mother Know?)|¿Sábe tu madre?
+Sang till Gorel
+Sang till Gudrun
+Santa Rosa
+Scaramouche
+Se Me Está Escapando
+She's My Kind of Girl
+Should I Laugh or Cry
+Sitting in the Palmtree
+Slipping Through Your Soul
+Soldiers
+Super Trouper TV Commercial 1 (UK)|Super Trouper TV Commercial 1
+Super Trouper TV Commercial 2 (UK)|Super Trouper TV Commercial 2
+Super Trouper TV Commercial I (UK)|Super Trouper TV Commercial I
+Super Trouper TV Commercial II (UK)|Super Trouper TV Commercial II
+Suzy Hang Around
+Swedish Polka
+Take a Chance
+Tan bueno como nuevo (As Good as New)|Tan bueno como nuevo
+That's Me 2016
+The Best of ABBA
+The Day Before
+The History
+The King Has Lost His Crown
+The Last Video
+The Piper
+The Queen and I (Dancing Queen)|The Queen and I
+The Singles - The First Ten Years TV Commercial I (UK)|The Singles - The First Ten Years TV Commercial I
+The Singles - The First Ten Years TV Commercial II (Australia)|The Singles - The First Ten Years TV Commercial II
+The Visitors TV Commercial I (UK)|The Visitors TV Commercial I
+The Visitors TV Commercial II (Australia)|The Visitors TV Commercial II
+There's a Little Man
+Tiveds Hambo
+Tropical Loveland
+"Ultimate ABBA!" (1)|"Ultimate ABBA!"|"Ultimate ABBA!" (2)
+Under My Sun, Part 1
+Under My Sun, Part 2
+Va todo al ganador
+Välkommen Till Världen
+Watch Out
+Wer im Wartesaal der Liebe steht
+What About Livingstone
+When You Danced With Me
+Words and Music (Documentary)|Words and Music
+You Owe Me One

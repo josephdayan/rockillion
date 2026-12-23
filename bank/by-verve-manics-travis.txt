@@ -1,0 +1,801 @@
+prompt: Name a song by the Verve, Manic Street Preachers or Travis.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Bitter Sweet Symphony|Bittersweet Symphony
+If You Tolerate This Your Children Will Be Next|If You Tolerate This Your Children Will Be the Next|If You Tollerate This Your Children Will Be Next|If You Tolorate This Your Children Will Be Next
+The Drugs Don't Work|Drugs Don't Work
+A Design for Life|A Design for Live|Design for Life
+Lucky Man|Lucky Man (Happiness More or Less)
+Sonnet
+Why Does It Always Rain on Me?
+Sing|Sing (RTL)
+[2]
+Motorcycle Emptiness|Motorcycle Emptiness (Stealth Sonic Orchestra soundtrack)|Motorcycle Emptiness (Top of the Pops)
+You Love Us|You Love Us (Columbia version) (official video)|You Love Us (Heavenly version) (official video)|You Love Us (Top of the Pops)|You Love Us (full)
+Motown Junk
+You Stole the Sun From My Heart
+Australia|Australia (Stephen Hague production)
+Everything Must Go|Everything Must Go (Stealth Sonic Orchestra soundtrack)
+Ocean Spray
+The Everlasting|Everlasting|The Everlasting (Deadly Avenger's Psalm 315)
+Side
+The Masses Against the Classes|Masses Against the Classes
+Kevin Carter|Kevin Carter (Stealth Sonic Orchestra Soundtrack)|Kevin Carter (Busts Loose)
+Roses in the Hospital
+Your Love Alone Is Not Enough
+Slash 'n' Burn
+From Despair to Where
+Tsunami
+Turn
+History|History (Brixton Academy 16.01.98)
+On Your Own|On Your Own (Washington DC 9.30 Club)
+She Is Suffering|She Is Suffering (Butt Naked)|She Is Suffering (MTV Most Wanted)
+Driftwood
+Love Is Noise|Love Is Noise (Death Metal Disco Scene Dub)
+La Tristesse Durera (Scream to a Sigh)|La Tristesse Durera|La Tristessa Durera (Scream to a Sigh)|La Tristessa Durera|La Tristessa Durera (Scream to Sigh)
+Little Baby Nothing
+[3]
+Writing to Reach You
+So Why So Sad
+Slide Away|Slide Away (Manchester Academy 11.08.97)
+This Is Music|This Is the Music
+Autumnsong|Autumn Song
+Stay Beautiful
+Let Robeson Sing
+Yes|Yes (Glastonbury Festival '94)|Yes (live) (explicit)|Yes (new film)
+Gravity Grave
+Come On|Come On (Washington DC 9.30 Club)
+Revol|Revol (Previously Unreleased)|Revol (Reading Festival '94)
+All I Want to Do Is Rock
+Flowers in the Window|Flowers in the Window (Final Show of Man Who Tour 10-5-00)
+Life's an Ocean|Life's an Ocean (Washington DC 9.30 Club)
+This Is Yesterday
+There by the Grace of God
+4st 7lb|4st 7lb (MTV Most Wanted)|4st 7lbs
+Found That Soul
+P.C.P.|P.C.P. (Butt Naked)
+The Rolling People|Rolling People|The Rolling People (Washington DC 9.30 Club)
+As You Are
+Space and Time
+Suicide Alley
+She's A Superstar
+No Surface All Feeling
+U16 Girls|U 16 Girls
+Empty Souls
+Life Becoming a Landslide
+The Love of Richard Nixon
+Re-Offender
+Closer
+A Man Called Sun|Man Called Sun|A Man Called Sun (New York 29.10.92)
+Repeat|Repeat (Stars and Stripes)|Repeat (UK)|Repeat (new film)
+Small Black Flowers That Grow in the Sky
+Happy
+More Than Us
+Blue
+Die in the Summertime
+Love's Sweet Exile
+Of Walking Abortion
+Velvet Morning
+Weeping Willow
+Coming Around
+Indian Summer
+Archives of Pain
+Enola/Alone
+Last Train
+Raindrops Keep Falling on My Head
+So Sister
+Suicide Is Painless
+Rather Be
+The Beautiful Occupation|Beautiful Occupation
+A New Decade|A New Decade (Washington DC 9.30 Club 03.11.97)|New Decade
+Catching the Butterfly
+Crucifix Kiss
+Good Feeling
+Ifwhiteamericatoldthetruthforonedayit'sworldwouldfallapart
+Mausoleum
+Pipe Dreams
+The Intense Humming of Evil
+[5]
+Faster|Faster (Butt Naked)|Faster (Glastonbury Festival '94)
+[4]
+12th Memory
+"20"
+3 Miles High
+3 Times and You Lose
+3 Ways to See Despair
+30-Year War
+4 Lonely Roads
+6 O'Clock
+A Billion Balconies Facing the Sun
+A Different Room
+A Ghost
+A Little Bit of Love
+A Little Bit of Soul
+A Million Hearts
+A Northern Soul|Northern Soul
+A Nothern Soul
+A Secret Society
+A Song for Departure
+A Song for the Sadness
+A Soundtrack to Complete Withdrawal
+A Vision of Dead Desire
+After Mark and Lard Go
+Afterending
+Afterglow
+Ain't Goin' Down
+Alien Orders/Invisible Armies
+Alive|Alive (Stripped)
+All Alone Here
+All Fall Down
+All I Wanna Do Is Rock
+All in the Mind
+All Is Vanity
+All Night Long
+All of the Places
+All or Nothing
+All the Young Dudes
+All Ways Are Maybes
+All We Make Is Entertainment
+Already There
+Always/Never
+Ancient Train
+Animals
+Anniversary
+Anorexic Rodin
+Another Guy|Another Guy (video)
+Another Invented Disease
+Antarctic
+Anthem for a Lost Cause
+Anti-Love
+Antisocialmanifesto
+Appalachian Springs
+Are Mothers Saints
+As Holy as the Soil (That Buries Your Skin)|As Holy as the Soil
+Askew Road
+Auto-Intoxication
+Automatik Teknicolour
+Avalon
+Baby Elian
+Baby One More Time|Baby One More Time (VH1 Storytellers)
+Back in the Day
+Back on My Feet Again
+Bag Lady
+Ballad of the Bangkok Novotel
+Battleships
+Be My Baby
+Be Natural
+Beautiful
+Beautiful Bird
+Beautiful Mind
+Been a Son
+Before You Were Young
+Behave Yourself Baby
+Being Baptised|Being Baptised (official lyric video)
+Between the Clock and the Bed
+Big Chair
+Bitersweet Simphony (Radioactiva)|Bitersweet Simphony
+Bittersweet
+Bittersweet Pompeii
+Black & Blue
+Black Dog on My Shoulder
+Black Garden
+Black Holes for the Young
+Black Square
+Blank Diary Entry
+Blistered Mirrors
+Blue Flashing Light
+Blue on a Black Weekend
+Bonus Track
+Borderline
+Bored Out of My Mind
+Born a Girl
+Born to End
+Boxes
+Boxes & Lists
+Brainstorm Interlude
+Brake Lights
+Bright Eyes
+Bring Me Round
+Bring On the Dancing Horses
+Broken Algorithms
+Broken Mirror
+Broken Up Again
+Brushstrokes of Reunion
+Builder of Routines
+Buildings for Dead People
+Bus|Bus (Stripped)
+Butterflies
+Butterfly
+Caldey
+Called Sun
+Can't Take My Eyes Off You
+Cardiff Afterlife
+Cardiff Tramp
+Catching Butterflies
+Central Station
+Chance to Fail
+Chances
+Change My Life
+Charles Windsor
+Chic Dub
+Chinese Blues
+Christmas Kazoo Medly
+City in the Rain
+Close My Eyes
+Closer Musak
+C'mon People
+Colder
+Colt 45
+Columbo
+Combing My Hair
+Comfort Comes
+Commandments
+Complicated Illusions
+Concrete Fields
+Condemned to Rock 'n' Roll
+Country Song
+Crash and Burn
+Critical Thinking|Critical Thinking (official lyric video)
+Cuba Documentary
+Damn Dog
+Dance on Your Bones
+Days of Our Lives
+Dead Martyrs
+Dead Passive
+Dead Trees and Traffic Islands
+Dead Yankee Drawl
+Dear Diary
+Dear Stephen|Dear Stephen (official lyric video)
+Death of a Digital Ghost
+Decline & Fall|Decline & Fall (official lyric video)
+Deep Freeze
+Definition of Wrong
+Deleted Scenes|Deleted Scenes (official lyric video)
+Democracy Coma
+Destroy the Dancefloor
+Diapause
+Didn't My Lord Deliver Daniel
+Distant Colours|Distant Colours (lyric video)
+Distraction
+Distractions
+Divine Youth
+Dixie
+Donkeys
+Don't Be Evil
+Don't Be Shy
+Don't Let the Night Divide Us
+Door Closing Slowly
+Door to the River
+Doors Closing Slowly
+Dreaming a City (Hughesovka)|Dreaming a City
+Drive You Home
+Drug Drug Druggy
+Dying a Thousand Deaths
+Dying Breeds
+Dylan & Caitlin
+Eating Myself From Inside
+Echo Bass
+Elvis Impersonator: Blackpool Pier
+Emily
+Empty Motorcade
+Endless Life
+Enemy
+Engage With Your Shadow
+England Is a Bitch
+Epicentre
+Europa geht durch mich|Europa geht durch mich (Erol Alkan's Mesmerise Eins rework)|Europa geht durch mich (Erol Alkan's Mesmerise Zwei rework)
+Everyday Faces
+Everyone Knows/Nobody Cares
+Everything at Once
+Everything Must Go Manic Street Preachers
+Everything Will Be
+Evidence Against Myself
+Exclusive Documentary
+Eyes Wide Open
+Faceless Sense of Void
+Facing Page: Top Left
+Failure Bound
+Fall Out Boy
+Falling Down
+Fear of Motion
+Fearless Punk Ballad
+Feel
+(Feels Like) Heaven|Heaven
+Fell Running
+Ferris Wheel
+Fifty Pound Day
+Firefight
+First Republic
+Flowers in the Attic
+Foggy Eyes
+Follow the Light
+Forever Delayed
+Fragments
+Freed From Memories
+Friends
+Funky Jam (a.k.a. The Rolling People)|Funky Jam
+Funny Thing
+Further Away
+Futher Away
+Futurology
+Gaslight|Gaslight (Stripped)
+Generation Gap
+Generation Terrorists
+Generation Terrorists at the BBC - Band Explosion
+Generation Terrorists at the BBC - Rapido
+Generation Terrorists at the BBC - SNUB
+Get Up
+Ghost of Christmas
+Girls Just Wanna Have Fun
+Give Me Some Truth
+Glasnost
+Glastonbury Festival 2000, day 2: Pyramid Stage (Headline)|Glastonbury Festival 2000, day 2: Pyramid Stage
+Glastonbury Festival 2008, Day 3: Pyramid Stage (Headline)|Glastonbury Festival 2008, Day 3: Pyramid Stage
+Glory, Glory
+Go Buzz Baby Go
+Gold Against the Soul
+Golden Platitudes
+Good Day to Die
+Good for Nothing
+Good Time Girls
+Greatest Hits Video Montage
+Green Behind the Ears
+Grey Skies
+Groundhog Days
+Hanging On
+Happy Bored Alone
+Happy Ending
+Happy to Hang Around
+Hazelton Avenue
+Hazy Shade of Gold
+Hazy Shades of Gold
+Here Comes the Sun
+Here She Comes
+Here She Comes Again
+Heyday of the Blood
+Hibernation
+Hidden Days
+Hiding in Plain Sight
+High as a Kite
+Higher I Go
+Hillbilly
+His Last Elian
+His Last Painting
+Hit Me Baby One More Time
+Hold Me Like a Heaven
+Holding Patterns
+Home|Home (Stripped)
+Home Road Movie
+Hook
+Horses Under Starlight
+How Many Hearts
+I Don't Like Mondays
+I Don't Mean to Get High
+I Forget My Name
+I Hope That You Spontaneously Combust|I Hope That You Spontaneously Combust (Stripped)
+I Know the Numbers
+I Live to Fall Asleep
+I Love You Anyways
+(I Miss the) Tokyo Skyline|Tokyo Skyline
+I See Houses
+I See the Door
+I Think I Found It
+Idlewild
+If White America
+If You Tolerate This
+If You Tolerate This Then Your Children Will Be Next (fades out)|If You Tolerate This Then Your Children Will Be Next
+Ifwhiteamericawastotellthetruthforonedayitsworldwouldfallapart
+I'm Just a Patsy
+I'm Leaving You for Solitude
+I'm Not Working
+Imperial Bodybags
+In Between Days
+In Eternity
+Indefinitely
+Inky Fingers
+Interiors (Song for Willem de Kooning)|Interiors
+International Blue|International Blue (lyric video)
+Intertwined
+Into the Waves of Love
+Intravenous Agnostic
+It's All Gone
+(It's Not War) Just the End of Love|Just the End of Love
+It's So Easy
+J. Smith
+Jackie Collins Existential Question Time
+Jalfrezi
+Jeans Not Happening
+Jerusalem
+Johatsu
+Journal for Plague Lovers
+Journal for Plague Lovers (Optimo (Espacio) remix)|Journal for Plague Lovers (Optimo remix)
+Judas
+Judge Yourself
+Judge Yr'self|Judge Yr'self (video)
+Just a Kid
+Just Can't Be Happy
+Just the Faces Change
+Just to See You Move
+Killer Queen
+King Riff 2
+King Riff (a.k.a. This Is Music)|King Riff
+Kiss My Eyes for Eternity
+Kissing in the Wind
+Know Nothing
+Kodawari
+L.A. Times|L.A. Times (Stripped)
+La Tristessa Durerra - Chemical Brothers Mix
+La Tristessa (Scream To Sigh)|La Tristessa
+Lady Lazarus
+Last Christmas
+Last Exit on Yesterday
+Last Words
+Late Day Peaks|Late Day Peaks (official lyric video)
+Let the Damage Begin
+Let the Light Return
+Let's Go to War
+Let's Stay Together
+Leviathan
+Life & Soul of the Party
+Litany
+Little Gem
+Little Girl Lost
+Little Trolls
+Live It All Again|Live It All Again (Stripped)
+Liverpool Revisited|Liverpool Revisited (lyric video)
+Locust Valley
+Long Way Down
+Lord I Guess I'll Never Know
+Lord, I've Been Trying
+Lost Voices
+Love in a Make-Up Bag
+Love Letter to the Future
+Love Torn Us Under
+Love Will Come Through
+Lovely Rita
+Luv
+Ma Ma Soul
+Magnificent Time
+Major Force
+Make It 'Til Monday
+Make It Till Monday
+Making of Your Love Alone Is Not Enough Video
+Manorbier
+Marlon J.D.
+Masking Tape
+Mayakovsky
+Me and Stephen Hawking
+Me Beside You
+Melancholyme
+Methadone Pretty
+Mid-Life Krysis
+Midnight Sun
+Midsummer Nights Dreamin'
+Mirror Gaze
+Misguided Missile
+Miss Europa Disco Dancer
+Misty Morning June
+Modern Times
+Monkey Magic
+Montana/Autumn/78
+Monte Carlo
+Morning Comrades
+Mother
+Mover
+Moving|Moving (video)
+Mr Carbohydrate
+MSG
+Muhammad Ali
+My Brave Friend|My Brave Friend (official lyric video)
+My Drowning World
+My Eyes
+My Guernica
+My Guernica No 1
+My Last Chance
+My Little Empire
+Naked In New York City|Naked In New York City (Stripped)
+Name Games
+Nat West-Barclays-Midlands-Lloyds|Nat West-Barclays-Midlands-Lloyds (new film)
+Natwest - Barclays - Midlands
+Neon Wilderness|Neon Wilderness (Idea)
+Never Wanna See You Cry
+Never Want Again
+New Amsterdam
+New Art Riot|New Art Riot (in E Minor)
+New Shoes
+New York
+Nicky Wire REM Tribute
+Nina's Song
+No Cigar
+No Come Down
+No Jubilees
+No Knock on My Door
+No Love Lost
+No One Knows What It's Like to Be Me
+Nobody Does It Better
+Nobody Loved You
+Noise Epic
+Nostalgic Pushead
+Nothing Ever Happens
+Numb to No
+Numbness
+Oh Sister
+On My Wall
+One Before Dinner
+One Day
+One More for the Lovers
+One Night
+One Way to Go
+OneManMilitia|OneManMilitia (official lyric video)
+Only Molly Knows
+Open Your Eyes (It's Worth It)|Open Your Eyes
+Original Insanity
+Orwellian|Orwellian (official lyric video)
+Ostpolitik
+Out in Space
+Out of Time
+Out of Time Revival|Out of Time Revival (official lyric video)
+Paperclips
+Paradise City
+Parallel Lines
+Paralysed
+Patrick Bateman
+Peace the Fuck Out
+Pedestal
+Peeled Apples
+Penny Royalty
+Pennyroyal Tea
+People Give In
+People Ruin Paintings|People Ruin Paintings (official visualiser)
+Perfect Heaven Space
+Picturesque
+Poleaxed
+Postcards From a Young Man
+Practice Sessions
+Pretension/Repulsion
+Primitive Painters
+Prologue to History|A Prologue to History
+Q - Berti Vogts
+Q - Favourite Travis Song?
+Quarantine (In My Place Of)|Quarantine
+Quest for Ancient Colour
+Quicksand
+Quite Free
+R P McMurphy
+Radio 2 Live from St David's Hall
+Radio 2 Live in Hyde Park 2016
+Radio Song
+Raze The Bar|Raze the Bar (Stripped)
+Razorblade Beat
+Ready for Drowning
+Reason
+Red Rubber
+Red Sleeping Beauty
+Reminder
+Removables
+Rendition
+Repeat After Me
+(Reprise)
+Resistance Is Futile
+Resurrecting Wrong
+Rewind the Film
+Ring Out the Bell
+Rock and Roll Music
+Rock 'n' Roll Genius
+Rock 'n' (Salad) Roll|Rock 'n' Roll
+Rosebud
+Royal Correspondent
+R.P. McMurphy
+Running Out of Fantasy
+Safe
+Sailing Away
+Sarah
+Save the World
+Say Hello
+Screaming in Eloquence
+Sculpture of Man
+See It Like Sutherland
+See You in the Next One (Have a Good Time)|See You in the Next One
+Seek Bittersweet Symphony
+Selfish Jean
+Send Away the Tigers
+Sepia
+Sequels of Forgotten Wars
+Sex, Power, Love and Money
+She Bathed Herself in a Bath of Bleach
+She Sells Sanctuary
+She's So Strange
+Shock
+Shoeshine Girl
+Show Me the Wonder
+Sit and Wonder
+Sleepflower
+Sleeping With the N.M.E.
+Slide Show|Slideshow
+Slow Reflections/Strange Delays
+So Dead
+So It Goes
+Socialist Serenade
+Solitude Sometimes Is
+Some Kind of Nothingness
+Some Sad Song
+Something Anything
+Somewhere Else
+Song for the Lovers
+Song to Self
+Sorrow 16
+Sorrow Sixteen
+Soul Contamination
+South Pacific
+Space & Time: The Verve Documentary
+Space Oddity
+Spectators of Suicide
+Spent All Summer
+Stamped
+Standing on My Own
+Star Lover
+Star Sail
+Starlover
+Start Me Up
+Stay With Me
+Still Snowing in Sapporo
+Stormy Clouds
+Strangers on a Train
+Strip It Down
+Studies in Paralysis
+Summer Wind
+Sun-Glass Aesthetic
+Sunglass Aesthetic
+Suspicious Minds
+Sweet & Sour
+Sweet Child o' Mine
+Swing
+S.Y.M.M.
+Symphony dembow (Pobvio flip)|Symphony dembow
+Symphony of Tourette
+Tail of the Tiger
+Take the Skinheads Bowling
+T.E. Lawrence on a Bike
+Teenage 20/20
+Tennesse I Get Low
+Tennessee|Tennessee (I Get Low)
+The Ballad of J Smith
+The Big Screen
+The Cage
+The Connection
+The Convalescent
+The Crab
+The Day To Day
+The Descent (Pages 1 & 2)|The Descent
+The Distance
+The Drowners
+The Endless Plain of Fortune
+The Fear|Fear
+The Future Has Been Here 4 Ever
+The Future Has Been Here 4ever
+The Ghosts of Christmas
+The Girl From Tiger Bay
+The Girl Who Wanted to Be God|The Girl Who Wanted to Be God (Stephen Hague production)
+The Great Unknown
+The Humpty Dumpty Love Song|Humpty Dumpty Love Song
+The Instrumental
+The Last Laugh of the Laughter
+The Last Time I Saw Paris
+The Left Behind
+The Line Is Fine
+The Long Goodbye
+The Longest Day
+The Next Jet to Leave Moscow
+The Only Thing
+The Passing Show
+The River|River|The River (Stripped)
+The Score
+The Sea
+The Second Great Depression
+The Secret He Had Missed
+The Soulmates
+The Soulmates Archive Footage
+The Sound of Detachment
+The Sun, The Sea
+The Thaw Session
+'The Ultra Vivid Lament' Album Trailer
+The Urge for Going
+The Verve Bitter Sweet Symphony
+The View From Stow Hill
+The Vorticists
+The Weight
+The Year of Purification
+Theme From M*A*S*H (Suicide is Painless) (Top of the Pops)|Theme From M*A*S*H|Theme From M*A*S*H (Suicide Is Painless)
+Theme From M.A.S.H. (Suicide Is Painless)|Theme From M.A.S.H.
+These Dark Roads
+This Could Be My Moment
+This Girl's Got Nothing
+This Is the Day
+This Joke Sport Severed
+This Line Is Fine
+This Love
+This Sullen Welsh Heart
+This Time
+Three Steps
+Tied to the 90's|Ties to the 90s
+Time Ain't Nothing
+Tina Turner
+To Repel Ghosts|To Repel Ghosts (official visualiser)
+Together Stronger|Together Stronger (C'mon Wales)
+Tolerate
+Too Cold Here
+Tour Diary
+Track by Track
+Train in Vain
+Twenty
+Twilight
+UK Channel Boredom|UK Channel Boredom (Flexi disc)
+Umbrella
+Unbelievers
+Under My Wheels
+Under the Moonlight
+Underdogs
+Unseen Super Eight Montage
+Unstoppable Salvation
+Up the Junction
+Upfront
+Us Against You
+Used to Belong
+Valentine
+Valium Skies
+Valley Boy
+Velocity Girl
+Verve Are Rising
+Village Man
+Virginia State Epileptic Colony
+Virginia State Epileptic Society
+Virtual World
+Vision Blurred
+Vivian
+Voodoo Polaroids
+Wake Up Alone
+Walk Me to the Bridge
+Walking Down the Hill
+Walking in the Sun
+Warning Sign
+Wattsville Blues
+Waving at the Window
+We Are All Bourgeois Now
+We Are Monkeys
+We Her Majesty's Prisoners
+We Were Never Told
+Wednesday Madness
+Welcome to the Dead Zone
+What Happened to the Blue Generation
+What Will Come
+What's My Name
+When I'm Feeling Blue (Days of the Week)|When I'm Feeling Blue
+Whenever She Comes Around
+Where Have All the Good Things Gone
+Where Is the Love
+Where the Geese Go
+Where We Stand
+Where You Stand|Where You Stand (video)
+Whiskey Psychosis
+Who's Clean
+Wichita Lineman
+William's Last Words
+Winterlovers
+Working Class Hero
+Wrote for Luck
+Yeah Yeah Yeah Yeah
+You and Me
+You Bring Me Down
+You Don't Know What I'm Like
+You Know It's Going to Hurt
+You Stole the Sun
+You'll Never Walk Alone
+Your Love Alone
+Your Love Is Not Enough
+You're a Big Girl Now
+You're Tender and You're Tired
+Yourself
+You've Got to Hide Your Love Away

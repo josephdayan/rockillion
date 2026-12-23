@@ -1,0 +1,361 @@
+prompt: Name a song by Coldplay.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Clocks|Clocks (Into Midnight)|Clocks (Unknown Bootleg)|Clocks (clicktrack)
+Yellow|Yellow (Kcrw)
+The Scientist|Scientist|The Scientist (Kcrw)|The Scientist (Maarten de Jong Bootleg)|The Sientist
+Fix You
+Viva La Vida|Viva La Vida (Angel Manuel Rockin La Vida Rub)|Viva La Vida (Eddie Baez Club Anthem)|Viva La Vida (Fallen Kingdom - A Minecraft Parody)|Viva La Vida (The Dirty Funker dub)|Viva La Vida (Thin White Duke dub)|Viva la vida (iTunes)
+Paradise
+A Sky Full Of Stars|Sky Full of Stars|A Sky Full of Stars (Bombs Away Bounce bootleg)
+Something Just Like This|Something Just Like This (Quick mix) (clean)
+[2]
+In My Place|In My Place (Kcrw)|In My Place (Snippet)
+Trouble|Trouble (Kcrw)|Trouble (video)
+Every Teardrop Is a Waterfall|Every Teardrop Is a Waterfall (Coldplay vs. Swedish House Mafia)
+Talk|Talk (François Kevorkian dub)|Talk (FK dub)|Talk (making of the video)
+Shiver|Shiver (Jo Whiley Lunchtime Social)
+Speed of Sound
+Don't Panic|Don't Panic (video)
+Hymn for the Weekend|Hymn for the Week End
+God Put a Smile Upon Your Face|God Put a Smile on Your Face
+Princess of China
+Violet Hill|Violet Hill (The Dirty Funker dub)|Violet Hill (dancing politicians)
+Charlie Brown|Charly Brown
+Lost!
+Lovers in Japan
+Life in Technicolor ii|Life in Technicolor
+My Universe|My Universe (Coldplay X BTS)
+The Hardest Part|Hardest Part|The Hardest Part (piano)
+Christmas Lights
+[3]
+Hurts Like Heaven
+Strawberry Swing
+Atlas|Atlas (Lyric Video)
+Moses
+Politik|Politic
+Brothers & Sisters
+A Head Full of Dreams
+Everything's Not Lost|Everything Is Not Lost|Everything Not's Lost
+Ink|Ink (official fans' cut video)
+Let Somebody Go
+True Love
+Spies
+Adventure of a Lifetime|Adventure of a Lifetime (a cappella)
+Sparks
+White Shadows|White Shadows (Gabriel & Dresden Bootleg)
+Midnight|Midnight (Tiësto's Experimental Tech House Bootleg)
+Daylight
+Orphans
+One I Love|The One I Love
+Magic
+Square One
+What If
+Warning Sign|A Warning Sign
+Everglow
+High Speed
+See You Soon
+Always in My Head|Always in My Head (artwork animation)
+Us Against the World
+Lhuna
+A Rush of Blood to the Head|A Rush of Blood to the Head (Six Feet Under)
+Death and All His Friends
+Major Minus
+Amsterdam
+Birds
+Life Is for Living|Live Is for Living|Life Is for Living (new song)|Life Is for the Living
+We Never Change
+Miracles|Miracles (Someone Special)
+Higher Power|⦵ + Higher Power
+Bigger Stronger|Bigger Stronger (new song)
+Another's Arms
+Cemeteries of London
+Oceans
+Up With the Birds
+Glass of Water
+Low
+[5]
+Crests of Waves
+[4]
+1.36
+2000 Miles
+42
+A Hopeful Transmission
+A L I E N S
+A Love Affair
+A Message|Message
+A Message 2010
+A Rush to Vegas
+A Spell a Rebel Yell
+A Whisper
+Adventure of a Lifetime - live from Spotify London
+AETERNA|AETERNA (voice memo)
+afilmforthefuture - Trailer
+All I Can Think About Is You
+ALL MY LOVE|ALL MY LOVE (voice memo)
+All Your Friends
+Amazing Day
+Amor Argentina
+Angelsong
+Animals
+Arabesque
+Army of One
+Back on TV
+Barbie Girl
+Beautiful World
+Billie Jean
+Bitter Sweet Symphony|Bittersweet Symphony
+Biutyful
+Bloodless Revolution
+Blow
+Boys That Sing
+BrokEn|BrokEn (Reimagined)
+Can U Get Away
+Can't Get You Out of My Head
+Careful Where You Stand
+Champion of the World|Champion of the World (Reimagined)
+Change
+Chinese Sleep Chant
+Chris and Guy's first album
+(Chris chat #1)
+(Chris chat #2)
+(Chris chat #3)
+(Chris chat #4)
+Chris' first concert
+Christmas Lights - live from Spotify London
+Church
+Clock
+Clocks Clarity
+Clocks/Relojes
+Clocks vs. Raise Your Hands
+Clocks vs Stand Up Tall
+Closing Credits
+Coldplay: NPR Music Tiny Desk Concert
+Coldplay wants fireworks
+Coloratura
+Colour Spectrum
+Copy Control
+Credits
+Cry Cry Cry|Cry Cry Cry (Reimagined)
+D
+Daddy
+Data
+Day 'n' Nite
+De música ligera
+Death Will Never Conquer
+DJ Talk|DJ Talk (Interval)
+Don't Let It Break Your Heart
+Drinks on me
+E
+Easy to Please
+Èkó
+End Credits
+Eppure sentire (Un senso di te)|Eppure sentire
+Ever Lost
+Everglow - live from Spotify London
+Every Teardrop
+Every Thunderstruck Is a Waterfall With No Limits
+Everyday Life
+Extra
+Family Tree (Head Full of Dreams)|Family Tree
+Famous Old Painters
+Feels Like I'm Falling in Love|feelslikeimfallinginlove|feelslikeimfallinginlive
+Find out where they first worked
+First Steps
+Flags
+Fly On
+Follow Every Teardrop
+For You|For You (new song)
+Forever La Vida
+Forever, Whatever
+Fun
+G
+G O D = L O V E
+Ghost Story
+Glastonbury 2016: Pyramid Stage (Sunday Headline)|Glastonbury 2016: Pyramid Stage
+God Put a Smile
+Gold in Them Hills
+Gonna Get it Right
+GOOD FEELiNGS|GOOD FEELiNGS (voice memo)
+Goodbye and Goodnight
+Gravity
+Green Eyes
+Green Eyes, Mooie Ellebogen
+Guns
+Harmless|Harmless (new song)
+Have Yourself a Merry Little Christmas
+Have Yourself a Merry Little Xmas
+Have Yourself a Mlc
+Hell Yeah
+Help Is
+Help Is Round the Corner|Help Is Round the Corner (new song)
+Here Comes the Sun
+Heroes
+High and Low
+How Coldplay discovered music
+How You See the World
+How You See the World No. 2
+Humankind
+Hungry Heart
+Hunting High and Low
+Hustling
+Hypnotised
+i Am A Mountain
+I Bloom Blaum
+I Ran Away
+I See You Soon
+iAAM|iAAM (voice memo)
+Idiot
+If Death Will Ever Conquer Me
+Imposters?
+In Bloom Blaum
+In the Sun
+Interlude: Ik Hou van Jou
+Intermission 1
+Intermission 2
+Intermission 3
+Intermission 4
+Intermission 5
+Jupiter|JUPiTER (voice memo)
+Kaleidoscope|Kaleidoscope (Vampire Symphony)
+L
+Ladder to the Sun|Ladder in the Sun
+Legends
+Lips Like Sugar
+Live
+Live at Worthy Farm
+Live Forever
+Lose Your Love
+Lost Highway
+Lost Part 2
+Loveless
+Lukas
+Ma Meilleure Ennemie
+Man in the Moon
+Menu Loops
+M.M.I.X.
+Money to Fix
+Mooeie Ellebogen
+MOON MUSiC|MOON MUSiC (Voice Memo)|Moon Music (Elodie)
+Moving to Mars
+Multi-angles Feature
+Murder
+MX/Hurts Like Heaven
+My Way
+Mylo Xyloto
+Napule è
+Nightswimming
+No More Keeping My Feet On the Ground|No More Keeping My Feet on the Ground (new song)
+Norwegian Sparks
+Not Afraid x Yellow
+Now My Feet Won't Touch the Ground
+O
+O o Den Haag
+Ode to Deodorant
+Old Friends
+ONE WORLD|ONE WORLD (voice memo)
+Only Superstition
+Opening Credits
+Out of This World
+Overtura
+Parachutes
+Paradise Antidote (First State Bashup)|Paradise Antidote
+Paulistanos
+People Of The Pride
+Photo Gallery
+Poor Me
+Poppyfields
+Postcards From Far Away
+Pour Me
+Proof
+Prospekt's March
+Prospekt's March / Poppyfields
+Pushin' Me
+Radio 2 in Concert at BBC Radio Theatre
+Raining Clocks Again
+Rainy Day
+Reign of Love
+Ring of Fire
+Rockabye
+Say Something Pt. XY
+Serendipity Clocks
+Set Me Free
+Shining Light
+Sleeping Sun
+Sliding
+Songbird
+Special Track
+Spun a Web
+St. Stephen
+Stayin' Alive
+Stop Me If You Think You've Heard This One Before
+Successful Place
+Such a Rush|Such a Rush (new song)
+Sunrise
+Sunrise/Sunset Interlude #1
+Sunrise/Sunset Interlude #2
+Sunrise/Sunset Interlude #3
+Sunrise/Sunset Interlude #4
+Sunrise/Sunset Interlude #5
+Sunrise/Sunset Interlude #6
+Superstar
+Suzanne
+Swallowed in the Sea
+Sweet Marianne
+Take the Hill
+Telescope Lens
+The Best Strawberry
+The Dubliners
+The Escapist
+The Faded Scientist
+The Fall of Man
+The Fly Scientist
+The Goldrush
+The Karate Kid
+The Man Who Swears
+The Race
+The World Turned Upside Down
+The World Turns Upside Down
+Things I Don't Understand
+'Til Kingdom Come|Till Kingdom Come|Til Kingdome Come
+To Love Somebody
+Tour Diary|Tour Diary (documentary)
+Trouble in Town
+Troubles Over
+Twisted Logic
+U.F.O.
+Up & Up
+Up in Flames
+V
+Viva La Bass
+Viva la Bruised Water
+Viva La Milli
+Viva La Romance
+Viva la vida - live from Spotify London
+We All Fall in Love Sometimes
+We Can Work It Out
+We Found House (3LAU progressive bootleg)|We Found House
+WE PRAY|WE PRAY (voice memo)|We Pray (Be Our Guest)
+What a Wonderful World
+What the World Needs Now
+What's Going On
+When I Need a Friend
+Where Is My Boy
+Will's first album
+Wish I Was Here
+Wonderful World
+WOTW/POTP
+X&Y
+X Marks the Spot
+Yello
+Yellow - live from Spotify London
+Yellow RMX
+Yes
+You Only Live Twice
+Your Love Means Everything, Part 2
+You're the Voice
+Z and G
+بنی آدم

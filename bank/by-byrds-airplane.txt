@@ -1,0 +1,734 @@
+prompt: Name a song by the Byrds, Jefferson Airplane or Buffalo Springfield.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+White Rabbit|White Rabbgit|White Rabbit (slowed + reverb)
+Somebody To Love|(Don't You Want) Somebody to Love|Someody to Love
+Eight Miles High|Eight Miles High (cut)|Eight Miles High (jam)|Eighty Miles High
+For What It's Worth|For What It's Worth (Stop, Hey What's That Sound)|For What It's Worth (cut)|For wath it's worth
+Mr. Tambourine Man|Mr. Tamborine Man|Mr. Tambourine Man (electric)|Mr. Tamburine Man|Mr. Tambourin Man|Mr. Tambourine Man (a cappella)
+Turn! Turn! Turn!|Turn Turn Turn (To Everything There Is a Reason)|Turn Turn Turn (To Everything There Is in a Season)|Turn! Turn! Turn! (To Everything T is a Season)|Turn! Turn! Turn! (fade)
+Mr. Soul
+My Back Pages
+[2]
+So You Want to Be a Rock 'n' Roll Star|So You Want to Be a Rock'n'Roll Star|So You Want to Be a Rock & Roll Star
+Set You Free This Time|Set You Free This Time (09/17/65 overdub, Columbia Studios, Hollywood)
+Wooden Ships
+Today
+She Has Funny Cars|She Has Funny Car|She has Funny Ears
+Plastic Fantastic Lover|Plastic Fantanstic Lover|Plastic Fantasic Lover
+Volunteers
+It's No Secret
+Ballad of Easy Rider|The Ballad of Easy Rider|Ballad of the Easy Rider
+Chestnut Mare|Chesntut Mare
+Mr. Spaceman
+Wasn't Born to Follow|Wasn't Born to Follow (aus "Easy Rider")|Wasni't Born to Follow
+He Was a Friend of Mine
+My Best Friend|My Brest Friend|My Bed Friend
+I Knew I'd Want You|I Knew I'd Want You (electric 2)|I Knew I's Want You
+Bluebird|Bluebird (Uncut)|Bluebird (continued)|Bluebird (ext. additional overdubs)
+3/5 of a Mile in 10 Seconds|3/5's of a Mile in 10 Seconds|3/5th of a Mile in 10 Seconds|35 of a Mile in 10 Seconds
+The World Turns All Around Her
+5D (Fifth Dimension)|5 D (Fifth Dimension)|5 D
+The Other Side of This Life|Other Side Of This Life
+High Flyin' Bird|High Flying Bird
+We Can Be Together
+Wait and See
+Crown of Creation
+[3]
+Don't Slip Away
+This Wheel's on Fire
+I'll Feel a Whole Lot Better
+Good Shepherd|Good Shepherd (cut)|Good Sheppard
+Greasy Heart
+It's No Use
+Jesus Is Just Alright|Jesus Is Just Allright|Jesus Is Just All Right|Jesus Is Lust Alright
+You Ain't Going Nowhere|You Ain't Goin' Nowhere
+Embryonic Journey
+It Won't Be Wrong|It Won't Be Long
+Why
+Comin' Back To Me|Coming Back to Me
+Have You Seen the Saucers|Have You Seen the Soucers?
+It's All Over Now Baby Blue
+Satisfied Mind
+Nowadays Clancy Can't Even Sing|Nowday's Clancy Can't Even Sing
+Lady Friend
+Fat Angel|The Fat Angel
+Watch Her Ride
+Come Back Baby|Come Back Baby (Previously Unreleased)
+Nashville West
+She Has a Way
+Chimes of Freedom
+Get Together
+Stranger in a Strange Land
+Ride
+The Bells of Rhymney|Bells of Rhymney
+Tobacco Road
+You Won't Have to Cry|You Won't Have to Cry (electric)
+Have You Seen Her Face
+Feel So Good|Feel So Good (Unedited)
+Old Blue
+One Hundred Years From Now
+She Don't Care About Time|She Don't Care About Time (I)|She Don't Care About Time (II)
+Eskimo Blue Day|Eskim Blue Day
+Everybody's Been Burned
+Lay Lady Lay
+Lover of the Bayou
+Martha
+Pretty as You Feel|Pretty as Yoy Feel
+The Ballad of You and Me and Pooneil|Ballad of You & Me & Pooneil|The Ballad of You, Me and Pooneil|Ballad of You, Me and Pooneil|The Ballad of You & Me & Poohneil
+Let Me In
+Old John Robertson|Old John Roberston
+The Christian Life
+Goin' Back|(I Think I'm) Goin' Back
+Time Between|The Time Between
+Hickory Wind
+Go to Her
+Here Without You
+Pretty Boy Floyd
+Thoughts and Words
+Uncle Sam Blues|Uncle Sam's Blues
+Young Girl Sunday Blues
+3/5 of a Mile in Ten Seconds
+All I Really Want to Do
+Blues From an Airplane
+Come Up the Years
+Drug Store Truck Drivin' Man|Drug Store Truck Driving Man|Drug Store Truckdrivin' Man|Drugstore Truck Drivin' Man
+Lather
+Let's Get Together
+[5]
+Expecting to Fly
+[4]
+2-4-2 Fox Trot (The Lear Jet Song)|2-4-2 Fox Trot
+3/5 Mile In 10 Seconds
+3/5th Of A Mile
+3-5ths of a Mile
+3/5THs Of A Mile in 10 Seconds
+49 Reasons
+5D
+8 Miles High
+900 Miles
+99 Year Blues
+99 Year Blues - Live
+A Child's Claim to Fame
+A Small Package of Value Will Come to You Shortly
+A Song for All Seasons|Song for All Seasons
+Absolute Happiness
+Aerie (Gang of Eagles)|Aerie
+Alexander the Medium
+All I Have Are Memories
+All I Have Is Memories
+All I Really Wanna Do
+All the Machines
+All the Things|All Things
+Amazing Grace
+America
+America - Live
+America's Great National Pastime
+And I Like It
+Announcement
+Antique Sandy
+Armstrong, Aldrin and Collins
+Artificial Energy
+As If We Didn't Know
+Baby Don't Scold Me
+Baby Don't Scold Me #1
+Baby Don't Scold Me #2
+Baby, What Do You Want Me to Do
+Baby What You Want Me to Do
+Back for Money
+Bad Night at the Whiskey|Bad Night at the Whisky
+Bag Full of Money
+Ballad of Easy Rider 1
+Ballad of Easy Rider 2
+Ballad Of You & Me & Poonell
+Banjo
+Barbeque King
+B.B. Class Road
+Bear Melt
+Before I Go
+Better Lying Down
+Big City
+Big City Bride
+Bip Bip
+B.J. Blues
+Black Mountain Rag|Black Mountain Rag (Soldier's Joy)|Soldier's Joy - Black Mountain Rag
+Blind John
+Bludgeon of a Bluecoat
+Blue Canadian Rockies
+Blue Suede Shoes
+Bluebird Part 1
+Bluebird Part 2
+Blues by Jorma
+Boon So Long
+Born to Be Burned
+Born to Rock and Roll|Born to Rock 'n' Roll
+Born to Rock'n'Roll
+Borrowing Time
+Boston
+Bound to Fall
+Boyfriends, Girlfriends
+Break My Mind
+Break Song
+Bringing Me Down
+Bristol Steam Convention Blues
+Broken Arrow
+Buckaroo
+Buckaroo Nashville West
+Buffalo Stomp (Raga)|Buffalo Stomp
+Bugler
+Build It Up
+Burned
+Bye Bye Baby
+Byrd Jam aka White's Lightning
+Byrdgrass
+Byrds Chyrp
+Canadian Montage
+Candy
+Candy Man
+Candy Man - Live
+Can't Keep Me Down
+Captain Soul
+Car Phone
+Carefree Country Day
+Carlos Fonseca
+Carlos Fonseca - Live
+Caroline
+Carry On
+Change Is Now|Change Is Know
+Changing Heart
+Chauffeur Blues|Chaffeur Blues
+Child of the Universe
+Christine
+Chushingura
+Citizen Kane
+Clergy
+Close Up the Honky Tonks
+Closing Comments
+Come On
+Common Market Madrigal
+Count On Me
+Country Jig
+Cowgirl in the Sand
+Crazy Ladies
+Crazy Miranda
+Cruisin'
+C.T.A.
+C.T.A.-102
+Dangerous Games
+D.C.B.A.
+D.C.B.A. - 25
+Deportee (Plane Wreck at Los Gatos)|Deportee
+Diggi-Liggi-Lo
+Do I Have to Come Right Out and Say It
+Do You Remember
+Dolphin's Smile
+Don't Belong
+Don't Doubt Yourself, Babe
+Don't Let Me Down|Don't Let Me Down (Previously Unreleased)
+Don't Lose Any Sleep
+Don't Make Waves
+Don't You Write Her Off
+Down Down Down
+Down to the Wire|Down to the Wire (vers. 1)|Down to the Wire (vers. 2)
+Down to the Wire #1
+Down to the Wire #2
+Draft Morning
+Dragons Eye
+Dress Rap
+Driftin' Around
+Drifting
+Easter?
+Eat Starch Mom
+Eat Starch Mon
+Embryonic Journey - Live
+Emergency|Emergency (Previously Unreleased On Record)
+Epilogue: On the Way Home
+European Song
+Everybody Get Together
+Everybody's Been Burning
+Everybody's Wrong
+Everydays
+Fair and Tender Ladies
+Fair Game
+Falcon Lake (Ash on the Floor)|Falcon Lake
+Farther Along
+Fast Buck Freddie
+Father Bruce
+Feel a Whole Lot Better
+Feelin' Higher
+Fiddle Tune
+Fiddler a Dram (Moog experiment)|Fiddler a Dram
+Fido
+Fifth Dimension
+Flight 713
+Flower Bomb Song
+Flying on the Ground Is Wrong
+For Free
+For Me Again
+Four Days Gone
+Free Advice
+Free Bird
+Freedom
+Freedom at Point Zero
+From a Distance
+From Reality
+Frozen Noses
+Full Circle
+Genesis
+Genesis - Live
+Get Down Your Line
+Get Out My Life, Woman
+Get Out of My Life Woman
+Get Outta My Life Woman
+Get to You
+Give Me One More Sign
+Glory, Glory
+Go and Say Goodbye
+Go Ride the Music
+Goin' Back Baby Way Behind the Sun
+Good Shepherd - Live
+Good Time Boy
+Goodbye
+Goodbye To Signe 1
+Goodbye To Signe 2
+Green Apple Quick Step
+Guest Intros
+Gunga Din
+Have Seen Her Face
+Have You Ever Seen Her Face
+Have You Seen the Stars
+Have You Seen The Stars Tonite - Live
+He Was a Friend
+Heads Up
+Hellbound Train
+Hello, I've Returned
+Hesitation Blues
+Hesitation Blues - Live
+Hey Frederick
+Hey Fredrick
+Hey Joe|Hey Joe (Where You Gonna Go)|Hey Joe (Where Ya Gonna Go)
+Hey Mr Tambourine Man
+High Flying Bad
+Hold It
+Hollywood Palace
+Home Again
+Hot Dusty Road
+Hot Dusty Roads
+Hot Water
+House at Pooneil Corner
+How Do You Feel
+How Suite It Is
+Hung Upside Down
+Hungry Planet
+Hymn to an Older Generation
+I Am a Child
+I Am a Pilgrim
+I Come and Stand at Every Door
+I Feel a Whole Lot Better
+I Know My Rider (I Know You Rider)|I Know My Rider
+I Know You Rider
+I Know You Rider - Live
+I See The Light
+I See The Light - Live
+I See You
+I Shall Be Released
+I Specialize in Love
+I Trust
+I Wanna Grow Up to Be a Politican
+I Wanna Grow Up to Be a Politician
+I Want to Grow Up to Be a Politician
+I Wasn't Born to Follow
+Ice Age
+Ice Age - Live
+Ice Cream Phoenix
+If We Never Meet Again
+If You Feel
+If You Feel Like China Breaking
+If You're Gone
+I'll Be Alright
+I'll Be Alright - Live
+I'll Feel a Lot Better
+I'm Moving On
+I'm Your Kind of Guy
+In the Hour of Not Quite Rain
+In the Morning
+In Time
+Instrumental
+Instrumental #1
+Instrumental #2
+Interlude
+It Doesn't Matter
+It Happens Each Day
+It's All Right Ma (I'm Only Bleeding)|It's All Right Ma
+It's Alright
+It's Alright Ma (I'm Only Bleeding)|It's Alright Ma
+It's Not Over ('Til It's Over)|It's Not Over
+(It's Only) Your Turn|Your Turn
+It's So Hard to Wait
+J. P. P. Mc Step B. Blues
+Jack Tarr the Sailor
+Jam 1
+Jam 2
+Jam 3
+Jam 4
+Jam With Joey Covington
+Jamaica Say You Will|Jamaica
+Jefferson Airplane vs. Hells Angels, Altamont 1969
+Jesus Is Allright
+Jesus Is Alright
+John Riley
+John Riley I
+Johnny B. Goode
+John's Other
+John's Other - Live
+Jolly Roger
+Jorma's Banga
+Jorma's Blues
+JP McStep B Blues
+J.P.P. McStep B. Blues
+Jpp McStep Blues
+J.P.P. McStep Instrumental
+Just a Season
+Just Like a Woman
+Kahuna Sunset
+Kansas City
+Kansas City Blues
+Kathleen's Song
+Keep on Truckin'
+Keep On Truckin' - Live
+Keep Your Lamps Trimmed And Burning
+Keep Your Lamps Trimmed And Burning - Live
+Killing Time In The Crystal City - Live
+Kind Woman
+King Apathy III
+King of the Hill
+Knockin' on Heaven's Door
+Laughing
+Law Man|Lawman
+Lay Down Your Weary Tune
+Lazy Days
+Lazy Lady
+Lazy Waters
+Leave
+Let Us Get Together Right Down Her
+Let Us Get Together Right Down Her - Live
+"Let's Play It Out of Tune"
+Levis Spot # 1 (Grace White Levis)|Levis Spot # 1
+Levis Spot # 2 (Spencer-Twig City)|Levis Spot # 2
+Levis Spot # 3 (Marty-Stretch Levis)|Levis Spot # 3
+Life in Prison
+Long Black Veil|The Long Black Veil
+Long John Silver
+Long Live the King
+Lost My Drivin' Wheel
+Louisiana Man
+Love Deluxe
+Love That Never Dies
+Love Too Good
+Love's a Loaded Word
+Madeleine Street
+Mae Jean Goes to Hollywood
+Magician
+Mann's Fate - Live
+Man's Fate
+Mariel
+Mariel - Live
+Martha - Live
+Mary Sue
+Mau Mau (Amerikon)|Mau Mau
+Me and My Chauffeur Blues
+Meadowlands
+Merry Go Round
+Mexico
+Midnight Hour
+Milk Train
+Mind Gardens
+Miracles
+Moog Raga
+My Angel
+My Destiny
+My Grandfather's Clock
+My Kind of Love
+My Love Don't Care About Time
+My Marie
+Natural Harmony
+Neighbor Don't You Worry
+Neighbour Don't You Worry #1
+Neighbour Don't You Worry #2
+Never Argue With a German If You're Tired or European Song
+Never Before
+New Song For Morning
+Next Time Around
+No Sun Today
+Nobody's Fool
+Nothin' to It|Nothing to It
+Nothing
+Nothing in Particular
+Nothing Was Delivered
+Nothing's Gonna Stop Us Now
+Now Is the Time
+Oh! Susannah|Oh Susanna
+Oil in My Lamp
+Old Laughing Lady
+On the Way Home
+One in a Hundred
+One More Sign
+One More Two Time
+Only the Lonely
+Other Side of Life|The Other Side Of Life
+Other Side of Live
+Out Of Control
+Out of My Mind
+Out of Sight
+Outta Sight
+Pale Blue
+Panda
+Papa John's Down Home Blues
+Papa John's Down Home Blues - Live
+Parchman Farm
+Parchman Farm - Live
+Paths of Victory
+Pawnshop Blues
+Pay the Price
+Planes
+Plastic Fantastic
+Play On Love
+Please Let Me Love You
+Positively 4th Street
+Precious Kate
+Pretty Girl Why
+Pretty Polly
+Prisoner of Time
+Prisoners of Time
+Psychodrama City
+Put It In My Hands - Live
+Questions
+Quicksand
+Quit This
+Raga
+Raga 1
+Raga III, Live 1967
+Raga One
+Raga Two
+Reconsider Me
+Reenlistment Blues
+Rejoyce
+Release Me Girl
+Renaissance Fair|Renaissance Fair (A)|Renaissance Fair (B)
+Reputation
+Ribump Ba Bap Dum Dum|Ribump Ba Bap Dum Dum (Previously Unreleased)
+Ride the Tiger
+Ringing Bells
+Road of Plenty
+Rock and Roll Island|Rock 'n' Roll Island
+Rock & Roll Woman|Rock 'n' Roll Woman|Rock 'n' Roll Woman (Interrupted)
+Rock Me Baby
+Rock 'n' Roll Star
+Rockin' in the Free World
+Rock'n'Roll Woman
+Roll Over Beethoven
+Rollin' in My Sweet Baby's Arms
+Round and Round and Round
+Run Around
+Runnin' Around This World|Running Around This World
+Runnin' Round
+Runnin' Round This World|Running Round This World
+Running Around the World
+Running 'round the World
+Sad Memory
+Saga of Sydney Spacepig|The Saga of Sydney Spacepig
+Sally Go 'Round the Roses
+Sally Goodin Meets the Byrds
+San Francisco Bay Blues
+San Francisco Bay Blues - Live
+Sara Jane
+Sarah Jane
+Saturday
+Saturday Afternoon
+Save Your Love
+(See the Sky) About to Rain|About to Rain
+Sell Out
+Set Me Free This Time
+Share a Little Joke
+Share a Little Joke With the World
+She's the Kind of Girl
+Shizoforest Love Suite
+Silver Barn
+Silver Raven
+Silver Spoon
+Sing Me Back Home
+Sit Down I Think I Love You
+Sketches of China
+Slip Away
+So Fine
+So You Wanna Be a Rock 'n' Roll Star|So You Wanna Be a Rock & Roll Star
+So You've Got a Lover
+Solidarity
+Some Body 2 Love
+Someone Else Will Take Your Place in Line
+Someone to Love
+Somthing to Love
+Space
+Space Odyssey
+Spanish Harlem Incident
+Spare Chaynge
+Spayre Change
+Special Care
+St. Charles
+Stage Warning
+Stanley's Song
+Star Track
+Street Sweeper Social Volunteers
+Streetmasse
+Summer of Love
+Sunfighter
+Sweet Mary
+Take a City Bride
+Take a Whiff on Me|Take a Whiff
+Talk
+Tambourine Man
+Tell It Like It Is
+Tell Sarah Jane
+That's Alright
+That's for Sure
+That's the Bag I'm In
+That's the Bag I'm In - Live
+The Airport Song
+The Country
+The Day Walk|The Day Walk (Never Before)
+The Farm
+The Girl With No Name|Girl With No Name
+The Hour of Not Quite Rain
+The House at Pooneil Corners|House at Pooneil Corners
+The House at Poonell Corners
+The House of Poohneil Corners
+The Janitor Drives a Cadillac
+The Last Wall of the Castle
+The Levi Commercials
+The Only Girl I Adore
+The Only Girl I Adore - The Jet Set
+The Other Side Of This Life - Live
+The Panther
+The Reason Why
+The Rent Is Always Due
+The Saga of Sidney Spacepig
+The Son of Jesus
+The Times They Are A-Changin'|The Times They Are A-Changing
+The Train Leaves Here This Morning|Train Leaves Here This Morning
+The Trees Are All Gone
+The War Is Over
+The Water Is Wide
+The Wheel
+There Goes My Babe
+There Goes My Baby
+There Must Be Someone|There Must Be Someone (I Can Turn To)
+There's a Place
+These Eyes/For What It's Worth
+Thing
+Things Are Better in the East|Things Are Better In The East (Previously Unreleased)
+Things Will Be Better
+Think I'm Gonna Feel Better
+Third Week in the Chelsea|Third Week in Chelsea
+Third Week In The Chelsea - Live
+This Is It!
+This Is My Life|This Is My Life (And I Like It)|This Is My Live
+Thunk
+Tiffany Queen
+Time and Place
+Tomorrow Is a Long Ways Away|Tomorrow Is a Long Ways Away (electric)
+Too Many Years
+Triad
+Trial by Fire
+Tribal Gathering
+Truck Stop Girl
+True Love
+True Religion
+Tulsa Country
+Tulsa County
+Tulsa County Blue
+Tunnel of Love
+Turn!
+Turn My Life Down
+Turn Out the Lights
+Twilight Double Leader
+Twilight Double Leaders
+Two Heads
+Uncondition Blues
+Unconditional Blues
+Unconditioned Blues
+Under Your Spell Again
+United or Divided
+Universal Mind Decoder
+Uno Mundo
+Uno Mundo #1
+Uno Mundo #2
+Up or Down
+Upfront Blues
+Vampire Women - Live
+Volunteers "Forrest Gump"
+Volunteers - Live
+Walkin' Blues
+Walkin' Blues - Live
+Walking the Tou Tou
+War Movie
+Washington Square
+Watching the River Flow
+Water Song
+Water Song - Live
+Way Behind the Sun
+Way Beyond the Sun
+"We Got a Whole Lot of Orange and It Was Fine"
+Welcome Back Home
+Well Come Back Home
+We'll Meet Again
+We'll See
+Whacha Want Me to Do
+What a Day
+What Do You Want With Me
+What You're Askin'|What You're Asking
+Whatever Happened to Saturday Night?
+Whatever the Old Man Does
+Whatever the Old Man Wants
+What's Happening?!?!
+Wheels on Fire|The Wheel's on Fire
+When the Earth Moves Again|WhenThe Earth Moves Again
+Where Does the Love Go
+White's Lightning
+White's Lightning, Part 1
+White's Lightning, Part 2
+White's Lightning, Pt. 1
+White's Lightning, Pt. 2
+Wild Mountain Thyme
+Wild Thyme
+Wild Turkey
+Wild Tyme|Wild Tyme (H)
+Willin'
+Wishful Thinking
+With Your Love
+Won't You Try
+Won't You Try/Saturday Afternoon
+Won't You Try/Saturnday Afternoon
+Wooden Ships - Live
+Words I Must Say
+Would You Like a Snack|Would You Like A Snack (Previously Unreleased)
+Would You Love Me
+Yesterday's Train
+You All Look Alike
+You and Me
+You Better Move On
+You Bowed Down
+You Don't Miss Your Water
+You Got a Reputation
+You Just Love Cocaine
+You Movin'
+You Showed Me|You Showed Me (electric)|You Showed Me (inst)
+You Wear Your Dresses Too Short
+You Wear Your Dressess Too Short
+Your Gentle Way of Loving Me
+You're Bringing Me Down
+You're My Best Friend
+You're So Loose|You're So Loose (Steel Riders)
+You're Still on My Mind

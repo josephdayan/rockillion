@@ -1,0 +1,16 @@
+prompt: Name a song on Let It Bleed, Sticky Fingers or Exile on Main St.
+note: The Rolling Stones, 1969, 1971 and 1972.
+kind: title
+group: songs
+source: original track listings
+rejects: (I Can't Get No) Satisfaction; Paint It Black; Sympathy for the Devil; Angie; Start Me Up; Honky Tonk Women; Jumpin' Jack Flash; Miss You; Ruby Tuesday; Street Fighting Man; Beast of Burden; She's a Rainbow
+[1]
+Gimme Shelter; Brown Sugar; Wild Horses; You Can't Always Get What You Want
+[2]
+Tumbling Dice; Midnight Rambler; Let It Bleed; Can't You Hear Me Knocking; Happy; Dead Flowers; Bitch; Sister Morphine
+[3]
+Country Honk; Monkey Man; Live With Me; Love in Vain; Moonlight Mile; Sway; Sweet Virginia; Shine a Light; All Down the Line; Rocks Off; Rip This Joint; Loving Cup; Torn and Frayed; I Got the Blues; You Gotta Move; Ventilator Blues; Let It Loose
+[4]
+You Got the Silver; Shake Your Hips; Casino Boogie; Sweet Black Angel; Turd on the Run; Stop Breaking Down; Soul Survivor
+[5]
+I Just Want to See His Face

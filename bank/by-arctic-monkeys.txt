@@ -1,0 +1,168 @@
+prompt: Name a song by Arctic Monkeys.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+I Bet You Look Good on the Dancefloor|I Bet You Look Good On the Dance Floor
+Do I Wanna Know?
+R U Mine?
+Why'd You Only Call Me When You're High?
+Fluorescent Adolescent
+I Wanna Be Yours
+505|505 (New Arrangement)
+[2]
+Brianstorm|Brainstorm|Brianstrorm
+Teddy Picker
+Cornerstone
+Fake Tales of San Francisco|Fake Tails Of San Francisco|Fake Tales of San Fransisco
+Don't Sit Down 'Cause I've Moved Your Chair|Don't Sit Down 'Cause I Moved Your Chair
+Arabella
+The View From the Afternoon|View From The Afternoon
+One for the Road
+Snap Out of It
+When the Sun Goes Down|When the Sun Goes Down (Scummy)
+Pretty Visitors|Pretty Visitros
+Dancing Shoes
+Crying Lightning|Crying Lighting|Crying Ligtning
+My Propeller
+Do Me a Favour
+Still Take You Home
+A Certain Romance
+From the Ritz to the Rubble
+[3]
+Mardy Bum
+Four Out of Five
+This House Is a Circus
+Brick by Brick
+If You Were There, Beware
+Five Minutes with Arctic Monkeys
+Secret Door
+Red Right Hand
+Bigger Boys and Stolen Sweethearts
+Knee Socks
+Old Yellow Bricks|Old Yellow Brick
+Potion Approaching
+Balaclava
+Library Pictures
+Riot Van
+Suck It and See
+Dangerous Animals
+Perhaps Vampires Is a Bit Strong But...
+Da Frame 2R
+Fireside
+No. 1 Party Anthem|No.1 Party Anthem
+Only Ones Who Know
+Stickin' to the Floor
+Black Treacle
+D Is for Dangerous
+Dance Little Liar
+Mad Sounds
+One Point Perspective
+Plastic Tramp
+Reckless Serenade
+Settle for a Draw
+She's Thunderstorms
+The Hellcat Spangled Shalalala
+Fire and the Thud|The Fire and the Thud
+Nettles
+No Buses
+Ravey Ravey Ravey Club
+Red Light Indicates Doors Are Secured
+Star Treatment
+Temptation Greets You Like Your Naughty Friend
+Too Much to Ask
+The Death Ramps
+All My Own Stunts
+Body Paint
+Choo Choo
+[5]
+Leave Before the Lights Come On
+[4]
+American Sports
+Anyways
+Baby I'm Yours|Baby I'm Yours (Van Mccoy)
+Bad Woman|Bad Woman (Patrick Sickafus)
+Batphone
+Big Ideas
+Bite Mark in a Terror Pocket
+Catapult
+Chun Li's Spinning Bird Kick
+Cigarette Smoke
+Cigarette Smoker Fiona
+Colour of the Trap
+Come Together|Come Together (The Beatles)
+Curtains Close|Curtains Closed
+D Is For Danger
+Despair in the Departure Lounge
+Diamonds Are Forever
+Diamons Are Forever (Shirley Bassey)|Diamons Are Forever
+Don't Forget Whose Legs You're On
+Electricity
+Evil Twin
+Fake Tales From San Francisco
+Fluorescent Adolescent Strange
+Fright Lined Dining Room
+Glastonbury 2013: Pyramid Stage (Friday)|Glastonbury 2013: Pyramid Stage
+Go-Kart
+Golden Trunks
+Hello You
+Hold On, We're Going Home
+I Ain't Quite Where I Think I Am
+I Bet That You Look Good on the Dancefloor
+I Haven't Got My Strange
+I Predict That You Look Good in a Riot
+I Want It All
+I.D.S.T.
+If You Found This It's Probably Too Late
+Jet Skis on the Moat
+Joining the Dots
+Katy on a Mission
+Knock a Door Run
+Love Is a Laserquest
+Love Machine|Love Machine (Girls Aloud)
+Matador
+Mr Schwartz
+On a Mission
+On the Run From the MI5
+Only You Know
+Opening Night
+Perfect Sense
+Piledriver Waltz
+Put Your Dukes Up John (The Little Flames)|Put Your Dukes Up John
+Ritz To The Rubble
+Sandtrap
+Science Fiction
+Sculptures of Anything Goes
+Scummy
+Scummy Justice
+She Looks Like Fun
+Sketchead
+Space Invaders|Space Invader
+Stop the World I Wanna Get Off With You
+Strange
+Sun Goes Down
+Take It Or Leave It (The Strokes)|Take It Or Leave It
+That's Where You're Wrong
+The Afternoon's Hat
+The Bad Thing
+The Bakery
+The Blond-O-Sonic Shimmer Trap
+The Car
+The Jeweller's Hands
+The Lovers
+The Ultracheese
+The View From The Afternoon part 2
+The World's First Ever Monster Truck Front Flip
+There'd Better Be a Mirrorball|There'd Better Be a Mirrorbal
+Tranquility Base Hotel + Casino|Tranquility Base Hotel + Casino (New Arrangement)
+Wavin' Bye to the Train or the Bus
+What If You Were Right the First Time?
+Who the Fuck Are Arctic Monkeys?
+Why'd You Call Me When You're High
+Why'd You Only Call Me You'r High?
+You Know I'm No Good|You Know I'm No Good (Amy Winehouse)
+You Probably Couldn't See
+You Probably Couldn't See for the Lights...
+You Probably Could'nt See For The Lights But You Were Staring At Me
+You're So Dark

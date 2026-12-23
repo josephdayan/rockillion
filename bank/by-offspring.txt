@@ -1,0 +1,214 @@
+prompt: Name a song by the Offspring.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Self Esteem
+Come Out and Play|Come Out and Play (Keep 'em Separated)|Come Out and Play (Keep 'Em Seperated)
+The Kids Aren't Alright|The Kid's Aren't Alright (video)|The Kids Aren't Alright (Island Style)
+Why Don't You Get a Job?|Why Don't You Get a Job? (Callout Hook #1)|Why Don't You Get a Job? (Callout Hook #2)
+Pretty Fly (for a White Guy)
+You're Gonna Go Far, Kid
+[2]
+Gotta Get Away
+All I Want
+Gone Away
+Hit That|Hit That (USC Marching Band)|Hit That (official music video)
+Want You Bad
+Original Prankster
+I Choose
+Bad Habit
+(Can't Get My) Head Around You|Head Around You
+Million Miles Away
+Get It Right
+Genocide
+Session
+Hammerhead
+Smash
+The Meaning of Life|Meaning of Life
+Killboy Powerhead|Kill Boy Powerhead
+Staring at the Sun
+[3]
+What Happened to You?|What Happend to You
+Burn It Up
+It'll Be a Long Time|It'll Be Along Time
+We Are One
+Kick Him When He's Down
+Spare Me the Details
+Defy You
+Jennifer Lost the War
+She's Got Issues
+So Alone
+Have You Ever
+Coming for You
+Half-Truism
+Can't Repeat
+Beheaded
+Cool to Hate
+Intermission
+Nitro|Nitro (Youth Energy)
+Take It Like a Man
+Americana|Americana (Menu ver.)|Americana (Trailer)
+Da Hui
+I'll Be Waiting/Blackball
+Pay the Man
+Blackball
+Out on Patrol
+Smash It Up
+Walla Walla
+What Are We Heading For
+Kristy, Are You Doing Okay?
+You're Gonna Go Far
+Days Go By
+Elders
+Kill the President
+L.A.P.D.
+Let The Bad Times Roll
+Long Way Home|The Long Way Home
+Baghdad
+Bloodstains
+Dammit, I Changed Again|Damnit I Change Again
+I'll Be Waiting
+Looking Out For #1
+One Fine Day
+Tehran
+The Worst Hangover Ever|Worst Hangover Ever
+A Thousand Days
+[5]
+Dirty Magic
+[4]
+15 Months Later
+1983 Orange County, California
+52 Girls
+80 Times
+A Lot Like Me
+All Along
+All I Have Left Is You
+Amazed
+Army of One
+Autonomy
+Backstreet Boys
+Backstreet Boys Smashing
+Ballroom Blitz
+Basket Case
+Behind Your Walls
+Bells Will Be Ringing (Please Come Home for Christmas)|Bells Will Be Ringing
+Blitzkrieg Bop
+Breaking These Bones
+Call It Religion
+Change The World (Menu)|Change The World|Change The World (Title)
+Christmas (Baby Please Come Home)|Christmas
+Cocktail
+Come Out Swinging
+Come to Brazil
+Coming for You Clean
+Conspiracy of One
+Credits
+Crossroads
+Cruising California (Bumpin' in My Trunk)|Cruising California
+Da Hui - Behind the Scenes
+Demons|Demons (A Mexican Fiesta)
+Denial, Revisited
+Dexter & Noodles on the Making of "Splinter"
+Dexter & Noodles — Stories Behind the Songs
+Disclaimer
+Dividing by Zero
+Do What You Want
+Don't Pick It Up
+Down
+D.U.I.
+Feelings
+Fix You
+Forever and a Day|Forever And Day
+Get Some
+Guerre Sous Couvertures
+Halloween
+Hamerhead (tour performance)|Hamerhead
+Hand Grenades
+Hanging by a Thread
+Hassan Chop
+Here Kitty Kitty
+Hey Joe
+Home Video Footage
+Huck It|Huck It (Preview)
+Hurting as One
+Hypodermic
+I Got a Right
+I Wanna Be Sedated
+I Wanna Secret Family
+In the Hall of the Mountain King
+It's Quick It's Easy It's the Law
+Killing Backstreet Boys
+Leave It Behind
+Let the Good Times Roll
+Let's Hear It for Rock Bottom
+Light It Up
+Lightning Rod
+Living in Chaos
+Love Story
+Lullaby
+Make It All Right
+Me & My Old Lady
+Mission From God
+Mota
+Neocon
+Never Gonna Find Me
+Next to You
+No Brakes
+No Control
+No Hero
+No Name
+No Reason Why
+Not the One
+Nothing From Something
+Nothingtown
+OC Guns
+O.C. Life
+Oi to the World!
+OK, but This Is the Last Time
+One Hundred Punks
+Parody on Britney Spears
+Race Against Myself
+Recording in Maui
+Revelation
+Rise and Fall
+Secrets From the Underground
+Sharknado
+Sin City
+Slim Pickens Does the Right Thing and Rides the Bomb to Hell
+Something to Believe In
+Special Delivery|Special Delivery (Menu ver.)
+Stand by Me
+Stuff Is Messed Up
+stupid horse
+Sugar Shaker
+Takes Me Nowhere
+That Day
+The Blurb
+The End of the Line
+The Fall Guy
+The Future Is Now
+The Making of Da Hui
+The New Desease
+The Noose
+The Opioid Diaries
+The Prophecy
+This Is Not Utopia
+Time to Relax
+Total Immortal
+Totalimmortal|Totalimmortal (call-out hook)
+Trust in You
+Truth in Fiction
+Turning Into You
+Undone (The Sweater Song)|Undone
+Vultures
+Water
+Way Down the Line
+We Are We Heading For
+We Never Have Sex Anymore
+Welcome
+What in the World Happened to You
+When You're in Prison
+Where Is He Now?
+You Can't Get There From Here

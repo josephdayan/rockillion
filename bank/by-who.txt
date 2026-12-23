@@ -1,0 +1,549 @@
+prompt: Name a song by the Who.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+My Generation|My Generation ("Land of Hope and Glory" alt.)|My Generation (Shindig)|My Generation (The Smothers Brothers)
+Baba O'Riley|Baba O'Reilly|Baba O Riley|Baba O'Reilly (Deville short Re-Drum w/ Hype)|Baba O'Riley (5.1)|Baba o' Riley (CSI: NY)|Baba'o Riley
+Behind Blue Eyes|Behind Blues Eyes|Behind Blue Eyes (5.1)
+Won't Get Fooled Again|Won't Get Fool Again|Won't Get Fooled Again (5.1)|Won't Get Fooled Again (CSI: Miami)|Won't Get Fooled Again (false start)
+Who Are You|Who Are You (5.1)|Who Are You (CSI)|Who Are You (Knocking It Into Shape 1)|Who Are You (Knocking It Into Shape 2)
+Pinball Wizard|Pinball Wizzard|Pinball Wizard (5.1)|Pinball Wizard (chorus electric chords)|Pinball Wizard (screens footage)
+[2]
+I Can't Explain|I Can't Expain
+Substitute|Subsitute|Substitite|Substitute (2)|Substitute (5.1)|Substitute (alt. censored lyrics)
+Magic Bus|The Magic Bus
+The Kids Are Alright|Kids Are Alright
+You Better You Bet
+See Me, Feel Me
+Happy Jack
+I'm a Boy
+5:15|5:15 (5.1)
+Boris the Spider
+Pictures of Lily|Picture of Lily|Pictures of Lilly
+Amazing Journey
+Squeeze Box
+Join Together|Join Togehter|Join Together (5.1)
+The Acid Queen|Acid Queen|The Acid Queen (screens footage)
+Love, Reign O'er Me|Love Raign O'er Me|Love Reigh O'er Me|Love Reign O'er Me (5.1)|Love Reign On Me|Love Reign Over Me
+Sparks
+Summertime Blues|Summertimes Blues
+[3]
+The Real Me|Real Me|The Real Me (5.1)|The Real Me (The Reflex revision)|The Real Sea
+My Wife
+We're Not Gonna Take It|We're Got Gonna Take It|We're Not Gonna Take It (See Me, Feel Me)
+Bargain
+Heaven and Hell
+Drowned|Drowned (5.1)|Drownned
+Naked Eye
+Overture
+I Can See for Miles|I Can See for Miles (The Smothers Brothers)|I Can See for Miles (incl. Charles Atlas Commercial)
+Fiddle About
+Tattoo
+I'm Free
+I'm One|I'm One (5.1)
+Christmas|Christmas (Tommy Can You Hear Me)|Christmas (fades out)
+Eminence Front|Eminence Front (5.1)|Emminece Front|Emminence Front
+A Quick One, While He's Away
+It's a Boy
+Tommy's Holiday Camp
+Young Man Blues|Yound Man Blues|Young Man's Blues
+The Seeker|The Seeker (5.1)
+Long Live Rock
+The Punk and the Godfather|The Punk and the Godfather (5.1)
+Relay|The Relay
+Sea and Sand|Sea and the Sand
+Bell Boy
+Smash the Mirror
+Anyway, Anyhow, Anywhere|Anyway, Anyhow, Anywhere (Richmond Jazz Festival, Shindig)|Anyway, Anywhere, Anyhow
+Getting in Tune|Gettin' in Tune
+Real Good Looking Boy
+Love Ain't for Keeping|Love Ain't for Keepin'
+Sister Disco
+Shakin' All Over|Shaking All Over|Shake It All Over
+Go to the Mirror!|Go to the Mirror (See Me, Feel Me)
+Doctor Jimmy
+A Legal Matter
+Pure and Easy
+Circles|Circles (Instant Party)|Instant Party (Circles)
+I Am the Sea
+There's a Doctor
+Fortune Teller
+Let's See Action|(Nothing Is Everything) Let's See Action
+Trick of the Light
+Water
+Sally Simpson
+Dreaming From the Waist
+[5]
+Slip Kid
+[4]
+05:15
+1921
+5.15
+A Fairy of the Water
+A Friend is a Friend
+A Little Is Enough
+A Man Is a Man
+A Mysterious Forest
+A Quick One
+A Snake Strawberry
+A Wave of the Fatigue
+Abbie Hoffman Incident
+Abbie Hoffmann Incident
+Affirmation
+After the Fire
+All Shall Be Well
+All This Music Must Fade
+Amazing Journey/Sparks
+Another Tricky Day
+Anytime You Want Me
+Anywhere Anyhow Anywhere
+Are You
+Armenia City in the Skies
+Armenia City in the Sky
+Athena
+Audience
+Baba O'Reilly VIP
+Baby Don't Do It
+Baby Don't You Do It|Baby Don't Ya Do It|Baby You Don't Do It
+Baby, Please Don't Do It—Don't Break My Heart
+Back on the Road
+Backstage Footage: Let's See Action
+Bag O'Nails
+Bald Headed Woman
+Ball and Chain|Ball and Chain (5.1)
+Barbara Ann
+Bargine
+Batman
+Be Lucky
+Beads on One String
+Behind the Scenes
+Black Widow's Eyes
+Blue, Black, White
+Blue Red and Grey
+Boney Maronie
+Boney Moronie
+Bonie Moronie
+Bony Maronie
+Bony Moronie
+Break The News
+Broken Nails
+Brrr
+Bucket T
+Cache Cache
+Call Me Lightning
+Can't Explain|Can't Explain (Shindig)
+Can't Reach You
+Can't You See I'm Easy
+Captain Walker
+Charles Atlas
+Christine's Tune
+Christmas Cut
+Christmas of Each Thought
+C'mon Everybody
+Cobwebs and Strange
+Coca Cola Ad (Coke 2)|Coca Cola Ad
+Coca-Cola Commercial
+Coke 2
+Coke After Coke
+Coke Spot
+Coke Spot 2 (Things Go Better)|Coke Spot 2
+Contest Announcement
+Control Myself
+Cooks County
+Cousin Kevin|Cousin Kevin (Cousin Kevin Model Child)
+Cousin Kevin Model Child
+Credits
+Cry If You Want
+Cut My Hair
+Daddy Rolling Stone|Daddy Rolling Stone (Shindig)
+Daily Records
+Dance
+Dance It Away
+Dance To Keep From Crying
+Dancing in the Street
+Dancing in the Streets
+Dangerous
+Danny and My Ponies
+Detour
+Did You Steal My Money
+Dig
+Disguises|Diguises
+DJ
+DJ Talk - Happy Jack
+Do the Strip
+Do You Think It's Alright?|Do You Think It's Allright|Do You Think It's Alright? (Abbie Hoffman Incident)
+Doctor, Doctor
+Dogs
+Dogs, Part 1
+Dogs, Part 2
+Dogs, Part Ⅱ
+Dogs, Part Two
+Dogs, Pt 2
+Don't Do It
+Don't Even Know Myself
+Don't Know Myself
+Don't Let Go the Coat
+Don't Look Away
+Dr. Jeckyl and Mr. Hyde
+Dr. Jeckyll & Mr Hyde
+Dr. Jekyll & Mr. Hyde
+Dr. Jimmy
+Early Morning Cold Taxi
+Easy Going Guy|Easy Goin' Guy
+Electronic Wizardry
+Embraceable You
+Empty Glass
+End Credits
+End Groove: Track Records
+Endless Wire
+English Boy
+Every Minute
+Excerpts From Tommy
+Eyesight to the Blind|Eyesight to the Blind (The Hawker)|The Hawker (Eyesight to the Blind)
+Face the Face
+Facts of Life|Facts of Life (aka Birds and Bees)
+Faith in Something Bigger
+Fill No. 1 - Get Out and Stay Out
+Fill No. 2
+Finale - The Rock
+Fire
+Four Faces
+Fragments
+Fragments of Fragments
+Get Inside
+Get Out and Stay Out
+Girl's Eyes
+Give Blood
+Glittering Girl
+Glow Girl
+Go to the Mirror Boy
+God Speaks of Marty Robbins
+Goin' Down|Going Down
+Going Mobile
+Good Lovin'
+Good Time Coming
+Got Nothing to Prove
+Great Shakes
+Great Shakes + U.S. Air Force Ad
+Great Shakes Spot
+Green Onions
+Greyhound Girl
+Guitar and Pen|Guitar and Pen (Pete vox)
+Had Enough|Had Enough (orchestra free)
+Hall of the Mountain King
+Happy Jack Jingle
+Heart to Hang Onto
+Heatwave|Heat Wave|(Love Is Like a) Heat Wave
+Heinz Baked Beans|Heinz Baked Beans (incl. "More Music" jingle)
+Helpless
+Helpless Dancer
+Here for More
+Here This
+Here 'Tis
+Hero Ground Zero|Hero Ground Zero (5.1)
+Hi-Heel Sneakers
+Hot Coffee (Kill My Appetite)|Hot Coffee
+"House Announcement"
+How Can We Follow
+How Can You Do It Alone
+How Many Friends
+However Much I Booze
+I Am an Animal
+I Believe in My Own Eyes
+I Believe My Own Eyes
+I Can't Reach You
+I Don't Even Know Myself
+I Don't Know Myself
+I Don't Mind
+I Don't Wanna Get Wise
+I Like It The Way It Is
+I Like Nightmares
+I Need You
+I Put a Spell on You
+I Saw Her Standing There
+I Saw Her Standing There 2
+I Shall Be Released
+I Was
+I Won't Run Anymore
+I'll Be Back
+I'm a Man
+I'm a Sensation
+I'm Dreaming
+I'm in Tune|I'm in Tune (aka Getting in Tune)
+I'm Not True
+I'm the Face
+Imagine a Man|Imagine a Man (5.1)
+Improvisation
+In a Hand or a Face|In a Hand or Face
+In the City
+In the Ether
+In the Hall of the Mountain King
+In the Summer-Colored Autumnal Scenery
+Instant Party
+Instant Party Mixture
+Instrumental 1
+Instrumental 2
+Is It in My Head?
+It Should Be Fine
+It's a Girl
+It's a Girl aka Glow Girl
+It's Hard
+It's Hard / Dangerous
+It's in You
+It's Not Enough
+It's Not True
+It's Your Turn
+I've Been Away
+I've Had Enough
+I've Known No War
+Jaguar
+Japanese Hare
+Japanese Hare - Love
+Jingle Bell
+Jingle Bells
+Jingle: Charles Atlas
+Jingle: Heinz Baked Beans
+Jingle: John Mason
+John Mason Ad (John Mason Cars)|John Mason Ad
+John Mason Cars
+John Mason Motors Jingle
+Joker James
+Jukebox
+Just You and Me|Just You 'n' Me
+Just You and Me, Darling
+Keep Me Turning
+Keep On Working
+Keith Moon and John Entwistle Preview
+Keith Moon Introduces Tommy
+Keith's Monologue
+Kids Are Allright
+Kids! Do You Want Kids
+King Rabbit
+La-La-La Lies
+La La Lies
+Ladies in the Female Jail
+Lazy Fat People
+Leaving Here
+Let My Love Open the Door
+Life With the Moons
+Life With the Moons #1
+Life With the Moons #2
+Life With the Moons #3
+Life With the Moons #4
+Life With the Moons #5
+Lifehouse
+Lightning
+Lightning aka Call Me Lightning
+Listening to You|Listening to You (fades in)
+Little Billy
+Little Billy aka Little Billy's Doing Fine
+Little Billy's Doing Fine
+Long Tall Shorty
+Love Hurts
+Love Is Coming Down|Love Is Coming Down (early run through)|Love Is Coming Down (orchestra free)
+Love Is Wine
+Lubie (Come Back Home)|Lubie
+Magic Bus, Part 1
+Magic Bus, Part 2
+Man in a Purple Dress|A Man in a Purple Dress
+Man With Money|A Man With Money|Man With the Money
+Mary
+Mary Anne With the Shaky Hand|Mary Anne With the Shaky Hands|Mary Anne With the Shakey Hand
+Medac
+Meditation
+Melancholia
+Melancolia
+Mike Post Theme
+Miracle Cure
+Mirror Door
+Miss Simpson
+Money
+Monterey Pop Plug for the Who Krla Los Angeles
+Motherland Feeling
+Motoring
+Mr. Hyde
+Mr. Hyde aka Dr. Jekyll & Mr. Hyde
+Mrs Walker aka Glow Girl|Mrs. Walker
+Much Too Much
+Music Must Change
+My Favourite Station
+My Generation Blues
+My Generation Remix
+My Generation Talking Blues
+My Way
+Myosotis Scorpioides
+Never Ask Me
+New Song|New Song (Pete vox)
+Night School
+No Road Romance
+Now and Then
+Now I'm a Farmer
+Obertura
+Odorono|Odorono (final chorus)
+Old Red Wine
+One at a Time
+One Life's Enough|One Life's Enough (alt.)
+Our Love Was|Our Love Was, Is
+Out in the Street
+Ouverture
+Overture From Tommy
+Pete and Keith "The Artiste"
+Pete Talks
+Pete Townshend Solo: Drowned
+Pick Up the Peace
+Pinball Millions
+Please, Please, Please
+Poetry Cornered
+Postcard
+Premier Drums
+Pretty Thing
+Pretty Things
+Put the Money Down
+Quadrophenia
+Quadrophenia - Four Overtures
+Quadrophenic - Four Faces
+Radio Host
+Rael|Rael (1 and 2)|Rael (IBC remake)
+Rael 1
+Rael 2
+Rael - Naïve
+Rael, Parts 1 & 2
+Rare Footage
+Relax
+Reprise
+Roadrunner|Road Runner|(I'm a) Road Runner
+Rockin' in Rage
+Roger Talks
+Rotosound Strings
+Rough Boys
+Round and Round
+Run Run Run
+Sally Simpson's Question
+Sand
+Saturday Night's Alright (for Fighting)|Saturday Night's Alright
+Save It for Later
+See Me, Feel Feel Me
+See Me, Feel Me/Listening To You
+See My Way
+Sensation
+Set I
+She Loves Everyone|She Loves Everyone (retake)
+She Rocked My World
+Shepherds Bush Entertainment
+Shill
+Shoot And Shimmy
+Shout and Shimmy
+Shout (Richmond Jazz Festival, Shindig)|Shout|The Shout
+Signal 30
+Silas Stingy|Stingy Silas (Silas Stingy)|Stingy Silas
+Smashing Guitars
+Smokestack Lightning
+So Glad to See Ya
+So Sad
+So Sad About Us
+Sodding About
+Somebody Saved Me
+Someone's Coming
+Songwriting Story
+Sound Round
+Street Song
+Substitute, Drowned, Bell Boy
+Success
+Success Story
+Sunrise
+T and Theater
+Talk 1
+Talk 2
+Talk 3
+Talk 4
+Talk 5
+Talk 6
+Talk 7
+Talk 8
+Talkin' 'Bout Their Generation
+Tea & Theatre|Tea and Theatre (5.1)
+That Motherland Feeling
+That Motherland Feelings
+The Band's Image
+The Boss Man
+The Candle That a Star is Tender
+The Dirty Jobs
+The Fragrance of the Waffle
+The Good's Gone
+The Hawker
+The Last Time|(This Could Be) The Last Time
+The Name Game
+The Note (aka Pure and Easy)|The Note
+The Ox
+The Punk Meets the Godfather
+The Quadrophenia Story
+The Quiet One
+The Rock|The Rock (5.1)
+The Sea Refuses No River
+The Song Is Over|Song Is Over
+The Who
+The Who at Monterey Pop
+The Who Triple Tracker, Part 1
+The Words of the Heart
+There Ain't No Way Out
+There's a Doctor I've Found
+They Are All in Love
+They Made My Dream Come True
+They Made My Dreams Come True
+Things Go Better With Coke
+This Gun Will Misfire
+Time Is Passing
+To Kill My Appetite
+Tommy Can You Hear Me?
+Tommy: Overture
+Too Late the Hero
+Too Much of Anything
+Top Gear
+Track Records
+Track Records Run-Off Groove
+Trilby's Piano
+Trying to Get Through
+Twenty-One
+Twist and Shout
+Two Thousand Years
+Under My Thumb
+Underture|Underture (entr'acte)
+Unholy Trinity
+University Challenge
+Unused Piano
+Virginia
+Walking the Dog
+Waltz for a Pig
+Wasp Man
+Waspman
+We Close Tonight
+We Got a Hit
+We Won't Get Fooled Again
+Welcome
+We're Gonna Take It
+We're Not Going to Take It
+We've Won
+What Is Love?
+When I Was a Boy
+When I'm 64
+Whiskey Man
+Whisky Man
+Who the Fuck
+Who's Next
+Who's on First
+Who's Zooming the Who
+Why Did I Fall for That
+Wild Horses
+Wizardry
+You
+You Came Back
+You Didn't Hear It
+You Got It in Ya
+You Rang
+You Really Got me
+You See My Way
+You Stand by Me
+Young Man
+Zoot Suit

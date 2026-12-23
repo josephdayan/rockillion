@@ -81,6 +81,9 @@ FIVE = {
 # names the sources get wrong for that question (normalized: lower case, no accents or punctuation)
 OUT = {
     "act-german": {"tina turner"},
+    "called-charlie": {"carlos santana"},
+    "members-scandinavia": {"lena philipsson"},
+    "members-glam-metal": {"rob halford"},
     "guitarist": {"michael jackson"},
     "drummer": {"michael jackson"},
     "bassist": {"michael jackson"},

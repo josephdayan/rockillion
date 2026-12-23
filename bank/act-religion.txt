@@ -1,0 +1,4159 @@
+prompt: Name a rock act with religion in its name.
+note: Gods, devils, angels, churches, heaven, hell…
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Nirvana|The Nirvana Ensemble|Nirvana US
+Judas Priest|Judus Prist|Iudas Sacerdos
+Genesis|Phil Collins and Genesis|Genesys|Genesis Rock Band
+Faith No More|FNM
+Bad Religion
+Stone Temple Pilots|STP|Mighty Joe Young
+Lamb of God|LOG
+The Jesus and Mary Chain|JAMC|Jesus and Mary Chain|The Jesus And Marychain|Death of Joey|The Poppy Seeds
+Black Sabbath|Heaven Hell|Heaven Hall|Haeven Hell|Haeven Hel
+[2]
+Peter Gabriel|Peter Brian Gabriel|Peter Gabriel / Me|Peter Grabriel|Gabriel, Peter
+Madonna|M. Ciccone|Madonna Ciccone-Ritchie|Madonna Louise Ciccone|Madonna Louise Veronica Ciccone|Madonna Ciccone|Madonna L. Ciccone|Madge
+Helloween|Hello-Ween
+Manic Street Preachers|Manics|The Manic Street Preachers|Maniac Street Preachers|M.S.P.|The Manics
+Godspeed You! Black Emperor|God Speed You! Black Emperor|GYBE!|GY!BE|God's Pee
+Godsmack|Goodsmack
+Morbid Angel
+Paradise Lost|Paradise Regained
+Exodus
+Rotting Christ
+Angels & Airwaves
+Pain of Salvation
+Heaven Shall Burn
+Metal Church
+Godflesh|Goldflesh
+Death Angel|Dark Theory|The Organization
+Blind Faith
+God Is an Astronaut|GIAA
+Cathedral
+Deafheaven|Deafhaven
+Temple of the Dog
+The Church|The Chruch
+The Devil Wears Prada|TDWP
+Angel Witch|Angelwitch
+Angel Olsen|Angel Olson
+A Silver Mt. Zion|ASMZ|Thee Silver Mountain Reveries|The Silver Mount Zion Memorial Orchestra And Tra-La-La Band|Thee Silver Mt. Zion Memorial Orchestra|Silver Mt Zion|Thee Silver Mt. Zion Memorial Orchestra & Tra-La-La Band|A Silver Mount Zion|The Silver Mt. Zion Orchestra & Tra-la-la Band with Choir|The Silver Mt. Zion Memorial Orchestra & Tra-La-La Band|Rebecca Foon|Beckie Foon|David Payant
+Demon Hunter
+Cassadee Pope|Cassadee Blake Pope
+dEUS
+Fleshgod Apocalypse
+[3]
+Richard Hell|Richard Meyers|Richard Lester Meyers
+Saint Vitus|Saint Virus|St Vitus
+Noah|peterpan|Ariel, Uki, Lukman, Reza, David|ExistRuth
+The Jesus Lizard|Jesus Lizard, The|Jesus Lizard
+Holy Moses
+Iron Savior
+Satanic Warmaster
+Lemon Demon|Deporitaz
+Angelic Upstarts|Angelic Upstairs|The Angelic Upstarts
+Eyehategod|EHG
+Vaya Con Dios
+Diablo Swing Orchestra|The Diablo Swing Orchestra
+Lucifer's Friend
+God Dethroned|God Defthroned
+Armored Saint|Armoured Saint
+The Hellacopters|Hellacopters
+Dark Angel|Shellshock
+Blasphemy|Gods Of War
+Praying Mantis
+The Divine Comedy|Divine Comedy, The|Divine Comedy
+Acid Mothers Temple & The Melting Paraiso U.F.O.|AMT|Acid Mothers Temple|Acid Mother Temple and The Melting Paraiso U.F.O.
+Inquisition
+Noah and the Whale
+Sacred Reich
+Satan
+Sinner
+Hellyeah
+Prophets of Rage|PoR
+The Black Angels
+The Sins of Thy Beloved
+Heathen
+Mad Sin
+Zola Jesus|Nicole Rose Hummel|Nika Rosa Danilova|Nicole Hummel|Nika Roza Danilova
+The Saints|Saints|Kid Galahad & The Eternals
+Judas Iscariot
+Karma to Burn|K2B|Karma 2 Burn
+Ron Pope|Ronald Michael Pope|Ronald Pope
+Ange|Ange (band)
+Christian Lorenz|Christian "Flake" Lorenz|Doktor Christian Lorenz|Flake Lorenz|Flake|Doktor Flake Lorenz
+Pagan's Mind
+Demons & Wizards|Blind Guardian & Iced Earth
+The Monks|Monks|The Torquays|Monks, The
+Demon
+Church of Misery
+Messiah|The Messiah
+Saint Asonia
+Adam Faith|Terence Nelhams-Wright|Terence Nelhams
+Lucifer|Λucifer|Aucifer
+Sanctuary
+Full of Hell
+God Forbid
+Destroy Rebuild Until God Shows|Drugs
+The Halo Effect
+The Lords of the New Church|Lords Of The New Church
+Vision Divine
+Heavenly
+Crucified Barbara
+EDEN|Jonathon Ng|The Eden Project
+Faith and the Muse
+Satanic Surfers
+The Angels|The Angels From Angel City|The Angles|Angels|Angel City|Angels From Angel City|Doc Neeson's Angels
+Jesus Jones|Jesus H. Jones
+Santo & Johnny|Farina & Farina|Farina - Farian|J., F., S., Farina|Farrina|J. Farina-S. Farina|Farina|P. e M. Farina|S And J|S. & J. Farina|S. J.|S. Farina - J. Farina|Santo & Johnn
+Amen Corner|Amer Corner
+Silent Stream of Godless Elegy|SSoGE
+Disciple
+Vox Dei
+Pagan Altar
+Black Messiah
+Ski Mask the Slump God|Stokeley Clevon Goulbourne|Ski|Ski Mask|Lil Babywipe|Stokeley Goulbourne|The Slump God
+Suicidal Angels
+Devil Doll
+Redemption
+The Comsat Angels|Dream Command|Comsat Angels
+Richard Hell & the Voidoids|Richard Hell + the Voidoids (Part III)|The Voidoids|Voidoids
+Stoned Jesus|Stone Jesus|Stoner Jesus
+Temples
+Angel Dust
+Saviour Machine|Eric Clayton And Saviour Machine
+Maxi Priest|Max Elliot|Max Alfred Elliott|Max Elliott
+East of Eden|East of Edam
+Johnny Christ|Jonathan Seward|Jonathan Lewis Seward
+Amen|Amen-Ra|Jussi Antero Sydänmaa|Jussi Sydänmaa|Sydis
+Angel
+Engel
+Diablo
+Exit Eden
+Heresy
+The World/Inferno Friendship Society|World/Inferno Friendship Society
+Teenage Jesus and the Jerks
+Divine Heresy|Define Heresy|Difine Heresy
+Saint Motel
+Resurrection Band|Rez|Rez Band
+Tierra Santa
+Babylon Circus
+Heaven's Basement
+Survive Said The Prophet
+The Gods
+Jah Wobble|John Wardle|Jah Wobble vs. Jah Wobble|John Joseph Wardle
+Heavens Gate
+My Sleeping Karma
+Sadistic Divine
+Steel Prophet
+Wayne Sermon|Daniel Wayne Sermon|Daniel Wayne "Wing" Sermon
+Dark Sanctuary
+In Fear and Faith
+Morbid Saint
+Lazarus A.D.
+The Devil's Blood
+Sanctus Real
+Merciful Nuns
+Ángeles del Infierno
+Hell
+Rock Goddess
+The Cooper Temple Clause|The Cooper Temple Cause
+Devil Sold His Soul
+Fire From the Gods
+Dr. Sin
+Christian Burns|Christian Anthony Burns
+Rabbi Shergill
+Sister Sin
+Demigod
+Madonna Wayne Gacy|Pogo|Stephen Bier, Jr.|Stephen Gregory Bier, Jr.
+Drug Church
+Angelfish|The Filthy Tongues|Goodbye Mr. Mackenzie|Isa And The Filthy Tongues
+Matthew Santos|Matt Santos
+Ov Hell
+Disco Inferno
+Faithful Breath
+Santa Cruz
+Satanic Slaughter
+Demonic Resurrection
+Thomas Gabriel Warrior|Thomas Gabriel Fischer|Warrior|Tom G. Warrior|Tom Warrior
+Christ Agony|Union
+Schwarzer Engel
+Apocalypse|啟示錄
+Stone Gods
+Saint
+Armageddon
+Altar|Wortox
+Fifth Angel
+KK's Priest
+Sacred Steel
+Babylon Whores
+Mortal Sin
+The Young Gods|Young Gods
+Jesus Culture
+Iron Angel
+Priestess
+While Heaven Wept
+Babylon Zoo
+Hell Is for Heroes|Hell Is for Heros|Hell Is For Hereos
+Sin Dios
+Teeth of Lions Rule the Divine|teeth of lions rule the devine
+God Is My Co-Pilot
+Lulu Santos|Luiz Maurício Pragana dos Santos
+Christian Vander|Zébehn Straïn Dë Geustaah|Hassan Rashid|Theïus Bïngöh
+Angels of Light
+Alexandra Savior
+threshold of faith
+Gods Tower
+Il giardino dei semplici
+Mephisto Walz|Mephisto Waltz
+Last Days of Eden
+The Electric Hellfire Club|Electric Hellfire Club
+Velvet Acid Christ
+Ave Mujica|Ave Musica
+God Bless
+Santa Sabina
+J Church
+[5]
+Christian Death
+[4]
+0-Nun|Zero Nun
+1,000,000 Holy Mothers
+100 Demons|hundred Demons
+100 Watt Halo
+12 SINS
+13 Saints
+13th Temple
+14 Sacred Words
+22° Halo|22 Degree Halo
+24/7 Diva Heaven
+3000 Miles Up to Paradise|3000 миль до рая
+40 Hells
+7 Angels 7 Plagues|Seven Angels Seven Plagues
+7 Minutes In Heaven
+7 Sins
+7th Heaven
+8th Sin|8thsin
+A Balance Divine
+A Cold Paradise
+A Dark Halo
+A Death for Every Sin
+A Demon Sheen
+A Devilish Domain
+A Devil's Din
+A Dying God
+A Faith Unkind
+A God or an Other
+A Halo Called Fred
+A Living Hell
+A Mourning In Heaven
+A New Religion
+A Place to Pray
+A Prayer for the Worst
+à qui avec Gabriel
+A Shrine to Failure
+A SOFTER HELL
+A Street Named Hell
+A Traitor Like Judas
+Aborted Christians
+Abraham
+Abraham Boba
+Abraham Cross
+Abraham Sarache
+Abraham's Children
+Absence of the Sacred
+A.C. Temple
+Accordo dei contrari
+Accursed Christ
+Acid Baby Jesus
+Acid Maso Temple|Acid Moso Temple
+Acid Moon Temple
+Acid Mothers Temple & Infinity Rising Zero
+Acid Mothers Temple & Space Paranoid
+Acid Mothers Temple & The Cosmic Inferno|AMT|Seikazoku
+Acid Mothers Temple & The Pink Ladies Blues
+Acid Mothers Temple Magnificent Four
+Acid Mothers Temple SWR
+Acid Priest
+Act of Faith
+Act of God
+Act of Gods
+Addie Pray
+Adios Dios
+Adolescentes Sin Edad
+Adolf Satan
+Advocatus Dei
+Advogado do Diabo
+Aeon Gods
+Aerosol Jesus
+After Apocalypse
+After Genesis
+Again in Hell
+Age of Apocalypse
+Age of Heaven
+Agent Hellfire
+Agents of Satan
+Agnus
+Agnus Dei
+Ah God
+Airport Cathedral
+AKA White Devil
+Al Mitchell & The New Born Sinners
+Albert Bell's Sacro Sanctus
+Alcoholic Alliance Disciples
+Alcoholic Faith Mission
+Alex Faith
+ALICE IN HELL
+Alison's Halo
+All About an Angel|A4X
+All Angels Gone
+All Blondes Go to Heaven
+All Hell
+All Hell Breaks Loose
+All My Sins
+All Saints|All-Saints Ensemble
+All That Heaven Allows
+All the Heavens Were a Bell
+All The Hellbound
+All the Saints
+All to Hell
+All Under Heaven
+All You Know Is Hell
+Allah-Las
+Almost Heaven
+Aloha From Hell
+Also Eden
+Altar and the Bull
+Altar Boys
+Altar de Fey
+Altar Eagle
+Altar of Achlys
+Altar of Betelgeuze
+Altar of Despair
+Altar of Eden
+Altar of Giallo
+Altar of Gore
+Altar of I
+Altar of Moss
+Altar of Obedience
+Altar of Oblivion
+Altar of Perversion
+Altar of Plagues
+Altar of Sin
+Altar of the Fuzz
+Altar of the Stag
+Altar of the Witch
+Altar of Woe
+Altars
+Altars Ablaze
+Altars of Grief
+Altered Heresy
+Altered Revelations
+Am Himmel
+Am I Jesus
+Ambros Chapel
+Amen 81
+Amen Dunes
+Amen Graves
+Amen Viana
+American Angel
+American Sin
+American Sinner
+Amgala Temple
+Amidst the Grave's Demons
+Amigo the Devil|Danny Kiranos
+Amor De Dios
+Amps for Christ
+An Acoustic Sin
+An Angel's Calamity
+Ana Deus
+Anal Blasphemy
+Anal Dissected Angel
+Anal Jesus
+Ancient Altar
+Ancient Gods
+And Christ Wept
+And Hell Followed With|And Hell Followed
+Andrew Goes to Hell
+Android Monk
+Ange Alero
+Ange†Roses
+Angel and the Brains
+Angel at My Table
+Angel Autopsy
+Angel Bartolotta
+Angel Black
+Angel Blake
+Angel B.M
+Angel City Outcasts
+Angel Corpus Christi|Angel Corpus Christy
+Angel Crew
+Angel Dean
+Angel Dean & Sue Garner
+Angel Dean & The Zephyrs
+Angel Death
+Angel Edge
+Angel Electronics
+Angel Eyes
+Angel Fall
+Angel Food
+Angel Forrest
+Angel Fury
+Angel Hair
+Angel Heart
+Angel Ibarra|Angel DeJesus Ibarra
+Angel Lake
+Angel Machine
+Angel Martyr
+Angel Metro
+Angel Morgue
+Angel Murray
+Angel Nation|enkElination
+Ángel Negro
+Angel Nocturno
+Angel of Damnation
+Angel of Disease
+Angel of Light
+Angel of Mars
+Angel of Mercy
+Angel of Odd|Kristine Kelly
+Angel of the Odd
+Angel on Fire
+Ángel Ontalva
+Ángel Parra|Ángel Cereceda Orrego
+Angel Pavement
+Angel Racing Food
+Angel Reaper
+Ángel Reyero
+Angel Rising
+Angel Rot
+Angel Splitter
+Ángel Stanich
+Angel Sword
+Angel Taxi
+Angel Tears
+Angel Vengeance
+Angel Vivaldi
+ANGELDUST_|ケイ
+Angelic Assblast
+Angelic Desolation
+Angelic Milk
+Angels and Enemies
+Angel's Arcana
+Angels Around
+Angel's Breath
+Angel's Decay
+Angels Die Hard
+Angel's Egg
+Angels In America
+Angels in Aspic
+Angels of Babylon
+Angels of Epistemology
+Angels of Liberty
+Angels of Suicide
+Angels' Temptation
+Anger of Gods
+Angry Angel
+Angry Gods
+Anguis Dei
+Animal or Angel
+Animus Divine
+Anjo Gabriel
+Anna Fermin's Trigger Gospel|Anna Fermin & The Trigger Gospel
+Annie Christian
+Annie Moses Band
+Another Heaven
+Another Messiah
+Ante-Inferno
+Anthony Cruz
+Anti Amen Anon
+Anti-God Hand
+Anti Tank Nun
+Antichrist
+Antichrist Siege Machine|A.S.M.
+Antique Seeking Nuns
+Any Given Sin
+Apes of God
+Apo & the Apostles
+Apocalypse Babys
+Apocalypse Command
+Apocalypse Hoboken|Apocolypse Hoboken
+Apocalypse Meow
+Apocalypse Now
+Apocalypse Orchestra
+Apocalypse Preparation
+Apocalyptic
+Apocalyptic Fear
+Apocalyptic Fire
+Apocalyptic Leaders
+Apocalyptic Session
+Apochryphal Revelation
+Apokalyptik Goat Messiah
+Apostle
+Apostle of Hustle
+Apostle of Satan
+Apostle of Solitude
+Apostle Void
+Apostles
+Apostles of Eris
+Approached by a God
+April Divine
+Aptorian Demon
+Arc Angel|ArcAngel
+Arc Angels|ArcAngels|The Arc Angels
+Arcade Inferno
+Arcade Messiah|John Bassett
+Arch of Hell
+Archangel
+Architects of a New Christ Rebellion
+Archon Angel
+Aria Inferno
+Ariel Maniki and the Black Halos
+Armageddon Dildos
+Armageddon Experimental Band
+Armageddon Holocaust
+Armageddon Resource Management|A.R.M.|·A·R·M·
+Armageddon Rev 16:16
+Armageddon USA
+Armed for Apocalypse
+Armoured Angel
+Arsonists of Lucifer
+Art Cruz
+Art Inferno
+Articles of Faith|AoF
+Artificial Eden
+As Angels Bleed
+As Divine Grace
+As Eden Burns
+As Hell Retreats
+As Paradise Falls
+As Prayers Fail
+As She Prayed For God
+As Strange as Angels
+Asada Messiah
+Ashbury Faith
+Ashes of Resurrection
+Ashley Parker Angel
+Aska Temple
+Assassins of God
+Astral Altar
+Astral Blessing
+At Devil Dirt
+At the Altar of the Horned God
+At War With Gods
+Atom God|Atomgods|Atomgod
+Attick Demons
+Auntie Christ
+Autumn Cathedral
+Ave de Veludo
+Ave Eva
+Ave Maria
+Ave Negra
+Ave Rock
+Ave Sangria
+Ave Sathanas
+Ave Tenebrae
+Ave Teth
+Ave Tierra
+Awaken Demons
+Awakened Inferno
+Babas del Diablo
+Baby Buddha
+Baby Jesus
+Babylon|Babiron
+Babylon A.D.
+Babylon Blues
+Babylon Bombs
+Babylon Chàt
+Babylon Dance Band
+Babylon Fighters
+Babylon Pression
+Babylon Rising
+Babylon Rockets
+Babylon Sad
+Babylon Shakes
+Babylon Tree
+Babylon Will Fall
+Babylon's Wall
+Bacchus Temple Addicts
+bad heaven ltd.
+Bad Jesus Experience
+Bad Karma Boy
+BAD MESSIAH
+Balaam and the Angel
+Baptism
+Baptized By Fire
+Baptized in Blood
+Barnyard Devils
+Barren Altar
+Barstool Prophets
+Basalt Shrine
+Bastard Altar
+Bastard God
+Bastard of Majesty Sin
+Bastard Priest
+Bastard Saints
+Bastard Son of Buddha|BSOB
+Bastard Sons of Apocalypse
+Bastardos Sin Nombre
+Battalion of Saints|Battalion Of Saints A.D.
+Battle of the Gods
+Battle Pope
+Bautista Santos
+BB sin Sed
+Beach Demons
+Bear in Heaven
+Beast Jesus
+Beast of Revelation
+Beat Angels
+Beat Devils
+Beat the Devil
+Beautiful Sin
+Beaux Gris Gris & The Apocalypse
+Beelzebub
+Before Christ Butterfly
+Before Eden
+Before God
+Before The Devil
+Before The Devil Knows You Are Dead
+Beg for Eden
+Behead the Prophet No Lord Shall Live|Behead the Prophet|Behead the Prophet N.L.S.L.
+Believers Karma
+Below Hell
+Beneath a Godless Sky
+Beneath My Sins
+Beneath Purgatory
+Beneath the Temple
+Berlin Babylon
+Betty the Nun
+Between the Devil and the Deep Blue Sea
+Beware of Gods
+Beyond God
+Beyond Hell
+Beyond Redemption
+Bible Black
+Bible Black Tyrant
+Bible Launcher
+Bible of the Devil
+Big Satan, Inc.
+Bigger Than Jesus
+Billy Rancher and The Unreal Gods
+Billy Scott & The Georgia Prophets|Billy Scott and the Prophets|Georgia Prophets
+Birds of Paradise
+Bitches Sin
+Bitter Saints
+Black Acid Devil
+Black Altar
+Black Angel
+Black Angels
+Black Angel's Death Song
+Black Boned Angel
+Black Box Revelation|BBR|The Black Box Revelation
+Black Buddha Saraband
+Black Church
+Black Crucifixion
+Black Devil
+Black Devils
+Black Eden
+Black Faith
+Black God
+Black Heart Prophet
+Black Heart Saints
+Black Hole Zion
+Black Jesus
+Black Karma
+Black Market Karma
+Black Mountain Prophet
+Black Priest of Satan
+Black Salvation
+Black Sheep Limbo
+Black Sin
+Black Suit Devil|Andy Du Rego
+Black Tar Prophet
+Black Temple
+Black Temple Below
+Blackbird Angels
+Blackstar Halo
+Blackwater Prophet
+Blame God
+Blame Zeus
+Blasphemous
+Blasphemous Creation
+Blasphemous Cremation
+Blasphemous Death
+Blasphemous Evil
+Blasphemous Goat Vomit
+Blasphemous Noise Torment
+Blasphemous Putrefaction
+Bleak Revelation
+Bleakwinter Shrine
+Bleating Apocalypse
+Bleeding Gods
+Blessed
+Blessed Black
+Blessed by a Broken Heart
+Blessed By Rhenus
+Blessed Curse
+Blessed Death
+Blessed End
+Blessed Ethel
+Blessed Feathers
+Blessed in Sin
+Blessed Light
+Blessed Offal|Exsanguination
+Blessed Realm
+Blessed Sickness
+Blessed Virgins
+Blessing
+Blessing in Disguise
+Blessing Omen
+Blessings
+Blessings Chisama
+Blind God
+Blind Idiot God
+Blind Idiot Gods
+Blind Salvation
+Blind to Faith
+Blinded by Faith
+Blondi's Salvation
+Blood Angel
+Blood God
+Blood of Angels
+Blood of Christ|The Blood of Christ
+Blood of God
+Blood of the prophets
+Blood Orange Paradise
+Blood Red Angel
+Blood Red Saints
+Blood Thirsty Demons
+Bloody Blasphemy
+Bloody Hell
+Blue Angel
+Blue Angels
+blue heron holy ghost
+Blue in Heaven
+Blue Krishna
+Blue Miracle
+Blumen am Arsch der Hölle
+Boisson Divine
+Bone Church
+Bong Prophet
+Bootchy Temple
+Booth and the Bad Angel|Tim Booth & Angelo Badalamenti
+Bordertown Devils
+Born of Sin
+Boss Christ
+Bound Bible
+Boxcar Satan
+Boys From Heaven
+Brakelight Religion
+Brand New Demon
+Brand New Sin|Brand New Skin
+Brave Saint Saturn|BS2|BSS
+Braves Face The Devil
+Breaking the Halo
+Breizh Occult
+Bretwaldas of Heathen Doom
+Brian Auger & the Trinity|Brian Anger & the Trinity
+Bridge City Sinners|The Bridge City Sinners
+Brincando de Deus
+Bring Forth the Exodus
+Broken Glass Sanctuary
+Broken Prayer
+Brotherhood of Pagans
+Brothers of the Occult Sisterhood
+Brown Angel
+Brutal God
+Buddha on the Moon
+Buddha Sentenza
+Buddhas Priest
+Buddhist Bubblegum
+Bukaki Jesus|Dave Rivera
+Bum City Saints
+Burial Shrine
+Buried God
+Buried in Baptism
+Burn Down Eden
+Burn Halo
+Burn in Hell
+Burn the Chapel
+Burn the Priest
+Burning in Hell
+Burning Sacred Pages
+Bury My Sins
+Butterflies at the Mouth of Hell
+Butterfly Messiah
+Butterfly Temple
+Buzzards of Babylon
+By Divine Right
+By the Grace of God
+Byrds of Paradise
+Cactus Cathedral
+Cadaver Shrine
+Cadillac Angels
+Cage The Gods
+Calista Divine
+Cambridge Apostles
+Camp Saint Helene
+Cancel The Apocalypse
+Candy Store Prophets
+Capital Hell
+Capitalist Apocalypse
+Captain Swamp & The Miracle Crystal Ball
+Cardinal Sin
+Carmine Appice's Guitar Zeus
+Carole Pope
+Casey Baker & The Buffalo Sinners
+Cash Rivers and The Sinners
+Casino Demon
+Cast From Eden
+Casual Nun|Causal Nun
+Cathedral Bells
+Cathedral Canceria
+Cathedral Hills
+Cathedral In Flames
+Cathedral of Tears
+Cathedral Pearls
+Cathedral Ring
+Cathedral Stivhet
+Catherines Cathedral
+Caustic Christ
+Cave Sermon
+C.B. Carlyle & the Desert Angels
+Celebrate the Nun
+Celestial Sanctuary
+Chaco & Hell's Angel|チャコとヘルス・エンジェル
+Chalice of Sin
+Chamaeleon Church
+Chant of the Goddess
+Chaos Dei
+Chaos Divine
+Chaos God
+Chaos in Paradise
+Chapel Club
+Chapel Floods
+Chapel Hart
+Chapel of Disease
+Chapel of Ghouls
+Chapel of Gristle
+Chapel of Samhain
+Chariots of the Gods
+Charlie Christ
+Charlie's Angels
+Charm City Devils
+Charnel Altar
+Cherry Divine|Helen Bailey
+Children in Paradise
+Children of a Lesser God
+Children of God
+Children's Letters to God
+Chris Angel
+Chris Angels
+Chris Christian|Lon Christian Smith|Chris Smith
+Chris Church|Darling Please (Chris Church)
+Chris Noah|Krists Indrišonoks
+Chris Pope
+Christ
+Christ Analogue
+Christ Bloody Christ
+Christ Child
+Christ Crusher
+Christ Denied
+Christ Dismembered
+Christ on a Crutch
+Christ on Parade
+christ reflection
+Christ Slaughter
+Christ Snacks
+Christ the Insane
+Christ Violence
+Christ vs. Warhol
+Christian
+Christian Älvestam|Christian Gunnar Älvestam
+Christian Andreu|Christian Roger Andreu
+Christian Antblad
+Christian Bland & The Revelators
+Christian Blunda
+Christian Boulé
+Christian Brøns
+Christian Bucher
+Christian Burchard
+Christian Businessmen
+Christian-Charles De Plicque
+Christian Cosentino
+Christian Death Featuring Rozz Williams|Rozz William's Christian Death
+Christian Décamps & Fils
+Christian Dörge
+Christian Eigner|Eigner
+Christian Emmerich|Bargeld Blixa|Hans-Christian Emmerich
+Christian Epidemic
+Christian Fitness
+Christian Forss
+Christian Giesler|Christian "Speesy" Giesler
+Christian Gospel Choir
+Christian Hagen
+Christian Hansen
+Christian Hayes|Bic Hayes
+Christian Head
+Christian Hebel
+Christian Heckel
+Christian Hejnal
+Christian House Party
+Christian Jahl
+Christian Kiefer
+Christian Kjellvander
+Christian Kneisel
+Christian Koch|Christian Alexander Koch|The Doctor
+Christian Kolonovits
+Christian Krebs
+Christian Lasegue
+Christian Le Surf
+Christian Lee Hutson
+Christian Letts|Letts
+Christian Liljegren
+Christian Lohr
+Christian Lopez
+Christian Love Forum
+Christian Lovers
+Christian Lunch|Chris Lunch
+Christian Maes
+Christian Martucci
+Christian Mazzalai
+Christian Meier|Christian Dietrich Meier Zender
+Christian Mistress
+Christian Monthieux|Christian Omer Emmanuel Monthieux|Krichou Montieux
+Christian Munteanu
+Christian Münzner|Christian Müenzner
+Christian Nørgaard|C. Norgaard|C.N.
+Christian Necromancy
+Christian O'Connell
+Christian Olde Wolbers|C. Olde Wolbers|C.O.W.
+Christian Olivier
+Christian Parker|Christian "Moe" Parker
+Christian Poirier
+Christian Richard Jacobs|Christian Jacobs
+Christian Saccoccia
+Christian Schmidt
+Christian Schreurs
+Christian Schüll
+Christian Schüll Trio
+Christian Science A.D.
+Christian Science Reading Room
+Christian Singles
+Christian Skår Winther
+Christian Smith
+Christian Tanna
+Christian Van Cleave
+Christian Veltman
+Christian Vidal
+Christian von Grumbkow
+Christian Walz|Chritian Walz
+Christian Wargo
+Christian Wethered
+Christian Wunderlich
+Christian Yoga Church
+Christianity B.C.
+Christians
+Christians and Lions
+Chrome Moses
+Chuck Prophet|Prophet, Chuck
+Chuck Prophet & The Mission Express
+Chuck Prophet and the Spanish Bombs
+Church
+Church & Puppets
+Church Bizarre|The Church Bizarre
+Church Bus
+Church Chords
+church crush
+Church Down
+Church Fire
+Church Girls
+Church of Astronauts
+Church of Confidence
+Church of Disgust
+Church of El Duce|Dr.Heathen Scum's Church of El Duce|Mentor Heathen Scum's Church of El Duce
+Church of Lies
+Church of Man
+Church of Non Believers
+Church of Rhythm
+Church of Satan
+Church of the Beloved
+Church of the Cosmic Skull
+Church of the Dead
+Church of the Helix Choir|COTHC
+Church of the Neon Jesus
+Church of the Sea
+Church of Violence
+Church of Void
+Church ov Melkarth
+Church Tongue
+Churches & Trains|Timothy Mengle|Timy Mengle
+Churchyard
+Cielo Razzo
+Circle of Sin
+Circles ov Hell
+Circuit Preacher
+Circus Dei
+Circus Devils
+Circus Diablo
+City Saints
+Clan Alleluia
+Clandestine Revelation
+Claude Engel|Alvin Cambrian
+Closer To The Savior
+Clouds Taste Satanic
+Cobalt Chapel
+Coleman Hell|Coleman Richard Hell
+Column of Heaven
+Coma Divine
+Coming of the New Messiah
+Common Gods
+Common Prayer
+Common Saints
+Conehead Buddha|Conehead Budda
+Congenital Hell
+Considerable Jesus
+Construct Paradise
+Cool Blue Halo
+Corner Gospel Explosion
+Corrupt Moral Altar
+Corte dei miracoli
+Cosmic Cathedral
+Cosmic Church
+Cosmic Reef Temple
+Countdown to Armageddon
+CPU Buddha
+Crash City Saints
+Crash Karma
+Creaming Jesus
+Creation Is Crucifixion
+Creations Disciple
+Creeping Devil Cactus
+Cries of Saints
+Criminal Christ
+Crimson Devils
+Crimson Shiva
+Criss Angel
+Cristiano Filippini's Flames Of Heaven
+Crocodile God
+Cross My Blessed Hands
+Crown of Jesus
+Crucified by Christians
+Crucified Class
+Crucified Corpse
+Crucified Mortals
+Crucifix
+Crucifix Children
+Crucifix Nocturnal Christians|Cruxifix Nocturnal Christians
+Crucifixion
+Crucifixion Bell
+Crucifixion Ritual
+Crucify
+Crucify Me Gently
+Crucify the Faith
+Cruz
+Cruz de Ferro
+Cruz de Navajas
+Cryonic Temple
+Crypt Sermon
+Crypto Church
+Crystalline Thunderbolts Pierce the Sacred Mountain
+Cult of Occult
+Culto Sin Nombre
+Curse Upon a Prayer
+Cursed Altar
+Cursed Disciples
+Curtis Knight Zeus
+Cyber Hell
+Cycle Sluts From Hell
+Cyclone Temple
+Daisy Chain Halo
+Dal Santo
+Dallton Santos
+Damn the Gods
+Damnation Angels
+Damned Prophet
+Dan Baird and Homemade Sin
+Dance Off Your Demons
+Dancing With Demons
+Danger Angel
+Dangerous Nuns
+Danny Diablo|Lord Ezec
+Danny Iida & Paradise King|ダニー飯田とパラダイスキング|Danny Iida and the Paradise King
+Dante's Inferno
+Dark Angel Divine|The Dark Angel Divine|Dark A.D.
+Dark Armageddon|Perrian
+Dark Buddha Rising
+Dark Chapel
+Dark Divine
+Dark Eden
+Dark Faith
+Dark God
+Dark Heresy
+Dark Messiah
+Dark Priest
+Dark Salvation
+Dark Sermon
+Dark Temple
+Darkest Sins
+Darkness Divine
+Dashboard Prophets
+Dave Bishop and the Apostles
+Dave Cloud & The Gospel of Power
+Dave Monks
+Dave Myers & The Disciples
+David Gabriel Thorpe
+Daylight Sinners
+De La Cruz
+Dead Air Divine
+Dead and Divine
+Dead Angel Ensemble
+Dead Christ
+Dead City Saints
+Dead Gods
+Dead Halos
+Dead Heavens
+Dead Hookers for Jesus
+Dead Jesus
+Dead Karma
+Dead Reptile Shrine
+Dead Shrine
+Dead Sin
+Dead Temple
+Deadlight Sanctuary
+Deadly Blessing
+Deadly Sanctuary
+Deadly Sins
+Deaf Devils
+Deaf Preachers
+Deal With God
+Death Angels
+Death Apocalypse
+Death Church
+DEATH DEVIL
+Death Divine
+Death Karma
+Death Monk
+Death Rider Demons
+Death Temple
+Death Zombie from Hell
+Dee Lannon & The Dare-Devil Dillies
+Defacing God
+Defenders of the Faith
+Defending the Faith
+Defiled Christ
+Dei Tetra
+Del Cielo
+Del Infierno
+Del Judas
+Demon Altar
+Demon & Eleven Children
+Demon & Wizard
+Demon Axe
+Demon Bell
+Demon Bitch
+Demon Child
+Demon City Reaper
+Demon Cleaner
+Demon Core
+Demon Dog Sperm
+Demon Drive
+Demon Eye
+Demon Eyes
+Demon Fetal Harvest
+Demon Flight
+Demon Fuzz
+Demon Head
+Demon Kakka|デーモン小暮|Demon Kogure
+Demon King
+Demon Lung
+Demon Mörder
+Demon Other
+Demon Pact
+Demon Preacher|The Demons
+Demon Project
+Demon Realm
+Demon Seduction
+Demon Seizure
+Demon Shinegami
+Demon Smiles
+Demon Spell
+Demon Teeth
+Demon Thor
+Demonic
+Demonic Christ
+Demonic Cremation
+Demonic Cremator
+Demonic Death Judge
+Demonic Extinction
+Demonic Forest
+Demonic Oath
+Demonic Obedience
+Demonic Possessor
+Demonic Rage
+Demonic Sacrifice
+Demonic Slaughter
+Demonic Temple
+Demonic Torment
+Demonic Upchucks
+Demonic War Front
+Demonic Warpath
+Demonized Priest
+"Demons"
+Demon's Bell
+Demon's Claws
+Demons Damn
+Demons Dream
+Demon's Eye
+Demons From the Dungeon Dimension
+Demon's Gate
+Demons My Friends
+Demons of Guillotine
+Demons of Noon
+Demons Sing of the End
+Denial of God
+Denner's Inferno
+Dented Halos
+Deprived of Salvation
+Der Himmel über Berlin
+Descent to Hell
+Desecrate the Faith
+Desert Altar
+Desert Gospel Machine
+Desert Heretic
+Desert Priest
+Desert Sin
+Desolate Shrine
+Desolation Angels
+Desolation Hymn
+Destroy Babylon
+Destroy Judas
+Destry Hampton & The Wolves From Hell
+Dethroned Christ
+Deus Ex
+Deus Ex Lumina
+Deus ex machina|Deus X Machina|Deus Ex Macina
+Deus Ex Machine
+Deus Invictus
+Deus Mortem
+Deus Nuvem
+Deus Otiosus
+Deus Sabaoth
+Deus Vermin
+Deus Vult
+Deviant Saints
+Devil
+Devil Box
+Devil City Angels
+Devil Cross
+Devil Dog Road
+Devil Electric
+Devil Eyes
+Devil Flower Mantis
+Devil Gone Public|Dressed to Kill
+Devil in a Woodpile|Devin in a Woodpile
+Devil In Me
+Devil in the Belfry
+Devil in the Kitchen
+Devil In The Microwave
+Devil Inside
+DEViL KiTTY
+Devil Leaf
+Devil Lee Rot
+Devil-M
+Devil Master
+Devil May
+Devil May Care
+Devil Shoots Devil
+Devil to Pay
+Devil With No Name
+Devil Within
+Devil Worshipper
+Devilish Dear
+Devilish Era
+Devilish Gloomy
+Devilish Impressions
+Devilish Presley
+Devil's Advocate
+Devils Balls
+Devil's Bargain
+Devil's Blues Booze
+Devils Brigade
+Devil's Den
+Devil's Dung
+Devils Elbow
+Devil's Emissary
+Devil's Gateway
+Devil's Gun
+Devil's Hand
+Devil's Heaven
+Devil's Hour
+Devils Hunt Me Down
+Devils in Heaven
+Devil's Island
+Devil's Ivy
+Devil's Kitchen
+Devil's Milk|Kari Peitsamo & Devil's Milk
+Devil's Musement
+Devil's Night
+Devils of Belgrade
+Devil's Poison
+Devil's Radio
+Devil's Reef
+Devil's Slingshot
+Devil's Train
+Devil's Vomit
+Devils Whorehouse
+Devil's Witches
+Devoid of Faith
+Diablo Blvd|Diablo Boulevard
+Diablo Cojuelo
+Diablo Fuck Show
+Diablo in Alpujarras
+Diabo a Sete
+Diabo na Cruz
+Diabolical Messiah
+Diabos Mutantes
+Dick Domani And The Demons
+Dickie Devil and The Deviants
+Die Engel des Herrn
+Die kleinen Götter
+Die My Demon
+Die Sonne Satan|Die Sonne Satans|The Sun of Satan
+Dieu,Aile
+Dieu Christ
+Dieu la' za Ark
+Diggin' Gabriel
+Dime Store Prophets|Dimestore Prophets
+Dio Disciples|Dio Returns
+Dios
+Dios Los Cría
+dios (malos)
+Dios Perro
+Dios Serpiente
+Dios Trio
+Dirty Karma
+Dirty Pagans
+Disciples
+Disciples of Babylon
+Disciples of Belial
+Disciples of Christ|D.O.C.
+Disciples of Mockery
+Disciples of Power
+Disciples of Spess|Spess
+Disciples of the Sick
+Disciples of the Void
+Disciples of Verity
+Disfiguring the Goddess
+Dispensing of False Halos
+Dissident Prophet|Maccabees|The Maccabees
+Dissolute Paradise
+Divine Ascension
+Divine Bloodline
+Divine Chaos
+Divine Clarity
+Divine Codex
+Divine Decay
+Divine Desolation
+Divine Ecstasy
+Divine Element
+Divine Empire
+Divine Eve|Catharsis|Crimson Relic
+Divine Fits
+DIVINE GRACE
+Divine Horsemen|Divine Horseman
+Divine Humanity
+Divine in Nature
+Divine Incision
+Divine Muzak
+Divine Poison
+Divine Realm
+Divine Right
+Divine Sin
+Divine Sovereign
+Divine Spark
+Divine Terror
+Divine Weep
+Divine:Zero
+Doctor Diablo
+Dodong Cruz
+Dog Faced Gods
+Dog Saints
+Dolmen Shrine
+Domus Dei Satanae|Spell Forest
+Don Babylon
+Don Saint-Thomas
+Don't Shoot...I'm With God
+Dos Santos|Dos Santos Anti-Beat Orquesta
+Down to Hell
+Dr. Heathen Scum|Steve Broy|Pope Heathen Scum
+Dr. Hell
+Dr. Satan
+Drawing Heaven
+Dream Disciples
+Drop Kick Jesus
+Drown for Resurrection
+Drugs of Faith
+Drunk in Hell|Violent Christ
+Drunk Tyrone and the Rubdown Preachers
+Drunken Nuns
+Drunken Prayer
+Drunken Saints
+Dune Messiah
+Dust Heaven
+Dying Eden
+E -DEI
+Earl of Hell
+Early Christian
+Earth Altar
+Earth Messiah
+East End Trinity
+Eastbound Jesus
+Echoing Angels
+Eclipse of Eden
+Eddie Angel
+Eddy Temple-Morris|Eddy™|Eddie Temple Morris
+Eden Adversary
+Eden Burning
+Eden Demise
+Eden Future
+Eden James
+Eden Kane|Richard Graham Sarstedt
+Eden Lost
+Eden Maine
+Eden Miner
+Eden on Fire
+Eden Rose
+Eden Shadow
+Eden Synthetic Corps|ESC
+Eden weint im Grab
+Eden White
+Eden's Apple
+Eden's Children
+Eden's Curse
+Eden's Decay
+Eden's Empire
+Eden's Taste
+Edgar Cruz
+Edge of Paradise
+Eileen Rose & The Holy Wreck
+Eiskalte Engel
+El Altar del Holocausto
+El Angel Exterminador
+El Cielo
+El Cielo Es Rojo|El Cielo Es Rojo (ECER)
+El Diablo
+El Diablo en el Ojo
+el diAblo es un magnífico
+El Jesus De Magico
+El Manjar de los Dioses
+El Nirvana
+El Santo Matrimonio
+El Sin Sentido
+El Trono de Judas
+Elder Devil
+Electric Angels
+Electric Cockpower From Hell
+Electric Jesus
+Electric Monk
+Electric Temple
+Elevator to Hell
+Elizabeth Sanctuary Welding School for Girls
+Elliot Easton's Tiki Gods|Tiki Gods|The Tiki Gods
+Elusive God
+Emerald Hymns
+Emperors & Angels
+Empires of Eden
+End of Salvation
+Enemy of God
+Enemy Savior
+Engel der Vernichtung
+Engel in Zivil
+Engel Krig
+Enon Chapel
+Enrique Jesus Hernandez
+Envy & Other Sins
+Eric Church|Kenneth Eric Church
+Erick Saint Laurent|Patrice Raison
+Eternal Blasphemy
+Eternal Sins
+Eternal Sun Temple
+Ethereal Sin
+Eva O Halo Experience
+Eve Angel Eyes
+Evening Hymns
+Every Hell
+Evil Angel
+evil angel person
+Evil Church
+Evil Devil
+Evil Divine
+Evil Priest
+Evil Sinner
+Evolutionary Armageddon
+Ex Inferno
+Excuse Me Moses
+Exhausted Prayer
+Exodus Sexus
+Exorcised Gods
+Extended Hell
+Eye of Odin
+Eye of Purgatory
+Eyes of Eden
+Eyes of God
+Faceless God
+Fags Hate God
+Faith
+Faith & Disease
+Faith and Fire
+Faith & Spirit
+Faith Band|The Invincibles|Limousine
+Faith Boblett
+Faith Brown|Eunice Irene Carroll
+Faith Circus
+Faith Collapsing
+Faith Coloccia
+Faith Factor
+Faith Global
+Faith Healer
+Faith Healers
+Faith In Agony
+Faith in Failure
+Faith in Jane
+Faith Kleppinger
+Faith Nation
+Faith. No Man.
+Faith or Fear
+Faith ov Gestalgt|Faith Of Gestalgt
+FAITH/VOID
+Faith Zapata
+Faithful Darkness
+Faithless Saints
+Falcon Ave.
+Fall of Messiah
+Fallen Angel
+Fallen Angels
+Fallen Angels Crew
+Fallen Angel's Symphony
+Fallen Christ
+Fallen Gabriel
+Fallen God
+Fallen Saints
+Falling Angels
+False Gods
+False Prophet|False Profit
+False Prophets
+Family of God
+Far from Heaven
+Farel Gott
+Farewell My Angel
+Fat Karma
+Fatal Sin
+Father, Son, and the Holy Ghost
+Feaces Christ
+Fear of God|F.O.G.
+Fearless Iranians From Hell
+Fecal God
+Feels Like Heaven
+Ferrum Dei
+Fight Like Sin
+Filigree Silver God
+Filthy Christians
+Filthy Lucifer
+Filthy Rich Preacher
+Final Prayer
+Finis Gloria Dei
+Finnegan's Hell
+Fire Divine
+Fire From Heaven
+Fire Messiah
+Fire Nuns
+Fire! Santa Rosa, Fire!
+Fires of Hell
+First Process Church Of Mars
+Fish Karma|Terry Owen
+Flagellum Dei
+Flames of Hell
+Flayed Disciple
+Flesh Divine
+Flesh Made Sin
+Flesh shrine
+Flesh Temple
+Flies Are Spies From Hell
+Flight of the Jesus Dog
+Flooded Church Of Asmodeus
+Flower Children of the Apocalypse
+Folk Devils
+Fools Paradise
+For Heaven's Sake
+For Selena and Sin
+Forbidden Hymn
+Forbidden Temple
+Forest Shrine
+Former Angels
+Fortress Madonna
+Forward to Eden
+Foul Temple
+Four Gods
+Francis Eden
+François Béru et les Anges Déchus
+Frank Christian
+Free From Sin
+Freerock Saints
+Friends of Hell
+From Angels Gate
+From Hell
+Full Devil Jacket
+Funeral in Heaven
+Funerary Temple
+Funkman's Inferno
+Fupa Goddess
+Fur Bible
+G~Angel
+Gabriel
+Gabriel Agudo
+Gabriel and the Angels|Gabriel & His Angels
+Gabriel and the Apocalypse
+Gabriel and the Hounds
+Gabriel Belhassan|גבריאל בלחסן|Gabriel Balachsan
+Gabriel Birnbaum
+Gabriel Bondage
+Gabriel Bruce
+Gabriel Carámbula
+Gabriel Cotabiță|Gabi Cotabiță
+Gabriel Dalar
+Gabriel Daniel
+Gabriel Dávila
+Gabriel Fernández|Chamo Gabriel
+Gabriel Franzese
+Gabriel Gordon
+Gabriel Graves
+Gabriel Guy
+Gabriel Hason|גבריאל חסון
+Gabriel Hibert
+Gabriel Kahane
+Gabriel Kazz
+Gabriel Keller
+Gabriel Lucas Crane
+Gabriel Marián|Gabriel Marion|Gabriel Edgardo Marián
+Gabriel Mark Hasselbach|Mark Hasselbach
+Gabriel Nelson|Christopher Gabriel Nelson
+Gabriel Ogando
+Gabriel Palatchi
+Gabriel Ríos
+Gabriel Salvatore|Guilherme Dos Reis Rosal|cmeonrey
+Gabriel Soman
+Gabriel Sopeña
+Gabriel Soriano & Friends
+Gabriel Sucea
+Gabriel Sullivan
+Gabriel Tavares
+Gabriel the Marine
+Gabriel Thomaz
+Gabriel y Vencerás
+Gabriel Yacoub|Gabriel Yacoub & Friends: La Mariole|Gabriel Victorien Yacoub
+Gabriel Zander
+Gallows Hymn
+Gan Eden - il Giardino delle Delizie|Angelo Santo Lombardi
+Garden Of Eden
+Garden of Sinners
+Garry Christian
+Gates of Eden
+Gates of Hell
+Gates to Hell
+Gateway to Hell
+Gautama Buddha|गौतम बुद्ध
+Gebrüder Engel
+Genesis Fawn
+Genesis Was Fake
+Gentle Faith
+Gentle Sinners
+Genus Ordinis Dei
+George Faith|Goerge Faith|Earl George Lawrence
+George Gabriel
+Geração de Anjos
+.gif from god
+Gift of Gods
+Gilles Gabriel
+Girl Sweat Pleasure Temple Ritual Band
+Gli Alleluia
+GLORIA DEI
+Glossy Jesus
+Goat Disciple
+Goat Inferno
+Goat Messiah
+Goat Prayers
+God|god h
+God 5
+God Alone.
+God Among Insects
+God & Guns
+God and Texas
+God Awful
+God Bows to Math
+God Bullies
+God Complex
+God Damn
+God Disease
+God Eat God
+God Enslavement
+God Falls
+God-Fearing Atheists
+God Fires Man|Fires
+God Forsaken
+God Given Ass
+God God Dammit Dammit
+God Grows His Own
+God Hates Unicorns
+God Help the Girl
+God in a Black Suit
+God in a Machine
+God Is LSD
+God Lives Underwater|Heavy (God Lives Underwater)
+God Macabre
+God Module
+God Mother
+God of Emptiness
+God of Shamisen
+God Plays Dice
+God Seed
+GOD SHELL
+God So Loved the World
+God Squad
+God Stands Still
+God Street Wine
+God Syndrome
+God Unlimited
+God Zmei|Год Змеи
+Goddam Nobody
+Goddess
+Goddess Alchemy Project
+Goddess Crow
+Goddess of Desire
+Goddess Shiva
+Godflesh Deformed
+Godhead
+Godhead Lizard
+Godhead Machinery
+Godless
+Godless Cruelty
+Godless Funk of Bonanza
+Godless North
+Godless Procession
+Godless Rising
+Godless Truth
+Godless Wicked Creeps
+Godly the Ruler
+GOD.NAME
+Gods
+God's America
+Gods and Monsters|Gary Lucas & Gods and Monsters|Gary Lucas' Gods And Monsters
+Gods & Punks
+Gods and Queens
+God's Army
+God's Army A.D.
+Gods Below Us
+God's Bow
+God's Boyfriend
+Gods Child
+God's Favorite
+God's Favorite Band
+God's Favorite Dog
+God's Favorite Drug
+Gods Forsaken
+God's Funeral
+God's Gift
+God's Girlfriend
+God's Green Apples
+God's Hate
+God's Heart Attack
+Gods Hotel
+God's Little Monkeys
+Gods of Blitz
+Gods of Centaurus
+Gods of Decay
+Gods of Eden
+Gods of Fire
+Gods of Gaia
+Gods of Grief
+Gods of Magellan
+Gods of Masturbation
+Gods of Mount Olympus
+Gods of Venus
+God's Own Prototype
+Gods Reflex
+God's Will
+Gods Wisdom
+Godsend
+Godspeed
+Golden Halos
+Golden Hymns Sing 'Hurrah'
+Golden Resurrection
+Good God
+Good Heavens
+Gord Downie & the Country of Miracles
+Gospel
+Gospel Claws
+Gospel Gossip
+Gospel Oak
+Gospel of Death
+Gospel of the Horns
+Gospel Tremors
+Gott
+Grace Cathedral Park
+Gram Parsons and the Fallen Angels|Parsons, Gram, & The Fallen Angels
+Grave Heresy
+Grave Revelations
+Grave Sermon
+Graven Sin
+Greater Gods
+Greedy Gods
+Green Altar
+Green Devil's Tentacles
+Green Inferno
+Green Prophet
+Greg Christian|Gregory Christian
+Grey Heaven Fall
+Grievous Angels|The Grievous Angels|Earl C. Whitehead & The Grievous Angels
+Grindstone Sinners
+Grinning God
+Grupo Santa Cecilia
+Guardian Angel
+Guidance of Sin
+gun to god's head
+Gutted Christ
+Gutter Demons|Room 209
+Gutter Gods
+Habitual Sins
+Hail Satan
+Hairless Monk
+Halcion Halo
+Half Church
+Halfway to Hell Club
+Hallelujah!
+Hallelujah Ding Dong Happy Happy!
+Hallelujah Picassos
+Hallelujah the Hills
+Halley's Over Gods
+Hallowed
+Hallowed Butchery
+Hallowed Hearts
+Halo
+Halo at Yojohan|Halo at 四畳半|Halo at Yojouhan
+Halo Bite
+Halo Circus
+Halo Friendlies|The Halo Friendlies
+Halo Halo
+Halo in Reverse
+Halo Maud
+Halo Noose
+Halo of Flies|H•O•F
+Halo Of Gunfire
+Halo of Knives
+Halo of Miasma
+Halo Orbit
+Halo Tora
+Halos for Martyrs
+Hammer of the Gods
+Hand Hell
+Hands of a Saviour
+Hands of God
+Hands Upon Salvation
+Handsome As Sin
+Handsome Devil
+Hangover Paradise
+Hank von Hell
+Hanover Saints|The Hanover Saints
+Happy as Hell
+Hard Money Saints
+Harlequinn Angel
+Harlot Church
+Harold Abraham|Harold Habraham
+Harrington Saints
+Hate Angel
+Hate Gods
+Hate Preachers
+Hate Priest
+Hate Sanctuary
+Haunted By Angels
+Haunted Crucifix
+Haunted Gods
+Hayride to Hell
+He Called Himself Jesus
+He Was a God
+He Who Would Swallow God
+Head of the Demon
+Hearts of Saints|Hears of Saints
+Heathen Apostles
+Heathen Beast
+Heathen Dan
+Heathen Deity
+Heathen Fist|Wintermute
+Heathen Foray
+Heathen Hoof
+Heathen Hounds
+Heathen Kings
+Heathens Rage
+Heaven
+Heaven 17
+Heaven Ablaze
+Heaven And
+Heaven & Earth
+Heaven Below
+Heaven Bound
+Heaven Can Wait
+Heaven Denied
+Heaven Falls Hard
+Heaven For Real
+Heaven-Gemini
+Heaven Grey
+heaven in her arms
+Heaven Is Where
+Heaven Keys
+Heaven 'n' Hell
+Heaven Pierce Her
+Heaven Slept
+Heaven Street Seven|HS7
+Heaven Through Violence
+Heaven Ward
+Heaven West Eleven
+Heavenly Beat
+Heavenly Bodies
+Heavenly Trip to Hell
+Heavens
+Heavens Blade
+Heaven's Blaze
+Heaven's Club
+Heaven's Cry
+Heaven's Damnation
+Heavens Decay
+Heavens Edge
+Heaven's Radio
+Heavens to Betsy
+Heavens To Murgatroid
+Heaven's Trail
+Heaven's Wish
+Heavy Halo
+Heavy Hell
+Heavy Preachers Club
+Heavy Temple
+Heavy Young Heathens
+Hecate's Angels
+Hell & Back
+Hell Beach
+Hell-Born
+Hell Boulevard
+Hell Bruizes
+Hell Came Home
+Hell Camino
+Hell Can Wait
+Hell City
+Hell City Glamours
+Hell Demonio
+Hell Fire
+Hell Fire Jack
+Hell Gate
+Hell Hound
+Hell Icon
+Hell in the Club
+Hell in town
+Hell Is a City
+Hell Is Other People
+Hell Is Real
+Hell Militia
+Hell N Back
+Hell n' Diesel
+Hell Nancy
+hell:near
+Hell Night
+Hell-O-Matic
+Hell-O-Tiki
+Hell:on
+Hell on Earth
+Hell on Wheels
+Hell or Highwater
+Hell Poemer
+Hell Poison|Hellpoison
+Hell Preachers Inc.
+Hell Puppets
+Hell:Sector
+Hell-Sing
+Hell Spirit|Hellspirit
+Hell Strike
+HELL the GROWL
+Hell To Pay
+Hell Trepanner
+Hell Valley High
+Hell Vomit
+Hell Within
+Hell Yeah!
+HellBent
+Hellbound
+Hellbound Glory|HellboundGlory
+Hellfire
+Hellfire Deathcult
+HellFire Mafia
+Hellfire Nemesis
+Hellfire Society
+Hellhole
+Hellhound
+Hellish
+Hellish Crossfire
+Hellish Form
+Hellish God
+Hellish Grave
+Hellish Inferno
+Hellish Oblivion
+Hellish Outcast
+hellish satanic suffering
+Hellish Torment
+Hellish War
+Hellraiser|Hellraizer
+Hell's Belles|Helles Belles
+Hell's Coronation
+Hell's Ditch
+Hell's Engine
+Hell's Gazelles
+Hell's Guardian
+Hell's Half Acre
+Hell's Kitchen
+Hell's Oasis
+Hell's Strippers
+Hell's Teeth
+Hell's Thrash Horsemen
+Hellstorm's Hell on Earth
+Help Me Devil
+Her Dark Heaven
+heresy⌒hererhythm
+Heretic
+Heretic Blaze
+Heretic Cult Redeemer
+Heretic Plague
+Heretics
+Hey Satan
+Hey Zeus
+Hi-God People|The Hi-God People
+Hideous Sun Demon
+High Altar
+High Disciple
+High Heavens
+High Holy Days
+High Priest
+High Priest of Saturn
+High Priestess
+High Priest's Incense
+Hindu Love Gods
+Hoar Demigod
+Hobbs' Angel of Death
+Hog Heaven
+hollow hymns
+Hollow Prophet
+Hollywood Sinners
+HOLY|Hannes Ferm
+Holy Angels
+Holy Barbarians
+Holy Blade
+Holy Blood
+Holy Bouncer
+Holy Boy|Victor Oluchukwu Ignatius
+Holy Cost
+Holy Cow
+Holy Cows
+Holy Cross
+Holy Cunt
+Holy Death
+Holy Death Trio
+Holy Dragon
+Holy Dragons
+Holy Esque
+Holy Fallout
+Holy Fawn
+Holy Felix
+Holy Figures
+Holy Fingers
+Holy Force
+Holy Fuck
+Holy Gang
+Holy Ghost Revival
+Holy Ghost Tent Revival
+Holy Giant
+Holy+Gold
+Holy Golden
+Holy Grail
+Holy Grinder
+Holy Grove
+Holy Hail
+Holy Hand Grenade
+Holy Hell
+Holy Holy
+Holy Hour
+Holy Hum
+Holy Island
+Holy Knights
+Holy Lamb
+Holy Locust|Nomad Mountain Outlaws
+Holy Machine
+Holy Mackerel|Holy Mackeral
+Holy Madness
+Holy Martyr
+Holy Molar
+Holy Moly
+Holy Moly & the Crackers
+Holy Monitor
+Holy Mother|N.O.W.
+Holy Motors
+Holy Mount
+Holy Mountain
+Holy Mushroom
+Holy Orange
+Holy Pain
+Holy Peaks
+Holy Racket
+Holy Rage
+Holy Reptile
+Holy Right
+Holy River Family Band
+Holy Rollers
+Holy Roman Empire
+Holy Science
+Holy Scum
+Holy Serpent
+Holy Ship
+Holy Shire
+Holy Shit
+Holy Shit B.S.E.
+Holy Soldier
+Holy Sons
+Holy Springs
+Holy Strays
+Holy Terror
+Holy Tide
+Holy Toy
+Holy Vehm
+Holy Vessels
+Holy Void
+Holy War
+HOLY WATER
+Holy Watts
+Holy Wave
+Holy Western Parallels
+Holy White Hounds
+Holy Witch
+Holy Youth
+Homo Deus
+Honey for Christ
+Hooded Priest
+Hordes of the Apocalypse|HotA
+Horned God
+Horror God
+Horse God
+Hostile Faith
+Hot Hell Room
+Hot Young Priest
+Hotel Diablo
+Hotlips Messiah
+House of God
+Houses of Heaven
+How to Destroy Angels
+Howard Gott|Howard Gutt
+Howling Diablos|The Howling Diablos
+Human Temple
+Humble Gods
+Hymn
+Hymn Above Traumatic Emotion
+Hymn for the Fallen
+Hymn for the Tortured
+Hymn From Above
+Hymns
+Hymns From Nineveh
+Hymns of Blasphemy
+Hypo-Christians
+I Almost Saw God in the Metro
+I Am Heresy
+I Am Noah
+I Am Snow Angel|Julie Kathryn
+I Am Your God
+I Santo California|I Santo Calivornia|I Santos California
+I Saw the Devil
+I See Angels
+I See Satan Fall Like Lightning
+I Was a Teenage Satan Worshipper
+Ibex Angel Order
+Icon of God
+Icon of Sin
+Idiot Prayer
+If My God Asked You
+If You're an Angel, You Will Suffocate on Earth
+Igreja do Sexo
+Il giardino dei vizi continui
+Il paese dei balocchi
+Il Santo Bevitore
+Il trono dei ricordi
+ill Angelic
+Ill Divine
+Images of Eden
+Impious Baptism
+Implements Of Hell
+In Faith and Misery
+In Good Faith
+In Heaven
+In Limbo
+In sins i roam
+Inactive Messiah
+Industrial Revelation
+Infected Religion
+Infernal Angels
+Inferno|Zbigniew Robert Promiński
+Inferno Personale
+Inferno Requiem|黑冥煞
+INFERNO Sci-Fi Grind'n'Roll
+Inferno Sunn
+Infested Angel
+Infested Crucifix
+Infierno 18
+Infinite & Divine
+Inner Altar
+Inner Shrine
+Instant Karma
+Interitus Dei|Interitus
+International Sin
+Into Paradise
+Into the Divine
+Invading Chapel
+Ira Cruz
+Iris Divine
+Iron Altar
+Iron Buddha
+Iron Cathedral
+Iron Christ
+Isolation Angels
+It's All Gone To Hell
+Jack Eden
+Jack Lucifer
+Jadon Faith|Jaden Faith|Faith, Jadon
+Jaguar God
+Jah Cuzzi
+Jah Frida
+Jah Paul Joe
+Jah PHNX
+Jah Wobble and Deep Space
+Jah Wobble's Invaders of the Heart|Jah Wobble And The Invaders Of The Heart|The Invaders
+Jah Wobble's Solaris
+James Christian|James John DeiCicchi
+Jason Cruz
+Jason Priest
+Jealous God
+Jeremiah Saint
+Jeremy Moses Curtis
+Jerry Harrison: Casual Gods|The Casual Gods
+Jesse Malin & The Saint Marks Social|Jesse Malin and The St. Marks Social
+JESUS
+Jesus and His Judgemental Father
+Jesus and the Gospelfuckers
+JESUS BELIEVE ME|ジーザス・ビリーヴ・ミィ
+Jesus Bless You
+Jesus Bruiser
+Jesus Christ Fashion Barbe
+Jesus Christ Muscle Car
+Jesus Christ Posse
+Jesus Chrüsler Supercar
+Jesus Chrysler Suicide|JesusChryslerSuicide
+Jesus Complex
+Jesus Couldn't Drum
+Jesus Cringe
+Jesus Crustus
+JESUS FEVER
+Jesus Fix
+Jesus Freaks
+Jesus H Christ and the Four Hornsmen of the Apocalypse
+Jesus Loves Junkies|JLJ
+Jesus Martyr
+Jesus Messerschmitt
+Jesus Njure
+Jesus of Spazzareth
+Jesus on Extasy|Jesus on Ecstasy
+Jesus Piece
+Jesus Presley
+Jesus Revolution
+Jesus Rodriguez|Jesus Rodrigues
+Jesus Ruben Castro Felix|Ruben Castro
+Jesus Skins
+Jesus Sons
+Jesus the Snake
+Jesus Volt
+Jesus Was Homeless
+Jesus Wept
+Jesus With Me
+Jewel Stone Prophets
+JJ Paradise Players Club
+Jo Gabriel
+Jo Hell
+Joan Temple
+Joanna Angel
+Job Karma
+Joe Christ|Joe Linhart
+Johanna Divine
+John Christ|John Wolfgang Knoll
+Johnathan-Christian
+Johnny Angel
+Johnny Angel and the Nomads
+Johnny Demon & The Devils
+Johnny Devlin's Devils
+Johnny Panic and the Bible of Dreams
+Jon Schaffer's Purgatory
+Jorge Cruz
+Jorma Kalenius & His Rock Devils|Jorma Kalenius orkestereineen
+Josh Abraham
+Joy Eden Harrison
+JR's Motherfuckers & The Holy Ghost
+Juan de la Cruz Band|Juan Dela Cruz Band
+Juan Gabriel|Alberto Aguilera Valadez
+Judas|The Judas
+Judas and the Winehearts
+Judas Conspiracy Theory
+Judas Diary
+Judas Donneger
+Judas Jump
+Judas Wolf
+Judith de los Santos
+Juicio de Dios
+Jules Gabriel Flores
+Julian Sin
+Julian Temple Band
+Julie Driscoll, Brian Auger & The Trinity
+Julien Temple
+Jumpin' Jesus
+Junkyard Angels
+Junkyard Prophet
+Just Karma
+Kali
+Kali Bahlu|Sui-San
+Kali Horse
+Kali Iugá
+Kali Kazoo
+Kali Ma
+Kali Masi
+Kali-Yuga
+Kalifornia Redemption
+Kansas Bible Company
+Kaos Karma
+Karamelo Santo
+Karaoke from Hell
+Kardinal Sin
+Karise Eden
+Karl Gott
+Karma|屍~カルマ~
+Karma and Kerosene
+Karma Farmer
+Karma in Auge
+Karma Kids
+Karma Lingo
+Karma Police
+Karma Rassa
+Karma Sheen
+Karma Shelter
+KARMA=SHENJING
+Karma Sudaca
+Karma Sutra
+Karma Tree
+Karma Violens|Karma Violence
+Karma Vulture
+Karma Zero
+Karma's Kitchen
+Karyn Crisis' Gospel of the Witches
+Keila Angel
+Kelly Simonz's Blind Faith|Kelly Simonz's BLINDFAITH
+Kerosene Halo
+Kevin Bowe + The Okemah Prophets
+Kevin Devine & The Goddamn Band
+KEYGEN CHURCH
+Khaos-Dei
+Kill Devil Hill
+Killer Saucers From Hell
+Kilmaine Saints
+King Devil
+King Heathen
+King Karma
+King Kong Paradise|キング・コング・パラダイス
+King Nun
+King ov Hell|Tom Cato Visnes|Tom Visnes
+King Satan
+Kingdom of Salvation
+Kingdom of the Holy Sun
+Kittens for Christian
+Kitty Hell
+Knights of the New Catholic Church
+Know Your Saints
+Kosmic Halo
+Kozmic Karma
+Krayon Angels
+Krishna
+Kristin Diable
+Kristjan Kasearu & Paradise Crew
+Kung Fu Devils
+Kyd Moses
+La Banda Sin Futuro
+La Basura del Diablo
+La Bicicleta del Diablo
+La Hell Gang
+La Iglesia Atómica
+La Ira de Dios
+La maison Dieu
+LA Priest
+La Santa Cecilia
+Ladder Devils
+Ladder to God
+Lady Lazarus
+Lady Luna and the Devil
+Lake Saint Daniel
+Lakewood Church Choir
+Lament Christ
+Landscape Prayers
+Lapsus Dei
+Lars Christian Narum
+Las Plantas de Shiva
+Last Days of Kali
+Last Miracle
+Last of the Old Gods
+Last Prayer
+Last Priest
+Latest God
+Lathe of Heaven
+Lau Noah
+Lazarus
+Lazarus And The Plane Crash
+Lazarus Blackstar
+Lazarus Clamp
+Lazarus Complex
+Lazarus Device
+Lazarus Dream
+Lazarus Grimm
+Lazarus Syndrome
+Leather Angel
+Leather Nun America
+Leaving Eden
+Lee Abraham
+Lee Paradise
+Left Orbit Temple
+Legionz ov Hell|Legionz of Hell
+Leo & The Prophets
+Leonardo Gabriel Garcia
+Leper Temple
+Les Anges
+Les Anges Détraqués
+Les Claypool and the Holy Mackerel
+Les Sinners
+Lesser Angels
+Let Demons Run
+Lethal Gospel
+Lethal Prayer
+Lethal Saint
+Leval Blessing
+Levi Henriksen & Babylon Badlands
+Leviticus|Levticus
+Liberal Religious Youth
+Lightning Amen
+Lights Out, God Help Me
+Lilac Angels
+Liliane Saint-Pierre|Liliane St-Pierre|Liliane
+Limbo|Limbo-UK
+Lips To God
+Little Angels|Little Angles
+Little Eden|Henning Kvitnes' Little Eden
+Little Hell
+Little Jesus
+Little Saints
+Little Steven and the Disciples of Soul|Disciples of Soul
+Liv Sin
+Lives of Angels
+Living Hell
+Living Temples
+Lobster Priest
+Lobster Prophet
+Lone Star Demons
+Lonesome Wyatt and the Holy Spooks
+Lonewolves in Paradise
+Lord Divine
+Lord of Word and the Disciples of Bass
+Lord Sin
+L'Ordre du Temple
+Lords of the Opium Church
+Los Diablos Negros
+Los Dioses
+Los Halos
+Los Hijos del Diablo
+Los Hombres Del Diablo
+Los Jesus Belzebuths
+Los Rockin Devils
+Los Santos
+Los Sin Nombre
+Lost Angel
+Lost City Angels|Lost City of Angels
+Lost Eden
+Lost in God
+Lost Under Heaven|LUH
+Lou Siffer and The Howling Demons
+Lovely Sinners
+Lover of Sin
+Lower Heaven
+Lower Hell
+LSD and the Search for God
+Luchito Cruz|Lucio Emanuel Demaria Cruz
+Lucid Sins
+Lucifer Analog
+Lucifer and the Peppermints
+Lucifer Effect
+Lucifer Giant
+Lucifer in the Sky With Diamonds
+Lucifer Jones
+Lucifer Lives!
+Lucifer Star Machine
+Lucifer Was
+Lucifer's Aid
+Lucifer's Child
+Lucifer's Children
+Lucifer's Cold Embrace
+Lucifer's Fall
+Lucifer's Friend II
+Lucifer's Hammer
+Lucifer's underground
+Luis Pastor
+Luke & The Apostles
+Luke Temple
+Luna Halo
+Lunatic Gods|Bestialit
+Lynn Blessing
+M-Halo
+Machiavellian God
+Machinemade God
+Mad God
+Mad Monks
+Madonna Hip Hop Massaker
+Mady Gula BLUE HEAVEN
+Magdalene Ju-nen|マグダラ呪念
+Maiden of the Palace of Hell|地獄の宮殿の巫女
+Main Street Saints
+Maison Dieu
+Maitreya Kali|Satya Sai Maitreya Kali|Craig Vincent Smith
+Maj Karma|Maij' Karman Kauniit Kuvat|Maj Karman Kauniit Kuvat
+Maldito Dios
+Malice Divine
+Malignant Altar
+Malignant Saviour
+Malo Santo
+Manel Cruz|Manuel Cruz|Manuel Gomes Coelho Pinho da Cruz
+Manic Eden
+Manic Sinners
+Manmade God
+Manthra Dei
+Mantra for Saints
+Marcel Gidote's Holy Crab
+Marching Church
+Marie-Ange Cousin
+Mark Burgess and the Sons of God
+Marta Gabriel
+Marys Temple Holy Spirit
+Masheen Messiah
+Mask of Judas
+Masochistic Religion
+Mass Murder Messiah|MMM|Triple M
+Mass of the Heretic
+Massacre Divine
+Mat Sinner|Matt Sinner
+Matilda Abraham
+Matter Halo
+Mau Jesus
+Max Pope
+Maxie Satan|Pastel Hand Grenade
+Maxim Ludwig & The Santa Fe Seven
+Maximum Satan
+Maxwell's Demon
+Mean Messiah
+Mechanical God Creation
+Mechanical Paradise
+Medieval Demon
+Meet Me @ the Altar|Meet Me at the Altar
+Mephisto
+Mephistopheles
+Merciless Crucifixion
+Messiah Death
+Messiah Force
+Messiah in the Abyss
+Messiah Marcolin
+Messiah of Pain
+Messiah Paratroops
+Messiah Prophet|Messiah Prophet Band
+Messiah's Kiss
+Michael Blessing|Robert Michael Nesmith
+Michael Gabriel & the Quixotics
+Michael Schenker's Temple of Rock
+Midnight Karma
+Midnight Priest
+Midnight Sin
+Miguel Ángel Benítez
+Miguel Ángel Muñoz
+Miguel Ángel Zapata Araujo
+Million Sins
+Mills of God
+Mind Shrine
+Mindless Paradise
+Mindless Sinner|Purple Haze|Genocide
+Mink's Miracle Medicine
+Miracle
+Miracle Baby
+Miracle Condition
+Miracle Drugs
+Miracle Flair
+Miracle Fortress
+Miracle G(y)rlz
+Miracle Glass Company
+Miracle Legion
+Miracle Master
+Miracle Mile
+Miracle of 86
+Miracle of Sound|Gavin Dunne|Gavin Richard Dunne
+Miracle Room
+Miracle Workers
+Miracles
+Miracles of God
+Miracles of Modern Science
+Mirada de Ángel
+Mirror Revelations
+Miss New Buddha
+Miss Tammy Faye Starlite & The Angels of Mercy
+Mister Heavenly
+Mixtape Saints
+Mocho Diablo
+Modern Day Babylon
+Modern Heaven
+Modern Saints
+Mojo Prophet
+Monica's Last Prayer
+Monk
+Monk & Neagle
+Monk Ernie
+Monk Parker
+Monks of Doom|The Monks of Doom
+Monks of Mellonwah
+Moon Fog Prophet
+Moon Halo
+Morbid Gods
+Morbid Messiah
+Morbid Sin
+Morgan Saint
+Morgue of Saints
+Mortuary Temple
+Moses
+Moses Bandwidth
+Moses Gunn Collective
+Moses Hazy
+Moses Mayfield|The Stewart-Mayfield Project
+Moses McCartney
+Moses Metro Man
+Moses Mikheyev
+Moses Sumney|Moses Frimpong Sumney
+Moth Priest
+Mother of God
+Mother of Sin
+Motor Angel
+Mount Saint Elias
+Muchachito Bombo Infierno|Muchachito
+Mucho Buddha
+Mule Amen|Mule Amen, From The I Insane
+Murder Made God
+Music From Temple
+Musica Diablo
+Must Be The Holy Ghost
+Mute Prophet
+Mutilation Altar
+My Angel's Fist
+My Drug Hell
+My Every Sin
+My Forgotten God
+My God, It's Full of Stars
+My heaven's luck sisters
+My Jealous God
+My Kind of Karma
+my little pony is jesus, god is me :3
+My Name Is Satan
+My Own Religion
+Mystic Priestess
+Nails Øv Christ
+Naked Monks
+Necro Angel
+Negative Prayer
+Neil Christian
+Neil Christian and The Crusaders
+Neither God Nor Master
+Neo Inferno 262
+Neo-Prophet
+Neon Cathedral
+Neon Christ
+Nervous Christians
+Neurosplit Prophet
+New Eden
+New Eden Orchestra
+New God
+New Heavenly Blue
+New Maps of Hell
+New Pagans
+New Rock Church of Fire
+New Zero God
+Next Door To Heaven
+Nick Satan & The Rockin Devils
+Night Demon
+Night Divine|Night Devine
+Night Gospel
+Night Sins
+Nihon Madonna|日本マドンナ|Nippon Madonna
+Niño Sin Alma
+Ninth Paradise
+Nirvana 2002|Prophet 2002|N2K2
+Nirvana If They Were Good
+Nirvana UK
+Nitro Mega Prayer
+No Altars
+No Eden
+No Faith
+No Faith in Fortune
+No God
+no god only teeth
+No God Rhetoric
+No Gods No Masters
+No Gud Da Si.M.P.
+No Heaven Awaits Us
+No Honey in Paradise
+No Karma
+No Sin Evades His Gaze
+No Sinner
+Noah and the Loners
+Noah and the Megafauna
+Noah Ashwood (VOTIVE)|VOTIVE
+Noah Casey
+Noah Cliff|João Victor Mendes Fonseca
+Noah Dillon
+Noah Earle
+Noah Floersch
+Noah Francis
+Noah Gundersen|Noah Gandersen
+Noah Gunderson & The Courage|The Courage
+Noah Histeria
+Noah Hulton
+Noah Hunt
+Noah Lennox|Noah Benjamin Lennox
+Noah Mac
+Noah Malone
+Noah Rosenbloom|Earp|Noa Earp
+Noah Ryan Murphy|deadman 死人
+Noah "Shark" Robertson|Noah Edward Lee Robertson
+Noah Simcox
+Noah Skape
+Noah Smith
+Noah Sterba
+Noah Veil And The Dogs Of Heaven
+Noah "Wuv" Bernardo
+Noah's Ark
+Noah's Ark Was a Spaceship
+Noah's Arkweld
+Nocturnal Prayer
+Nodding God
+Noise God
+Noisy Heaven
+Nolan Strong and The Diablos|Nolan Strong (with The Diablos)
+Non Est Deus
+Non Opus Dei
+Northern Heretic
+Nothing New in Heaven
+Nothing Sacred
+Nove Mil Anjos
+Nuclear Christ
+Nuclear Messiah
+NUN
+Nun Felch
+Nun-Plus
+Nun the Wiser
+Nuns
+Nuns of the Tundra
+Nuns With Guns
+O' God The White Whale
+Obsidian Church
+Obsidian Shrine
+Occult
+Occult Astral
+Occult Burial
+Occult Chemistry
+Occult Dawn
+Occult Deceiver
+Occult Detective Club
+Occult Fracture
+Occult Hand Order
+Occult Stereo
+Occult Witches
+Odin
+Odin Dragonfly
+Odin KBR
+Odin's Court
+Odin's Forest
+Odin's Law
+Odio Deus
+Of Blessings and Burdens
+of Eden
+Of Noah
+oh my god elephant
+Old Chapel
+Old Faith
+Old Gods
+Old Gods of Asgard
+Old Heathens
+Old Mother Hell
+Old Pagan
+Ole Devil & the Spirit Chasers
+Ominous Crucifix
+Ominous Hymn
+Ominous Resurrection
+On Being an Angel
+On the Altar
+One Eyed God Prophecy
+One for Apocalypse|OFA
+One Hour Hell
+One Time Angels
+ONIGAFUCHI SHRINE MAIDEN
+Only God Forgives
+Opened Paradise
+Opium Heathen
+Oracle Saint Rigel
+Origami Angel
+Original God|Orignal God
+Original Sin|原罪
+Ornaments of Sin
+Orson Hells|Jules McCorry
+Oscar and the Karma
+Out of Babylon
+Out Of Karma
+Outer Heaven
+Outer Temple
+Over Heaven
+Owen Temple
+Owen Temple Quartet
+Pacific Purgatory
+Pagan
+Pagan Babies
+Pagan Death
+Pagan Earth
+Pagan Forest
+Pagan Fury
+Pagan Hammer
+Pagan Hellfire
+Pagan Holiday
+Pagan Idols
+Pagan Lorn
+Pagan Megalith
+Pagan Moon
+Pagan Mystery
+Pagan Myth
+Pagan Reign
+Pagan Rites
+Pagan Ritual
+Pagan Spirit
+Pagan Spirits
+Pagan Sword
+Pagan Throne
+Pagan Ulver
+Pagans
+Pain God
+Painful Artistic Sexy Torturing Angel
+Painted Saints
+Pale Angels
+Pale Divine
+Pale Saints|The Pale Saints
+Paloma Faith
+Panda & Angel
+Pandit Djadje & His Divine Guys
+Panic Priest
+Paradise|גן עדן|Gan Eden
+Paradise 9
+Paradise Alley
+Paradise Blossom
+Paradise Cove
+Paradise Drive
+Paradise Fears
+Paradise Garage|パラダイス・ガラージ
+Paradise in Flames
+Paradise Inc.
+Paradise Island
+Paradise Jam
+Paradise Oskar
+Paradise Runway
+Paradise Slaves
+Parasite Disciple
+Parchment Prayer
+Paris Angels
+Park Ave.
+Pastor
+Pastor Brad
+Path of Redemption
+Patron Saint of Bridge Burners
+Patron Saint of Plagues
+Patron Saints
+Paul K & The Prayers
+Pawns of Christ
+Paytron Saint
+Pedro Gabriel Amaral
+People's Temple
+People's Temple Project
+Pepe & Paradise|Pepe Willberg & Paradise
+Pequeno Céu
+Perdition Temple
+Perfect Faith
+Pet the Preacher
+Pete Droge & The Sinners
+Peter & The Prophets
+Phantom Hymn
+Phantom's Divine Comedy
+Pieces of Eden
+Pierre Saint Dizier
+Pile of Priests
+Pillars of Crucifixion
+Pils-Angels
+Pink Breath of Heaven
+Pink Undulating Nuns
+Piss on Christ
+Pissoir des Dieux
+Plague Monks
+Planet Lazarus
+Planet of Zeus
+Plastic Cathedral
+Plastic Jesus
+PLEASE DANCE HELL BEAR
+PlugIn Preachers
+Plugs of Apocalypse
+Plum Heaven
+Po Lazarus
+Pocket Apocalypse
+Poison the Preacher
+Ponto Nulo No Céu
+Pope
+Pope Benedict
+Pope Francis|Jorge Mario Bergoglio
+Pope Joan
+Pope John Paul the Third
+Pope on a Stick
+Portal To The God Damn Blood Dimension
+Post Heaven
+Power from Hell
+Power of Trinity
+Power of Zeus
+Pray for Locust
+Pray for Sound
+Pray for Teeth
+Pray for the Soul of Betty
+Pray TV
+Pray U Prey
+Prayer
+Prayer for Cleansing
+Prayer Group
+Prayer Line
+Prayer Position
+PRAYERS
+Prayers for Atheists
+Praying
+Praying for Rain
+Preacher
+Preacher & The Bear
+Preacher Boy
+Preacher Gone to Texas
+Preacher Jack
+Preacher Stone
+Preachers of Sadness
+Pretty Boy Thorson & The Falling Angels
+Pretty Jesus
+Pretty Little God
+Priest Crippler
+Priests
+Priests of Prometheus
+Primal Sinner
+Primitive Radio Gods
+Principality of Hell
+Private Angel
+Private Hell
+Private Jesus Detector|Pjd
+Procession of Headless Angels
+Profeta do Inferno
+PROJECT EDEN
+Prophet|Fragile Hollow|FragileHollow
+Prophet Margin
+Prophet of Pain
+Prophets Of Doom
+Prophets of Saturn
+Prophets Tomb
+Psalm
+Psalm 666|Псалом 666
+Psalm Zero
+Psychic Temple
+Psycho Sin
+Puente Diablo
+Punch & Judas
+Punish My Heaven
+Pure Hell
+Pure Living Hell
+Pure Sweet Hell
+Purgatory
+Purgatory Hill
+Pushbutton Apocalypse
+Putrid Vomit Christ
+Pyrrhic Salvation
+RABBI★STAR
+RAC'n'Roll Teufel
+Råd Kjetil and The Loving Eye of God
+Radar Angel
+Radial Angel
+Radiation Angels
+Radikal Satan
+Rage of Angels
+Rages of Sin
+Rain Devil
+Rain of Salvation
+Raise Hell
+Raizing Hell|Razing Hell
+Rancho Diablo
+Rancid Hell Spawn
+Raped by Satan
+Rare Monk
+RATS IN PARADISE
+Raven God
+Ravenmoon Sanctuary
+Ray Temple
+Razorwire Halo
+Rebaño de Dios
+Rebel Hell
+Rebeldes Sin Pausa
+Red Church
+Red Lazarus
+Red Sun Sermon
+Red Temple Spirits
+Redeemer
+Redemption 87
+Rednek Messiah
+Religious Knives
+Religious Observance
+Religious To Damn
+Religious Vomit
+Renan Antonio Ferreira dos Santos
+René Engel
+Renegade Angel
+Restos Sin Gloria
+Resurrection
+Resurrection Kings
+Resurrection Radio
+Retribution Gospel Choir|Retibution Gospel Choir
+Revelation
+Revelations
+Revelations of Rain|Откровения дождя
+Reverend Schulzz & The Holy Service
+Revival Hymns
+Revolution Saints
+Rewiring Genesis
+Rhythm and Faith
+Rhythm Devils
+Richard Christ
+Rick Moses
+Ricky Hell & The Voidboys
+Ridere Deus
+Riot Monk
+Ritual Temple
+River Lucifer
+Rob Pope
+Robbie Lane & The Disciples
+Robot God
+Rock City Angels
+Rodrigo dos Santos Brasil
+Roger Christian
+Roger Staffelbach's Angel of Eden
+Rolling Holy
+Ronnie Dio and the Prophets
+Rose Heaven
+Rot in Hell
+Rotting Heaven
+Roy Gabriel
+Royal Psalms
+Rude Buddha
+Rude Revelation
+Run Devil Run
+Runaway Devils
+Running Out of Nuns
+Rupture Christ|RuptureChrist
+russell christian
+Ruthless Saints
+Sacred Alien
+Sacred Animals
+Sacred Article
+Sacred Blade
+Sacred Blood
+Sacred Buzz
+Sacred Chao
+Sacred Child
+Sacred Cowboys
+Sacred Crucifix
+Sacred Denial
+Sacred Few
+Sacred Fire
+Sacred Fuzz
+Sacred Gate
+Sacred Geometry Band
+Sacred Hearts
+Sacred Leather
+Sacred Miracle Cave
+Sacred Monster
+Sacred Mother Tongue
+Sacred Noose
+Sacred Oath
+Sacred Outcry
+Sacred Paws
+Sacred Product
+Sacred Reign
+Sacred Rite
+Sacred Ritual
+Sacred Sails
+Sacred Secret
+Sacred Shrines
+Sacred Sin
+Sacred Sinner
+Sacred Site
+Sacred Skin|Second Skin
+Sacred Slam
+Sacred Son
+Sacred Trash
+Sacred Trees
+Sacred Warrior
+Sacrifice Slaughtered Jesus
+Sacrifice the Sacred
+Sadie Hell
+Sadistic Messiah
+Sadko Space Angel
+Sagrado Inferno
+Saint Agnes
+Saint Alvia|St. Alvia Cartel
+Saint Apache
+Saint Astray
+Saint Aubin
+Saint Avangeline|Lily Adeline Troutman
+Saint Blonde
+Saint Blue
+Saint Chaos
+Saint City Orchestra
+Saint Deamon
+Saint Diablo
+Saint Dog|Steven Thronson
+Saint Earth
+Saint Emmy
+Saint Estrela
+Saint Etienne|St. Entienne|St. Ettiene
+Saint Gooseberry
+Saint Ivo
+Saint Joan
+Saint Judas
+Saint Jude
+Saint Julien
+Saint Just
+Saint Karloff
+Saint Killed Her
+Saint Laveau
+Saint Locco
+Saint Loco|St. Loco
+Saint Lu
+Saint Luka
+Saint Nicotine
+SAINT PEPSI|SP
+Saint Peter's Thursday
+Saint-Petersburg|Санкт-Петербург
+Saint PHNX
+Saint Raven
+Saint Raymond
+Saint Rebel
+Saint Rich
+Saint Satori|Belladonna
+Saint Saviour|Becky Jones|SaintSaviour
+Saint Steven
+Saint Stevie
+Saint[The]Sinner
+Saint Tomorrow
+Saint Triangular Stains of Gait and Squash
+SAINT VENGEUR
+Saint Wellesley
+Sainted Sinners
+Saints Alive
+Saints Among Us
+Saints + Lovers
+Saints & Sinners
+Saints Martyrs
+Saints of Death
+Saints of Destruction
+Saints of Eden|The Saints of Eden
+Saints Of Pain
+Saints of Ruin
+Saints of Sin
+Saints of the Underground
+Saints of Valory
+Saints Trade
+Saints Warning
+Salacious Gods
+Salvation
+Salvation Air Force
+Salvation Amp
+Salvation Jayne
+Salvation Lies Above
+Salvation Magenta
+Salvation's End
+Sam Black Church
+Sammy Santos|Paul Van Bosch
+San Diablo
+Sanchez is driven by demons
+Sanctus
+Sanctus Bellum
+Sanctus Daemoneon
+Sanctus Hexe
+Sanctus Infernum
+Sanctus Iuda
+Sanctus Nex
+Sanctus Nosferatu
+Santa
+Santa Ana Winds
+Santa Claus & Snowmen
+Santa Cora
+Santa Esmeralda|Santa Esmeralda & Leroy Comez|Santa Esmerelda
+Santa Fe
+Santa Justa Klan|SJK
+Santa Lucia
+Santa Maria|参佗魔里亜
+Santa Maria Death Trip
+Santa Maria Gasolina em Teu Ventre
+Santa Planta
+Santa Sabbath
+Santa Sangre
+Santa Sativa
+Santa Semeli and the Monks
+Santa Zapacka|S.Zapacka|S. Zapacka
+Santi Santos
+Santo Fuzz
+Santo Niente|Umberto Palazzo e il Santo niente
+Santo Rostro
+Santos
+Santos & Pecadores
+Santos Montano
+Santos Santana
+Sarah Shook & the Devil
+Satan 81
+Satan & Kjartan
+Satan Bakes Pancakes|Сатана Печёт Блины
+Satan Jokers
+Satan Panonski
+Satan' Slaughter|Satan's Slaughter
+Satan Takes a Holiday
+Satan Verreck
+Satan Worship
+Satanic
+Satanic Abortion
+Satanic Army
+Satanic Assault Division
+Satanic Bloodspraying
+Satanic Corpse
+Satanic Dagga Orgy
+Satanic Evil
+Satanic Forest
+Satanic Hellslaughter
+Satanic Hispanic
+Satanic Legion of Death
+Satanic Malfunctions
+Satanic North
+Satanic Overdrive
+Satanic Reich
+Satanic Rites
+Satanic Ritual Glorification
+Satanic Rockers
+Satanic Syndrome
+Satanic Tea Co
+Satanic Threat
+Satanic Togas
+Satanic Torment
+Satanic Voices
+Satanic Waves
+Satanist
+Satanist Terrorist
+Satan's Almighty Penis
+Satan's Basement
+Satan's Blood
+Satan's Cheerleaders
+Satan's Children
+Satan's Cross
+Satan's Dealer
+Satan's Empire
+Satan's Fall
+Satan's God|Jeremy Bequette
+Satan's Hallow
+Satan's Host
+Satan's Night Out
+Satans Penguins
+Satan's Pilgrims
+Satan's Rats
+Satan's Rejects
+Satan's Revenge on Mankind|SxRxOxM
+Satan's Satyrs
+Satans Slynor
+Satan's Teardrops
+Satan's War Machine
+Satan's Wizards
+Satan's Wrath
+Saturnalia Temple
+Savage Messiah
+Savage Resurrection
+Savior
+Savior of Death
+Savior Sect
+Saviour
+Sawtooth Monk
+Scarlet Harlot & Her Handsome Devils
+Scarlet Sins
+Scott Engel|Noel Scott Engel
+Screamin' Rebel Angels
+Screamin' Sins
+Screaming Savior
+Sean Eden
+Season of Sin
+Sebastian Santa Maria|Sébastien Santa Maria
+Second Hell
+Second Paradise
+Secret Temple
+Sedated Angel
+Seduce The Heaven
+See You In Hell
+Selling Heaven
+Semana Santa
+Senseless Apocalypse
+Sentiero dei Principi
+Séptimo Ángel
+Sepulchral Temple
+Sermon
+Sermon of Flames
+Sermon of Mockery
+Serpentine Apostle
+Seven Day Jesus
+Seven Hell
+Seventh Angel
+Seventh Sin
+Severed Angel
+Severed Heaven|Blood Sundae
+Severed Savior
+Sewer Altar
+Sex Church
+Sex Judas feat. Ricky
+Sex Messiah
+Sexy Angels
+Shadow the Machine Angel|ShAd0W The Machine Angel
+Shake the Faith
+Shaker Hymns
+Shakin' Apostles|Shakin' Apostels
+Shameful Heaven
+Shatter Messiah
+Shattered Angel
+Shattered Faith
+She Demon
+She Devils
+She Trinity
+Sherry Rich & The Grievous Angels
+Shiloh Church
+Shirley Temple
+Shirleys Temple
+Shit From Hell
+SHIVA|Zhiva
+Shiva Affect
+Shiva Burlesque
+Shiva Lingam
+Shiva Speedway
+Shiva the Destructor
+Shiva's Headband|Shiva's Head Band
+Shiva's Quintessence|Shiva Shakti
+Shotgun Messiah|Kingpin
+Shovevey Zion|שובבי ציון
+Shrieking Demons|Shrieking Corpses
+Shrine
+Shrine '69
+Shrine of 8
+Shrine of Insanabilis
+Shrine of Malice
+Shrine of Skulls
+Shrine of the Serpent
+Shroud of Satan
+Shroud of the Heretic
+Si Dios Quiere
+Siberian Hell Sounds
+Sick Sick Sinners
+Sidewalk Prophets
+Sign of a Prophet
+Silent Heaven
+Silent Temple
+Silver Devil
+Silver Temple
+Simon Cruz
+Sin
+Sin 34|Sin34
+Sin Against Sin
+Sin Alley|Tiny Tinne & The Texas Jumpers
+Sin & Sonic
+SIN/CITY|Local Pricks
+Sin City Six
+Sin Deliverance
+Sin Días
+SIN D.N.A.
+Sin Dog Jellyroll
+Sin Fang|Sin Fang Bous
+Sin Isomer
+Sin Moral
+Sin Motivo
+Sin Nombre
+Sin of God
+Sin of Redemption
+Sin Ropas
+Sin Salida
+Sin Shake Sin
+Sin Starlett
+Sin Tax
+Sin Tiempo
+Sin Tregua
+Sinful
+Sinful Kixx
+Sinful Way
+Sinister Angel
+Sinner Rage
+Sinner Sinners
+Sinners
+Sinners & Saints
+Sinners Bleed
+Sinner's Blood
+Sinners Burn
+Sinners In The City
+Sinners Moon
+Sinners Since Birth
+SINS
+Sins of Omission
+Sins of the Damned
+Sins of the Flesh
+Sins of the Siren
+Sister Devil
+Sister Goddamn
+Six Demon Bag
+Six Gun Salvation
+Six Is the God's Number
+Skeleton of God
+Skin Of God
+Skip Church
+Skulls, Angels and Sluts
+Sky Dee and The Demons
+Slaughter Messiah
+Slaughtered Priest
+Sleeping Gods
+Sleeping Jesus
+Slingshot Miracle
+Sloth Temple
+Slow Salvation
+Slowmotion Apocalypse|Slow Motion Apocalypse
+Slug Christ|yung slugga|slug
+Slugging Buddha
+Small Gods|LUAU
+Small Sins
+Snakehandler Church
+Snakes in Paradise
+So I Sin
+Socialized Crucifixion
+SoftDrink for Satan
+Solar Halos
+Solar Temple
+Solomonic Demons
+Solus Deus
+Some Images of Paradise
+Some Weird Sin
+Son of Dead Angels|SoDA
+Sonic Altar
+Sonic Demon
+Sonic Jesus
+Sonic Prayer
+Sons of Abraham
+Sons of Angels
+Sons of Buddha
+Sons of God
+Sons of Magdalene
+Soophie Nun Squad
+Sorrowful Angels
+Soul of Sin
+Soul Sanctuary
+Sound Space Temple
+SOUTH OF HEAVEN
+South San Gabriel
+Southside Blades of Eden
+Space God Ritual
+Space Pope
+Space Satan
+Spaced Angel
+Speed!! Noise!! Hell!!
+Sperm Angel
+Spider God
+Spine of God
+Spire of Lazarus
+Spite My Angel
+SPLENDID GOD GIRAFFE
+Split Heaven
+Spunky Monks
+Spy i Satans Dass
+Stages In Faith
+Star of Heaven
+Star Temple|Звёздный Храм
+Starshy Sin
+Startle the Heavens
+Steel Angel
+Steel Inferno
+Stellar Saint
+Stephen Christian|Stephen Christian Arnold
+Stereo Christ
+Steve Priest|Stephen Norman Priest|Stephen Priest
+Steve Wynn & the Miracle 3|Steve Wynn & the Miracle Three
+Steven Boyd & The Preachers|Steve Boyd & The Preachers
+Stillborn Christians
+Stomu Yamash'ta's Red Buddha Theatre
+Stone Angel
+Stone Angel Syndrome
+Stone Angels
+Stone Priest
+Stoned God
+Stoned Karma
+Stones of Babylon
+Storefront Church
+Storming Heaven
+Strap on Halo
+Stray Gods
+Street Angel
+Streetside Prophet
+Stress Angel
+Strikeforce Diablo
+String Demons
+Stygian Temple|Svarthyr
+St.Zion
+Substance for God
+Subvertio Deus
+Success Will Write Apocalypse Across the Sky
+Suffer in Paradise
+Sugar Puff Demons|SugarPuff Demons
+Sulu Babylon
+Summer Hymns
+Sun Gods in Exile
+Sun Moon Holy Cult
+Sun Preachers
+Sundara Karma
+Super Preachers
+Super Satan
+Supreme Love Gods
+Surfing in Hell
+Susan Santos & PR Band
+Suzanne Santo
+Swamp Devil
+Swear to God
+Sweet Jesus
+SWEET MADONNA
+Sweet Salvation
+Switch Angel
+Switchblade Jesus
+Sword Heaven
+Sylvania Ave.
+Symphony of Heaven
+Taleen Kali
+Tamar-kali
+Tambourine Jesus
+Tardigrade Inferno
+Tarnished Angel
+Tears of God
+Teen Angels
+Teen God
+Teen Jesus and the Jean Teasers
+Tempest Saint
+Temple
+Temple Balls
+Temple Below
+Temple Black
+Temple Bruer
+Temple Dawn|templedawn
+Temple Desecration
+Temple Fang
+Temple Garden
+Temple Guard
+Temple in the Sky
+Temple King
+Temple Koludra
+Temple Moon
+Temple Mortuary
+Temple Music
+Temple Nightside
+Temple of Abraxas
+Temple of Angels
+Temple of Baal
+Temple of Blood
+Temple of Bon Matin
+Temple of Brutality
+Temple of Dagon
+Temple of Decay
+Temple of Deimos
+Temple of Demigod
+Temple of Dread
+Temple of Dust
+Temple of Evil
+Temple of Gnosis
+Temple of Katharsis
+Temple of Lies
+Temple of Malice
+Temple of Nothing
+Temple of Oblivion
+Temple of Opposites
+Temple of Perdition
+Temple Of Saturn
+Temple of Scorn
+Temple of Switches
+Temple of the Absurd
+Temple of the Fuzz Witch
+Temple of the Mist
+Temple Of The Stars
+Temple of Twilight
+Temple of Void
+Temple of Will
+Temple ov BBV
+Temple ov Saturn|Temple uv Saturn
+Temple Smoke
+Temple Solaire
+Temple Witch
+Temporal Prophet
+Terminal Gods
+Terminal Paradise
+Terra Diablo
+Terror Ave.
+Th' Faith Healers|The Faith Healers|Th' Faith Healers UK
+THANK YOU SATAN
+That God Damn Chad Winkle
+That Handsome Devil
+That Temple
+The Agnostic Mountain Gospel Choir
+The Alma Church Choir
+The Altar Billies
+The Amazing Devil
+The Android Angel
+The Angel Assassins|Angel Assassins
+The Angel Element
+The Angelic Process
+The Antichrist Imperium
+The Apes of God
+The Apocalypse Blues Revival
+The Apocalypse Blues Revue
+The Apocalyptic Darry Cowl Musical
+The Apostles
+The Arrival of Satan
+The Attainment of Nirvana
+The Babylon Whackers
+The BackYard Devils|The Back Yard Devils
+The Band of Heathens
+The Band of Holy Joy|Holy Joy|Band of Holy Joy
+The Baptized
+The Bar Stool Preachers
+The Barren Gods
+The Bastard Saints
+The Beast of the Apocalypse
+The Beasts of Eden
+The Bible
+The Bible for Dogs
+The Bigger The God
+The Birds of Satan
+The Black Devils
+The Black Halos
+The Blackfire Revelation
+The Blessed Isles
+The Blessing
+The Blessing of This Curse
+The Blood Divine|The Blood Devine
+The Bloody Hell
+The Bloody Hells
+The Blue Angel Lounge
+The Blue Devils
+The Boo Devils
+The Boondock Saints
+The Bourbon Saints
+The Bowels of Judas
+The Burning Halos
+The Burning Hell
+The Butterscotch Cathedral
+The By Gods
+The Cardinal Sin
+The Catholic Church
+The Chapel of Exquises Ardents Pears
+The Children Of Paradise
+The Christian Family
+The Christians
+The Church of Zann
+The Cordial Sins
+The Crimson Divine
+The Crucified
+THE CRUCIFIX
+The Damnation of Adam Blessing|Damnation|Glory
+The Deadbeat Apostles
+The Deadwood Divine
+The Delta Saints
+The Demon Barbers
+The Demon Beat
+The Demon Rind
+The Devil and a Penny
+The Devil and the Almighty Blues
+The Devil & the Universe
+The Devil Bats
+The Devil Dogs|Devil Dogs
+The Devil in Miss Jones
+The Devil Is Electric
+The Devil May Care
+The Devil Rejects
+The Devil Rides Out
+The Devil Whale
+The Devils
+The Devils Angels From L.A
+The Devil's Anvil
+The Devils Avocados
+The Devil's Cabana Boiz
+The Devil's Cut
+The Devil's Daughters
+The Devils of Loudun
+The Devil's Prefects
+The Devils Rejects
+The Devil's Sons
+The Devil's Staircase
+The Devil's Swamp
+The Devil's Trade
+The Devil's Troubadours
+The Diablos
+The Disciples
+The Disciples of Gonzo
+The Disciples of Zoldon
+The Divine
+The Divine Hook-Up|The Divine Hookup
+The Divine Madness
+The Dragons of Eden
+The Drowned God
+The Dumb Angels
+The Eagle Rock Gospel Singers
+The Earth Disciples
+The Ecstasy of Saint Theresa|EOST|The Ectasy of Saint Theresa
+The Eden House
+The Elektrik Demons
+The Emily Shrine
+The Equinox ov the Gods
+The Faith
+The Faith Hills Have Eyes
+The Fallen Angels
+The Fallen Prophets
+The Flowers of Hell
+The Fourth Commandment|The 4th Commandment
+The French Church
+The Friday Prophets
+The Fucking Angels
+The Genesis
+The Genesis Show
+The Go Devils
+The Go Faster Nuns|Go Faster Nuns
+the god and death stars
+The God Awful Truth
+The God Awfuls
+The God Box
+The God Damn Doo Wop Band
+The God Damn Whores
+The God Machine
+The God Particle
+The God Project
+The Goddamn Electric
+The Goddamn Gallows
+The Goddamn Gentlemen
+the Gods of Small Things
+The Gods Themselves
+The Gospel
+The Grassland Sinners
+The Grazing Saints
+The Green Jesus Saviours
+The Gunsmoke Sinners
+The Hallowed Catharsis
+The Halo Benders
+The Halo Method
+The Halo Trees
+The Heathen Collective
+The Heaven & Hell Cotillion
+The Heavenly States
+The Heavens
+The Helicopter of the Holy Ghost
+The Hell
+The Hell No
+The Hell Yeah Babies
+The Hellbound Hepcats
+The Hellbound Hitmen
+The Hellfire Club
+The Hells
+The Heretic
+The Heretic Order
+The High Heaven
+The Hip Priests
+The Holy|Holy Roman
+The Holy Circle
+The Holy Corrupt
+The Holy Cosmos
+The Holy Family
+The Holy Fire
+The Holy Flesh
+the Holy Fucking Spirit
+The Holy Ghost
+The Holy Ghost Electric Show
+The Holy Ghost Reception Committee: #9
+The Holy Ghost Tabernacle Choir
+The Holy Goats
+The Holy Guile
+The Holy Hack Jacks
+The Holy Knives
+The Holy Mackerel
+The Holy Mess
+The Holy Modal Rounders|Holy Modal Rounders
+The Holy Mountain
+The Holy Sea|Henry F. Skerritt and the Holy Sea|Henry F. Skerrit with the Holy Sea
+The Holy Sisters of the Gaga Dada
+The Holy Soul
+The Homeless Gospel Choir
+The Hoodoo Rhythm Devils
+The Horned God
+The Hugh Dillon Redemption Choir
+The (Hypothetical) Prophets|The Prophets
+The Jazz Devils
+The Jesus Haircut
+The Jesus Rehab
+The Jesus Years
+The Judas Bunch
+The Judas Cradle
+The Judas Factor
+The Karma Effect
+The Kill Devil Hills
+The Krontjong Devils
+The Lamplight Gospel
+The Lapis-Christ Parallel
+The Last Days of Jesus
+The Lazarus Plot
+The Lazarus Project
+The Lazy Faithful
+The Leather Nun|Leather Nun|Lädernunnan
+The Lesser Birds of Paradise
+The Luciferian Christian
+The Luck of Eden Hall
+The Lucky Devils
+The Married Monk
+The Mean Devils
+The Mind Church|כנסיית השכל|Knesiat Hasechel
+The Miracle
+The Miracle Men
+The Miracle Mongers
+The Miracle Orchestra
+The Miracle Seeds|Tibetan Miracle Seeds
+The Miracles|The Miracles & Smokey Robinson|Smokey Robinson and the Miracles
+The Modern Day Saint|Modern Day Saint
+The Motel Bible
+The Murder City Devils|Murder City Devils, The|Murder City Devils
+The Mute Gods
+The Neurophonic Temple
+The New Apocalypse
+The New Blue Devils|The Greenwich
+The Nichols Family Gospel Hour|TNFGH
+The Nova Saints
+The Nuns|Los Nuns
+The Obsidian Resurrection|Obsidian|Obsidian Sky
+The Occult
+The Old Sins
+The Order of the Solar Temple
+The Original Angels Band
+The Original Sinners
+The Original Sins|Original Sins
+The Pagans of Northumberland
+The Paradise Motel|Paradise Motel
+The Parasite Paradise
+The Path of Genesis
+The People's Temple
+The Pistol Gang & The Preacher
+The Power Trio From Hell|Power Trio From Hell
+The Pray
+The Prayer
+The Prayer Boat
+The Prayer Chain
+The Prayers and Tears of Arthur Digby Sellers
+The Preacher
+The Preachers
+The Preachers of Neverland
+The Priests
+The Prize Fighter Inferno
+The Prophet
+The Prophet Hens
+The Prophet Motive
+The Prophets of Zarquon
+The Psychotic Monks
+The Ragged Saints
+The Red Devil Incident
+The Red Devils
+The Red Plastic Buddha
+The Redemption
+The Redemption Song
+The Redemption's Colts
+The Revolutionary Army of the Infant Jesus|The RAIJ|The Revolutionary Army of the Infant
+The Robotic Hands of God
+The Royal Blasphemy
+The Sacred Mushroom
+The Saint Moving Hills
+The Saint Paul|Saint Paul
+The Salvation Army
+The Santa Monica Peers
+The Satanic Overlords of Rock n Roll
+The Satans
+The Satan's Scourge
+The Scotland Yard Gospel Choir
+The Sermon
+The Sexy Christians
+The Shaker Hymn
+The Sheila Divine|Sheila Devine
+The Shirley Temple of Doom
+The Shrine
+The Sin:Decay
+The Sinners
+The Sins
+The Sorry Devils
+The South of Heaven Band
+The Spawn of Satan|Spawn
+The Stars of Heaven
+The Stave Church
+The Sunny Devils|Sunny Devils|The Sunny Devil
+The Sweets of Sin
+The Syntax Sin Tax
+The Tazmanian Devils
+The Teenage Prayers
+The Temple
+The Temples
+The Temptation Of Saint Anthony|TOSA|The Temptation Of St. Anthony
+The Through & Through Gospel Review
+The Tongue of Eden
+The True Faith
+The Wage of Sin
+The Wages of Sin
+The Wanking Nuns
+The Weather Prophets
+The Whisky Priests|Whisky Priests, The
+The Whores of Babylon|The Whore of Babylon
+The Wild Angels
+The Wood Demons
+Thee Angels Ov Light Meet Thee Angry Love Orchestra
+Thee Heavenly Music Association
+Thee Holy Strangers
+Them Sinners
+Théodore, Paul & Gabriel
+Thieves in the Temple
+Thirsty Demon
+Thirty Seconds Until Armageddon
+This Bright Apocalypse
+This Is Hell
+This Lonesome Paradise
+This Routine Is Hell
+This Sacred Flower
+Those Handsome Devils
+Three Monks
+Three Moses
+Three Studies for a Crucifixion|Three Studies of Crucifixion
+Thrilliam Angels
+Throne of Heresy
+Thunderbird Divine
+Thy Antichrist
+Thy Feeble Saviour
+Ticket to Heaven
+Tico Santa Cruz|Luis Guilherme Brunetta Fontenelle de Araújo
+Tiki God
+Tim Noah
+Tim Pope|Timothy Michael Pope
+Time Devils|Time De Vils
+Timeless Miracle
+Times Square Preachers
+Tirant Sin
+To Hell With Burgundy
+Toasted Heretic
+Toc.Sin
+TOKYO INFERNO|東京インフェルノ
+Tokyo Ska Paradise Orchestra|東京スカパラダイスオーケストラ|The Tokyo Ska Paradise Orchestra
+Tommy Engel
+Tortured Demon
+Total Angels Violence
+Total Hell
+Touchdown Jesus
+Town Hall Devils
+Toy Called God
+Tremulous Monk|Tremulousmonk
+Trench Hell
+Tribe of Heaven
+Trinity
+Trinity Site
+Trio From Hell
+Trio Hell
+Triumph of the Fallen Angel
+Tropic Santos
+Trouble in Paradise
+Trucker Diablo
+True Faith|Truefaith
+True Radical Miracle
+Try Redemption
+Tuck from Hell|Brother Tuck
+Tuff Monks
+Tupelo and Noah
+Turbo Moses
+T.V. JESUS
+TV Priest
+Twilight of the Gods
+Twin Temple
+Two-Minute Miracles
+Two Sinners
+Tyburn Saints
+Ugly as Sin
+Ugra Karma
+ultimate eden
+Umbrella Heaven
+Unchristian Christian
+Under Eden
+Under Heaven
+Under the Church
+Under Their Church
+Ungodly Priest
+Unholy Altar
+Unholy Archangel
+Unholy Crucifix
+Unholy Redeemer
+UNHOLY THE 13TH PREACHERS
+Unity Chapel
+Universal Order of Armageddon
+Unleashing My Demons
+Unseen Faith
+untitled (halo)
+Upon the Altar
+Urban Monk
+Urine Hell
+Vacation Bible School
+Vaginal Apocalypse
+Vaginal Jesus
+Vagrant God
+Vague Angels
+Variable Messiah
+Veiled Christ
+Velvet Cathedral
+VELVET EDEN
+Venenum Dei
+Venereal Baptism
+Venomous Sin
+Venus Diablo
+Vera Cruz
+Verra Cruz
+Verse, Chorus, Inferno.|VCI
+Vic du Monte's Idiot Prayer
+Victor Lee Gabriel
+Vigilante Santos
+Viith Temple
+Viking Moses!
+Viking Priests
+Vintage Paradise
+Violent Sin
+Violet Temple
+Virulent Blessing
+Vision of God
+Visions ov Hell
+Visokosnyiy god|Високосный год
+Voice Sin Direction
+Void Prayer
+Vomit Angel
+Von Hölle
+Voodoo Bible
+Voodoo Church|Vodoo Church
+Voodoo Gods
+Voodoo Puppets of Hell & Doom
+Vorlon Angel
+Vulgar Savior|庸俗救星
+W. Angel's Conquest|Conquest
+Waco Jesus
+Waiting for God
+Wallenberg's Whiskey Hell|Whiskey Hell
+Walter Giardino Temple
+Wan Santo Condo
+War Gods of the Deep
+War Messiah
+War Prayer
+Warrior Pope
+Waste a Saint
+Wax Angel
+Wayward Angels
+We Gave It Hell
+We Have Divine Fire
+We Made God
+We The Heathens
+Weed Demon
+Weed Priest
+Weekend Faithful
+Wet Nuns
+Wet Temple
+Where Angels Fall
+Where's the Pope?|WTP?
+While Angels Watch
+White Boys for Gay Jesus
+White Chapel
+White Devil
+White Devils
+White Heaven
+Whom Gods Destroy
+Whore of Babylon
+Who's My Saviour
+Who's Your Favorite Son, God?
+Why Angels Fall
+Wicked Inquisition
+Wicked Sins
+Wild Angels
+Wild Heaven
+Wild Jesus & The Devil's Lettuce
+Wild Karma
+William Faith
+Wind Cathedral
+WIND FROM HEAVEN
+Windham Hell
+Winter in Eden
+Winter of Sin
+Wires to the Temples|WIRES/TMPLS
+Wish for Eden
+Witch Club Satan
+Witches of God
+Witching Altar
+Without God
+Wolf Prayer
+Wömit Angel
+Wren City Churches
+Wretched Blessing
+Wretched Inferno
+X-Sinner
+Yama and the Karma Dusters
+Ye Nuns
+Yell at God
+Yellow Devil Sauce
+Yo Diablo
+you are an angel
+Young and Divine
+Young Disciples|Young Diciples|Young Disciples (Featuring Mc Mello)
+Young Heretics
+Young Jesus
+Your Inner God
+You're Smiling Now but We'll All Turn Into Demons
+Zach Hill and Holy Smokes
+Zack Walther and the Awe Hells
+Zeus
+Zeus B. Held
+Zion
+Zion Code
+Zombie Apocalypse
+Zombified Preachers of Gore

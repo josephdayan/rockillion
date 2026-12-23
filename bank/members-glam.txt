@@ -1,0 +1,52 @@
+prompt: Name a past or present member of T. Rex, Roxy Music, Slade or Mott the Hoople.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Brian Eno|Brian Peter George St. John le Baptiste de la Salle Eno|Brian Peter George Eno|B. Eno|Brian Echo|Eno
+Bryan Ferry|B. Ferry|Brian Ferry
+Marc Bolan|Marc Feld|Toby Tyler
+Phil Manzanera|P. Manzanera|Phillip Geoffrey Targett-Adams
+Mick Ronson|Michael Ronson|Ronno|Michael Ronson (USA)
+Ian Hunter|Hunter, Ian|Ian Hunter Patterson
+Eddie Jobson
+[2]
+Mick Ralphs|Michael Geoffrey Ralphs|Y RALPHS MICHAEL GEOFFRE
+Noddy Holder|Neville Holder
+Andy Mackay|Andy McKaye|Andrew Edwin Mackay|Andrew Mackay|Andrew McKay
+Dave Hill
+Jim Lea|James Lea|James Whild Lea|Jimmy Lea
+Herbie Flowers|Brian Keith Flowers
+Steve Peregrine Took
+Don Powell|Donald George Powell
+Miller Anderson
+Paul Thompson
+Graham Simpson
+[3]
+Morgan Fisher|FisherMorgan|Fisher Morgan
+Overend Watts|Peter "Pete" Overend Watts
+Ariel Bender
+Jack Green
+Dale Griffin|Dale "Buffin" Griffin
+Steve Currie
+Bill Legend|Will Legend|William Arthur Fifield|Bill Fifield
+Peter Dines|Dino Dines
+Tony Newman
+Verden Allen|Terrence Allen
+Mal McNulty|Malcolm McNulty
+Blue Weaver
+Steve Holley
+David Skinner|David Ferguson Skinner|Dave Skinner
+Gloria Jones|Gloria Richetta Jones
+Paul Fenton
+Sal Maida|Salvatore John Maida
+Martin Chambers|Martin Dale Chambers
+James Mastro
+Dennis DiBrizzi
+Mark Bosch
+Mick Bolton
+[5]
+Mickey Finn|Micky Finn
+[4]
+Paul Page

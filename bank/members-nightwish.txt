@@ -1,0 +1,57 @@
+prompt: Name a past or present member of Nightwish, Evanescence, Within Temptation or Lacuna Coil.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Amy Lee|Amy Lynn Lee|Amy Lynn Hartzler
+Tarja|Tarja Soile Susanna Turunen|Tarja Soile Susanna Turunen-Cabuli|Tarja Turunen
+Anette Olzon|Anette Olsson|Anette Blyckert|Anette Ingegerd Olsson
+Sharon den Adel
+Floor Jansen|Floor E.M. Jansen
+Tuomas Holopainen|Tuomas Lauri Johannes Holopainen|I HOLOPAINEN TUOMAS LAUR
+Marko Hietala|Marko Tapani Hietala|Marco Hietala
+[2]
+Emppu Vuorinen|Erno Matti Juhani Vuorinen|Erno Kuorinen
+Jukka Nevalainen
+Cristina Scabbia|Cristina Adriana Chiara Scabbia
+Ben Moody|B. Moody|Ben Robert Moody
+Terry Balsamo|Terry Philip Balsamo II
+David Hodges|D. Hodges|David Hall Hodges
+Sami Vänskä
+Tim McCord|Timothy Todd McCord
+John LeCompt|John Le Compt|John le Compte|John Charles LeCompt|J. LeCompt
+Will Hunt|William Martin Hunt
+Robert Westerholt
+[3]
+Troy McLawhorn|William Troy McLawhorn
+Kai Hahto
+Andrea Ferro
+Ruud Adrianus Jolie|Rudolf Adrianus Jolie
+Jukka Koskinen
+Troy Donockley
+William Boyd|Will Boyd
+Jeroen van Veen
+Martijn Spierenburg|Martinus J.E. (Martijn) Spierenburg
+Stephen van Haestregt
+Jen Majura
+Ivar de Graaf
+Dennis Leeflang
+Marco Coti Zelati
+Claudio Leo
+Raffaele Zagaria
+Ciro Palma
+Cristiano Migliore
+Cristiano Mozzati
+Diego Cavallotti
+Emma Anzai
+Leonardo Forti
+[5]
+Rocky Gray|GRAY WILLIAM ROCKY|R. Gray
+[4]
+Marco Biazzi|Marco Emanuele Biazzi
+Michiel Papenhove
+Mike Coolen
+Richard Meiz
+Ryan Folden|Ryan Blake Folden
+Samppa Hirvonen

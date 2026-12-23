@@ -4,7 +4,7 @@ import { formatPoints, score } from './scoring';
 import { questionIdsForDay } from './schedule';
 import { shareText } from './share';
 import type { Play, Save } from './storage';
-import { computeStats } from './storage';
+import { computeStats, renumber } from './storage';
 
 describe('scoring', () => {
   it('adds up points by level', () => {
@@ -27,6 +27,16 @@ describe('dates', () => {
     expect(dayIndex(new Date(2026, 5, 1), '2026-11-12')).toBe(0);
     expect(dateOfDay(137, '2026-11-12').getDate()).toBe(29);
     expect(formatCountdown(3_723_000)).toBe('01:02:03');
+  });
+});
+
+describe('saves from before the archive days', () => {
+  it('keeps every game on its date', () => {
+    const play = { day: 4, mode: 'daily', qids: [], picks: [], live: null, startedAt: 1, finishedAt: 2 } as Play;
+    const save = renumber({ v: 1, plays: { 3: { ...play, day: 3 }, 4: play }, unlock: null, seenIntro: true });
+    expect(Object.keys(save.plays)).toEqual(['33', '34']);
+    expect(dateOfDay(save.plays[34].day)).toEqual(new Date(2026, 11, 23));
+    expect(computeStats(save, 34).streak).toBe(2);
   });
 });
 

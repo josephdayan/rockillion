@@ -1,0 +1,37 @@
+prompt: Name a past or present member of Pantera, Sepultura or Motörhead.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Lemmy Kilmister|Lemmy|Ian Fraser Kilmister|Ian Fraser Willis|Ian Willis
+Dimebag Darrell|Diamond Darrell|Lance Abbott|Darrell Abbott|Darrell Lance Abbott
+Max Cavalera|Massimiliano Antonio Cavalera
+Phil Anselmo|Philip Anselmo|Philip Hansen Anselmo
+Vinnie Paul|Vincent Paul Abbott
+Phil Campbell|Wizzö|Philip Anthony Campbell|Philip Campbell|Zoom
+Eddie Clarke|Edward Allan Clarke|"Fast" Eddie Clarke
+[2]
+Mikkey Dee|Mikkey D|Micael Kiriakos Delaoglou|Michael Delaouglou
+Phil "Philthy Animal" Taylor|Philip John Taylor|"Philthy Animal" Taylor|Philthy Taylor
+Igor Cavalera|Iggor Cavalera|Igor Graziano Cavalera
+Rex Brown
+Derrick Green
+Paulo Jr.|Paulo Xisto Pinto Jr.|Paulo Pinto
+Andreas Kisser|Andreas Rudolf Kisser
+Brian Robertson
+Würzel|Michael Richard Burston|Michael Burston
+Wagner Lamounier|Wagner Antichrist|Wagner Moura Lamounier
+Pete Gill
+[3]
+Eloy Casagrande
+Jean Dolabella|Jean Turrer Dolabella
+Jairo Guedz|Jairo Guedes Braga
+Terry Glaze
+Greyson Nekrutman
+Lucas Fox
+Roy Mayorga
+Rick Mythiasin|Richard Leo Mythiasin
+[5]
+Larry Wallis|Wallis, Larry|Larry Wallace
+[4]

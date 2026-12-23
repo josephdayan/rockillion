@@ -1,0 +1,583 @@
+prompt: Name a song by the Eagles, or by Don Henley, Glenn Frey or Joe Walsh.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Hotel California|Hotel California (salsa)|Hotel Carlifornia
+Take It Easy|Take It Easy (Play Along)
+Desperado
+Tequila Sunrise|Tequilla Sunrise
+Life in the Fast Lane|Life in the Fast Line|Live in the Fast Lane
+New Kid in Town
+Rocky Mountain Way|Rocky Mountain Way (Joe Walsh song)|Rocky Mountan Way
+The Boys of Summer|Boys of Summer|The Boys of Summer (After the Boys of Summer Have Gone)
+[2]
+One of These Nights|One of These Knights
+Heartache Tonight
+Lyin' Eyes|Lying Eyes
+Peaceful Easy Feeling|Peaceful Easy Feelin'
+Love Will Keep Us Alive|Love Will Keep Me Alive|Love Will Keep Us Allive
+Already Gone|All Ready Gone
+The Heat Is On|Heat Is On|Heat Is On (12″ rmx)
+Take It to the Limit
+Witchy Woman
+Life's Been Good|Life's Been Good (Joe Walsh song)
+Get Over It
+James Dean
+The Long Run|Long Run|Long Run (fade in)
+I Can't Tell You Why|I Can Tell You Why
+Wasted Time|Waisted Time
+The Last Resort|Last Resort
+In the City|In the City (Joe Walsh song)
+Outlaw Man|Outlaw Wan
+How Long
+Pretty Maids All In A Row
+New York Minute
+Funk #49|Funk #49 (spliced)
+Midnight Flyer
+The Girl From Yesterday|Girl From Yesterday
+[3]
+Best of My Love|The Best of My Love
+Sometimes Love Just Ain't Enough
+Victim of Love|Victims of Love
+Smuggler's Blues
+Dirty Laundry|Dirty Laundry (Don Henley song)
+Help Me Through the Night
+All She Wants To Do Is Dance
+Good Day in Hell
+I've Got Mine
+Learn to Be Still|Lean to Be Still
+True Love
+The Heart of the Matter|Heart of the Matter|The Heat of the Matte
+Ol' 55
+Turn to Stone|Turn to Stone (end cut, low volume)
+Walk Away|Walkaway
+You Belong to the City
+Meadows
+Please Come Home for Christmas
+Saturday Night
+Seven Bridges Road|Seven Bridges Road (DTS audio only)
+The One You Love
+Leather and Lace
+Part of Me, Part of You|Part of You, Part of Me
+Strange Weather
+All Night Long
+Sunset Grill
+Hole in the World
+Those Shoes
+Too Many Hands
+After the Thrill Is Gone
+Over and Over
+No More Cloudy Days
+Ordinary Average Guy
+Taking You Home
+The Confessor|Confessor
+Blackberry Blossom
+Busy Being Fabulous
+Earlybird|Early Bird
+Time Out
+Welcome to the Club
+The End of the Innocence|End of the Innocence|End of Innocence
+Doolin-Dalton
+Help Me Thru the Night
+King of Hollywood
+Love In The 21st Century
+Lover's Moon
+Out of Control
+Train Leaves Here This Morning
+Soul Searchin'
+Carol|Carol (incomplete)
+Dreams
+Everything Is Different Now
+Get You in the Mood
+Hollywood Waltz|Hollywood Waliza
+I Wish You Peace
+Indian Summer
+Keep On Tryin'
+River of Dreams|River of Dream
+Try and Love Again
+Workin' It|Working It
+[5]
+Journey of the Sorcerer
+[4]
+15 Years
+A Certain Kind of Fool|Certain Kind of Fool
+A Flock of Waa-Waa's
+A Future to This Life
+A Life of Illusion|Life of Illusion
+A Month of Sundays
+A Walk in the Dark
+A Younger Man
+After Hours
+Ahhh, Varoom Noises
+Ain't It Love
+All Night Laundry Mat Blues
+All of a Sudden
+All Those Lies
+Alphabetical Order
+Always Gonna Be You
+Analog Man
+Annabel
+Aqua Tranquillo
+Ashes, the Rain and I
+At the Station
+Baby, What You Want Me to Do?
+Baby What You Want Time to Do
+Backstage Pass to Farewell 1
+Bad Joke
+Bad Trick
+Band
+Band Intros
+Band Played On
+Before the Ship Goes Down
+Bein' Green
+Better In The U.S.A.
+Big Country
+Big Life
+Birdcall Morning
+Bitter Creek
+Blackmail
+Bless the Children of the World - 2002
+Bones
+Book Ends|Bookends
+Born to Boogie
+Bramble Rose
+Brave New World
+Break Each Other's Hearts Again
+Bring Back Funky Women
+Bubbles
+Building The Perfect Beast
+Business as Usual
+But I Try
+Calendar Girl (spoof)|Calendar Girl
+California
+Call On Me
+Calling Me
+Can Love Stand the Test
+Cant Get Enough
+Can't Put Out This Fire
+Caroline, No
+Castles Made of Sausage (spoof)|Castles Made of Sausage
+Center of the Universe
+Certain Situations
+Chug All Night
+Class of '65
+Closed Queen
+Collage
+Come All Ye Fair and Tender Ladies
+Come Rain or Come Shine
+Comin' Down
+Common Ground
+Country Fair
+County Fair
+Coyote Love
+Crank Phone Call and a Constipation Discussion
+Crazy About You
+Damn It, Rose
+Daughter of Zion
+(Day Dream) Prayer|Prayer|Daydream (Prayer)
+Days Gone By
+Days Gone Bye
+Deacon Frey: "Hello, Everybody..."
+Dear John
+Decades
+Delicious
+Desperado Tease
+Disco Scotsman
+DJ Chater
+Do Something
+Don Henley: "Good Evening, Ladies and Gentlemen"
+Don Henley: "Just Want to Thank All of You..."
+Don Henley Talks
+Don't Give Up
+Don't Let Our Love Start Slippin' Away
+Don't Talk Now
+Doolin Dalton Desperado
+Down on the Farm
+Drivin' Wheel
+Drivin' With Your Eyes Closed
+Drums
+Everybody Knows
+Fairbanks Alaska
+Falling Down
+Family
+Fast Company
+Fast Lane|Fast Lane (The Reflex revision)|Fast Lane (The Reflex re√ision)
+Fire & Brimstone
+Fishbone
+Flip City
+For My Wedding
+For Sentimental Reasons
+For the Record
+Forgiveness
+Forty Thousand Headman
+Frail Grasp on the Big Picture
+Fun
+Fund
+Funk 50
+Funk No. 48
+Funk No. 49
+Funk No.49
+Funk Number 49
+Funky New Year
+Garden Party
+Georgia on a Fast Train
+Get Back
+Get Up Baby
+Giant Bohemoth
+Gimme Some Lovin'
+Gimme What You Got
+Go to Church and Don't Play Rock and Roll
+Going Down|Goin' Down
+Going on Down
+Good Man Down
+Goodbye to a River
+Goodnight Irene
+Got Any Gum?
+Got Love
+Guilty of the Crime
+Half of the Time
+Happy Ways
+He Took Advantage|He Took Advantage (Blues for Ronald Reagan)
+Help Me Make It Through the Night
+Help Me Make It Thru the Night
+Here Come Those Tears Again
+Here We Are Now
+Here We Go
+Here's to Life
+Hey Fish
+Hi-Roller Baby
+Hoedown
+Hole in the World Video
+Home
+Honey Don't
+Hot Leftovers
+Hotel California Inta Omri
+How Bad Do You Want It?
+I Broke My Leg
+I Can Play That Rock & Roll
+I Can't Stand Still
+I Did It for Your Love
+I Don't Want to Hear Any More
+I Don't Want to Hear Anymore
+I Dreamed There Was No War
+I Feel My Love Coming Down
+I Fought the Law
+I Found Somebody
+I Got Love
+I Know
+I Love the Life I Live
+I Love to Watch a Woman Dance
+I Volunteer
+I Wanna Be Around
+I Wanna Be Your Man
+I Will Not Go Quietly
+If Dirt Were Dollars
+If I Was the President Rap
+If Trouble Was Money
+"I.L.B.T.'s"
+I'll Tell the World
+I'll Tell the World About You
+I'm Actin' Different
+I'm Dead
+I'm Getting Old Before My Time
+In My Car
+India
+Inner Tube
+Inside Job
+Inside Out
+Intermission
+Is It True?
+Is This a Coke Rap or a Freak Out
+It Doesn't Matter Anymore
+It Don't Come Easy
+It Don't Matter to the Sun
+It's All Right
+It's Cold in Here
+It's Too Soon to Know
+It's Your Life
+It's Your World Now
+I've Been a Fool for You Baby
+I've Been Born Again
+I've Got Mine, Hope You Got Yours
+Joe Walsh: "How Ya Doin'?"
+Joe Walsh: "Is Everybody OK?"
+John
+John Barleycorn Must Die
+Johnny B. Goode
+Johnny Can't Read
+Jubilee Anne
+Kiss Her for Me
+Kiss This Guy (Purple Haze spoof)|Kiss This Guy
+Kite Woman
+La Eile
+Land of the Living
+Last Good Time in Town
+Let's Go Home
+Let's Pretend We're Still in Love
+Let's Stay Together
+Life in the Last Time
+Life's Been Good to Me
+Life's Been Good to Me So Far
+Lilah
+Little Maids All in a Row
+Little Tin God
+Livin' Right|Living Right
+Living in Darkness
+Living on the Outside
+Long Hot Summer
+Long Road Out of Eden
+Long Run Leftovers
+Long Way Home
+Look At Us Now
+Looking Into You
+Love Her Like She's Leavin'
+Love Letters
+Love Rules
+Love You Anyway
+Lucky Love
+Lucky That Way
+Lyin' Eyes_One Of These Nights
+Made in the Shade
+Made Your Mind Up
+Maigret
+Making the Video
+Malibu
+Mamacita
+Man With a Mission
+Margaritaville
+MC Introduces J.D. Souther
+Memory Lane
+Midnight Moodies
+Midnight Visitor
+Miss Ghost
+Mister, Mister
+More Life
+More Salt and Lemons
+More Wate (fake weight gain commercial)|More Wate
+Most of Us Are Sad
+Mother Says|Mother Says (end cut)
+Mountain of Cold
+Mr. Tambourine Man
+Music City Songcrafters (spoof)|Music City Songcrafters
+My Buddy
+My Last Sunset
+My Man
+My Thanksgiving
+My Valentine
+Never Have Enough
+New Love
+New to This Town
+New Year's Eve
+New York Telephone
+Nightingale
+No More Walks in the Wood
+No Peace in the Jungle
+No, Thank You
+Nobody Else in the World but You
+Nobody's Business
+Not Enough Love In The World
+Old Road New Again
+On the Border
+On Third Street ('On Broadway' spoof)|On Third Street
+One and One
+One Day at a Time
+One More River
+One More River - Reprise
+Orange Blossom Special
+Part of the Plan
+Part One
+Part Two
+Party Town|Partytown
+Passin' Thru
+Pavane of the Sleeping Beauty
+Pavane "Pavane de La Belle Au Bois Dormant"
+Pie Berry Blossom
+Pistol and My Pills
+Playing Around on Piano
+Please Come Home for Christmas - 2013 Remaster
+Pledge to Drive Safe
+Praying for Rain
+Pre Show Announcement
+Pretty Maids (Chatter & Joking)|Pretty Maids
+Problems
+Ramblin' Fever
+Random Victims, Part 3
+Rasta Harvest
+Rebecca
+Reconsider Me
+Rising Sun
+Rivers (of the Hidden Funk)|Rivers
+Rock Group and Be My Baby
+Rock Me Baby
+Rockets
+Rocky Mountain High
+Roll Over Beethoven
+Rosewood Bitters
+Route 66
+Run Boy, Run
+Sacrifice
+Same Girl
+School Days
+Sea Cruise
+Searching for a Heart
+Second Hand Store
+Sexy Girl
+Shadows
+Shakey Ground
+Shangri-La
+She Can't Let Go
+She Sang Hymns Out of Tune
+Sheryl Crow asks a Question
+She's on the Zoom
+Shut Up
+Silent Spring
+Silver Threads and Golden Needles
+Sit Down You're Rockin' the Boat
+Skeletons Belong in the City Attic
+Sleep
+Slow Dancing
+Some Kind of Blue
+Somebody
+Somebody Else
+Something
+Song for a Dying Planet
+Song for Emma
+Space Age Whiz Kids
+Spanish Dancer
+Star Spangle Banner
+Star-Spangled Bus
+Station Id
+Stay With Me
+Steamroller
+Steven Bridges Road
+Still the Good Old Days
+Straight to the Heart of Love
+Stranger
+Super Thins Reducer Tablets (fake weight loss commercial)|Super Thins Reducer Tablets
+Survival in the City
+Sweet Little Angel
+Sweetheart Like You
+Take
+Take a Look Around
+Take a Picture of This
+Take the Devil
+Talk
+Talking
+Taquila Sunrise
+Teenage Jail
+Tell Me Why
+Tend My Garden
+That Girl
+That Old Flame
+That's a Wrap (chatter)|That's a Wrap
+The Allnighter
+The Bank Account Blues
+The Blues Don't Care
+The Blues Don't Care About You
+The Bomber|The Bomber (low volume)
+The Bounce Song
+The Brand New Tennessee Waltz
+The Cost of Living
+The Disco Strangler|Disco Strangler
+The Fires
+The Friend Song
+The Gamma Goochee
+The Garden of Allah
+The Genie
+The Good Life
+The Greeks Don't Want No Freaks
+The Last Worthless Evening|Last Worthless Evening
+The Look of Love
+The Man - 2002
+The Math Song
+The Moon Is Full
+The Ping Pong Game
+The Radio Song
+The Rain and I/Meadows
+The Sad Cafe
+The Shadow of Your Smile
+The Unclouded Day
+The Worry Song
+Them and Us
+Them Changes
+Them Moose Goosers
+Theme From Baroque Weirdos
+Theme From Boat Weirdos
+Theme From Island Weirdos|Theme From the Island Weirdos
+These Days
+They're Not Here, They're Not Coming
+Things
+This Is an Alert
+This Way To Happiness
+Through Your Hands
+Time
+Timothy B. Schmit: "Hey, Everybody, That's Joe Walsh"
+Told You So
+Tomorrow
+Too Far Gone
+Too Much Pride
+Touched by the Hand of God
+Train in the Distance
+Tryin'
+Trying to Get to You
+Turn! Turn! Turn! (To Everything There Is a Season)|Turn! Turn! Turn!
+Twenty One
+Two Hearts
+Two Sides to Every Story
+Up All Night
+Up on Cripple Creek
+Up to Me
+Upstaged
+Vince Gill: "How's Everybody Doing?"
+Visions
+Volcano
+Vote for Me
+Waffle Stomp
+Waiting in the Weeds
+Waiting Tables
+Walkaway Joe
+Warn the Nation
+Wasted Time Reprise
+Well
+We'll All Together
+Well, Well, Well
+We're Under Arrest
+What Do I Do With My Heart
+What Makes the Irish Heart Beat
+What to Do at Hotels
+When I Stop Dreaming
+When I'm Away From You
+Where I Am Now
+Where I Grew Up (prelude to School Days)|Where I Grew Up
+While My Guitar Gently Weeps
+Who Owns This Place
+Who Took My Joint
+Who's Been Sleeping in My Bed
+Wild Mountain Thyme
+Wild Ride
+Will You Still Love Me Tomorrow
+Wind Beneath my Wings
+Wolf
+Words Can Break Your Heart
+Working Man
+Worried Mind
+Wrecking Ball
+Yadig?
+Yes It Is
+You Are a Dreamer ('Hotel California' spoof)|You Are a Dreamer
+You Are Not Alone
+You Better Hang Up
+You Can't Make Love
+You Don't Know Me at All
+You Might Need Somebody
+You Never Cry Like a Lover
+You Never Know
+You Win Again
+Your Bright Baby Blues
+You're Not Drinking Enough
+Новый ребенок в городе
+Отель "Калифорния"
+加州旅馆
+加洲旅馆

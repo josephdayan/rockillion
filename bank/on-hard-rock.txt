@@ -1,0 +1,16 @@
+prompt: Name a song on Highway to Hell, Back in Black or Paranoid.
+note: AC/DC 1979, AC/DC 1980, Black Sabbath 1970.
+kind: title
+group: songs
+source: original track listings
+rejects: Thunderstruck; T.N.T.; Dirty Deeds Done Dirt Cheap; Let There Be Rock; Whole Lotta Rosie; N.I.B.; Black Sabbath; Sweet Leaf; Children of the Grave; It's a Long Way to the Top; Heaven and Hell; For Those About to Rock
+[1]
+Back in Black; Highway to Hell; Paranoid; Iron Man; You Shook Me All Night Long
+[2]
+Hells Bells; War Pigs|Luke's Wall; Shoot to Thrill; Rock and Roll Ain't Noise Pollution; Girls Got Rhythm; If You Want Blood (You've Got It)|If You Want Blood
+[3]
+Planet Caravan; Fairies Wear Boots|Jack the Stripper; Touch Too Much; Night Prowler; Walk All Over You; Electric Funeral; Hand of Doom; Have a Drink on Me; What Do You Do for Money Honey
+[4]
+Shot Down in Flames; Get It Hot; Beating Around the Bush; Let Me Put My Love Into You; Shake a Leg; Givin the Dog a Bone; Rat Salad
+[5]
+Love Hungry Man

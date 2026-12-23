@@ -1,0 +1,453 @@
+prompt: Name a song by Journey or Foreigner.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Waiting for a Girl Like You|Waiting For A Gyrl Like You
+Cold As Ice|Cold as Ice (A.Skillz & Nick Thayer Bootleg)
+Juke Box Hero|Jukebox Hero
+Faithfully
+I Want to Know What Love Is|I Want to Know What Love Is (BLOND:ISH Sunrise Jungle rework)|I Want to Know What the Love Is
+Any Way You Want It|Anyway You Want It
+Don't Stop Believin'|Don't Stop Believing|Don't Stop Believing (DJ Ragoza Redrum) (SE) (clean)|Don't Stop Believing (DJ Ragoza Redrum) (acap out) (SE) (clean)|Dont Stop Believin (DJ Sequel Hype Drum refix) (clean)
+Separate Ways|Separate Ways (Worlds Apart)|Separate Ways (World Apart)|Seperate Ways
+[2]
+Open Arms|Open Arms (Play Along)|Open Arms (prelude)
+Urgent
+Feels Like the First Time
+That Was Yesterday
+Say You Will
+Hot Blooded|Hot Blooded (Fade in)
+Who's Crying Now|Who's Cryin' Now|Who's Cyring Now
+Double Vision|Double Vission
+Lovin', Touchin', Squeezin'|Lovin' Touchin' Squeezin' (USA '80)|Loving, Touching, Squeezing
+Dirty White Boy
+Lights
+Head Games
+I Don't Want to Live Without You
+Stone in Love
+Long, Long Way From Home|Long, Long Away From Home|Long Long Way fromHome
+Send Her My Love
+Blue Morning, Blue Day
+Starrider
+Anytime
+Escape
+Only the Young
+Be Good to Yourself
+Feeling That Way
+Line of Fire
+[3]
+Just the Same Way
+After the Fall
+Still They Ride
+Luanne
+Keep On Runnin'|Keep On Running
+When You Love a Woman
+Chain Reaction
+Ask the Lonely
+Edge of the Blade
+Too Late
+I'll Be Alright Without You
+Reaction to Action
+Fool for You Anyway
+La Do Da|La-Do-Day
+Walks Like a Lady
+Mother, Father
+Kohoutek
+Patiently|Patiently (Opened the Door)
+Rubicon
+Winds of March|The Winds of March
+Girl on the Moon
+Night Life
+Stay Awhile
+When It Comes to Love
+Break It Up
+Girl Can't Help It
+Where Were You
+Lovin' You Is Easy
+Next
+Until The End Of Time|Until the End of Time (Undressed)
+Of a Lifetime
+Opened the Door
+Woman in Black
+You're on Your Own
+Back Talk
+Dead or Alive
+Do You Recall
+Headknocker|Head Knocker
+I'm Gonna Win
+On a Saturday Night
+She Makes Me (Feel Alright)|She Makes Me|She Makes Me Feel
+In the Morning Day
+It's All Too Much
+The Party's Over (Hopelessly in Love)|The Party's Over
+All the Way
+Frontiers
+La raza del sol
+Mystery Mountain
+Suzanne
+White Lie
+After All These Years
+Dixie Highway
+Don't Let Go
+Look Into the Future
+Message of Love
+Precious Time
+The Flame Still Burns|And the Flame Still Burns
+At War With the World
+Higher Place
+In Pieces
+[5]
+Wheel in the Sky|Wheel in the Sky (Conclusion)|Wheel in the Sky (incl. drum solo)
+[4]
+1990's Theme
+A Better Life
+A Few Coins
+A Little Time
+A Love in Vain
+A Night to Remember
+After Glow
+Agressive Fusion
+All Day and All Night
+All I Need to Know
+All in the Family
+All Sewn Up - Spooky Tooth
+All That Really Matters
+All the Things
+Alone Again
+Angel Tonight
+Anything Is Possible
+Anyway
+Anyway You Want It Want
+As Long as I Live
+Ask Me
+B Flat Blues Shuffle
+Baby I'm Leaving You|Baby I'm a Leavin' You
+Back Where You Belong
+Baird and Jackson Duet
+Bass Solo (Ross Valory)|Bass Solo
+Beautiful as You Are
+Been a Minute
+Behind The Scenes
+Believe
+Better Together
+Beyond the Clouds
+Big Dog
+Black Magic Woman
+Bleeding Separate Ways
+Blinded by Science
+Blue Morning
+Blue Morning, Blue Monday
+Born Under a Bad Sign
+Bridge Over Troubled Water
+Butterfly (She Flies Alone)|Butterfly
+Callout Hook #1
+Callout Hook #2
+Can Do
+Can You Hear Me?
+Can't Slow Down
+Can't Tame the Lion
+Can't Wait
+Castles Burning
+Chain of Love
+Change for the Better
+Charge of the Light Brigade|Charge of the Light Brigade (#2)
+City of Hope
+City of the Angels
+Colors of the Spirit
+Come Away With Me
+Cookie Duster
+Cool as Ice
+Counting Every Minute
+Crash & Burn
+Credits
+Crossroads
+Damage Is Done|The Damage Is Done
+Daydream
+Departure
+Destiny
+Do What You Like
+Don't Be Down on Me Baby
+Don't Fight It
+Don't Give Up on Us
+Don't Go
+Don't Say No
+Don't Want to Live Without You
+Down on Love
+DRM Protected 4Play Tracks
+Easy to Fall
+Edge of the Moment
+Egde of the Blade
+Elmo's Theme
+Encore
+End Credits
+Every Generation
+Face to Face
+Faith in the Heartland
+Feelin' That Way Too
+Festival Dance
+Fillmore Boogie
+(Fireworks)
+Flesh Wound
+Fool If You Love Him
+For You
+Forever in Blue
+Generations EPK
+Give Me a Sign
+Give My Life for Love
+Going Down Alone
+Gone Crazy
+Good Morning Girl
+Good Times
+Growing Up the Hard Way
+Guitar Interlude
+Guitar Interlude 2
+Guitar Solo 1
+Guitar Solo (Neal Schon)|Guitar Solo
+Hand on My Heart
+Happy Hour With Al
+Happy to Give
+Hard to Let It Go
+Heart Turns to Stone
+Hearts Turn
+Here We Are
+Hold On, I'm Coming
+Holdin On
+Hole in My Soul
+Homemade Love
+Hot Blooded/Urgent
+Human Feel
+Hustler
+I Can Breathe
+I Can See It in Your Eyes
+I Can't Give Up
+I Don't Want to Go Without You
+I Got a Reason
+I Have Waided So Long
+I Have Waited So Long
+I Keep Hoping
+I Need You
+I Wanna Know
+I Wanna Know What Love Is
+I Want to Know What Is
+I Want You II
+I Would Find You
+If He Should Break Your Heart
+I'll Be Home Tonight
+I'll Fight for You
+I'll Get Even With You|I'll Get Even With You (aka Low Blow)
+I'm Cryin'
+I'm Gonna Leave You
+I'm Gonna Move to the Outskirts of Town
+I'm Not That Way
+In My Lonely Feeling
+In Self-Defense
+Inside Information
+Instrumental
+Intermission
+Into Your Arms
+It Could Have Been You
+It's Just the Rain
+I've Been Waiting
+Jailhouse Rock
+Jealous Lover
+Johnathan Cain Keyboard Instrumental
+Jonathan Cain|Jonathan Cain (keyboard solo)|Jonathan Cain (piano solo)
+Jonathan Cain Keyboards
+Jonathan Cain on Keys
+Juke Box Hero vs DJ Hero|Juke Box Hero vs DJ Hero (2P)
+Juke Box Hero - Whole Lotta Love
+Just Between You and Me
+Karma
+Kiss Me Softly
+Knockout Power
+Knowing That You Love Me
+Lady Luck
+Lay It Down
+Let It Rain
+Let It Take You Back
+Liberty
+Life Rolls On
+Lifetime of Dreams
+Like a Sunshower
+Little Girl
+Live and Breathe
+Live to Love Again
+Livin' to Do
+Living in a Dream
+Lonely
+Lonely Children
+Long Long Way
+Long Way From Home
+Louanne
+Love Has Taken Its Toll
+Love Hurts
+Love Maker
+Love on the Telephone|Love on the Telephone (aka Slip Away)
+Love So Much Better
+Loved by You
+Lowdown And Dirty
+Majestic
+Midnight Blue
+Midnight Dreamer
+Moment of Truth
+Moon Theme
+Mountain Of Love
+Natural Thing
+Neal Schon on Guitar
+Neal Schon (Sakura Sakura)|Neal Schon
+Neal Schon Shreds
+Never Too Late
+Never Walk Away
+Nickel and Dime
+No Hiding Place
+No More Lies
+Not Fade Away
+Nothin' Comes Close
+O Canada
+Oh Sherrie
+On a Saturday Nite
+Once You Love Somebody
+One More
+Only Heaven Knows
+Only Solutions
+Out of Harms Way
+Out of the Blue
+Out the Concrete
+Overall Junction
+Overture
+People
+People and Places
+People Get Ready
+Piano Interlude
+Pirates of the Caribbean
+Positive Touch
+Prisoner of Love
+Program Start
+Quiero saber que es el amor
+Rain
+Raised on Radio|Raised on Radio (incl. bass & drum solo)
+Ready
+Ready For The Rain
+Ready or Not
+Real World
+Remember Me
+Resonate
+Rev on the Red Line|Rev on the Red Line (aka Go Down)
+Ritual
+Road Runner|Roadrunner
+Rockin' in the Free World
+Running the Risk
+Safe In My Heart
+Sandcastles
+Saturday Night
+Save Me
+Seventeen
+She's a Mystery
+She's Too Tough
+Show Me
+Signs of Life
+Sing a Song for You
+Sky Light
+Snow Theme
+Someday Soon
+Someone
+Somethin' to Hide|Something to Hide
+Soul Doctor
+Spaceman
+Spellbinder
+Star Spangled Banner
+Star Spangled Banner, Pt. 1
+Star Spangled Banner, Pt. 2
+State of Confusion
+Steve Smith (drum solo)|Steve Smith|Drum Solo (Steve Smith)
+Steve Smith Drums
+Steve Smith on Drums
+Still Believe in Love
+Still She Cries
+Storm
+Stranger in My Own House
+Street Thunder
+Strung Out
+Sweet and Simple
+Sweet Little Angel Baby
+Take Me to Your Leader
+Take One Guitar
+Talk
+Talk 1
+Talk 2
+Talk 3
+Talk 4
+Talk 5
+Talk 6
+Talk 7
+Tantra
+That's All Right
+The Album
+The Beat of My Heart
+the best of
+The Eyes of a Woman
+The Hoofer - Spooky Tooth
+The Journey (Revelation)|The Journey
+The Modern Day|The Modern Day (aka If I Don't Have You)
+The Place in Your Heart
+The Pride of the Family
+The Rape
+The Time
+The Tracks
+The Way We Used to Be
+To Be Alive Again
+To Make Some Music|To Make Some Music (#2)
+To Play Some Music
+To Whom It May Concern
+Together We Run
+Tonight
+Too Far Gone
+Tooth and Nail|Зубы на полку
+Topaz
+Tramontane
+Trial by Fire
+Trouble
+Troubled Child
+Turn Around in Tokyo
+Turn Down the World Tonight
+Turning Back the Time
+Two Different Worlds
+Under the Gun
+United We Stand
+Unknown Fusion Track
+Until I Make You Mine
+Unusual Heat
+Venus
+Voodoo Child (Slight Return)|Voodoo Child
+Voodoo Chile
+Waiting
+Waiting For Like A Girl Like You
+Walkin' Away From the Edge
+Want to Know What Love Is
+War With the World
+We Will Meet Again
+Weel in the Sky
+What I Needed
+What It Takes to Win
+When I Think of You
+When the Heart Turns to Stone
+When the Love Has Gone
+When the Night Comes Down
+When You're Alone (It Ain't Easy)|When You're Alone
+Where Did I Lose Your Love
+Why Can't This Night Go on Forever
+Wildest Dream
+With a Tear
+With Heaven on Our Side
+With Your Love
+Woman Oh Woman
+Women
+World Gone Wild
+You Got the Best of Me
+Your Little Girl
+You're All I Am
+You're My Girl
+Zalia
+Искам да зная, какво е любовта

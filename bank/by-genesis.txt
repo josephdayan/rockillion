@@ -1,0 +1,501 @@
+prompt: Name a song by Genesis.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Land of Confusion
+Invisible Touch|Invisble Touch
+Mama|Mama (longer Mama UltraTraxx RMX)|Mama (work in progress)
+I Can't Dance|I Can't Dance (Sander & Salerno reinterpretation)
+Follow You Follow Me|Follow Me, Follow You
+That's All
+[2]
+Tonight, Tonight, Tonight
+Throwing It All Away|Throwing It All Way
+No Son of Mine
+Firth of Fifth|Fifth of Fifth
+The Musical Box|The Musical Box (closing section)|Musical Box|The Musical Box (ending)|(cuts in) Musical Box|Musical Box (closing section)|The Musical Box (closing)|The Musical Box (cut)|The Musical Box (start cut-off)
+Supper's Ready|Supper's Ready (spliced)
+Hold On My Heart
+I Know What I Like|I Know What I Like (In Your Wardrobe)
+Watcher of the Skies|Watcher of the Skies (cuts in)|Watchers of the Skies
+Los Endos
+Abacab
+The Carpet Crawlers|Carpet Crawlers|The Carpet Crawler|The Carpet Crawlers (cut)
+Afterglow
+The Knife
+Misunderstanding|Misunderstanding (video)
+The Lamb Lies Down on Broadway|(cuts in) The Lamb Lies Down on Broadway|The Lamb Lies Down on Broadway (start cut-off)
+Duchess
+Turn It On Again
+[3]
+In Too Deep
+Domino
+Dancing With the Moonlit Knight|Dancing With the Moonlight Knight|Dancing With the Moonlit Knight (different ending #1)|Dancing With the Moonlit Knight (different ending #2)|Dancing With the Moonlit Knight (opening section)
+Man on the Corner|Man on a Corner
+Dance on a Volcano
+In the Cage
+The Cinema Show|Cinema Show|Cinema Show (cut)|The Cinema Show (incomplete)
+Home by the Sea
+Deep in the Motherlode|Deep in the Motherload
+Congo
+Squonk
+Keep It Dark|Keep it Dark (video)
+Ripples
+The Silent Sun|Silent Sun
+Drum Duet
+Behind the Lines
+The Return of the Giant Hogweed|Return of the Giant Hogweed
+One for the Vine|One for the Wine
+Fly on a Windshield
+Paperlate
+The Lady Lies
+Eleventh Earl of Mar
+Many Too Many
+Your Own Special Way
+Cuckoo Cocoon|Cuckoo Cocoon I|Cuckoo Cocoon II|Cuckoo Cuckoon
+The Fountain of Salmacis|Fountain of Salmacis|The Fontaine of Salmacis
+Anyway|Anyway (cut)
+Counting Out Time|Counting Out Time (first two thirds, different bass line and effects)
+The Waiting Room|The Waiting Room (Evil Jam)|The Waiting Room (continued)
+The Grand Parade of Lifeless Packaging
+Conversations With 2 Stools|Conversation With 2 Stools
+Entangled
+Broadway Melody of 1974
+Hairless Heart
+Lilywhite Lilith|Lily White Lilith|Liliwhite Lillith|Lilliwhite Lilith
+Back in N.Y.C.
+In the Rapids|In the Rapids (first half)|In the Rapids (last half)|In the Rapids (last two thirds)|In the Rapids (last two thirds, v2)|In the Rapids I|In the Rapids II
+Riding the Scree
+Second Home by the Sea
+The Brazilian|Brazilian
+The Light Dies Down on Broadway|The Light Lies Down on Broadway|Light Dies Down on Broadway
+Silent Sorrow in Empty Boats|Silent Sorrows in Empty Boats
+The Chamber of 32 Doors|Chamber of 32 Doors|Chamber of 32 Doors (cuts in)
+The Lamia|(cuts in) The Lamia
+Here Comes the Supernatural Anaesthetist
+[5]
+Get 'Em Out by Friday
+[4]
+11th Earl of Mar
+5 Rivers Story
+7/8
+A Combination of Elements, a Collection of Expressions
+A Groovy Kind of Love
+A Humourous Story
+A Place to Call My Own
+A Trick of the Tail
+A Winter's Tale
+After the Light
+After the Ordeal|After the Ordeal (first half)|After the Ordeal (first third)
+Aftertime
+Ahmet Ertegun Adding Input
+Aisle of Empty
+Aisle of Plenty
+Alien Afternoon
+All in a Mouse's Night|All in the Mouse's Night
+Alone Tonight
+Am I Very Wrong?
+American Bands
+Another Record
+Antechamber
+Anything Now
+Anything She Does
+Audience Ambience
+Audience Cheering
+Audience Participation Time
+Back in New York City
+Back in New York City I
+Back in New York City II
+Back in N.Y. C. (two different cuts)|Back in N.Y. C.
+Back in the Cage
+Back in the Dressing Room
+Ballad of Big
+Band introducing
+Band Intros
+Banjo Man
+Bataclan, France 1973
+Behind the Lines, Part 2
+Behind the Scenes - Land of Confusion
+Being Social
+Beloved Summer (It's Yourself)|Beloved Summer
+Blood on the Rooftops
+Britannia Story
+British Biscuit
+Broadway Melody of 1975
+Broadway's Genesi
+Build Me a Mountain
+Burning Rope
+Bye Bye Johnny
+Calling All Stations
+Calling All Stations EPK 1997
+Can-Utility and the Coastliners
+Carpet Crawler 99
+Carpet Crawlers 1999|The Carpet Crawlers 1999
+Chat - A Bloody Stupid Story
+Chat - A Silly Story
+Chat - Good Evening
+Chat - Hospital Radio
+Chat - Myrtle the Mermaid
+Chat - Something From Our New Record
+Chat - The Mouse
+Cheese and Onion Crisp Man Story
+Chester Thompson
+Chunkey (Me & Virgil)|Chunkey
+Come Rain or Shine (documentary)|Come Rain or Shine
+Commercial Block
+Conclusion to Supper's Ready
+Cul-de-sac
+Dance With the Moonlit Knight
+Dancing in the Moonlit Knight (opening section)|Dancing in the Moonlit Knight
+Dancing Out With the Moonlit Knight
+Dancing With a Moonlit Night
+Dancing With the Moonlight Night
+Daryl Steurmer
+Deja Vu
+Deleted Scenes: Did You Do Your Homework?
+Do the Neurotic
+Dodo|Do Do
+Dodo, Lurker
+Domino - I. In the Glow of the Night
+Domino - II. The Last Domino
+Domino, Part 1
+Domino, Part 1: In the Glow of the Night
+Domino, Part 2
+Domino, Part 2: The Last Domino
+Domino: Part One: In the Glow of the Night - Part Two: The Last Domino
+Domino - Parts 1 & 2
+Domino, Parts 1 & 2: In the Glow of the Night - The Last Domino|Domino, Parts 1: In the Glow of the Night & 2: The Last Domino
+Don (Like It or Not)|Don
+(Don't Be) Touchy|Touchy
+Down and Out
+Dramatic Sketch
+Dreaming While You Sleep|Dreamin' While You Sleep
+Driving the Last Spike
+Duke
+Dukes
+Duke's End
+Duke's Travels|Duke's Travels (cut)
+Dusk
+Early Arrival
+Empty Sorrow
+Epic (A Place to Call My Own)|Epic
+Evidence of Autumn
+Evil Jam, Part Two
+Extra: Acoustic 'Ripples'
+Extra: Bring the Pitch Down Like Elton
+Extra: Counting the Bars to 'Heart'
+Extra: From 'G' to 'G' on 'Firth'
+Extra: How Does 'Duke's End' End?
+Extra: Invisible Key
+Extra: Mike Wants Phil's 'Feel' on Drums
+Extra: Minimal 'Confusion'
+Extra: Not a Period Piece
+Extra: Phil, Tony & Mike, and Phil & Mike?
+Extra: Plugged In. Turned On. On the Edge
+Extra: Singing Along
+Extra: The Drum Duet
+Extra: 'Throwing It All' Down
+Extra: Time to 'Dance'
+Extra: Tony Changed His Mind
+Extra: We Need More Lights!
+Extra: We're Gonna Take It Up a Little Bit
+Extra: Working on 'Home'
+Extras: World Tour Programme 1981
+Fading Lights|Fading Light
+Feeding the Fire
+Finishing a Record
+Fireside Song
+Firth of Fifth, I Know What I Like
+Five Rivers Story
+For Absent Friends
+For Present Friend
+Forecasting Songs
+Fountain of Salmacis, Part 1
+Fountain of Salmacis, Part 2
+Fragments of Supper's Ready
+French TV 1974
+Frustration
+Genesis Tour Programme 1982 (stills gallery)|Genesis Tour Programme 1982
+German Festival Programme 1978 (Stills Gallery)|German Festival Programme 1978
+Go West Young Man|Go West Young Man (In the Motherlode)
+Going Out to Get You
+Good Evening Everybody!!
+Guide Vocal
+Hair on the Arms and Legs
+Happy the Man
+Harlequin
+Harold the Barrel
+Harry's Robbery Story
+Hearts on Fire
+Heathaze
+Henry & Cynthia Story
+Henry Story
+Hesitation
+Hey!
+Hidden in the World of Dawn
+Hogweed
+Horizons
+I Can't Circulate
+I Can't Dance 12″
+I Got Sunshine
+I Know What I Like #1
+I Know What I Like #2
+I'd Rather Be You
+If That's What You Need
+Illegal Alien
+Image Blown Out
+Improvisation
+In Hiding
+In Limbo
+In That Quiet Earth
+In The Beginning
+In the Cage, Cinema Show, Duke's Travels, Afterglow
+In the Dressing Room
+In the Glow of the Night
+In the Wilderness
+Inside
+Inside and Out
+Inspiration Story
+Interlude
+Invisible Touch 12″
+Is Touring Rigorous
+It
+It's Gonna Get Better
+It's Yourself
+Jangley (You Might Recall)|Jangley
+Japanese Tour Programme 1978 (Stills Gallery)|Japanese Tour Programme 1978
+Jerusalem Boogie
+Jesus He Knows Me|Jesus He Knows
+Just a Job to Do
+Knebworth Programme 1978 (stills gallery)|Knebworth Programme 1978
+Knebworth Tour Programme 1978 (Stills Gallery)|Knebworth Tour Programme 1978
+Know What I Like (In Your Wardrobe)|Know What I Like
+Lamb Lies Down
+Land of Confusion 12″
+Legends
+Let Us Now Make Love
+Like It or Not
+Live at the Lyceum London 1980
+Live Presentations Coming to Fruition
+Living Forever
+Living in America
+llegal Alien
+Lonely Man (Man on the Corner)|Lonely Man
+Looking for Someone
+Lover's Leap
+Lurker
+Mad Man Moon
+Mama Tour Programme 1983/4 (stills gallery)|Mama Tour Programme 1983/4
+Man of Our Times
+Manipulation
+Match of the Day
+MC
+Me and Sarah Jane|Me & Sara Jane
+Me and Virgil
+Megamix, Part 1
+Megamix, Part 2
+Melody
+Mike talking
+More Fool Me|More Fool Me (conclusion)|More Fool Me (cuts in)
+Myrtle the Mermaid
+Naminanu
+Nationwide (No Reply at All)|Nationwide
+Never a Time
+No Admittance 1992
+No Fool
+No Reply at All
+Not About Us
+Nowhere Else to Turn
+Odd (Keep It Dark)|Odd
+OGWT - Rock Around the Clock 1986
+Old Michael Story|The Story Old Michael
+On the Shoreline
+On the Trail of the One Eyed Hound
+One Day
+One Eyed Hound
+One for the Vine, Part 1
+One for the Vine, Part 2
+One Man's Fool
+Open Door
+Opening
+Pacidy
+Papa He Said
+Patricia|Patricia... (Oh, So Young...)
+Peter Gabriel Talks
+Peter Talking
+Phil talking
+Phil Tells a Story
+Phil's Story: Romeo and Juliet
+Phil's Theme
+Phret
+Pigeons
+Please Don't Ask
+Portamento
+Producing a Lot of Music Rather Quickly
+Provocation
+Radio Outtroduction
+Radio Presentation
+Rael Spricht
+Rael Spricht 2
+Rael Story I
+Rael Story II
+Rael Story III
+Rael's Story
+Rael's Story, Part 1
+Rael's Story, Part 2
+Raven|The Raven
+Ravine|The Ravine
+Reply all
+Resignation
+Ride the Scree
+Riding the Scree - Part 1
+Riding the Scree - Part 2
+Ripples, Part 1
+Ripples, Part 2
+River Story
+Rivers Story
+Robbery, Assault and Battery|Robbery, Assault and Battery (video)
+Rome, Italy - Piper Club 1972
+Romeo and Juliet Story
+Romeo Story
+Run Out of Time
+Say It's Alright Joe
+Scenes From a Night's Dream
+Sea Bee
+Sectioned
+Segment Break
+Seven Stones
+She Is Beautiful
+Shepherd|The Shepherd
+Shepperton Studios, Italian TV 1973
+Shipwrecked
+Sign Your Life Away
+Silver Rainbow
+Since I Lost You
+Six of the Best Programme 1982 (stills gallery)|Six of the Best Programme 1982
+Slipperman
+Slippermen
+Slippertime
+Small Talk
+Snowbound
+Solsbury Hill
+Some In-Betweens
+"Some in Betweens Phil...″
+Spike (Me & Sarah Jane)|Spike
+Stagnation
+Steve talking
+Story
+Story of Albert
+Story of Britannia
+Story of Five Dead Bodies
+Story of Five Rivers
+Story of Old Michael
+Story of Rael, Part 2|The Story of Rael, Part 2
+Story of Rael Part 3
+Story of Romeo and Juliet|The Story of Romeo and Juliet
+Story of Two Characters
+Story of Two Ladies
+Students of Music
+Studio Improvisation #1
+Studio Improvisation #2
+Sub (Submarine)|Sub
+Submarine
+Sum of the Parts
+Supper's Ready: Lover's Leap
+Supper's Ready, Part 1
+Supper's Ready, Part 2
+Supper's Ready: Willow Farm
+Taking It All Too Hard|Takin' It All Too Hard
+Talk
+Talking It All Too Hard
+Tell Me Why
+That's Me
+The Album Cover Idea
+The Battle of Epping Forest|Battle of Epping Forest
+The Carpet Crawl|Carpet Crawl
+The Cinema Show #1
+The Cinema Show #2
+The Cinema Show #3
+The Cinema Show in That Quiet Earth
+The Colony of Slippermen|The Colony of Slipperman|The Colony of the Slippermen
+The Colony of Slippermen, Part 1: Arrival
+The Conqueror
+The Day the Light Went Out
+The Dividing Line
+The Drum Thing
+The Fountain of Salmacas, Part 1
+The Fountain of Salmacas, Part 2
+The Gorge
+The Knife, Part 1
+The Knife, Part 2
+The Lamb Lies On Broadway／The Musical Box (Closing Section)|The Lamb Lies On Broadway／The Musical Box
+The Last Domino
+The Last Time
+The Lies Dies Down on Broadway
+The Light
+The Magic of Time
+The Mystery of the Flannan Isle Lighthouse
+The Nick and Michael Sketch
+The Roadie's Smoke Story
+The Serpent
+The Session
+The Situation With Brand X
+The Story of Harry
+The Story of Henry and Cynthia|Story of Henry and Cynthia
+The Story of Myrtle
+The Story of Rael|Story of Rael
+The Story of Rael I (small bit)|The Story of Rael I
+The Story of Rael II
+The Story of Rael III
+The Story of Rael, Part 1|Story of Rael, Part 1
+The Story of Rael, Part I
+The Story of Rael, Part II
+The Story of the Stolen Guitars
+The Supernatural Anaesthetist
+The Supernatural Anesthetist
+The Waiting Room, Part 1
+The Waiting Room, Part 2
+Then There Were Three the First Album Without Steve Hackett
+There Must Be Some Other Way
+Three Dates With Genesis
+Three Dates With Genesis 1978
+Time Table
+Tonight Tonight
+Tonight, Tonight, Tonight 12″
+Tour Programme 1986 Gallery
+Touring
+Try a Little Sadness
+Twilight
+Twilight Alehouse
+Two Hearts
+Two Rags We Have With Us
+UK Tour Programme 1992 Gallery
+Uncertain Weather
+Undercount
+Undertow
+Unjangled
+'Unquiet Slumbers for the Sleepers...
+Unquiet Slumbers for the Sleepers in That Quiet Earth
+Vancouver
+Visible Touch 1986
+Visions of Angels
+Vocal 3/4 (Naminanu)|Vocal 3/4
+Walk On
+Way of the World|The Way of the World
+Westside (Another Record)|Westside
+Where Sour Turns Sweet
+Where the Sour Turns to Sweet|When the Sour Turns to Sweet
+White Mountain|White Mountain (spliced)
+'White Rocks' Premiere Programme 1977 (Stills Gallery)|'White Rocks' Premiere Programme 1977
+Who Dunnit?|Whodunnit
+Wierdsynth (Who Dunnit?)|Wierdsynth
+Willow Farm
+Window|The Window
+World Tour Programme 1977
+World Tour Programme 1980
+World Tour Programme 1981 (stills gallery)|World Tour Programme 1981
+Wot Gorilla?
+You Might Recall
+You Really Got Me

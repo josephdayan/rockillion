@@ -1,0 +1,16 @@
+prompt: Name a song on Bat Out of Hell, The Stranger or Darkness on the Edge of Town.
+note: Meat Loaf 1977, Billy Joel 1977, Bruce Springsteen 1978.
+kind: title
+group: songs
+source: original track listings
+rejects: Piano Man; Uptown Girl; Born to Run; I'd Do Anything for Love (But I Won't Do That); Dancing in the Dark; Thunder Road; New York State of Mind; My Life; Dead Ringer for Love; Hungry Heart; Because the Night; Big Shot
+[1]
+Bat Out of Hell; Just the Way You Are; Paradise by the Dashboard Light; Vienna; Badlands
+[2]
+Two Out of Three Ain't Bad; Movin' Out (Anthony's Song)|Movin' Out|Anthony's Song; Only the Good Die Young; She's Always a Woman; Scenes From an Italian Restaurant; The Promised Land; Prove It All Night; Darkness on the Edge of Town
+[3]
+The Stranger; You Took the Words Right Out of My Mouth (Hot Summer Night)|You Took the Words Right Out of My Mouth|Hot Summer Night; Racing in the Street; Candy's Room; Adam Raised a Cain; Heaven Can Wait; For Crying Out Loud; Everybody Has a Dream
+[4]
+All Revved Up With No Place to Go|All Revved Up; Get It Right the First Time; Something in the Night; Factory
+[5]
+Streets of Fire

@@ -1,0 +1,768 @@
+prompt: Name a song by INXS, Midnight Oil, Men at Work or Crowded House.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Down Under|Down Under (Dr. Rude's Power Hour RMX)|Down Under (extract)|Down Under (fade)
+Don't Dream It's Over|Do Not Dream It's Over|Don't Dream It's Over (Dallas, TX)|Don't Drean It's Over
+Beds Are Burning|Beds Are Burning (encore)
+Need You Tonight|Need You Tonight (Ben Liebrand)|Need You Tonight (Eva Gina rework)|Need You Tonight (Framewerk's Manhattan rewerk)|Need You Tonight (mash up)|Need You Tonight (video)
+Weather With You
+Never Tear Us Apart|Never Tear Us Apart (Jools Holland)|Never Tear Us Appart|Never Tears Us Apart
+Who Can It Be Now?
+New Sensation|New Sensation (Nick 7″)
+[2]
+Suicide Blonde|Suicide Blond|Suicide Blonde (video)|Suidide Blonde
+Original Sin|Original Sin (Epic Adventure)|The Original Sin
+What You Need
+Listen Like Thieves|Listen Like Thevies
+Devil Inside
+Precious Heart
+Blue Sky Mine
+World Where You Live|World Where You Live (Austin, TX)
+Mystify|Mystify (video)
+Overkill
+Something So Strong|Something So Strong (Calgary, AB)
+Bitter Tears
+It's Only Natural|It's Only Natural (Seattle, WA)
+Disappear
+Into Temptation
+Four Seasons in One Day|Four Seasons In One Day (Nashville, TN)
+The One Thing|The One Thing (Wanda Beach Double J Concert)
+When You Come|When You Come (Nashville, TN)
+Mean to Me|Mean To Me (Chicago, IL)
+By My Side
+Distant Sun|Distant Sun (Saratoga, CA)
+Private Universe|Private Universe (Denver, CO)
+I'm So Crazy
+Fall at Your Feet|Fall At Your Feet (Dallas, TX)|Fall at Your Feet II
+[3]
+The Dead Heart|Dead Heart
+Locked Out|Locked Out (Dallas, TX)
+Chocolate Cake|Chocolate Cake (Apple Valley, MN)
+Elegantly Wasted|Elegantly Wasted (Shagsonic dub)
+Don't Change
+Better Be Home Soon|Better Be Home Soon (Seattle, WA)
+Truganini
+Taste It|Taste It (Top of the Pops)
+The Gift
+Sister Madly|Sister Madley|Sister Madly (Newcastle UK 2.3.92)
+Warakurna
+Just Keep Walking
+Hole in the River|Hole In The River (San Diego, CA)
+Beautiful Girl
+There Goes God|There Goes God (Dallas, TX)
+Read About It
+Heaven Sent
+King of the Mountain
+My Country
+Mediate
+Pineapple Head|Pineapple Head (Denver, CO)
+Not Enough Time|Not Enough Time (Barcelona LP fade)
+The Stairs
+Forgotten Years|Forgottern Years
+Guns in the Sky
+Shine Like It Does|Shine Like It Does (San Diego 23.8.88)
+The Loved One|The Unloved One
+Dreamworld|Dream World|Dreamworld (encore)
+Kick
+One of My Kind|One of My Kind (Rogue Traders Club Adventure)|One of My Kind (Rogue Traders dub)
+Short Memory
+Whispers and Moans|Whispers And Moans (Milwaukee, WI)
+Baby Don't Cry
+Sometimes
+Searching
+Fingers of Love|Fingers Of Love (Saratoga, CA)|The Fingers of Love
+Best of Both Worlds
+Hercules
+I Send a Message
+Italian Plastic|Italian Plastic (Calgary AB)
+Stand in Line
+This Time
+Now We're Getting Somewhere
+Recurring Dream|Recurring Dream (Newcastle Aus 20.3.92)
+Tall Trees
+Kiss the Dirt|Kiss the Dirt (Falling Down the Mountain)|Falling Down the Mountain (Kiss the Dirt)|Falling Down the Mountain
+Shining Star
+Dream On Black Girl|Dream On Black Girl (original Sin) (Roman Vincento's Rx cut)
+In My Command|In My Command (Atlanta, GA)
+I Feel Possessed|I Feel Posessed|I Feel Possessed (Austin, TX)
+Feeding Frenzy
+Only the Strong
+Sell My Soul
+To Look at You
+Everything Is Good for You
+Not the Girl You Think You Are|Not The Girl You Think You Are (Denver, CO)
+Burn for You
+Don't Wanna Be the One
+It's a Mistake
+US Forces
+[5]
+Power and the Passion
+[4]
+11th Revolution
+21st Century Human
+A Crocodile Cries
+A Holiday Message
+A Kind of Slow to Body Language
+A Sigh
+A Sunburnt Sky
+A Taste Of Something Divine|Taste of Something Divine
+AAF and Drums of Heaven
+Advance Australia Fair
+Afterglow
+Ain't Nothing Gonna Hold Me Down
+All Around
+All I Ask
+All That I Can Ever Own
+All the Voices
+All Those Years of Learning
+Amateur Night
+Amsterdam|Amsterdam (Denver, Co)
+...And the Band Played Waltzing Matilda
+Another Dimension
+Antarctica
+Anthem
+Any Day but Sunday
+Anyone Can Tell
+Anyone for Tennis?
+Aquarius
+Archer's Arrows
+Archer's Arrows/Hit The Road Jack (Vancouver, BC)|Archer's Arrows/Hit The Road Jack
+Arctic World
+Are the Only One to Make Me Cry
+Armistice Day
+As Sure as I Am
+Ashtar Speaks
+At the Time of Writing
+Back on Line
+Back on the Borderline
+Bakerman
+Bang the Drum
+Barbarian
+Barest Degree
+Basement Flat
+Batucada
+Be Good Johnny
+Be My Guest
+Beautiful Life
+Bedlam Bridge
+Beds Are Burning 119 BPM
+Been Away Too Long
+Before You Leave
+Begotten
+Behind the Scenes (documentary)|Behind the Scenes
+Bells and Horns in the Back of Beyond
+Better Things
+Beyond Australia
+Big Go Go
+Biting Bullets
+Black and White
+Black and White Boy
+Black Water, Blue Circle
+Black Water, White Circle
+Blackfella/Whitefella (Documentary)|Blackfella/Whitefella
+Block B
+Block E
+Blossom and Blood
+Blot
+Blue for You
+Blue Smoke
+Blurry Grass
+Body Language
+Born on the Bayou
+Born to Be Wild
+Bound to Rescue
+Brave Faces
+Breakaway
+Breaking My Back
+Bring on the Change
+Building Bridges
+Bullroarer
+Burnie
+Burnt Out Tree
+Bus to Bondi
+Bushfire
+Calling All Nations
+Can't Carry On
+Can't See Reason
+Capricornia
+Carolina Eu Te Amo
+Catch a Star
+Catherine Wheel
+Catherine Wheels
+Cemetery in My Mind
+Change the Date
+Channel 7 "Witness"
+Children on Parade
+Christmas Greeting
+Christmas Greeting #1
+Cigarettes & Cocaine
+Citizen Pain
+Cold Cold Change
+Comfortable Place on the Couch
+Coming Home
+Common Ground
+Communication
+Concrete
+Convent Girls
+Crazy|Crazy (Non LP B-Side)
+Credits
+Cut Your Roses Down
+Dancing on the Jetty
+Dark of Night
+Days of Rust
+Deeper Down
+Deepest Red
+Deliver Me
+Desert Man, Desert Woman
+Devilfish Shuffle
+Devil's Party
+Devlifish Shuffle
+Different World
+Discography
+Distance Across
+Do Wot You Do
+Doctor
+Documentary: INXS: The Very Best
+Does Anyone Here Understand My Girlfriend
+Doghead
+Don't Lose Your Head
+Don't Preach To Me
+Don't Stop Now|Don't Stop Now (Austin, TX)
+Down by the Sea
+Down Under 2005
+Dr. Heckyll & Mr. Jive
+Dr. Livingston
+Dr Livingstone
+Dream On
+Drop in the Ocean
+Drums of Heaven
+Dugald & The Barber (Ipswich 8.7.92)|Dugald & The Barber
+Dugald (Munich 12.12.92)|Dugald
+Dust
+E-Beat
+Earth and Sun and Moon
+Easy, Easy
+Eight Miles High
+Either Side of the World|Either Side Of The World (Vienna, VA)
+Elephants|Elephants (Nashville, TN)
+End Credits
+English Trees|English Trees (Nashville, TN)
+Ensemble
+Even a Child
+Even If|Even If (San Diego, CA)
+Everybody Wants U Tonight
+Everybody's Talkin'
+Everything
+Everything I Need
+Experiment
+Eye Contact
+Eyes Grow Heavy
+F-19
+Face the Change
+Face the Change/Burn for You
+Fade Away
+Fair Weather Ahead|Fairweather Ahead
+Faith in Each Other
+Fallin' Down
+Falling Dove|Falling Dove (Calgary, AB)
+Fame Is
+Farm
+Feeling Good (Moontan Double J Concert)|Feeling Good
+Fields Are Full of Your Kind
+Fire Will Keep Me Warm
+Firma Terror
+First Nation
+Flow Your Arms Around Me
+Follow
+Forget Who You Are (Sydney 18.2.97)|Forget Who You Are
+Four Susans in One Night (Frankfurt 10.12.93)|Four Susans in One Night
+Frank's Dark Past
+Freedom Deep
+Frontier... What Frontier
+Fuck 'Em (Brighton 7.7.92)|Fuck 'Em
+Full Moon, Dirty Hearts
+Full Moon, Dirty Hearts/Freedom Deep
+Funk Song #11
+Funk Song #9 (Working title of Same Direction)|Funk Song #9
+Further Discussion
+Future Shock
+Gadigal Land
+Gallery
+Ghost of the Roadhouse
+Girl on Fire
+Giving Up
+Glitch Baby Glitch|Glitch Baby Glitch (Power and the Passion dub)
+Go West
+God Lives Over the Road
+God's Top Ten
+Golden Age
+Golden Playpen
+Good + Bad Times|Bad Times Good
+Good Times
+Goodnight Everyone
+Got That Need
+Grabbing by the Handful
+Gravelrash
+Green Rose for George
+Gunbarrel Highway
+Hard Luck Story
+Harrisburg
+Head Over Heels
+Hear That Sound
+Heart Is Nowhere
+Heaven and Earth
+Heaven That I'm Making|Heaven That I'm Making (Apple Valley, MN)
+Help Is Coming
+Helpless Automation
+Helpless Automaton
+Helps Me Helps You
+Here Comes
+Here Comes II
+Here's a Note
+High Wire
+History Never Repeats
+Home
+Hope Is Coming
+Horizons
+Hot Girls
+How Will You Go
+How'm I Gonna Sleep
+Humans Try
+Hungry
+I Am in Love
+I Can See It in Your Eyes
+I Can't Keep Up With You
+I Changed My Mind
+I Don't Know You
+I Get Up
+I Got You|I Got You (Seattle, WA)
+I Like To
+I Love You Dawn
+I May Be Late
+I Need You Tonight
+I See Red
+I See You
+I Walk Away
+I Walk Away/History Never Repeats (Seattle, WA)|I Walk Away/History Never Repeats
+If Ned Kelly Was King
+I'm Back
+I'm Coming (Home)|I'm Coming
+I'm Just a Man
+I'm Only Looking
+I'm Over You
+I'm So Scared of Losing I Can't Compete
+I'm Still Here
+I'm the Cure
+Improvisation
+In Love With It All
+In My Living Room
+In the Lowlands|In The Lowlands (Victoria, BC)
+In the Rain
+In the Valley
+In Vain
+Inside Out|Inside Out (Nashville, TN)
+Instant Karma
+Instinct
+Instrumental
+Into My Life
+Irish Heartbeat
+Is It Now?
+Isolation|Isolation (Vienna, VA)
+It Ain't Easy
+It's Only Time
+Jackson
+Jan's Song
+Jesus Was a Man
+Jimmy Sharman's Boxers
+Johnson's Aeroplane
+Johnson's Airplane
+Jump in My Car
+Jumping
+Just a Man
+Just an A
+Just to Learn Again
+Kare Kare|Kare Kare (San Francisco, CA)
+Keep the Peace
+Keypunch Operator
+Kick World Tour Exclusive Band Footage
+Kids
+Kill Eye
+Kill the Pain
+Kingdom of Flaunt
+Kiss That Girl
+Knife's Edge
+Know the Difference
+Know Your Product
+Koala Sprint
+Kolele Mai
+Kosciusko
+Kosciuszko
+Koscuisko
+Lacavocal
+Land
+Land Down Under
+Land Downunder
+Last Frontier
+Lately
+Laying Down the Law
+Learn to Smile
+Learning to Smile
+Left Hand
+Lester|Lester (Dallas, TX)
+Lester Lives
+Let It Ride
+Life's Imitation
+Light the Planet
+Like It or Not
+Liz's Note (Newcastle Aus 20.3.92)|Liz's Note
+Locomotive Breath
+Long in Tooth
+Lookalikes (Milwaukee 19.9.91)|Lookalikes
+Loose Tongue
+Lost at Sea
+Lost Island
+Love Is (What I Say)|Love Is
+Love Isn't Hard at All
+Love Life
+Love Me Two Times
+Love This Life
+Love U Till the Day I Die
+Love You 'Til the Day I Die|Love You 'Til The Day I Die (Milwaukee, WI)
+Love You Till the Day I Die
+Loves on Sale
+Lucky Country
+Luritja Way
+Madman Propaganda
+Magic Piano
+Make It Better
+Make Your Own Peace
+Make Your Peace
+Man With Two Hearts
+Mansion in the Slums
+Many Rivers to Cross
+Maori Chant
+Maralinga
+Maria
+Mates (Glasgow 29.2.92)|Mates
+Meaning of the Song "Listen Like Thieves"
+Megamix
+Melting in the Sun
+Men and Women
+Message to My Girl|Message To My Girl (Victoria, BC)
+Middle Beast
+Midnight Oil: 1984
+Minutes to Midnight
+Mistify
+Mosquito March
+Mountains of Burma
+Move On
+Mr Entertainer
+Mr Tambourine Man
+My Friend Nick
+My Legs Are Gone
+My Telly's Gone Bung
+Nails in My Feet|Nails In My Feet (Denver, CO)
+Naked Flame
+Need You Tonight/Mediate
+Never Be the Same
+Never Been Born
+Never Let You Go
+Newsreel Babies
+Nick Baiting (Brighton 7.7.92)|Nick Baiting
+Nick's Clubbing (Newcastle UK 2.3.92)|Nick's Clubbing
+Nigel Mansell (Plymouth 17.7.92)|Nigel Mansell
+Night of Rebelion
+Night of Rebellion
+Night Song
+Nile Rodgers and Original Sin
+No Man's Land
+No Reaction
+No Restrictions
+No Sign of Yesterday
+No Time for Games
+Nobody Wants To
+Nobody's Child
+Nonsense of Course
+Not Even Close
+Not the Girl
+Nothing Lost — Nothing Gained
+Now or Never Land
+Now or Neverland
+Oblivion
+Oh Hi
+Old World New World
+On a Bus|On a Bus (Wanda Beach Double J Concert)
+On My Way
+On Songwriting
+On the Rocks
+One by One
+One Country
+One Step Ahead|One Step Ahead (Edmonton, AB)
+One Too Many Times
+One X One
+Only Way to Go Is Forwards
+Origins in Sydney
+Outbreak of Love
+Outside World
+Pale Blue Eyes
+Paul's Brady Bunch Theme
+People Are Like Suns
+People Just Love to Play With Words
+Perfect Strangers|Perfect Strangers (video)
+Phantim of the Opera
+Phantom of the Opera
+Photo Gallery
+Pictures
+Pieces of Change
+Planning the Event
+Play This Game
+Playing With Fire
+Pleace
+Please (You Got That...)|Please|Please (You Got That Need)
+Poets & Slaves
+Politics of Race
+Pour Le Monde|Pour Le Monde (Vancouver, BC)
+Powderworks
+Prehistoria
+Preparations (Ipswich 8.7.92)|Preparations
+"Press the Blue and Red Button"
+Pretty Vegas|Pretty Vegas (video)
+Pretzel Logic (Moontan Double J Concert)|Pretzel Logic
+Prodigal Son
+Profiteers
+Progress
+Proving Grounds
+Ptar Speaks
+Pub With No Beer
+Purple Light
+Put Down That Weapon|Put Down the Weapon
+Questions
+Questions/Heaven Sent
+Quinella Holiday
+Read All About It
+Real Life Woman
+Reasons (Moontan Double J Concert)|Reasons
+Reckless Ways (Moontan Double J Concert)|Reckless Ways
+Recording of "Same Direction"
+Red Indian
+Red Red Sun
+Redneck Wonderland
+Reef
+Remember Tonight
+Remember Who's Your Man
+Renaissance Man
+Return to Sender
+Reveille
+Rising Seas
+River Runs Red|The River Runs Red
+Rocky Racoon
+Roller Skating
+Run by Night
+Sacred Cow
+Safety Chain Blues
+Sail to You
+Salvation Jane
+Same Direction
+Saturday Sun|Saturday Sun (Seattle, WA)|Saturday Sun (music video)
+Say That Again|Say That Again (Atlanta, GA)
+Say Your Prayers
+Schwampy Moose
+Scrabble (Newcastle UK 2.3.92)|Scrabble
+Scratch
+Scream in Blue
+Section 5 (Bus to Bondi)|Section 5
+Section Five (Bus to Bondi)|Section Five
+Seeing Is Believing
+Send a Message
+Serge
+Settle Down My Boy
+Shake the Tree
+Shakers & Movers
+She Called Up
+She Goes On
+She Is Rising
+She's Not There
+Shine
+Shintaro|Shintaro (Non LP B-Side)
+Ships of Freedom
+Shipyards of New Zealand
+Show a Little Mercy
+Show Me (Cherry Baby)|Show Me
+Show Me the Way
+Show MW
+Silent House|Silent House (Austin, TX)
+Silent Night
+Simple Simon
+Sing Something
+Sins of Omission
+Six Knots
+Six Knotts/The One Thing
+Six Months in a Leaky Boat
+Skin Feeling|Skin Feeling (Bradford 9.7.92)
+Sleep
+Smath the Wobbleboard
+Smoking Gun
+Snakes and Ladders
+So Dramatic
+So You Want to Be a Rock 'n' Roll Star
+Some Greater Plan (For Claire)|Some Greater Plan
+Somebody's Trying to Tell Me Something
+Someone Else to Blame
+Soothe Me
+Soul Mistake
+Space Shuttle
+Spellbound
+Spirit of the Age
+Spirit of the Stairs
+Spooky Vibrations|Spooky Vibrations (Aberdeen 10.7.92)
+Spy of Love
+Stage rant
+Star of Hope
+Stare Me Out
+Stars of Warburton
+Start of Something
+Stay at Home
+Stay Young
+Still Life
+Strange Desire
+Strangeness and Charm
+Stranger Underneath Your Skin
+Studio Swing
+Sunny Afternoon
+Surfing With a Spoon
+Surf's Up Tonight
+Sweet as Sin
+Sweet Tooth
+Tail of a Comet
+Take Me Down Easy
+Tarkine
+Tears Are Bitter
+Teenage Summer
+Telefone
+Tell Me the Truth
+Terror Australia|Terror Australia (official video)
+That's What I Call Love
+The Album Title
+The Answer
+The Audience: From the Archival Outtakes
+The Band Played the Last Melody
+The Barka-Darling River
+The Burglar Song
+The Chicken Song
+The Day They Brought the House Down
+The Devil You Know
+The Great Gibber Plain
+The Harbour
+The Howl
+The Indian Song
+The Intriguer
+The Last of the Diggers
+The Letter
+The Longest Night
+The Making of Switch|The Making of Switch (video/documentary)
+The Messenger|Messenger
+The Other Side
+The Parting Glass
+The Queen (Leeds 6.3.92)|The Queen
+The Real Thing|Real Thing
+The Restauration of MO84
+The Same Language as Me
+The Sax Thing
+The Stabbing (Cambridge 6.3.92)|The Stabbing
+The Strangest Party (These Are the Times)|The Strangest Party|Strangest Party
+The Swing
+The Trap
+The Weeping Song
+Theatrical Trailer
+Think I'm Gonna Change
+Thirsty
+This Dream
+This Is Massive
+Three Sisters
+Throw Your Arms Around Me
+Tight
+Till The Money Runs Out|Till the Money Runs Out (non LP b-side)
+Time
+Time Immemorial
+Time to Heal
+Tin Legs and Tin Mines
+Tiny Daggers
+To the Ends of the Earth
+To the Island
+Together Alone
+Tombstone|Tombstone (San Francisco, CA)
+Tone Poem
+Too Good for This World
+Too Much Sunshine
+Touching the Untouchables
+Tour of Midnight Oil Exhibition
+Track
+Track Baby Track (documentary)|Track Baby Track
+Transit Lounge
+Treaty
+Tuganini
+Turn It Around
+Twice If You're Lucky|Twice If You're Lucky (Milwaukee, WI)
+Two Minutes of Silence
+Under the Overpass
+Undercover
+Underground
+Underneath the Colours
+Underwater
+Upstairs at My House
+Upstairs in My House
+Us
+Used and Abused
+Viking Juce
+Viking Juice
+Waiting to Be Free
+Walk on the Wild Side
+Walk Tall
+Walked Her Way Down
+Walking on the Pier
+Walking on the Spot
+We Are Not Afraid
+We Are the Vegetables
+We Are Thrown Together
+We Gotta Get Out of This Place
+We Resist
+Wealth Is Virtue
+Weather
+Weather With You/She Called Up (Los Angeles, CA)|Weather With You/She Called Up
+Wedding Cake Island
+"We're Rolling, It's 1985"
+Wharf Rat
+What Goes On
+What Would You Do?
+Whatever You Want
+What's So Funny About Peace
+(What's So Funny 'Bout) Peace, Love and Understanding|Peace, Love and Understanding|(What's So Funny About) Peace, Love and Understanding?
+When the Generals Talk
+Whether With You
+White Skin Black Heart
+Who Can Stand in the Way
+Who Pays the Price
+Whoah
+Wild Life
+Wildlife
+Wind in My Head
+Wishing Well
+Wishy Washy
+Won't Be Silent
+World That I See
+Worms (Munich 12.12.93)|Worms
+Wreckery Road
+Written in the Heart
+You Are the One to Make Me Cry
+You Can Touch
+You Got Me Wrong
+You May Not Be Released
+You Never Used to Cry
+You're Not the Girl You Think You Are
+You're So Crazy
+Zen Roxy
+ダウン･アンダー
+ノックは夜中に

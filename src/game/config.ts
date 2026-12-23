@@ -1,7 +1,10 @@
-/** Day one. Change this one line to (re)launch; everything else follows from it. */
-export const LAUNCH_DATE = '2026-12-19';
-/** How many past days the archive offers. */
-export const ARCHIVE_DAYS = 15;
+/**
+ * Day one of the plan in src/data/schedule.json. The game opened on 2026-12-19; the 30 days before
+ * that were made for the archive. Moving this date renumbers every saved game (see game/storage.ts).
+ */
+export const LAUNCH_DATE = '2026-11-19';
+/** How many past days the archive offers at most. */
+export const ARCHIVE_DAYS = 60;
 
 export const QUESTIONS_PER_DAY = 7;
 export const SECONDS_PER_QUESTION = 25;

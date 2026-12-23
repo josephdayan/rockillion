@@ -1,0 +1,496 @@
+prompt: Name a song by Ozzy Osbourne or Dio, away from Black Sabbath.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Crazy Train
+Holy Diver|Holy Diver (cont.)
+Mr. Crowley|Mr.Crowley
+Rainbow in the Dark|A Rainbow in the Dark
+No More Tears
+Mama, I'm Coming Home|Mama, I'm Comin' Home
+Bark at the Moon
+Dreamer
+[2]
+Suicide Solution|Sucide Solution
+Flying High Again|Flyin' High Again|Flying High Again (Vol. 1)|Flying High Again (Vol. 2)
+The Last in Line|Last in Line
+Paranoid|Paranoid (encore)
+I Don't Know
+Shot in the Dark
+We Rock
+I Don't Want to Change the World|I Don't Want Change the World
+Stand Up and Shout|Strand Up and Shout
+Over the Mountain
+Iron Man
+Rock 'N' Roll Children|Rock and Roll Children|Rock 'n' Roll Children (cont.)|Rock'n Roll Children|Rock'n'Roll Children
+Man on the Silver Mountain|The Man on the Silver Mountain|Man on the Sliver Mountain
+Heaven and Hell|Heaven and Hell (continued)
+Believer
+Goodbye to Romance|Goodbye to Romance (spliced)
+War Pigs|Wars Pigs
+Children of the Grave
+Steal Away (The Night)|Steal Away
+Straight Through the Heart
+Hungry for Heaven
+Revelation (Mother Earth)|Revelation
+King of Rock and Roll|King of Rock 'n' Roll|The King of Rock 'n' Roll
+Desire
+[3]
+Gets Me Through|Get Me Through
+Lord of the Last Day
+Mystery
+Perry Mason
+Miracle Man
+Shame on the Night|Shame on the Night (cont.)|Shame on the Night (ending)
+Road to Nowhere
+I Just Want You
+Long Live Rock 'n' Roll|Long Live Rock and Roll
+See You on the Other Side|See You on the Other Side (short)
+I Don't Wanna Stop
+All the Fools Sailed Away
+Changes|Changes (without Audience)
+Invisible
+The Ultimate Sin|Ultimate Sin
+Sweet Leaf|Sweetleaf
+So Tired
+Children of the Sea
+Don't Blame Me
+Hellraiser
+Living With the Enemy
+No Bone Movies
+Party With the Animals|Parety With the Animals
+Voodoo Dancer|Vodoo Dancer
+You Said It All
+Fever Dreams
+Like the Beat of a Heart|Like the Beat of the Heart
+One Night in the City
+Sacred Heart
+The Mob Rules|Mob Rules
+Caught in the Middle
+Dream Evil
+Gypsy
+Slow Down
+Thank God for the Bomb
+Time to Burn
+Hey Angel
+Diary of a Madman
+Black Sabbath
+Crazy Babies
+Evilution
+Fire in the Sky
+It's Only Rock 'n' Roll|It's Only Rock 'n' Roll (video)
+Killer of Giants
+Killing the Dragon|Killing Dragon
+Push|Push (Dio)
+Strange Highways
+Time After Time
+Close My Eyes Forever
+Evil Eyes
+Fairies Wear Boots|Faries Wear Boots
+Gates of Babylon
+Here's to You
+Hero
+I Could Have Been a Dreamer
+Jesus, Mary & the Holy Ghost
+Naked in the Rain
+Neon Knights
+Never Know Why
+Pictures of Matchstick Men
+[5]
+S.A.T.O.
+[4]
+11 Silver
+21st Century Schizoid Man
+A Thousand Shades
+After All (The Dead)|After All
+Aimee
+Aliens
+Alive
+All My Life
+All the Young Dudes
+Along Comes a Spider
+Annica
+Announcer Closing Credits
+Another Lie
+Another Lie - 2016 Remaster
+As Long as It's Not About Love
+A.V.H.
+Back on Earth
+Band Intros (Remastered) - Live|Band Intros - Live
+Bang Bang (You're Dead)|Bang Bang
+Before the Fall
+Behind the Scenes
+Behind the Scenes Footage
+Behind the Wall of Sleep
+Being the King
+Better in the Dark
+Between Two Hearts
+Big Sister
+Black
+Black Illusion
+Black Rain
+Black Skies
+Blizzard of Ozz Radio Advert
+Blood From a Stone
+Bloodbath in Paradise
+Blue Suede Shoes
+Bombers (Can Open Bomb Bays)|Bombers
+Born on the Sun
+Born to Be Wild
+Breaking All the Rules|Breakin' All the Rules
+Breathless
+Breathless - 2016 Remaster
+Bring Down the Rain
+Buried Alive
+Burried Alive
+Can You Hear Them?
+Carl Orff Carmina Burana
+Catch the Rainbow
+Center of Eternity
+Centre of Eternity
+Chalis
+Challis
+Challs
+Cheering
+Cheers For An Encore
+Children of the Sea (Remastered) - Live|Children of the Sea - Live
+Civilize the Universe
+Classic Songs
+Close My Eyes
+Cold Feet
+Countdown's Begun
+Crack Cocaine
+Credits
+Crucify
+Crucify the Dead
+Dairy of a Madman
+Darkside Blues
+Dead and Gone
+Death by Love
+Dee
+Degradation Rules
+Demon Alcohol
+Denial
+Devil's Daughter
+Different Approaches
+Diggin' Me Down
+Dinner With Ozzy And Friends (Video)|Dinner With Ozzy And Friends
+Discovery
+Dog, the Bounty Hunter
+Dont Talk 2 Strangers
+Don't Tell the Kids
+Don't Want to Be Your Hero
+Double Monday
+Draco Ignis
+Dream for Tomorrow
+Dream On
+Drum Solo (Remastered) - Live|Drum Solo - Live
+Drum Solo Simon
+Drum Solo (Tommy Aldridge)|Drum Solo
+Dying in America
+Ear in the Wal
+Eat Me
+Eat Your Heart Out
+Eat Your Heart Out - 2016 Remaster
+Egypt (The Chains Are On)|Egypt
+Egypt (The Chains Are On) - 2016 Remaster|Egypt - 2016 Remaster
+Electra
+Elf and Rainbow
+Encore: Ronnie Thanks His Fans
+End Credits
+Eriel
+Evil Eyes - 2016 Remaster
+Evil on Queen Street
+Evil Shuffle
+Evil Woman
+Faces in the Window
+Facing Hell
+Fallen Angels
+Fallen Angels - 2016 Remaster
+Fallend Angels
+Fantasy and Dreams
+Fearies Wear Boots
+Fearless
+Feed My Head|Feed My Heart
+Feels So Good to Be Bad
+Fire
+Firehead
+Flyin' High
+Fool Like You
+For Heavens Sake
+For Heaven's Sake 2000
+For What It's Worth
+Frustrated Yes I'm Hated
+Ghost Behind My Eyes
+Give Her the Gun
+Go Now
+God Hates Heavy Metal
+God Only Knows
+God Rest Ye Merry Gentlemen
+Gods of Rock n Roll
+Going Away
+Golden Rules
+Good Times
+Goodbye
+Guilty
+Guitar Solo Craig
+Guitar Solo (Remastered) - Live|Guitar Solo - Live
+Hand of the Enemy
+Hangin' With the Band
+Happy
+Happy Birthday, Ronnie
+Hating Keyboards
+Heaven and Hell Pt.1
+Heaven and Hell Pt.2
+Heaven and Hell Pt.3
+Heaven and Hell (Remastered) - Live|Heaven and Hell - Live
+Here for You
+Hey Stoopid
+Hide in the Rainbow
+Holiday Greetings From - Greeting #1
+Holiday Greetings From - Greeting #2
+Holiday Greetings From - Greeting #3
+Hollywood Black
+Holy Diver (Remastered) - Live|Holy Diver - Live
+Holy for Tonight
+Homeward
+How? (Benefitting Amnesty International)|How?
+Hungry for Heaven - 2016 Remaster
+Hunter of the Heart
+I
+I Ain't No Nice Guy
+I Am
+I Can't Save You
+I Don't Wanna Change the World
+I Know
+I Love You All
+I Speed at Night
+I Speed at Night - 2016 Remaster
+I Spy
+I Want It More
+I Won't Be Coming Home
+Immortal
+In Dreams
+In My Life|In My Life (Video)
+Inspiration and Imagination
+Institutional Man
+Iron Head
+Iron Man With Therapy?
+It's a Raid
+Jack's Land
+Jools meets the Prince of Darkness
+Jump the Moon
+Junkie
+Just Another Day
+Just Another Day - 2016 Remaster
+Kill the King
+King of Rock and Roll - 2016 Remaster
+Last in Line Incl. Temple of the King
+Latimer's Mercy
+Lay Your World on Me
+Led Clones
+Let It Die
+Let Me Hear You Scream
+Life Won't Wait
+Lightning Strikes
+Like the Beat of a Heart - 2016 Remaster
+Little Dolls
+Live Tracks
+Living the Lie
+Lock Up the Wolves
+Looking at Me, Looking at You
+Losing My Insanity
+Love Is All
+Love to Hate
+Magica
+Magica Reprise
+Magica Story|The Magica Story
+Magica Theme
+Making of "Let Me Hear You Scream"
+Making of "Scream"
+Mama I Am Coming Home Again
+Mask of the Great Deceiver
+Master of the Moon
+Masters of War
+Metal Will Never Die
+Mississippi Queen
+Mr. Darkness
+Mr. Tinkertrain
+Mrs J.
+My Eyes
+My Jekyll Doesn't Hide
+My Little Man
+My New Rock and Roll
+Mystery - 2016 Remaster
+Never
+Never Say Die
+N.I.B.
+Night Music
+Night People
+Nightmare
+No Easy Way Out
+No Escape From Now
+No Place for Angels
+Not Going Away
+Nothing Feels Right
+Now You See It (Now You Don't)|Now You See It
+Nowhere to Run (Vapor Trail)|Nowhere to Run
+O Fortuna
+Oh No the Bitch Won't Go
+Old L.A. Tonight
+One Foot in the Grave
+One More for the Road
+One More Night in the City
+One More Time
+One Night in the City - 2016 Remaster
+One of Those Days
+One Up the "B" Side
+One Up the B-Sides
+Opening
+Ordinary Man
+Otherworld
+Over Love
+Overlove
+Ozzy Introduces Black Sabbath
+Ozzy MC
+Ozzy on the Steve Wright Show
+Ozzy Osbourne
+Ozzy Speaks
+Ozzy Thanks the Fans
+Ozzy's Final Song 'Go Fucking Crazy for Me!'
+Ozzy's Thanks
+Pain
+Parasite
+Parry Mason
+Patient Number 9
+Philadelphia
+Photo Gallery
+Program Start
+Purple Haze
+Rainbow In the Dark (Remastered) - Live|Rainbow In the Dark - Live
+Reincarnation
+Rock and Roll|Rock 'n' Roll
+Rock 'n' Roll Children - 2016 Remaster
+"Rock 'N' Roll Children" Music Video
+Rock 'n' Roll Rebel|Rock and Roll Rebel
+Rocky Mountain Way
+RR
+Running Out If Time
+Running Out of Time
+Sabbath Bloody Sabbath
+Sacred Heart - 2016 Remaster
+Sacred Heart Tour Featurette
+Satisfaction
+Say Yeah Yeah
+Scary Little Green Men
+Scream
+Seasons Greetings From Ozzy Osbourne (greeting 1)|Seasons Greetings From Ozzy Osbourne|Seasons Greetings From Ozzy Osbourne (greeting 2)
+Secret Loser
+Shadow of the Wind
+Shake Your Head
+Shake Your Head Let's Go to Bed
+Shame On the Night (Remastered) - Live|Shame On the Night - Live
+Shivers
+Shock The Monkey (video)|Shock The Monkey
+Shock Wave
+Shoot Shoot
+Shoot Shoot - 2016 Remaster
+Sign of the Southern Cross|The Sign of the Southern Cross
+S.I.N.
+Sitting in a Dream
+Snowblind
+Something That I Never Had
+Soul Sucker
+Spiders
+Spiders in the Night
+Stage Shows, Pt. I
+Stage Shows, Pt. II
+Stand Up and Shout (Remastered) - Live|Stand Up and Shout - Live
+Stargazer
+Stars
+Starstruck
+Starstuck
+Stay Out of My Mind
+Stayin' Alive|Staying Alive
+Stealaway
+Stillborn
+Straight Through the Heart (Remastered) - Live|Straight Through the Heart - Live
+Straight to Hell
+Strange Concerts
+Suicide Solution/Guitar Solo (Randy Rhoads)|Suicide Solution/Guitar Solo
+Suicide Solution Reprised
+Sunset Superman
+Sunshine of Your Love
+Sympathy for the Devil
+Symptom of the Universe
+Take What You Want
+Talk, Pt.1
+Talk, Pt.2
+Talk, Pt.3
+Tarot Woman
+Tattooed Dancer
+Tattooed Dancer 2
+Temple of the King
+That I Never Had
+The Almighty Dollar
+The Chase
+The Code
+The Day
+The Devil Cried
+The End of the World
+The Eyes
+The Last in Line - 2016 Remaster
+The Liar
+The Man Who Would Be King
+The Prisoner of Paradise|Prisoner of Paradise
+The Urpney Song
+The War Song of the Urpneys
+The Wizard
+Therapy
+Thirty Years After Blizzard
+This Christmas Time
+This Is Your Life
+This Means War! (Iron Man)|This Means War!
+Throw Away Children
+Thunder Underground
+Time
+To Live for the King
+Today Is the End
+Tomorrow
+Tonight
+Tonite
+Too Far Gone
+Trap Door
+Turn to Stone
+Twinkle Twinkle Littel Star (piano Solo)|Twinkle Twinkle Littel Star
+Twisted
+Under the Graveyard
+Vertical Man
+Waiting for Darkness
+Wake the Dead
+Walk on Water
+We Rock - 2016 Remaster
+Welcome to My Nightmare
+What Cost War
+When a Woman Cries
+Whole Words Falling Down
+Whole World's Falling Down|The Whole World's Falling Down|Whole World's Fallin' Down
+Who's Fooling Who
+Why Are They Watching Me
+Wild One
+Woman
+Won't Be Coming Home|Won't Be Coming Home (S.I.N.)
+Working Class Hero
+Writing for Film
+Writing Riffs
+Yakety Yak
+You Can't Kill Rock and Roll
+You Know... Part 1
+You Looking at Me
+You Looking at Me Looking at You|You Lookin' at Me Lookin' at You
+You're No Different
+Zakk Wylde Solo, Pt. 1
+Zakk Wylde Solo, Pt. 2
+Zombie Stomp

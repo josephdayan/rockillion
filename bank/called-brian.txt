@@ -1,0 +1,899 @@
+prompt: Name a rock musician called Brian or Bryan.
+note: Stage name or real name. Full names, please.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Brian May|Brian Harold May|B. May
+Bryan Adams|B.Ādamss|Brian Guy Adams|Brian Adams|Bryan Guy Adams
+Brian Wilson|Brian Douglas Wilson|Wilson
+Brian Eno|Brian Peter George St. John le Baptiste de la Salle Eno|Brian Peter George Eno|B. Eno|Brian Echo|Eno
+Brian Jones|Lewis Brian Dawson Jones
+Bryan Ferry|B. Ferry|Brian Ferry
+Brian Johnson|Brian "Bronson" Johnson|Johnson|Brian "Spicoli" Johnson|Brian Mark Johnson
+Brian Molko
+[2]
+Brian Epstein
+Brian Cox|Prof. Brian Cox
+Bryan "Chas" Chandler|Chas Chandler|Bryan James Chandler
+Brian Kennedy|Brian Edward Patrick Kennedy
+Brian Downey|Brian Michael Downey
+Brian Baker
+Bryan "Brain" Mantia|Brain|Bryan Mantia|Brian "Brain" Mantia|Mantia, Brian "Brain"|Bryan Kei Mantia
+Brian Marshall
+Brian Bell
+Brian Bennett|Brian Benett|Brain Bennett|Brian Bennet|Brian Laurence Bennett|B. Bennett
+Brian Connolly|Brian Francis Connolly
+Brian Tichy|Brian Thomas Tichy
+Brian McFadden|Bryan McFadden|Brain McFadden
+Brian Howe
+Brian Setzer|Brain Setzer|Brian Setzer's|Brian Robert Setzer
+Brian Chase
+Brian Locking|Licorice Locking|The Lick
+Brian James|Bryan James
+Brian McGee
+Brian Davison|Davison
+Bryan MacLean
+Bryn Merrick
+[3]
+Brian Nash
+Brian Viglione
+Brian LeBarton|Brian Manuel Lebarton
+Bryan Hipp
+Brian Havens
+Brian Hicks
+Brian Karscig|Brian Joseph Karscig|Brian Karzcig
+Brian Robert Jones
+Brian Sutherland
+Brian Willett
+Bryan Keeling
+Brian Tatler|Brian Andrew Tatler
+Brian Yale
+Brian Fallon|Brian Michael Fallon
+Brian Doherty
+Brian Johnstone
+Brian Fair
+Brian Ritchie
+Brian Migdol
+Brian McMahan
+Brian Jelliman
+Bryan Bassett
+Bryan Gregory
+Brian Auger
+Brian Blade
+Brian O'Connor|Brian O'Conner
+Bryan Devendorf|Bryan Oliver Devendorf
+Bryan Garofalo
+Brian Weitz
+Brian Delaney
+Brian Hoffman
+Brian Steel
+Brian Switzer
+Brian Stephenson|Brian Daemon
+Bryan Sammis|Brian Sammis|Bryan James Sammis
+Brian Fanning
+Brian Greenway|Brian Gilbert Greenway
+Brian Kingsland|Brian Patrick Kingsland
+Brian Willoughby
+Brian Wheat
+Brian Calzini|Brian John Williams
+Bryan Hitt
+Brian Pittman
+Brian Garrett Eschbach
+Bryan Poole
+Brian Maurice|Brian Maurice Brummitt|Brian Brummitt|Brian Brummit
+Brian Ireland
+Bryan Beller
+Brian Hopper
+Brian Young
+Brian Montana
+Brian Cook
+Bryan Art|Brah Yhan, Brahyhan Art|Bryan Grant
+Brian Craddock
+Brian Glaze
+Brian Leiser|Brian Andrew Leiser
+Brian Pendleton
+Bryan Mills
+Brian Wolff
+Brian Dixon|Brian Jeffrey Dixon|Briann Dixon
+Brian Benoit
+Brian O'Donnell
+Brian Fairbairn
+Brian Roy Goble|Brian Wimpy Roy Goble
+Brian Faloon|Brian Falloon
+Brian Lane
+Brian Doerner
+Brian Medeiros
+Brian Chippendale
+Brian Liesegang
+Brian Doerksen|Acoustic Worship With Brian Doerksen|Brian Doerkson|Brian Doersken
+Bryan Josh
+Brian St. Clair
+Brian Perry
+Brian Vodinh
+Bryan Herweg
+Brian Barnes
+Brien O'Brien|Brien Clement
+Bryan Giles|Brian Giles
+Brian Warfield|Patrick Brian Warfield
+Brian Dick|Norman Brian Dick
+Brian West|Field
+Brian Vollmer
+Bryan Haring
+Brian Gibson|BPC Gibson
+Brian Cram|Brian Douglas Cram
+Brian Hayes
+Bryan Patrick
+Brian Scoggin
+Brian Harris
+Brian Patton
+Brian Gregg
+Bryan Bartley
+Brian Quinn
+Brian Ross
+Bryan Cumming
+Brian Godding|Brian Charles Godding
+Brian Carpenter
+Brian Burkheiser
+Bryan Kienlen
+Brian Aubert|Brian Nolan Kalei Aubert
+Brian Ray
+Brian Macdonald
+Brian McNeill|Brian MacNeill
+Brian McDermott
+Bryan Tolland
+Bryan Richie
+Brian McPhee
+Brian MacLeod|B. MacLeod|Brian McLeod
+Brian Brady
+Bryan De Leon
+Brian Blickle
+Bryn Haworth
+Brian Forsythe|Brian "Damage" Forsythe|Brian Jay Forsythe
+Brian Vermin|Brian McQuaid
+Brian Talbot
+Brian McManus
+Bryan Belleau
+Brian Balchack
+Brian Lepke
+Brian Borcherdt
+Brian Gulland
+Brian McAlpin
+Bryn B. Burrows
+Brian Redman|Brian "Brain" Redman
+Brian Vander Ark|Brian Underark|Brian VanderArk|Brian Van Der Ark|Brian Lee Vander Ark
+Brian Duke
+Brian Warren
+Brian Werner
+Brian McOmber
+Brian Grover
+Brian Larsen
+Brian Rasmussen|Brylle Rasmussen
+Brian Bethell
+Brian Hansen
+Bryan Ruppell
+Brian D'Addario
+Bryan McClure
+Brian Ansell
+Bryan Garris
+Brian Campbell
+Brian Robinson
+Brian Smith
+Brian Ashland
+Bryan Holland|Brian Tyler Holland
+Brian Canham
+Brian King
+Bryan Newman
+Brian Hardgroove|Mr.Hardgroove
+Brian Medley
+Brian Glascock
+Brian Grantham
+Brian Cole
+Bryan K. Christner|Bryan Keith Christner
+Bryan Torwalt
+Brian Flenniken
+Brian Hopp
+Bryan Greene
+Brian Rosenworcel
+Brian Harvey
+Brian Schmutz
+Brian Devoil
+Brian Hill
+Brian Reitzell|Brian Reizzel|Reitzell|Bryan Reitzell|Brian Reytzell|Brian Ritzell|Brian Reizzell|Brian Reitzel|Brian Lane Reitzell
+Brian Carman
+Brian Chatton
+Brian Cobbold
+Brian Taylor|Brian Tailor
+Brian McTernan
+Bryan Ottoson
+[5]
+Brian Robertson
+[4]
+Alex Van Schaaf|Brian Brings|Alexander Van Schaaf
+Amdeide|Brian Terhark
+B.A. Robertson|Brian Alexander Robertson
+BC Camplight|Brian Christinzio
+Big B|Bryan Mahoney
+BJ Cole|Brian John Cole|B. J. Cole
+Black Massith|Black Mass Prayer|The Black Mass Prayer
+Bongo Brungardt|Brian Brungardt
+Brain Wynn|Brian Wynn
+Brian|Brian Bastow|Brian Joo
+Brian Abrams
+Brian Adrian Koch
+Brian Ahern
+Brian Alan DeLaney
+Brian Alberts
+Brian Alexander|Brian Keruskin
+Brian Alien
+Brian Allen|Brian Raymond Allen
+Brian Altano
+Brian Alter
+Brian Andersen
+Brian Andrew Marek
+Brian Arthur
+Brian Atherton
+Brian B Benzine
+Brian Baliga
+Brian Banks
+Brian Barbaruolo
+Brian Barr
+Brian Bartus
+Brian Bateman
+Brian Batz
+Brian Beattie
+Brian Beckwith
+Brian Beggs
+Brian Beihl|Ben Beihl
+Brian Belshaw
+Brian Bendlin
+Brian Berman
+Brian Betancourt
+Brian Betzger
+Brian Bieber
+Brian "Biff" Desmond
+Brian Bisky
+Brian Blain
+Brian Blythe
+Brian "Bob" Fouts|"Iron" Bob Fouts
+Brian Boelman
+Brian Bolado
+Brian Bond|Brian Rapkin|Brian Eric Rapkin
+Brian Bonds
+Brian Bonini
+Brian Bonz
+Brian Borg
+Brian Bosse
+Brian Bowie
+Brian Brech
+Brian Breeze
+Brian Brewer
+Brian Bricklin
+Brian Broadt
+Brian Broussard
+Brian Bruno
+Brian Buchanan
+Brian Burke
+Brian Burnham
+Brian Burrows
+Brian Bush
+Brian Butcher|Brian Oakley Butcher
+Brian Butler
+Brian Byrne
+Brian Cadd|Brian George Cadd
+Brian Calcara
+Brian Calvert
+Brian Cameron
+Brian Campeau
+Brian Cantrell
+Brian Carley
+Brian Carlson
+Brian Carnes
+Brian Carroll|Brian Patrick Carroll|Buckethead
+Brian Case|Parish School
+Brian Casey|Brian D. Casey
+Brian Cassidy
+Brian Champ
+Brian Chapman
+Brian Christopher
+Brian Clancy
+Brian Clark
+Brian Cleary
+Brian Cober
+Brian Colburn
+Brian Collins
+Brian Coloff
+Brian Connelly
+Brian Cookman
+Brian Coralian
+Brian Corcoran
+Brian Corrigan
+Brian Costello
+Brian Cotterill
+Brian Craft
+Brian Craig
+Brian Cravey|Brian Craig Cravey
+Brian Cromarty
+Brian Crook
+Brian Crosby
+Brian Crozier
+Brian Cruse
+Brian Cullman
+Brian Cummins
+Brian Cunningham
+Brian Cuprys
+Brian Czernikowski
+Brian D. Hock
+Brian Dales
+Brian DaMert
+Brian Darcy
+Brian David Effron
+Brian David Gilbert|BDG
+Brian Davies
+Brian Davis
+Brian Day
+Brian de Graeve
+Brian Deck
+Brian Degraw
+Brian Deneeve
+Brian Dewan
+Brian Diarte
+Brian DiDomenico
+Brian Diemar
+Brian Dietz
+Brian Do
+Brian Dodson
+Brian Doidge
+Brian Donahue
+Brian Donnely
+Brian Dougans|Brian Robert Dougans
+Brian Dozier
+Brian Duell
+Brian Dunne
+Brian Dunton
+Brian Dwyer
+Brian E. Harris
+Brian East
+Brian Eaton
+Brian Egeness|Herman Egeness
+Brian Elliot
+Brian Ellis
+Brian Elmquist
+Brian Erfle
+Brian Evans
+Brian Factor
+Brian Fahey
+Brian Falkowski|Falkowski
+Brian Farrell
+Brian Feary
+Brian Fechino
+Brian Fennell|Brian Leseney Fennell
+Brian Ferrara
+Brian Ferrell
+Brian Fife
+Brian Fisher
+Brian Fitch
+Brian Fitzy
+Brian Fletcher
+Brian Flynn
+Brian Folan
+Brian Foote
+Brian Foreman
+Brian Forster
+Brian Fox
+Brian Fraser
+Brian Frasier-Moore
+Brian Freshour
+Brian Friel|Brian Joseph Friel
+Brian Futter|Brian James Futter
+Brian Gagnon
+Brian Gardiner
+Brian Garvey
+Brian Gathy
+Brian Gearty
+Brian Geltner
+Brian Gerth
+Brian Gillstrom
+Brian Gilmore
+Brian Girgus
+Brian Goad|Brian Michael Goad
+Brian Gobble
+Brian Godchaux
+Brian Goldstein
+Brian Good
+Brian Gorsegner
+Brian Gossman
+Brian Gould
+Brian Graupner
+Brian Gray
+Brian Green
+Brian Griffin
+Brian Griffiths
+Brian Grosz
+Brian Gustavson
+Brian Haarer
+Brian Haas
+Brian Hageman
+Brian Hall
+Brian Halloran
+Brian Hamilton
+Brian Harding
+Brian Hare
+Brian Harrah
+Brian Harrington
+Brian Hazelby
+Brian Healy
+Brian Heitzman
+Brian Henderson
+Brian Henneman
+Brian Hennesy
+Brian Hermosillo
+Brian Hobbie
+Brian Hodges
+Brian Hofeldt
+Brian Hogan
+Brian Holloway
+Brian Holmes
+Brian "Honey" Bunn|Brian Jonathan Bunn|Honey Bunn
+Brian Hood|Brian David Hood
+Brian Hooper|Brian Henry Hooper
+Brian Houston
+Brian Howes|Brian John Howes
+Brian Huber
+Brian Hudson
+Brian Hughes
+Brian Hunter
+Brian Hurlow
+Brian Hyland|Bryand Hyland|Brian Hylan
+Brian in the Heartland
+Brian Izzi|Brian Vincent Izzi
+Brian J. Walls
+Brian Jack
+Brian Jackson|Brian M. Jackson
+Brian Jacobson
+Brian James Fox|Bryan James Fox
+Brian Jennings
+Brian John Mitchell
+Brian Joyce
+Brian Just
+Brian K
+Brian Kaczmarczyk
+Brian Kassan
+Brian Keenan
+Brian Kehoe
+Brian Keith
+Brian Kelley|Brian Edward Kelley
+Brian Kelly
+Brian Kim
+Brian Klemm
+Brian Klerkx
+Brian Knight
+Brian Kofmehl
+Brian Kohlhoff
+Brian Kong
+Brian Kresna Putro|Brian KP
+Brian Krock
+Brian Ladd
+Brian Langley
+Brian Laude
+Brian Laurie
+Brian Lawless
+Brian Lawrence
+Brian Lawton
+Brian Leach
+Brian Lease
+Brian Lehfeldt
+Brian Linsley
+Brian "Linus" Bauhs
+Brian Littrell|Brian Thomas Littrell|Brian "B-Rok" Littrell
+Brian Llapitan
+Brian Lodge Worster
+Brian Logan
+Brian "Logan" Sullivan
+Brian Looney
+Brian Lourie|Brian Mac Donald Lourie
+Brian Lovely
+Brian Lucas|Brian Keith Lucas
+Brian MacFadyen
+Brian Macinness
+Brian MacMillian
+Brian Maes
+Brian Maier, Jr.
+Brian Maillard
+Brian Malouf
+Brian Mannix
+Brian Manowitz
+Brian Marchese
+Brian Marquis
+Brian Martin
+Brian Martini
+Brian Maryansky
+Brian Mashburn|Brian David Mashburn
+Brian Mason
+Brian Mathusek
+Brian Mayhall
+Brian Mazzaferri
+Brian McBride|Brian Edward McBride
+Brian McCaffery
+Brian McClelland
+Brian McCorkle
+Brian McCorquodale
+Brian McDonald
+Brian McDonough
+Brian McDougall|Brian McDougal
+Brian McFarland
+Brian McGarvey
+Brian McKenzie
+Brian McLane
+Brian McMahon
+Brian McNiff
+Brian McNulty
+Brian McTear
+Brian Medlin
+Brian Meehan
+Brian Melo
+Brian Metz
+Brian Meuse
+Brian Michelson
+Brian Middleton
+Brian Miessner
+Brian Mietz
+Brian Miller|Brian Thomas Miller|Brian Martin Miller
+Brian Mitchell
+Brian Mitchell Tjon Ajong
+Brian Moen|BMoen
+Brian Mohler
+Brian Mooney
+Brian Moore
+Brian Moritz
+Brian Morris|Brian Christopher Morris
+Brian Morrissey
+Brian Mosher
+Brian Moss|Robert Reevell
+Brian Muldoon
+Brian Mullen
+Brian Mullins
+Brian Mumford
+Brian Murphy
+Brian Murray
+Brian Nagan|Brian Eugene Nagan
+Brian Naubert
+Brian Nejedly
+Brian Nelson
+Brian Nevin
+Brian Newcombe
+Brian Nicewander
+Brian Nichol
+Brian Noyes
+Brian Oblivion|Ryan Michael Mattos
+Brian O'Briain
+Brian Odgers|Brian Norman Odges
+Brian O'Hara
+Brian O'Higgins
+Brian Olinek
+Brian Olive
+Brian Olson
+Brian O'Neal
+Brian O'Neill
+Brian Ortiz
+Brian O'Shaughnessy
+Brian O'Shea
+Brian Owen
+Brian Owens
+Brian PalKowski
+Brian Parrish
+Brian Pastoria
+Brian Patrick Butler
+Brian Payne
+Brian Peacock
+Brian Pearce
+Brian Pearl
+Brian Pearson
+Brian Peoplis
+Brian Petrowsky
+Brian Pettit
+Brian Pho
+Brian Pilling
+Brian Piltin
+Brian Plaskett
+Brian Plink
+Brian Poirier
+Brian Pollack
+Brian Pollihan
+Brian Poole|Brian Poole of The Tremoloes|Renaldo Malpractice
+Brian Posehn
+Brian Pots
+Brian Potter
+Brian Powell
+Brian Powers
+Brian Prebble
+Brian Pretus
+Brian Profilio
+Brian Protheroe|Brian Prothero
+Brian Pugh
+Brian Pugsley
+Brian Pulito
+Brian Pyper
+Brian Quast
+Brian Quirk
+Brian Rabinowitz
+Brian Rading
+Brian Raleigh
+Brian Raschke
+Brian Reilly
+Brian Repa
+Brian Reyes|Brian William Reyes
+Brian Rickman
+Brian Rieck
+Brian Rizzi
+Brian Roe
+Brian Roessler
+Brian Roettinger
+Brian Ruiz
+Brian Russell|Brian Winston Russell
+Brian Russo
+Brian Rutledge
+Brian Rylance
+Brian Sagrafena
+Brian Saia
+Brian Sanderson
+Brian Santiago
+Brian Satterwhite
+Brian Schindele
+Brian Schleyer
+Brian Sella
+Brian Sendrowitz
+Brian Sesta
+Brian Seston
+Brian Severns
+Brian Shafer
+Brian Shaughnessy|Bri Shaughnessy|Bri O'Shaughnessy
+BRIAN SHINSEKAI|ブライアン新世界
+Brian Short
+Brian Shrader
+Brian Silva
+Brian Sim|Brian Randall Sim
+Brian Skiffington
+Brian Sokel
+Brian Southall|Brian Michael Southall
+Brian Sparhawk
+Brian Speaker
+Brian Spence
+Brian Spray
+Brian St-Pierre
+Brian Standeford
+Brian Steed
+Brian Steltz
+Brian Stephens
+Brian Stern
+Brian Stevens
+Brian Stewart
+Brian "Stiffo" Walsh
+Brian Stout
+Brian Stover
+Brian Stump
+Brian Sullivan
+Brian Swindle
+Brian Sykes
+Brian Tafazoli
+Brian Talipan
+Brian Tamborello
+Brian Tapola
+Brian Tarquin|Brain Tarquin|Brian Traquin
+Brian Teasley
+Brian Tenison
+Brian Terry
+Brian Thiessen|Brian Theissen
+Brian Thomas
+Brian Thorn
+Brian Threatt
+Brian Tighe
+Brian Tipa
+Brian Todd
+Brian "Too Loud" MacLeod|Brian Oliver MacLeod|Brian McLeod
+Brian Transplant
+Brian Troch
+Brian True
+Brian Trusler|Brian James Trusler
+Brian Tuitt
+Brian Turner
+Brian Tutunick
+Brian Ulrich
+Brian Unger
+Brian Vasallo
+Brian Veit
+Brian Ver Straten
+Brian Vincer
+Brian Virtue
+Brian Voortman
+Brian Waddell|Beav
+Brian Wade
+Brian Wahlstrom
+Brian Walsby
+Brian Ward
+Brian Waters
+Brian Waugh|Brian James Waugh
+Brian Weaver
+Brian Weber
+Brian Welsh
+Brian Werking
+Brian Westbrook
+Brian Weston
+Brian Whelan
+Brian White|Brian Michael White|Brian Gene White
+Brian Whitman
+Brian Whittaker
+Brian Wightman
+Brian Wille
+Brian Wimpy
+Brian Wise
+Brian Wnukowski|Brian Wnunkowski|Brian Wunkowski
+Brian Wohlgemuth|Bran Wholgemuth
+Brian Wood
+Brian Woodall
+Brian Wright
+Brian Wurschum
+Brian Wyrick
+Brian Yager
+Brian 'Yap' Barry|Brian John Barry
+Brian Yerman
+Brian Zietlow
+Brian Zimmerman
+Brien Lilja
+Brion Starr
+Bry Webb|Bryan Webb
+Bryan Atchison
+Bryan Baker|Kaklick Martin
+Bryan Balog
+Bryan Batley
+Bryan Beck
+Bryan Berger
+Bryan Billhimer
+Bryan Blade|Braian Troussel
+Bryan Boorsma
+Bryan Bowden
+Bryan Bruchman
+Bryan Cain
+Bryan Campbell
+Bryan Chew
+Bryan Cole
+Bryan Cook
+Bryan Corbett
+Bryan Cranston Crayon Box
+Bryan Davies
+Bryan Davis
+Bryan Dean
+Bryan Dilworth
+Bryan Dondero
+Bryan Duncan|Bryan Edward Duncan
+Bryan Dunn
+Bryan Eckermann
+Bryan Enas
+Bryan Everett
+Bryan Fajardo
+Bryan Farrar
+Bryan Ferretti|Bryan Noah Ferretti
+Bryan Fielden
+Bryan Fowler
+Bryan Funck
+Bryan Garcia
+Bryan Gibson
+Bryan Gleason
+Bryan Göbel
+Bryan Gray
+Bryan Greenberg
+Bryan Grimes
+Bryan Hall
+Bryan Haller|Marcos Vinícius Valverde Dias
+Bryan Hampton
+Bryan Harris
+Bryan Harvey
+Bryan Hayart
+Bryan Head
+Bryan Hollon|Bryan Charles Hollon
+Bryan Hudspeth
+Bryan Hutson
+Bryan J. Straube
+Bryan Jay|Bryan Jay Hongola
+Bryan Jerabek
+Bryan Johnson
+Bryan Jones
+Bryan Keith
+Bryan Kelly
+Bryan Kern
+Bryan Kerr
+Bryan Kuznitz|Bryan James Kruznitz
+Bryan Lareau
+Bryan Laurenson
+Bryan Leavelle
+Bryan Lee Brown|Bryan Brown
+Bryan "Lefty" Johnson
+Bryan Levine
+Bryan Lilje
+Bryan Long
+Bryan Madey
+Bryan Malpass
+Bryan Manning
+Bryan Marte
+Bryan McLellan
+Bryan Moss
+Bryan Munslow
+Bryan Muralles
+Bryan Nelson
+Bryan Nicol
+Bryan Olesen
+Bryan Olson
+Bryan O'Sullivan
+Bryan Owings|Willis Bryan Owings|Brian Owings
+Bryan Parks
+Bryan Patterson
+Bryan Porter Hinkley
+Bryan Potvin|Bryan Anthony Potvin
+Bryan Prosser|Bryan Christopher Prosser
+Bryan Ratzlaff
+Bryan Reed
+Bryan Rice|Brian Risberg Clausen
+Bryan Ronshaugen
+Bryan Rosner
+Bryan Russell
+Bryan Russell Taylor
+Bryan Savage
+Bryan Scary
+Bryan Scorch
+Bryan Scott
+Bryan Sours
+Bryan St. Pere|Bryan Earle St. Pere
+Bryan Steeksma
+Bryan Styles|Brian Styles
+Bryan Szymanski
+Bryan Tulao
+Bryan Ujueta|Bryan Matthew Ujueta
+Bryan Villain
+Bryan Wakeland
+Bryan Webre
+Bryan Whiteman
+Bryan Wiedenhoeft
+Bryan Wilson
+Bryan Winn
+Bryan Woolley
+Bryan Younger
+Bryn Barklam
+Bryn Fôn|Bryn Fôn a'r band
+Bryn Fowler
+Bryn Jones
+Bryn Mars
+BT|BT Transeau|Brian Transeau
+Butch Vig|Bryan David "Butch" Vig|Bryan David Vigorson
+Casey Jones|Brian Cassar
+(cutaia)|Brian Charles Cutaia
+Delusional|Bryan J Glick
+Denny Laine|D. Laine|Brian Hines
+Devin Shelton|Bryan Devin Shelton
+Dexter Holland|Bryan Keith Holland|Dexter
+Dolphin Taylor|Brian "Dolphin" Taylor
+Edsel Dope|Brian Charles Ebejer|Brian Ebejer
+Erie Loch|Brian McCulloch
+Grant-Lee Phillips|Grant Lee Philips|Phillips
+Hank Marvin|Hank B. Marvin|Brian Robson Rankin
+Head|Brian Welch|Brian Philip Welch
+Herbie Flowers|Brian Keith Flowers
+Jay de la Cueva|Javier Fernando de la Cueva Rosales|Brian Amadeus Moderatto
+Jet Black|Brian John Duffy
+John Bryan Toll|Bryan Toll
+Lou Cotton|Brian Louis Cotton
+Louie Farrell
+Lustmord|B. Lustmord|Brian Lustmord
+Marilyn Manson|Mr. Manson|Brian Hugh Warner
+Miki Curtis|Brian Curtis
+Perry Ford|Brian Joseph Pugh
+Ray Cooper|Chopper|Brian Raymond Cooper
+Skeel|Brian Skeel
+Sleep Party People
+Spike Heatley|Brian John Heatley
+Stacey Blades|Bryan Todd MaClachlan
+Synyster Gates|Brian Haner, Jr.|Brian Elwin Haner Jr
+The Prisoner of Mars|Bryan Shore
+Tim Finn|Brian Timothy Finn
+Tucker Zimmerman|Brian Tucker Zimmerman
+Val Astaire|Brian Anthony Joyce
+Willie B

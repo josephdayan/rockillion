@@ -1,0 +1,43 @@
+prompt: Name a past or present member of the Velvet Underground, the Stooges, the New York Dolls or MC5.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+John Cale|Cale|John Davies Cale
+Lou Reed|Lou Read|Reed, Lou|Lou Ree|Lou Red|Lewis Reed|Lewis Allen Reed|Reed
+Iggy Pop|Pop, Iggy|James Newell Osterberg, Jr.|IGGY POPP|James Newell June Osterberg
+Nico|Christa Päffgen
+Sterling Morrison|Holmes Sterling Morrison Jr.
+Blackie Lawless|Steven Edward Duren
+Moe Tucker|Maureen Tucker
+[2]
+Ron Asheton|Ronald Asheton|Ronald Franklin Asheton|Ron Ashton
+Mike Watt|Michael Watt|Michael David Watt|Mike Watt & Friends
+Johnny Thunders
+Dave Alexander|David M. Alexander|David Michael Alexander|L ALEXANDER DAVID MICHAE
+Doug Yule
+Sylvain Sylvain|Sylvain Mizrahi
+James Williamson|James Robert Williamson
+Scott Asheton|Scott Randolph Asheton|Scott Ashton
+Wayne Kramer|Wayne Stanley Kramer|Wayne Kambes
+Arthur Kane
+Fred "Sonic" Smith|Frederick Dewey Smith
+[3]
+Jerry Nolan|Gerald Nolan
+Rob Tyner|Robin Tyner|Robert W. Derminer|Robert Derminer
+Steve Conte|Steven J. Conte
+Willie Alexander
+Gary Powell
+Sami Yaffa|Sami Lauri Takamaeki|Sami Lauri Takamäki
+Handsome Dick Manitoba|Richard Manitoba
+Walter Powers
+Dennis Thompson|Dennis A. Tomich
+Michael Davis
+Billy Yule|Bill Yule
+Brian Delaney
+David Johansen
+Warren Klein
+[5]
+Angus MacLise|Angus William MacLise
+[4]

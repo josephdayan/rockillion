@@ -1,0 +1,5811 @@
+prompt: Name a rock act with “and” or “&” in its name.
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Guns N' Roses|Guns and Roses|Guns'N Roses|Guns'N'Roses|GNR|Guns N'Roses
+Simon & Garfunkel|Paul Simon and Arthur Garfunkel|Simon & Garfunkle|Simon & Garfunkal|Paul Simon and Art Garfunkle|Paul Simon and Art Garfunkel
+Florence + the Machine|F+TM|FATM
+Siouxsie and the Banshees|Siouxie & the Banshees|Siouxsie and the Banshee|Siouxsie and the Bantshees|Siuoxsie & the Banshees|Souixie & the Banshees|The Banshees
+Emerson, Lake & Palmer|Emmerson, Lake & Palmer|ELP|EL&P|Fab Three|Keith, Greg and Carl|The Lads from Croydon
+Echo & the Bunnymen|Echo & the Bunnyman|Bunnymen
+Nick Cave & the Bad Seeds|Nick Cave / Bad Seeds|Nick Cave & The Cavemen
+Mumford & Sons
+Tom Petty and the Heartbreakers|Tom Petty
+[2]
+Crosby, Stills, Nash & Young|Crosby, Nash, Stills and Young|CSNY|Crosby, Stills, Nash, and Youn|CSN&Y
+Katrina and the Waves|Katarina & the Waves|Kathrina & the Waves|Katharina & the Waves|The Waves
+The Jesus and Mary Chain|JAMC|Jesus and Mary Chain|The Jesus And Marychain|Death of Joey|The Poppy Seeds
+King Gizzard & the Lizard Wizard|KGLW|King Gizz|King Gizzard
+Daryl Hall & John Oates|Darryl Hall & John Oates|Daryll Hall And John Oates|Daryl Hall & John Oats|Hall and Oates|Daryl Hall John Oates|Hall and Oats|Daryl Hall & Jhon Oates
+The Mamas & the Papas|Mamas and Papas|The Mamas & Papas|Mammas & Pappas|Mammas & the Pappas|Mama's and the Pappas|The Momas and the Papas|Mamas & the Papas
+Derek and the Dominos|Derek & the Dominoes
+Blood, Sweat & Tears|BS&T
+Adam and the Ants
+Angels & Airwaves
+Tegan and Sara|Sara and Tegan|Tegan Rain Quin and Sara Keirsten Quin
++44|Plus Forty Four|Plus 44
+Gerry and the Pacemakers|Gerry and de Pacemakers|Gerry and the Peacemakers|Jerry and the Pacemakers
+Heaven & Hell|Heaven Hell|Heaven Hall|Haeven Hell|Haeven Hel|Black Sabbath
+Belle and Sebastian|Belle et Sébastien|Belle & Sebatian|Belle Adn Sebastian|Belle & Sebastien
+Daron Malakian and Scars on Broadway|Scars on Broadway|Daron Malakian|SOB
+Big Brother & the Holding Company|Janis Jopplin & Big Brother & Holding Co.|Big Brother and the Holding Co|Big Brother & the Holding Company feat. Janis Joplin|Big Brother and the Holding Company ft. Janis Joplin|Janis Joplin With Big Brother & the Holding Co.
+Mike + the Mechanics|M1ke + the Mechan1c5|Mike & the Mecanics|The Mike and Mechanics
+Bill Haley and His Comets|Billy Haley & His Comets|Bill Haley and the Comets|Bill Haley y sus Cometas|Bill Haley with Haley's Comets|Bill Hayley and His Comets|Bill Halley and the Comets|Bill Haley's Comets
+Country Joe and the Fish|Country Joe and the Fish & Friends|The Fish
+John Mayall & the Bluesbreakers|John Mayall's Blues Breakers|John Mayall & the Blues Breakers|John Mayall & the Bluesbrakers|John Mayall & the Bluesbreakers & Friends|John Mayall's Bluesbreakers
+Coheed and Cambria|CoCa|Coheed
+Paul Revere and the Raiders|Paul Rever and the Raiders|The Raiders
+Huey Lewis and the News|Hue Lewis & the News|Huey Lewis|Huey Lewis & The American Express
+Sopor Aeternus & The Ensemble of Shadows|Sorop Aeternus|Sopor Aeternus|Sopor Aeternus & The Ensemble|Sopor Aeturnus and The Ensemble of Shadows|Sopor
+...And You Will Know Us by the Trail of Dead|And They Will Know Us by The Trail of Dead|And You Know Us By The Trail Of Dead|Trail of Dead|And You Will Know Us By The Tr|...And You Will Know Us By the|And you will know...
+Between the Buried and Me|BtBaM
+Y&T|Yesterday and Today
+Jan & Dean
+Delaney & Bonnie|Delaney & Bonnie and Friends|Bilanie & Donnie
+[3]
+Sly & the Family Stone|Sly, the Family Stone|Sly & the Familie Stone
+Queen + Paul Rodgers|QPR|Queen + PR|Q+PR|Queen plus Paul Rodgers
+Seals & Crofts|Seals and Croft
+Of Mice & Men
+Peter Bjorn and John|P B & J
+Me First and the Gimme Gimmes|Gimme Gimmees|Me First and the Gimmie Gimmies|Me First and the Gimme Gimmies|Me First and the Gimmie Gimmes|Spike and the Gimme Gimmes|Me First|Me First & Gimme Gimmes|Me First & Gimme Gimmies|Me First & Gimmie Gimmes|Me First & Gimmie Gimmies|The Gimmes
+Amyl and the Sniffers
+Acid Mothers Temple & The Melting Paraiso U.F.O.|AMT|Acid Mothers Temple|Acid Mother Temple and The Melting Paraiso U.F.O.
+Steve Harley & Cockney Rebel|Cockney Rebel|Steve Harley/Cockney Rebel|Steve Harvey & Cockney Rebel|Steve Harley & The Cockney Rebels|Steve Harley and The Cockney Rebel|Styeve Harley & the cockney rebel|Steve Harley & Cockney Rebell|Steve Hartley and Cockney Rebel
+Tommy James & the Shondells|The Shondells|Tammy James and the Shandells|Thommy James & the Shondells|Tommy James & the Shondelles|Tommy James & the Shondels|Tomy James and the Shandells
+Hootie & the Blowfish|Hootie
+Noah and the Whale
+CHAGE and ASKA|CHAGE & ASUKA|One voice THE SONGS OF CHAGE&ASKA
+Gary Lewis & the Playboys|Gery Lewis & the Playboys|The Playboys
+Freddie & the Dreamers|Freddy and the Dreamers
+Jay & the Americans|Chapter Four|Jay & the Amaricans|Jay Black & the Americans
+Uncle Acid & The Deadbeats
+Johnny and the Hurricanes|Jonny & the Hurricanes|Johnny and the Hurricane|Johnny Paris Band
+Ringo Starr & His All Starr Band
+The Good, the Bad & the Queen
+Tito & Tarantula
+Queen + Adam Lambert|QAL|Q+AL
+Juliette and the Licks|Juliette Lewis & Licks|Juliette Lewis and the Licks
+And Also the Trees|AATT
+Peter and the Test Tube Babies|Peter & the Testtube Babies
+Demons & Wizards|Blind Guardian & Iced Earth
+HIGH and MIGHTY COLOR
+Harry and the Potters|Dumbledore|The Gringotts Goblin Choir
+Xutos & Pontapés|Xutos e Pontapés|Xutos o Pontapés
+? and the Mysterians|Question Mark and the Mysterians|The Mysterians|The Fun Sons|The Semi-Colons ?
+Joan Jett & The Blackhearts|Joan Jett|Joan Jett & the Black Hearts|Joan Jet
+Johnny Kidd and the Pirates|Johnny Kid & the Pirates
+Catfish and the Bottlemen
+Dave Dee, Dozy, Beaky, Mick & Tich|Davy Dee, Dozy, Beaky, Mick & Tich|Dave Dee, Dozy, Beaky, Mitch & Tich|Dave Dee, Dozy, Beaky Mick & Titch|Dave Dee, Dozy, Beaky, Mich & Tich|Dave Dee & Co.|DD, D, B, M & T|D. D., D, B, M & T|DDDBMT
+The 3rd and the Mortal|The Third and the Mortal
+Joe Strummer & the Mescaleros
+Cuby + Blizzards|Cuby & the Blizzards
+Paddy and the Rats
+Black 'N Blue|Black Blue|Black Blu|Black Bleu|Blak Blue|Blac Blue|BlackNBlue|Black & Blue|BlackN Blue|Black 'NBlue|Movie Star
+Slaughter and the Dogs
+Reverend and the Makers|Reverand & the Makers|Reverend & the Makers Heavyweight
+Faith and the Muse
+JUDY AND MARY|J.A.M.
+Sonny & Cher|Sony & Cher
+Elvis Costello & The Attractions|Costello, Elvis and the Attractions
+Ted Leo and the Pharmacists|Ted Leo + Pharmacists|Ted Leo & The Rx|Ted Leo / Pharmacists
+Crosby, Stills & Nash|CSN|Lookout Mountain United Downstairs Choir|C/S/N|The Lookout Mountain Downstairs Choir
+Beck, Bogert & Appice|Beck, Bogart & Appice
+Little Anthony & the Imperials|Litte Anthony & Imperials|Little Anthony & Imp|Little Anthony & the Imperals|The Imperials Featuring Little Anthony|The Imperials
+Santo & Johnny|Farina & Farina|Farina - Farian|J., F., S., Farina|Farrina|J. Farina-S. Farina|Farina|P. e M. Farina|S And J|S. & J. Farina|S. J.|S. Farina - J. Farina|Santo & Johnn
+Giles, Giles & Fripp|GG&F
+Hear 'n Aid
+And So I Watch You From Afar
+Captain Beefheart & His Magic Band|Captain Beefhart and His Magic Band|Captain Beefheart and The Magic Band|Captain Beefheart and His Magi|Captain Beefheart|Capt. Beefheart
+James Chance and the Contortions|The Contortions|James Chance
+Zeal & Ardor
+England Dan & John Ford Coley|England Dan and John Ford Colley
+Eddie & the Hot Rods|Eddie & the Hotrods
+Timo Rautiainen & Trio Niskalaukaus|Trio Niskalaukaus
+Loggins & Messina
+Earth and Fire
+Maylene and the Sons of Disaster
+Frank Marino & Mahogany Rush|Mahogany Rush
+Chas & Dave|Chas 'n' Dave|Chas'n'Dave
+Dead & Company
+Hatfield and the North|Hattfield and the North
+Edie Brickell & New Bohemians|Edie Bricknell & New Bohemians|Brickell, Edie & New Bohemians|Edie Brickell and the New Bohehemians|Edie Brickell & The New Bohemians|New Bohemians
+Commander Cody & His Lost Planet Airmen|Commander Cody & His Lost Airmen|Commander Cody And The Lost Planet Airmen|Commander Cody
+Flash and the Pan
+Sniff 'n' the Tears|Snif 'N' the Tears|Sniff'n the Tears|Sniff and the Tears|Sniff'n'the Tears
+Grace Potter & the Nocturnals|GPN|Grace Potter and the Nocturnal|GPTN
+Chizh & Co|Чиж & Co
+Richard Hell & the Voidoids|Richard Hell + the Voidoids (Part III)|The Voidoids|Voidoids
+Hunters & Collectors|H&C
+Jimmy Page & Robert Plant|Page & Plant
+Crosby & Nash|David Crosby and Graham Nash|Crosby Nash|David Crosby & Grahm Nash
+Fito & Fitipaldis|Fito y Fitipaldi|Fito y Fitipaldis
+Brewer & Shipley
+Sad Lovers and Giants
+Meg & Dia
+Cock and Ball Torture|CBT|cockandball.de|cockandball.net|cockandballtorture.org
+Teenage Jesus and the Jerks
+Phillip Boa and the Voodooclub|Philip Boa & the Voodooclub|Philipp Boa and the Voodooclub|Phillip Boa & the Vodooclub|Phillip Boa and the Voodoclub|Phillip Boa and the Voodoo Club
+Martha and the Muffins|M&M|M & M (Martha and the Muffins)
+Days N' Daze
+Crime & the City Solution|Crime & City Solution
+...and Oceans
+Zombina and the Skeletones|Zombina and the Skeletons
+Peter Hook & the Light
+Esben and the Witch
+Frankie and the Witch Fingers
+Leevi and the Leavings
+Pacific Gas & Electric
+George Thorogood & the Destroyers|George Thorogood & the Delaware Destroyers|George Thorogood & Destroyers|George Thorowood and the Destroyers
+In Fear and Faith
+Kobra and the Lotus|KATL
+Simon Dupree & the Big Sound|Sumon Dupree & the Big Sound|The Moles|The Howling Wolves|The Road Runners
+Stevie Ray Vaughan and Double Trouble|Vaughan, Stevie Ray And Double Trouble|Stevie Ray Vaughn & Double Trouble
+Godley & Creme|Godley and Cream|Goddley & Creme
+Iron & Wine
+West, Bruce & Laing
+Captain & Tennille|Captain & Tennile|Captain & Tenille|The Captain & Tennille|The Captain & Tenille|Captain & Toni Tennille
+Lukas Nelson & Promise of the Real|Promise of the Real
+Frank Carter & the Rattlesnakes|The Rattlesnakes
+Iggy and The Stooges|Iggy Pop & The Stooges|Psychedelic Stooges|Stooges|the Psychedelic Stooges
+Pips, Chips & Videoclips
+The Sea and Cake|The Sea and Cace|Sea and Cake
+Leiber & Stoller|Elmo Glick|Jerry Leiber and Mike Stoller|Leiber/Stoller|Lieber & Stoller
+Gallagher & Lyle|Callagher & Lyle
+Ost+Front|Ostfront
+Big D and the Kids Table
+Flo & Eddie|Phlorescent Leech & Eddie
+Ian Dury & the Blockheads|Ian Drury & the Blockheads
+Kitty, Daisy & Lewis
+Love and Death
+Camille and Kennerly|Harp Twins|The Harp Twins
+Jon and Vangelis|John & Vangelis|Vangelis & Jon Anderson|Jon Anderson & Vangelis
+Prozac+
+Zager & Evans|Zagar & Evans|Zaget & Evans
+Secos & Molhados|Secos e Molhados
+Pride & Glory
+The World Is a Beautiful Place & I Am No Longer Afraid to Die
+Bullets and Octane
+Sons and Daughters
+for KING & COUNTRY
+Southside Johnny & The Asbury Jukes|Southside Johnny & the Ashbury Jukes|Southside Johny And The Asbury Jukes|Asbury Jukes
+Author & Punisher
+Surganova & Orchestra|Сурганова и оркестр
+G.A.N. 665+1
+Bob Seger & the Silver Bullet Band|Seger, Bob and the Silver Bullet Band|Bob Segar & the Silver Bullet Band
+Hamilton, Joe Frank & Reynolds|Hamilton, Joe Frank & Dennison|Joe Frank Hamilton|Hamilton, Franks & Reynolds
+Ike & Tina Turner|Ike Turner and Tina Turner|Ike & Tine Turner|Ike & Tina
+Big Head Todd and the Monsters|Big Head Todd & the Monster
+Fear, and Loathing in Las Vegas
+Ashton, Gardner & Dyke|Aston Garden & Dyke|Ashton, Gardner, Dyke & Co.
+Eric Burdon & The Animals|Eric Burden & The Animals|Eric Burdon and the New Animals
+Joey Dee & the Starliters|Joey Dee & the Starlights|Joey Dee|Joey D and the Starliters|Joe Dee & the Starliters|Joey Dee and the Starlighters|Joey Lee & the Starlighters
+Olga Arefieva and Kovcheg|Ольга Арефьева и Ковчег
+Boy & Bear
+Lauri Tähkä & Elonkerjuu|Lauri Tähkä & Elonkerjuuorkesteri
+Tapes 'n Tapes|Tapes and Tapes
+Fomins & Kleins
+Damon & Naomi
+Drivin' n' Cryin'
+Taylor Hawkins & The Coattail Riders
+Soap&Skin
+JJ Grey & Mofro|Mofro|JJ Grey & Moffro
+Béla Fleck and the Flecktones|Bla Fleck the Flecktones|Bela Fleck & the Fecktones|Bela Fleck and the Fleck Tones
+Ian & Sylvia|Ian & Sylvia Tyson
+Love and Rockets
+G. Love & Special Sauce|G.Love & Special Sauce|G Love E
+Richard & Linda Thompson|Richard & Linda Thompso|Richard Thompson & Linda Peters
+Booze & Glory
+Draco and the Malfoys
+Q and Not U|Q And Not You
+Alice n' Chains|Alice'N Chains|Sleze
+Fracus & Darwin
+Reggie and the Full Effect
+SHEENA & THE ROKKETS|Sheena and The Rockets
+Shit and Shine
+Lights & Motion
+Esther & Abi Ofarim|Ester & Abi Ofarim
+Wayne County & The Electric Chairs|The Electric Chairs
+Stephen Malkmus and the Jicks
+Thao & the Get Down Stay Down
+Lloyd Cole and the Commotions
+The Frank and Walters
+Kenny Rogers & The First Edition|The First Edition|Kenny Rodgers & The First Edition
+Pure Obsessions & Red Nights|Porn
+Jonathan Richman & The Modern Lovers
+[5]
+Flotsam and Jetsam|Paradox|Dredlox
+[4]
++++|Cruz cruz cruz|Tres cruces
+++++|four plus symbols
++/-|+-|±
++\\-|Plus\\Minus|±
+-=+
+18th & Addison
+2+2=5
+2&|Double Ampersand|Double And
+2 Fatties and the Bloody Beerbois
+206 & Thinkers|206和思想者|206 He Si Xiang Zhe
+20B&H
+23 and Beyond the Infinite
+2H+
+2kilos &More|2 kilos & More
+3+Dead
+3 Men + Black
+32 & Friends
+39th & the Nortons
+3D & The Holograms
+4+kk
+41st and Home
+4th & Goal
+4th 'N Goal
+5 Billion and Counting
+5 R V L N 5|5RVLN5
+5ft High & Rising
+7 and 7 is
+9 and The Numbers|9와 숫자들
+9dlinger & die geringfügig Beschäftigten
+A&A Music
+A&D
+A&N Project|The A&N Project
+A Boy and his Box
+A Boy and His Tortoise
+A Day in Black and White|ADIBAW
+A Fool & His Money
+A. Graham & The Moment Band
+A Hawk and a Hacksaw
+A+ Machines|A Plus Machines|(a+)m
+A+P|A + P
+A Portrait of Flesh and Blood
+A R I Z O N A|Arizona
+A Smile and a Ribbon
+A. Swayze & The Ghosts
+A ZED&TWO NOUGHTS
+AA & the Doctors
+Aapeli Kissala & Jukolan Voima
+Aarne Alligaattori & Viidakkorumpu|Arne Alligator & Djungeltrumman|Djungeltrumman
+Aarne Tenkanen & Tempuntekijät
+Aaron & the Burrs
+Aaron Buchanan & The Cult Classics
+Aaron West and The Roaring Twenties
+Aarons & Ackley
+Abbie Neal and The Ranch Girls|Abbie Neal With Betty Brent & The Ranch Girls
+Abby Bryant & The Echoes
+Abdominal and The Obliques
+Abe Diddy & The Krautboys
+Abel & Kaninerna
+Absence & Presence
+Ace Enders and a Million Different People
+Aces & Eights
+Acid Moon and the Pregnant Sun
+Acid Mothers Temple & Infinity Rising Zero
+Acid Mothers Temple & Space Paranoid
+Acid Mothers Temple & The Cosmic Inferno|AMT|Acid Mothers Temple SWR
+Acid Mothers Temple & The Pink Ladies Blues
+Ackerbau & Viehzucht
+Action and Action
+Action & Tension & Space
+Actors & Actresses|Actors & Acresses
+Adam & His Nuclear Rockets
+Adam & the Amethysts
+Adam & The King Bee
+Adam & the Relevants
+Adam Hattaway and The Haunters
+Adamsberg&Coco
+Adrian and Alexander|Адриан и Александр|Adrian and Alexandr
+Adrian and the Bees
+Adrian Borland and the Citizens
+Adrian Duffy & The Mayo Brothers|Adrian Duffy & The Mayo Bros
+Adrian H and the Wounds
+Adrian Orange & Her Band
+Adrian Teacher and the Subs
+Adults, The Elderly and Children
+Aepril Schaile & The Judgement
+again&again
+Age of Water and Wood|水木年华|Shui Mu Nian Hua
+Ages and Ages
+Agony & the Middle Class
+Aki Aleong and His Licorice Twisters
+Aki Aleong & His Teen Twenty
+Aki Aleong and The Nobles
+Akira Ishikawa & His Group|石川晶とカウント・バッファローズ|Akira Ishikawa & His Count Buffalos
+Akira Miyazawa & His Midnight Partners|A.Miyazawa & His Midnight Partners
+Akira S & As Garotas Que Erraram|Akira S & The Girls Who Fucked Up
+Akis Tourkogiorgis & The Blue Airways
+Al & Del
+Al and the Black Cats
+A.L. + the Mystiks
+Al and the Transamericans
+Al Burnette & His Southern Swingsters
+Al Doum & The Faryds
+Al Ferrier & His Boppin' Billies
+Al Ferrier & His New Boppin' Billies
+Al Gringo & The Original Psychobilly Krautboys on Moonshine
+Al Mitchell & The New Born Sinners
+Al Perry & The Cattle
+Al Tornado and The Typhoons
+Aladdin and the Genies
+Alan Caddy Orchestra & Singers
+Alan Clayson & The Argonauts
+Alan Dean and His Problems
+Alan Freed's Rock 'N' Roll Band
+Alan Jenkins and The Kettering Vampires|The Kettering Vampires
+Alan Tyler & The Lost Sons of Littlefield
+Alanna & Alicia|Alanna Egan & Alicia Egan|Alanna & Alicia Egan
+Albert Collins and the Icebreakers|Albert Collins & the Ice Breakers
+Albert Lee & Hogan's Heroes
+Alden Holloway & His Prairie Riders
+Alder & Ash
+Alec K. Redfearn and the Eyesores
+Alec Yuzhny & the Funeral Band
+Aleister & Bane
+Aleksandra & Konstantin|Аляксандра і Канстанцін|Alexandra & Konstantin
+Alex & Sierra
+Alex and the Christopher Hale Band
+Alex Arrowsmith & His Pugs
+Alex Blood & The Diggers|Alex Blood
+Alex Carole and The Crush
+Alex Dupree and the Trapdoor Band
+Alex Harvey and His Soul Band|The Alex Harvey Soul Band
+Alex Kasznel & the Board of Directors
+Alexander & The Grapes
+Alexandros Perros & The Lone Stars
+Alexx & the Mooonshiners
+Alfers & Anneken
+Ali & Rosvot
+Alice and The Enemies
+Alice & The Majesty
+Alice Jean & the Mondellos
+Aliens and Me
+Aliens & Strangers
+Alifantis & ZAN
+Aline & Wes
+Alison Krauss & Union Station|Allison Kraus & The Union Station|Alisson Krauss & Union Station
+Alison Statton and Spike
+Alive 'n Kickin'|Alive and Kicking|Alive And Kickin'
+All & Always
+All My Wishes Were Thrown Down a Well and Should Die There
+All Natural Lemon & Lime Flavors
+All Things Bright and Beautiful
+Allman & Woman
+ALONE AND ME
+Alonzo & Fas 3
++alpha
+Alpha & Omega|The Alpha and the Omega
+Altar and the Bull
+Altitudes & Attitude
+Alvin Crow and the Pleasant Valley Boys
+Aly & AJ|Aly & AM|Aly & Al
+Amanda Palmer & The Grand Theft Orchestra
+Ami & the Cliftonaires
+Amilcar Garcia & The Canadian Pipol
+Among Lions & Lambs
+Among the Oak & Ash
+Among the Rocks and Roots
+Amor & Die Kids
+Amos & Crew
+Amos & Sara
+Amy Allison & the Maudlins|Amy Allison and Maudlins
+Amy Gabba and the Almost Famous
+Amy Gore & Her Valentines
+Amy Obenski & The Carbone Band
+Amythyst Kiah & Her Chest of Glass
+An Pierlé & White Velvet
+Ana & Gene
+Anabel & The Rock-A-Bells|Anabel & The Rock'A'Bells
+Anarka & Poppy
+Anchor & Braille
+Anchor and Burden
+Anchors & Hearts
+AND|アンド
+And All Because the Lady Loves
+and all i can say is
+And And And
+And Christ Wept
+...And Down We Fall
+And End...
+& friends
+And From These Wounds
+...and guppies eat their young
+And Harmony Dies
+And Hell Followed With|And Hell Followed
+...and here I lie
+And His Voice Became
+And I Am Caesar
+And I Dreamt of You
+...and Its Name Was Epyon|ainwe
+... And Martin on Drums
+And None For The Weak
+And None of Them Knew They Were Robots
+And Now Run
+And Now the Owls Are Smiling
+AND NOW WE BEGIN
+And Now We're Even
+And One|And1slc
+And Protector
+And So Your Life Is Ruined
+...And Stars Collide
+And Still I Bleed
+And the Broken|andthebroken
+& The Centurions
+...And the Circus Leaves Town|Voodoo Caravan
+And the Coffin Smiled Back
+...And the Earth Swarmed With Them
+And the Giraffe
+And the Golden Choir
+...and the Hangnails
+And the Hideous Thieves
+And the Kids
+And the Kingdom Fell
+And the Lefthanded|Larry and The Lefthanded|Larry and the Lefthand
+...and the Native Hipsters|...Native Hipsters|The Native Hipsters
+And the Oceans Dream Eternal
+...And the Saga Continues
+And the Waves Will Carry Us Home
+And Then She Came
+And Then There Were None
+And Then We Fall
+And There Will Be Blood
+...and today, it was you
+And We Danced
+And What Will Be Left of Them?|AWWBLOT
+Anders & Kendall
+Andi Hoffmann & B-Goes
+Andi Valandi & Band
+Andra and the BackBone
+Andre Costello & The Cool Minors
+Andrèe & The Dancers
+Andrew Leahey & The Homestead
+Andrew N Project
+Andrew Rose Gregory & The Color Red Band
+Andrew Vincent and The Pirates
+Andrew Weiss and Friends
+Andrus and Blackwood
+Andy & David Williams
+Andy & The Assholes
+Andy B & The World
+Andy Baum & The Trix
+Andy Dick and the Bitches of the Century
+Andy Dimond & the Wholesome Omens
+Andy Evans & the Brotherhood
+Andy Frasco & The U.N.
+Andy, Glenn and Ritch
+Andy Human and The Reptoids
+Andy Jans-Brown & COZMIC
+Andy Mackay + The Metaphors
+Andy Place and the Cool Heads
+Anette & Die Muscheltaucher
+Angel and the Brains
+Angel Dean & Sue Garner
+Angel Dean & The Zephyrs
+ANGEL+DUST
+Angela & the Rude
+Angela Perley & The Howlin' Moons
+Angelica & the Crooked Path
+Angelo & His Egos
+Angels and Enemies
+Angie and the Affections
+Angie and The Car Wrecks
+Angie & The New Raiders
+Angil and the Hiddentracks|Angil + Hiddentracks
+Angle Mort & Clignotant
+Angry Johnny and the Killbillies
+Angry Johnny And The Snots
+Angus & Julia Stone
+AnikaBoh&Hollie|Anika, Boh & Hollie
+Animals & Men
+Anita O'Night & The Mercury Trio
+Ann Courtney & The Late Bloomers
+Ann Magnuson & The Luv Show Family Swingers
+Anna and the Barbies
+Anna and the Psychomen
+Anna & the Sea
+Anna Stadling & Idde Schultz|Anna + Idde
+Anne & Pete Sibley
+Annie and the Bang Bang
+Annie Hardy & The Psychos
+Annita Babyface and the Tasty Poneys
+ANOHNI and the Johnsons|Anthony and the Johnsons|Antony & the Johnsons
+Anssi 8000 & Maria Stereo
+Anssi Tiittanen & Kantrisydän
+Antero Raimo & Ovet|Antero Raimo ja Ovet
+Anthony and the Sophomores
+Antonia & The Lazy Susans
+Ape, Beck & Brinkmann
+Apes & Horses
+Apes, Pigs and Spacemen
+Apo & the Apostles
+April Smith and the Great Picture Show|April Smith
+AQ&F
+aqualassie and the sky pumas
+A.R. & Machines|Achim Reichel & Machines
+Ar+ Noir
+Arabelle & The Gallows Birds
+Arbete & fritid|Arbete och fritid
+Arbetets söner & döttrar|Arbetets söner och döttrar|ASD
+Arcades and Lions
+Archie Brown and the Young Bucks
+Archie Powell & The Exports
+Arfur Doo and the Toerags
+Argonaut & Wasp
+Ari & Her Banjo
+Ariel Maniki and the Black Halos
+Ariel Sharratt & Mathias Kom
+Arise and Ruin
+Arizona Amp and Alternator
+Arlo Stenmit & His Hammerkids
+Arm & Hammer
+Armas Kesäketo & Kohteliaat Kukkaispojat
+Arms & Hearts
+Arms and Legs
+Arms and Sleepers
+Arnar & Runar Halldorsson
+Arno de Cea & The Clockwork Wizards
+Arrah and the Ferns
+Arrica Rose and the ...'s
+Arsenic and Old Lace
+Art Adams & the Rhythm Knights|Art Adams & The Rhythm Kings
+Art and Illusion
+Art & Language
+Art & Weise
+Arte & Ofício
+Arthur 2-Stroke & The Chart Commandos
+Arthur & Friends
+Arthur & Martha
+Arthur & Yu
+Arthur Dodge & The Horsefeathers
+Arthur Lee & The L.A.G.'s
+Arthur Smith & His Cracker-Jacks|Arthur Smith & Crackerjacks|Arthur "Guitar Boogie" Smith and His Cracker-Jacks
+Arti & mestieri|Arti E Mestieri|Arti+Mestieri
+Artifacts & Uranium
+Arts and Decay
+Arty Hill & The Long Gone Daddys
+As Lions and Lambs
+Asaf Avidan & the Mojos
+Asanee & Wasan|อัสนี - วสันต์ โชติกุล
+Ash and Coal
+Ashby and the Oceanns
+Ashes and Bereavement
+Ashia and the Bison Rouge
+Ashton & Lord
+Assault & Battery
+Astrid and the Asteroids
+A.Takalo & Takavalot
+Atlas & Oracle
+Atom and His Package
+Atoms and Void
+Attila and The Huns|Atilla and The Huns
+Attractive and Popular
+Aubrey A. Gass and The Hel-Cats
+Audra Mae and The Almighty Sound
+Auntie Leo & The Backstabbers
+Austin and the Powers
+Avenues and Silhouettes
+Avery and Ella
+Avi & Celia
+Avon and the Rave-Ons
+Awake & Dreaming
+Awake & Gallo
+Ax and the Hatchetmen
+Ax Genrich & Band
+Ax 'n Sex
+B and the Bops
+B. Bumble & the Stingers|B.Bumble & the Stingers|B Bumble & the Singers
+B. Cupp & The Fill-Ups
+Baba Richie Blues And The Raags
+Baby Blonde & The Downs
+Baby Mollusk and the Big Babies
+Babylove & the Van Dangos
+Bachman & Turner
+Bad Liver & Hans Brustna Hjärtan|Bad Livers & Hans Brustna Hjärtan
+Badge & Company
+Baja & The Blasters
+Balaam and the Angel
+Balance and Composure
+Baldhead & the Dreads
+Ballu & Giry|Sturm und Drug
+Balthazar B & The Beatitudes
+Bamse & Kylling|Bamse og Kylling
+Banana and Louie
+Banana and the Bunch
+Bandaido and the Any Surface Band
+Bane and Illusion
+BANGS & ROMANI
+Banjo & Sullivan
+Banks & Steelz
+Banshee and Something Else We Can't Remember
+Barbara & Ernie
+Barbara Manning and The Go-Luckys!
+Barbecue Bob and the Spareribs
+Barbi & the Kens|Barbie and the Kens
+Barnes & Barnes
+Barney Bentall and the Legendary Hearts|Barney Bentall and The Lonely Hearts
+Barney Wilen and His Amazing Free Rock Band
+Barny & the Rhythm Allstars
+Baron Thomas & the Blue Crystals
+Baroque & Hungry
+Barrence Whitfield and the Savages
+Barry and Sally Childs-Helton
+Barry and the Beachcombers
+Barry and the Tamerlanes
+Bart & Friends|Bart Friends
+Barton and Harry
+Bash & Pop
+Basile And Ze Pecqu'Nouz Groupe
+bass+arts
+Bastards and the Buzzards
+Batdorf & Rodney
+Batman and Robin
+Bats & Mice
+Bauer, Garn & Dyke
+BB and the Blips
+BD+theSHEEKS
+Beans & Fatback
+Beard & Chip
+Bears and Company
+Beatle Hans & the Paisley Perverts
+Beats and Styles
+Beau and the Arrows
+Beau Basement & The Razorblades
+Beauregard and the Tuffs
+Beaux Gris Gris & The Apocalypse
+Beaver & the Trappers
+Bebo and the Goodtime Boys
+Becky & Cloud
+Becky & The Politicians
+Bee and Flower
+Bee Dee Kay & The Roller Coaster|B.D. Kay & The Roller Coaster
+Beehive & the Barracudas
+Before and After Science
+Beggars And Gentry
+Beggars & Thieves
+Bell and Arc
+Bell, Book & Candle
+Bella and the Bizarre
+Bells And Ravens
+Bells & Whistles
+Beluga And The Human Ashtrays
+Ben&Ben|The Benjamins
+Ben & Jason
+Ben + Vesper
+Ben Calvert & The Swifts
+Ben Davis & The Jetts
+Ben Dover & The Screamers
+Ben Ely and the Mungo Fungo
+Ben Harper and Relentless7|Relentless7
+Ben Harper & The Innocent Criminals
+Ben Valasek And The Growlers
+Ben Wild and the Wild Band
+Benedict Arnold & The Traitors
+Benny and The Clones
+Benny & The Mid-Knights
+Benny and the No-Goods
+Benny Grunch & The Bunch
+Bent Bolt & The Nuts
+Bepi & The Prismas
+Beppe Starnazza & I Vortici
+Bern & the Bastards
+Bern Elliott and the Fenmen|Bern Elliot & the Fenmen
+Bernadette Seacrest and Her Provocateurs
+Bernd Begemann & die Befreiung|Bernd Begemann
+Bernie Dieter and Dead Man Label
+Bernie Woods & The Forest Fires
+Bert & Friends
+Bert & Ray
+Bert Blackmont and The Bucks
+Bert Susanka & The Astronaut Love Triangle
+Bertha & Friends
+Beth Jeans Houghton & The Hooves of Destiny
+Beto & Kara
+Beto and the Fairlanes|Beto y los Fairlanes
+Bette Bright and The Illuminations
+Bette Davis & the Balconettes|Bette Davies & the Balconettes
+Bettie and The Handsome Trio
+Betty & the Bops
+Betty and the Boy
+Betty and the Werewolves
+Betty Machete and the Angry Cougars
+Between August and December
+Between May and April
+Between the Devil and the Deep Blue Sea
+Between You & Me|BYAM
+Bev Rage & the Drinks
+BG+|БГ+
+Bharat Karki & Party
+Biff K'narly and the Reptilians
+Big Al and the Heavyweights|Unknown Blues Band
+Big & Beautiful
+Big B and the Magic Bullets
+Big Balls & the Great White Idiot|Big Balls
+Big Boy Bloater and the Limits
+Big Crow Pete & the Big Creek Boys
+Big Daddy & Rockin' Combo
+Big Dave and the Ultrasonics
+Big George and The Business|BGB
+Big Jay V & The Band
+Big Joe and the Dynaflows
+Big John Bates & the Voodoo Dollz
+Big Ray and the Futuras
+Big Sandy and His Fly-Rite Boys|Big Sandy & The Fly-Rite Boys
+Big Sandy and the Fly-Rite Trio
+Big Savod & The Deep Manko
+BigFeet & LaLa
+Bill Alex & The Dixie Drifters
+Bill Allen & The Back Beats
+Bill & Will
+Bill Botting & The Two Drink Minimums
+Bill Bourne & Tippy Agogo
+Bill Crittenden & The Sweet Georgia Boys
+Bill Direen & The HAT
+Bill Fadden & The Mostly Losers
+Bill Fadden & The Rhythm Busters
+Bill Fadden & The Silvertone Flyers|Bill Fadden|Bill Fadden & The Silvertone Fliers
+Bill Janovitz and Crown Victoria
+Bill Justis & His Orchestra|Bill Justice & His Orchestra|Bill Justis' Orchestra
+Bill Kimber & The Couriers
+Bill Kreutzmann's Billy & The Kids
+Bill Lloyd And The Tallymen
+Bill Nelson and The Gentlemen Rocketeers
+Bill Nettles & His Dixie Blue Boys
+Bill Plummer & The Cosmic Brotherhood
+Bill Popp and the Tapes|The Tapes
+Bill Toms & Hard Rain
+Billie and the Kids
+Billie the Vision & The Dancers
+Billy & Lillie|Billie & Lillie
+Billy & The Bad Peach
+Billy and the Boingers
+Billy & the Essentials
+Billy and the Kids
+Billy & The Kidz
+Billy and the Lost Boys
+BILLY & THE SLUTS
+Billy and the Willies
+Billy Bacon and the Forbidden Pigs
+Billy Bibby & The Wry Smiles
+Billy Bond and The Jets
+Billy Bragg and the Blokes|Billy Brag & the Blokes
+Billy Bragg & The Red Stars
+Billy Brillantine & The Bandit Rockers
+Billy Childish and the Blackhands|The Blackhands
+Billy D and the Hoodoos
+Billy Dwayne and the Creepers
+Billy Gibbons and The BFG's|The BFG's
+Billy Guitar & the Nighthawks|Billy Guitar & Knighthawks
+Billy Karloff & The Extremes
+Billy King & The Bad Bad Bad
+Billy Mack and the Juke Joint Johnnies
+Billy Pepper & The Pepperpots
+Billy Rancher and The Unreal Gods
+Billy Riot and the Violent Fuckwits
+Billy Scott & The Georgia Prophets|Billy Scott and the Prophets|Georgia Prophets
+Billy Thorpe & the Aztecs|The Aztecs|Billy Thorpe and The Original Aztecs
+Billy Thunderkloud And The Chieftones
+Binky Baker & The Pit Orchestra
+Birch and Hallam
+Bird and the Bees
+Birds & Batteries
+Birds and Buildings
+Birth and Fire
+Birth and Loss
+Birtles & Goble
+Bischoff & Gesellschaft
+Bisson and the Vikings
+Bita and the Botflies
+Bitch and Animal
+BITCH&CHIPS
+Bitches n Bastards|Bitches & Bastards
+Björn Afzelius & Globetrotters
+BK & Dad
+Black & Damned
+Black and Shadows
+Black & White
+Black And White World
+Black Casino and the Ghost
+Black Eyes & Neckties
+Black Flak and the Nightmare Fighters
+Black Jake and The Carnies
+Black Joe Lewis & The Honeybears
+Black Randy & the Metrosquad|Black Randy and His Elite Metrosquad|Black Randy and His Metrosquad
+Black Sand and Starless Nights
+Blackburn & Snow
+Blackie and the Rodeo Kings
+Blade and Bath
+Blake Brown & The American Dust Choir
+Blast Furnace & The Heatwaves
+Blått & Rått
+Blimpy and the Heavies
+Blind Adam And The Federal League
+"Blind" Rage and Violence
+Blindfolded and Led to the Woods
+Blisters 'n' Gray
+Blood & Batteries
+Blood & Iron
+Blood & Paint
+Blood & Roses
+Blood and Thunder
+Blood & Time
+Bloody Dead and Sexy|Bloddy, Dead & Sexy
+Bloody Holly and the Ricketz
+Bloody Mess & Hate
+Bloodygrave & Die Lust!
+Blot & Bod
+Blue for Two & Co
+Blues & Rock
+Blues & Soda
+Blut + Eisen|Blut und Eisen
+Bo and Peep
+Bo and The Locomotive
+Bo Candy and His Broken Hearts
+Bo Donaldson and the Heywoods
+Bo Porter & The Dixie Rockets
+Bo Toliver & His Timers|Bo Tolliver & His Timers
+Bob & Earl
+Bob and His Agents
+Bob & Lisa
+Bob & Sheri
+Bob and the Bearcats
+Bob And The Showmen
+Bob and Vic
+Bob Azzam & The Great Expectation
+Bob B. Soxx and the Blue Jeans|Bob B Socks & The Blue Jeans|Bob B. Sox & The Blue Jeans
+Bob Barbeque / Willy Would-Be & Agaath
+Bob Callaway & the Chicks|Bob Calloway & the Clicks
+Bob Corritore & Friends
+Bob Dawn & His Orchestra
+Bob Dulas & The Damage Control
+Bob Fleming and the Cambria Iron Company
+Bob Frank and John Murry|Bob Frank and John Murray
+Bob Irwin and the Pluto Walkers
+Bob Marley & The Wailers|Bob Harley and the Wailers|Bob Marley, The Wailers
+Bob Mattice and The Phaetons
+Bob Moore & His Orchestra
+Bob Moore and the Temps
+Bob Ohiri & His Uhuru Sounds
+Bob Seger & The Last Heard
+Bob Thiele and His New Happy Times Orchestra
+Bob Weir and Wolf Bros.
+Bobby & Blumm
+Bobby & Laurie
+Bobby and Synthia
+Bobby & Terry Caraway|Caraway Brothers
+Bobby and the Bengals
+Bobby & The Midnites
+Bobby Beausoleil and the Freedom Orchestra
+Bobby (Boris) Pickett and the Crypt-Kickers|Bobby 'Boris' Picket and the Crypt Kickers
+Bobby Brown & the Curios|Bucky Brown & The Curios
+Bobby Bunny and The Jackrabbits
+Bobby Chandler and His Stardusters
+Bobby Comstock & The Counts
+Bobby Conn & The Glass Gypsies
+Bobby Day & the Satellites
+Bobby Dean and The Worried Minds
+Bobby Fuller and the Fanatics
+Bobby Ganoush & The Babies
+Bobby Joe Ebola & The Children Macnuggits
+Bobby Kitchens & the Dirty Dishes
+Bobby Long & His Satelites|Bobby Long & His Satellites
+Bobby Mabe & The Outcast
+Bobby Mack and Night Train
+Bobby Mahoney and the Seventh Son
+Bobby Mitchell & The Toppers
+Bobby Please and The Pleasers
+Bobby Swanson & His Sonics
+Bobby Thompson and The Groove
+Bobby Vee & The Shadows
+Bobby Vee and the Strangers
+Bobby Wallisch Jr. & Acid.Prof
+Bobr & Motýl
+Bocky & The Visions
+Body & Blood
+Body and Soul
+Body & the Buildings
+Boeing Duveen & The Beautiful Soup
+Bogart and the Addictives
+Bogsey and the Argonauts
+Bolland & Bolland|Bolland|Rob Bolland & Ferdi Bolland
+Bończyk & Krzywański
+Bones and Jones
+Bonney & Buzz
+BONNIE & THE BANG BANG
+Bonnie & The Mere Mortals
+Bonnie Whitmore & Her Band
+Boo and Boo Too
+Boo Boo & Bunky
+Booby Butt and the Fishsticks
+Booker T. & the MG's|Tooker T. & MG's|Brooker T. & the MGs
+Boondoggle & Balderdash
+Booth and the Bad Angel|Tim Booth & Angelo Badalamenti
+Boots & Braces
+Boots Brown & His Blockbusters|Boots Brown & The Blockbusters
+Boots n All
+Boppin' Steve & The Playtones
+Bound and Gagged
+Box and the Twins
+Boy & His Rollin' Kids|Boy & His Rolling Kids
+Boyd Bennett & His Rockets
+Boyer & Talton
+BOYZ & GIRL
+Boz & The Bozmen
+BPM&M
+B.Polar & the Spacefuckers
+Brød & Sirkus
+Brad Chicken & the Bootstraps
+Brad Curtis & The SOME x 6 Band
+Brad Vickers and His Vestapolitans
+Brain Damage and Death
+Bram Vermeulen & De Toekomst
+Branden Daniels and The Chics
+Brandon Lake & Phil Wickham
+Brant Bjork and The Bros
+Bread and Beer Band
+BREAD & BUTTER
+Bread and Circuits
+Bread & Roses
+Bread and Water
+Bread and Wine
+Bread, Love and Dreams|Amaryllis
+Break and Enter
+Brenda Byers and The Neighbors Four
+Brendan Croker & the 5 O'Clock Shadows|Brendon Croker and the 5 O'Clock Shadows
+Brendan Kelly and The Wandering Birds
+Brendan Lynch and The Honeyblister
+Brent Arnold & The Spheres
+Bret Phillips & The Working Class Disease
+Brett Marvin and The Thunderbolts
+Brett Netson and Snakes
+Brian and Chris
+Brian and Michael|Bryan & Michael|Kevin Parrott & Michael Coleman
+Brian Auger & the Trinity|Brian Anger & the Trinity
+Brian Bonz & the Dot Hongs
+Brian Finch & Jim Henson
+Brian Setzer and The Nashvillains
+Brian Setzer and the Tomcats|The Tomcats
+Brian White and Justice
+Brian Wright & The SneakUps
+Brick + Mortar
+bride and groom
+Bridge and Tunnel
+Bridges and Knights
+Bridges and Powerlines
+Bright And Clear Ltd.
+Bright & Early
+Brigid Dawson & The Mothers Network
+Brigitte Stefan & Meridian
+Brijitte West and the Desperate Hopefuls
+Brix & The Extricated
+Brock & Sgro
+Broken & Burnt
+Brooks & Dunn
+Broomsticks and Hammers
+Brot & Salz
+Brother & Bones
+Brother Duke and the Deltas
+Brother Fox and The Tar Baby
+Brother Lee and the Leather Jackals
+Brothers&Sisters|Sadie and Sonny
+Brothers Grim And The Blue Murders
+Brothers n Arms
+Bruce & Terry
+Bruce Duncan and The Impulses
+Bruce Hornsby & the Noisemakers
+Bruce Hornsby & the Range
+Bruce Hughes & The All Nude Army
+Bruce Joyner and The Plantations
+Bruce Woolley & The Camera Club|Camera Club|Bruce Woollry & The Camera Club
+Bruiser and Bicycle
+Brundlefly & the Swede
+Bruno and the Outrageous Methods of Presentation
+Bryan Scary & the Shredding Tears
+Bryn Gregory & The Co-Stars
+Bubble Tea and Cigarettes
+Buck & Evans
+Buck Biloxi and the Fucks
+Buck Jones & His Rhythm Riders
+Bucket & Co
+Buckner & Garcia
+Bucky & the Premieres|Bucky & Premiers|Bucky & the Premiers
+Bud Bronson & The Good Timers
+Bud Hunga and His Combo
+Bud Williams and His Smiling Buddies
+Buddy & Julie Miller
+Buddy and The Shamrocks
+Buddy Curtess and The Grasshoppers
+Buddy Hubbard & The Coachmen
+Buddy Sharpe and The Shakers
+Bugs and Rats
+Bugs Henderson and the Shuffle Kings
+Bugs Henderson & the Stratoblasters
+Build and Destroy
+Build and Release
+Bujie and the Highrise
+Buke and Gase|Buke and Gass
+Bulldozer and the Machine Guns
+Bumble & the Beez
+Bumsy and the Moochers
+Bundy and the Spins
+Bunky and Jake
+Bunny & Beaker
+Bunny & the Lakers
+Bunny Wabbit and the Wock'n'Woll Pwayboys
+Burr Bailey & the Six-Shooters
+Bury Them and Keep Quiet
+Buskin & Batteau
+Buster Poindexter and His Banshees of Blue|Buster Poindexter & His Banchees of Blue|Buster Pointdexter and His Banshees of Blue
+Butch Casserole & The Sunray Lamps
+Butch Engle & The Styx
+Butch, Peggy, And Little John
+Butch Walker and the Black Widows
+Butch Walker and the Let's-Go-Out-Tonites!
+Butchamana and the Big Bang Brothers Band
+Buttons and Mindy
+Buzz and the Flyers
+Buzz Campbell & Hot Rod Lincoln
+By Blood And Iron
+By Fire & Sword
+Byrne & Barnes
+Byron & The Mortals
+Byron Lee and the Dragonaires|Brion Lee and the Dragonaires|Bryon Lee & the Dragonaires
+Byron Nash & Plan B
+Byronic Sex & Exile
+C++
+C and C Surf Factory
+C & K Vocal
+C+C=Maxigross
+C. J. Feeny & The Spellbinders
+C. Newman & Janet Smith
+C Z A R I N A|Czarina
+C2 & The Brothers Reed
+Cabela and Schmitt
+Cabo Joe & Chop Chop
+Cadillacs & Cadavers
+Caesar & Cleo
+Caesar and His Romans
+Cagney and Lacee
+Cain and Abel
+Cain & Abel 90210
+Caine Mutiny and the Kallisti Apples of Nonsense
+Cains & Abels
+Cal & The Calories
+Cal Rock & Roll
+Caleb & the Homegrown Tomatoes
+Caleb Stine and The Brakemen
+Call and Response
+Campbell & Johnston
+Camperdown & Out
+Candy and the Stripes
+Candy&Whip
+Cane N Able
+Cannibal & the Headhunters
+Cannons and Clouds
+Capguns 'n' Coke
+Capone and the Bullets
+Captain Bogg & Salty
+Captain Bringdown & the Buzzkillers
+Captain Clegg and the Night Creatures
+Captain Daniels and the Sunnybrook Sailors
+Captain Groovy and His Bubblegum Army
+Captain Kickarse and the Awesomes
+Captain Lockheed & The Starfighters
+Captain Roswell and the Lost Alien Tribe
+Captain Swamp & The Miracle Crystal Ball
+Captains of Sea and War
+Capt'n Trips and The Kid
+Cari Lee & The Saddle-Ites
+Carl & The Rhythm All-Stars
+Carl Barât and The Jackals
+Carl Bonafede and The Gemtones
+Carl Holmes and The Commanders|Carlton Holmes and the Comanders
+Carl Sagan and The War Over Humanity
+Carl Wayne & The Vikings|The Vikings|Keith Powell & the Vikings
+Carlos & his Coyotes
+Carlos & the Bandidos
+Carmela Gross & Wagner|כרמלה גרוס ואגנר|Carmela Gross Wagner
+Carmen Ghia & The Hotrods
+Carmen Maki & Oz|カルメン・マキ&OZ
+Carol Pacey & The Honey Shakers
+Carolina & Her Rhythm Rockets
+Carolina Otero & The Someone Elses
+Caroline Smith and the Good Night Sleeps
+Carolyn Mark & The New Best Friends
+Carolyn Wonderland and the Imperial Monkeys
+Carrie Nation & the Speakeasy
+Carry & Ron
+Carson Cole And The Hailstones
+Carus and the True Believers
+Casagrande & Hanysz
+Casanova Frankenstein And The Disco Boys
+Cäsar & Die Spieler
+Casey Baker & The Buffalo Sinners
+Casey Jones and His Engineers
+Casey Jones & the Governors
+Casey Neill & the Norway Rats|Casey Neil & The Norway Rats
+Casey Sisters & the Salt Flat Stompers
+Cash & Skye
+Cash Rivers and The Sinners
+Cash Savage and The Last Drinks
+Cashman & West
+Cashman, Pistilli & West|Buchanan Brothers
+Casper & the Cookies
+Casper Fandango And His Tiny Sick Tears
+Cat & Maxim
+Cat and the Gators|Cat and the Garors
+Cat Casual & the Final Word
+Cat Mother and the All Night Newsboys
+Cat Myles & the Possessions
++Catar Ciss+|+カタルシス+
+Catastrophe & Cure
+Cathedrals & Cars
+Catherine & The Owl
+Cathy & the Heat
+Cats and Cats and Cats
+Cats & Dinosaurs
+Cattivo And His Orchestra
+Cattle & Cane
+Caulfield and his Magical Violin
+Cauliflower Ass and Bob
+Caveman & the Banshee
+Caviar & Cigarettes
+Caz and the Day Laborers
+C.B. Carlyle & the Desert Angels
+C.C. And The Chasers
+Cease and Desist
+Cecil Campbell & His Tennessee Ramblers
+Cecilia já não é + a mesma
+Cecilio & Kapono|Cecilio & Henry Kapono|Cecilio Rodriguez & Henry Kapono Ka'aihue
+Celia & the Mutations
+Cellutron & the Invisible
+Cerati & Di Angelo
+Ceschi and Friends
+CG & the Hammer
+Chaco & Hell's Angel|チャコとヘルス・エンジェル
+Chad Allen & The Reflections
+Chad & Jeremy|Chad Stewart and Jeremy Clyde|Chad Stewart, Jeremy Clyde
+Chad and the Meatbodies
+Chain and envy
+Chain and the Gang
+Chained and Desperate
+Chalice and Blade
+Chalk & Numbers
+Chaos and The Cosmos
+Chapi Chapo & Les Petites Musiques de pluie
+Chapter And Verse
+Charles & Morgan
+Charlie Adams & The Lone Star Playboys
+Charlie & Esdor
+Charlie & the Hot Wheels
+Charlie and the Moonhearts|Moonhearts
+Charlie & The Wide Boys
+Charlie Burton and The Texas Twelve Steppers
+Charlie Hightone and the Rock-It's
+Charlie Marshall and The Body Electric
+Charlie Megira & The Modern Dance Club
+Charlie Musselwhite & The Dynatones
+Charlie Pickett & The Eggs
+Charlie Pickett & The MC3
+Charlotte and the Harlots
+Charly Coombes & The New Breed
+Charly Lownoise & Mental Theo|Chaly Lownoise & Mental Theo|Charly Lownoise & M. Theo
+Charm & Chain
+Charts and Maps
+Chase and the Barons
+Chatterbox and the Latter Day Satanists
+Chaz & The Classics
+Chaz and the Motorbikes
+Cheap and Nasty
+Cheap 'n' Nasty
+Cheech & Chong|Cheech y Chong
+Chef and the Gang
+Cherry and the Other People
+Cherry & the Vipers
+Cherry Casino and the Gamblers
+Cherry Cherry and The Export Data
+Cherry Tess & Her Rhythm Sparks
+Chesty Malone and The Slice 'em Ups
+Chet Vincent & The Big Bend
+Chick 'n' Band
+Chico & The Gypsies|Chico & Les Gypsies|Chico & The Gipsies
+Chie & The Wolf Baits
+Chihiro & Billys Sandwitches Onitsuka|鬼束ちひろ & BILLYS SANDWITCHES
+Children and Corpse Playing in the Streets
+Children & Lions
+Chili and the Whalekillers|Chili and the Tonic Fish
+Chilli & the Baracudas
+Chilli Willi and the Red Hot Peppers
+Chimes & Bells
+Chini and the Technicians
+Chip Hanna & The Berlin Three
+Chloe & the Lonesome Cowboy
+Chris & Carla
+Chris & Cosey|Carter Tutti|Chris & Casey
+Chris and Tad
+Chris and Thomas
+Chris Cacavas & Junk Yard Love|Chris Cacavas & Junkyard Love
+Chris Colepaugh and the Cosmic Crew
+Chris Connelly and The Bells
+Chris Daniels & the Kings
+Chris Duarte & Bluestone Co.
+Chris Farlowe and the Thunderbirds
+Chris Forsyth & The Solar Motel Band
+Chris Gaffney and The Cold Hard Facts
+Chris King & The Gutterballs
+Chris McKay & The Critical Darlings
+Chris McKay & The Masketeers
+Chris Morgan & The Togas|Chris Morgan, Togas
+Chris OG and the Dopameanies
+Chris Richards & the Subtractions
+Chris Shiflett & the Dead Peasants
+Chris Stamey & The dB's|Chris Stamey Group
+Chris Whitley & The Bastard Club
+Christian Bland & The Revelators
+Christian Décamps & Fils
+Christians and Lions
+Christine and the Queens|Héloïse Adélaïde Létissier|Héloïse Létissier
+Christus & the Cosmonaughts
+Christy & Emily
+Chubby and the Gang
+Chubby Nothin' and the Bone
+Chuck and Chuckles
+Chuck Barr & The Playboys
+Chuck Berry and His Combo
+Chuck Johnston & The Jaycees
+Chuck Martin & The Righteous Kind
+Chuck Mosley and VUA|Vanduls Ugnst Alitersy|Vanduls Ugenst Allliderasy
+Chuck Prophet & The Mission Express
+Chuck Prophet and the Spanish Bombs
+Chuck Trois & The National Bank|The National Bank with Chuck Trois
+Chuck Wagon & The Wheels
+Chugga and the Fuckheads
+Chungin & The Strap-on Faggots
+Chunky, Novi & Ernie
+Church & Puppets
+Churches & Trains|Timothy Mengle|Timy Mengle
+Chuy & the Bobcats
+Cian Nugent & The Cosmos
+Cim Dahlle & The Damage Done
+Cindy & The Barbi Dolls
+Cindy & The Saffrons
+Cipes and the People
+Circles and Squares
+Cities and Years
+Citizens Here and Abroad
+City and Colour
+City Lights & Shorelines
+CJ & the Satellites
+Claire Foxx and the Antisocial Justice Worriers
+Claire Thomas & Susan Vezey
+Clara Ward & The Ward Singers|The Clara Ward Singers
+Clare & the Reasons
+Clare Bowditch and The Feeding Set
+Clarence Clemons & The Red Bank Rockers|Clarence Clemons & Red Bank Rockers
+Clarke and the Himselfs
+Clayton Bellamy & the Congregation
+Clean Girl and the Dirty Dishes
+Clemens & Co
+Clet and Suzanne
+Cliff and Ivy
+Cliff Barnes & the Fear of Winning
+Cliff Bennett & the Rebel Rousers|Cliff Bennet & the Rebel Rousers
+Cliff Edmonds & The Virginians
+Cliff Morrison & The Lizard Sun Band
+Clive Langer & The Boxes
+Clive Scott & The Skywegians
+Clockwork Wolf & Co.
+Clowns & Helden
+Clyde and the Milltailers
+Coal & Crayon
+Cobalt & the Hired Guns
+Coco & die Rhythmus Raketen|Coco & die Rhytmusraketen|Coco & die Rhythmusraketen
+Coco Cobra & The Killers
+Cody Brennan & the Temptations
+Cogs and Sprockets
+Coki & The Killer Burritos|Killer Burritos
+Col. Bruce Hampton & The Aquarium Rescue Unit
+COLD+SLEEP
+Cole and The Embers
+Cole Palme and Heavy Friends
+Cole Younger and The Koolettes
+Colin Cook & The Strangers
+Colin Hicks & The Cabin Boys
+Colin Spring & The Band That Murdered Silence
+Colour & Shade
+Colvin & Earle
+Come and See
+Compass & Dave Doom
+Conan Neutron & the Secret Friends
+Condor & Jaybird
+Connan and the Mockasins
+Connor Bracken and the Mother Leeds Band|Mother Leeds Band|Leeds
+Conny & Komplizen
+Conny & the Bellhops|Conny & the Bell-Hops
+Conor & Jay
+Conor Oberst and the Mystic Valley Band
+Consul Crayfish & The Blackouts
+Cookie and His Cupcakes
+Cookie Brooklyn and the Crumbs
+Copper & Congress
+Cops and Robbers
+Cops 'n' Robbers|Cops'N'Robbers
+Corea, Clarke & White
+Corky and the Juice Pigs
+Corn Doggy Dog & the 1/2 lb.|Corn Doggie Dog and the 1
+Cornbread and Jerry
+Cornelius Eady and Rough Magic
+Cory & Kirsty Call
+Cory Chisel and the Wandering Sons
+Cory Croft & The Band of Phantoms
+Cosmos, Astrid and Me
+Cotton Keays & Morris
+Count and the Colony
+Country Bob & The Bloodfarmers
+Country Mike & the Boys
+Courtney Barnett and Kurt Vile
+Cousins and Conrad
+Cowboy & Spin Girl|Cowboy And Spingirl
+Cowboys & Aliens
+Cpt. Kirk &.|Cpt. Kirk & Reformhölle|Cpt. Kirk & The Incredible Lovers
+Crab Chunk and The Persistent Wafer
+Craic 'n' Roll
+Craig & Michael
+Craig & The Ethics
+Craig Bevan & The Tourists
+Craig Carothers & The Nerve
+Craig McLachlan & Check 1 - 2
+Craig Shaw & The Backbones
+Crash and Britany
+Crash and Burn
+Crash & Ride
+Crazy & The Brains
+Crazy Cavan 'n' the Rhythm Rockers|Crazy Cavan|Crazy Cavan and the Rhythm Rockers
+Crazy Daisy & The Vienna Stressmen
+Crazy Dolls & The Bollocks
+Crazy Joe and the Mad River Outlaws
+Crazy Joe and the Variable Speed Band
+Cris Kevin and the Comics
+Cristobal and the Sea|CATS
+Crook & The Bluff
+Crosby, Nash & Young
+Cross 'n' Crazy
+Crox and Sox
+Cryer & Ford
+Crystal and Runnin' Wild
+Crystal Bright & the Silver Hands
+Cub Koda & The Points
+Culebra & Thee Evolution Surf School
+Curl Up and Die|CURLUPANDDIE
+Curly Phillips & The Night Riders
+Curry & Coco
+Curt & Roland
+Curt and the Contras
+Curt Block And The Vibrations
+Curtis Knight and The Squires
+Cute and Cuddly Kittens
+Cuthbert and the Night Walkers|Cuthbert and the Nightwalkers
+Cy Barkley and The Way Outsiders
+Cyann & Ben
+Cygnus and the Sea Monsters|Cygnus and The Sea Monster
+Cymbal and Clinger
+Cyrus Youngman and The Kingfishers
+D+
+D & V
+D. Charles Speer and the Helix
+D+L
+Da Rocka & da Waitler
+Daantje & The Golden Handwerk
+Dacia & the WMD
+Dad and the Boys
+Daisuck & Prostitute
+Daisy & Jane
+Daisy Jones & the Six
+Daizo & Elephant Koshiba
+Dale & Grace
+Dale Barclay & Laura St. Jude
+Dale Hawkins and His Escapades
+Dale Rocka and The Volcanoes
+Dallas Wayne & The Dimlights
+Dalmatian Rex and the Eigentones|Dalmation Rex and the Eigentones
+Dalton Deschain & the Traveling Show
+Damaged & Co.
+Dan & Drum
+Dan Andriano & The Bygones
+Dan Baird and Homemade Sin
+Dan Baird and the Sofa Kings
+Dan Bubien & the Delta Struts
+Dan Darrah & The Rain
+Dan Freeman and the Serious
+Dan Getkin and the Twelve Six|Dan Getkin|Dan Getkin Band
+Dan Hicks and His Hot Licks|Dan Hicks and the Hot Licks
+Dan Hylander & Orkester
+Dan Israel and the Cultivators
+Dan Luke and the Raid
+Dan Mariska and The Boys Choir
+Dan Michaelson and the Coastguards
+Dan P. and the Bricks
+Dan Rumsey & The Dark Days
+Dan Vapid and The Cheats
+Dan Webb and The Spiders
+Dan Zanes and Friends
+Dana Skully and the Tiger Sharks
+Danbert Nobacon and The Axis of Dissent
+Daniel and the Scandals
+Daniel Belleza & Os Corações Em Fúria
+Daniel Bonte & The Bona Fide|Daniel Bonte
+Daniel Ellsworth & The Great Lakes
+Daniel Francis Doyle & The Dreams
+Daniel Kahn & The Painted Bird|Dan Kahn & The Painted Bird
+Daniel Land & The Modern Painters
+Daniele Stallone and His Loud Roll Shuffle
+Danielle Howle & The Tantrums
+Danny & Armi
+Danny & Dusty
+Danny and His Flying Arrows
+Danny & Jerry
+Danny & The Champions of the World|Danny George Wilson & The Champions Of The World|Danny & The Champs
+Danny & The Chicks
+Danny and the Counts
+Danny and The Darleans
+Danny and the Doorknobs
+Danny and the Dressmakers
+Danny & The Electro Strings
+Danny & The Fat Boys
+Danny & the Juniors|Dan & the Juniors|Denny & the Juniors
+Danny & the Nightmares
+Danny & the Other Guys
+Danny & The Parkins Sisters
+Danny & The Seniors
+Danny & The Sessions
+Danny & the Wonderbras
+Danny Chaimson & The 11th Hour
+Danny Dean & The Homewreckers|Danny Dean & The Home Wreckers
+Danny Diamond and The Rubies|Danny Diamond
+Danny Diaz and the Checkmates
+Danny Flanigan and The Rain Chorus
+Danny Iida & Paradise King|ダニー飯田とパラダイスキング|Danny Iida and the Paradise King
+Danny Michel & The Benque Players
+Danny Newcomb & The Sugarmakers
+Danny "O" & The Astrotones
+Danny Rebel & the KGB
+Danny Rivers & the Alexander Combo
+Danpyunsun and the Sailors|단편선과 선원들
+Danté and the Evergreens|Dante & His Friends|Dante & Friends (The Evergreens)
+Dany Laj and the Looks
+Darcy Malone and the Tangle
+Darian and Friends
+Dario and the Clear
+Dario Mars and the Guillotines
+Darius and the Magnets
+Dark Sun and the Rising Telepaths
+Darkness & Jive
+Darko Rundek & Cargo Orkestar|Darko Rundek & Cargo Orkester
+Darkwater and Stars
+Darky Dark and the Junkie Bunch
+Darla and the Blonde
+Darren Hayman & The Long Parliament
+Darren Hayman and the Secondary Modern
+Darren Hodson and The Southern Companion
+Darrin Stout & The Starlighters
+Darts & Arrows
+Dasta and the Smokin' Snakes
+Dave Alvin and The Guilty Men|David Albert Alvin
+Dave & Ansel Collins|Dave & Ansill Collins|Dave Barker & Ansel Collins
+Dave & Mighty
+Dave & The Customerz
+Dave & the Customs
+Dave and The Derros
+Dave and the Dirty Humans
+Dave & the Mistakes
+Dave And The Shadows
+Dave Appell and the Applejacks|Dave Appel & the Applejacks|The Applejacks
+Dave Berry & The Cruisers
+Dave Bishop and the Apostles
+Dave Cloud & The Gospel of Power
+Dave Evans & Nitzinger
+Dave Evans and Thunder Down Under
+Dave Graney and the Lurid Yellow Mist
+dave graney and the mistLY
+Dave Graney 'n' the Coral Snakes|Dave Graney With the Coral Snakes|Dave Graney and the Coral Snakes
+Dave Lindholm & White Midnight
+Dave Matthews & Friends|Dave and Friends
+Dave Matthews & Tim Reynolds
+Dave McCabe & The Ramifications
+Dave McGraw & Mandy Fer
+Dave Miller & The Byrds
+Dave Myers & The Disciples
+Dave Myers and the Surftones|Dave Meyers & the Surftones
+Dave 'n' Lee
+Dave Phillips & The Hot Rod Gang|Dave Phillips & The Hot Rods
+Dave Smalley & The Bandoleros
+Dave Stewart & His Rock Fabulous Orchestra
+Dave Stewart & The Spiritual Cowboys|Dave Stuart & Spiritual Cowboys|Dave Stewart, The Spiritual Cowboys
+Davey & Morris
+David & David
+David & Dominique|David et Dominique|David Jisse & Dominique Marge
+David & Jonathan
+David & the Citizens
+David And The Diversified Sounds
+David and the Giants
+David Blumberg & The Maraby Band
+David Brookings and the Average Lookings
+David Devant and His Spirit Wife
+David Garfield and Friends
+David Hanselmann & The Dudes
+David Hustler & The Trustworthy
+David Johansen and the Harry Smiths
+David John & the Mood
+David Lindley & El Rayo-X|David Lyndley and El Rayo-X
+David Longdon and the Magic Club
+David Marks & The Marksmen
+David McCormack and The Polaroids
+David Peel & Death
+David Peel & The Lower East Side
+David Sancious & Tone|Tone
+David Shaw and the Beat
+David Shelley & Bluestone
+David Singer & The Sweet Science
+David Thomas and Foreigners
+David Thomas and His Legs
+David Thomas and The Pedestrians
+David Thomas & The Wooden Birds
+David Thomas and Two Pale Boys
+David Vanian and the Phantom Chords|The Phantom Chords
+Davie Allan & the Arrows|Dave Allen and the Arrows|Dave Allan & the Arrows with Dick Dale
+Davie Jones & The King Bees|The King-Bees
+Davy Jr. & The Guess Who|Davy Jr. & Guess Who
+Dawn & Dusk Entwined
+Dawn Golden and Rosy Cross
+Day & Dream
+Day Warren and his Hot R&R Band
+Dazey and the Scouts
+D.C. & the Cruisers
+D.D. Verni & The Cadillac Band|Carlo Verni|D. D. Verni
+De Rossi & Bordini
+Deacon & the Rock 'n' Rollers|Deacon & the Rock & Rollers
+Dead & Breakfast
+Dead and Broken
+Dead and Divine
+Dead and Dripping
+Dead and Gone
+deadboy & the Elephantmen
+Deadlines and Diamonds
+Deaf, Dumb and Blonde
+Dean & Britta
+Dear and the Headlights
+Deardorff & Joseph
+Death And Beauty Foundation
+Death & Legacy
+Death & Rebirth
+Death & Taxe$
+Death and the Lament
+Death and the Maiden
+Death & the Miser
+Death and the Penguin
+Death and Vanilla
+Death Love and Acid
+death+qpid
+Declan Welsh & The Decadent West
+Dee & Tee
+Dee Dee Ramone and the Chinese Dragons
+Dee Jay & The Runaways
+Dee Lannon & The Dare-Devil Dillies
+Dee Minor and The Dischords|D Minor and The Discords
+Dee Thomas and the Versatiles
+Defleshed and Gutted
+DeGarmo & Key
+Deke Dickerson and the Ecco-Fonics|Deke Dickerson & The Eccofonics
+Delaney & Friends
+Delbert McClinton & Glen Clark
+Delbert McClinton & Self-Made Men
+Demon & Eleven Children
+Demon & Wizard
+Demonika and the Darklings
+Denim And Leather
+Denis & Denis
+Denis Mazhukov & Off Beat|Off Beat
+Denis The Night & The Panic Party
+Denney and the Jets
+Dennis & Dom Blå Apelsinerna|Dennis & de blå apelsinerna|Dennis och Dom Blå Apelsinerna
+Dennis & the Times
+Dennis Most and the Instigators
+Dennis Quaid & The Sharks
+Denny Belline and The Rich Kids
+Denny Ezba & The Goldens
+Denton and Cook
+Depth & Current
+Dequarious and the Guzzlers
+Derek Kelley and the Speed Wobbles
+Derringer, Bogert & Appice
+Des+karadas|Desmaskaradas|Des+karad@s
+Desert + Fortune
+Desert Druid and the Acid Caravan
+Desmond and the Tutus
+Desmond Child & Rouge
+Desmond Dekker & the Aces|Desmond Dekker, The Aces|Desmond Decker & the Ages
+Destinee & Paris
+Destry Hampton & The Wolves From Hell
+DEVI+TEC
+Devin Lima & The Cadbury Diesel
+Devine and Statton
+Devon Kay & the Solutions
+Dexter and The Moonrocks
+Dežo Ursiny & Ivan Štrpka
+DHI (death and horror inc)|DHI
+Diana & the Rockatones
+Diane and the Shell
+DICE&JOKER
+Dice & The Acid Warrior Lord
+Dick & Dee Dee|Dick & Deedee
+Dick Brave & the Backbeats
+Dick Dale and His Del-Tones|Dick Dale & His Del-Toness|Dick Dale & The Del Tones
+Dick Dale, The Ultras, and Alpha 60
+Dick Dangler & The Testicles
+Dick Delicious and The Tasty Testicles
+Dick Domani And The Demons
+Dick Dynamite and His Hot Lips|Cumulus
+Dick Wagner & The Frosts
+Dickey Betts & Great Southern
+Dickey Lee and The Collegiates
+Dickie & the Gee's
+Dickie Devil and The Deviants
+Dicky and The Tinklers
+Die Fast and Decay
++Dies irae+
+Difford & Tilbrook
+Dig Wayne And The Chisellers
+Digger & the Pussycats
+Diggy Tal & The Numbers
+Dillard & Clark|Dillard & Clarke|The Dillard & Clark Expedition
+Diller and Anderson
+Dimitirs & Efdemones, Oi Mitsotakis|Δημήτρης μητσοτάκης και Οι Ευδαίμονες
+Dinah Cancer and the Graverobbers
+Dinah Rodd & The Drains
+Dinner and a Suit
+Dino and the Chicks
+Dino, Desi & Billy
+Dion & The Belmonts
+Dirk Vermin & The Hostile Talent
+Dirt and Disorder
+Dirty Dirt & The Dirts
+Dis & Co
+Disco Tex and His Sex-O-Lettes|Disco Tex & His Sex|Disco Tex and the Sexo-Lettes
+Disgrace and Terror
+Dissing, Dissing, Las & Dissing
+Dissing, Dissing, Von Daler & Dissing
+Divide & Conquer
+Divide and Dissolve
+Diz and the Doormen
+D.J. & the Wootchyak
+Django James & The Midnight Squires
+Djinn and Miskatonic
+Doc & Prohibition
+Doc Kirby & Co
+Doc Nice & Muddy Feet
+Doc Wenz & The Melancholics
+Doctor and the Crippens
+Doctor and the Medics|Dr. & the Medics
+Doctor Deathray and Her Implements of Destruction
+Doctor Midnight & The Mercy Cult
+Doctor Mix & The Remix
+Doctor NoBot and His Anti-Automatons
+Dodd Ferrelle & The Tinfoil Stars
+Dodo and the Dodo's
+Dodson and Fogg
+Dogs and Diamonds
+Dogs 'N' Bones
+Dogtooth & Nail
+Dolenz, Jones, Boyce & Hart
+Dollar Bill and His One Man Band|Dollar Bill|Ian Bowerman
+Dolly & the Deans
+Dolorio & Los Tunantes
+Dome la Muerte and the Diggers
+Don Airey & Friends
+Don & Dewey
+Don & the Goodtimes
+Don & the Quixotes
+Don Chambers and GOAT
+Don Lang and His Frantic Five|Don Lang & The Frantic Five
+Don McGlashan & The Seven Sisters
+Don Mercedes & The Improvers
+Don Norman & The Other Four|Don Norman & The Other 4
+Don Preston & the South
+Donald King With the Four Juniors and the Five Jays
+Donn DeVore and the Cutie Marks
+Donna & The Kebabs
+Donna Dunne & The Mystery Men
+Donnie & Joe Emerson
+Donnie and the Del Chords
+Donnie Iris and the Cruisers
+Donny And The Mod Men
+Donovan Quinn & The 13th Month
+Doogie White & La Paz
+Doojiman & The Exploders
+Doppler Radar and The Local News
+Dorian & The Mackensies
+Dottie & the Dukes
+Dottie & the Wolfpack|Dottie & the Wolf pack
+Double Dee + Steinski
+Doug And The Inn-Truders
+Doug & the Mystics
+Doug and the Slugs
+Doug & The Slugz
+Doug Clark and the Hot Nuts
+Doug Deming & The Jewel Tones
+Doug Harden & The Desert Suns
+Doug Jay & The Blue Jays
+Doug Legacy & The Legends of the West
+Doug Sahm & The Last Real Texas Blues Band
+Doug Simmons & Glen Mitchell Band
+Doutores & Engenheiros
+Dow Jones & the Industrials
+Down and Above
+Down & Dirty
+Down and Outlaws
+Down and Outs
+Down 'n' Outz|Joe Elliott's Down 'n' Outz
+Doyle Bramhall II & Smokestack
+Dr. Benze & The Hellboys
+Dr. Bifes & Os Psicopratas
+Dr. Feelgood & The Interns|Piano Red & The Interns
+Dr. Fink and the Mystery Band
+Dr. Geek and The Cult of Men
+Dr. Geek and The Freakshow
+Dr. Haze & The Wise Lizardz
+Dr. Hector and the Groove Injectors
+Dr James and the Zero Patients
+Dr. John and the Lower 911|The Lower 911|The Lower 9-11
+Dr. Kevorkian & The Suicide Machine
+DR:OP:FR:AM+E
+Dr. Phibes and the House of Wax Equations|Dr. Phibes
+Dr. Silvana & Cia
+Dr. Snout & His Hogs of Rhythm
+Dr. West's Medicine Show & Junk Band
+Dr. Wily and The Robot Masters
+Dr. Woggle & the Radio|Dr. Woggle|Dr. Woogle and the Radio
+Dr. Wu' And Friends
+Drafi Deutscher and His Magics|Drafi Deutscher's Magics|The Magics
+Drawn and Quartered
+DREAD+NOUGHT
+Dreamer & Son
+Dreams and Doorways|UFN
+Dreams and Visions
+Dredd Foole and the Din
+Drew Grow and the Pastors' Wives
+Drew Holcomb & the Neighbors
+Drinking Boys and Girls Choir
+Driver & Driver
+Drums & Tuba|Drums|And Tuba
+Drums As Guns And Chords As Cries
+Drunk Tyrone and the Rubdown Preachers
+Duane Eddy & His Orchestra
+Duane Eddy and His Rock-A-Billies|Duane Eddy and His Rockabillies
+Duane Eddy & The Rebelettes
+Duane Eddy & The Rebels|Duane Eddy & His "Twangy" Guitar And The Rebels
+Duck and Cover
+Duffy Bishop & The Rhythm Dogs
++DuLT+|Lilith Dult|ɗʉɭʈ☩
+Dumb and the Ugly
+Dumb N Dumber
+Duncan and the Dragonslayers
+Duncan Reid and the Big Heads
+Dusk And Darkness
+Dust & Bones
+Dust & the Dukes
+Dustin Douglas & The Electric Gentlemen
+Dusty Chance & The All Nighters
+Dusty Gannon and the Agonal Gasps
+Dusty Gray & His Rough Ridin' Ramblers
+Dusty Rhodes and the River Band
+Dux & Downtown
+D'Virgilio, Morse & Jennings
+Dwayne and the Rock Hard Johnsons
+Dwayne Dopsie & The Zydeco Hellraisers|The Zydeco Hellraisers
+Dwight Douglas & the Jayhawkers
+Dylan Kirk & The Killers
+Dylan Sevey & The Gentlemen
+Dylan Sires & Neighbors
+E. Sarmo & Elite
+Eagle and Talon
+Eagle and the Worm
+Earl & the Agitators
+Earl Connelly and Orchestra
+Earl Pickens & Family
+Earl Royce and the Olympics
+Earth and Fire Orchestra
+Earth and Pillars
+Earth and Ruin
+Earth, Wind & Fire|Earth , Win and Fire|Heart, Wind & Fire
+Earthmen and Strangers
+East Bay Ray And The Killer Smiles
+Eb & Sparrow
+EB Anderson & The Resolutes
+Ebbot Lundberg & The Indigo Children
+Ebenezer and the Bludgeons|Ebeneezer & the Bludgeons
+Echoes and Signals
+Ed Hale and the Transcendence
+Ed Kuepper & The Yard Goes On Forever
+Ed Pettersen & The High Line Riders
+Eddie & the Flatheads
+Eddie & The Strawberries
+Eddie and the Subtitles
+Eddie and the Tide
+Eddie and Thee Scorpions
+Eddie Argos and The Lo Fi Punk Rock Motherfuckers
+Eddie Bartell And His Dukes Of Rhythm
+Eddie Bond & The Stompers|Eddie Bond And His Stompers
+Eddie Boyd & The Phatapillars
+Eddie Day and the Night Timers
+Eddie Reynolds and His Band
+Eddie Spaghetti and the Selfish Bitches
+Eddie Star & The Zero Effect
+Eddy and the Backfires
+Eddy & the Lightnings
+Eddy & The T-Bolts
+Edgar Jones & Friends
+Edward Sharpe and the Magnetic Zeros|Edward Sharpe
+Edwin & Alvin
+Edwin & the Pressure
+Eeki Mantere & Kadonneet Pojat|Eeki & The Lost Boys|Eeki & Kadonneet Pojat
+Eero Raittinen & The Noisy Kinda Men
+eevie echoes & The Locations
+Ego and the Maniacs
+EGO-WRAPPIN' AND THE GOSSIP OF JAXX
+Ehud & Refugees, The Banai|אהוד בנאי והפליטים
+Ehyeh & The Witness
+Eileen Rose & The Holy Wreck
+Eins Zwei & The Parallel Cinema
+Ekeinos + Ekeinos
+Eko & Vinda Folio
+Ekwall & Happ
+El Bosso & Die Ping Pongs
+El General Paz & La Triple Frontera
+El Pino and the Volunteers
+El Sportivo & the Blooz
+Elephant and Castle
+Elias and the Error
+Elias & the Wizzkids
+Elias Rahbani and His Orchestra
+Elijah Ford & The Bloom
+Eliza & the Delusionals
+Eliza and the Organix
+Eliza Carthy & The Restitution
+Eliza Stark & The Dappers
+Elizabeth & the Catapult
+Elk Run & Riot
+Elkin & Nelson
+Ella and the Bastards
+Ella & The Boys
+Ellaine and the Shardells|The Shardells
+Elli & Jacno|Elli et Jacno
+Elliott and the Untouchables
+Ellis and the Angry Teens
+Ellis Beggs & Howard
+Elroy & The Excitements
+Elvis Costello & The Imposters|The Imposters
+Emanuel and the Fear
+EMay & The Soundmen
+Embla and the Karidotters
+Emerson, Lake & Powell|ELP2|ELPowell
+Emile Ford & The Checkmates|Emilie Ford and the Checkmates|Emile Ford & the Checkmates Ltd.
+Emily and The Orgasm Addicts
+Emily Haavik & the 35s|Emily Haavik
+Emily Haines & The Soft Skeleton|Emily Savitri Haines|Soft Skeleton
+Emir Kusturica & The No Smoking Orchestra|Black Cat White Cat Orchestra|The No Smoking Orchestra
+Emma and The Hungry Truth
+Emmerhoff & The Melancholy Babies|Emmerhoff and The Melancoly Babies
+Emmy & the Emmys
+Emmy Lou and the Rhythm Boys
+Emmylou Harris and The Hot Band|The Hot Band
+Emo Girl & Slim Jim
+Emperors & Angels
+Endless Mike & The Beagle Club|Endless Mike vs. the Beagle Club
+Endrick & the Sandwiches
+Enema & Gejonte
+Ensio & Kusiset tassut
+Envy & Other Sins
+Enzo and the Glory Ensemble
+Eon and the Honeychild
+EP & MrB
+Eric Ambel & Roscoe's Gang
+Eric & Magill
+Eric & The Chessmen
+Eric Brewer & Friends
+Eric Fish & Friends|Eric Fish|Fish & Friends
+Eric Sandmark and his Rumblers
+Eric Sardinas and Big Motor
+Eric Winstone & His Orchestra
+Erieza Royal & The Summary Lynch
+Erik Nervous & The Beta Blockers
+Erika June and the Tunes
+Erin Rae and The Meanwhiles
+Erkey Grant & the Eerwigs|Erky Grant & the Earwigs
+Erland and the Carnival
+Ernie and the Automatics
+Ernie & The Emperors
+Ernst & The Edsholm Rebels|E.A.T.E.R.|Ernst & The Edsholm Rebells
+Eros + Massacre
+Esse and the Brave New Sounds|Esse
+Eternal Sex And War
+Eugene + the Lizards
+Eva + Manu
+Eva & the Heartmaker
+Eva Eastwood & The Major Keys|Eva Eastwood
+Evan and Jaron
+Evan Castle & the Southern Tier
+Evan Johns and the H-Bombs|Evan Johns & His H-Bombs
+Evans Carroll & the Tempos
+EVER+LAST
+Evert Snyman & The Aviary
+Every Man and His Llama
+Everybell & Whistle
+Everything and Nothing
+Ewert and The Two Dragons
+Eyes and Arms of Smoke
+Eyes & No Eyes
+Eyesore & the Jinx
+Eytan and the Embassy
+ezra & the reletivs
+Ezra Charles & Band
+Ezra Furman & The Harpoons
+F. D. Johnson and the Missouri Valley Boys|Frank Johnson And The Missouri Valley Boys
+Fabio & Moon|DJ Fabio and Moon
+Faceless and Descending
+Fact & Fiction
+Fair, Yates & Betschart
+Fairbanks & the Lonesome Light
+Faith & Disease
+Faith and Fire
+Faith & Spirit
+Faiyaz & the Wasted Chances
+Fall and Bounce
+Fall & Resist
+Fall Back And...
+Falling and Laughing
+Family and Friends
+Family FUNKtion and the Sitar Jams|FFSJ|Sitar Jams
+Fangboy and the Ghouls
+Fanny Mae and the Dynamite Believers
+Faraón & Los Sarcófagos
+Farrell & Farrell
+Fashion Pimps and the Glamazon
+Fast Animals and Slow Kids
+Fast Breeder & the Radio Actors|Sting and The Radioactors|The Radioactors
+Fast 'n' Bulbous
+Father Moo & The Black Sheep
+Father, Son, and the Holy Ghost
+Father Yod and the Source Family
+Father Yod and the Spirit of '76
+Fats and His Cats
+FAUST 'n' Roll
+Fear and Filth
+Fear & Order
+Fear and the Nervous System
+Fear and Wonder
+Feathers and Greed
+Feline & Strange
+Felix Hagan & The Family
+Fenner, Leland & O'Brien
+Fenwick & the Futures
+Ferentz and the Felons
+Fergus & Geronimo
+Fernand&Fernand
+Few and Far Between
+Few and the Proud
+Fidget and the Twitchers!
+Field & Stream
+FiFi & THE MACH Ⅲ|FIFI AND THE MACH 3
+Fights and Fires
+Fine and Great
+Fingers Lee & The Upperhand
+Fingletoad, Strange & Siho
+Finn And The Sharks
+Finnigan And Wood
+Fire + Ice
+Fire & Rain
+First and Forever
+Fish & Roses
+Fishbaugh, Fishbaugh & Zorn|FF & Z|F. F. And Z.
+Fishmans+
+Fit & Limo
+Fitz and the Tantrums
+Fix & Fertig|Fix und Fertig
+Flaco Jimenez & The Rocking Tex Mex Band
+Flavia and the Motonets
+Fleas and Lice
+Fleming & John|Fleming McWilliams & John Mark Painter
+Flemming and the Gang
+Flesh & Blood
+Flesh and Blood Robot
+Flesh & Space
+Flesh Hunter and the Analassaulters
+Flint and Wozo
+Flora & Fauna
+Flora Fauna & Cemento|Flora Fauna Cemento|Flora Fauna e Cemento
+Florence & Libby
+Flossie and the Unicorns
+Flotsam and Ketchup
+Flower and Pines
+Flowers & Shelters
+Flowers Cards & Morphine
+Flowers of Flesh and Blood
+Flowing Tears & Withered Flowers
+Floyd Pepper & The Swing Club
+Floyd Soul and the Wolf
+Floyd Vincent and the Childbrides
+Flute & Voice
+Fly & the Tox
+Folk & Rackare|Folk och Rackare
+Follies & Vices
+Food and Shelter
+Fools and Foes
+Fools & Horses
+Fools and Lovers
+For Astronauts and Satellites
+For Selena and Sin
+Force & Fire
+Force & Styles|N Force & Darren Styles|DJ Force & DJ Styles
+Forest & Crispian
+Forever and a Day
+Form and Fate
+Form and Void
+Fort & Gæli
+Fortune & Maltese
+Foster and Lloyd|Foster And Loyd
+Four Jacks and a Jill|4 Jacks & a Jill
+Fox & Badger
+Fox & Fern
+Fox and the Law
+Fox & The Roadrunners
+Frame and Mantle
+Francis and the Lights
+Francis Harold and The Holograms
+Francis Riley & The Floorboarders
+Frànçois & the Atlas Mountains|François and the Atlas moutains|Francois & the Atlas Mountain
+Frank Allison And The Odd Sox
+Frank and Earnest
+Frank and Louis
+Frank & The Gold Searchers
+Frank Black and the Catholics|Franck Black & the Catholics
+Frank Duval & Orchestra
+Frank Gay & The Gayblades
+Frank Hunter and His Orchestra
+Frank Iero and the Future Violents
+Frank Savage and The Citizens
+Frank Sumatra and The Mob
+Frank Tovey & the Pyros
+Frank Williams and The Ghost Dance
+Franke & the Knockouts|Frankie & the Knockouts
+Frankie and His Fingers
+Frankie & the Flames
+Frankie & the Heartstrings
+Frankie and the Pool Boys
+Frankie and The Studs
+Frankie and the Upsetters
+Frankie Rose and the Outs
+Frankie Stein and His Ghouls
+Franks & Deans
+Franky Silence & Ghost Orchestra
+Franny and the Fireballs
+Fred & Frihet
+Fred & the Healers
+Fred Flintstone and His Bedrock Beaters
+Freda and the Firedogs
+Freddie & The Hitchhikers|Freddy and the Hitch-Hikers|Freddie & The Hitch-Hikers
+Freddie & the Screamers|Freddy & the Screamers
+Freddie Bell & the Bell Boys|Freddy and Bell Boys|Freddie Bell & the Bellboys
+Freddie Caddell & the Twirls|Freddie Cadell and the Twirls
+Freddie Scott & The Chimes
+Freddie Starr & the Midnighters
+Freddie T and the People
+Freddy and the Phantoms
+Fredrik & the Rockers
+Freedom Goose and the New Situalationists
+Freeman Dre & the Kitchen Party
+Frenchy and the Punk|The Gypsy Nomads
+Freud and the Suicidal Vampires
+Freud Marx Engels & Jung
+Freyda & Acoustic AttaTude
+Friar Tuck & His Merrymen
+Friday And The Week Ends
+Friday Night & Saturday
+Friend & Lover
+Friends and Amigos|Gabrielle Zwi and Friends|Friends Amigos
+Friends and Family
+Fripp & Eno|Robert Fripp and Brian Eno|Robert Fripp/Brian Eno
+Fritten & Bier|Fritten und Bier
+Frost, Pisse & Elend
+Fruit and Flowers
+Fruit & Nut
+Fuck Off and Die!
+Fuck You and Die
+Fucked and Bound
+Fuerza & Decisión
+Führs & Fröhling
+Fujiya & Miyagi
+Fuma & Baila
+Funke and The Two Tone Baby
+Funky Winston & His Individually Wrapped Fruit Pies
+Fury n Grace
+Future Clouds and Radar
+Gable Price and Friends
+Gabriel and the Angels|Gabriel & His Angels
+Gabriel and the Apocalypse
+Gabriel and the Hounds
+Gabriel Soriano & Friends
+Gaby and the Guns
+Gadsby & Skol
+Gage Saylor and the Creekside Boys
+Gal & Lad
+Galdston & Thom
+Game & Sound
+Ganimian & His Orientals
+Garage punk and the unknowns
+Gardens & Villa
+Garik & Neprikasaemye Sukachev|Гарик Сукачёв и Неприкасаемые
+Garlic Bread & Roses
+Garrie and the Roosters
+Garry Sherman & His Orchestra|Orquesta Garry Sherman|Orchestra Garry Sherman
+Garth Rockett & The Moonshiners
+Gary & Dave
+Gary & The Eastmen
+Gary and the Hornets
+Gary & the Knight Lites|Gary & Knight Lites
+Gary Holton and Casino Steel
+Gary Mullen & The Works
+Gary Myrick & the Figures
+Gary Puckett & the Union Gap|Gary Pucket and the Union Gap|Garry Puckett & the Union Gap
+Gary Raffanelli & Sandy Selby|Gary & Sandy|Gary & Sandy Show
+Gary Robert and Community
+Gary Sredzienski & The Serfs
+Gary Walker & Rain|Gary Walker & the Rain
+Gary Young and The Rocking Emus
+Gasoline Girls & Petrol Boys
+Gay & Terry Woods
+Gaz Brookfield and Jake Martin
+GE+IM
+Gecko&Tokage Parade
+Geeks and Guitars
+Gego & Picigin Band
+Gein and the Graverobbers
+Gem & the Deadheads
+Gen and the Degenerates
+Genco Puro & Co.
+Gene and The Gents
+Gene Deer & The Blues Band
+Gene La Marr & His Blue Flames|Gene La Marr & The Blue Flames|Gene Lamarr and His Blue Flames
+Gene Summers & His Rebels
+Gene Vincent & His Blue Caps|Gene Vincent & the Blue Caps
+Gentleman Jesse and His Men
+Gentlemen and Scholars
+Geoff Moore & the Distance
+George & Babs
+George & Beatovens|G & B
+George & Earl
+George & Rainy Wood Yanagi|George Yanagi and Rainy Wood
+George & the Hustlers
+George Bedard and the Kingpins
+George Belasco & O Cão Andaluz
+George Brigman and Split
+George Morris and the Gypsy Chorus
+Georgie and the Monarchs|The International Monarchs|The Monarchs
+Geppetto & the Whales|Gepetto and the Wales
+Geraint Watkins & The Dominators
+Gerardo Manuel & Humo
+Gerry & the Holograms
+Gerry & The Joy Band
+Gerry Hatrick and The Score Draws
+Gert Wilden & Orchestra|Gert Wilden und sein Orchester|Das Orchester Jerry Wilton
+Get Wet +
+Geza X and the Mommymen
+Ghosts and Vodka
+Gian Luca & The Oak
+Giant Robot and the City of Tokyo
+Giants & Pilgrims
+Giants Dwarfs and Black Holes
+Gibby Haynes and His Problem
+Gideon Smith and the Dixie Damned
+Gigi & Die Braunen Stadtmusikanten
+Gil & Johnny
+Gin & Tonic
+Gina & The Rockin' Rebels
+Gina and the Strollers
+Gina Harlow and The Cutthroats
+Ginger and the Peppers
+Ginger & the Snaps
+Ginger Baker & Friends
+Ginny and the Heartbreakers
+Gino & Gina
+Gino and the Goons
+Ginzu and The Steak Knives
+Gion Stump & The Lighthouse Project
+Giorgio Canali & Rossofuoco
+Giorgos & Mavroi Kykloi Tsigos|Giorgos Tsigos & Mavroi Kykloi|Giorgos Tsigkos & Mavroi Kykloi
+Giovannie and the Hired Guns
+Girish and The Chronicles|GATC
+Girl and Girl
+Girl and Her Bad Mood
+Girless & The Orphan
+Girlfriends and Boyfriends
+Girly and The Blue Caps
+Giuliano Palma and the Bluebeaters|Blue Beaters
+Give and Take
+Gladys Knight & the Pips|Gladis Knight & the Pips|Glady Knight & the Pips
+Gläns över sjö & strand
+Glass and Ashes
+Glenn Darren & The Krew Katz
+Glenn Honeycutt & The Poor Boys
+Glenn Rodney Skog & Finn Bjelke
+Glenn Tilbrook and the Fluffers
+Glitch & Grief
+G'Nee and Her Kings
+Go Ahead and Die
+Goatmare & the HellSpades
+Gobble and the Cocks
+God & Guns
+God and Texas
+Gods and Monsters|Gary Lucas & Gods and Monsters|Gary Lucas' Gods And Monsters
+Gods & Punks
+Gods and Queens
+Goebbels and the Plasmamammoths
+Gold and Silver
+Gold & Youth
+Gold Chains & Sue Cie
+Gold, Frankincense & Disk Drive|G.F.D.D.
+Gold, Frankincense, & Myrrh
+Goldie & the Gingerbreads
+Gomad! & Monster
+Goober & the Peas
+Good Night & Good Morning
+Goodness and Mercy
+Goran Gora and the Yrs
+Gord Downie & the Country of Miracles
+Gordon Gano & The Ryans
+Gordon Ivy & The Jaybirds
+Gore and Carnage
+Götz Alsmann & The Sentimental Pounders
+Gould, Brown & Black
+GP & PLS|Goodiepal & Pals
+Grabbel and The Final Cut
+Grace and Fire
+Grace Bowers and the Hodge Podge
+Grace Petrie & The Benefits Culture
+Grace Petrie & The PC Brigade
+Graham Day and the Gaolers|Graham Day & The Goalers
+Graham Fenton & The Western All-Stars
+Graham Parker & The Episodes
+Graham Parker & The Figgs
+Graham Parker & The Rumour|Graham Parker & the Rumours
+Gram Parsons and the Fallen Angels|Parsons, Gram, & The Fallen Angels
+Grandad Roberts and His Son Elvis|Grandad Robert And His Son Elvis
+Grant & Forsyth
+Grant & Tara
+Graphite 3.6+
+Grasshopper & The Golden Crickets
+Green & Wood
+Greenfield & Cook
+Greg & Steve
+Greg Koch & the Tone Controls
+Greg 'n' One Day
+Greg Niven & The Forgotten Few
+Greg Oblivian & The Tip-Tops
+Greg Russell & Ciaran Algar
+Gregg Yeti & The Best Lights
+Gregory and the Hawk
+Gregory Dee and the Avanties
+Gregory Pepper & His Problems
+Gregson & Collister
+Grief & Bliss
+Grillin' Willie and the Vegetarians
+Griz & Fizz
+Grum Lee & Cadjoleene
+Guillaume Perret & The Electric Epic
+Guitar Jeff and The Creoles
+guitars and hearts
+Gunner and Smith
+Guns & Butter
+Guns 'n' Wankers
+Guru & Zero
+Gustav & The Seasick Sailors
+Gustfuss & Band
+Gutter and the Onslaught
+Guus Meeuwis & Vagant|Guus Meeuvis & Vagant|Guus Meeuwis en Vagant
+Guy and Yahel|גיא ויהל
+Guy Rhodes and The New Expressions
+Gwen and the Good Thing
+H V N W R D .
+haase & band
+Hagood Hardy and the Montage
+Hais & Fiers
+Hajime & Low Powers Tachibana|立花ハジメとLow Powers
+Hal Blaine and The Young Cougars
+Hal Goodson & the Raiders
+Hal Peters and his String Dusters
+Hal Peters and his Trio
+Hal Weston & The Offbeats
+Hammer and the Nails
+Hamo & Tribute 2 Love
+Han and the Solos
+Hand & Leg
+Handsome Hank and His Lonesome Boys|Handsome Hank and the Lonesome Boys
+HANGRY & ANGRY
+Hank & Cupcakes
+Hank and His Milkmen
+Hank Ballard and the Midnighters|Hank Ballard and the Midnight Lighters|The Midnighters
+Hank Blackman & The Killers
+Hank Marvin & John Farrar
+Hank Rosse & The Light Beyond|The Light Beyond
+Hank Shizzoe & Loose Gravel
+Hank Sundown & The Roaring Cascades
+Hank the Knife & The Jets
+Hank Wood and The Hammerheads
+Hannah Wicklund & The Steppin Stones
+Hans & Greta
+Hans & Valter
+Hans Gruber and the Die Hards
+Hans Theessink & Blue Groove
+Hansson & Karlsson
+Hapka & Horáček
+Happy and Artie Traum|Happie and Artie Traum
+Hapshash and the Coloured Coat|Hapsash & The Coloured Coat
+Harald Medbøe & The Keys
+Hard 'n Phirm
+Hardin and York
+Hari and Aino
+Haris & Panos Katsimihas|Xaris & Panos Katsimixas|Katsimixa bros
+Harli & The House of Jupiter|Harli & The House of Juniper
+Harms & Kapelle
+Harold Melvin & The Blue Notes|Harold Melvin & The Bluenotes|Harald Melvin & The Bluenotes
+Harp Mitch & The Bluescasters
+Harri Stojka & Gitancoeur
+Harris Schoen and The Aristocrats
+Harry & De Spoetniks
+H.A.R.R.Y. and the Addict
+Harry and the Houdinis
+Harry Deal & the Galaxies|Harry Deal & The Galaxis
+Harry Fontana and The Tennessee Tone Boys
+Harry Howard and The NDE
+Harry Payuta & Friends
+Harry Slash & the Slashtones
+Hart and the Hurricane
+Hartmut & Freunde
+Haruo & Haruophone Chikada
+Haruo Chikada & Vibra-Tones
+Haruomi Hosono and The Yellow Magic Band
+Harvey & the Wallbangers
+Harvey Rushmore & The Octopus
+Hasse Fröberg & Musical Companion
+Hat and Cross
+Hat and Tie
+Hate & Merda
+Hawks and Doves
+Häxor & porr
+Hay & Stone
+Hayes & Y
+H.B. and the Checkmates
+Heads Hands & Feet
+Health&Beauty
+Heart and Soul
+Hearts and Flowers
+Hearts & Hand Grenades
+Hearts & Hands
+Hearts&Mines
+Hearts & Thieves
+Heath Cullen & The 45
+Heave Blood and Die
+Heaven And
+Heaven & Earth
+Heaven 'n' Hell
+Heckel & Jeckel
+Hederos & Hellberg
+Hedge & Donna
+Heidecker & Wood
+Helado Negro and the Smile Band
+Helge and the Firefuckers|The Firefuckers|Helge Schneider and the Firefuckers
+Hell & Back
+Hell N Back
+Hell n' Diesel
+Hellä Hermanni & Kylmät Väreet
+Helmuth Franke & Friends
+Heloise & the Savoir Faire
+Henna & Houreet|Henna Emilia & Houreet
+Henri Parker and the Lowered Lids
+Henry and June
+Henry Cording and His Original Rock and Roll Boys|Henry Cording with Big Mike and His Parisian Rockets|Henri Salvador et ses Rock and Roll
+Henry Flynt & The Insurrections|Henry Flint and the Insurrections
+HER & Kings County
+Hercules & Love Affair|Hercvles & Love Affair
+Here and Beyond
+Here and Everywhere
+Here and Now
+Here & See
+Herman Brood & His Wild Romance|The Wild Romance|Wild Romance
+Herman Brood's Flash & Dance Band
+Herman the German & Das Cowboy
+Hermann H. & The Pacemakers
+Heroes and Villains
+Heroes & Zeros|Heroes & Zeroes
+Heros & Zeros
+Herr Geisha & The Boobs
+Herr Marmelad & hans skorpor
+Herra Ylppö & Ihmiset
+Hetfield & Hetfield
+Heth and Jed
+Hexes & Ohs
+Hi Fi and the Roadburners|Hi-Fi and the Roadrunners|HiFi and the Roadburners
+Hide & Seek
+hide-and-seek Dorothy|ハイダンシークドロシー
+High and Driving
+HIGH&DRYs
+High and Lonesome
+High n' Heavy
+Hipbone Slim and the Kneetremblers|Hipbone Slim and the Knee-Tremblers
+Hipster Daddy-O & The Handgrenades|Hipster Daddy-O & The Hand Grenades|Hipster Daddy-o
+Hish N' Band
+HISS & RATTLE
+Hitch & Go
+Hjalle & Heavy|Hjalle och Heavy
+H.O. & Los Bicivoladores
+Hobo Jones & The Junkyard Dogs
+Hoel & Albrigtsen
+Holiday And The Adventure Pop Collective
+Hollie Helloms and The Rhythm Kings
+Hollins and Starr
+Hollow & Akimbo
+Holly and the Italians
+Holly and the Nice Lions
+Holly Golightly and The Brokeoffs
+Holy+Gold
+Holy Moly & the Crackers
+Home and Abroad
+Home & Garden
+Honest Bob and the Factory-to-Dealer Incentives
+Honey & B-Boys
+Honey and the Sting
+Honey B. & T-Bones|Honey B and the T-Bones
+Honeybird & the Birdies|Honeybird & The Bees
+Hook & Anchor
+Hook and the Daggers
+Hook, Line and Sinker
+Hookers & Blow
+Hooks & Bones
+Hooks & Sinkers
+Hoots and Hellmouth
+Hope and Glory
+Hope & Social|Hope+Social
+Hope & State
+Hope & Therapy
+Hope Sandoval & the Warm Inventions|Hope Sandoval & the Warm Inventors|Hope Sandoval & the Warm Intentions
+Hopital & Charité
+Horns & Hooves
+Horny Hank and His Honky Handyman-Men
+Horse + Donkey
+Horse & Rider
+Horst & Benno
+Hot and Ugly
+Hot 'n' Cold
+Hot 'n' Nasty
+Hotels & Highways
+Hound Dog & The Megamixers
+House & Hawk
+Houston & The Dirty Rats
+Howard and the Nosebleeds
+Howard Hughes and The Western Approaches
+Howard Livingston and The Mile Marker 24 Band
+Howie Casey & the Seniors
+Howland, Laug, Morrison & Pinnick
+Huey and the New Yorkers|Huey Morgan and the New Yorkers
+Huey "Piano" Smith & His Clowns|Huey Smith 'Piano' & the Clowns|Huey 'Piano' Smith
+Hugh Barrett and The Victors
+Huginn & Muninn
+Hugo Race + True Spirit|Hugo Race / The True Spirit|Hugo Race & the True Spirit
+Hulk Hogan & The Wrestling Boot Band
+Human Freedom & Security
+Humphrey Lyttelton and His Band
+Hundreds and Thousands
+Hunter & The Bear
+Hunter & the Dirty Jacks
+Hunx and His Punx
+husband&wife
+Husbands N Knives|Husbands and Knives
+Husky & the Sandmen
+Hyde & Beast
+I&Crow
+I and Thou
+I Hate Myself and I Want To Die
+I Have No Mouth and I Must Scream
+I Jog and the Tracksuits
+I, of the Trees and Wind
+Ian & Dylan
+Ian & The Aztecs
+Ian & The Zodiacs
+Ian Ayers and the Soul Purpose
+Ian Doeser and The Poseurs
+Ian Dury & the Kilburns
+Ian Dury & the Music Students
+Ian Gomm & Jeb Loy Nichols
+Ian Hunter & The Rant Band
+Ian McLagan & The Bump Band
+Ian Rubbish and the Bizzaros
+Ice and the Iced
+Icon and Anchor
+Icon & the Black Roses|Blue Obsession
+Ida Paul & Kalle Lindroth
+Idol and the Whip
+Iglu & Hartly|Iglu & Hartley|DJ Iglu & Hartly Dark
+Igor & Los Lunaticos
+III+I|3+1
+Ike & the Capers
+Ike Turner & the Kings of Rhythm|Ike & Tina's Kings of Rhythm|Ike Turner's Kings of Rhythm
+Il Babau & i maledetti cretini
+Illya Kuryaki and the Valderramas|Illya Kurkyaki|Ilya Kuryaki y the valderramas
+Ilous & Decuyper
+Imphal Talkies and the Howlers
+Impo & the Tents
+In Age and Sadness
+In & Out
+In & Outs
+In Faith and Misery
+In Name And Blood
+In Shadows and Dust
+Indian Puddin' & Pipe
+Infamous Jake & The Pinstripe Mafia
+Infinite & Divine
+Inga & Anush
+Inge & the TritoneKings
+Ingrid and the Ministers
+Ink & Dagger
+Ink & Fire
+Inker and Hamilton
+Inna Pivars & The Histriones
+Inneke23 & The Lipstick Painters
+Instrumental Heat & Shadow
+Intra & Spherix
+Inzucht & Ordnung
+Ire & Uprise
+Irmin Schmidt & Kumo
+Iron & Rope
+Iron & Stone
+IROTTO+
+Isaac and Hilltop
+Isaac Rother & The Phantoms
+Iskaa & The Red Cars
+isle & fever
+Isles & Glaciers
++ISOLATION
+Israel Declared War To Whole World And Won
+It's Jo and Danny|Jo and Danny
+IV and the Strange Band
+Ivan & Alyosha
+Ivan & the Parazol
+Ivan Ivanovich and the Kreml Krauts
+Ivar & the Horde
+Ivar Bjørnson & Einar Selvik|Skuggsjá|Hugsjá
+Ivy and the Teachers
+Izzy and the Black Trees
+Izzy Stradlin and the Ju Ju Hounds
+J&B
+J. D. Wyatt & The Thunderbolts
+J. Flax & The Heart Attacks
+J. Frank Wilson and the Cavaliers
+J. J. Jones and Band|J. J. Jones and Combo|J.J. Jones Combo
+J. J. Trey & Peat
+J+Jenius
+J Mascis + The Fog|J. Mascis and The Frog
+J. Michael and the Bushmen|J. Michael & Bushmen|J. Michael & The Bush Men
+J. Navarro & the Traitors
+Jørn Lande & Trond Holter
+J Roddy Walston and The Business
+Jaakko & Jay
+Jack & Betty
+Jack + Eliza
+Jack & Jack
+Jack and the Beanstalk
+Jack and the Beanstalks
+Jack and The Ripper Z
+Jack & The Rippers
+Jack B. Nimble and The Quicks
+Jack Baymoore & the Bandits|Jack Baymoore
+Jack Bedient & the Chessmen
+Jack Blanchard & Misty Morgan
+Jack Davies and the Bush Chooks
+Jack Droppers & the Best Intentions
+Jack Face & The Volcanoes
+Jack Harlon & The Dead Crows
+Jack Judge and The Jury|Judge, Jack and Jury
+Jack Ladder & the Dreamlanders
+Jack Logan and Liquor Cabinet
+Jack London and the Sparrows
+Jack Mack & The Heart Attack
+Jack McNeill & Charlie Heys
+Jack McTiger & The New Deal
+Jack Meatbeat & the Underground Society
+JACK+MW
+Jack Oblivian & The Sheiks
+Jack Tempchin and The Seclusions
+Jack Tragic and The Unfortunates
+Jack Traylor and Steelwind
+Jack White and The Bricks
+Jackal + Wolf
+Jackey Yoshikawa and his Blue Comets|ジャッキー吉川とブルー・コメッツ
+Jackie and the Cedrics|Jacke & the Cedrics
+Jackie & the Starlites
+Jackie Brenston & His Delta Cats|Jackie Brenston and His Delta Kings|Jackie Brenston & The Delta Cats
+Jackie O'Neal and the Rebel Rockers
+Jackie Shark and the Beach Butchers
+Jackson & the Wargonauts
+Jackson+Sellers
+Jacqueline & Lindsay
+Jah Wobble and Deep Space
+Jake and the Family Jewels
+Jake and the Jellyfish
+Jake and the Stiffs
+Jake Brennan and the Confidence Men
+Jake Calypso and His Red Rod
+Jake Swamp and the Pine
+Jaked off shorts and loaded heads
+Jakob Dylan & Three Leg
+James & Bobby Purify|Bobby & James Purify
+James And The Cold Gun
+James and the Drifters|J and the D|JATD
+James B. & The Starliners
+James Booth & The Return
+James Freud and Berlin
+James K. Polk and The Family of Friends
+James Kennedy and The Underdogs
+James King and the Lonewolves|James King and the Lone Wolves
+James Mathus and His Knockdown Society|James Mathus Knockdown Society
+James Ray & The Black Hearted Riders
+James Ray and The Performance
+James Skelly & The Intenders
+James White and the Blacks
+James Williamson and the Pink Hearts
+James Yorkston and the Athletes|James Yorkson and the Athletes
+Jamey Rottencorpse and The Rising Dead
+Jamie Fontaine & The Level
+Jamie N Commons|James Nicholas Commons
+Jamie Scott & The Town
+Jamie Winchester & Róbert Hrutka
+Jamy and the Rockin' Trio
+Jan & Arnie
+Jan & Lorraine
+jan and naomi
+Jane Aire and the Belvederes
+Jane & The Magik Bananas
+Jane Bond and The Undercover Men
+Jane Rose and The Deadend Boys
+Jane Vain & The Dark Matter
+Janel and Anthony
+Janet Bean and the Concertina Wire
+Janey & Dennis
+Janey and the Ravemen
+Jani & Jetsetters
+Janina and the Deeds
+Jann Wilde & The Neon Comets
+Janne Haavisto & The Shubie Brothers
+Janne Luukkonen & Luotisuora jakaus
+Jared & the Mill
+Jared Louche and the Aliens
+Jared Mees & the Grown Children
+Jarkka Rissanen & Sons of the Desert
+Jarkko Martikainen & Haaga Folk Machine
+Jarkko Martikainen & Luotetut Miehet
+Jaromír 99 & The Bombers
+Jason and the Astronauts
+Jason & the Kruegers
+Jason & the Scorchers|Jason and the Nashville Scorchers
+Jason Bieler and the Baron Von Bielski Orchestra
+Jason Boland & the Stragglers|Jason Boland
+Jason Eddie & the Centremen|Jason Eddy & the Centremen
+Jason Isbell and Friends
+Jason Isbell and the 400 Unit|The 400 Unit
+Jason Payne & The Black Leather Riders
+Jason Ricci and New Blood
+Jasper & the Prodigal Suns
+Javiera & Los Imposibles|Javiera Parra y Los Imposibles|Javiera y Los Imposibles
+Jay and the Cooks
+Jay Gordon & The Penetrators
+Jayne & the Huntsmen
+Jayne County and The Electric Chairs
+Jayne County & the Electrick Queers
+J.B. Hutto & The New Hawks
+JC and The Nobodies
+JD & The Straight Shot
+JD Malone and the Experts
+JD Wilkes & The Dirt Daubers|The Dirt Daubers
+Je + Ill
+Jean-Louis Aubert & Ko.|Jean-Louis Aubert 'n' Ko|Jean-Louis Aubert'n'Ko
+Jean-Luc Verna & ses Dum Dum Boys
+Jean-Marie & Raoul
+Jean Néplin & Individual State
+Jeannie & Her Boyfriends
+Jed & Lucia
+Jef Deadtime and The Video Nasties
+Jeff & Jane Hudson
+Jeff & Maya Bohnhoff
+Jeff And Susanne Kelly
+Jeff Cooper & The Stoned Wings
+Jeff Hershey and The Heartbeats
+Jeff Moore & Friends
+Jeff Perigo & Friends
+Jeff Sturges and Universe
+Jeffrey Alexander + The Heavy Lidders
+Jeffrey Lewis & Los Bolts
+Jeffrey Lewis & The Jrams
+Jeffrey Lewis & The Junkyard
+Jeffrey Lewis & The Voltage
+Jekyll & Hyde
+Jello Biafra and The Guantanamo School of Medicine
+Jemma Freeman and the Cosmic Something
+Jenn Grant and Goodbye Twentieth Century
+Jenna and the Pups
+Jenna+Ron|Jenna + Ron
+Jenny and Johnny
+Jenny and the Jags
+jenny and the reincarnation
+Jenny Dee & The Deelinquents
+Jeremy & the Harlequins
+Jeremy Irons and the Ratgang Malibus|JIRM
+Jeremy Porter & The Tucos
+Jeremy Spencer And The Children
+Jeremy Stewart and the Rest
+Jerome and the Sloth
+Jerry Cole & His Spacemen
+Jerry Dallman & The Knightcaps
+Jerry Diaz & Hanna's Reef
+Jerry Fish & The Mudbug Club
+Jerry Jerry & The Sons of Rhythm Orchestra
+Jerry Kannu & Lentopetroolit
+Jerry King & the Rivertown Ramblers
+Jerry Leger & The Situation
+Jerry Starr & The Echoes
+Jerusalem and the Starbaskets
+Jess & James
+Jess and the Ancient Ones|JATAO
+Jess Ribeiro and The Bone Collectors
+Jesse Al Tuscan & The Lumberjacks
+Jesse and the Rockers
+Jesse Garon and the Desperadoes
+Jesse Harris & the Ferdinandos
+Jesse Hasty & The Haywires
+Jesse James and His Gang
+Jesse James Dupree & Dixie Inc.
+Jesse Malin & The Saint Marks Social|Jesse Malin and The St. Marks Social
+Jesse Ray and the Carolina Catfish
+Jesse Sykes & The Sweet Hereafter|Jess Sykes & The Sweet Hereafter|Jesse Sykes and The Sweet Hearafter
+Jesse, Wolff & Whings
+Jessica Hernandez & The Deltas
+Jessica Long & the New Kind
+Jessie Lee And The Alchemists
+Jessy Martens & Band
+Jesus and His Judgemental Father
+Jesus and the Gospelfuckers
+Jesus H Christ and the Four Hornsmen of the Apocalypse
+Jet Bronx & The Forbidden|Jet Bronx|The Forbidden
+JF Murphy & Salt
+JFK & the Cuban Crisis
+Jihad Jerry & The Evildoers
+Jim And Danny
+Jim & Eve Selection
+Jim and the French Vanilla
+Jim Arrow & The Anachrones|The Anacrones
+Jim Breuer and the Loud & Rowdy
+Jim Campilongo and The 10 Gallon Cats
+Jim Doval & The Gauchos
+Jim Edgar & the Roadrunners
+Jim Jones and the Righteous Mind
+Jim Peterik & World Stage
+Jim Scaparotti and TINMAN Project
+Jim Strange With The Proud And The Damned
+Jim Suhler & Monkey Beat
+Jimmer Glynn & Alan Rackin
+Jimmie Haskell & His Orchestra
+Jimmy & the Boys
+Jimmy and the Mustangs
+Jimmy & the Offbeats|Jimmy and The Off Beats
+Jimmy Boyer and The Chocolate Pickles
+Jimmy Carter and Dallas County Green
+Jimmy Castor & The Juniors|Jimmy Cantor & The Juniors|Jimmy Castro & The Juniors
+Jimmy Cornett and the Deadmen
+Jimmy Daley & the Ding-A-Lings
+Jimmy Doyle & The Engineers
+Jimmy Keith and His Shocky Horrors
+Jimmy Lee Rollin & The Rocks
+Jimmy Parrish & The Waves
+Jimmy Rabbit & The Karats
+Jimmy Rip & The Trip
+Jimmy Silva and The Empty Set
+Jimmy Silva & The Goats
+Jimmy Stayton and His Rocka-Bye Band|Jimmy Stayton with Morton & Honey
+Jimmy Thackery and the Drivers
+Jimmy Winston & His Reflections
+Jim's Plumbing and Electrical
+Jinx Titanic and the Ladykillers
+Jive Bunny & the Mastermixers|Jive Bunny & the Mastermixer|Jive Bunny and the Mastermix
+JJ & Palin
+JJ and the A's
+JJ and The Pillars
+J.K. & Co.
+JKutchma & The Five Fifths
+Jo Jo Zep and the Falcons
+Jo Lemaire + Flouze|Flouze
+Joana and the Wolf
+Joann and Monte
+Joanna & Co.
+Job & Fred Band
+Jocelyn & Chris Arndt|Jocelyn & Chris
+Jody Reynolds & The Storms|The Storms
+Joe 9T & The Thunderbirds
+Joe Alexander & the Cubans
+Joe and Bing
+Joe & The Shitboys
+Joe Bennett & the Sparkletones|Joe Bennett & the Sparletones|The Sparkletones
+Joe Brown and the Bruvvers
+Joe Byrd and the Field Hippies
+Joe Fletcher & The Wrong Reasons
+Joe Fury & The Hayride
+Joe Gallant & Illuminati|Joe Gallant's Illuminati
+Joe Gideon & The Shark
+Joe Grushecky & the Houserockers|Joe Greshky & the Houserockers
+Joe Jr. & the Side-Effects
+Joe "King" Carrasco and El Molino
+Joe "King" Carrasco and The Crowns|Joe King Carrasco y las Coronas
+Joe Kowalski & The Sex Detectives
+Joe Kozak & Frontiersmen
+Joe Lean & The Jing Jang Jong
+Joe Normal & The Anytown'rs
+Joe Perrino & the Mellowtones
+Joe Prichard and Gibraltar
+Joe South & The Believers
+Joe Strummer & The Latino Rockabilly War
+Joe Volk + Naiare
+Joe Volume & Los Vincent Black Shadows
+Joel RL Phelps & the Downer Trio
+Joel Turner & the Modern Day Poets
+Joey & the Showmen
+Joey C. Jones and the Glory Hounds
+Joey Chaos and The Ghosts
+Joey Gee And The Bluetones
+Joey Gee & The Come-Ons
+Joey Ryan & The Inks
+Joey Valence & Brae|Joey Valance & Brae
+Johanna and the Dusty Floor
+Johannes Wallmark & The Wildflowers
+Johansson & Speckmann
+John 5 and the Creatures
+John & Brittany
+John & Jackie
+John & Jehn
+John and Mary
+John & the Volta
+John & Wayne
+John Andrews & the Yawns
+John Berberian and the Rock East Ensemble
+John Blek & The Rats
+John Boda and Song of Songs
+John Boda & the Tim Wilsey Project
+John Cafferty & the Beaver Brown Band|Beaver Brown|John Cafferty & the Beaver Bro
+John Cate & The Van Gogh Brothers
+John Dexter Jones and the Steven Twins
+John Diva & The Rockets of Love
+John Drendall - B.A. Thrower And Friends
+John Fahey & His Orchestra
+John Frazier and the 8 Year Olds
+John Fred & His Playboy Band|John Fred & Hiss Playboy Band|John Fred & the Play Boy Band
+John Garcia and the Band of Gold
+John Hassall & The April Rainers
+John Hiatt & The Goners
+John Hiatt & The Guilty Dogs
+John Kennedy and The Honeymooners
+John Lewis and His Rock and Roll Trio
+John McDonald and the Mango Men
+John Moreland & The Black Gold Band
+John Nolan and Street Spirit
+John Olav Nilsen & Gjengen
+John Olav Nilsen & Nordsjøen
+John Otway and The Big Band
+John, Paul, George, Ringo & Richard
+John Schooley and His One Man Band
+John Schumann and the Vagabond Crew
+John Shaw And The Dell-O's
+John Trubee & The Ugly Janitors of America
+John Wesley Harding & The English UK
+Johnny and Dell
+Johnny & Dom Andra
+Johnny and His Cellar Rockers
+Johnny & the Blades
+Johnny & the Dodgers
+Johnny and the Felchers
+Johnny and The G-Men
+Johnny and the Jailbirds
+Johnny & the Jokers|The Jokers
+Johnny and the Moon
+Johnny and the Razorblades
+JOHNNY AND THE REST
+Johnny & the Roccos
+Johnny & the Self Abusers|Johnny & the Selfabusers
+Johnny and The UnCalled Four
+Johnny Angel and the Nomads
+Johnny Asbo And The Young Guns
+Johnny B and The Leisure Suits
+Johnny Burnette and the Rock 'n' Roll Trio|The Johnny Burnette Trio|Johnny Burnett Trio
+Johnny Cash & The Tennessee Two
+Johnny Cock and the Nuts
+Johnny Cyrus and His Band of Ghosts.
+Johnny Demon & The Devils|The Devils
+Johnny Diesel & The Injectors
+Johnny Dilks & His Visitacion Valley Boys
+Johnny Dole & The Scabs
+Johnny Duncan & His Bluegrass Boys|Johnny Duncan and The Bluegrass Boys
+Johnny Flynn & The Sussex Wit
+Johnny Hobo and the Freight Trains
+Johnny J & The Hitmen
+Johnny Joker & The Twilight Kids
+Johnny Jones & The King Casuals
+Johnny Keating & The Z Men
+Johnny Kowalski and The Sexy Weirdos
+Johnny Law and the Pistol Packin' Daddies
+Johnny Manchild and the Poor Bastards
+Johnny Marr + The Healers|Jonny Marr and The Healers|Johnny Marr's Healers
+Johnny Mastro and Mama's Boys|Mama's Boys
+Johnny Panic and the Bible of Dreams
+Johnny Rebb & The Rebels|Johnny Rebb and His Rebels
+Johnny Rocky and the Weekend Warriors
+Johnny Russler and the Beach Bum Band
+Johnny Sketch and the Dirty Notes
+Johnny Storm & The Sunsets
+Johnny Teen And The Broken Hearts
+Johnny Trouble and The Razors
+Johnny Vidacovich, June Yamagishi, & George Porter, Jr.
+Johnny Vomit & The Dry Heaves|John Vomit and his Dry Heaves
+Johnny Voodoo & The Graverobbers from Outerspace
+Johnny Watson & His Night Owls
+Johnny Winter And
+Johnny Young & Kompany
+Johnny5thWheel&thecowards
+Jokke & Valentinerne|Jokke og Valentinerne
+Jolt and the Magnets
+Jon & Robin
+Jon and Roy
+Jon and The Jones
+Jon and the Nightriders|John and the Nightriders
+Jon Crosby and the Resonator Band
+Jon Dee Graham & The Fighting Cocks
+Jon Langford & Skull Orchard
+Jon Roket & The Vultures
+Jon Spencer & the HITmakers
+Jon Wayne and The Pain
+Jonas & The Massive Attraction
+Jonas Fjeld Rock n' Rolf Band|Jonas Fjeld Rock and Rolf Band
+Jonas Lindberg & The Other Side
+Jonathan & Leigh
+Jonathan Davis and the SFA
+Jonathan Tyler & The Northern Lights|Jonathan Tyler|Jonathan Tyler and Northern Lights
+Jones & The Punk(rock)ers
+Joni Ekman & Koira
+Jonnie and Brookie
+Jonny & the Baptists
+Jonny & The Mental Breakdowns
+Jonny and the Shamen|Johnny & the Shamen
+Jonny Cola & The A-Grades
+Jonny Halifax and the Howling Truth
+Jonny Kaplan & The Lazy Stars
+Jonny Magus and The Bursting Bubbles
+JonnyX and the Groadies
+Jónsi & Alex
+Jools Holland and His Millionaires
+Jools Holland & His Rhythm & Blues Orchestra|The Rhythm & Blues Orchestra|Jools Holland, his Rhythm & Bl
+Jorge Ilegal & Los Magníficos
+Jorge Salán & BJ
+Jorma Kalenius & His Rock Devils|Jorma Kalenius orkestereineen
+Jorma Lover and the Others
+Josefin Öhrn + The Liberation
+Joseph Arthur & The Lonely Astronauts
+Joseph Plunket & The Weight|The Weight
+Josephine Foster and the Supposed|Josephene Foster & The Supposed
+Josh & Co. Limited|Bryan Josh
+Josh Haney & The Nightmare Factory
+Josh Lippi & The Overtimers
+Josh Roberts and the Hinges
+Josh Todd & the Conflict
+Joshua Powell & the Great Train Robbery
+Josiah and the Bonnevilles
+Josie and the Pussycats
+Josienne Clarke & Ben Walker
+Joy & Glory
+Joy & The Hit Kids
+joy burklund & her band
+Joy Shannon and The Beauty Marks
+JP Lohian & Klonen Klana
+Jr. Cline and the Recliners
+Jr. Walker & The All Stars|Junior Walker & the Allstars|Junior Walker & the All Stars
+JR's Motherfuckers & The Holy Ghost
+J.S & the Lockerbillies
+J.T. & The Plastic Garden Band
+Juan & Junior
+Judah & the Lion
+Judas and the Winehearts
+Judy and the Jerks
+Juho & the Jellyfish from Jupiter
+Juho Salmi & Suuri Voima
+Jukka Hauru & Superkings
+Jukka Leppilampi & Co
+Julean and the Rai
+Jules and the Polar Bears
+Julez and the Rollerz
+Julia Hummer and Too Many Boys|Julia Hummer
+Julian Heidenreich & The Truck Driving Buddhas
+Julie Driscoll, Brian Auger & The Trinity
+Julien Doré and The Bash
+Jung Hyun and the Men|Shin Joong Hyun and the Men|Shin Jung Hyun and the Men
+Junior Gravley & the Rock-A-Tones|Junior Gravely With the Rock-A-Tones|Junior Gravely & The Rock-A-Tones
+Junkyard + The Wings of Desire
+Jupiter and Teardrop
+Jussi Alanko & Alligaattorit
+Just Friends and Lovers
+Just William and The Outlaws
+Justen O'Brien & Jake
+Justin Hinds & the Dominoes|Juntin Hinds & the Dominoes|Justin Hinds & the Dominos
+Kaapo & Zetor
+Kaarle Viikate & Marko Haavisto
+Kacy & Clayton
+Kai Martin & Stick!
+Kalu & The Electric Joint
+Kannibalen + Missionare
+Kanui & Lula|David Kanui & Lula
+KANZLER & SÖHNE
+Karate, Guns & Tanning
+Kåre & the Cavemen
+Karel Anker & de Joden
+Karel Duba & His Big Beat Band|Karel Duba Orchestra|Orchestr Karla Duby
+Karen Meat & The Computer
+Kari & Barbara
+Kari Peitsamo & Hirttämättömät
+Karl Phillips & The Rejects
+Karl Stuart and The Profiles
+Karl Terry and The Cruisers
+Karma and Kerosene
+KAT & Roman Kostrzewski
+Kat and the Hurricane
+Kat Robichaud and The Darling Misfits
+Katarina & the Rimmers
+Kate Tucker & the Sons of Sweden
+Kathy & Carol
+Kathy And Gulliver
+Katie Noonan and the Captains
+Katri Ylander & Yksinäinen Yhtye
+Katrina and the Nameless|Katrina & The New Wave
+Katy Guillen & The Girls
+Kauko Röyhkä & Narttu
+Kauko Röyhkä & Riku Mattila
+Kauko Röyhkä & The Boots
+Kawabata Matoko & The Mothers of Invasion
+Kay Kay and His Weathered Underground
+Kayama Yuzo & Hyper Launchers
+KC & the Moonshine Band
+kc+loid
+k.d. lang and The Reclines
+k.d. lang and the Siss Boom Bang
+Keiji Haino & The Hardy Rocks
+Keisuke & The Pin Boys Kuwata|桑田佳祐 & The Pin Boys
+Keith and Renée
+Keith Richards and The X-Pensive Winos
+Kellen & Me
+Kelly and the Kellygirls
+Kelsy Karter & The Heroines
+Kempy & the Guardians
+Ken and the Fourth Dimension|Ken & the 4th Dimension|Kenny & the Fourth Dimension
+Ken Hensley & Live Fire
+Ken Levy and the Phantoms|The Phantoms|Phantoms
+Kenichi Asai & THE INTERCHANGE KILLS|浅井健一 & THE INTERCHANGE KILLS
+Kenneth & the Knutters
+Kenneth Ishak & The Freedom Machines
+Kenny and Moe (The Blues Boys)
+Kenny & The Kasuals
+Kenny Howes and the Yeah!
+Kenny Vance & The Planotones
+Kenny Young & the Eggplants
+KENSHIRO+
+Kent Ford & The Hep Jump Stompers
+Kent Steedman and The Tubular Greens
+Kenzi & The Trips
+Kera & The Indies
+Kerri Simpson + Vévé
+Kevin & Bean
+Kevin & Clare Sarkissian
+Kevin and the Bikes
+Kevin and the Robots
+Kevin Ayers & The Whole World
+Kevin Bowe + The Okemah Prophets
+Kevin Costner & Modern West
+Kevin Devine & The Goddamn Band
+Kevin Fayte and Rocket 8
+Kevin Hearn & Thin Buckle
+Kevin Johansen + The Nada|Kevin Johansen
+Kevin Johnson and the Linemen
+Kevin K & The Real Kool Kats
+Kevin Kertin And Friends
+Kevin Martin and the Hiwatts
+Kevin Short & His Privates
+Kevn Kinney and The Roamin' Countrymen
+Kevyn and the Kasualties
+Keys to the Astral Gates and Mystic Doors
+Kick 'N Rush
+Kicki & the Kangaroos
+Kid Congo & the Near Death Experience
+Kid Congo & The Pink Monkey Birds|KID KONGO AND THE PINK MONKEY BIRDS
+Kid Death & The Nightshades
+Kid Pharaon & The Lonely Ones
+Kid Tater and The Cheaters
+Kids and Animals
+Kier Byrnes and The Kettle Burners
+Kiha & The Faces|장기하와 얼굴들|Chang Ki-Ha and the Faces
+Kilburn and the High Roads
+Kim & Callahan
+Kim & the Cadillacs
+Kim Larsen & Bellami|Kim Larsen og Bellami
+Kim Larsen & Jungledreams
+Kim Larsen & Kjukken
+Kim Lenz and the Jaguars
+Kim Salmon and STM
+Kim Salmon & The Business
+Kim Salmon and the Surrealists
+Kind & Kinky Zoo
+King and Queen of the Losers|KAQOT
+King Billy & The Marvelous
+King Curtis & The Noble Knights
+King Khan and the Shrines|King Kahn & the Shrines|King Khan and His Sensational Shrines
+King Legba & The Loas
+King Moon and the Purple Tongues
+King Pleasure and the Biscuit Boys
+King Richard and The Knights
+King Rocko Schamoni and the Explosions
+King Salami and The Cumberland Three
+King Size Taylor and the Dominos|King Size Taylor and the Dominoes|Kingsize Taylor and the Dominos
+Kings and Associates
+Kings and Comrades
+Kings & Pills
+Kingsley Chapman and The Murder
+Kingston & GreyStarr
+Kinny & Horne
+Kinsella & Pulse, LLC|Tim Kinsella & Jenny Pulse
+Kinstrife & Blood
+Kip Tyler & The Flips|Kip Tyler & His Flips
+Kirk and the Jerks
+Kirsche & Co.
+Kisaki & Kansai Kizoku
+Kiss N Ride
+Kit & the Outlaws|Kir & the Outlaws
+Kitchen and the Plastic Spoons
+Kitchens & Bathrooms
+Kites and Paper Trees
+Kitty Kowalski & The Manges
+Kiyohiko & Haniwa Allstars Senba|仙波清彦とはにわオールスターズ
+Klaus & Kinski
+Klaus Canterbury & The Aces
+Klaus Eberhartinger & Die Gruftgranaten
+Klaus Lage & Members
+Kleiton & Kledir|Kleiton & Kleidir|Kledir Ramil & Kleiton Ramil
+Klick & Aus
+Klotz+Dabeler
+Klotzsch & Sudermann
+Knife and Ape
+Knight & Gallow
+Knights 5+1
+Knives and Greenwater
+Knoll Allen & The Noble Savages
+Ko and the Knockouts
+Koen & Oop & The Beanswinkle Big Band|Koen & Oep|Koen & Oop & The Beanswinkle
+Kolton Moore & The Clever Few
+Kong Fuss & The Romantic Earthquake Band
+Konrad Plaickner & His Orchestra
+Kooken & Hoomen
+Kool & the Gang|Kool, the Gang
+Kool & the Gang Bangers
+Kool and Together
+Köster & Hocker
+Krach & Stille
+Kraig Jarret Johnson & The Program
+Kränkt & Sänkt
+Kringer & The Battle Katz
+Kris and Jerry
+Kris Kristofferson and the Borderlords
+Kristjan Kasearu & Paradise Crew
+Kristofer Åström & Hidden Truck|Kristofer Astroem & Hidden Truck|Kristoffer Åström & Hidden Truck
+Kruzenshtern & Parohod|Kruzenshtern i Parohod|Kruzneshtern & Parohod
+Krystal Jyl and the Jacks
+Kuklachew & The Space Cats
+Kumma Heppu & Lopunajan Voidellut
+Kumpel & Co.
+Kuno & Die Trällerasseln
+Kunt and the Gang
+Kurran and the Wolfnotes
+Kurt Ostbahn & die Kombo
+Kurt Ostbahn & Die Ostbahn 11
+Kurt Vile & the Violators
+Kyle and the Dictionaries
+Kyle & The Pity Party
+Kyle Chadburn & the Earthbound Spirits
+Kyle Megna & the Monsoons
+Kym Register & Meltdown Rodeo|Loamlands
++Kyouren+|+狂恋+
+Løver & Tigre
+LA Tool & Die
+Lachlan Bryan & The Wildes
+Lady & Bird
+Lady Dottie and the Diamonds
+Lady Linn and her Magnificent Seven
+Lady Luna and the Devil
+Lafayette & Os Tremendões
+Laika & the Cosmonauts
+Lambert & Nuttycombe
+Lamp & Lazerus|Lamp Lazarus & Kris
+Land of Blood and Sunshine
+Langhorne Slim & the Law
+Lano & Woodley
+Lappeenrannan Lasi & Nyrkkeily
+Larry and His Flask
+Larry & the Blue Notes
+Larry & the Movers
+Larry Gatlin & the Gatlin Brothers Band|Larry Gatlin & the Gatlin Bros. Band|Larry Gatlin & the Gatlin Band
+Larry Joe Miller & The Rockabilly Rockets
+Larry Raspberry and the Highsteppers
+Larry Williams and His Band
+Larry Wish & His Guys
+Lars and The Hands of Light
+Lars Frederiksen and the Bastards|Lars Frederiksen And The Basta
+Larsen and Furious Jane
+Lasers and Fast and Shit
+Lassie n the Lads|LASSIE'N THE LADS
+Latte+
+Laughing and Lying
+Laura Jane Grace & The Devouring Mothers
+Laura Lee & the Jettes
+Laura Peek and the Winning Hearts
+Laura Stevenson and The Cans
+Laurence and the Slab Boys
+Law and Order
+Lawen Stark & The Slide Boppers
+Lawrence & The Comfortable Society
+Lawson & Four More
+Lazarus And The Plane Crash
+Lead And Thoughts And Spears|LTS
+LeBlanc and Carr|Le Blanc And Carr
+Lee Allen & His Band
+Lee Andrews & the Hearts|Lee Andrew & the Hearts
+Lee Bains III & The Glory Fires
+Lee Bob & The Truth
+Lee Harvey and the Oswalds
+Lee Ranaldo and The Dust
+Lee Resistant & The Lost
+Lee Rocker & Big Blue|Lee Rocker's Big Blue
+Leek and the Bouncing Uptones
+Left & Right
+Left Right & Centre
+Legrand&Alice
+Lehto & Wright
+Leib & Seele
+Leida & The Weaks
+Leif & kompisane
+Lelo & The Levants|Lelo
+Lena & The Slide Brothers
+Lenich & Kirya
+Lenin & The Bolsheviks
+Lenny & the Lawbreakers|Lenny & the Law Breakers
+Lenny and the Squigtones|Lenny & Squiggy
+Lenny and the Star Chiefs
+Leno & Lílian
+Leo and the Dude
+Leo & The Prophets
+Leo Ferradás & Los Huesos
+Leonardo and His Impeccable Six
+Leopold and his Fiction
+Lepers & Crooks
+Lepistö & Lehti
+Les & Kim
+Les Claypool and the Holy Mackerel
+Leslie Pereira & The Lazy Heroes
+Lester & Denwood|Lelie & Dennenwoud
++LET'S DISINFECT!+|+LD!+
+Levi & Rifkin
+Levi Dexter & The Ripchords
+Levi Fuller & the Library
+Levi Henriksen & Babylon Badlands
+Lew Lewis & The Twilight Trio
+Lewis & The Strange Magics
+Lewis Lymon & the Teenchords|Lewis Lymon & the Teencords
+Lexo and the Leapers
+Liam and Me
+Liam Frost and the Slowdown Family
+Liam Vincent & the Odd Foxes
+Liberty & Justice
+Liberty n' Justice
++Liekais svars-
+Life & Death
+Life and Time
+Life Sex & Death
+LIGHT&BITTER
+Light & Shade
+Light the Fuse and Run
+Lightning Beat-Man & The Never Heard of 'Ems
+Liisa Ruuska & Viluinen Koira
+Li'l Bee Dee and The Doo-Rites
+Lil' Bit & The Customatics
+Lil' Esther and Her Tin Stars
+Lil' Mo and The Dynaflos
+Lil' Mo & The Unholy 4
+Lil Twiggy and the Green Aardvark Mafia
+Lili & Susie|Lili & Susi|Lili & Sussi
+Lillies and Remains
+Lilly Wood and The Prick|Lily Wood & The Prick|Lilly Wood
+Lily & Madeleine|Lilly & Madelaine
+Lilygreen & Maguire
+Limey and the Yanks
+Limmie & Family Cookin'|Limmie & the Family Cookin'
+Lincoln le Fevre & The Insiders
+Linda and Roberta
+Linda Carr and the Impossibles
+Linda Gail Lewis & The Rockarounds
+Linda Leigh and the Treasure Tones
+Lindblom & Lindblom
+Line & Circle
+Link Wray & His Raymen|Ray Vernon & The Raymen|Link Wray & His Wraymen
+Linus and His Band
+Linus & the Losers
+Lionell Horrowitz and his Combo|Lionel Horrowitz and His Combo
+Lions & Creators
+Lions and Ghosts
+Lions and Tigers
+Litis & Izoldi
+Litis + Trik
+Litku Klemetti & Tuntematon Numero
+Little Aron & The East Side River Boys
+Little Bat and Kid Dead Head|Крошка Нетопырь и Малыш Мёртвая Голова
+Little Boy Blue & The Blue Boys
+Little Caesar and The Consuls|Little Caesar & The Consols
+Little Caesar & The Romans|Caeser and the Romans
+Little Charlie & the Nightcats
+Little Dennis & The Bobcats
+"Little Guy" & The Giants
+Little Jan & The Radiants
+Little Joe Cook & the Thrillers|Little Joe & The Thrillers|Lil Joe and the Thrillers
+Little Lesley & The Bloodshots
+Little Mike & The Tornadoes
+Little Orpheus and The Rogue Lyons
+Little Quail and the Mad Birds
+Little Roger and The Goosebumps
+Little Roger & The Houserockers
+Little Steven and the Disciples of Soul|Disciples of Soul
+Little-T and One Track Mike
+Little Tony & His Brothers
+Litto Nebbia & La Luz
+Lives and Times
+Liz Cooper & the Stampede
+Lizzie and the Makers
+Lizzy Grant and the Phenomena|The Rich Whores
+Ljudbilden & Piloten
+Lloyd Cole and the Negatives|The Negatives
+Lloyd McCullough and the Driftin' Hillbillies
+Lo and Behold
+Lobo Jones & The Rhythm Hounds
+Lock & Key
+Locked And Loaded
+Locust Fellow & Friends
+Locusts and Honey
+Logan Livermore and the 154
+Logan Whitehurst & the Junior Science Club|Logan Whitehurst & the Jr. Science Club
+Lohues & the Louisiana Blues Club|Lohues & the Louisiana BluesClub
+LoKa and the Moonshiners
+Loli & the Chones
+Lone Kellermann & Rockbandet|Lone Kellemann & Rockbandet|Lone Kellerman & Rockbandet
+Lone Wolf and Cub
+Lonesome Wyatt and the Holy Spooks
+Long John & The Killer Blues Collective
+Long John and The Silvermen
+Long Tall Ernie and The Shakers
+Longfield & Super Skeleton
+Longing and Silence
+LONGSLEEVE AND THE WEIRDBOYS
+Lonnie Donegan & His Skiffle Group|Lonnie Donnegan and his Skiffle Group|The Lonnie Donegan Skiffle Group
+Loo & Placido
+Look Back and Laugh
+LOOLOWNINGEN & THE FAR EAST IDIOTS
+Loomis & The Lust
+Loose & The Horny Chicks
+Lord Beverly Moss & The Mossmen
+Lord Dent & His Invaders
+Lord Kesseli and the Drums
+Lord of Word and the Disciples of Bass
+Lord Sutch & Heavy Friends
+Loretta & the Chipmunks
+Lori & the Chameleons
+Lorraine McCauley & The Borderlands
+Los and the Deadlines
+Lost and Found
+Lost & Profound
+Lost, Lonely & Vicious
+Lothar and the Hand People
+Lotto King Karl & Die Barmbek Dream Boys|Lotto King Karl & Die Barmbek Dreamboys
+Lou and the Hollywood Bananas
+Lou Barlow and Friends
+Lou Christie & The Classics
+Lou Cifer and the Hellions
+Lou Miami & The Kozmetix
+Lou Siffer and The Howling Demons
+Louie and the Lovers
+Louis Aguilar and The Crocodile Tears
+Louis & Dan and the Invisible Band
+Louis Jordan and His Tympany Five|Louis Jordan And His Tympani Five|Louis Jordan & the Tympany Five
+Louis Lingg and the Bombs
+Love and a .38
+Love and Money
+LOVE&PEACE
+LOVE & SLAUGHT
+Love & the Outcome
+Love, Hippies & Gangsters
+Love n Revenge
+Love, Truth & Honesty
+Lowen & Navarro
+LSD and the Search for God
+Luc Hoffmann And His Orchestra
+Lucas & the Dynamos
+Lucifer and the Peppermints
+Lucille+Varayno
+Lucky & Wild
+Lucky Marcell & The Ramblin' Three
+Lucy & The Cloud Parade
+Lucy and the Long Haul
+Lucy and the Rats
+Lucy Kruger & The Lost Boys
+lucy+peter=esolagoto
+Ludwig Von Perkins & The Geriatric Bantam Sexers
+Luis and the Bots
+Luis and the Wildfires
+Luis Enriquez and His Electronic Men
+Luiz Fireball & The Good Lookin' Boys
+Luke & The Apostles
+Lula and the BeBops
+Lullaby & the Bats
+Lulu & Die Einhornfarm
+Lulu and the Broadsides
+Lulu & the Luvvers|Lulu & the Lovers|Lulu & the Luvers
+Lumpy & the Dumpers
+Luna and the Aether
+LUNA & The Gents
+Luna & The Lime Slices
+Luna and the Moonhounds
+Lunar and the Deception
+Lundberg & Dellamorte
+Lust and Damnation
+Luther Bonds & Emeralds
+Luther Wright & the Wrongs
+Luxus & Angst
+Lyin' Bitch and the Restraining Orders
+Lyle & Peake
+Lyme & Cybelle
+Lynn Pratt and His Rhythm Cats
+Lynn Stokes & Sol Surfers
+Lynx and Ram
+M+A
+M&A
+M&O
+M 'n' M's|the mnm's|MnMs
+M O O N S
+Maailmanlopun Tyttö & Hyeenat
+Mac and Rekorder
+Mac Powell and the Family Reunion
+Maceo & the Macks
+Macht & Ehre|Macht und Ehre
+Mack Murphy & The Inmates
+Mack Stevens and The Red Light Boys
+Mack Stevens and The Slapback Rhythmaires
+Mack Stevens and The Texas Infidels
+Mad Fred & The Maniacs
+Mad Jack & The Hatters
+Mad Marge and the Stonecutters
+Mad Marge and the Troublemakers
+Madden & Harris
+Maddi Oihenart & Sokahots Orkestra
+Maddy Prior & June Tabor|Silly Sisters
+Maddy Prior & The Carnival Band|Maddy Prior with The Carnival Band
+Madisen Ward and the Mama Bear
+Madison & Fifth
+Madredeus & A Banda Cósmica
+Mafia & Fluxy
+Mag And The Suspects
+Magic & Naked
+Magic Jake And The Power Crystals
+Magic Red and the Voodoo Tribe
+Magick Brother & Mystic Sister
+Magnets and Ghosts
+Maibell & The Misfires
+Mains & Monitors
+Major & Suzan
+Major Organ and the Adding Machine
+Make Do and Mend
+Makoto Kubota & The Sunset Gang|久保田麻琴と夕焼け楽団|Makoto Kubota to Yūyake Gakudan
+Maks and The Minors
+Mal and the Longboarders
+Malcolm & Alwyn
+Malcolm and the Mirrors
+Malcolm Mooney and The Tenth Planet
+Malle Pietje and the Bimbos|Malle Pietje & de Bimbos|Malle Pietje en de Bimbo's
+Manda and the Marbles
+Mandy and the Girlfriends
+Mandy Morton and Spriguns
+Mani Neumeier & Keiichi Miyashita
+Mannoia, Foresi & Co.
+Manny Jr. And The Cyclones
+Manolis Famellos & Oi Podilates|Μανώλης Φάμελλος και οι Ποδηλάτες
+Manoloca & Massimo Vecchi
+Manu & the Bouret's
+Manzanera & Mackay
+Maple & Beech
+Maps & Atlases
+Maps & Keys
+Mara & the Inner Strangeness
+Marc and the Mambas
+Marc & The Wild Ones
+Marc Benno & The Nightcrawlers
+Marc Ford & The Neptune Blues Club|Marc Ford & The Neptunes Blues Club
+Marc Jürs and a Bunch of Heartbreakers
+Marc Ribot & The Young Philadelphians
+Marco Di Maggio & The Rockabilly Trio
+Marco Polio and The New Vaccines
+Marcos Resende & Index
+Marcus & Keith
+Margo & the Marvettes
+Margot & the Nuclear So and So's|Margot and the Nuclear So & So|Margot and the Nuclear So-Sos
+Margoth & the Jabs
+Mari & Red Stripes Sugi
+Maria and the Coins
+Maria Sabina & a Pêia
+Maria Vincent & The Millionaires
+Marigolds+Monsters
+Mario Bernold & Band
+Mario Lalli & The Rubber Snake Charmers
+Marisa and the Moths
+Marisa Anderson & Jim White
+Mariska & Pahat Sudet
+Marissa & the Dandelions
+Marjo Leinonen & Viranomaiset
+Marjo-Riitta & Savannah
+Mark and the Clouds
+Mark & the Escorts
+Mark & the Spies
+Mark Andrews & the Gents
+Mark Burgess and the Sons of God
+Mark Burgess and Yves Altana
+Mark Knopfler and Friends
+Mark Malibu and the Wasagas
+Mark May & The Agitators
+Mark McGee and Luvplanet
+Mark Olson & The Creekdippers|Mark Olson & the Creek Dippers
+Mark Olson and The Original Harmony Ridge Creekdippers|Mark Olson & OHRCO
+Mark Ronson & The Business Intl|The Business Intl
+Mark Sallings and The Famous Unknowns
+Mark Steiner & His Problems
+Markets and Dwellers
+Marko and the Bruisers
+Marko Haavisto & Poutahaukat|Poutahaukat
+Markus Rill & The Troublemakers
+Marky Ramone and The Intruders
+Marky Ramone and the Speed Kings|Marky Ramone and the Speedkings
+Marlon + Freunde|Marion & Freunde
+Marques Bovre and the Evil Twins
+Marriage + Cancer
+MARRY+AN+BLOOD
+Marshall & The Shooting Stars
+Marthas & Arthurs
+Marti Brom & Her Barnshakers
+Marti Brom & Her Jet-Tone Boys
+Martin and James
+Martin & la talpoj
+Martin & the Brownshirts
+Martin Martini and The Bone Palace Orchestra
+Martin Rocks And Crikey
+Martin Stephenson and the Daintees|The Daintees
+Martin Turner and Friends
+Martin Zellar and the Hardways
+Martina & Part Time Punx
+Martti Servo & Napander
+Martti Vainaa & Sallitut aineet
+Marty O'Reilly & the Old Soul Orchestra
+Marty Stuart and His Fabulous Superlatives|Marty Stuart and the Fabulous Superlatives
+Marv Meredith and His Orchestra
+Marvin & Johnny
+Marvin, Welch & Farrar
+Mary & Me
+Mary and the Black Lamb
+Mary and The Boy
+Mary and the Highwalkers
+Mary McCoy and The Cyclones
+Maryann and her Tri-Tones
+Masaaki and his All Stars Wagon Hirao|平尾昌晃とオールスターズ・ワゴン|Masaaki Hirao and his All Stars Wagon
+Masahiko & Sound Breakers Sato|佐藤允彦とサウンド・ブレイカーズ|Masahiko Sato & Sound Brakers
+Math and Physics Club
+Maths and The Moon
+Matt and Kim|Mattandkim
+Matt and the Strangers
+Matt Aquiline & The Dead End Streets|The Dead End Streets
+Matt DeMello & The "Goblin" (Roslin) Administration
+Matt DeMello & The Significant Looks
+Matt Hole & The Hot Rod Gang|Matt Hole & His Hot Rod Gang
+Matt Hutchinson & The Whiskey Go Go's
+Matt Jones & The Reconstruction
+Matt King & The Dukes of St. Clair
+Matt Mays & El Torpedo
+Matt Norris & the Moon
+Matt Pearce and the Mutiny
+Matt Reiner and The Aunt Sallys
+Matt Skiba and The Sekrets
+Matt Stansberry & The Romance
+Matt Vend and The Tender Ten|Matt Vend|Matt "Beard" Wilson
+Matthew and Me
+Matthew and the Atlas
+Matthew Hedley Stoppard & The Glass Delusion
+Matti Jasu and the Close Encounters
+Matti Jasu and the Loose Train
+Mattias and the Everyday Mistakes
+Matty & Mossy
+Matty Trash and The Horrorbles
+Matyas and the Hybrid Mind
+Maukka & Ile's Disko
+Maukka & Nahkatakit
+Maurice & the Clichés
+Maurice Frawley & Working Class Ringos
+Mauro Pawlowski and the Grooms|Mauro and the Grooms
+Max & Hippoband Leonidov|Макс Леонидов & Hippoband
+Max and the Moon
+Max Bemis & The Painful Splits
+Max Frost & the Troopers|Frost, Max & The Troopers
+Max Merritt & the Meteors|Max Merrit & the Meteors
+Max Pain and the Groovies
+Max Suba & the Flying Pets
+Maxim Ludwig & The Santa Fe Seven
+Maya Belsitzman & Matan Ephrat|מאיה בלזיצמן ומתן אפרת
+Mayatrix & The Psychics
+MC Hellshit & DJ Carhouse|Otomo Yoshihide & Yamatsuka Ey|MC Hell Shit & DJ Car House
+MC Spy-D + "Friends"
+McAlmont & Butler|McAlmont/Butler
+McDonald & Sherby
+McFadden & Whitehead|Mc Fadden And Whitehead
+McGuinn, Clark & Hillman
+MCM and the Monster
+McStine & Minnemann
+Me & Dinosaur
+me and him call it us
+Me and Jon
+ME & LP
+Me and My Arrow
+Me and My Drummer
+Me and My Kidney
+Me and My Kites
+Me and My Knife
+Me and My Mates
+Me and My Sister
+Me and That Man
+Me and The Bees
+Me & the Heat
+Me and the Mountain
+Me Mom & Morgentaler|Me Mom and Morganthaler
+Me, Myself and I
+Meat Hook and The Vital Organs
+Medeski, Cline, Moore & Skerik
+Medi and The Medicine Show
+Megan and Liz
+Megan Jean and the KFB|Megan Jean and the Klay Family Band
+Meisner, Swan & Rich
+Mek & The X-Mas Peks
+Mek Pek & The Allrights
+Mek Pek & the Pek'a'billies
+Meklit Hadero & Quinn DeVeaux
+Mel & Kim
+Mel Gibson & the Pants
+Melanie Mau & Martin Schnella|Mellie Mau & Martin Schnella
+Melinda and the Night Sky
+Mello-MACHine+
+Melvern Taylor and His Fabulous Meltones|Melver Taylor and His Fabulous Meltones
+Melvin Seals & JGB
+Melvis & His Gentlemen
+Memphis Lee And The Creepers
+Men and Camels
+Men and Mountains
+Men & Volts
+Men Women & Children
+Mentallo & the Fixer|Mentello & the Fixer
+Merl Saunders & The Rainforest Band
+Merlin Bee & The Stingers
+Merrell & the Exiles
+Merrell Fankhauser & H.M.S. Bounty|Merrel Fankhauser & H.M.S. Bounty
+Merz, Miller & The Wolves
+Metal Mike, Alison & Julia
+MG & The Juggernaut
+M.G. Greaves & Lonesome Too|M.G. Greaves
+Mi and L'au
+Miasma & the Carousel of Headless Horses
+Michael and Stormie Omartian
+Michael and the Messengers
+Michael and the Moonlight
+Michael Bass And His Moderately Sized Orchestra
+Michael Franti & Spearhead|Spearhead|Michael Franti & The Spearheads
+Michael Gabriel & the Quixotics
+Michael Grant & The Assassins
+Michael Head & The Red Elastic Band
+Michael Head & The Strands|Michael Head introducing The Strands
+Michael Kline & The Gypsys
+Michael Krebs & Die Pommesgabeln Des Teufels
+Michael Moorcock & the Deep Fix|Michael Moorcock's Deep Fix|Deep Fix
+Michael Morrow & The Culprits
+Michael Nesmith & The First National Band|Michael Nesmith & The 1st National Band
+Michael Nesmith & The Second National Band
+Michael Oliver and Go, Dog. Go!
+Michal Prokop & Framus Five|Michal Prokop & Framus 5|Michal Prokop / Framus Five
+Mick and the Shambles
+Mick Fleetwood and Friends
+Mick Lawless and the Reckless Hearts
+Mick Martin & The Blues Rockers
+Mick Rhodes & The Hard Eight
+Mick Thomas & The Roving Commission
+Mick Thomas and The Sure Thing
+Mick Wigfall and The Toxics
+Mickey & Shonnie Lane The Bright and Early Kids
+Mickey & Sylvia|Mickey & Silvia|Mickey & Silva
+Mickey & the Hartbeats
+Mickey & The Mountains
+Mickey & The Snake Oil Boys
+Mickey & the Soul Generation|Mickey & Them
+Mickey and the Students
+Midi & the Modern Dance
+Miesha & the Spanks
+Miguel Abuelo & Nada
+Miila and the Geeks
+Mike and Ruthy
+Mike & the Ravens
+Mike Batt and Friends
+Mike Bell & The Belltones
+Mike Bell & The Movies
+Mike Bennett & The SoulGlo Orchestra
+Mike Bonanza & The Trailer Park Cowboys
+Mike Campbell & The Dirty Knobs
+Mike Dunn & The Kings of New England
+Mike Estes & Brave New South
+Mike Frazier and the Dying Wild
+Mike Furber & The Bowery Boys
+Mike Gunther & His Restless Souls
+Mike Hillman & The Latin Hillbillies
+Mike Ireland and Holler
+Mike Keneally & Beer for Dolphins
+Mike Mains & the Branches|Mike's Main Branches|Mike Mains' Branches
+Mike Meehan and The Lucky Ones
+Mike Milligan and Steam Shovel
+Mike Renolds & The Infants of Soul
+Mike Rep And The Quotas
+Mike Rudd and The Heaters
+Mike Sheridan & the Nightriders|Mike Sheridan & the Night Riders
+Mike Tramp & The Rock 'n' Roll Circuz
+Mike V and the Rats
+Mike Watt + the Bobblymen|The Bobblymen
+Mike Watt and the Secondmen
+Mike Watt + The Secondmissingmen
+Mikelangelo & The Black Sea Gentlemen
+(Mikes) Mijal & White
+Mikey and the Gypsys
+Mikey Classic And His Lonesome Spur
+Mildred and the Mice
+Miles Nielsen and The Rusted Hearts
+Milhouse & the Brainwashed.
+milk & honey
+Milk 'n' Cookies|Milk & Cookies
+Milks & Rectangles
+Millie Manders & The Shutup
+Milly Moon & The Velvet Isle
+Mimi & Richard Fariña|Mimi Fariña and Richard Fariña|Richard & Mimi Farina
+Min & Klina-men|Min Hisako & Klinamen
+Mincing Fury and Guttural Clamour of Queer Decay|Mincing Fury and Guttural Clamour of the Queer Decay
+Mindi Abair and the Boneshakers
+Ming & Stout
+Minta & The Brook Trout
+Minute and a Half
+Mirah Yom Tov Zeitlyn, Ginger Brooks Takahashi, and Friends|Mirah Yom Tov Zeitlyn And Ginger Brooks Takahashi|Mirah/Ginger Takahashi
+Miranda and the Beat
+Miroslav Kefurt & Rhythmusgruppe|Miroslav Kefurt And His Rhythmic Group
+Miss Abrams & The Strawberry Point 4th Grade Class
+Miss Alex White & The Red Orchestra
+Miss Behave and The Caretakers
+Miss Chain & The Broken Heels
+Miss Tammy Faye Starlite & The Angels of Mercy
+Miss TK and the Revenge
+Mission Pilots and the Dropkick Apollo
+Mitch Ryder & The Detroit Wheels|Mitch Rider & Detroit Wheels
+Mixtapes & Cellmates
+MJ Hibbett & The Validators|Hibbet, MJ & the Validators|M.J. & the Validators Hibbett
+Mo & The Gangsters in Love
+Mo Lowda & the Humble
+Moebius & Plank
+Mogg & Sign of 4|Mogg & The Sign of 4
+Mojo & The Kitchen Brothers
+Mojo Nixon & the Toadliquors
+Moments and Whatnauts|The Moments & The Whatnots|Moments and Whatnots
+Momo and the Minutes
++Momoziri Tokyo Television+|+桃尻東京テレビジョン+
++ Moms
+Money & The Man
+Monica & Oscar Benton
+Monica + The Shy Boys
+Monk & Neagle
+Mono Mojo and the Stereo Cats
+Mononc' Serge & Anonymus
+Monster Pete and the Chiefs
+Monti Amundson & The Blubinos
+Moog & Morkoonit
+Mookie + The Bab
+moon:and:6
+Moon and Azure Shadow
+Moon Mullican and His Showboys
+Moonpools & Caterpillars
+Moose and the Mudbugs
+MORE&RELSY
+Moreland & Arbuckle
+Morgan and the Organ Donors
+Morgus and the Ghouls|Morgue and the Ghouls
+Moro & the Silent Revolution
+Morris & the Minors
+Morrison & Kendama's
+Morrissey & Marshall
+Morry Williams & The Kidds
+Morton Drax and the Concrete Buffaloes
+Morumotto underground and neko|モルモットアンダーグラウンドアンドネコ
+Moscos & Stone
+Mother and Sun
+Mother and the Addicts|Mother & Addicts
+Motherfuckers JMB & Co
+Mothman and the Thunderbirds
+Moths & Locusts
+MoTo & Pablo
+Motoharu Sano & THE COYOTE BAND|佐野元春 & THE COYOTE BAND
+Mountains & Rainbows
+Mouse and the Traps
+Mouth & MacNeal|Mouth and McNeal|Mouth & MacNeil
+Mozes and the Firstborn
+Mr. Оч & His Root Boys
+Mr. And Mrs. Muffins
+Mr Ben & the Bens
+Mr. Boom and the Boomlites
+Mr. Bubble B. and the Coconuts
+Mr. California and the State Police
+Mr. Cesar & The Lucha Tones
+Mr. Crabman and The Seaweeds
+Mr. D & The Fangs
+Mr Dick and the Flaccid Falangees
+Mr. Elevator & The Brain Hotel|Mr Elevator
+Mr. Epp & the Calculations
+Mr. Heavy & Ms. Low
+Mr International and the Getaway Gang
+Mr. Jones and The Previous
+Mr. Lewis & the Funeral 5
+Mr. Lucky and the Gamblers
+Mr. Morbid & Melph
+Mr Nipples & The Dangleberries
+Mr Sam & The Dednutz
+Mr. So & So
+Mr. Tube and the Flying Objects
+Ms. Carriage and The Casual Tease
+m.takara 3+1
+Mts. & Tunnels
+Muck and the Mires
+Mudd & Pollard
+Muddy Summers and the Dirty Field Whores
+Mukti & Revival
+Mulberry & Grand
+Munetaka Inoue and his Sharp Five|井上宗孝とシャープ・ファイヴ
+Munly & The Lee Lewis Harlots
+Munly & The Lupercalians
+Mustard Gas and Roses|MGR
+Mutant Boy & Solo
+Mutz and the Blackeyed Banditz
+MV & EE|Matt Valentine & Erika Elder Medicine Show|Matt Valentine and Erika Elder
+My Enemies & I
+My Life in Black and White
+My Maker and I
+My Terminal and The Trip
+Myles and Lenny
+Mylon LeFevre & Broken Heart|Mylon & Broken Heart
+MYTH & ROID
+Mz O and Her Guns
+Nøb Dylan and His Nøbsøletes
+Nøkken + The Grim
+N0 C0p5 C0rp0r4+10n
+Nachi + Black Tanz
+Nadine Maria Schmidt & Frühmorgens am Meer
+Nahko & Medicine for the People
+Naked and the Boys
+Naked n' Happy
+Nan & The One Nite Stands
+Nanaki and The Spice
+Nancy Sesay and The Melodaires
+Naosol & Waxx
+Naotaka Machida & PK BATTLES|町田直隆&PK BATTLES
+Narrow & the Brights
+Nasty S and the Ghost Chasers
+Nat & Alex Wolff
+NAT & STONE
+Nat Johnson and the Figureheads
+Natalia and her Naptime
+Nate and Isabel Kristan
+Nate Gibson & The Gashouse Gang
+Nathan Hamilton & No Deal
+Nathan Leigh & The Crisis Actors
+Nathan Wade & The Dark Pioneers
+Nathaniel Rateliff & The Night Sweats|The Night Sweats
+Nathaniel Shannon & The Vanishing Twin
+Nathen Maxwell & The Original Bunny Gang
+Nato Coles & The Blue Diamond Band
+Nature and Organisation|Nature & Organization
+Naz & Ella
+Naz Nomad and the Nightmares
+Neal Black & The Healers
+Neal Ford & the Fanatics
+Neal Morse & The Resonance
+Neat and Nailproof
+Ned Collette & Wirewalker
+Needle and the Pain Reaction
+Neigungsgruppe Sex, Gewalt & gute Laune
+neil & iraiza
+Neil & Liam Finn
+Neil Christian and The Crusaders
+Neil Currier & The Hairdryers
+Neil McSweeney & The Gents
+Neko Case & Her Boyfriends
+Nel Wood and The Charlatans
+Nelio Guerson and Carlos Guerson
+Nelson Carrera & The Scoundrels
+Neno Belan & Fiumens
+Nero and the Gladiators|The Gladiators
+Neville Wanker & the Punters|Neville & the Punters
+Newt Grundy and the Cut Cuties
+Nic & the Family|Nick and the Family
+Nic Armstrong & The Thieves|Nic Armstrong
+Nic Dalton & the Gloomchasers
+Nica & Joe
+Nice and Friendly
+Nick & Alizon
+Nick & Knight
+Nick & Nick & the Psychotic Drivers
+Nick and the Ovorols
+Nick Barker and the Reptiles
+Nick Castro & The Poison Tree
+Nick Castro and the Young Elders
+Nick Curran and The Lowlifes
+Nick Curran and The Nitelifes
+Nick Dittmeier and the Sawdusters
+Nick Gravenites & Animal Mind
+Nick Grey & The Random Orchestra
+Nick Haggard and the Co-Morbidities
+Nick Jonas & the Administration
+Nick Lowe & His Band
+Nick Lowe and His Cowboy Outfit
+Nick Lowe and The Impossible Birds
+Nick Moss & The Flip Tops
+Nick Nack & The Paddywax
+Nick Nuisance and the Delinquents
+Nick Perri & the Underground Thieves
+Nick Piunti & The Complicated Men
+NICK PROL AND THE PROLETARIANS
+Nick Satan & The Rockin Devils
+Nick Tolford & Company
+Nickels & Dimes
+NICKEY&THE WARRIORS
+Nicki Bluhm and the Gramblers
+Nicky & the Dots
+Nicky & the Nobles|Nicky & The Nobels
+Nico Duportal & His Rhythm Dudes
+Nicolle & the Joonoos
+Nicosia & C "Industria Musicale"
+Nid & Sancy
+Nigel & the Dropout
+Nightmare and the Cat
+Nikki and the Corvettes|Nikki Corvette and the Convertibles
+Nikki & the Phantom Callers
+Nikki Corvette and the Romeos
+Niko and The World Machine
+Nikola Tesla & Thee Coils
+Nikolaj & Piloterne|Nokolaj & Piloterne
+Nils Cheville And The DANSANT
+Nina & Kim
+Nina Ramsby & Martin Hederos
+Nino Tempo & April Stevens|Nini Tempo & April Stevens|Tino Temp & April Stevens
+Nive Nielsen & Deer Children|Nive Nilson & Deer Children|Nive Nielsen & The Deer Children
+Nix & the Nothings
+NO&RD
+No and the Maybes
+Noah and the Loners
+Noah and the Megafauna
+Noah Gunderson & The Courage|The Courage
+Noah Veil And The Dogs Of Heaven
+Noël and the Red Wedge
+Noise & Rhythm
+Noise and Silence
+Nolan Strong and The Diablos|Nolan Strong (with The Diablos)|The Diablos
+Nolo & Rähjä
+Non+
+Nooney Rickett & The Nooney Rickett Four
+Noori & His Dorpa Band
+Norfolk & Western|Norfolk & Westen
+Norihiko & Shoebelts Hashida|はしだのりひことシューベルツ|Noriko Hashida & the Shoebelts
+Norman Obvious and the Sycophants
+Normie Rowe & The Playboys
+Northbound & Down
+Nosey Joe & The Pool Kings
+Not Tonight and the Headaches
+Now N' Later
+Nowhere Man and a Whiskey Girl
+Noxim and the Shapers of Falsehood
+Noyé + Crois
+Nuage & Das Bassorchester
+Nuke and the Hellriders
+Nuke and the Living Dead
+Nuke and the Nightshift
+Numa Sosa & The Guachos
+Nummiranta & Takahahmot
+Nylle & Nallarna
+O & The Mo
+O M N I
+O+S
+Oak & Bone
+Oak and Gorski
+Oak, Ash & Thorn
+Ocampo, Ocampo + Watt
+O'Connell & Love
+Odds & Ends
+Ode and Elegy
+Oedipus and The Mama's Boys
+Of Blessings and Burdens
+Of Cabbages and Kings
+Of Feather and Bone
+Of Gentlemen & Cowards
+Of Ivory and Horn
+Of Monsters and Men|Of Monster of Men
+Of Night And Light
+Of Shape & Sound
+...Of Skin and Saliva
+Of Solitude and Solemn
+Of Spire & Throne
+Of Swine and Swill
+Of Thread & Mist
+Ohne-ká and the Burning River
+Ola + 3
+Ola & the Janglers
+Ola Buan Øien & Vise Menn
+Olaf Olafsonn and the Big Bad Trip
+Old Sea and Mother Serpent|osams
+Ole and The Orks
+Ole Devil & the Spirit Chasers
+Oliver and Company
+Oliver Boyd and the Remembralls
+Olivia & the Random!
+Olivia Mainville & The Aquatic Troupe
+Olli Schulz & der Hund Marie|Olli Schulz und der Hund Marie
+Ollie and The Magic Bums
+Omar and the Eastern Power
+Omar and the Howlers
+Omar & the Stringpoppers
+Omar Kent Dykes & Jimmie Vaughan|Omar Kent Dykes & Jimmy Vaughan
+ON! (aka Tequila & the Sunrise Gang)|Tequila and the Sunrise Gang
+Once and Future Band
+Once N For All|OnceForthright
+One Man and His Droid
+One Man Army and the Undead Quartet
+Ones And Zeros
+Onkel Kånkel & His Kånkelbär
+OnklP & De Fjerne Slektningene
+Only Fools and Corpses
+Oobik & the Pucks
+Ook and the Elephant
+Opsvik & Jennings
+Orange and Lemons
+Oranges & Lemons
+ORBO & The Longshots
+Orchestra of Skin and Bone
+Ordeal & Plight
+Orion and the Melted Crayons
+Orlok & The Rocking Ghouls
+Ornament & Verbrechen
+Orphans & Vandals
+Oryx and Crake
+Oscar and the Karma
+Oscar & the Majestics
+Oscar and the Wolf
+Osi and the Jupiter
+Osmo & the Osmonts
+Ostbahn-Kurti & die Chefpartie|Kurt Ostbahn & Die Chefpartie|Dr. Kurt Ostbahn & die Chefpartie
+Otis Williams & the Charms|Otis Williams and His Charms
+Otto and the Moaners
+Otto and the Witch Club
+Our Book & the Authors
+Outlaws & Moonshine
+Owl & Antler
+Owl & Mouse
+Owls & Eagles
+Oya & Bora
+Pablo and Paula Guarderas
+Paddock & Breakfast
+Painters and Dockers
+Pale and the Roots of Love
+Pale Horse and Rider
+Paloma & The Matches
+Pam Windo and The Shades
+Pan & Regaliz
+Pancho and the Wizards
+Panda & Angel
+Pandit Djadje & His Divine Guys
+PANTA & HAL
+Panther & C.
+Papa Pilko and The Binrats
+Papacoast & The Blinders
+Paranoid Larry and his Imaginary Band
+Parents & Guardians
+Park+Riot
+Parker and Lily
+Parks & Recreation
+Parks, Squares and Alleys
+Parrish & Gurvitz
+Parrish & Toppano|Parrish & Topano
+Parts & Labor
+Pasi & Mysiini
+Past And Secrets
+Pastori Pohjalainen & Defiers
+Pat & Evert
+Pat and the Pendings
+Pat and the Pissers
+Pat Cupp and the Flying Saucers
+Pat Dull & His Media Whores
+Pat Farrell & The Believers
+Pat MacDonald & The Essentials
+Patience & Prudence
+Patrik Tanner & The Faraway Men
+Pattieallbeef and the Ground Patrol|fx303
+Paul Allen and The Underthinkers
+Paul & Barry Ryan
+Paul & Manuel
+Paul & Paula|Paula & Paula|Paul und Paula
+Paul and Storm
+Paul & The Microcosm
+Paul & the Patients
+Paul & The Tall Trees
+Paul Armfield & The Four Good Reasons
+Paul Burch & the WPA Ballclub|Burch, Paul And The WPA Ballclub
+Paul Cebar & The Milwaukeeans
+Paul Galaxy and the Galactix
+Paul Hawkins & Thee Awkward Silences|Paul Hawkins & The Awkward Silences|Paul Hawkins & The Bleak Midwinters
+Paul Heaton + Jacqui Abbott
+Paul Jacobsen and The Madison Arm
+Paul K & The Prayers
+Paul K & the Weathermen
+Paul Kelly and The Dots|The Dots|Dots
+Paul Kelly and the Messengers|Paul Kelly & the Coloured Girls|The Messengers
+Paul London & The Capers|Paul London & The Kapers
+Paul McManus & The Mayblooms
+Paul Quinn & The Independent Group
+Paul Rodgers and Company
+Paul Spencer & The Maxines
+Paul Winley & the Rockers
+Pauline Murray and the Invisible Girls
+Pé Daalemmer & Rooie Rinus|Pe daalemmer-rooie rinus|Pé & Rinus
+Peace and Love
+Peace & Quiet
+Peace And Silence
+Peace, Love & Pitbulls|Peace, Love & Pittbulls
+Pearl and the Beard
+Pearl Harbor & the Explosions
+Pearls and Brass
+Peat & Diesel
+Pebble & Stone
+Peggy Sue and the Pictures
+Pegi Young & The Survivors
+Peiremans+
+Pekka Tiilikainen & Beatmakers
+Pelle Almgren & Wow Liksom
+Pelle Miljoona & 1980
+Pelle Miljoona & Linnunlaulu
+Pelle Miljoona & N.U.S.
+Pelle Miljoona & Rockers
+Penny and the Loafers|PxL
+PENs+
+People and Other Diseases
+Pepe & Paradise|Pepe Willberg & Paradise
+Pepino & Shaba
+Peppino di Capri & i suoi Rockers|Peppino di Capri e i suoi "Rockers"|Peppino di Capri ed i suoi Rockers
+Pepsi & Shirlie
+Percy & the Gaolbirds
+Personal and the Pizzas
+Peste & Sida
+Pete and Royce
+Pete & the Pirates
+Pete & the Starphonics
+Pete Bentham and The Dinner Ladies
+Pete Brown & His Battered Ornaments
+Pete Brown & Piblokto!
+Pete Dale and The Beta Males
+Pete Dello and Friends
+Pete Droge & The Sinners
+Pete Holly & The Looks
+Pete Hutton & The Beyonders
+Pete Kogos and The Counts
+Pete Krebs & the Gossamer Wings|Peter Krebs & the Gossamer Wings
+Peter & De andre kopier
+Peter and Freddy
+Peter & Gordon|Peter & Gordan
+Peter and Kerry
+Peter and Mary Saving Grace
+Peter & Paul|Peter und Paul
+Peter & The Prophets
+Peter & The Rabbits
+Peter and the Roses
+Peter and the Wolf
+Peter and the Wolves
+Peter Belli & De Nye Rivaler
+Peter Belli & Four Roses
+Peter Doherty & The Puta Madres
+Peter Jay and the Jaywalkers|Peter Jay & The Jay Walkers
+Peter Nelson & The Castaways
+Peter Parker's Rock 'n' Roll Club
+Peter Pop and the Helicopters
+Peter Sellers & The Hollywood Party
+Peter Stampfel & the Bottlecaps|Peter Stampfel & the Bottle Caps
+Peter Tork and Shoe Suede Blues|Shoe Suede Blues
+Peter Wheat & The Breadmen
+Péterfy Bori & Love Band
+Peters & Peters
+Petra Zieger & Band
+Petra Zieger & Smokings|Petra Zieger & die Smokings|Petra Zieger und die Smokings
+Petri & Pettersson Brass
+Pettinato & The Pessi-Mystics
+P.F. Phillip & The Night Riders
+Phantom, Rocker and Slick
+Phil & John
+Phil and the Frantics
+Phil Barlow and the Wolf
+Phil Briscoe And The Sessions
+Phil Campbell and the Bastard Sons|Phil Campbell and Sons|Phil Campbell and the B****** Sons
+Phil Conway and The Free Group
+Phil Haley And His Comments
+Phil Lesh & Friends|Phil and Friends
+Phil 'N' The Blanks
+Phil Phillips & the Twilights|Phil Philips & the Twilights|Phil Phillips with the Twilights
+Phil Shöenfelt & Southern Cross
+Philemon Arthur and the Dung
+Philip H. Anselmo & The Illegals
+Philwit & Pegasus
+Phoebe Killdeer and the Short Straws
+Phoney & the Hardcore
+Photos And Drinks|фото и напитки
+Pica & Trilha
+Pickpockets and Loose Women
+Piero & I Cottonfields
+Pierre & Bastien
+Pierre Omer & The Nightcruisers
+Pierres & Fils
+Pigeons & The Insane Porridgemakers
+Pike Cavalero and the Gentle Bandoleros
+Pilots in the Sky and on the Sea
+Pine and Battery
+Pink and Black
+Pink and Brown
+Pinky & Killers|ピンキーとキラーズ|Pinky & The Killers
+Pins and Needles
+Pinto Bennett & The Famous Motel Cowboys
+Pipes and Pints
+Piss N' Blood
+Pistols and Parachutes
+Pivio & Aldo De Scalzi|PADS|Piveo
+P.K. & the Komets
+Plants and Animals
+Plastic EP and The Records
+Pleasure and Pain
+Pleasure and the Pain
+Pleazure and Pain
+Plug&Play
+Plunder & Pillage
+Po & The 4Fathers
+Pöbel & Gesocks|Pöbel und Gesocks
+Poços & Nuvens
+Poet and the One Man Band
+Poeten & Lillebror
+Poets & Pornstars
+Polly and the Billets Doux
+Polo & The Mints
+Polyfox and the Union of the Most Ghosts|Polyfox
+Pompel & the Pilts
+Porcelain and the Tramps
+Portalooth and the Musketeers
+Porter and The Bluebonnet Rattlesnakes
+Porter and the Pollies
+Posture & the Grizzly
+Poverty & Spit
+PP&G|Pennsylvania Power & Groove|Insangel
+Pratt & McClain|Pratt & McClain with Brother Love|Pratt and McLain
+Praveen & Benoît Pioulard
+Preacher & The Bear
+Prentice & Tuttle
+Pressed Down, Shaken Together and Running Over
+Pretty & Nice
+Pretty & Twisted
+Pretty Boy Floyd & The Gems
+Pretty Boy Thorson and Lil' Happiness
+Pretty Boy Thorson & The Falling Angels
+Prick and the Burn|PATB
+Pride And Ego Down
+Prieur&Landry
+prim++
+Prince Daddy & The Hyena
+Princess Flower and The Moon Rays
+Professor and Maryann
+Professor Caffeine & the Insecurities
+Professor Louie & The Crowmatix
+Profit and Murder
+Prom Night in Black and White
+Promise and the Monster
+Psycho and the Birds
+Pugh & Rainrock|Rainrock
+Punch & Judas
+Pure and White as Snow
+Pure Food and Drug Act
+PureQ&A
+Purple Pam and The Flesh Eaters
+Puss N Boots
+Pussycat and The Dirty Johnsons
+Qualia and the Five Ancestors of the Great Maryland Kingdom
+Quantom 1 + 3
+Queen Frequency & the Twats
+Quentin Gas & Los Zíngaros
+Quick & The Dead
+Quincy Mumford & The Reason Why
+Quintana and Speer
+R. Father and The Dashing Bastards
+R O M A N C E|Romance
+R2Y+J
+Raaka-Arska & Rengasraudat
+Rabbit MacKay & The Somis Rhythm Boyze
+Rabbits & Carrots
+Rachael Gordon & The Very Idea
+Rachel Andie & The Fifth Element
+Rachel Unthank & the Winterset|Rachael Unthank & the Winterset
+Rackets & Drapes|Human Soup
+Råd Kjetil and The Loving Eye of God
+Rada & Ternovnik
+Radney Foster and the Confessions
+Radnor & Lee
+Radwan Ghazi Moumneh & Frédéric D. Oberland
+Rafa Bonilla & Los Que Sobran
+Raga and The Talas
+Rage and Ruin
+Ragtagg & Pat Tarpey
+Rains and Harris
+Rake and the Surftones
+Ralph & The Ponytails
+Ralph Carmichael and The Young People
+Ralph Samantha & The Medicine Men
+Ramblin' Bones & His Bloody Agents
+Rambone & The Wet Reality
+Ramzes & the Hooligans
+Rand and Holland
+Randy Alvey & The Green Fuz|Randy Alvey & The Green Fuzz|The Green Fuz
+Randy & The Goats
+Randy & the Radiants
+Rank and File
+Rank and Vile
+Raoul & the Dukes
+Raoul & the Ruined
+Rats and Daggers
+RATS & STAR|The Channels|CHANELS
+Raul Danks & Jon Taylor
+Ravens & Chimes
+Ravens and Roses
+Ray & Porcell
+Ray Black and The Flying Carpets
+Ray Brown and the Whispers
+Ray Campi & His Rockabilly Rebels
+Ray Columbus & The Art Collection
+Ray Columbus & The Invaders
+Ray Condo and His Hardrock Goners
+Ray Condo and His Ricochets
+Ray Daytona & Googoobombos|Ray Daytona and Googobombos|Ray Daytona and the Googoobombos
+Ray Fournia & The Rocking Rebels
+Ray LaMontagne & The Pariah Dogs
+Ray Neale & The All Stars
+Ray Reagan and The Rayguns
+Ray Wylie Hubbard & The Cowboy Twinkies
+Raymond & Maria|Raymond och Maria|RaymondochMaria
+Raymond Byron and The White Freighter
+Re123+
+Reb Baker & The Houseshakers
+Rebecca and the Sunny Brook Farmers
+Rebecca Gates and The Consortium
+Rebecca Hancock & The Prison Wives
+Rebel and a Basketcase
+Rebels and Infidels|Scream|Scream 639
+Red & Gold
+Red Beans and Rice
+Red Hot 'n' Blue
+Red+Test
+Red, White and Black
+Red, White & Blue
+Red White & Blues
+Reeks and the Wrecks
+Reese McHenry & The Fox
+Regdar and the Fighters
+Reggie 'B' & The Jizz Wailin' Y'a' Doggies
+Regnant and Thrall
+Rem and the Courbarians
+Remmelt, Muus & Femke
+Remu and His All Stars
+Renaldo & Clara
+Renaldo & The Loaf
+René and His Alligators
+Resist & Bite
+Resist and Exist
+Reuben and the Dark
+Reverb & Reue
+Reverend Beat-Man and the New Wave
+Reverend Beat-Man and the Un-Believers|Reverend Beat-Man & The Church Of Herpes
+Reverend Beat-Man and the Underground
+Reverend Bro Diddley and the Hips
+Reverend Elvis and The Undead Syncopators
+Reverend Rusty & The Case
+Reverend Schulzz & The Holy Service
+Rex Garvin & the Mighty Cravers
+Rex Wonderful & The Silk Sheets
+Rg & His Honeybees
+Rh+
+Rhett & Link
+Rhodes, Chalmers & Rhodes
+Rhythm & Blues Inc.
+Rhythm and Faith
+Rich Davies & The Low Road
+Rich Hope and His Evil Doers
+Rich Hopkins & Luminarios
+Rich Keeble & The More Accomplished Musicians
+Rich Mattson and the Northstars
+Richard and the Taxmen
+Richard and the Young Lions
+Richard Strange & The Engine Room
+Richie and the Creeps
+Richter & syn
+Richy Mitch & The Coal Miners|RMCM
+Rick and Morty
+Rick & Ronnie
+Rick & The Ravens
+Rick Bain & The Genius Position
+Rick Dangerous & the Silkie Bantams
+Rick Danko & Paul Butterfield|Richard Clare Danko|Richard Danko
+Rick Johnson Rock and Roll Machine|The Rick Johnson Rock and Roll Machine|Rick Johnson Rock N Roll Machine
+Rick Nelson & The Stone Canyon Band
+Rickfors & Ronander Mobile Unit
+Ricky Albeck & The Belair Line Band
+Ricky Barnes & The Hootowls|The Hoot Owls|Ricky Barnes & The Hoot Owls
+Ricky Coyne and His Guitar Rockers
+Ricky Hell & The Voidboys
+Ricky Raven and the Jackdaws
+Ricky Rialto & The B Movies
+Rico Bell & The Snakehandlers|Rico Bell & The Snake Handlers
+Riipinen & Suomen Ääni
+Rik and the Pigs
+Rikki And The Last Days Of Earth
+Riley McOwen & The Sleazy Rustic Boys
+Rings & Things
+Rinse & Repeat
+Rip Carson and The Twilight Trio
+Rip N Tear
+Rip Rig + Panic
+Rise and Fall
+Rise and Fall of a Decade|Rise and Fall of the Decade
+Riskee and The Ridicule
+Rita & Sakura
+Rita Lee & Roberto
+Rivers and Tides
+Ro & the Skullboys
+Rob Aldridge & the Proponents
+Rob Heath + Kirk Schoenherr
+Rob Hoeke Rhythm & Blues Group
+Rob Kirkham and Neon Rain
+Rob Orlemans & Half Past Midnight
+Rob Roy Campbell and Vinni Hancock|Campbell and Hancock
+Rob Russell & The Sore Losers
+Robb and Dean Douglas
+Robb Johnson and the Irregulars
+Robb London & The Rogues
+Robbie Lane & The Disciples
+Robby & the Splash
+Robert & Johnny
+Robert and the Remoulds
+Robert and the Roboters
+Robert Byrd and His Birdies
+Robert Johnson and Punchdrunks|Robert Johnsson & Punchdrunks
+Robert Jon & The Wreck
+Robert Lloyd & The New Four Seasons
+Robert Plant & Alison Krauss
+Robert Plant and the Strange Sensation
+Robert Pollard and His Soft Rock Renegades
+Robert Randolph & The Family Band
+Roberto & the Moods
+Roberto Jacketti & the Scooters|Roberto Jacketti
+Robin and Barry Dransfield|Dransfields
+Robin and the Backstabbers
+Robin & the Woods
+Robin Black & the Intergalactic Rock Stars|Robin Black & the IRS
+Robin Lane & the Chartbusters
+Robin Williamson & His Merry Band
+Robots and Monsters
+Robyn Hitchcock and the Egyptians
+Robyn Hitchcock & the Venus 3
+Rocco DeLuca & the Burden
+Rochee and the Sarnos
+Rochell & the Candles|Rochelle & the Candles
+Rock & Roll Vampires
+Rock Bottom & The Spys
+Rock N Roll Adventure Kids
+Rock 'n' Roll Soldiers|Rock'n'Roll Soldiers
+Rock N Roll Television|Rock'n'Roll Television
+Rock 'n' Roll Worship Circus|Rock'n'Roll Worship Circus|Rock and Roll Worship Circus
+Rock-Ola & The Freewheelers
+Rock Rotten's 9mm Assi Rock 'n' Roll|Rock Rotten's 9mm Assi Rock'n'Roll|9MM
+Rocket and the Renegades
+Rocket Juice & the Moon
+Rockets and Bluelights|Rockets and Bluelights (Close at Hand)
+Rockin' Dopsie, Jr. & The Zydeco Twisters|Rockin' Dopsie & the Zydeco Twisters
+Rockin' Ichiro & Boogie Woogie Swing Boys
+Rockin' Lloyd Trip and the Zipguns
+Rockin' Lord Lee and The Outlaws
+Rockin' Rick and The Rhythm Wranglers
+Rocking Harry and Bros|Rockin' Harry and Bros
+Rockrosinen & Pølseenderne|Rock Rosinen & Pølse-Enderne
+Rocky & His Friends
+Rocky & The Sweden
+Rocky DeValera and the Gravegiggers
+Rocky Sharpe & the Replays
+Rocky's Pride and Joy
+Rod Piazza & The Mighty Flyers|Rod Piazza And The Might Flyers|Piazza and the Mighty Flyers, Rod
+Roddie Romero & the Hub-City All-Stars
+Roddy Hart & The Lonesome Fire
+Roddy Radiation & The Tearjerkers
+Rodney & The Tube Tops
+Rog & Pip
+Roger C. Reale & Rue Morgue
+Roger Chapman and the Shortlist
+Roger Clyne & the Peacemakers
+Roger Græsberg & Foreningen
+Roger Græsberg & The Anti-Music Bonanza
+Roger Miret and the Disasters
+Roger Nichols & The Small Circle of Friends
+Rohrbacker, Hendren & Kingen
+ROi!m- & StrOi!- FahrzOi!ge
+Roky Erickson & Blieb Alien
+Roky Erickson & Evil Hook Wildlife E.T.
+Roky Erickson and the Aliens|Roky Erickson & BliebAlien|Rocky Erickson & the Aliens
+Roky Erickson and the Resurrectionists
+Roky Moon and BOLT!
+Rolf & Revoltörerna
+Rollo & King
+Roman & the Four Steps|Roman & Four Steps
+Romance, Nails & Richard's
+Romanovsky & Phillips
+Rome and Duddy
+Ron & the Splinters
+Ron Hawkins and the Do Good Assassins|Do Good Assassins
+Ron Hawkins and the Rusty Nails
+Ron Haydock and the Boppers
+Ron Holden & The Thunderbirds
+Ron S. Peno and The Superstitions
+Ron Sexsmith & The Uncool
+Ron Sunshine and the Smoking Section
+Ron Thompson & His Rowdy Guitar
+Ron Thompson and the Resistors|Ron Tompson & The Resistors
+Ron Urini & The Wild Bunch
+Ronald and the Scarolas
+Roni Martin & Jukka Orma Tanssiinkutsu
+Ronnie & Natalie
+Ronnie and the Jitters
+Ronnie and the Rainbows
+Ronnie Dio and the Prophets
+Ronnie Dio and the Red Caps|Ronnie and the Redcaps
+Ronnie Nightingale and the Haydocks
+Ronnie Rocket & The Burning Chrome
+Ronnie Urini & Die letzten Poeten|Ronnie Urini & The Last Poets
+Ronny & Ragge
+Ronny & the Daytonas|Daytonas|Ronnie & the Daytonas
+Root Boy Slim & The Sex Change Band with The Rootettes
+Rope and Ladder
+Rory Justice & His Ubangi Rockers
+Rory Storm and the Hurricanes
+Roscoe Vacant & the Gantin' Screichs|Roscoe Vacant
+Rose Iwanaga & The Avengers
+Rosemary & Garlic
+Rosie & the Goldbug
+Rosie & the Originals
+Rotel and the Hot Tomatoes
+Rotz & Wasser|Rotz und Wasser
+RoXi and the Blue Cats
+Roxy Epoxy and the Rebound
+Roy & Ádám
+Roy Hall & His Cohutta Mountain Boys
+Roy Hall and His Tennesse Rock-A-Billies
+Roy Loney and the Longshots
+Roy Loney and the Phantom Movers
+Roy Rapid and The Rhythm Rock Trio
+Roy Rogers & Norton Buffalo|Norton Buffalo & Roy Rogers
+Royal & the Serpent|Ryan Jillian Santiago
+Royal Family and the Poor|The Royal Family and the Poor
+Roz and The Rice Cakes
+Rozmainsky & Mikhaylov Project
+RPA & The United Nations Of Sound
+Rubble Guts and BB Eye
+Ruben and the Jets
+Ruby Ann & The Boppin' Boozers
+RudeGRL & CC
+Rudolf Rock & die Schocker|Rudolf Rock und die Schocker
+Rudy + Blitz
+Rudy & Tradewinds
+Rugsted & Kreutzfeldt|Runsted & Kreutzfelt
+Ruins and Blueprints
+Run and Punch
+Rundek & Ekipa
+Rupa & the April Fishes|Rupa
+Russell and the Wolf Choir
+Russell Morris & The Rubes
+Russian Tim and Pavel Bures
+Rust n' Rage
+Rusti Steel and The Tin Tax
+Ruthie and the Wranglers
+Ruud Knolraap & The Sweet Vegetable
+Ryan Adams & The Cardinals|The Cardinals
+Ryan Allen and His Extra Arms
+Ryan Bingham & The Dead Horses|Ryan Bingham
+Ryan Cassata & The Top Surgeons
+Ryan Davis & the Roadhouse Band
+Ryan Hamilton and The Traitors
+Rydell & Quick
+RYOJI & THE LAST CHORDS|RATLC
+Ryūdō & R-U Connection with Inoue, Takayuki Uzaki|宇崎竜童 & R・Uコネクション with 井上堯之
+S & H Scamps
+S&L
+S K Y T O N E
+Sá, Rodrix & Guarabyra|Sá, Rodrix e Garabyra
+Sab Grey & The Royal Americans
+Sabah Habas Mustapha & the Jugala All Stars
+Sacagawea and The Hunters
+Sacrifice & Bliss
+Sadakuzu & Groovy 6 Tabata|田畑貞一とグルーヴィ6
++SADIST+
+Said and Done
+Sailors & Swine
+Saint Triangular Stains of Gait and Squash
+Saints + Lovers
+Saints & Sinners
+Sallie Ford & The Sound Outside
+Salloom, Sinclair and the Mother Bear
+Sally Crewe & The Sudden Moves
+Sally Timms and The Drifting Cowgirls
+Salt+
+Salt & Samovar
+Salt & Steel
+Sam & Dave|Sam 'N' Dave|Sam and Dave Hold
+Sam & His Rocking Five|Sam & The Rocking Five|The Twistin' Guys
+Sam & Ruby
+Sam and The Clams
+Sam & the Saxtones
+Sam Cash & The Romantic Dogs
+Sam Coffey and The Iron Lungs
+Sam Price & the True Believers
+Sam Samson & The Shufflers
+Sam the Sham & the Pharaohs|Sam the Sham and the Pharoahs|Sam the Sham and the Pharoes
+Sami Kukka & Pöly
+Sammy Hagar & The Circle
+Sammy Hagar and the Wabos|Sammy Hagar and the Waboritas
+Sammy Rae & The Friends|Sammy Rae
+Sammy Rubette and Safety March
+Sand 'n' Roll|Sand'n'Roll
+Sandhy & Mandhy
+Sandra Barry & The Boys
+Sandy and The Wild Wombats
+Sanford & Townsend|The Sanford/Townsend Band
+Santa Claus & Snowmen
+Santa Semeli and the Monks
+Santos & Pecadores
+Santtu Karhu & Talvisovat
+Sarah and the Safe Word|Sar and the Safe Word
+Sarah Borges & The Broken Singles
+Sarah Lee Guthrie & Johnny Irion
+Sarah Shook & the Devil
+Sarah Shook & the Disarmers
+Sarofeen & Smoke
+Sasha and the Lunatics
+Sasha and the Valentines
+Sasha Ilyukevich and The Highly Skilled Migrants
+Satan & Kjartan
+Satellites & Sirens
+Satsurikutou & s1w|殺戮党 & s1w
+Sauksie And The Frenchees
+Scale & Feather
+Scarlet and the Spooky Spiders
+Scarlet Harlot & Her Handsome Devils
+Scars and Scarves|Scarves and Scars
+Scarves and Fire
+Schafe & Wölfe
+Scherf & Band
+Schreng Schreng & La La
+Sciborg & the Robopimps
+Scli+pt
+Scott & Aimee
+Scott & Brendo|scott & brando
+Scott & Charlene's Wedding
+Scott & Rivers|Scott Murphy and Rivers Cuomo|Scott and Reverse
+Scott Kelly and The Road Home
+Scott Lucas & The Married Men
+Scott Miller and The Commonwealth
+Scott Reynolds and the Steaming Beast
+Screamin' Cyn Cyn & The Pons
+Screaming Lord Sutch & the Savages|Screamin' Lord Sutch & The Savages
+Scuba and the Tanks
+Sea + Air
+Sea Bee & The D'Generation|The d'Generation
+Seagulls Insane and Swans Deceased Mining Out the Void
+Sean and Ian
+Sean & the Brandywines
+Seán R. McLaughlin & The Wind-Up Crows
+Sean Riley & The Slowriders
+Séance and the Kleptokids
+Šeban & Rózsa & Buntaj
+Sebastian and the Deep Blue
+Secret and Whisper
+Secrets & Lies
+See Paris And Die
+Seeker & Servant
+Selim Lemouchi & His Enemies
+Selina Martin & the Vertical Brothers
+Selkä & Issias
+Set and Setting
+Seth Canan & The Carriers
+Seth Kallen & The Reaction
+Seven and the Sun
+Seven Nines & Tens
+Seventeen Years Old and Berlin Wall|17歳とベルリンの壁
+Sex N' Samlevnad
+Sgt. Baker & The Clones
+Shadow Windhawk and The Morticians
+Shadows and Chaos
+Shadows and The Silence
+Shakin' Stevens and the Sunsets
+Shamus O'Blivion and the Megadeath Morrismen
+Shana Cleveland & The Sandcastles
+Shane Fenton & the Fentones
+Shane MacGowan and the Popes|Shane MacGowan's Popes|Shane McGowan & the Popes
+Shanker & Romps
+Shanks and the Dreamers
+Shannon and the Clams
+Shannon McNally & Hot Sauce
+Shapes & Colors
+Shapes and Sizes
+Shark & Bear
+Sharks & Whales
+Sharna-Mae & The Mayhems
+Sharon Jones and the Dap-Kings
+Sharone & the Wind
+Shawn Hewitt & The National Strike!
+Shawn James & The Shapeshifters
+She & Him
+Shell and the Ocean
+Sheng-Xiang & Band|生祥樂隊
+Shep and Me
+Shep & the Limelites|Shep and the Limelights
+Shepstone & Dibbens
+Sherry Rich & The Grievous Angels
+SHILFEE AND TULIPCOROBOCKLES
+Shilpa Ray & Her Happy Hookers
+Shima & The Boys
+Shimmy Rivers and and Canal
+Shin Joong Hyun & Yup Juns
+Shinichiro & Ryota
+SHINJI & CRISIS
+Shirebound & Busking
+Shirley and the DuPonts
+Shirley & The Pyramids
+Shirley Gunter & The Queens
+Shit & Chanel|Shit & Chalou
+Shits and Giggles
+Shiv and the Carvers
+Shogun And The Sheets
+Shotgun & Jaybird
+Shotgun Eddie & The Ravers
+Shotguns 'n Gasoline
+Shovels & Rope
+show & tell
+Shut Your Eyes and You'll Burst Into Flames
+Shy Simon & The Backbeat Orchestra
+Sic and Mad
+Sick N' Beautiful
+Sid & Marty Kroft
+Sid King & The Five Strings
+Sidi & Hermottomat|Sidi & Hervottomat
+Sidney and the Chimps
+Sigh & Explode
+Sights & Sounds
+Signal & Report
+Silence and Agony
+Silla + Rise
+Silpha & the Corpseboners
+Sime Nugent and the Forefathers
+Simon & Jan
+Simon & the Problem Child|Simon & the Problem Childs|Simon & the Problemchild
+Simon Crashly and the Roadmasters
+Simon Joyner & The Fallen Men
+Simon Stokes & The Black Whip Thrill Band
+Simon Stokes & The Nighthawks
+Simon Tedd and the Adventures
+Sin & Sonic
+Sinners & Saints
+Sir Alick and the Phraser
+Sir Chime & The Lovers
+Sir Doug & the Texas Tornados
+Sir Henry & His Butlers
+Sir Joe and The Maidens
+Sir Psyko and his Monsters
+Sir Raleigh & The Coupons
+Sir Robin & The Longbowmen
+Sir Walter Raleigh and the Tampa Jewels
+Sir Winston & the Commons
+Sirens & Sailors
+Sirja & Konfuusio
+Sissy & the Blisters
+Sister Sparrow & The Dirty Birds|Sister Sparrow
+Sit n Spin
+Sivert Høyem & The Volunteers
+Six and Twenty
+Six Cents and Natalie
+S.J. & the Crossroads
+Skavoovie & the Epitones|Skavoovie|Skavoovee & the Epitones
+Skid Roper and The Whirlin' Spurs
+Skin N' Bones
+Skip & Flip
+Skousen & Ingemann|Skousen & Ingeman
+Skrekk & Guro
+Skuds and Panic People
+Skull & Bones
+Skulls, Angels and Sluts
+Skulls 'n' Bones
+Sky Dee and The Demons
+Skye and Ross|Skye / Ross|Skye and Ross from Morcheeba
+Slam & Howie and the Reserve Men
+Slam Band & Sam
+Slash featuring Myles Kennedy and the Conspirators|The Conspirators|Myles Kennedy and the Conspirators
+Slater & Fils|Slater et Fils
+Slaves & Bulldozers
+Slavi Trifonov & Ku-Ku Bend|Слави Трифонов и Ку-Ку Бенд
+Sleeper and Snake
+Sleeping Witch & Saturn
+Sleezus Fist and the Latter Day Taints
+Slim and Red
+Slim & the Beast
+Slim Chance & The Gamblers
+Slim Jim 'n' The Bopcats
+$lim $lip & The $liders
+Slow and Steady
+Slyne & The Family Stoned
+Smile and Burn
+Smiley & the Underclass
+Smith & Burrows
+Smith & Liddle
+Smith & Myers
+smith+robot
+Smoke & Jackal
+Smoke & Mirrors
+Smoke and Smoke
+Smokey & His Sister
+Smolder and Burn
+Smooth & Greedy
+Snake & Jet's Amazing Bullit Band|Snake & Jet's Amazing Bullet Band
+Snakes & Pyramids
+Snapper & The Blues Invaders
+Snare and the Idiots
+Snares and Kites
+Sniffany & The Nits
+Snow Bud & The Flower People
+Snowy White and the White Flames
+Soft and Dumb
+Soft N' Heavy
+Sohight & Cheevy
+Soiled Mattress and the Springs
+Solferino & Ibis Babé|Solferine & Ibis Bade
+Solomon & Lang
+Someone and the Somebodies
+Song & Dance
+Song and Dance Men
+Songs Between Cities And Waterholes
+Sonny & the Sunsets
+Sonny Burgess & The Pacers
+Sonny Flaharty & The Mark V
+Sonny Rogers & The Kingpins
+Sonny West and his Sweet Rockin' Band
+Sonny West and the Rhythm Kings
+Sons and Lovers
+Sons of Noel and Adrian
+Sophie And Me
+Sophie and the Bom Boms
+Sophie and the Giants|Sophie and the Giants, Purple Disco Machine
+Sore & Steal
+Sorry and the Sinatras
+Sound and Fury
+Space Yacob & The Giant Yeti
+Spanky & Our Gang
+Sparkwood&21
+Sparrow and the Workshop
+Sparrows Swarm and Sing
+Speck & Knochen
+SPEED, GLUE & SHINKI
+Spencer Davis & Band
+Spiders & Snakes
+Spill & Freunde
+Spirit and the Bride
+Spirit and The Cosmic Heart
+Spirit, Flesh & Bone|Cinnabar Rutile|Cinna Bar
+Spirits & Worm
+Spoke and the guay
+Spook and the Ghouls
+Spook & the Guay
+Spooky Bruce and the Juice
+Spoon and the Forkestra
+Spottiswoode and His Enemies
+Spring & De Groot
+Spunk Volcano and the Eruptions
+Spuntone & Mendaro
+Staff Carpenborg and the Electric Corona
+Stages & Stereos
+Staigvilas & Bačkus|Staigvilas ir Bačkus
+Stainthorpe, Deeks & Quail
+Stala & SO.
+Stamen & Pistils
+Stan Bush & Barrage
+Stand & Fight
+Stand and Wave
+Stand Up and Say No
+Stanley and the Search
+Star & Dagger
+Stardeath and White Dwarfs
+Starlite & Campbell
+Starry Eyed and Laughing
+Stars and Flights
+Stars and Rabbit
+Stars & Shadow
+Stars & Stips
+Stars and Stripes
+Stars of Stage and Screen
+Stars of Track and Field
+Starshine Orchestra & Singers
+State of Mickey and Tommy
+Stefan and the Problematix
+Stefan Sundström & Apache
+Sten & Stalin
+Stephanie & The Slayin' Hips
+Stephen Kellogg and the Sixers|Stephen Kellog and the Sixer
+Steve & Heather
+Steve & Teresa
+Steve and the Alcoholics
+Steve, Bob & Rich
+Steve Conte & The Crazy Truth
+Steve Earle & the Dukes|Steve Earl & the Dukes
+Steve Ferguson & the Midwest Creole Ensemble
+Steve Forbert and The Rough Squirrels
+Steve Kilbey & Martin Kennedy
+Steve Kilbey & the Winged Heels
+Steve Marriott and The Official Receivers
+Steve 'n' Seagulls|Steve'n'Seagulls
+Steve Taylor & The Danielson Foil
+Steve Taylor & The Perfect Foil
+Steve Turner and His Bad Ideas
+Steve Westfield & the Burnouts
+Steve Westfield & the Slow Band|Westfield, Steve & Slow Band
+Steve White & The Protest Family
+Steve Wynn & the Miracle 3|Steve Wynn & the Miracle Three
+Steve Zodiac & the XL5
+Steven Boyd & The Preachers|Steve Boyd & The Preachers
+Steven Cooper and The Charlies
+Steven James & The Jaded
+Stevie & The Wimps
+Stew and the Cyclones
+Stewart & Kyle
+Stick and Poke
+Sticks & Stones
+Sticks 'n' Stones
+Stitch Hopeless & The Sea Legs
+Stiv Kuk and The Negers
+Stoelen & Banken
+Stones & Holes
+Stoney & Meatloaf
+Stoney & The Jagged Edge
+Stop And Think
+Stop Drop N Skank|Stop Drop and Skank|SDS
+Stop n' Shop
+Storm and Her Dirty Mouth
+Storm and Stress
+Straight Mickey And The Boyz
+Stranger and Lovers
+Strings and Heart
+Strom & Wasser
+Strongarm and the Bullies
+Stry & Stripparna|Stry och Stripparna
+Stuart O'Malley & The Whiskey Gullivers|Stuart O' Malley & The Whiskey Gullivers
+Stuart Rosh & The Geniuses
+Studebaker John & the Hawks
+Stupid Stupid Stupid and Steve
+Sub 7 and The Undead
+Suchy and the Seamonsters
+Sue Saad and the Next|Sue Sadd And The Next
+SUEMITSU & THE SUEMITH|SUEMITSU & THE SUEMITH KIDS
+Suffering and the Hideous Thieves
+Sugar and the Lollipops
+Sugar & Tiger
+Sugar Dandy And His Bottom Expander
+Sugardaddy and Shotgun Justice
+SUGIZO & THE SPANK YOUR JUICE
+Suicide Bill & The Liquors
+Sun & Sail Club
+Sun and the Wolf
+Sundays & Cybele|シベールの日曜日
+Sundome and the Night
+Sune Studs & Grönlandsrockarna|Sune Studs|Sune Studs och Grönlandsrockarna
+Sunflower Fox and the Chicken Leg
+Sunrise and Ammunition
+Sunshine & Lollipops
+Sunshine and the Makenzi Sound
+Sunshine and The Rain
+Super Girl & Romantic Boys
+Super+Sritt|スーパースリット
+Supply, Demand and Curve
+Sur Royal Da Count & The Parliaments
+Susan & the SurfTones
+Susan Santos & PR Band
+Susumu Arima And New Creators
+Sutherland Brothers & Quiver|Sountherland Brothers|The Sutherland Brothers and Quiver
+Suuns and Jerusalem In My Heart
+Suzie & the Seniors
+Suzy & Los Quattro
+Suzzy&Caroline
+Svenne & Lotta|Svenne och Lotta|Svenna & Lotta
+Sveriges Kommuner & Landsting
+Svetlio and the Legends
+Swami and the Bed of Nails
+Swear and Shake
+Sweet & Honey
+Sweet & Lynch
+Sweet Diss and the Comebacks
+Sweet Emma and the Mood Swingers
+Sweet Jeena and Her Sweethearts
+±sweets: buy & suck»
+Sweetwater and the Satisfaction
+Swifts and Sparrows
+Swill and The Swaggerband
+Swiss + Die Andern
+Sword & Sandals
+Syl Sylvain and the Teardrops
+Sylvain Sylvain & The Criminals
+Sylvester and the Hot Band
+Symmel & Xammo
+System and Station
+Szymon Wydra & Carpe Diem
+T&K
+T&N
+T-Ford and the Boneshakers
+T H E N E P A L E S E T E M P L E B A L L|The Nepalese Temple Ball
+T. Swift and the Electric Bag
+Tahiti Boy and the Palmtree Family
+Takako & CRAZY BOYS Shirai|白井貴子 & CRAZY BOYS|Takako Shirai and Crazy Boys
+Take Over And Destroy|TOAD
+Takers & Users|Takers 'N' Users
+Takeshi Terauchi and Blue Jeans|寺内タケシとブルージーンズ
+Takeshi Terauchi and the Bunnys|寺内タケシとバニーズ
+Tales and Legends
+Tales of Murder and Dust
+Tall Tales and the Silver Lining
+Tall Tales and True
+Tame & Talking
+Tamplin and Friends
+Tan and Handsome
+Tani Allen & His Tennessee Pals
+Tanks and Tears
+Tanto Metro & Devonte
+Tapani Karsikas & Lempijät
+Tarantula Ghoul and Her Gravediggers
+TarO&JirO
+TATSUYA&WhiteBlack
+Tatu & Tutkimusmatkailijat
+Taurus & Pisces
+Tazio and Boy
+TC&I
+Tchewsky & Wood
+TD+
+Tea & Symphony
+Tea Buckley &
+TEARS & GEARZ
+Ted & the Tall Tops|Teddy & the Tall Tops|Teddy & the Talltops
+Teddy and His Patches|Teddy & Patches
+Teddy & the Frat Girls
+Teddy and the Love Gang
+Teddy & the Pandas
+Teddy & the Tigers
+Teddy Robin & the Playboys
+Tee and Cara
+Teegarden & Van Winkle|Teegarden and VanWinkle
+Teen Jesus and the Jean Teasers
+Teenage and the Wildlife
+Teeth and Nails
+Teeth & Tongue
+Ten Shots and K.O.
+Tennent & Morrison
+Teresa James & The Rhythm Tramps
+Terje, Jesper & Joachim
+Terri & The Terrors
+Terry Allen & The Panhandle Mystery Band
+Terry & Gerry
+Terry & Louie
+Terry & the Hot Sox|Terry & The Hot Socks
+Terry & the Pirates
+Terry and Tommy
+Terry, Blair and Anouchka
+Terry Boyd and The Trends
+Terry Brooks & Strange
+Terry Davidson & the Gears
+Terry Dawn And The Daybreakers
+Terry Dee and the Roadrunners
+Terry Dunavan And The Earthquakes
+Terry Edwards & The Scapegoats
+Terry Knight & The Pack
+Terry Lee Hale & the Blind Doctors
+Terry O'Connel And His Pilots
+Terry Wayne & The Dukes
+Testu & Good Times Roll Band|Testu Yamauchi & Good Times Roll Band
+Tex & the Horseheads
+Tex, Don and Charlie|Tex Perkins, Don Walker & Charlie Owen
+Tex Perkins & The Fat Rubber Band
+Texacala Jones & The TJ Hookers
+Texas Terri & The Stiff Ones
+Texture & Light
+Texx & 3-Stone
+TG and the Swampbusters
+Thane Russal & Three
+...thanks and get ready!
+The 4 U & Him
+The Adventures of Duane and BrandO
+The And
+Thé & Vrienden
+The Ash & The Oak
+The Baroness & Love Lies Bleeding
+The Battle of Land and Sea
+The Beginning and the End
+The Bell and the Hammer
+The Bernie & The Jörgi
+The Big Face and The Boogie Woogie Boogie Board Boys
+the bird and the bee
+The Black & Blues
+The Black and White Years|Black & White Years
+The Boy and His Machine
+The Boys and Crash
+The Break and Repair Method
+The Brook & The Bluff
+The Brothers & Sisters|Brothers & Sisters of Los Angeles|The Brothers and Sisters of Los Angeles
+The Builders and the Butchers
+The Capes & Masks
+The Captain & Me
+The Cellar and Point
+The Chants R&B|Chants R&B
+The Chemist and The Acevities
+The Chicken and the Egg
+The Chronicles of Manimal and Samara|TCOMAS|TCOMAS Music
+The City and Horses
+The Cold and Lovely
+The Countdown Orchestra and Singers|The Countdown Orchestra
+The Court & Spark
+The Cowboys 'N' Indians|Cowboys 'N' Indians
+The Crane & Fabian Project
+The Crow King and The Hardfingers
+The Dave And Deke Combo|Dave and Deke Combo
+The Daylight Savings and Loan
+The Dead and Living
+The Dear & Departed
+The Devil and a Penny
+The Devil and the Almighty Blues
+The Devil & the Universe
+The Ditch & the Delta
+The Door and the Window
+The Dove & the Wolf
+The Droge & Summers Blend
+The Duke & the King
+The Dust and the Howling Wind
+The Dutchess and the Duke
+The Earth & Me
+The Echo and the Always
+The Elai Botner & Outside Kids|עילי בוטנר וילדי החוץ
+The Express and Company|Express Co
+The Fat Man and Team Fat
+The Fierce & the Dead|TFATD
+The Files & Fires
+The Flying Phantom & His Flaming Stars
+The Foot & Leg Clinic|The Wife Guys of Reddit
+The Fox and the Moon
+The Fresh & Onlys|Fresh and Only's
+The frost heaves and hales.
+The Fuck Off and Dies
+The Fun & Games|Fun and Games
+the Gabba Gabba Queen and the Dirty Ducks
+The Garbage & the Flowers
+The Gardener and the Tree
+The Ghost and the Grace
+The Gin and Tonic Youth!
+the god and death stars
+The Good the Bad and the Zugly
+The Goon Mat and Lord Benardo
+The Goth and the Pixie
+The Green and Yellow TV
+The Hahas and the Blablas
+The Hair & Skin Trading Company|Hair and Skin Trading Company|The Hair & Skin Trading Co.
+The Hare and Hoofe
+The Harpoonist & the Axe Murderer
+The Head and the Heart
+The Heaven & Hell Cotillion
+The Hills and the Rivers
+The Hope and the Failure
+The Horde and the Harem
+The Howl & The Hum
+The Huntress and Holder of Hands
+The Ike & Tina Turner Revue
+The Jack & Jim Show
+The Jan Gałach And Friends
+The Janet & Johns
+The John Barry Seven and Orchestra
+The Killer and the Star
+The King Khan & BBQ Show
+The Kühn Brothers & The Mad Rockers
+The Ladies and Gentlemen|Small Sins|The Ladies and Gentlemen (Canada)
+The Lies and How We Told Them
+The Life and Death
+The Life and Times
+The Lighthouse and the Whaler
+The Lind & Linders
+The Lion And The Goat
+The Lion and the Wolf
+The Lost and Found
+The Low and Sweet Orchestra|Low and Sweet Orchestra
+The M + M|The M+M
+The Mad Gear and Missile Kid
+The Maddox Brothers & Rose|Maddox Brothers and Rose|Maddox Bros & Rose
+The Man and The Lake
+The Mighty High and Dry
+The Mike + Ruthy Band
+The Milk & Honey Band
+The Moth & The Flame|TMTF|Norther
+The Moth & the Mirror
+The Mountains & the Trees
+The Mouth and Foot|הפה והטלפיים
+The Mud the Blood and the Beer
+The 'n Betweens|The In-Betweens|N' Betweens
+The Naked and Famous|The Naked & the Famous|TNAF
+The Naked and the Dead
+The Naked Trucker & T-Bones Show
+The New York Rock & Roll Ensemble|The New York Rock Ensemble
+The New York Rock and Soul Revue|The Dukes of September
+The Nights and Days
+the Noise & the Naive
+The Odds & Ends
+The Old Man & The Sea
+The On and Ons
+the one and only PPL MVR
+The Oot n' Oots|The Ootn'oots
+The Open Up and Bleeds
+The O'Reillys and the Paddyhats|The O'Reillys and the Paddy Hats
+The Original Crooks and Nannies|Crooks & Nannies
+The Paper and the Plane
+The Person & The People
+The Pistol Gang & The Preacher
+The Power & the Glory
+The Prayers and Tears of Arthur Digby Sellers
+The Pride & Joy|Pride & Joy|The Del-Vetts
+The Queen & I
+The Quick & Easy Boys
+The Raven and The Bear
+The Reds, Pinks & Purples
+The Rich and Famous
+The Rock and Roll Machine|Rock'n'Roll Machine|The Rock 'N' Roll Machine
+The Satanic Overlords of Rock n Roll
+The Seaport & the Airport
+The Sensational Guitars of Dan & Dale
+The Shock Deformity and Amputee
+The Short Dark Strangers & The Shady Motherfuckers
+The Short 'n' Curlies|Short & Curlies|Short n Curlies
+The Showtime Orchestra & Singers
+The Silence and the Serenity
+The Six and Violence
+the sleep and memory fader
+The Star & Key of the Indian Ocean
+The Stars and Two|JP Krein
+The Strange and the Charming
+The String and Return
+The Sun and the Mirror
+The Sun and the Moon
+The Sun, The Moon & The Witch's Blues
+The Through & Through Gospel Review
+The Tiger & Me
+The Time & Space Machine
+The Tom & Alex Project
+The Tower & the Fool
+The Trees & the Wild|Trees & Wild
+The Union of a Man and a Woman
+The Whistles and the Bells
+The Wife and Kids
+The Willow and the Builder
+The Wolf and the Weather
+The Wolf, Death And The Acorn
+The Woodbine & Ivy Band
+The Woofers and Tweeters Ensemble
+The You and What Army Faction
+The Young And Free
+The Young & Moody Band
+The Young and the Useless
+Thee Irma & Louise
+Theft & Go
+Thelma and the Sleaze
+Theo Lawrence & the Hearts
+Théodore, Paul & Gabriel
+Thermal and a Quarter
+Things of Stone and Wood
+This Day & Age|This Day an Age
+This Heart and Soul
+This Time We Will Not Promise and Forgive
+Thomas & Richard Frost
+Thomas and the Work-Men
+Thomas Hunter and White China Gold
+Thomas Natschinski & Gruppe|Thomas Natschinski Gruppe|Thomas Natschinski und seine Gruppe
+Thomas Trio and the Red Albino
+Thomas Weeks & Force of Nature
+Thomas Wynn and the Believers|Thomas Wynne and The Believers
+Thor & Friends
+Thoughts and Words
+Thrasher and Basher
+Three Aces and a Joker|3 Aces & A Joker|Three Aces & Joker
+Three Lices and A Molly
+Threes and Will
+Throes + The Shine
+Thugs N Gothz|Thugs & Gothz
+Thunder and Lightning
+Thunder & Roses
+Thunder, Tomb & Throne
+Ti+Dee
+Tico & The Triumphs
+Tiger & the Helix
+Til Schweiger Must Die & Die Sky Du Monts
+Tilly and the Wall
+Tim and Eric|Tim Heidecker and Eric Wareheim
+Tim and Sam's Tim and the Sam Band with Tim and Sam|Tim and Sam|Tim and Sam's Tim and the Sam Band
+Tim Chaisson and Morning Fold
+Tim Easton and The Freelan Barons
+Tim Hart and Friends
+Tim Keegan & The Homer Lounge
+Tim Loydell & The Deckchairs
+Tim Neuhaus & The Cabinet
+Time and Distance
+Time and Place
+Time and Pressure
+Timmy and the Lords of the Underworld
+Timo Rautiainen & Neljäs Sektori
+TIMOTHY JARROD SMITH AND HOT COFFINS
+Tina and the B-Side Movement|Tina and The B-Sides|Tina Schlieske
+Tina & the Hams
+Tina & The Total Babes
+Tina & Trina|Tina|Trina
+Tipi & Ministerit|Tipi ja Ministerit
+Tipi & Sylvester Stallone
+Tipper Bootsale and The New Nine-Tenths
+TiRon & Ayomari|T & A|T/A
+Tisuby & Georgina
+Tixa & Hevospistooli
+TJ & the Campers
+Tj Kong and The Atomic Bomb
+TK & the Irresistibles
+T.K. Hulin and The Lonely Knights
+To Live and Shave in L.A.
+To Live and Shave in L.A.2.
+To the Rats and Wolves
+Toads and Mice
+Tobben & Ero|Tobben og Ero
+Tohtori Orff & Herra Dalcroze
+Toini & the Tomcats|Toini & the Tom Cats
+Tom Allan & the Strangest
+Tom and Boot Boys|Tom & the Bootboys
+TOM and his Computer
+Tom and Jack
+Tom & Jerry
+Tom & the Tornadoes
+Tom Hingley and the Lovers
+Tom Mansi & The Icebreakers
+Tom Rigney and Flambeau
+Tom Schilling & The Jazz Kids
+Tom Terror & Das Beil
+Tom Thumb & The Casuals
+Tom Williams and The Boat
+Tommi Saha & Vapaat Kuviot
+Tommy and June
+Tommy and the Commies
+Tommy and the Rockets
+Tommy and the Teleboys
+Tommy and the Terrors
+Tommy Bolin & Friends
+Tommy Boyce & Bobby Hart|Boyce & Hart|Bobby Hart and Tommy Boyce
+Tommy Burk & The Counts
+Tommy Castro & the Painkillers|Tommy Castro and the Pain Killers
+Tommy Conwell and the Young Rumblers|Tommy Conwell and the Young Rumbler
+Tommy Flash & The Smoking Guns
+Tommy Fogerty & The Blue Velvets
+Tommy Lee & The Orbits|The Orbits
+Tommy McCook & The Supersonics|Tommy Mccook & His Supersonics
+Tommy Rivers & The Raw Ramps
+Tommy Sharp & The Sharptones
+Tommy Steele and the Steelmen|Tommy Steele and the Steelemen
+Tomson & Parish
+Tongue and Groove
+Toni Rossi & Sinitaivas
+Tonks & the Aurors
+Tony Allen & Twilighters
+Tony & Frankye
+Tony, Caro & John
+Tony Crombie & His Rockets
+Tony Ducháček & Garage|Garáž|Garage
+Tony Harnell & The Mercury Train
+Tony Hightower & The Trapped Tigers
+Tony Jackson and the Vibrations
+Tony Orlando & Dawn|Dawn feat. Tony Orlando|Dawn featuring Tony Orlando
+Tony Rivers & the Castaways
+Tony Truant & Ses 2 Solutions
+Tony, Vic and Manuel
+Too Slim and the Taildraggers
+Toodles & The Hectic Pity
+Tooth & Dagger
+Tooth & Nail
+Toots & The Maytals|The Maytals|Toots and the Mayals
+Top Hats and Effigies
+Top Jimmy And The Rhythm Pigs
+Tore and the No Smokers
+Toria and the Terror
+Torment & Glory
+Toronzo Cannon and the Chicago Way
+Torpus & The Art Directors
+Torsun & The Stereotronics
+Tourist & Soundtracks
+Town and Country
+Toys and Tiny Instruments
+TRØN & DVD
+Tracey Curtis and the Well Ones
+Track and Field
+Tracyanne & Danny
+Tragedy and Triumph
+Trails and Ways
+Trains and Boats and Planes
+Transistor Sound & Lighting Co.
+Trapper Haskins & the Bitter Swill
+Trash & The Treasures
+Traste & Superstararna|Traste och Superstararna
+Travis & Bob
+Travis, Shook and the Club Wow
+Treeboy & Arc
+Trees, Clouds & Silence
+Trent Summar & The New Row Mob
+Trevor and the Wolves
+Triangle & Rhino
+Tricie and the Phantom Punks
+Trigger Kid & the Ending Man
+Trigger Warning and the Safe Spaces
+Trigo & Friends
+Trinta & Um|Trinta e Um
+Trippy Wicked & the Cosmic Children of the Knight|Trippy Wicked|Trippywicked
+Tristan and the Strange Words
+Trny & Žiletky
+Troels Trier & Rebecca Brüel
+Truls and the Trees
+Trummor & Orgel
+Truth & Beauty
+Truth and Its Burden
+Truth and Janey
+Truth & Salvage Co.
+Tsunaki & Midori
+Tufano & Giammarese
+Tuk Smith & the Restless Hearts
+Tuomari Nurmio & Kongontien orkesteri
+Tuomari Nurmio & Viides Kolonna
+Tuomo & Markus
+Tupelo and Noah
+Turkey Bones & the Wild Dogs
+Turm & Strang
+Turner & Kirwan of Wexford
+TV Smith & The Bored Teenagers
+Twenty Sixty Six and Then|2066 & Then
+Twenty-Three Bears&You
+Twink & The Technicolour Dream
+Two and a Half White Guys|2 half White Guys|two half White Guys
+Two Bands and a Legend
+Two Dragons and a Cheetah
+Ty Segall & Freedom Band
+Ty Walker and the Humanoids
+Tyke & Tina Trucker
+Tyler and Eye
+Tyler Bryant & The Shakedown
+Tymon & the Transistors|Tymon & Transistors
+Tysfjord Sang & Sement
+U&Me Blue
+Udo Butter & das Team
+Ug & the Cavemen
+Uli B. & Band
+Umka & Bronevichok|Умка и Броневичок|Umka i Bronevichok
+Uncle Bard & The Dirty Bastards
+Uncle John & Whitelock
+Uncle Matt & Auntie Jen|Uncle Matt & Aunt Jenn
+Undark and the Radium Girls
+UNDEAD+SERAPH
+UNI and the Urchins|Uni
+Unit 4+2|Unit Four Plus Two|Unit 4 Plus 2
+Unrest Work & Play
+Ups & Downs
+Urban & 4
+Us And Floyd Tribute Band
+Us and Them
+Us and Us Only
+Uzi & Ari
+Vagn & Vagabonderne
+Val Esway & El Mirage
++Val:KYrié+
+Valery & the Greedies
+Valiant Swart & Ollie Viljoen
+VanパのProd&Beats
+Vanda & Young
+Vanessa & the O's
+Väter + Söhne
+Venegoni & Co
+Venus and Mars
+Venus and the Razorblades
+Vern and the Spacemen
+Vernon Reid & Masque
+Veronica Lipgloss and the Evil Eyes
+Veronika Fischer & Band
+Very, Very, Dead & Gory
+Vesa Lattunen & Company
+Vesku Jokinen & Sundin pojat
+Vibe & Direct
+Vic Serf & The Villains
+Vic Volare and His Fabulous Volare Lounge Orchesetra
+Victoria & Jacob
+Vidar Busk & His True Believers
+Vigrass & Osborne
+Viki and Flirt|Viki És A Flört|Viki & Flört
+Viktor & the Blood
+Ville Härkönen & Velvet
+Ville Leinonen & Majakan Soittokunta
+Ville Leinonen & Valumo
+Villiers and Gold
+Vince Hawkins & Company Slave
+Vince Murphy and The Catalinas
+Vince Pie and The Crumbs
+Vince Ray & the Boneshakers
+Vince Ripper and The Rodent Show
+Vince Vance & the Valiants|Vinca Vance & the Valiants
+Vincent Vincent and the Villains
+Vinnie & the Stardusters
+Virg, Murf & Prof
+Virginia and the Flood
+Viv and the Revival
+Viv & The Sect
+Vladimir Bozar 'N' Ze Sheraf Orkestär
+VOLA & THE ORIENTAL MACHINE
+Voodoo Puppets of Hell & Doom
+Vox and the Hound
+VPR & Festival Vsego NaSvete|ВПР & Фестиваль Всего НаСвеtе
+VST & Co.|VST & Company
+Vürst Trubetsky & J.M.K.E.
+Vuur & Zijde
+VV & The Void
+Vyt and the World
+W&Whale
+Wade Curtiss and the Rhythm Rockers|His Rhythm Rockers|His Rockers
+Wailing Andy & His Electric Mothers
+Wakey Wakey Rise & Shine
+Waldorf & Cannon
+Waldorf & Statler
+Walker and the Rebellion
+WALL&VOID
+Wally and the Rights
+Wally & The Spaz Rockets
+Wally Tusk & The Film Club
+Walter (Arkie) Bittle & The Flying Saucers
+Walter Brown & His Band
+Walter Clevenger & The Dairy Kings|Walter Clevenger & The Daily Kings
+Walter Mitty and His Makeshift Orchestra
+Walter Rootsie and his Blue Connection
+Walter Sickert & The Army of Broken Toys
+Walter Trout & The Free Radicals|Walter Trout Band|Walter Trout and the Radicals
+Walters & Kazha|Valters un Kaža|Valters & Kaža
+War & Peace
+Ward Hayden & The Outliers|Girls Guns & Glory
+Warden and His Fugitives
+Warren Franklin & The Founding Fathers
+Warren Hickman And The San Francisco Mass Choir
+Warren Phillips and the Rockets
+Warren Scott & The Memphis Playboys
+Water & Bodies
+Waylon Thornton and the Heavy Hands
+Wayne and Dwain
+Wayne Cochran and the C.C. Riders|Cochran's Circuit Riders
+Wayne County and the Back Street Boys
+WE ARE WINTER'S BLUE AND RADIANT CHILDREN
+We Three and the Death Rattle|WTATDR
+Weald and Woe
+Webb Wilder & The Beatnecks
+Weber & Knechte|Weber und Knechte
+Weber & Schuster
+Weekly Words and Grammar
+Weights and Measures
+Wendy & Bonnie
+Wendy & Lisa|Wendy Melvoin & Lisa Coleman|Girl Bros.
+Wendy & the Rocketts|Wendy & the Rockets
+Wendy LeBeau and Her Beaus
+Werle & Stankowski
+Wes Dakus & The Rebels|Wes Dakus' Rebels
+Wes Pudsey & the Sonic Aces|Wes & the Sonic Aces
+Wesley Jensen and The Penny Arcade
+Westemar + Krieg
+WF and the Question
+Whales and Aurora
+Whales & Echoes
+When People Were Shorter and Lived Near the Water
+Where Fear and Weapons Meet|When Fear and Weapons Meet
+Whiskey & Co.
+Whistler, Chaucer, Detroit and Greenhill
+White & Torch
+White Blue Yellow & Clouds
+White Boy and The Average Rat Band
+White Canyon & The 5th Dimension
+White 'n' Hairy
+White Rainbow & Stag Hare
+Whiteboy James and the Blues Express
+Whitey Morgan and the 78's
+Whores & Thieves
+Widow and the Son
+Wild and the Mammals
+"Wild Bill" & His Alabama Speed Steamers
+Wild Billy Childish & CTMF
+Wild Billy Childish and the Musicians of the British Empire
+Wild Bob Burgos and His House Rockers
+Wild Evel and The Trashbones
+Wild Jesus & The Devil's Lettuce
+Wild T and the Spirit
+Wild Willie & Big Deal
+Wildbirds & Peacedrums
+Wildfire Willie & The Ramblers
+Wilhelm & The Dancing Animals
+Will & James Ragar
+Will and the Kill
+Will and the People
+Will & The Power
+Will Butler + Sister Squares
+Will Currie & the Country French
+Will Stoker And The Embers
+Will Tun and the Wasters
+Will Wood and the Tapeworms
+Wille and the Bandits|Willie and the Bandits|Willy and the Bandits
+William Penn & His Pals
+Willie Alexander and the Boom Boom Band
+Willie and the Goodsouls
+Willie and the Poor Boys
+Willie and the Walkers
+Willie Joe & His Unitar|Willie Joe Duncan|Willie Joe
+Willie Logan & The Plaids
+Willy And The Contact
+Willy & the Giants
+Willy Blaze and the Bad News Crew
+Willy Willy & The Voodoo Band|Willy Willy's Moody Voodoo
+Wilma & The Wilbers
+Wilmer & The Dukes
+Winchester 7 and the Runners
+Wind and Sail
+Windy & Carl
+Wine and Revolution
+Wine & Spirit
+Wine & Warpaint
+Winnie and the Jets
+Winston & The Churchills
+Wires & Lights
+Wisdom & War
+Wise & Eager
+Wise N Evil
+Wisteria & Steel
+Witch and the Dragon
+Witthüser & Westrupp|Witthüser & Westrup
+Wolf & Bear
+Wolf & Chain
+Wolf & Cub
+Wolf & Moon
+Wolf and Raven
+Wolf & Winter
+Wolfgang Niedecken & Complizen
+Wolfman and the Airship Captain
+Wolfman and The Brimstone Boys
+Wolle Kriwanek & Schulz Bros.
+Wolves & Machines
+Wolves & Wolves & Wolves & Wolves
+Womack & Womack|The Gypsy Wave Banner|Dr. Rue
+Women and Children
+wonder【Age】plus+
+Wonky Doll and the Echo
+Wood & Valley
+Wooden Wand and the Sky High Band
+Woody & Jeremy
+Woody & the Splinters
+Worried Man & Worried Boy
+Worries And Other Plants
+Wow & Flutter
+Wrath and Ruin
+Wreck and Reference
+Wreckless Eric & Amy Rigby
+Wu Bai & China Blue|伍佰 & China Blue|Wubai
+Wyoming Young and Strong
+x L A N G E N x
+Xander and the Peace Pirates
+Xavier and Ophelia|X&O
+Xero Slingsby And The Works
+xoxo(Kiss&Hug) EXTREME|XOXO EXTREME
+xSodom&Gomorrahx
+Yama and the Karma Dusters
+Yankem and The Jobbers
+Yari & Onnensoturit
+Yasuo Inada & Bemi Family
+Yea-Ming and The Rumours
+Years of Rice and Salt
+Yellowstone & Voice
+Yesterday Today & Tomorrow
+Yoaccim & the Euros
+Yolanda and the Naturals
+Yoni & Geti
+Yoni Gordon and The Goods
+You and I
+You & the Atom Bomb
+You and What Army
+You+Me|You Plus Me
+You, Me, and Everyone We Know
+Young and Dead
+Young and Divine
+Young and Heartless
+Young and in the Way|YAITW
+Young and Restless
+Young and Sexy
+Younger and Better
+Youngtree & The Blooms
+Yovie & Nuno
+Yuichi & The Hilltone Boys
+YUIMINO+
+Yuka & Chronoship
+Yuko & Domesticks
+Yumi and the Weather
+Yuya Uchida & The Flowers|内田裕也とザ・フラワーズ|The Flowers
+ZA! & la TransMegaCobla
+Zach Hill and Holy Smokes
+Zach Wade & the Good Grief
+Zack Walther and the Awe Hells
+Zag and the Coloured Beads
+Zak Daniels and the One Eyed Snakes
+Zeb and Haniya
+Zeb and the Fast ones
+Zebra & Giraffe
+Zeppo & The Zepp-Zepps
+Zhadan & Sobaki|Жадан і Собаки|Zhadan & the Dogs
+Zig+Zag
+Zigzag and the Astronauts
+Zio and TEH LOLZ
+Zodiac Mindwarp and the Love Reaction|Zodiac Mindwrap
+Zoldar and Clark
+Zolof the Rock & Roll Destroyer
+Zorton and the Cannibals
+Zouille & Hantson
+Zuffanti and ZBand
+ZZ & De Maskers|ZZ en de Maskers

@@ -1,0 +1,111 @@
+prompt: Name an album by Arctic Monkeys, the Strokes or the Killers.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Whatever People Say I Am, That's What I'm Not|Whatever People Say I Am, That's What I'm Not / Favourite Worst Nightmare
+AM
+Sam's Town
+Favourite Worst Nightmare
+Humbug|Humbug / Suck It and See
+Suck It and See
+[2]
+Day & Age
+Is This It
+Room on Fire
+Tranquility Base Hotel & Casino
+First Impressions of Earth
+Battle Born
+Comedown Machine
+Angles
+Wonderful Wonderful
+The New Abnormal
+Imploding the Mirage
+Pressure Machine|Pressure Machine (Abridged)|Pressure Machine (Snippet Version / HRA)
+[3]
+The Modern Age
+Live From the Royal Albert Hall
+Reality Awaits
+Who the Fuck Are Arctic Monkeys?
+At The Apollo
+Future Present Past
+Beneath the Boardwalk|Beneath The Boardwalk: The Demo Collection
+Direct Hits
+Hot Fuss|Hot Fuss / Sam's Town / Sawdust
+Lasting Memory
+The Car
+$2 Dollar Bill|$2 Dollar Bill (Live at the MTV)
+(RED) Christmas EP
+... But the Little Girls They Don't Understand
+11-05-2022: Primavera Sound Festival, Sao Paulo, Brazil|11-05-2022
+2020- 09-15: Pandora Media Headquarters, Oakland, CA, USA|2020- 09-15
+3-Track Sampler
+BBC Radio 1: Maida Vale Session|BBC Radio 1
+Beat 106 Session
+Bigger Boys and Stolen Sweethearts
+Connect Sets
+Demo
+Don't Waste Your Wishes
+Drop-Kick the Shame
+Early B-Sides
+Encore at the Garden
+Essentials
+Exclusive 5 Track CD
+Favourite Worst Demos
+Greatest Hits
+[5]
+Sawdust
+[4]
+Hear It or Leave It
+iTunes Festival 2013
+iTunes Festival: London 2011|iTunes Festival|iTunes Festival: London 2013
+Last Nite in Paris
+Liberty Stadium, Swansea, 2018-06-23
+Life on WFMU
+Live at Astoria|Live at Astoria (London, UK)
+Live at Bonnaroo, June 15, 2014
+Live at Coachella Festival 2011
+Live at Governor's Ball
+Live At Kultkomplex-Cafe, Koeln|Live At Kultkomplex-Cafe, Koeln (17.1.2006)
+Live At Paradiso
+Live at Reading Festival, 2009|Live at Reading
+Live at T in the Park Festival 2011
+Live at the Alexandra Palace 2003|Live at Alexandra Palace
+Live at The Governors Ball 2016
+Live At Wellington Town Hall
+Live, B-Sides & Demos
+Live In Iceland: 04/02/2002|Live In Iceland
+Live in Texas: 7 June 2006|Live in Texas
+Live in Valencia 2010
+Lost Treasures
+Mr. Brightside and Rarities EP
+Observer Exclusive 5 Track CD
+Pandora Live: The Killers|Pandora Live
+PJ20: Alpine Valley Music Theatre: East Troy, WI 9/3/2011|PJ20
+Previous Age
+Racing Against Sunbeams
+Radio Session|Radiosession
+Rebel Diamonds
+Remixed
+Royal Albert Hall
+Run for Cover|Run for Cover (Workout mix)
+Settle for a Draw
+Shavings
+Stereo of Lies
+Suck It and See Sampler
+T in the Park Live
+The B-Sides
+The Collection|The Strokes: The Collection
+The Colosseum at Caesars Palace, Las Vegas, NV, USA
+The Killers Career Box
+The Killers TRNSMT Festival Scotland 08-07-2018
+The Soundtrack to 2006
+This CD Is on Fire
+Underneath the Boardwalk
+Unplugged
+Unreleased Tracks, Demos and Live
+[untitled]
+Wash & Go Sampler
+Web Transmission
+You're Lucky To Be Here Now

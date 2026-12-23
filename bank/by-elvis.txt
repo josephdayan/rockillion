@@ -1,0 +1,1639 @@
+prompt: Name a song by Elvis Presley.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Love Me Tender|Love Me Tender (Viva Elvis)|Love Me Tender (movie end title)|Love Me Tender (11-27)|Love Me Tender (August 12, Dinner Show)|Love Me Tender (August 12, Midnight Show)|Love Me Tender (August 13, Dinner Show)|Love Me Tender (Dinner Show)|Love Me Tender (Midnight Show)|Love Me Tender (Sailor & Lula)|Love Me Tender (first 'Stand-Up' Show)|Love Me Tender (movie end titles)|Love Me Tender (movie trailer)
+Jailhouse Rock|Jailhouse Rock (03-28 Austin)|Jailhouse Rock (Ausschnitt)|Jailhouse Rock (master)|Jailhouse Rock (movie trailer)|Jailhouse Rock (second 'Stand-Up' Show)|Jallhouse Rock
+Hound Dog|Hound Dog (04-30 St. Paul)|Hound Dog (August 12, Dinner Show)|Hound Dog (August 12, Midnight Show)|Hound Dog (August 13, Dinner Show)|Hound Dog (Dinner Show)|Hound Dog (Midnight Show)|Hound Dog (damaged)|Hound Dog (first 'Stand-Up Show)|Hound Dog (second 'Stand-Up' Show)|Hound a Dog|Hounddog|Houng Dog
+Can't Help Falling in Love|Can't Help Falling in Love (RO)|Can't Help Falling in Love (incomplete)|Can't Help Fallin' in Love|Can't Help Failing in Love|Can't Help Falling in Love ("Blue Hawaii")|Can't Help Falling in Love (#26)|Can't Help Falling in Love (August 12 - Midnight Show)|Can't Help Falling in Love (August 12, Dinner Show)|Can't Help Falling in Love (August 13, Dinner Show)|Can't Help Falling in Love (Dinner Show)|Can't Help Falling in Love (Midnight Show)|Can't Help Falling in Love (end cut)
+Heartbreak Hotel|Heart Break Hotel|Hearbreak Hotel|Heartbeak Hotel|Heartbreak Hotel (04-25 Saginaw)|Heartbreak Hotel (August 12, Dinner Show)|Heartbreak Hotel (August 12, Midnight Show)|Heartbreak Hotel (August 13, Dinner Show)|Heartbreak Hotel (Dinner Show)|Heartbreak Hotel (Midnight Show)|Heartbreak Hotel (Several False Starts)|Heartbreak Hotel (second 'Sit-Down' Show)|Heartbreak Hotel (second 'Stand-Up' Show)
+Blue Suede Shoes|Bleu Suede Shoes|Blue Suede Shoes (03-26 Norman)|Blue Suede Shoes (August 12, Dinner Show)|Blue Suede Shoes (August 12, Midnight Show)|Blue Suede Shoes (August 13, Dinner Show)|Blue Suede Shoes (Viva Elvis)|Blue Suede Shoes (first 'Sit-Down' Show)|Blue Suede Shoes (first 'Stand-Up' Show)|Blue Suede Shoes (second 'Sit-Down' Show)|Blue Suede Shoes (second 'Stand-Up' Show)|Blues Sued Shoes|Blues Suede Shoes
+Suspicious Minds|Suspicious Mind|Suspicious Minds (August 12, Dinner Show)|Suspicious Minds (August 12, Midnight Show)|Suspicious Minds (August 13, Dinner Show)|Suspicious Minds (Dinner Show)|Suspicious Minds (Master tk. 8)|Suspicious Minds (Midnight Show)|Suspicious Minds (Viva Elvis)|Suspicious Minds (tk. 7)|Suspicious Minds (tks. 1-3)|Suspicious Minds (tks. 4-6)|Suspicious Minds (undubbed)
+Always on My Mind|Always on My Mind (incomplete)|Always on My Mind (V. répétiton)|Always on My Mind (previously unreleased)|Always on My Mind (unedited, strings and bass overdubbed)
+[2]
+Don't Be Cruel|Don't Be Cruel (to a Heart That's True)|Don't Be Crual|Don't Be Cruel (8-11-70 MS)|Don't Be Cruel (Midnight Show)|Don't Be Cruel (first 'Stand-Up' Show)|Don't Be Cruel (second 'Stand-Up' Show)
+Return to Sender|Return to Sender (a:b test)|Return to Sender ("Girls Girls Girls")
+Little Sister|Little Sister (04-24 Ann Arbor)|Little Sister (incomplete)
+Surrender|Surrender (Torna A Surriento)|Surrender (Torna Al Surriento)|Surrender Wp
+Don't
+I Was the One|I Was the One (8-12-70 MS)|I Was the One (August 12, Midnight Show)
+Viva Las Vegas|Viva Las Vegas ("Viva Las Vegas")|via las vegas
+Too Much|To Much
+I Got Stung|I Got Stung (prise 10)
+Stuck On You|Stick on You|Stuck an You|Stuck on You (Jive, 36mpm)
+Don't Cry Daddy|Don't Cry Daddy (2-19-70 MS)|Don't Cry Daddy (August 13, Dinner Show)|Don't Cry Daddy (acetate, undubbed)
+Love Me|Love Me (8-12-70 MS)|Love Me (August 12, Midnight Show)|Love Me (Midnight Show)|Love Me (first 'Sit-Down' Show)|Love Me (one liner)|Love Me (second 'Sit-Down Show)
+All Shook Up|All shock up|All Shook Up (August 12, Midnight Show)|All Shook Up (August 13, Dinner Show)|All Shook Up (Jive, 39mpm)|All Shook Up (first 'Sit-Down' Show)|All Shook Up (second 'Stand-Up' Show)
+My Boy|My Boy (unedited o.v. master)
+Hard Headed Woman|Hard Headed Women|Hard Headed Woman ("King Creole")|Hard Headen Woman|Hard Heades Women|Hard headed woman (Ausschnitt)|Hardheaded Woman
+Kiss Me Quick
+That's All Right|That's Alright|That's Allright|That ´ S All Right|That's All Right (03-26 Norman)|That's All Right (8-13-70 DS)|That's All Right (August 12, Dinner Show)|That's All Right (August 12, Midnight Show)|That's All Right (August 13, Dinner Show)|That's All Right (Dinner Show)|That's All Right (Midnight Show)|That's All Right (Sun 45rpm master)|That's All Right (Sun master)
+Wear My Ring Around Your Neck|Wear Me Ring Around Your Neck|Wear My Ring Around Your Neck (prise 22 undubbed)|Wear My Ring Around Your Neck (undubbed)|Wear My Ring Round Your Neck
+[3]
+King Creole|King Kreole|King Creole ("King Creole")|King Creole (El barrio contra mí)|King Creole (movie trailer)|King Creole (prise 18)
+I Got a Woman|I Got a Women|I Got a Women (I Got a Sweetie)|I Got a Woman (August 12, Dinner Show)|I Got a Woman (August 13, Dinner Show)|I Got a Woman (Dinner Show)|I Got a Woman (Got a Sweety)|I Got a Woman (Midnight Show)
+Trouble|T-R-O-U-B-L-E|Trouble (Incomplete)|Trouble (first 'Stand-Up' Show)
+Polk Salad Annie|Polk Salad Annie (04-27 Milwaukee)|Polk Salad Annie (2-18-70 MS)|Polk Salad Annie (August 12, Dinner Show)|Polk Salad Annie (August 12, Midnight Show)|Polk Salad Annie (August 13, Dinner Show)|Polk Salad Annie (Dinner Show)|Polk Salad Annie (Microphone Change Over)|Polk Salad Annie (Midnight Show)|Polk Salad Annie (opening night)
+Young and Beautiful|Young & Beautiful (movie end title)
+(You're the) Devil in Disguise|Devil in Disguise|(You're the) Devil in Disguise (a:b test)|(You're the) Devil in Diguise|Devil in Diguise|(You're the) Devil in Disguise (#2 & 3)|Devil in Disguise (2)|You Are the Devil in Disguise
+Fever|Fever (03-30 Alexandria)|Fever (International Centre, Honolulu, 1-14-73)
+It's Now Or Never|It's Now or Never (O sole mio)|O Sole Mio - It's Now Or Never|It's Now or Never (11-25)|It's Now or Never (2-23-70 Closing Night)|Its Now or Never (#1)|O Sole Mio - It's Now or Never (04-26 Halamazoo)
+Loving You|Loving You ("Loving You")|Loving You (incomplete)|Loving You (main Title 2, Kx-21)|Loving You (main title K-03)|Loving You (movie trailer)
+See See Rider|See See Rider (Late Start)|See See Rider (2-18-70 MS)|See See Rider (starts late)|See.See.Rider
+Mean Woman Blues|Mean Women Blues|Mean Woman Blues ("Loving You")
+Blue Moon of Kentucky|Blue Moon Of Kentucky (Sun Master)
+Treat Me Nice|Treat Me Nice (undubbed movie master)
+Blue Christmas|Blue Chrismas|Blue Christmas (03-26 Norman)|Blue Christmas (first 'Sit-Down' Show)|Blue Christmas (second 'Sit-Down' Show)
+In the Ghetto|In the Gettho|In the Getto|In the Ghetto (1)|In the Ghetto (11)|In the Ghetto (13)|In the Ghetto (2+3)|In the Ghetto (20)|In the Ghetto (4)|In the Ghetto (August 13, Dinner Show)|In the Ghetto (UDM)
+Money Honey|Money Money|Money Honey (Fragments)
+You Gave Me a Mountain|You gave me a moutain|You Gave Me a Mountain (2 false starts)|You Gave Me a Mountain (2-16-72 MS)|You Gave Me a Mountain (Master)|You Gave Me a Mountain (incomplete)|You Gave Me a Mountain (late start)|You Gave a Mountain
+Mystery Train|Mysteray Train|Mystery Train (Sun Master)|Mystery Train (incomplete)|Mystery Train (unedited tk)
+I Can't Stop Loving You|I Can't Stop Loving You (Dinner Show)|I Can't Stop Loving You (incl. 2 false starts)|I Can't Stop Loving You (opening night)
+One Night|One Night (8-13-70 DS)|One Night (August 12, Midnight Show)|One Night (August 13, Dinner Show)|One Night (Midnight Show)|One Night (second 'Sit-Down' Show)
+Burning Love|Burning Love (a:b test)|Burning Love (incomplete)|Burning Love (Convention Centre, San Anotonio, 4-18-72)|Burning Love (Viva Elvis)|Burning Love (incl. false start)
+The Wonder of You|The Wonder of You (2-18-70 DS)|The Wonder of You (August 13, Dinner Show)|The Wonders You|Wonder of You
+Blue Moon
+Paralyzed|Paralysed
+Long Tall Sally|Long Tall Sally (2-18-70 MS)|Long Tell Sally
+I Feel So Bad
+You Don't Have to Say You Love Me|You Don't Have Say You Love Me|You Don't Have to Say You Love Me (8-10-70 Opening Night)|You Don't Have to Say You Love Me (August 12, Dinner Show)|You Don't Have to Say You Love Me (opening night)
+You're a Heartbreaker|You're a Heart Breaker|You Are a Heartbreaker|You're a Hearbreaker
+Trying to Get to You|Tryin' to Get to You|Trying to Get You|Trying to Get to You (03-27 Abilene)|Trying to Get to You (Mid South Coliseum, Memphis, 3-20-74)|Trying to Get to You (first 'Sit-Down' Show)|Trying to Get to You (second 'Sit-Down' Show)|Trying to Getto You
+Way Down|Way Down (Undedited Master)|Way Down (undubbed master)
+An American Trilogy|American Trilogy|An American Triology|American Triology|An America Trilogy|An American Trilogy (2-16-72 MS)|An American Trilogy (Incomplete)|An American Trilogy (Master)
+I'm Left, You're Right, She's Gone|I'm Left, You're Right, She's Gone (My Baby's Gone)|My Baby's Gone (I'm Left, You're Right, She's Gone)|My Baby's Gone|I' m Left, You're Right, She's Gone|I'm Left Your Right She's Gone|I'm Left, You're Right, She's Gone (alt tk)|I'm Left, Your're Right, She's Gone
+Are You Lonesome Tonight?|Are You Lonesome Tonight? (laughing)|Are You Lonesome To-Night|Are You Lonesome Tonight (#1, 2)|Are You Lonesome Tonight (03-26 Norman)|Are You Lonesome Tonight (fragment impromptu performance)|Are You Lonesome Tonight (lachversion)|Are You Lonesome Tonight? (August 12, Midnight Show)|Are You Lonesome Tonight? (first 'Sit-Down' Show)|Are You Lonesome Tonight? (second 'Sit-Down' Show)|Are You Lonsome Tonight?|You are lonesome tonight
+Bridge Over Troubled Water|Bridge Over Troubled Water (04-29 Duluth)|Bridge Over Troubled Water (8-13-70 DS)|Bridge Over Troubled Water (August 12, Dinner Show)|Bridge Over Troubled Water (August 12, Midnight Show)|Bridge Over Troubled Water (August 13, Dinner Show)|Bridge Over Troubled Water (Dinner Show)|Bridge Over Troubled Water (Midnight Show)|Bridge Over Troubled Water (opening night)|Bridge over trouble water
+I Want You, I Need You, I Love You|I Want You, I Need You, I Love You (15)
+I've Lost You|I've Lost You (8-11-70 DS)|I've Lost You (August 12, Dinner Show)|I've Lost You (Dinner Show)|I've Lost You (opening night)
+A Mess of Blues|Mess of Blues|A Mess of Blue|A Mess O' Blues|A Mess of Blues (#1)
+Funny How Time Slips Away|Funny How Time Sleeps Away|Funny How Times Slips Away|Funny How Tiime Slips Away|Funny How Time Slips Away (2 false starts)|Funny How Time Slips Away (8-25-69 DS)|Funny How Time Slips Away (undubbed master)
+Baby Let's Play House|Babe Lets Play House|Baby, Let 's Play House
+My Way|My Way (04-25 Saginaw)|My Way (Comme d'habitude)|My Way (International Centre, Honolulu, 1-14-73)|My Way (master)
+Tutti Frutti|Tutti Fruitti
+Good Rockin' Tonight|Good Rocking Tonight|Good Rockin' Tonight (fragment)|Good Rockin'Tonight
+A Big Hunk O' Love|A Big Hunk O'Love|A Big Hunk of Love|Big Hunk o' Love|Big Hunk o'Love|A Big Chunk o' Love|A Big Hunk o' Love (2-16-72 MS)|A Big Hunk o' Love (midnight show)|A Big Hunk o' Love (prise 2)|A Big Hunk o' Love (splice 3, 4)
+I Don't Care If the Sun Don't Shine|I Don't Care If the Sun Don't Shine (Mack David)|I Don't Care If the Sun Won't Shine
+Fame and Fortune|Fame and Fortune (4, 9)
+[5]
+Bossa Nova Baby|Bossa Nova Baby (Viva Elvis)|Bossa Nova Baby ("Fun in Acapulco")
+[4]
+2001 Theme
+2x Instrumental Songs by Joe Guerico Orchestra
+3096.We Can Make the Morning
+500 Miles
+A Boy Like Me, a Girl Like You|A Boy Like Me, a Girl Like You (#4)
+A Cane and a High Starched Collar|A Cane an a High Starched Collar|Cane and a High Starched Collar
+A Change of Reality (Do You Miss Me?)|A Change of Reality
+A Dog's Life
+A Fan
+A Foot Such as I
+A House That Has Everything
+A Hundred Years From Now
+A Little Bit of Green
+A Little Less Conversation|A Little Less Conversation (JXL radio edit remix) (Elvis vs JXL)|A Little Less Conversation (Nike)
+A Matter of Time
+A Romantic Wedding
+A Rose Grows Wild in the Country
+A Special Meeting With Elvis
+"A Special Song for a Special Girl"
+A Thing Called Love
+A Whisting Tune
+A Whistling Tune|Whistling Tune
+A World of Our Own
+ABC News Clip
+Adam and Evil
+After Loving You|After Loving You (2)|After Loving You (3)
+After Show Fans Comments
+Ain't That Loving You Baby|Ain't That Lovin' You Baby
+Al That I Am
+All I Need Was the Rain
+All I Needed Was the Rain
+All Shook Up Elvis Presley
+All Shook Up (Spankox Re:Version
+All Shook Up, Take 10 (master)|All Shook Up, Take 10
+All Shook Up/That's When Your Heartaches Begin
+All That I Am|All That I Am ("California Holiday")
+Alla en el Rancho Grande
+Alla' En El "Rancho Graunde"
+Alla' en El Ranscho Grande
+Allied Artists' Radio Trailer
+Almost|Almost (undubbed master)
+Almost Always True|Always Almost True
+Almost in Love
+Aloha oe|Aloha oe (master of section 2)
+Along Came Jones (1 line)|Along Came Jones
+Alright, Okay You Win
+Also Sprach Zarathrusa
+Also sprach Zarathustra
+Also Sprach Zarathustra/An American Trilogy
+Always On My Mind - Take 2
+Always On My Mind (Take 2, Une
+Always On My Mind (Take 3, Une
+Am I Ready
+Am I That Easy to Forget (one line)|Am I That Easy to Forget
+Amazing Grace
+Amen
+America
+America the Beautiful|America the Beautiful (11-25)|America the Beautiful (composite)
+American Dreamin'
+American Gangster
+An American Trilogy - live
+An Evening Prayer|An Evening Prayer (incomplete)
+And I Love You So
+And I Love You So - Take 2
+And the Grass Won't Pay Me No Mind
+And the Grass Won't Pay No Mind|And the Grass Won't Pay No Mind (master tk. 6)|And the Grass Won't Pay No Mind (tk. 1)
+Angel
+Animal Instinct
+Announcement
+Announcement-If Every Day Was Like Christmas
+Announcer & Kvio: Farewell & Advert for How Great Thou Art Album
+Announcer & Red Cross Message
+Announcer (promotion of Elvis' albums)|Announcer
+Any Day Now|Any Day Now (My Beautiful Bird)|Any Day Now (1+2)
+Any Place in Paradise
+Any Place Is Paradise
+Any Way That You Want Me
+Any Way You Want Me (That's How I Will Be)|Any Way You Want Me
+Anyone
+Anyplace in Paradise
+Anyplace Is Paradise
+Anything That's Part of You|Anything That's Part of You (#2)|Anything That's Part of You (#8)
+Anyway You Want Me (That's How I Will Be)|Anyway You Want Me
+Appreciation|Appreciation (master)
+April - Plane Trouble
+Apron Strings|Apron Strings (1)|Apron Strings (2)
+Are You Sincere
+As I Long as I Have You
+As Long as I Have You
+As Long As I Love You
+As Long I Have You|Long as I Have You
+As Love as I Have You
+Ask Me|Ask Me (#2)
+At the Hop (piano solo)|At the Hop|At the Hop (2 lines only)
+Aubrey
+Aubrey - live
+Audience Mingling
+August - Bruce Called on Stage
+Auld Lang Syne
+Baby, If You'll Give Me All of Your Love
+Baby Let's Play House (Spankox Re:Version
+Baby, Whant You Want Me to Do
+Baby What You Want Me to Do|Baby, What You Want Me to Do (first 'Stand-Up' Show)
+Baby What'd You Want Me to Do
+Backstage in Jacksonville
+Backstage in Little Rock #1
+Backstage in Little Rock #2
+Backstage in San Antonio
+Backstreet Bossa Nova
+Bad Nauheim virtueller Stadtrundgang
+Band Solos
+Barefoot Ballad
+Bass Solo (Duke Bardwell)|Bass Solo|Bass Solo (Jerry Scheff)
+Beach Boy Blues
+Beach Boys Blue
+Beach Shack
+Because of Love
+Beginner's Luck
+Beyond the Bend
+Beyond the Reef|Beyond the Reef (incomplete)
+Big Boots|Big Boots (Fast Vesion)|Big Boots (Mid Tempo)
+Big Boss Man|Big Bass Man|Big Boss Man (04-29 Duluth)
+Big Boss Man - live
+Big Boss Man (takes 10-11/M) 3:392-1|Big Boss Man 3:392-1
+Big Foots
+Big Love Big Heartache
+Bitter They Are, Harder They Fall
+Black Leather Sit Down Show #1 - June 27, 1968
+Black Leather Sit Down Show #2 - June 27, 1968
+Black Leather Stand Up Show #1 - June 29, 1968
+Black Leather Stand Up Show #2 - June 29, 1968
+Black Star
+Blessed Jesus (Hold My Hand)|Blessed Jesus
+Blowin' in the Wind|Blowin' in the Wind (#1)|Blowin' in the Wind (#2)
+Blu-Ray Special Feature Re-Cut
+Blue Christmas in Harlem
+Blue Eyes Crying in the Rain
+Blue Hawai
+Blue Hawaii
+Blue Hawaii II
+Blue Magic
+Blue Moon Of Kentucky (Spankox Re:Version
+Blue River
+Blue Spanish Eyes
+Blue Suede Shoes Elvis Presley
+Blue Suede Shoes/Tutti Frutti
+Blueberry Hill
+Blueberry Hill/Lawdy Miss Clawdy
+Bonafide Fans of Elvis
+Bonus: A Mess of Blues (prise 1)|Bonus: A Mess of Blues
+Bonus: As Long as I Have You (prise 8)|Bonus: As Long as I Have You
+Bonus Chansons D'Origines Françaises: Almost Always True (prise 5)|Bonus Chansons D'Origines Françaises: Almost Always True
+Bonus: I Beg of You (prise 34 - 23/2/57)|Bonus: I Beg of You
+Bonus: Jailhouse Rock (prise 5)|Bonus: Jailhouse Rock
+Bonus: Lover Doll
+Bonus: Loving You
+Bonus Song: I'll Be Home on Christmas Day (remake master)|Bonus Song: I'll Be Home on Christmas Day
+Bonus: Steadfast, Loyal and True
+Bonus: Stuck on You (prise 2)|Bonus: Stuck on You
+Bonus Tracks: Fool, Fool, Fool (acetate)|Bonus Tracks: Fool, Fool, Fool
+Bonus Tracks: Mystery Train (HMV 78RPM)|Bonus Tracks: Mystery Train
+Bonus Tracks: Shake Rattle and Roll (acetate)|Bonus Tracks: Shake Rattle and Roll
+Bonus: Young and Beautiful
+Bonus (You're So Square) Baby I Don't Care (prise 1)|Bonus Baby I Don't Care
+Bosom of Abraham
+Bosom Of Abraham (Alternate Ta
+Bossom of Abraham
+Bridge of Troubled Water
+Bring the Curtain Down
+Bringin' It Back|Bringing It Back
+Bringin' It Back - live
+Bringin' It Back - Takes 2 and 3
+Britches
+Bruce Gets His TCB
+Brue Suede Shoes
+Burning Love (take 1) - Here We Go Again (one liner)|Burning Love - Here We Go Again
+Burning Love - Take 2
+Burning Love (take 3) - The Lord's Prayer (one liner)|Burning Love - The Lord's Prayer
+Burns Hornpipe
+By and By|By and By (#4)
+Can't Help Falling In Love - live
+Can't Help Falling in Love With You
+Can't Stop Falling in Love
+Carny Town
+Catchin' on Fast|Catchin' on Fast (unedited master)
+Cattle Call|Cattle Call (Few Lines)
+Cattle Call - Yodel
+CBS Radio Broadcast
+C.C. Rider|C. C. Rider
+Change of Habit
+Charro
+Chasey
+Chesay
+Christmas
+Christmas Message from Elvis
+Cierto casi siempre (Almost Always True)|Cierto casi siempre
+Cindy, Cindy
+City by Night
+Clambake
+Clean Up Your Own Back Yard|Clean Up Your Own Back Yard (undubbed master)
+Clean Up Your Own Backyard
+Closing Credits
+Closing Riff
+Closing Theme
+Closing Vamp|Closing Vamp (Coliseum, Greensboro, 4-14-72)
+Closing Vamp & Announcements
+Closing Vamp - Announcement
+C'mon Everybody
+Color My Rainbow
+Come Along
+Come Out Come Out (Wherever You Are)|Come Out Come Out
+Come What May|Come What May (6)
+Comedy Pre Programm
+Comedy Sketch
+Coming Home Baby
+Confidence
+Conversation With Elvis
+Cool Water|Cool Water (fragments)
+Cotton Candy Land
+Cotton Fields|Cottonfields
+Could I All in Love
+Could I Fall in Love|Could I Fall in Love (take 6) (undubbed master)
+Countdown to Showtime
+Craw-Fever
+Crawfish|Crawfish (unedited master)
+Credits
+Cross My Heart and Hope to Die
+Crying In The Capel
+Crying in the Chapel
+Crying Time|Cryin' Time
+Czardas
+Dainty Little Moonbeams
+Dale Robertson (Christmas Seal Charity Appeal)|Dale Robertson
+Danny
+Danny Boy|Danny Boy (1)|Danny Boy (2)
+Dark Moon
+Datin'|Datin (score)
+December
+Didja' Ever
+Dirty, Dirty Feeling|Dirty Dirty Feelin'
+Dirty, Dirty Feelings
+Dirty Diry Feeling
+Dixieland Rock
+Dixieland Rock Movie Version)
+Dixiland Rock
+Do Not Disturb
+Do The Calm
+Do the Clam|Do the Clam ("Girl Happy")
+Do the Clambake
+Do the Vega
+Do You Know Who I Am?|Do You Know Who Am I?|Do You Know Who I Am (unrepaired undubbed master - swapped channels)
+Doin' the Best I Can
+Dominic
+Dominic the Impotent Bull
+Dominick
+Doncha' Think It's Time|Doncha' Think It's Time (LP master)|Doncha' Think It's Time (prise 40)
+Don't Ask Me Why
+Don't Be Cruel (Spankox Re:Version
+Don't Cry Daddy - Don't Cry Daddy
+Don't Fly Away
+Don't Forbid Me
+Don't / I Beg of You
+Don't It Make You Wanna Go Home
+Don't Leave Me Now|Don't Leave Me Know|Don't Leave Me Now (1)
+Don't Leave Me Now (recording studio version 1, 2023, take 2) binaural|Don't Leave Me Now binaural
+Don't Think Twice, It's All Right|Don't Think Twice, It's All Right (unedited master)|Don't Think Twice, It's All Right (unedited undubbed master)
+Don't Think Twice, (It's All Right) (remake)|Don't Think Twice,
+Don'tcha Think It's Time
+Double Trouble|Double Trouble ("Double Trouble")
+Down by the Riverside
+Down in the Alley
+Down There In The Alley
+Draft Board, Memphis
+Drug Story Monologue
+Drum Solo (Larry Londin)|Drum Solo|Drum Solo (Ronnie Tutt)
+Drums of the Islands
+DVD Titles
+Early Morning Rain|Early Mornin' Rain
+Earth Angel
+Earth Boy
+Earth Dog
+Easy Come, Easy Go
+Echoes of Love|Echoes of Love (1)
+Ed Sullivan
+Ed Sullivan Introduces Elvis
+Ed Sullivan Speaks
+Ed Sullivan Talks
+Edge of Reality|The Edge of Reality
+El Paso|El Paso (fragment)
+El toro
+Electric Piano and Clavinet Solo (David Briggs)|Electric Piano and Clavinet Solo
+Electric Piano Solo (David Briggs)|Electric Piano Solo
+Elvis
+Elvis a Merchandising Phenomenon
+Elvis About His Work
+Elvis' Answer Machine
+Elvis Arrival In Germany - Ray Barracks, Friedberg 2nd October 1958
+Elvis Arrives In Pearl Harbor Hawaii - 25th March 1961
+Elvis Attacked on Stage
+Elvis Audio Docvmentary
+Elvis' Breakthrough as an Actor
+Elvis by the Presleys
+Elvis, Charlie, Red and Joe Discuss Songs and Music Clearances
+Elvis, Charlie, Red and Joe Discuss Songs for the Upcoming Tour
+Elvis Chats With Audience
+Elvis Closing Credits Without Credit Roll - June 30, 1968
+Elvis' Closing Remarks
+Elvis Fan's Comments II
+Elvis Fans' Comments III
+Elvis Fans' Comments IV
+Elvis Fans' Comments/Opening Riff
+Elvis Has Left the Building
+Elvis Has Left the Building Announcement
+Elvis Impersonators
+Elvis in Germany
+Elvis in Germany 1958 (Elvis greets the foreign press)|Elvis in Germany 1958
+Elvis Introduces His Father
+Elvis Introduces "I Got a Woman"
+Elvis Introduces Lisa Marie.
+Elvis Introduces "Maybellene"
+Elvis Introducing the Band
+Elvis' Message To His Fans In The Uk
+Elvis Monologue
+Elvis NBC TV Special Originally Broadcast on December 3, 1968
+Elvis on Tour Producers Talk and Joke With Elvis After the Show
+" Elvis on Tour " Radio Ad - November 1972
+Elvis Presley
+Elvis Presley Is Made an Honorary Colonel at the State Legislature
+Elvis Presley - The Wonder Of You
+Elvis Presley "Victrola" Special Offer - October 1956
+Elvis Receives Honorary Award Pearl Harbor Hawaii - 25th March 1961
+Elvis Returns Home
+Elvis Salutes the USS Arizona - Part 3 - Featuring It is No Secret
+Elvis Salutes the USS Arizona - Part 4 - Featuring Milky White Way
+Elvis Salutes the USS Arizona - Part 6 - Featuring I Believe
+Elvis Says Goodbye
+Elvis Shakes His Pelvis in Canada
+Elvis' Summer Festival
+Elvis Talking
+Elvis Talking and Hound Dog
+Elvis Talks|Elvis Talks (1)|Elvis Talks (2)
+Elvis Talks & Introduces Band
+Elvis Talks - I'm Gonna Walk Dem Golden Stairs
+Elvis: That's the Way It Is
+Elvis the Journey
+Elvis - The Missing Years
+Elvis Welcomes British Fanclub
+Elvis Welcomes Mr & Mrs Tipler
+Elvis Welcomes Telly Savalas
+Elvis Welcomes the Audience
+Elvis With Friends and Priscilla
+End Theme|End Theme (Orchestra)
+Ending Talk
+Every Effort Has Been Made... (unmastered/mastered)|Every Effort Has Been Made...
+Everybody Come Aboard
+Excerpt From Army Swearing In
+Faded Love
+Fairytale|Fairy Tale|Fairytale (05-02 Chicago)
+Fairytale - Take 2
+Fallin'
+Fame of Fortune
+Farther Along
+Find Out What's Happening
+Finder Keepers, Losers Weepers
+Finders Keepers, Losers Weepers|Finders Keepers, Losers Weepers (#1)
+Fire Down Below
+First in Line
+Five Hundred Miles (#1)|Five Hundred Miles|Five Hundred Miles (#2)
+Five Sleepy Heads
+Five Sleepyheads
+Flaming Star|Flaming Star (#4, 1)|Flaming Star (End Title)
+Follow That Dream|Follow That Dream (#3)
+Follow the Dream
+Fool|The Fool|Fool (You Didn't Have to Hurt Her)
+Fool, Fool, Fool
+Fool - Take 1
+Fools Fall in Love|Fools Fall in Love (#4)
+Fools Rush In (Where Angels Fear to Tread)|Fools Rush In|Fools Rush In (Where Angels Fear to Tread) (unedited master)
+For Ol' Time Sake
+For Ol' Times Sake
+For the Good Times|For the Good Times (incomplete)|For the Good Times (2 false starts)
+For the Good Times - Take 3
+For the Heart|For the Heart (undubbed)
+For the Millionth and the Last Time|For the Millionth and Last Time|For the Millionth and the Last Time (8)
+Forget Me Never
+Fort Lauderdale Chamber of Commerce|The Fort Lauderdale Chamber of Commerce
+Fort Laudernale Chamber of Commerce
+Fortget Me Never
+Fountain of Love
+Frank Sinatra and Nancy say farewell to Elvis
+Frank Sinatra and Nancy Sinatra Farewells to Elvis
+Frankfort Special|Frankfort Special (Medium Tempo)
+Frankfurt Special
+Frankie and Johnny
+Froggy Went a Courtin'
+Froggy Went a-Courtin' the Cattle Call
+From a Jack to a King|From a Jack to King|From Jack to a King
+From Nashville to Memphis - The Essential '60s Masters I
+Fun in Acapulco
+Беззаботный (Gentle of My Mind)|Беззаботный
+Gentle on My Mind|Gentle on My Mind (undubbed)
+Gently
+Get Back|Get Back (Ending)
+Ghost Riders in the Sky
+G.I. Blues|G. I. Blues|G.I. Blues (#5)
+Girl Happy
+Girl Next Door Went Aíwalking
+Girl of Mine|Girl of Mine (Previously Unreleased Undubbed Master)
+Girls! Girls! Girls!
+Girls! Girls! Girls! Finale
+G.I.'s Blues
+Give Me the Right
+Go East - Young Man
+Go Play You're Mine
+Goin' Home|Going Home|Goin' Home (19, 20, 22)
+Gold Record Award Presentation to Elvis
+Golden Coins
+Gonna Get Back Home Again
+Gonna Get Back Home Somehow|Gonna Get Back Home Somehow (#2)
+Gonna Get Back Somehow
+Good, Bad but Beautiful
+Good Luck Charm
+Good Morning, Hollywood Camera
+Good Time Charlie's Got the Blues|Good Time Charlie's Got the Blues (unedited undubbed master)
+Good Times Charlie's Got the Blues
+Gospel Production Number - All Takes and Raw Components
+Got a Living to Do
+Got a Lot Livin' to Do
+Got a Lot O' Livin' to Do|Got a Lot o' Living to Do|Got a Lot O' Livin' to Do (movie finale)
+Got A Lot O' Livin' To Do, Take 9 (master)|Got A Lot O' Livin' To Do, Take 9
+Got a Lot o' Lovin' to Do
+Got a Lot of Livin' to Do|Got a Lot of Living to Do|Got a Lot of Livin' to Do ("Loving You")
+Got a Lot O'Livin' to Do
+Got a Lot o'Lovin to Do
+Got a Woman
+Got My Mojo Working|Got My Mojo Working (Keep Your Hands of It)
+Got O Lot O Living To Do|Got o Lot o Livin to Do
+Got o' Lot of Livin' to Do
+Got to Find My Baby
+Green, Green Grass of Home
+Green, Green Grass of Home - Takes 2 and 3
+Guadalajara
+Guitar Man|Guitar Man (remake)|Guitar Man ("Clambake")
+Guitar Man Production Number - All Takes and Raw Components
+Guitar Piece
+Hail Hail Rock & Roll|Hail Hail Rock n Roll|Hail Hail Rock n Roll (School Days)
+Hail Hail Rock'n Roll
+Hands Off
+Happy Birthday
+Happy Birthday Baby
+Happy Birthday Bruce
+Happy Birthday To You
+Happy Ending
+Happy, Happy Birthday Baby
+Harbor Lights
+Harbour Lights
+Hard Headed
+Hard Knocks
+Hard Luck
+Harem Holiday
+Hark! The Herald Angels Sing
+Hava Nagila
+Have a Happy
+Have I Told You
+Have I Told You Lately I Love You
+Have I Told You Lately I Love You So
+Have I Told You Lately That I Love
+Have I Told You Lately That I Love You|Have I Told You Lately
+Have Yourself a Merry Little Christmas
+Having Fun With Elvis
+Having Fun With Elvis on Stage, Side 1
+Having Fun With Elvis on Stage, Side 2
+Hawaian Wedding Song
+Hawaiian Sunset|Hawaiian Sunset (master)
+Hawaiian Wedding Song|The Hawaiian Wedding Song|Hawaiian Wedding Song (incomplete)
+Hawaiian Wedding Song - live
+Hawaiiian Wedding Song
+Hawaiin Wedding Song
+Hayride Begins Jingle
+Hayride End Jingle
+He
+He Is My Everything|He Is My Everything (undubbed master)
+He Knows Just It Is No Secret
+He Knows Just What I Need|He Knows Just What I Need (LFS X 2)|He Knows Just What I Need (complete 1)
+He Knows What I Need
+He Touched Me
+He Whiffenpoof Song
+Heard Headed Woman
+Heart of Rome
+Heartbreak
+Heartbreak Hotel - Beginn
+Heartbreak Hotel (Spankox Re:Version
+Heartbreak Hotel - Toronto Radio Broadcast Fragment Apr 2nd 1957
+Heartbreaking Hotel
+Hearts of Stone
+Heavenly Father (K. Westmoreland)|Heavenly Father
+He'll Have to Go
+Hello Brooklyn 2.0
+Hello to Hawaii
+Help Me|Help Me (04-24 Ann Arbor)|Help Me (Mid South Coliseum, Memphis, 3-20-74)
+Help Me Make It Through the Nigh
+Help Me Make It Through the Night|Help Me Make It Through the Night (unedited master)
+Help Me Make It Throught the Night
+Help Me Make It Trough the Night
+Help Me - Take 1
+Her Hand in Mine|Her Hand in Mine (complete 2)
+Here Come Santa Claus (Right Down Santa Claus Lane)|Here Come Santa Claus
+Here Comes Sant Right a Claus (Down Santa Claus Lane)|Here Comes Sant Right a Claus
+Here Comes Santa Claus|Here Comes Santa Claus (Right Down Santa Claus Lane)|Here Comes Santa Claus (Down Santa Claus Lane)
+Here Comes Santa Clus
+Here Commes Santa Claus
+He's Your Uncle Not Your Dad
+Hey, Hey, Hey
+Hey Jude
+Hey Little Girl
+Hi-Heel Sneakers
+Hi Latest Flame
+Hide Thou Me|Hide Thou Me (Elvis at the piano, inging gospel at home)|Hide Thou Me (Rock of Ages) (#1)
+High Heel Sneakers
+Highpass Radio Edit)
+His Hand in Mine
+His Hand Is Mine
+His Latest Plane
+Holly Leaves and Christmas Tree
+Holly Leaves and Christmas Trees
+Home Is Where the Heart Is
+Horace Logan Introduces Elvis
+Horseplay
+Hot Dog
+Hound Dog - live
+Hound Dog - Ottawa Fragment Apr 3rd 1957
+House of Sand|A House of Sand
+Houston
+How Can You Lose What You Never Had
+How Do You Think
+How Do You Think I Feel|How Do You Think I Feel (tk 1)|How Do You Think I Feel (tk 2)
+How Great Thou Art|How Great Thou Art (incomplete)|How Great Thou Art (Convention Centre, San Anotonio, 4-18-72)
+How Many Times
+How the Web Was Woven|How the Web Was Woven (undubbed master)
+How the World Treating You
+How Would You Like Me to Be?
+How Would You Like to Be
+How You Think I Feel
+How's the World Treating You
+Hurt
+Husky Dusky Day
+Hy Gardner Calling: I Want You, I Need You, I Love You
+I Asked the Lord|I Asked the Lord (1 incomplete)|I Asked the Lord (2 incomplete)
+I Beg of You|I Beg of You (1)|I Beg of You (alt master)
+I Beg Of You, Take 1
+I Beg Of You, Take 10
+I Beg Of You, Take 11
+I Beg Of You, Take 12|I Beg Of You, Take 12 (master)
+I Beg Of You, Take 2
+I Beg Of You, Take 3
+I Beg Of You, Take 4
+I Beg Of You, Take 5
+I Beg Of You, Take 6
+I Beg Of You, Take 7
+I Beg Of You, Take 8
+I Beg Of You, Take 9
+I Beg You So
+I Believe
+I Believe in the Man in the Sky
+I Believe, Take 9 (master)|I Believe, Take 9
+I Can Help
+I Can't Help Believin'
+I Can't Help Falling in Love|I Can't Help
+I Can't Help It|I Can't Help It (If I'm Still in Love with You) (ending only)
+I Didn't Make It on Playing Guitar|I Didn't Make It on Playing Guitar (informal jam)
+I Don't Care If The...
+I Don't Wanna Be Tied
+I Don't Want To
+I Feel Bad
+I Feel I've Known You Forever
+I Feel That I've Known You Foreve
+I Feel That I've Known You Forever|I Feel That I've Known You Forever (#3)
+I Fell That I've Known You Forever
+I Forget to Remember
+I Forgot to Remember
+I Forgot to Remember to Forget|I Forget to Remember to Forget|I Forget to Remember to Forgot
+I Got a Feelin' In My Body|I Got a Feeling in My Body
+I Got a Sweetie (I Got a Woman)|I Got a Sweetie|I Got a Woman (I Got a Sweetie)
+I Got A Woman - Amen
+I Got A Woman - Amen - live
+I Got a Woman/Ave Maria
+I Got A Woman/I'm Counting On You
+I Got Confidence
+I Got Lucky|I Got Lucky (remake)
+I Got Stuck
+I Gotta Know
+I Hear a Sweet Voice Calling
+I, John|I, John (incomplete)
+I Just Can't Help Believin'|I Just Can't Help Believing|I Just Can't Help Believin' (8-13-70 DS)
+I Just Can't Make It by Myself
+I Know
+I Love Only One Girl
+I Love Only One Girl Take 1
+I Love You Because|I Love You Beacuse|I Love You Because (duet)
+I Love You Because You're You
+I Meet Her Today
+I Met Her Today
+I Miss You
+I Need Somebody to Lean On
+I Need Yo So
+I Need You So
+I Need Your Love Tonight|I Need You Love Tonight|I Need Your Love Tonight (15)
+I Need Your Lovin' Everyday|I Need Your Lovin' Everyday (Few Lines)
+I Really Don't Want to Know|I Really Don't Want to Know (undubbed master)
+I Shall Be Released|I Shall Be Released (impromptu performance)|I Shall Be Released (Bob Dylan)
+I Shall Not Be Moved
+I Slipped, I Stumbled, I Fell
+I Slipped, I Stumbles, I Fell
+I Slipped, I Stumled, I Fall
+I Think I'm Gonna Like It Here|I Think I'm Gonna Like It Here (alt master)|I Think I'm Gonna Like It Here (remake)
+I Understand Just How You Feel
+I Wanna Be Free
+I Want to Be Free
+I Want to Be Free (jail version, 2009, take 1) binaural|I Want to Be Free binaural|I Want to Be Free (jail version, 2009, take 10) binaural
+I Want You
+I Want You, I Need You
+I Want You With Me|I Want You With Me (tryout)
+I Was Born About Ten Thousand Years Ago|I Was Born About Ten Thousand Years Ago (Segment)
+I Was Born About Ten Years Ago
+I Was the Only One
+I Washed My Hands in Muddy Water|I Washed My Hands in Muddy Water (undubbed master)
+I Will Be Home Again
+I Will Be Home Today
+I Will Be True|I Will Be True (unedited)
+I Wonder, I Wonder, I Wonder
+Ice Storm Logo
+I'd Only Love You More
+If Every Day Was Like Christmas
+If Everyday Was Like Christmas
+If Evey Day Was Like Christmas
+If I Can Dream|If I Can Dream (Second 'Stand-Up' Show)|If I Can Dream (first 'Stand-Up' Show)
+If I Can Dream Special Music Video 2004 - June 30, 1968
+If I Can Dream TV Show Closer - June 30, 1968 - All Takes
+If I Didn't Care
+If I Get Home of Christmas Day
+If I Get Home on Christmas Day
+If I Loved You
+If I Were You
+If I'm a Fool (for Loving You)|If I'm a Fool|If I'm a Fool (for Lovin' You)
+If Need Somebody to Lean On
+If That Isn't Love
+If the Lord Wasn't Walking by My Side
+If We Never Meet Again
+If You Don't Come Back
+If You Love Me (Let Me Know)|If You Love Me|If You Love Me Let Me Know (late start)
+If You Love Me (Let Me Know) - live|If You Love Me - live
+If You Talk in Your Sleep
+If You Talk In Your Sleep - live
+If You Talk in Your Sleep - Take 5
+If You Talk in Your Sleep - Take 9 (Undubbed Master)|If You Talk in Your Sleep - Take 9
+If You Talk Your Sleep (unedited master)|If You Talk Your Sleep
+If You Think I Don't Need You
+If Yu Love Me
+Ignorant Shit
+I'l Never Let You Go Little Darling
+I'l Remember You
+I'll Be Back
+I'll Be Home for Christmas
+I'll Be Home on Christmas Day|I'll Be Home on Christmas Day (remake)
+I'll Be There|I'll Be There (If You Ever Want Me)
+I'll Hold You in My Heart (Till I Can Hold You in My Arms)|I'll Hold You in My Heart
+I'll Never Fall in Love Again|I'll Never Fall in Love Again (undubbed)
+I'll Never Fall in Love With You Again
+I'll Never Know
+I'll Never Let You...
+I'll Never Let You Go (Little Darlin')|I'll Never Let You Go
+I'll Never Stand in Your Way|I'll Never Stand in Your Way (acetate)
+I'll Remember You|I'll Remember You (False Start)|I'll Remember You (Incomplete)
+I'll Take Love|I'll Take Love (Master)
+I'll Take You Home Again
+I'll Take You Home Again Kathleen|I'll Take You Home Again Kathleen (fast 1)|I'll Take You Home Again Kathleen (fast 2)
+I'm 10,000 Years Old
+I'm a Roustabout|I'm a Roustabout (Previously Unreleased)
+I'm All Shook Up
+I'm Beginning to Forget You|I'm Beginning to Forget You (1)|I'm Beginning to Forget You (3)
+I'm Comin' Home|I'm Coming Home
+I'm Counting on You
+I'm Falling in Love Tonight
+I'm Gonna Sit Right Down And...
+I'm Gonna Sit Right Down and Cry (Over You)|I'm Gonna Sit Right Down and Cry
+I'm Gonna Walk Dem Golden Stairs|Gonna Walk Dem Golden Stairs
+I'm Gonna Walk on That Milky White Way
+I'm Gonna Walk Them Golden Stairs
+I'm Leavin'|I'm Leaving|I'm Leavin' (midnight show)
+I'm Leavin' It All Up to You|I'm Leaving It All Up to You
+I'm Leavin' (Master Take 8, Un
+I'm Left, You're Right, My Baby's Gone (tk 10)|I'm Left, You're Right, My Baby's Gone|I'm Left, You're Right, My Baby's Gone (tk 11)
+I'm Left, You're Right, She's Gone Gone
+I'm Movin' On|I'm Movin' On (1+2)|I'm Moving On
+I'm Not the Marrying Kind
+I'm Not the Marying Kind
+I'm So Lonesaome I Could Cry
+I'm So Lonesome I Could Cry|I'm So Lonesome I Could Cry (International Centre, Honolulu, 1-14-73)
+I'm Yours|I'm Yours (#2)|I'm Yours (#5)
+I'm Yours (splice of take 6 & workpart take 2 (undubbed master)|I'm Yours (splice of take 6 & workpart take 2
+In My Father's House|In My Father's House (Are Many Mansions)
+In My Way
+In My Ways
+In the Garden
+In the Studio
+In Your Arms
+Indescribably Blue
+Inherit the Wind|Inherit the Wind (8-26-69 DS)|Inherit the Wind (live August 26, 1969 - Ds])
+Inroductions
+Instrumental
+Instrumental Vamp|Instrumental Vamp (Midnight Show)
+Inteview Texarkana Radio 1955
+Intreview of Scotty Moore
+Introducing Billy Eckstine
+Introducing Telly Savalas
+Intros
+Intros by Elvis
+Intros To Band
+Is It So Strange|It Is So Strange|Is It So Strange (8, 1)
+Island of Love|Island of Love (Kauai)
+It Ain't No Big Thing (but It's Growing)|It Ain't No Big Thing
+It Came Upon a Midnight Clear
+It Eats
+It Feels So Right|It Feels So Right (#2)
+It Hurts Me
+It Hurts Me, Part 1|It Hurts Me, Part 1 (Escape #4)
+It Hurts Me, Part 2|It Hurts Me, Part 2 (After Karate #1)
+It Is No Secret (What God Can Do)|It Is No Secret|Is It No Secret (What God Can Do)
+It Keeps Right on A-Hurtin'|It Keeps Right On a Hurting|It Keeps Right on A-Hurtin' (1+2)
+It Keeps Right on a'Hurtin'
+It Won't Be Long
+It Won't Seem Like Christmas (Without You)|It Won't Seem Like Christmas
+It Wouldn't Be the Same Without You|Without You|It Wouldn't Be the Same Without You (acetate)
+It'a Sin to Tell a Lie
+Ito Eats
+(It's a) Long Lonely Highway|Long Lonely Highway|(It's a) Long Lonely Highway (LP master)
+It's a Matter of Time|It's a Matter of Time (unedited, strings and bass overdubbed)
+It's A Matter of Time - Take 4
+It's A Matter of Time - Takes 1-3
+It's a Sin
+It's a Sin to Tell a Lie
+It's a Wonderful World|It's a Wonderful World ("Roustabout")
+It's All Right Mama
+It's Been So Long Darling
+It's Carnival Time
+It's Diff'rent Now
+It's Easy for You|It's Easy for You (undubbed master)
+It's Impossible|It's Impossible (Master)
+It's Me Way This Time I Can't Stop Loving You
+It's Midnight|It's Midnight (Previously Unreleased Undubbed Master)|It's Midnight (and I Miss You)
+It's Midnight - live
+It's Midnight - Take 11
+It's Midnight - Take 7
+It's Nice to Go Travelling
+It's Nice to Go Trav'Ling
+It's No Fun Being Lonely
+It's No Secret (What God Can Do)|It's No Secret
+It's Now or Never (1st. Version) - live|It's Now or Never - live|It's Now or Never (2nd Version) - live
+It's Only Love|It's Only Love (take 7) (slated 6)|It's Only Love (unedited overdubbed master)
+It's Over|It's Over (Master)|It's Over (2-17-72 DS)
+It's So Strange
+It's Still Here|It's Still Here (unedited)
+It's Very Nice to Travelling
+It's Your Baby, You Rock It
+It's Yours Baby, You Rock It
+I've Been Blue
+I've Got a Thing About You Baby
+I've Got a Woman
+I've Got Confidence
+I've Got Something About You Baby
+I've Got to Find My Baby
+I've Lost You 1
+I've Lost You 2
+Jailhouse Rock (movie opening theme, take 6) binaural|Jailhouse Rock binaural
+Jailhouse Rock (Spankox Re:Version
+Jam 2 (Tiger Man)|Jam 2
+Jam 3
+Jam Session
+Jambalaya|Jambalaya (Partial)
+Jesus Knows What I Need
+Jesus Walked That Lonesome Valley
+Jingle Bell Rock
+Jingle Bells
+Johnny B. Goode|Johnny B. Goode (impromptu performance)|Johnny B.Goode
+Joshua Fit the Battle
+Joshua Fit the Battle of Jericho
+Judy
+July
+June 10, 1972 Afternoon Show
+Jushua Fit the Battle
+Just A Closer Walk With Thee
+Just a Little Bit
+Just a Little Bit of Green
+Just a Little Talk With Jesus
+Just Because
+Just Because (Spankox Re:Version
+Just Call Me Lonesome
+Just Call Me Lonseome
+Just for Old Time Sake|Just for Old Time Sake (#1)
+Just for Old Time's Sake
+Just for Old Times's Sake
+Just Like Me
+Just Pretend|Just Pretend (8-12-70 MS)|Just Pretend (August 12, Midnight Show)
+Just Tell Her Jim Said Hello|Just Tell Her Jim Said Hello (#5)|Just Tell Her Jim Said Hello (1)
+Kamehemea
+Kentucky Rain|Kentucky Rain (#1)|Kentucky Rain (#2)
+Killing Me Softly With His Song (voice)|Killing Me Softly With His Song
+King of the Road
+King of the Whole Wide World|King of the Whole Wide World (remake)|Kind Of The Whole Wide World
+Kismet
+Kissin' Cousins|Kissin' Cousins (number 2)|Kissin' Cousins ("Kissn' Cousins")
+Know Only to Him
+Known Only Him
+Known Only to Him
+Kown Only to Him
+KSIJ Radio Commercial With DJ Tom Perryman
+Ku-u-i-po|Ku-u-i-po (Hawaiian Sweetheart)
+Ku ui po
+KWKH Outroductions
+Lady Madonna|Lady Madonna (impromptu performance)
+Las Vegas
+Lawdy Miss Clawdy|Lawdy, Miss Clawdy (incomplete)|Ladwdy, Miss Clawdy
+Lead Me, Guide Me
+Leave My Woman Alone
+Let It Be Me|Let It Be Me (Je t'appartiens)|Let It Be Me (2-17-70 MS)
+Let It Snow! Let It Snow! Let It Snow!
+Let Me|Let Me (solo)
+Let Me Be There|Let Me Be There (Incomplete)|Let Me Be There (Mid South Coliseum, Memphis, 3-20-74)
+Let Me Be There - live
+(Let Me Be You) Teddy Baer|Teddy Baer
+(Let Me Be Your) Teddy Bear|Teddy Bear|Let Me Be
+Let Us Play
+Let Us Pray
+Let Yourself Go
+Let Yourself Go, Part 1
+Let Yourself Go, Part 2
+Let's Be Friends|Let's Be Friends (Solo)
+Let's Forget About the Stars
+Lets Gonna Rock Tonight
+Let's Have a Party|Let's Have a Party ("Loving You")
+Let's Play House
+Life
+Like a Baby|Like a Baby (1 verse)
+Like a Prince From Another Planet: Documentary
+Limousine Ride
+Listen to the Bell
+Listen to the Bells
+Little Cabin on the Hill
+Little Darlin'|Little Darlin (undubbed master)|Little Darlin' (04-24 Ann Arbor)
+Little Egypt|Little Egypt (After Karate #2)
+Little Mama
+Little Rock Promotor Visits Elvis
+Little Sister/Get Back
+"Live a Little, Love a Little" Radio Ad (Previously Unreleased)|"Live a Little, Love a Little" Radio Ad
+Lone Rider meets the King - Acoustic
+Lonely Blue Boy
+Lonely Man|Lonely Man (Solo)|Lonely Man (Solo, 1)
+Lonesome Cow Boy
+Lonesome Cowboy|Lonesome Cowboy ("Loving You")|Lonesome Cowboy (composite)
+Long Black Limousine|Long Black Limousine (6)|Long Black Limousine (7-9m)
+Long Legged Girl
+Long Live Rock and Roll
+Look Out Broadway
+Louisiana Hayride Theme
+Love Coming Down
+Love Doll
+Love Letters|Love Letters (incomplete)
+Love Me, Love the Life I Lead|Love Me Love the Life I Lead (unedited overdubbed master)
+Love Me Tender Witchcraft
+Love Me Tonight
+Love Song of the Year|Love Song of the Year (unedited o.v. master)
+Love Song of the Year - Take 1
+Love Song of the Year - Takes 3, 4, 6
+Lover Doll|Lover Doll (EP Matser)|Lover Doll (undubbed EP master)
+Loving Arms|Lovin' Arms|Loving Arms (with Backing Vocals) (overdubbed master)
+Lucky Strike Guest Time
+Make Believe
+Make Me Know It|Make Me Know It (17, 18)
+Make the World Go Away|Make the World Go Away (8-13-70 DS)|Make the World Go Away (August 13, Dinner Show)
+Malaguena
+Mama
+Mama Liked the Roses|Mama Liked the Roses (acetate, undubbed)
+Mama Likes the Roses
+Mama - The Amigos
+Mansion Over the Hilltop
+March - Let Me Be There
+March of Dimes
+Marguerita
+(Marie's the Name) His Latest Fame|His Latest Fame
+(Marie's the Name) His Latest Flame|His Latest Flame|(Marie's the Name of) His Latest Flame
+Mary in the Morning
+Mary Lou Brown
+May - Danny Boy
+Maybelin
+Maybeline
+Maybellene
+Maybelliene
+Maybelline
+Mean Woman Blues, Take 14 (binaural master)|Mean Woman Blues, Take 14|Mean Woman Blues, Take 14 (master)
+Mean Womans Blues (JI 43)|Mean Womans Blues
+Meet & Greet In Elvis' Suite
+Melody
+Memories|Memories (8-21-69 MS)|Memories (first 'Sit-Down' Show)
+Memory Revival
+Memphis 1
+Memphis 2
+Memphis, Tennessee
+Memphis Tennessee: The Young Elvis
+Men With Broken Hearts|Men With Broken Hearts (8-11-70 MS)|Men With Broken Hearts (Midnight Show)
+Merry Christmas Baby|Merry Christmas Baby (unedited)
+Mexico|Mexico (#2)
+Milk Cow Blues
+Milk Cow Blues Boogie
+Milkcow Blues
+Milkcow Blues Boogie
+Milky White Way
+Milky Whiteway
+Milton Berle Introduces Elvis Presley
+Milton Berle Presents Elvis Billboard Award
+Mine|Mine (take 13)*
+Minutes Before Showtime
+Miracle of the Rosary|Miracle of the Rosary (unedited undubbed master)|The Miracle of the Rosary
+Mirage
+Mistery Train
+Mistletoe and Holly
+Mona Lisa
+Monolog
+Monologue|Monologue (Lifestory)
+Monologue: Life Story
+Moody Blue|Moody Blue (unedited overdubbed master)
+Moonlight Sonata
+Moonlight Swim|Moonlight Swim (undubbed master)
+More
+Morning has broken
+Movie Trailer Soundtrack 1
+Movie Trailer Soundtrack 2
+Mr. Songman
+Mr. Songman - Take 2
+Mr. Songman - Takes 3, 5
+Muscrat Ramble
+Muskrat Ramble
+Must Jesus Bear the Cross Alone (partial)|Must Jesus Bear the Cross Alone
+My Babe
+My Baby Is Gone
+My Baby Left Me|My Babe Left Me|My Baby Left Me (Mid South Coliseum, Memphis, 3-20-74)
+My Country 'tis of Thee
+My Desert Serenade|My Desert Serenade (#7)
+My Happiness|My Happiness (acetate)
+My Heart Cries for You
+My Heavenly Father
+My Little Friend|My Little Friend (Previously Unreleased Undubbed Master)|My Little Friend (undubbed acetate)
+My Rival
+My Way (Master Take 1, Origina
+My Wish Came True
+My Wish Come True
+Mystery Train-Tiger Man|Mystery Train-Tiger Man (05-03 Saginaw)
+Nadando a la luz de la luna (Moonlight Swim)|Nadando a la luz de la luna
+Native Chant
+Never Again|Never Again (undubbed)
+Never Agin
+Never Been to Spain|Never Been to Spain (2-16-72 MS)|Never Been to Spain (Incomplete)
+Never Ending|Never Ending (#1)
+Never Say Yes|Never Say Yes (#1, 2)
+New Orleans
+Nick Adams
+Night Life
+Night Rider
+No Hook
+No More|No More (La Paloma)|La Paloma (No More)
+No More II
+Nothingville
+November - Bridge Over Troubled Water
+(Now and Then There's) a Fool Such as I|a Fool Such as I|Fool Such as I
+Number Eight|Number Eight (On the Jukebox)
+O Come, All Ye Faithful|O Come All Ye Faithful (Adeste Fideles)
+O Little Bethlehem
+O Little Town of Bethlehem
+O Little Town of Betlehem
+O Sole Mio
+O Solo Mio - It's Now Or Never
+O Susanna
+October
+Ode to a Robin
+Oh Come, All Ye Faithful
+Oh Happy Day
+Oh How I Love Jesus|Oh How I Love Jesus (#1 #2)|Oh, How I Love Jesus (one liner)
+Oh Little Town of Bethlehem
+Oh Lonesome Me
+Old MacDonald
+Old Sheep
+Old Shep
+On a Snowy Christmas Night
+On the Jericho Road
+On Top of Old Smokey
+Once Is Enough
+One Boy, Two Little Girls
+One Broken Heart for Sale
+One Night of Sin
+One Night With You
+One Side Love Affair
+One-Sided
+One Sided Love Affair
+One Track Heart
+Only Believe
+Only Child
+Only The Lonely (One Line)|Only The Lonely
+Only the Strong Survive|Only the Strong Survive (1 false start)|Only the Strong Survive (1)
+Only the Stronge Survive
+Opening|Opening ("Also sprach Zarathustra")
+Opening Jam (Mystery Train)|Opening Jam
+Opening Night
+Opening Night Jitters
+Opening Riff
+Opening Theme
+Opening Vamp
+Opening Vamp/All Shook Up
+Orchestra Instrumental
+Over You
+Padre|Padre (spliced master)
+Pappy Won't You Please Come Home
+Paradise, Hawaiian Style
+Party|Party (alt. master A-7)|Party (movie master)
+Party Life
+Patch It Up|Patch It Up (8-12-70 DS)|Patch It Up (August 12, Dinner Show)
+Patch It Up (Master Take 8, Un
+Peace In The Valley, Take 1
+Peace In The Valley, Take 2
+Peace In The Valley, Take 3
+Peace In The Valley, Take 4
+Peace In The Valley, Take 5
+Peace In The Valley, Take 6
+Peace In The Valley, Take 7
+Peace In The Valley, Take 8
+Peace In The Valley, Take 9 (binaural master)|Peace In The Valley, Take 9|Peace In The Valley, Take 9 (master)
+Peter Gun Theme
+Peter Gunn Theme
+Petunia, the Gardener's Daughter
+Phoenix
+Piano Solo (Glen D. Hardin)|Piano Solo|Piano Solo (Shane Keister)
+Piece In The Valley
+Pieces of My Life
+Pieces of My Life - Takes 2 and 3
+Pieces of My Live
+Pink Panther
+Plane Sound System
+Plantation Rock
+Playing Around
+Playing for Keeps|Playin' for Keeps
+Please Don't Drag That String Around|Please Don't Drag That String Around (5)
+Please Don't Stop Loving Me|Please Don't Stop Lovin' Me|Please Don't Stop Loving Me (#10)
+Please Release Me
+Pledging My Love|Pledging My Love (unedited master)|Pledging My Love (undubbed, unedited master)
+Pocket Full of Rainbow
+Pocket Full of Rainbows
+Pocketful of Railbows
+Pocketful of Rainbows|Pocketful of Rainbows (#3)
+Poison Ivy League
+Poor Boy|Poor Boy (3rd verse)
+Poor Man's Gold|Poor Man's Gold (incomplete)
+Portrait of My Love
+Power of My Love|Power of My Love (1)|Power of My Love (2+3)
+Pray
+Presentation
+Presentation 2
+Presentation Key to the City
+Presentation of Awards to Elvis
+Presentation of Liberty Bell
+Presentation Of Liberty Bell By Jim Curtin
+Presentations
+Presley Fans in Vegas
+Product of the Ghetto
+Production Notes
+Promised Land|Promised Land (Master)|The Promised Land
+Promised Land - Take 5
+Promised Land (Take 5, Unedite
+Promised Land - Take 6 (Undubbed Master)|Promised Land - Take 6
+Promised Land - Takes 3, 4
+Proud Mary|Proud Mary (2-16-70 DS)
+Puppet on a String|Puppet on a String (#10)
+Put the Blame on Me
+Put the Hand in the Hand
+Put Your Hand in the Hand
+Put Your Hands in the Hand (unedited master)|Put Your Hands in the Hand
+Que Sera Sera/Hound Dog
+Queenie Wahine's Papaya
+Radio Ad for Elvis Aron Presley LP Box-Set
+Radio Commercial
+Rags to Riches
+Raised on Rock
+Raised on Rock + Mark James
+Re:Versions Megamix
+Reach Out to Jesus
+Ready Teddy
+Reconsider Baby|Reconsider Baby (8-23-69 MS)
+Reddy Teddy (Ed Sullivan Show)|Reddy Teddy
+Relax
+Release Me|Release Me (And Let Me Love Again)|Release Me (2-18-70 MS)
+Return to Me (fragments)|Return to Me
+Revox & Trompette
+RIAA Gold Award Presentation
+Riding the Rainbow|Riding the Rainbow (remake)
+Right It Up
+Rip It Up
+Roc Boys (And the Winner Is)|Roc Boys
+Rock-a-Hula Baby|Rock-a-Hula Baby ("Blue Hawaii")|Rock-a-Hula Baby ("Twist" Special)
+Rock-a-Hulla Baby
+Rock-a-Lula Baby
+Rocka Hula Baby
+Rockin Around the Christmas Tree
+Roustabout|Roustabout (#8)
+Rubberneckin'|Rubberneckin' (8-26-69 MS)|Rubberneckin' (undubbed)
+Rubberneckin' (Paul Oakenfold remix (12" extended))|Rubberneckin' (Paul Oakenfold remix )
+Run On
+Run On for a Long Time
+Runaway
+Sail Along Silvery Moon/I Understand Just How I Feel
+San Antonio Rose
+Sand Castles
+Santa Brick My Baby (Back To Me)|Santa Brick My Baby
+Santa Bring Me Baby Back (to Me)|Santa Bring Me Baby Back
+Santa Bring Me Back
+Santa Bring Me My Baby Back
+Santa Bring My Baby Back (To Me)|Santa Bring My Baby Back
+Santa Claus Is Back in Town|Santa Claus Is Back in Town (second 'Sit-Down' Show)
+Santa Claus Is Coming to Town
+Santa Lucia|Santa Lucia (Traditional)
+Saved|Saved (Gospel #3)
+Say Hello
+Scholl days
+School Day
+School Days|School Days (Joe Guercio Orchestra)|School Days (incomplete)
+Scratch My Back|Scratch My Back (Then I'll Scratch Yours)|Scratch My Back (score)
+Seeing Is Believing
+Send Me Some Lovin'
+Sentimental Me
+Separate Ways
+Separate Ways - Take 25
+Seperate Ways
+September Warm Up
+Shake a Hand
+Shake a Hand - Take 2
+Shake, Rattle and Roll|Shake Rattle & Toll|Shake Rattle 'n' Roll
+Shake, Rattle and Roll Alternate
+Shake, Rattle and Roll / Lawdy, Miss Clawdy
+Shake That Tambourine
+Shcool Day
+She Thinks I Still Care|She Thinks I Still Care (unedited undubbed master)
+She Wears My Ring
+She's a Machine
+She's Not You|She 's Not You|She's Not You (#2 & WP #4)
+She's Wearing My Ring
+Shoppin' Around
+Shout It Out
+Show Me Thy Ways, O Lord
+Show Me Thy Ways, O' Lorde
+Sign of the Zodiac
+Signs of the Zodiac
+Signs of the Zodiak
+Silent Night
+Silent Night, Holy Night
+Silver Bells
+Sing You Children
+Singing Tree|Singing Tree (#13, unused master)
+Sit and Dream
+Slicin' Sand|Slicing Sand
+Slicin' Sand II
+Slowly but Surely|Slowly but Surely (#1)
+Smokey Mountain Boy|Smokey Mountain Boy (Master w/o Banjo)
+Smorgasboard
+Smorgasbord
+Snake Rattle and Roll
+Snowbird
+So Close, Yet So Far
+So Close, Yet So Fare
+So Glad You Are Mine
+So Glad Your Mine
+So Glad You're Mine
+So High
+Softly and Tenderly
+Softly as I Leave You
+Softly As I Leave You - live
+Soldier Boy|Soldier Boy (2, 3)
+Solitaire|Solitaire (undubbed)
+Solitare
+Solos
+Somebody Bigger Than You and I
+Something|Something (Dinner Show)|Something (Midnight Show)
+Something Blue
+Somewhere Over the Rainbow (one liner)|Somewhere Over the Rainbow
+Song of the Shrimp
+Sound Advice
+Sound Avice
+Spanish Eyes
+Special Thanks by Elvis
+Speedway|Speedway (Master)
+Spinout
+Spring Fever
+St. Petersberg
+Stagger Lee
+Stand by Me|Stand by Me (damaged sections)|Stand by Me (fragments)
+Startin' Tonight
+Starting Today
+Stay Away|Stay Away (13)|Stay Away (a.k.a. Greensleeves)
+Stay Away, Joe
+Steadfast, Loyal and True|Steadfast, Loyal and True (undubbed master)|Steadfast, Loyal and True (undubbed record master)
+Steamroller Blues|Steamroller Blues (11-27)|Steamroller Blues (International Centre, Honolulu, 1-14-73)
+Steppin' Out of Line
+Stop, Look and Listen
+Stop Where You Are
+Stranger in My Hometown
+Stranger in My Own Home Town|Stranger in My Own Home Town (jam)|Stranger in My Own Home Town (master tk.1)
+Stranger in My Own Hometown
+Studio Talk
+Success
+Such a Night|Such a Knight|Such a Night (Jive, 42mpm)
+(Such a) Question|Question
+(Such an) Easy Question|Easy Question
+Summer Kisses/In My Body
+Summer Kisses, Winter Tears|Summer Kisses and Winter Tears
+Superspicious Minds
+Suppose|Suppose (#1)|Suppose (#2)
+Susan When She Tried
+Susan When She Tried - Takes 1 and 2
+Suspicion|Suspicion (without Jordaniares)
+Suspicious Minds A/B Vergleich
+Suzie Q
+Sweet
+Sweet Angeline
+Sweet Caroline|Sweet Caroline (2-16-70 DS)|Sweet Caroline (August 12, Midnight Show)
+Sweet Inspiration
+Sweet Leilani|Sweet Leilani (#1)|Sweet Leilani (#2)
+Sweet Sweet Spirit|Sweet Sweet Spirit (one liner)
+Swing Down Sweet Chariot|Swing Down Sweet Chariot (#2, 3)
+Swing Low Sweet Chariot
+Sylvia
+Sylvia Lee Reed
+Syslvia
+T-R-O-U-B-L-E - Take 1
+Tahoe - Gambling With the Colonel - Visa Issues
+Take Good Care of Her
+Take Good Care of Here
+Take Me to the Fair|Take Me to the Fair (August master)
+Take My Hand
+Take My Hand, Precious Lord|Precious Lord, Take My Hand
+Take My Hands, Precious Lord
+Talk
+Teardrops
+Teddy Bear - Don't Be Cruel|(Let Me Be Your) Teddy Bear+ Don't Be Cruel
+Teddy Bear (Spankox Re:Version
+Tell Me Why
+Tell Me Why, Take 5 (master)|Tell Me Why, Take 5
+Tender Feeling
+Tennessee Waltz|Tennessee Waltz (#1)|Tennessee Waltz (#2)
+Texarkana
+Thanks to the Rolling Sea
+That's All Right / Blue Moon of Kentucky
+That's All Right Mama|That's Alright Mama|That's Allright Mama
+That's All Right (Spankox Re:Version
+That's Someone You Never Forget
+That's Someone You'll Never Forget|That's Someone You'll Never Forget (1)
+That's The Way It Is|That's the Way It Is (clip)|That's the Way It Is (trailer)
+(That's What You Get) for Lovin' Me|for Lovin' Me|(That's What You Get) For Loving Me
+That's What You Get (for Loving Me) (unedited master)|That's What You Get
+That's When the Heartaches Begin
+That's When Your Heartaches Begin|That's When You Heartaches Begin|That's When Your Heartache Begins
+That's When Your Heartaches Begin, Take 1
+That's When Your Heartaches Begin, Take 10
+That's When Your Heartaches Begin, Take 11
+That's When Your Heartaches Begin, Take 12
+That's When Your Heartaches Begin, Take 13
+That's When Your Heartaches Begin, Take 2
+That's When Your Heartaches Begin, Take 3
+That's When Your Heartaches Begin, Take 4
+That's When Your Heartaches Begin, Take 5
+That's When Your Heartaches Begin, Take 6
+That's When Your Heartaches Begin, Take 7
+That's When Your Heartaches Begin, Take 8
+That's When Your Heartaches Begin, Take 9
+The Big Wheel
+The Bullfighter Was a Lady
+The Christmas Song (Chestnuts Roasting on an Open Fire)|The Christmas Song
+The Christmas Waltz
+The Climb
+The Excitement of Seeing Elvis Live on Stage
+The Eyes of Texas
+The Fair Is Moving On
+The Fair's Moving On
+The First Noel|The First Noel (undubbed master)
+The First Time Ever I Saw Her Face
+The First Time Ever I Saw Your Face|First Time Ever I Saw Your Face|The First Time Ever I Saw Your Face (2 false starts)
+The Girl I Never Loved
+The Girl Next Door
+The Girl Next Door Want a walking
+The Girl Next Door Want A'Walking
+The Girl Next Door Went A-Walking|Girl Next Door Went a Walking|Girl Next Door Went a Walking (1, 2)
+The Girl Next Door Went a'Walking|Girl Next Door Went a'Walking
+The Girl of My Best Friend|Girl of My Best Friend|The Girl of My Best Friend (2, 4, 5)
+The Girl of My Best Friends
+The Impossible Dream|The Impossible Dream (The Quest)|The Impossible Dream (Master)
+The Lady Loves Me
+The Last Farewell|The Last Farewell (unedited undubbed master)
+The Lighthouse|The Lighthouse (Few Lines)
+The Lord's Prayer|The Lord's Prayer (impromptu performance)|Lord's Prayer (informal performance)
+The Love Machine
+The Meanest Girl in Town
+The Next Is Love
+The Next Step Is Love|The Next Step Is Love (8-10-70 Opening Night)|The Next Step Is Love (opening night)
+The Prisoner's Song
+The Sound of Your Cry
+The Strong Survive
+The Titles Will Tell
+The Tour Diary
+The Truth About Me|The Truth About Me (monologue)
+The Twelfth of Never|The Twelfth of Never (informal rehersal)
+The Wall Have Ears
+The Walls Have Ears
+The Whiffenpoof Song
+The Wonderful World of Christmas|The Wonderful World of Christmas (unedited complete master)
+The Yellow Rose of Texas/The Eyes of Texas
+Theater Trailer
+Theis Is the Story
+(Theme From 2001 a Space Odyssey)
+Theme From 2001 - See See Rider
+There Ain't Nothing Like a Song
+There Goes My Everything|There Goes My Everything (8-12-70 MS)|There Goes My Everything (August 12, Midnight Show)
+There Is No God but God
+There Is No God but Got
+There Is No God by God
+There Is So Much World to See
+(There'll Be) Peace in the Valley (for Me)|Peace in the Valley|(There'll Be) Peace in the Valley
+There's a Brand New Day on the Horizon
+There's a Good Rock'n'Roll Tonight
+There's a Honky Tonk Angel|There's a Honky Tonk Angel (unedited o.v. master)
+There's a Honky Tonk Angel (Who Will take Me Back in) - Take 1|There's a Honky Tonk Angel - Take 1
+There's a Honky Tonk Angel (Who Will take Me Back in) - Takes 6, 7|There's a Honky Tonk Angel - Takes 6, 7
+There's a Honkytonk Angel
+There's Always Me|There's Always Me (#2)
+There's Gold in the Mountains
+There's Good Rockin' Tonight|(There's) Good Rocking Tonight|Good Rocking Tonight
+(There's) No Room to Rhumba in a Sports Car|No Room to Rhumba in a Sports Car
+There's No Tomorrow
+There's Nothing Like a Song
+Theres So Much World to See (alt master)|Theres So Much World to See
+They Remind Me Too Much of You|They Remind Me Too Much of You (#4)
+Thinking About You|Thinking About You (unedited o.v. master)
+Thinking About You - Take 3
+Thinking About You - Take 4
+"This Is Elvis" Radio Ad
+This Is Life
+This Is Living|This Is Livin'
+This Is My Heaven|This Is My Heaven (#7)
+This is My Story
+This Is Our Dance
+This Is the Story
+This Time
+Three Corn Patches
+Thrill of Your Love|The Thrill of Your Love
+Tiger Man|Tiger Man (jam)|Tiger Man (second 'Sit-Down' Show)
+Today, Tomorrow and Forever|Today, Tomorrow, and Forever (duet #2)
+Tommow Is A Long Time
+Tomorrow Is a Long Time
+Tomorrow Never Comes
+Tomorrow Never Knows (includes false start)|Tomorrow Never Knows
+Tomorrow Night|Tomorrow Night (unreleased Sun master)
+Tomorrow Nights
+Tomorrow's a Long Time
+Tonight Is So Right for Love|Tonight Is So Right For Love (Music & Chorus)
+Tonight It's All Right Right for Love
+Tonight So Right for Love
+Tonight's All Right for Love|Tonight's All Right For Love (Insert)
+Tonight's Alright for Love
+Tonight's So Right for Love
+Too Much Monkey Business|Too Much Monkey Business (#9)
+Too Much (Spankox Re:Version
+Toxic Las Vegas
+Treat Me Nice (2003, take 19) binaural|Treat Me Nice binaural|Treat Me Nice (second movie version 2008, take 1) binaural
+Trouble/Guitar Man
+Trouble-No 1
+True Love
+Истинная любовь (True Love Travel on a Gravel Road)|Истинная любовь
+True Love Travels on a Gravel Road|True Love Travels on a Gravel Road (1-26-70 Opening Night)|True Love Travels on a Gravel Road (2)
+True Love Travels on a Gravels Road
+Trus Love
+Trying to Get to Get to You
+Trying to Let You Go
+Tumblin' Tumbleweeds|Tumbling Tumbleweeds
+Tumblin' Tumbleweeds/Blue Moon/Don't You Know I Love You
+Turn Around Look at Me|Turn Around, Look at Me (Four Lines Only)
+Turn Your Eyes Upon Jesus/Nearer My God to Thee
+Turtles, Berries and Gumbo
+Tutti Frutti Elvis Presley
+Twedle Dee
+Tweedie Dee
+Tweedle Dee
+Tweedle Dee Tweedle Dum
+Tweedlee Dee
+Twenty Days and Twenty Nights|Twenty Days and Twenty Nights (8-12-70 DS)|Twenty Days and Twenty Nights (August 12, Dinner Show)
+U. S. Male
+Unchainded Melody
+Unchained Melody|Unchained Melody (04-24 Ann Arbor)|Unchained Melody (undubbed master)
+Until It's Time for Me to Go
+Until It's Time for You to Go|Until It's Time for You to Go (remake)|Untill it's time for you to go
+Until It's Time For You To Go - live
+U.S. Male|Us Male (10)
+Vernon & Gladys Presley
+Victrola Radio Ad 1
+Victrola Radio Ad 2
+Vino, diner y amor
+Vino, dinero y amor
+Violet
+Waer My Ring Around Your Neck
+Walk a Mile in My Shoes|Walk a Mile in My Shoes (2-19-70 MS)|Walk a Mile in My Shoes (August 12, Midnight Show)
+Walk a Mile in My Shoes/In the Ghetto
+Walk That Lonesome Road
+(Walk That) Lonesome Valley|Lonesome Valley
+Walk With Me|Walk With Me (Sherill Nielson)
+Want You
+Was the One
+Wcco Radio Report, 8/16/77
+We Call on Him
+We Can Make the Morning|We Can Make the Morning (unedited overdubbed master)
+We Want Elvis (fans chant for Elvis)|We Want Elvis
+Wear Your Ring Around Your Neck
+Wearin' That Love on Look
+Wearin' That Loved on Look|Wearin' That Loved on Look (12-14)|Wearin' That Loved on Look (3+10)
+Wearin' That Night Life Look
+Welcome to LidRock
+Welcome to My World|Welcome to My World (International Centre, Honolulu, 1-14-73)
+Welcome to Roanoke, Virginia
+We'll Be Together
+We'll Just a Little Talk with Jesus
+We'll Understand Why Farther Along
+Well, Well, That's All Folks
+We're Coming in Loaded|We're Comin' in Loaded
+We're Gonna Move
+Western Union
+What a Wonderful Life
+What Every Woman Lives For
+What I'd Say
+What Now My Love|What Now My Love (#1)|What Now My Love (#2)
+What Now, What Next, Where To
+What'd I Say|What'd I Say (James Burton)|What 'd I Say
+What's She Really Like|What's She Really Like (Different Key & Beat) (Insert)|What's She Really Like (Different Key & Beat)
+Wheels On My Heels
+When I First Started
+When I'm Over You|When I'm Over You (undubbed master)
+When It Rains It Pours
+When It Rains, It Really Pours|When It Rains It Really Pours (tk 11)|When It Rains It Really Pours (tk 7)
+When It's My Time
+When Johnny Comes Marching Home
+When My Blue Moon Turns To...
+When My Blue Moon Turns to Gold
+When My Blue Moon Turns to Gold Again|When My Blue Moon Turns Gold Again|When My Blue Moon Turns to Gold Again (first 'Sit-Down' Show)
+When my blue moon turns to gold again-blue christmas
+When My Blue Moon Turns to Grey
+When My Bluemoon Turns to Gold Ag...
+When the Blue Moon Turns to Gold Again
+When the Saints Go Marching In|When the Saints Go Marchin' In
+When the Snow Is on the Roses
+When the Swallows Come Back to Capistrano
+When Your Heartache Begins
+Where Could I Go But to the Lord
+Where Did They Go, Lord
+Where Do I Go From Here
+Where Do I Go From Here - Take 2
+Where Do You Come From
+Where No Man Stands Alone
+Where No One Stands Alone
+Whistling Blues
+White Chrismas
+White Christmas
+Who Am I?|Who Am I (undubbed master)
+Who Are You? (Who Am I?)|Who Are You?
+Who Needs Money?
+Whole Lot of Shakin' Goin' On
+Whole Lot-ta Shakin' Goin' On
+Whole Lotta Shakin' Goin' On|Whole Lotta Shakin' Goin' On (undubbed master)|Whole Lotta Shakin' Goin' On (Hay mucha agitación)
+Who's Sorry Now
+Why Me Lord|Why Me Lord (Beginning Only)|Why Me Lord (Mid South Coliseum, Memphis, 3-20-74)
+Wiffenpoof Song
+Wild in the Country|Wild in the Country (14)
+Wings of an Angel
+Wink Martindale Remembers Elvis Presley, Part 1
+Wink Martindale Remembers Elvis Presley, Part 2
+Wink Martindale Remembers Elvis Presley, Part 3
+Wink Martindale Remembers Elvis Presley, Part 4
+Wink Martindale Remembers Elvis Presley, Part 5
+Winter Wonderland
+Wisdom of the Ages
+Witchcraft|Witchcraft (#2)
+Witchita Falls
+Without Him
+Without Love|Without Love (There Is Nothing)|Without Love (There Is Nothing at All)
+Without Love (Master Take 5, U
+Wolf Call
+Woman Without Love
+Wonderful World
+Wooden Heart|Wooden Heart (Muss I Denn)|Wooden Hart
+Words|Words (August 12, Midnight Show)|Words (opening night)
+Working on the Building
+Write to Me From Naples
+おしゃべりはやめて(ジャンキーXLリミックス)|おしゃべりはやめて
+Yello Rose of Texas
+Yellow Rose of Texas|The Yellow Rose of Texas
+Yesterday
+Yoga Is as Yoga Does
+You Asked Me To
+You Asked Me To - Take 2B
+You Asked Me To - Take 3A
+You Asked Me To - Takes 1, 2A
+You Asked Me Too
+You Better Run
+You Can Have Her
+You Can't Say No in Acapulco
+You Don't Have to Say You Love Me 1
+You Don't Have to Say You Love Me 2
+You Don't Know Me
+You Gave Me A Mountain - live
+You Gotta Stop
+You Have a Mountain
+You'll Be Gone|You'll Be Gone (#4)
+You'll Be Home
+You'll Never Walk Alone|You'll Never Walk Alone (piano interlude)|You'll Never Walk Alone (expanded master)
+You'll Think of Me
+You'll Think of Me On
+Yound Dreams
+Young and Beautiful (Roma club version, 2006, take 7) binaural|Young and Beautiful binaural|Young and Beautiful (record version, 2004, take 1) binaural
+Young At Heart/Let Me Be The One (homerecording)|Young At Heart/Let Me Be The One
+Young Dreams
+Young Love (Red West Singing)|Young Love
+Your Cheatin' Heart|Your Cheating Heart
+Your Groovy Self
+Your Love's Been a Long Time Coming|Your Love's Been a Long Time Coming (unedited o.v. master)
+Your Love's Been a Long Time Coming - Take 10
+Your Time Hasn't Come Yet, Baby|Your Time Hasn't Come Yet, Baby (movie version)*
+You're A Heartbreaker (Spankox Re:Version
+"You're' Driving Me Crazy"
+You're Life Has Just Begun
+You're So Square
+(You're So Square) Baby I Don't Care|Baby I Don't Care|(Your're So Square) Baby I Don't Care
+(You're So Square) Baby I Don't Care (2018, take 1) binaural|Baby I Don't Care binaural
+(You're So Square) My Baby Don't Care|My Baby Don't Care
+You're the Boss
+You're the Reason I'm Living
+You're Time Hasn't Come Yet, Baby
+You've Lost That Lovin' Feelin'|You've Lost That Loving Feeling|You've Lost That Lovin' Feeling
+You've Lost That Lovin' Feelin 1
+You've Lost That Lovin' Feelin 2
+アイ・ニード・ユア・ラヴ・トゥナイト
+サスピシャス・マインド
+ハウンド・ドッグ
+ハートブレイク・ホテル
+ラバーネッキン
+ラブ・ミー・テンダー
+好きにならずにいられない
+悲しき悪魔
+本命はおまえだ

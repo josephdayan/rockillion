@@ -1,0 +1,259 @@
+prompt: Name an album by Elton John or Billy Joel.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Goodbye Yellow Brick Road|Goodbye Yellow Brick Road (40th Anniversary Celebration / Super Deluxe)
+Empty Sky
+Elton John|Elton John (La grande storia del rock)|Elton John - Live in Anaheim (November 2nd, 1980) - Mike Millard Masters|Elton John / John Lennon|Elton John: Live at BBC, 8 December 1971
+Honky Château
+Madman Across the Water
+Captain Fantastic and the Brown Dirt Cowboy|Captain Fantastic and the Brown Dirt Cowboy (50th Anniversary Edition)
+[2]
+Tumbleweed Connection|Tumbleweed Collection
+Blue Moves
+Caribou
+Don't Shoot Me I'm Only the Piano Player
+21 at 33
+Jump Up!
+Rock of the Westies
+The Stranger
+A Single Man
+Ice on Fire
+The One
+Too Low for Zero
+[3]
+Made in England
+The Fox
+52nd Street
+Peachtree Road
+Songs From the West Coast
+The Big Picture
+An Innocent Man|An Innocent Man / River of Dreams
+Glass Houses
+Leather Jackets
+The Diving Board
+Piano Man|Piano Man: The Very Best of Billy Joel
+The Captain & The Kid
+Wonderful Crazy Night
+Duets
+Here and There
+River of Dreams
+Streetlife Serenade|Streetlife Serenade / 52nd Street
+The Nylon Curtain
+Turnstiles
+The Union
+"Friends" Original Soundtrack Recording
+17-11-70|Live 17-11-70|Elton John 11-17-70
+Greatest Hits
+Storm Front
+The Bridge
+Live in Australia|Elton John Live in Australia
+Концерт|Kohuept|A Matter of Trust: The Bridge to Russia|A Matter of Trust (The Bridge to Russia: The Music)
+Elton John's Greatest Hits, Volume II|Elton John's Greatest Hits
+Greatest Hits 1970-2002|Greatest Hits 1970-2002 (disc 1)|Greatest Hits: One Night Only|One Night Only: The Greatest Hits|One Night Only|One Night Only: The Valentine Sampler|The Greatest Hits 1970-2002
+Songs in the Attic
+[5]
+Cold Spring Harbor|Cold Spring Harbour
+[4]
+12 Gardens Live
+2000 Years: The Millennium Concert|2000 Years: The Millenium Concert|2000 Years
+5 Classic Albums: 1970-1973|5 Classic Albums
+50 Years of the Piano Man
+A Arte De Elton John
+A Single Man in Moscow
+A Very Special Collection
+Aida|Aida (Original Broadway Cast Recording)|Aida: De Broadway Hit Musical
+Alternate Madman Across the Water
+And So It Goes
+Apple Music Live
+Ballads
+Before the Fame
+Best
+Best of
+Biggest
+Billboard Hits U.S.A.
+Billy Elliot|Billy Elliot (2006-07-18 London cast)|Billy Elliot (2006-07-22 London cast)
+Billy Joel
+Billy Joel & James Taylor
+Billy Joel Sings|Further Than Heaven
+Billy Joel Souvenir
+Billy The Demo
+Breaking Hearts
+Candle in the Wind
+Chartbusters Go Pop!!
+Christmas Party 1974
+Classic Elton John
+Closet Keepers
+Cold Heart Sacrifice|Cold Heart Sacrifice (RAY ISAAC remix)
+Collected Additional Masters
+Complete Live South Bend 1972
+Concertstück|1972-02-05: Royal Festival Hall, London, UK
+Cotton Fields - 16 Legendary Covers From 1969/70|The Legendary Covers Album|16 Legendary Covers as Sung by Elton John
+Der König der Löwen
+Diamond - The Best|Diamond
+Diamonds
+Dick James Demos, Volume 1|Dick James Demos|Dick James Demos, Volume 2
+Dream Ticket
+Early Sessions - Lost BBC & Live|Early Sessions
+El Rey León|El Rey León (El Ícono De Broadway)
+Elton 60: Live at Madison Square Garden|Elton 60
+Elton For Gianni
+Elton John 1968 - Nick Drake Session / Best of DJM Demos|Elton John 1968
+Elton John 1998 World Tour
+Elton John & Tim Rice's Aida: The Demos|Elton John & Tim Rice's Aida
+Elton John's Gold
+Face to Face 2002
+Face to Face Live in Columbia 2003
+Face to Face Live in Japan 1998|Face to Face|The Piano Men: Live in Tokyo
+Face to Face Live in Vancouver 2001
+Fantasies & Delusions
+Five Live
+Flip It Over
+Golden Ballads
+Good Morning to the Night
+Goodbye Yellow Brick Road + Don't Shoot Me I'm Only the Piano Player|Goodbye Yellow Brick Road / Don't Shoot Me I'm Only the Piano Player
+Greatest Hits 1976-1986
+Greatest Hits, Volume I & Volume II
+Greatest Hits, Volume III
+Greatest Hits, Volume III: 1979-1987
+Hammersmith Odeon December 22nd, 1973|Rudolph The Red Nosed Reindeer
+Hognuts Blues And Other Obscurities
+Holidays
+Honkey Cat Live
+Honky Cat
+In Concert
+In Memory
+Interview with Billy Joel
+It's Still Rock & Roll to Me, Vol. 2|It's Still Rock & Roll to Me
+Japanese Singles Collection: Greatest Hits|Japanese Singles Collection
+Jewel Box|Jewel Box (And This Is Me...)
+Król lew
+Lady Samantha
+Le Roi Lion|Le Roi Lion - Musical
+Legendary Covers as Sung by Elton John
+Legendary Covers Sung by Elton John
+Leijonakuningas
+Lejonkungen|The Lion King: Special Edition Original Soundtrack (Swedish Version)
+Lestat|Lestat - The Demo Recordings
+Live 1975-09-29 - San Diego, CA|Live 1975-09-29
+Live 2009 Amneville
+Live 2009 Nantes|2009-09-24: Nantes, France
+Live! 28th November 1974|1974-11-28: Madison Square Garden, New York, USA|Live at Madison Square Garden: 28th November 1974
+Live at Carnegie Hall
+Live at Shea Stadium: The Concert|Live at Shea Stadium
+Live at The Bottom Line
+Live at The Fillmore West 11-12-70
+Live at The Great American Music Hall, 1975
+Live at The Ritz
+Live at the Shaw Theatre London 1972
+Live at Yankee Stadium
+Live From Madison Square Garden
+Live From Moscow
+Live from the River of Dreams Tour '93-'94
+Live in Concert
+Live in Edinburgh, Scotland 1976
+Live in Las Vegas 1999
+Live in Verona: 7th July 2009|Live in Verona
+Live on Air
+Live: "River of Dreams" Tour USA 1994
+Live Syracuse / NY. 1990 Volume Two|Live Syracuse
+Live Through the Years
+Live USA
+Live USA 1990/93
+Love Songs
+Lucy in the Sky
+Madman Shakes Tokyo!|Tokyo 1971|First Visit 1971
+Memories
+Milestones
+Moods
+Movin' Out|Movin' Out (Original Broadway Cast)
+Music Box
+My Lives
+Narratives
+Never Too Late: Soundtrack to the Disney+ Documentary|Never Too Late|Never Too Late: The Deeper Cuts
+New York City Serenade
+Night After Day|The Early Billy Joel Collection
+O Rei Leão
+Ol' Pink Eyes Is Back
+Opus Collection
+Original Album Classics
+Philadelphia '72
+Piano Demos 1968-1970
+Places
+Positiva Presents: Elton John - The Remixes|Positiva Presents
+Rare Masters
+Rebels
+Red Spectacles|Red Spectables
+Reg Dwight's Piano Goes Pop
+Reg Strikes Back
+Regimental Sgt. Zippo
+Remastered
+Remixed
+Retold, Volume 1: The Bridge to 52nd Street|Retold|Retold, Volume 2: The Piano Man From the Harbor
+River of Live
+Rocket Man: The Definitive Hits|Just Like Belgium|Rocket Man: Number Ones
+'Rocketman' Celebration Songs Sung By Elton John
+Rocketman: Music From the Motion Picture|Rocketman
+Sacrifice: Live at Foxboro, Massachusetts, USA 6/9/93|Sacrifice
+Saturday Sun Sessions
+Selections From Rare Masters and the Elton John Collection
+Sherlock Gnomes|Sherlock Gnomes (Music from the Motion Picture)
+She's Always a Woman: Love Songs|She's Always a Woman
+She's Got a Way: Love Songs|She's Got a Way
+Sigma
+Sleeping With the Past
+Songbook|Song Book
+Souvenir
+Souvenir, The Ultimate Collection
+Strangers on 52nd Street
+Super Stars Best Collection
+That's Not Her Style|That's Not Her Style (The Storm Front Tour CD)
+The 100th: Live At Madison Square Garden|The 100th|The 100th: Live At Madison Square Garden (The Complete Concert)
+The Album
+The Best of Elton John
+The Broadcast Collection 1968 - 1988|The Broadcast Collection 1968
+The Collection
+The Complete Albums Collection
+The Complete Hits Collection: 1973-1997|The Complete Hits Collection
+The Complete Thom Bell Sessions
+The Devil Wears Prada: A New Musical|The Devil Wears Prada
+The Early Years - BBC Studios, London, 1970|The Early Years|Early Years, Volume 2
+The Elton John 'Live' Collection
+The Essential Billy Joel
+The Final Night
+The Harbor Sessions
+The History of Rock, Volume Nineteen|The History of Rock
+The Hits
+The Lion King: Het Nederlandse cast album|The Lion King|The Lion King: Nederlands Castalbum
+The Lockdown Sessions|The Lockdown Sessions (Christmas Edition)
+The Many Faces of Elton John
+The Million Dollar Piano
+The Muse
+The New Collection
+The Red Piano|The Red Piano: Live In Caesar|The Red Piano: Live in Barcelona 20.10.2009
+The Road to El Dorado|The Road To El Dorado (Complete Edition)
+The Rock Collection: Elton John|The Rock Collection
+The Story of Pop
+The Stranger 30th Anniversary Edition Radio Sampler
+The Stranger & An Innocent Man
+The Stranger Live
+The Superior Sound of Elton John: 1970-1975|The Superior Sound of Elton John
+The Sweet Suggestions of the Pink Moon
+The Thom Bell Sessions
+The Ultimate Collection|The Golden Essentials
+The Unsurpassed Dick James Demos, Volume 3|The Unsurpassed Dick James Demos
+The Very Best of Elton John|The Very Best of Elton John, Part 2
+The Very Best of Magic Elton John
+The Vinyl Collection Vol. 1|The Vinyl Collection
+To Be Continued...
+Unlicensed Live|Concert Series Live
+Victim of Love
+Visa Gold Presents
+We Didn't Start the Fire
+West Coast Songs
+Who Believes in Angels?
+Your Song
+Your Songs|Your Songs: Die große Edition seiner romantischen Welthits
+Элтон Джон / Ансамбль "Дип Перпл"|Элтон Джон

@@ -1,0 +1,16 @@
+prompt: Name a song on Hybrid Theory, Meteora or Toxicity.
+note: Linkin Park 2000, Linkin Park 2003, System of a Down 2001.
+kind: title
+group: songs
+source: original track listings
+rejects: What I've Done; New Divide; B.Y.O.B.; Lonely Day; Hypnotize; Sugar; Burn It Down; Bleed It Out; Shadow of the Day; Leave Out All the Rest; My December; Spiders; Freak on a Leash
+[1]
+In the End; Numb; Chop Suey!; Toxicity; Crawling
+[2]
+One Step Closer; Faint; Papercut; Somewhere I Belong; Aerials; Breaking the Habit; Prison Song
+[3]
+Runaway; By Myself; Points of Authority; A Place for My Head; Forgotten; Pushing Me Away; With You; Lying From You; Don't Stay; From the Inside; Easier to Run; Hit the Floor; Figure.09|Figure 09; Session; Needles; Deer Dance; Forest; ATWA|A.T.W.A.; Psycho; Science; Bounce
+[4]
+Cure for the Itch; Foreword; Nobody's Listening; Jet Pilot; X; Shimmy
+[5]
+Arto

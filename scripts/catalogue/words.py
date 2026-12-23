@@ -88,7 +88,7 @@ MARCH_MAY = r"(?:\bin (?:march|may)\b|\b(?:march|may) (?:\d+|(?:the )?(?:first|\
 
 ROCK_WORDS = bag("roque rock rocks rocked rocker rockers rockin rocking rockabilly rockaway rock'n'roll rockn rocknroll punkrock hardrock rockstar rockstars rockaholic")
 
-WOMEN = bag("""windy valleri sharona aubrey abby abigail ada adela adele adelaide adriana adrienne agatha agnes aileen aisha alana alejandra alessandra alexa alexandra alexis alice alicia alina alison allison alma althea alyssa amanda amber amelia amy ana anabelle anastasia andrea angela angelica angelina angeline
+WOMEN = bag("""lulu windy valleri sharona aubrey abby abigail ada adela adele adelaide adriana adrienne agatha agnes aileen aisha alana alejandra alessandra alexa alexandra alexis alice alicia alina alison allison alma althea alyssa amanda amber amelia amy ana anabelle anastasia andrea angela angelica angelina angeline
 angie anita anja anna annabel annabelle anne annette annie antoinette antonia apollonia april ariel arlene ashley astrid athena audrey aurora ava barbara barbarella beatrice beatriz becky belinda bella bernadette bertha beryl bess bessie beth betsy bettie betty beverly bianca billie blanche bobbie
 bonnie brandi brandy brenda bridget brigitte britney brittany caitlin camila camilla candace candice candida candy cara carla carly carmela carmelita carmen carol carola carole carolina caroline carolyn carrie cassandra cassie cassidy catalina caterina catherine cathy cecilia celeste celia celine chantal
 charlene charlotte charlotte's chelsea cheryl chloe chloë chrissie christie christina christine cindy claire clara clarice clarissa claudette claudia clementine cleo cleopatra colette colleen connie constance cora cordelia corinna corinne corrina cristina cynthia daisy dana danielle daniela daphne darlene dawn
@@ -113,7 +113,7 @@ class Twist:
 
     TOKEN = re.compile(r"[^\W_]+(?:['’][^\W_]+)*")
 
-    def __init__(self, words, parts=(), extra=(), also=None, ends=True, start=()):
+    def __init__(self, words, parts=(), extra=(), also=None, ends=True, start=(), phrases=()):
         keep = lambda ws: {w for w in ws if not w.endswith("-")}
         self.words = keep(words) | keep(extra)
         self.parts = tuple(keep(parts))
@@ -121,9 +121,14 @@ class Twist:
         self.parts += tuple(start)
         self.never = {w[:-1] for w in extra if w.endswith("-")}
         self.also = re.compile(also, re.I) if also else None
+        self.phrases = {p for p in phrases if " " in p}
+        self.words |= {p for p in phrases if " " not in p}
 
     def hit(self, name):
-        for t in self.TOKEN.findall(name.lower().replace("’", "'")):
+        tokens = self.TOKEN.findall(name.lower().replace("’", "'"))
+        if self.phrases and any(" ".join(tokens[i:j]) in self.phrases for i in range(len(tokens) - 1) for j in range(i + 2, min(i + 5, len(tokens) + 1))):
+            return True
+        for t in tokens:
             if t in self.words or (t.endswith("'s") and t[:-2] in self.words):
                 return True
             if self.parts and t not in self.never and (t.startswith(self.parts) or (self.ends and t.endswith(self.ends))):

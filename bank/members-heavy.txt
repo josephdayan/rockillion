@@ -1,0 +1,85 @@
+prompt: Name a past or present member of Black Sabbath, Iron Maiden or Judas Priest.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Ozzy Osbourne|John Michael Osbourne|Osbourne, Ozzy|Ozzy|John Osbourne|Ozzy Osborne|Ozzy Ozborne|Ozzy Ozbourne
+Ronnie James Dio|Ronald Padavona|R. Padavona|Ronald James Padavona|Ronie James Dio
+Bruce Dickinson|Dickinson, Bruce|Dickinson|Bruce Dickenson|Paul Bruce Dickinson|Bruce Paul Dickinson
+Tony Iommi|Anthony Iommi|Frank F. Iommi|Frank Iommi|Anthony Frank Iommi|Iommi
+Ian Gillan|Ian Gilian|Ian Gillian
+Steve Harris|Stephen Percy "Steve" Harris|Stephen Percy Harris|British Lion
+Rob Halford|THUR HALFORD ROBERT JOHN AR|Robert Halford|Robert John Arthur Halford
+[2]
+Geezer Butler|Terrence Butler|Terence Butler|Terry Butler|Terence Michael Joseph Butler
+Adrian Smith|Adrian Frederick Smith
+Dave Murray|David Michael Murray
+Janick Gers
+Nicko McBrain
+Bill Ward|William T. Ward|W. Ward|W.T. Ward|William E. Ward|William Ward|William Thomas Ward
+Glenn Hughes|Flenn Hughes|Funk Man|Glen Hughes|Glenn William Hughes
+Cozy Powell|Crazy Powell
+Glenn Tipton|Glenn Raymond Tipton
+Paul Di'Anno
+Kenneth Downing|KK Downing|K. K. Downing
+[3]
+Clive Burr
+Eric Singer|Eric Doyle Mensinger|Eric Lee Singer
+Ian Hill
+Scott Travis|Mark Scott Travis
+Blaze Bayley|Blaze Bailey|Bayley Alexander Cooke
+Richie Faulkner
+Simon Phillips
+Tim "Ripper" Owens|Timothy Steven Owens
+Bev Bevan|Beverley Bevan
+Tony Martin|Anthony Philip Harford
+Dennis Stratton|Lead Vocal Dennis Stratton ex Iron Maiden
+Geoff Nicholls|Geoffrey James Nicholls
+Neil Murray
+Paul Day|Paul Mario Day
+Bob Daisley|Robert John Daisley|Robert "Bob" Daisley|Daisley Robert John
+Doug Sampson
+Mike Bordin|Mike "Puffy" Bordin
+Ray Gillen
+Dave Holland|David Holland
+Al Atkins|Alan Atkins|Allan John Atkins
+Terry Chimes|Tory Crimes
+Bob Rondinelli|Robert Rondinelli|Bobby Rondinelli|Bobby Rondenelli
+[5]
+Vinny Appice|Vincent Appice|Vinnie Appice
+[4]
+Adam Wakeman
+Alan Moore
+Andy Sneap
+Bob Sawyer|Bobby "Angelo" Sawyer|Robert Sawyer
+Bruno Stapenhill
+Chris Campbell|Chris "Congo" Campbell
+Dave Sullivan
+Dave Walker
+Davey Rimmer|Dave Rimmer|David Rimmer
+David Donato
+David Spitz|Dave Spitz|The Beast
+Dennis Wilcock
+Don Airey|Don Airy|Donald Smith Airey
+Ernie Chataway
+Gerald Woodruffe|Gerald Woodroffe|Jezz Woodroffe
+Gordon Copley
+Jo Burt
+John Ellis
+John Hinch|John Frederick Hinch
+John Partridge
+Laurence Cottle|Lol Cottle|Lawrence Cottle
+Les Binks|BINKS LESLIE JAMES|L. Binks
+Michael Kenney|Michael "Count" Kenney
+Paul Cairns
+Paul Todd
+Ron Keel|Ronnie Lee Keel|Rynia Lee Keel, Jr.
+Ron "Rebel" Matthews
+Simon Dawson
+Terry Rance
+Terry Wapram
+Thunderstick
+Tommy Clufetos
+Tony Moore|Tony Hustings-Moore
+Tony Parsons

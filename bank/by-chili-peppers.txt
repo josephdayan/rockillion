@@ -1,0 +1,464 @@
+prompt: Name a song by Red Hot Chili Peppers.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Give It Away|Give It Away (in progress)
+Californication|Californication (master)
+Scar Tissue
+By the Way|By the Way (René Amesz & Peter Gelderbloms Booty)|By the Way (Waiing For)
+Otherside|Other Side|Otherside (master)
+Can't Stop|Can't Stop (Eskei83 DnB bootleg)|Can't Stop (RIOT twerkout)
+Under the Bridge
+Snow|Snow ((Hey Oh))
+[2]
+Suck My Kiss
+Me and My Friends|Men and My Friends
+Around the World
+If You Have to Ask|If You Had to Ask|If You Have to Ask Me
+Dani California
+Knock Me Down|Knock Me Down (cuts out)|Knock Me Down (fades out)
+Aeroplane|Aeroplane (Ausschnitt)
+Parallel Universe|Parallel Universe (new master)
+Warped
+My Friends
+The Adventures of Rain Dance Maggie
+The Zephyr Song
+Tell Me Baby
+Road Trippin'|Road Trippin' (without strings)
+Universally Speaking
+Higher Ground|Higher Ground (Pearly 12″)|Higher Ground (Steve Wonder)
+Get Up and Jump
+Monarchy of Roses
+[3]
+Coffee Shop
+Dark Necessities
+Fight Like a Brave|Fight Like a Brave (cuts in)
+Fortune Faded
+Jungle Man
+Blood Sugar Sex Magik|Blood Sugar Sex Magic
+Hollywood|Hollywood (Africa)
+Look Around
+Behind the Sun|Behind the Sun (tease)
+True Men Don't Kill Coyotes
+I Could Have Lied
+Stone Cold Bush|Stone Cold Bus
+Right on Time|Right on Time (abandoned)
+My Lovely Man|My Lovely Man (tease)
+Crosstown Traffic|Crosstown Traffic (Jimi Hendrix)
+Nobody Weird Like Me|Nobody Weird Like Me (continued)
+Hump de Bump
+Funky Crime|Funky Crimes
+Desecration Smile
+Taste the Pain
+Suffragette City
+Love Trilogy
+Bullet Proof|Bulletproof
+Dosed|Dosed (tease)
+Backwoods|Backwoods (cuts in)
+Pea
+Catholic School Girls Rule
+Magic Johnson
+Don't Forget Me
+Shallow Be Thy Game
+Out in L.A.|Out in L.A (cuts in)
+The Power of Equality|Power of Equality
+Blackeyed Blonde|Black Eyed Blonde|Blackeyed Blone
+Castles Made of Sand
+Fire
+Walkabout
+Nevermind|Never Mind
+Subway to Venus
+Easily|Easily (master)
+Green Heaven|Green Heaven (aborted)|Green Heaven (cuts out)
+Organic Anti-Beat Box Band|Anti Organic Beat Box Band|Organic Anti-Beatbox Band|Organic Anti-Bet Box Band|The Organic Anti-Beat Box Band
+Sir Psycho Sexy
+Brendan's Death Song
+Did I Let You Know
+Charlie
+[5]
+Soul to Squeeze|Soul to Squezze
+[4]
+21st Century|21st Centurya
+A Certain Someone
+A Love Letter to the History of Rock 'n' Roll
+A Monstrously Large Rock Record
+A Teenager in Love|Teenager in Love
+(After Hours)
+Afterlife
+American Ghost Dance
+Anarchy in the U.K.|Anarchy in the U.K (Flea)|Anarchy in the U.K. (Sex Pistols)
+Andaman & Nicobar
+Animal Bar
+Annie Wants a Baby
+Answering Machine
+Apache Rose Peacock
+Aquatic Mouth Dance
+Atomic Dog|Atomic Dog (George Clinton)
+Baby Appeal
+Baby Appeal - You Always Sing the Same
+Backwoods *Cuts*
+Bag of Grins
+Bastards of Light
+Battle Ship|Battleship
+Bella
+Bemsha Swing (tease)|Bemsha Swing
+Beverly Hills
+Bicycle Song|Bicycle Song (tease)
+Black Cross
+Black Summer
+Blitzkrieg Bop
+Blues for Meister
+Boatman
+Bob
+Body of Water
+Boyz-N-The-Hood
+Brandy
+Brave From Afar
+Breaking the Girl
+Buckle Down
+Bunker Hill
+By the Way *cuts out*
+By the Way vs. Toys (Dashup)|By the Way vs. Toys
+Cabron
+Carry Me Home
+Catch My Death
+Chad Drum
+Circle of the Noose
+C'mon Girl
+Cold Sweat (jam)|Cold Sweat
+Coltrane (The Zephyr Song)|Coltrane
+Come as You Are
+Copperbelly
+Cosmic Slop|Cosmic Slop (tease)
+Dance, Dance, Dance
+Dazed and Confused
+Death of a Martian
+Deck the Halls
+Deep Kick
+Detroit
+Dirt
+Do What I Wanna Do
+Doing Your Own Stunts
+Dr. Frankenstein
+Dr. Funkenstein
+Dreams of a Samurai
+Drone (This Is the Place)|Drone
+Dum Chuck a Willie
+Dum Chucka Willie
+Eddie
+Emit Remmus
+Encore
+Epic (Venice Queen)|Epic
+Eskimo
+Especially in Michigan
+Ethiopia
+Even You Brutus?
+Everybody Knows This Is Nowhere
+F. U.|F.U.
+Factory of Faith
+Fake as Fu@k
+Fall Water
+Falling Into Grace
+Fat Dance
+Feasting on the Flowers
+Fela's Cock
+Flash Light (Tease)|Flash Light
+Flea Fly
+Flea's Trumpet Treated by John
+For Emily, Whenever I May Find Her|For Emily, Whenever I May Find Her (John)
+For Emily, Wherever I May Find He
+For Emily, Wherever I May Find Her
+For the Thrashers
+Fox on the Run
+Foxy Lady
+Freaky Styley
+Fuck You
+Full Concert
+Funky Monks
+Funny Face
+Get on Top
+Get Up and Dance
+Get Up Stand Up|Get Up, Stand Up (tease)
+Give a Away
+Go Robot
+Goldmine
+Gong Li
+Good Time Boys
+Goodbye Angels
+Goodbye Hooray
+Grand Pappy Du Plenty
+Green Acres Theme
+Growing Into Consummate Songwriters
+Hanalei
+Handful
+Happiness Loves Company
+Happy Birthday
+Hard to Concentrate
+Havana Affair|Havanna Affair
+Heart of Gold
+Hello Everybody
+Here Ever After
+Hey
+Hey Joe|Hey Joe (tease)
+Hometown Gypsy
+How Can I Tell You
+How Deep Is Your Love? (John)|How Deep Is Your Love?
+How It Ends
+How Many Baby Kangaroos Can Fit in a Teaspoon
+How Strong
+How Strong Is My Love
+I Could Die for You
+I Feel Love
+I Found Out
+I Get Around
+I Just Wanna Have Something to Do
+I Just Want Something to Do
+I Like Dirt
+I Wanna Be Your Dog
+I Would Die (I Could Die for You)|I Would Die
+If
+If You Got Funky...
+If You Have to Ask, Hardcore Jollies
+If You Have To Ask-Stone Cold Bush
+If You Want Me to Stay
+I'll Be Your Domino
+I'm a Little Bee
+I'm Gettin' Money
+I'm in the Mood for Love
+I'm So Tired
+In Love Dying
+In the Snow
+Inca Roads (John)|Inca Roads
+Instrumental #1
+Instrumental #2
+(interlude)
+Intrumental #2
+It Felt Like It Meant Something
+It's Everything
+It's Only Natural
+iTunes Originals
+Jam 1
+Jam 2
+Jam 3
+Jam 4
+Jean-Pierre (Tease)|Jean-Pierre
+Joe
+John, John
+John Treats Fleas Horn
+Johnny, Kick a Hole in the Sky
+Kaly
+King of Pank
+La La La La La La La La
+Last Real Nigga Out the Bridge
+Lately
+Let 'Em Cry
+Let the Good Times Roll
+Let's Make Evil
+Leverage of Space
+Little Miss Lover
+Locomotion - We Got New Job, Load!
+Long Progression
+Lotta Love
+Love of Your Life
+Love Rollercoaster
+Lovin' and Touchin'|Loving and Touching
+Lyon 6.6.06
+Lyrics for 38 Songs Is No Joke
+Magic Johnson Tease
+Magpies on Fire
+Make You Feel Better
+Mammy Where's Daddy
+Maybe|Maybe (John)
+Me and My Friends My Mind
+Meet Me at the Corner
+Melancholy Mechanics
+Mellowship Slinky in B major
+Mercy Mercy
+Midnight
+Million Miles of Water
+Millionaires Against Hunger
+Mini-Epic
+Minor Thing
+Mommasan
+Mommy, Where's Daddy?|Mommy Where Is Daddy
+Mummy, Where Is Daddy?
+Mummy, Where's Daddy
+Music in My Aeroplane
+My Cigarette
+My Michelle
+My Otherside|My Otherside (Benny Benassi rmx)
+Naked in the Rain
+Nerve Flip
+Nervous Breakdown
+Never Is a Long Time
+New Wave|New Wave (Rivers of Avalon)
+No Chump Love Sucker
+No Head No Backstage Pass
+Nobody
+Not the One
+Nothing to Lose
+O.D.'D in Denver
+On Broadway
+On Mercury
+One Big Mob
+One Hot Minute
+One Way Traffic
+Open/Close
+Opening|An Opening
+Orange Claw Hammer
+Organic Anti Beat Box
+Out of L.A.
+Out of Range
+Outer Space
+Over Funk
+Party on Your Pussy|Party on Yur Pussy
+Peace and Love
+Permutation
+Pink as Floyd
+Plate of Brown
+Please Don't Go
+Police Helicopter|Police Helicopter (tease)
+Police Station
+Politician (Mini rap)|Politician
+Poptones
+Porcelain
+Porcelain Alice
+Poster Child
+Pot Sharing Tots (Flea) Suck My Kiss|Pot Sharing Tots Suck My Kiss
+Power & Life & Purpose
+Pretty Little Ditty
+PSA
+Punk Rock Classic
+Punk Rock Classics
+Purple Stain|Purple Stain (master)
+Push the Sky Away
+Pussy Baby
+Pussy You Sure Look Good to Me
+Quixoticelixer
+Reach Out
+Readymade
+Red Hot Chili Peppers chat to Jools Holland
+Red Hot Mama
+Red Tape
+Right On
+Rivers of Avalon
+Rock & Roll
+Rock Out
+Rolling Sly Stone
+Roulette
+Runaway
+Salute to Kareem
+Save the Population
+Save This Lady
+Savior|Savior (master)
+Search and Destroy
+Second Another Head
+Sex Rap|Sex Rap (jam)
+Sexy Mexican Maid
+She Looks to Me
+She Said
+She's a Lover
+She's Only 18
+Shit
+Shoot Me a Smile
+Show Me Your Soul
+Sick Love
+Sikamikanico
+Sikiamikanico
+Skinny Sweaty Man
+Slow Cheetah
+Slowly Deeply
+So Much I
+Someone
+Sometimes You Just Know That It's It
+Song That Made Us What We Are Today
+Soul Train
+Sound and Vision
+Special Secret Song Inside
+Stadium Arcadium
+Standing on the Verge of Getting it On
+Stone Club Bush
+Storm in a Teacup
+Stranded
+Strange Man
+Strangers
+Stretch You Out
+Strip My Mind
+Subterranean Homesick Blues|Subteranean Homesilk Blues|Subterranian Homesick Blues
+Sugar Sugar
+Sunday Bloody Sunday
+Superstar/Blood Sugar Sex Magic/Magic Johnson
+Sweet Home Alabama|Sweet Home Alabama (tease)
+Take Me to the Land of D. Boone
+Tangelo
+Taste the Pain Back in Black
+Tear
+Tearjerker
+Tellin' a Lie
+Thank You (Falettinme Be Mice Elf Agin) (tease)|Thank You
+The Brothers Cup
+The Drummer
+The Getaway
+The Great Apes
+The Greeting Song
+The Heavy Wing
+The Hunter
+(The Jam)
+The Longest Wave
+The Needle And The Damage Done|The Needle and the Damage Done (Flea)
+The Righteous & the Wicked
+The Shape I'm Takin'
+The Sunset Sleeps
+Theme From "Rocky" - Get Up Stand Up
+These Are Not My Dreams of Bunker Hill
+These Are the Ways
+They're Red Hot
+Thirty Dirty Birds
+This Is the Kitt
+This Is the Place
+This Ticonderoga
+This Velvet Glove|The Velvet Glove
+Throw Away (Throw Away Your Television)|Throw Away
+Throw Away Your Television
+Throw Away Your Television/Don't You Ever Leave
+Time
+Tiny Dancer
+Tippa My Tongue
+Torture Me
+Transcending
+Trouble in the Pub
+True Man Don't Kill the Coyotes
+Turn It Again
+UND3R TH3 BR1DGE (THIRTYONETWENTYFIVE RMX)|UND3R TH3 BR1DGE
+Until Then (Josh solo)|Until Then
+Usually Just a T Shirt #3
+Venice Queen|Venice Queen (1)|Venice Queen (2)
+Veronica
+Victorian Machinery
+Waiting For
+Waiting Room
+Walkin' on Down the Road
+Wannabe
+Warlocks
+Warm Tape
+We Believe
+We Got the Neutron Bomb
+We Turn Red
+Wet Sand
+What Is Soul?|What Is Soul? (jam)
+What It Is|What It Is (Nina's Song)
+Whatchu Thinkin'
+Whatever We Want
+White Braids & Pillow Chair
+Why Don't You Love Me
+Working With Rick Rubin
+Yertle the Turtle
+Yertle Trilogy
+You Always Sing the Same
+You Just Rocked With Your Brothers
+Your Eyes Girl
+Your Pussy's Glued to a Building on Fire
+You're Gonna Get Yours/Give It Away
+Zappa-Funky Crime

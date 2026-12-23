@@ -1,0 +1,16 @@
+prompt: Name a track on The Dark Side of the Moon, Wish You Were Here or The Wall.
+note: Pink Floyd, 1973, 1975 and 1979.
+kind: title
+group: songs
+source: original track listings
+rejects: Learning to Fly; Astronomy Domine; Echoes; See Emily Play; Arnold Layne; Dogs; High Hopes; One of These Days; Pigs on the Wing; Fearless; Sheep
+[1]
+Another Brick in the Wall|Another Brick in the Wall (Part 2)|Another Brick in the Wall, Pt. 1|Another Brick in the Wall, Pt. 3|We Don't Need No Education; Wish You Were Here; Money; Comfortably Numb; Time
+[2]
+Shine On You Crazy Diamond|Shine On You Crazy Diamond (Parts I-V); Hey You; Mother; Us and Them; Breathe|Breathe (In the Air); Brain Damage; Have a Cigar; Run Like Hell; The Great Gig in the Sky
+[3]
+Eclipse; Welcome to the Machine; Goodbye Blue Sky; Young Lust; Nobody Home; Is There Anybody Out There?; Goodbye Cruel World; In the Flesh?|In the Flesh; The Trial; On the Run; Any Colour You Like|Any Color You Like; Speak to Me; One of My Turns
+[4]
+The Thin Ice; The Happiest Days of Our Lives; Empty Spaces; Don't Leave Me Now; Vera; Bring the Boys Back Home; Waiting for the Worms; Outside the Wall; The Show Must Go On
+[5]
+Stop

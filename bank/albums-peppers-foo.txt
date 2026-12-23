@@ -1,0 +1,257 @@
+prompt: Name an album by Red Hot Chili Peppers or Foo Fighters.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Californication
+Stadium Arcadium
+Blood Sugar Sex Magik|BSSM|Blood Sugar Sex Magic|Blood Sugar Sex Magic (live)|Blood.Sugar.Sex.Magic|Blood.Sugar.Sex.Magic (live)
+By the Way
+One Hot Minute
+Mother's Milk
+[2]
+The Red Hot Chili Peppers|Red Hot Chili Peppers|Red Hot Chili Peppers: Live at Woodstock|The Red Hot Chili Peppers / The Uplift Mofo Party Plan
+The Uplift Mofo Party Plan
+I'm With You
+Foo Fighters
+Wasting Light
+The Colour and the Shape|The Colour and the Shape... Of Things to Come
+The Getaway
+Echoes, Silence, Patience & Grace
+One by One
+There Is Nothing Left to Lose
+In Your Honor
+Unlimited Love
+[3]
+Concrete and Gold
+Sonic Highways
+Greatest Hits|Greatest Hits and Videos|Greatest Hits (2014 remaster)
+Medicine at Midnight
+The Abbey Road E.P.
+Live in Hyde Park
+Return of the Dream Canteen
+But Here We Are
+What Hits!? Best of Red Hot Chili Peppers
+Skin and Bones
+Out in L.A.
+Live Rare Remix Box
+Five Songs and a Cover
+Saint Cecilia EP
+Under the Covers: Essential Red Hot Chili Peppers|Under the Covers
+Your Favorite Toy
+Live at Slane Castle
+The Plasma Shaft
+Medium Rare
+Songs From the Laundry Room
+Let It Die
+Live at Wembley Stadium
+The Best of Red Hot Chili Peppers
+Everywhere But Home
+4 Dirty Birds|4 Dirty Birds (Live '92)
+Freakin' Out
+I'm Beside You|I'm Beside You (second try)
+Live in Paris
+Porno Zombie
+Sock-Cess
+[5]
+Freaky Styley|Freaky Styley (Expanded Edition / 2003 Remaster)
+[4]
+00020225
+00050525: Live in Roswell|Live at Roswell|00050525
+00070725: Live at Studio 606|00070725
+00111125: Live in London|00111125
+00950025
+00959525
+00979725
+00999925
+01020225
+01050525
+01070725
+01999925
+02050525
+10 Great Songs
+20 All the Best
+200% Best Hits
+Acoustic
+Aeroplane Mode|Aeroplane Mode (Live)
+Ahoy Rotterdam 1995
+All Over the World|All Over the World (live)
+Alternative Collection
+Always Blue Belgium '94
+An Evening With the Foo Fighters
+Anarchy|Anarchy (live)
+Anarchy in La|Anarchy in La (live)
+Are Playing Where??? Vol. I|Are Playing Where???|Are Playing Where??? Vol. II
+Argenfornication
+Around the World 1999|Around the World 1999 (Live)
+B-Sides
+B-Sides & Rarities
+Backward Hollywood|Backward Hollywood (live)
+Bare Necessities|Bare Necessities (live)
+Big Day Out - Day I|Big Day Out
+Black Eyed Blonde|Black Eyed Blonde (live)
+Bled Dry
+Brain Damage
+Brixton
+Bullet Proof|Bullet Proof (live)
+Castles Made of Sand
+CD Sampler
+Christmas Carols + Demos
+classic airwaves
+Compilations
+Covers, B-Sides & Rarities
+Deezer Sessions
+Denver, Colorado 10.16.17
+Devotion to Emotion
+Dirty Weekend
+DVD/EP
+Early Demos 1990-1994
+Erase the Pain|Erase the Pain (live)
+Fighting the 'N' Factor
+Foo Fighters Rough Mixes
+Foo Radio
+Fooking Great
+Foo's Call
+Frenzy
+Full Frontal
+Full On
+Funk Off
+Funky Crime|Funky Crime (live)
+Get the Funk Out
+Give It Away|Give It Away (live)
+Give It Away EP
+Greatest Hits Live on Air
+Greatest Songs
+Hey, Johnny Park: The Live Radio Collection|Hey, Johnny Park
+Hi-End Ultra X-Treme
+Higher Ground|Higher Ground (live)
+Holland 1991
+Hollywood Blood|Hollywood Blood (live)
+Hot
+Howling Wind
+If You Have to Ask|If You Have to Ask (live)
+I'm With You Europe|I'm With You Europe 2011
+I'm With You World Tour 2012-2013
+In America
+Indecent Exposure|Indecent Exposure (live 1994)
+iTunes Festival: London 2011|iTunes Festival
+JJJ Presents...R.H.C.P.
+Knock Me Down|Knock Me Down (live)
+Liquid Outer Space|Liquid Outer Space (Live 1986)
+Live
+Live 1991 Part One|Live 1991|Live 1991 Part One (live)
+Live 1995 Part One|Live 1995|Live 1995 Part One (live)
+Live at Big Day Out 2000
+Live at Big Day Out 2003|Live at Big Day Out 2003 (Gold Coast Soundboard)
+Live at Brixton Academy '95
+Live at Budokan
+Live at London Arena 2002|Live at London Arena 2002 (live)
+Live at Södra Teatern
+Live at the Chappel
+Live at the Wireless: 1998-10-02|Live at the Wireless|Live at the Wireless: 1998-10-02 (Melbourne Park, Melbourne, Australia)
+Live from London
+Live in Amsterdam 2000
+Live in Kawasaki 1990 Part One|Live in Kawasaki 1990|Live in Kawasaki 1990 Part One (live)
+Live in Lakewood, OH 21 Nov 89 - Remastered|Live in Lakewood, OH 21 Nov 89
+Live in Phoenix 1985
+Live in Santiago 1994|Live in Santiago 1994 (live)
+Live in Turin, Italy, 10/10/2016
+Live On the Radio 1996
+Live to Air
+Lollapalooza '92
+Lost Treasures
+Love Trilogy|Love Trilogy (live)|Love Trilogy: Live American Radio Sessions
+Low Live
+Malevolent Mob
+Me and My Friends|Me and My Friends (live)
+Melodic Flea Way
+Milan, Italy|Milan, Italy (Positive Magik - Black Magic)
+Million Dollar Demos
+Mine Is Yours and Yours Is Mine
+My Lovely Man|My Lovely Man (live)
+My Poor Brain
+Nevermind
+Next Year
+No Sonic Limits
+Nobody Weird Like Me|Nobody Weird Like Me (live)
+Off the Map
+On the Air
+Open Arms
+Organic Anti Beat Box Band|Organic Anti Beat Box Band (live)|Organic Anti Beat Box Band: Red Hot Chili Peppers and Special Guests
+Organic Minds|Organic Minds (live)
+Organic Soundball
+Outtakes and Demos 1985-1988
+Over the Bridge|Over the Bridge (live)
+Platinum Collection '99
+Pocketwatch Demos
+Portal to Another Dimension|Portal to Another Dimension (live)
+Power Flower Trouble Fruits
+Power of Equality
+Quilmes Rock Nights
+Radiokonzert Vom 28.02. In Köln
+Reading
+Reading '95 & Unreleased Demos
+Recorded Live in USA & Holland
+Red Hot Chili Peppers Live: Devotion to Emotion|Red Hot Chili Peppers Live
+Red Hot Chilli Peppers Anthology Vol. 1|Red Hot Chilli Peppers Anthology|Red Hot Chilli Peppers Anthology Vol. 2
+Reissues
+Resolve
+Retroactive|Retroactive (Live Radio Broadcast)
+Retrospective
+Rid of the Pain|Rid of the Pain (live)
+Road Trippin' Through Time
+Rock & Roll Hall of Fame Covers
+Rock in Rio
+Rockfornication
+Roswell Records Promo|Roswell Records Promo (MiniDisc)
+Santiago Serenade: Chile Broadcast 1999|Santiago Serenade
+Sharp n' Nasty
+Skin and Bones + Hyde Park
+Slap Happy
+Somersaults
+Soul to Squeeze: Non-Album Tracks|Soul to Squeeze|Soul to Squeeze: Non-Album Tracks (1987-1991)
+Stacked Actors|Stacked Actors (the live radio collection)
+Star for Station
+Stone Club Bush|Stone Club Bush (live)
+Stone Cold|Stone Cold (live)
+Subway to Venus|Subway to Venus (live)
+Suck My Kiss|Suck My Kiss (live)
+Summer Adventure
+Sweet Home San Diego
+The Broadcast Collection 1996 - 2000|The Broadcast Collection 1996
+The California Way|The California Way (live)
+The Demo Tape
+The EMI Years
+The Essential Foo Fighters
+The Garden
+The Little Box Of
+The Man Who Fell to Earth
+The Missing Pieces
+The One and Only
+The Originals
+The Psycho's House|The Psycho's House (live)
+The Speed I Drive|The Speed I Drive (live 1991)
+The Studio Album Collection 1991-2011
+The Very Best
+The Videos
+There Is Everything Left to Win
+Tokyo Tattoo
+Traffic|Traffic (Live)
+Tramps
+Transcendance|Transcendance (live)
+Transcending|Transcending (live)
+Transmission Impossible
+Tribe
+Tuneful Chaos
+U.F.O.O. Ecstasy
+Ultra Rare Trax Vol. 1|Ultra Rare Trax
+Under the Bridge
+Unpublished Songs
+Up Against!
+Up In Arms: Foo Fighters Recordings|Up In Arms
+Warped Sense of Reality|Warped Sense of Reality (live)
+We Will Rock You
+Welcome To Pussyland
+What Live Album !?
+Woodstock 99

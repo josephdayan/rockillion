@@ -1,0 +1,68 @@
+prompt: Name a past or present member of Jethro Tull, Emerson, Lake & Palmer, Kansas or Styx.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Tony Iommi|Anthony Iommi|Frank F. Iommi|Frank Iommi|Anthony Frank Iommi|Iommi
+Ian Anderson|Ian Scott Anderson|Jethro Tull's Ian Anderson
+Keith Emerson|Emerson
+Steve Morse|Steven J. Morse|Steve|Morse
+Greg Lake|Gregory Stuart Lake
+Carl Palmer|Carl Frederick Kendall Palmer
+Martin Barre
+[2]
+Eddie Jobson
+Jeffrey Hammond Hammond
+Dee Palmer|David Palmer|Dave Palmer
+Steve Walsh|Stephen Michael Walsh
+Barriemore Barlow
+Glenn Cornick|Len Barnard|Glenn Barnard
+John Evan
+John Glascock|John Glasscock|John Leadhen
+Tommy Shaw|Tommy Roland Shaw
+Clive Bunker
+Dave Pegg
+[3]
+Doane Perry
+Dave Mattacks
+Dennis DeYoung|D. Young|Robert Orin Charles Kilroy|Dennis De Young
+James Young|James Vincent Young
+Paul Burgess
+Gerry Conway
+Gowan|Lawrence Henry Gowan|Lawrence Gowan
+Kerry Livgren|Kerry Allen Livgren
+Maartin Allcock|Martin Allcock
+Phil Ehart|Phillip W. Ehart
+Andrew Giddings|Andy Giddings
+Billy Greer|William Paul Greer
+David Goodier
+Jonathan Noyce|John Noyce|Jonathan 'Bay-Boy' Noyce
+Richard Williams|Rich Williams
+Robby Steinhardt|Robert Eugene Steinhardt
+Chuck Panozzo
+David Ragsdale|David Lasater Ragsdale
+Peter-John Vettese|Pete Vitesse|Peter Vitessi|Vettese|Peter Vettese
+Ricky Phillips|Ricky Philips
+Tom Brislin
+John O'Hara
+[5]
+Mick Abrahams|Michael Timothy Abrahams
+[4]
+Anna Phoebe|Anna Phoebe McElligott
+Dave Hope
+David Manion
+Glen Burtnik|Glen Burtnick
+Greg Robert
+Joe Deninzon
+John Curulewski
+John Elefante
+John Panozzo
+Mark Craney|Mark Leo Craney
+Ronnie Platt|Ronald R. Platt
+Scott Bernard
+Scott Hammond
+Terence Gowan
+Todd Sucherman
+Tony Williams
+Zak Rizvi

@@ -1,0 +1,5059 @@
+prompt: Name a rock act from Spain or Portugal.
+note: Bands or solo artists.
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+rejects: The Beatles; Queen; The Doors; Elvis Presley; Bob Dylan; Freddie Mercury; The Rolling Stones; Avril Lavigne; Paramore; David Bowie; Lana Del Rey; Motörhead; Jimi Hendrix; John Lennon; Metallica; Pink Floyd; Lordi; Johnny Depp; Led Zeppelin; Linkin Park; Nirvana; U2; Iron Maiden; Elton John; Shakira; Red Hot Chili Peppers; Coldplay; Nightwish; AC/DC; Ozzy Osbourne; Paul McCartney; Ringo Starr; Bruce Springsteen; Frank Zappa; Black Sabbath; Green Day; Rammstein; The Who; Eric Clapton; Janis Joplin; Radiohead; Guns N' Roses; Deep Purple; Chuck Berry; Bon Jovi; KISS; George Harrison; MILEY; Aerosmith; Muse; Megadeth; Bryan Adams; Jim Morrison; Carpenters; Thirty Seconds to Mars; Chester Bennington; The Beach Boys; Sting; Pearl Jam; The Clash; Oasis; Phil Collins; Dire Straits; Judas Priest; Michael Jackson; Brian May; Alanis Morissette; The Cure; Neil Young; Scorpions; Nine Inch Nails; Alice Cooper; Joe Cocker; Eagles; Yoko Ono; Arctic Monkeys; System of a Down; Marilyn Manson; Duran Duran; Bono; Patti Smith; The Velvet Underground; David Gilmour; Korn; Sex Pistols; Genesis; Kate Bush; Fleetwood Mac; Ramones; James Hetfield; Alice in Chains; Victor Tsoi; Keith Richards; My Chemical Romance; Evanescence; Peter Gabriel; R.E.M.; Madonna; Slipknot; Lou Reed; Roger Waters; The Killers; Limp Bizkit; The Cranberries; Slayer; Rod Stewart; blink-182; Lenny Kravitz; Soundgarden; Foo Fighters; Blur; Iggy Pop; Jimmy Page; Courtney Love; Burzum; Robert Plant; Creedence Clearwater Revival; Maroon 5; Carlos Santana; Olivia Rodrigo; Sigur Rós; Yes; The Smiths; Syd Barrett; Joy Division; Bonnie Tyler; Buddy Holly; Def Leppard; Tool; Rage Against the Machine; Tori Amos; Lacuna Coil; Dream Theater; Deftones; The White Stripes; The Police; The Smashing Pumpkins; Simon & Garfunkel; John Cale; Prince; Franz Ferdinand; Blondie; Billy Joel; Måneskin; Jack Black; ABBA; Serj Tankian; Robbie Williams; Roy Orbison; Nickelback; The Offspring; Jon Bon Jovi; Sum 41; Sid Vicious; Sonic Youth; Avenged Sevenfold; Pantera; Cher; Weezer; Imagine Dragons; Bruce Dickinson; Selena Gomez; Anggun; Uriah Heep; Rush; The Kinks; Sinéad O'Connor; Pussy Riot; Valery Yakovlevich Leontiev; Lynyrd Skynyrd; Kino; The Strokes; Talking Heads; Jefferson Airplane; Apocalyptica; Sepultura; Tina Turner; Sabaton; John Mayer; Opeth; King Crimson; Dave Grohl; Jethro Tull; Mayhem; Roger Taylor; Helloween; Children of Bodom; Beck; Morrissey; Meat Loaf; Fall Out Boy; Lorde; Bring Me the Horizon; Dimmu Borgir; Chris Cornell; Gary Moore; twenty one pilots; HIM; Van Halen; Nina Hagen; ZZ Top; Disturbed; Europe; James Blunt; Hayley Williams; Florence + the Machine; Lars Ulrich; Chris Martin; Depeche Mode; Mick Jagger; Ronnie James Dio; Demi Lovato; Chris Rea; Anthrax; Billie Joe Armstrong; Stevie Nicks; Arcade Fire; Within Temptation; Queens of the Stone Age; Amy Lee; Grateful Dead; Zemfira; Jeff Beck; Toto; Faith No More; Placebo; Little Richard; Venom; Death; Slash; Elvis Costello; Kurt Cobain; Garbage; Billy Idol; PJ Harvey; Johnny Hallyday; Mark Knopfler; Manowar; Siouxsie and the Banshees; The Mars Volta; Snow Patrol; Jerry Lee Lewis; Kings of Leon; The Moody Blues; Pixies; Amy Macdonald; No Doubt; Tarja; Keane; Tokio Hotel; Cream; Björk; Bathory; New Order; Steven Tyler; Joe Satriani; The Rasmus; Tom Petty; Eddie Vedder; Katy Perry; Kirk Hammett; In Flames; Pete Townshend; Boston; Dark Tranquillity; Tame Impala; The Animals; Elliott Smith; Brian Wilson; Mötley Crüe; Cannibal Corpse; Electric Light Orchestra; Whitesnake; Dave Mustaine; Axl Rose; Amon Amarth; Yusuf Islam; Arch Enemy; Epica; Bullet for My Valentine; Dead Can Dance; Tears for Fears; Ian Gillan; Deborah Harry; My Bloody Valentine; X JAPAN; Rob Zombie; Art Garfunkel; MGMT; OneRepublic; Journey; Fiona Apple; Johnny Cash; Liam Gallagher; Noel Gallagher; Cocteau Twins; Edward Van Halen; Leonard Cohen; Bad Religion; Incubus; The Allman Brothers Band; Ewa Farna; Steve Vai; Panic! at the Disco; Jack White; Gary Numan; INXS; Supertramp; Papa Roach; Blind Guardian; Bauhaus; Melanie Martinez; Emerson, Lake & Palmer; Santana; Gojira; P!nk; Bryan Ferry; The Byrds; Manic Street Preachers; Joan Jett; Cradle of Filth; Mogwai; Behemoth; Kreator; BABYMETAL; Chicago; Nick Cave; John Lydon; Rainbow; 3 Doors Down; Porcupine Tree; Céline Dion; Yngwie Malmsteen; Accept; Darkthrone; David Coverdale; Anthony Kiedis; John Deacon; James Taylor; 5 Seconds of Summer; Status Quo; Beastie Boys; The Black Keys; Stratovarius; Audioslave; Sonata Arctica; Carcass; The Cardigans; Pat Benatar; One Direction; Foreigner; Bloc Party; Roxette; Finn Wolfhard; John Frusciante; Bill Haley; The Stooges; Napalm Death; Ghost; Richard Wright; Van Morrison; Godspeed You! Black Emperor; Nick Mason; Tony Iommi; Suzi Quatro; Marianne Faithfull; Ritchie Blackmore; Korpiklaani; Crosby, Stills, Nash & Young; Neil Diamond; WILLOW; Mike Shinoda; Krist Novoselic; The Jimi Hendrix Experience; Travis; Cliff Burton; The Yardbirds; David Byrne; Laibach; Buckethead; Machine Head; The Corrs; NOFX; Dead Kennedys; Anathema; Hole; Bob Geldof; Bonnie Raitt; The Everly Brothers; Godsmack; Trent Reznor; Lemmy Kilmister; Glenn Frey; Flea; Pulp; Roxy Music; Blue Öyster Cult; Slowdive; Three Days Grace
+[1]
+Moonspell|Morbid God
+Ska-P|SkaP
+Mägo de Oz
+Héroes del Silencio|HDS|Heroes de Silencio|Heros Del Silencio
+Extremoduro
+Los Bravos|Bravos
+Xutos & Pontapés|Xutos e Pontapés|Xutos o Pontapés
+[2]
+Joaquín Sabina|Sabina y Cía.|Joaqu n Sabina|Joaquín Ramón Martínez Sabina|Sabina
+Salvador Sobral|Salvador Vilar Braamcamp Sobral|Benjamin Cymbra|Salvador Thiam|Salvador Thiam Vilar Braamcamp Sobral
+Luz Casal|Luz|Luz Cazal|María Luz Casal Paz
+La Oreja de Van Gogh|LOVG|La Oreja|LODVG
+NAPA|Men on the Couch
+Fermín Muguruza|Fermin Muguruza & Kontrakantxa Sound Anti-System|Fermin Muguraza
+Dark Moor
+Miguel Ríos|Miguel Ríos Campaña|Mike Ríos|MIGUEL RIOS CAMPA¥A
+Avalanch|Avalanch All Star Band
+Bunbury|Enrique Bumburi|Enrique Bunbury|Enrique Ortiz de Landázuri Izardui|Enrique Ortiz de Landázuri Izarduy
+Jarabe de Palo|Jarabedepalo|Jarade de Palo|Pasadizo Real
+Chenoa|María Laura Corradini Falomir|Laura Corradini Falomir
+Berri Txarrak
+Obrint Pas
+Jorge Palma|Jorge Manuel Abreu Palma|Jorge Manuel de Abreu Palma
+Eskorbuto
+Barón Rojo
+Alfred García|Alfred García Castillo
+Soziedad Alkoholika|Sociedad Alkoholika|Soziedad Alcoholica|S.A.
+Loquillo|Loquillo y Los Trogloditas|José María Sanz Beltrán
+Boikot|Boikot Band
+MEGARA
+Barricada
+Ñu
+El Sueño de Morfeo|ESDM
+Siniestro Total
+La Polla Records
+Estopa
+Hombres G
+Rosendo|Rosendo Mercado Ruiz
+[3]
+Dover
+Saurom|Saurom Lamderth|Sauron Lamderth
+Ruth Lorenzo|Ruth Lorenzo Pascual|RUTH
+Capsula
+Reincidentes
+Sôber|Sôber Stoned
+Kortatu
+Los Planetas
+Los Suaves
+Germán Burgos|German Adrian Ramon Burgos
+The Locos
+Def Con Dos|DCD
+Diabulus in Musica
+Negu Gorriak
+Los Rodríguez|Los rodrigues
+El Canto del Loco|ECDL
+Haemorrhage
+Medina Azahara
+Melendi|Ramón Melendi Espina|Ramón Melendi espinosa
+Los Brincos
+Persefone
+Dixebra
+Ava Inferi
+El Guincho|Pablo Díaz-Reixa Díaz|Pablo Díaz-Reixa
+GNR|Grupo Novo Rock
+Sopa de Cabra
+Breed 77
+Marea
+Pau Riba|Pau Riba Romeva
+WarCry
+Toundra
+Mikel Laboa|Mikel Jon Laboa Mancisidor|Mikel Laboa Mancisidor
+Angelus Apatrida
+Seguridad Social
+Vhäldemar
+Amaral|Higguj
+Avulsed
+Fito & Fitipaldis|Fito y Fitipaldi|Fito y Fitipaldis
+Radio Futura
+Ilegales|Los Ilegales.
+Love of Lesbian
+Saratoga
+Robe|Roberto Iniesta Ojea|Robe Iniesta|Los Robe
+La Fuga
+Rise to Fall
+Burning
+La Gossa Sorda
+El Último ke Zierre|El Último que Cierre|EUKZ
+Elffor
+Tierra Santa
+M-Clan|MClan
+Lendakaris Muertos
+Mão Morta
+Parálisis Permanente|Paralisis Pernamente
+UHF
+Raquel del Rosario|Raquel del Rosario Macías
+Hamlet
+Gatibu
+Orquesta Mondragón|La Orquesta Mondragón
+Hinds|Deers
+Barrabás|Barabas
+José Cid|José Cid Tavares|José Albano Cid de Ferreira Tavares
+Pata Negra
+Obús
+Che Sudaka
+Ankor
+Ángeles del Infierno
+Wormed
+La Habitación Roja
+Sr. Chinarro|Señor Chinarro
+Leño
+Heredeiros da crus
+Su Ta Gar
+Lax'n'Busto|Lax 'n' Busto
+Jorge Salán
+Forever Slave
+Lords of Black
+Skizoo
+Lydia|Lidia Rodríguez Fernández|Lydia Rodriguez Fernandez
+Zahara|María Zahara Gordillo Campos
+Arde Bogotá
+Kaotiko
+Maldita Nerea
+Noctem
+Linda Martini
+Los Nikis
+Escuela de Odio|Eskuela de Odio
+Tako
+El Koala|Manuel Jesús Rodríguez
+Gaerea|VRTX
+Lori Meyers
+Ailyn|Pilar Gimenez Garcia
+La Raíz
+The Gift
+Estirpe Imperial|Esteripe Imperial|Estripe Imperial
+El Reno Renardo
+Huntza|Ivy
+Inadaptats
+Javier Limón|Limón|Francisco Javier Lopez Limón
+Sin Dios
+Els Pets
+Phoenix Rising
+Anonymous
+Segismundo Toxicómano
+Belako
+Last Days of Eden
+Gigatron
+Coz
+Oskorri
+Mamá Ladilla
+Sex Museum|Sex Museum 2000
+Cicatriz|Cicatriz en la Matriz
+Mishima
+Esplendor Geométrico
+R.I.P.
+Altarage
+Holocausto Canibal
+Triángulo de Amor Bizarro
+Non Servium
+Orthodox
+Pignoise
+Zarpa|Zarpa Rock
+Celtian
+Mikel Erentxun|Mikel Erentxun Acosta
+Da Weasel
+Second
+Sétima Legião
+Axiom9
+Los Secretos
+Opera Magna
+091
+Antònia Font
+Lucía Gil|Lucía Gil Santiago
+Airbag
+Brams
+Celtas Cortos
+Crisix|Crysys
+Iñaki Antón|Uoho|Iñaki Antón González
+Los Punsetes
+Chica Sobresalto|Maialen Gurbindo
+Misleading
+Teitanblood
+Viva Belgrado
+Vetusta Morla
+El Niño Gusano
+Ktulu
+Taxi
+Manel
+Nena Daconte
+Chiara Oliver
+David Summers|David Summers Rodríguez
+Gerard Quintana
+Australian Blonde
+Fingertips
+Gatillazo
+Antonio Flores|Antonio González Flores
+Skalariak
+Juan Pardo|Juan Ignacio Pardo Suárez
+Mojinos Escozíos
+Machetazo
+Blasphemer|Rune Eriksen
+Ruper Ordorika
+Dakidarría
+El Drogas|Enrique Villarreal Armendariz|Enrique Villareal
+Evadne|Hexenprozesse
+Los Berrones
+Miguel Araújo|Miguel Costa Pinheiro de Araújo Jorge|Miguel Araújo Jorge
+Melon Diesel
+Niños Mutantes
+Smash
+[5]
+Triana
+[4]
++++|Cruz cruz cruz|Tres cruces
+037|Zero3iete|LEO/037
+10 000 Russos|10000 Russos
+100 Limit
+11th Dimension
+12twelve
+13 Bats
+13th Moon
+13Trl
+15 Freaks
+16 Valvulas
+1886
+1derlying
+2 Sacos e Meio
+2000 MANIACOS
+2Kate
+32 Guájar's Fáragüit
+37 Hostias
+4 Bajo Zero
+4L1EN49E|Alienage
+4Taste|4 Taste
+53A
+6pm|6 PM|sixpostmorning
+70 Veces 7
+'77|Seventy Seven
+7th Moon
+88 Puñaladas
+8th Of September
+91 Suite
+98 Axe
+A Banda de Poi
+A Constant Storm
+A Dream of Poe
+A Forest of Dreams
+A garota não|Cátia Mazari Oliveira
+A Jigsaw
+A Neverending John's Dream
+A Nice Day For An Earthquake
+A Palo Seko
+A Room With a View
+A Thing from the South
+A-tono
+A Tree of Signs
+Aaron Thomas
+Aathma
+Ab Imo Pectore
+Ab'bhau
+Abductum
+Aberration
+Abisme
+Above the Ocean
+Abraham Boba
+Abrahel
+Absalem
+Absenta
+Absentia
+Absolutism
+Absorbed
+Abstracción
+Abu Simbel
+Abyecta
+Abyss
+Academia Parabüten
+Acceptus Noctifer
+Accidente
+Acero Condal
+Achale
+Achokarlos
+Acid Blizzard
+Acid Mess
+Acid Rain
+Acid Snot
+Acoustic Souls
+Ad Nebula Nigra
+Adamantine
+Addiction
+Adelaide Ferreira|Maria Adelaide Mengas Matafome Ferreira|Adelaide
+A.D.N.
+Adolfo Luxúria Canibal
+Adormidera|Tamara Martínez
+Adorno
+Adrede
+Adrenalized
+Adrià Puntí
+Adrian Pisarello
+Adrift
+Adur
+Adventus
+Advogado do Diabo
+Aenima
+Aerial Blacked
+Aerobitch
+Aerolíneas Federales
+Aeronave Adolescente
+Aeroscreamer
+Aesir
+Afogado
+Afonsinhos do Condado
+After the Rain
+Afterbleeding
+Against Myself
+Agathos
+Age of Dust
+Age of Steel
+Aggression
+Aggressive Combat
+Agonia
+Agonized
+Agony Terror System
+Agoraphobia
+Agost
+Agresion
+Agrimensor K
+Aguaviva|Agua Viva
+Agujero
+Aias
+Aiko el grupo
+Aina
+Ainhoa|Ainhoa Cantalapiedra Cuñado|Ainhoa Cantalapiedra
+Airless
+Aisuragua
+Aiumeen Basoa
+Ajariguan
+AJEEB
+Ajenxs a la Tragedia
+Akane
+Akerbeltz
+Al Ke No Le Guste Ke Se Joda
+Al·lèrgiques al pol·len
+Ala dos Namorados
+Alacrán
+Alado Sincera
+Alameda
+Alan Caldes
+Alarma!!!
+Alaska y Dinarama|Dinarama + Alaska|Alaska & Dinarama
+Alaska y los Pegamoides
+Alastor
+Alavez
+AlbaRusa
+Albatros
+Albert Bevia
+Albert Fish
+Albert Pla|Life in Campins
+Alberto Ardines
+Alberto Azul
+Alberto Montero
+Albertucho
+Alborotador Gomasio
+Alcalá Norte
+Alchemist
+Alcoholocaust
+Aldrin y Collins
+ALEGRÍA!
+Aleister & Bane
+Alejandro Astola
+Alejandro Belmonte
+Alejandro Díez Garín|Alex Díez
+Alejandro Sanz|A. Medina|Alejandro Sánchez Pizarro
+Alejo Stivel
+Alek Rein
+Álex Garcigregor
+Álex Ubago|Alejandro Martínez de Ubago Rodríguez
+Alfonso Jose Martinez Martinez
+Alfred Larios
+Alfredo Carrión|Alfredo Carrión Saiz
+Algora
+Alhándal
+Alias
+Alias Galor
+Aliasing
+Alimaña Hardcore
+Aliment
+Alkimista
+ALL I AM
+All Ill
+Allfits
+Allterinative Rds.
+Alma y Los Cadáveres
+Alms
+Aloha Bennets
+Aloha Dai
+Alor
+Alphaville
+Alquilbencil
+Alquimia
+Altar of Giallo
+Altar of Sin
+Álvaro de Luna
+Álvaro Jardón
+Álvaro Urquijo|Álvaro Urquijo Prieto
+Ama Say
+Amadeüs
+Amaia|Amaya Romero Arbizu|Amaia Romero
+Amaia Zubiria
+Amanda Jayne
+Amargor
+Amarguinhas
+Amarillo
+Amarionette
+Amarok
+Amatria
+Ambros Chapel
+Amenti
+Amics del Bosc
+Amoeba Split
+Amor Electro
+Amparanoia
+Amparo Llanos
+Amphetamine Discharge
+Ana Curra
+Ana D
+Ana Deus
+Ana Fernández-Villaverde
+Ana Laan
+Ana Lua Caiano
+Anairt
+Anakrosis
+Anal Hard
+Analepsy
+Analgésicos
+Anaquim
+Anarchicks
+Anari|Ana Rita Alberdi|Anari Alberdi
+Anarko
+Anarquía Positiva
+Anarquía Vertical
+Anas Zizaoui
+Ancha Es Castilla
+Anchord
+Ancient Burial
+Ancient Emblem
+Ancient Horde
+Ancient Settlers
+Ancient Tales
+Andanada 7
+Ändlös Otukt
+Andrés Pajares
+Andromeda
+Anegats
+Anestesia
+Anfiorester
+Angel B.M
+Ángel Ontalva
+Ángel Reyero
+Ángel Stanich
+Angeldark
+Angelical Yell
+Anger
+Angoixa
+Angrenost
+Angriff
+Angry Gallaghers
+Angst
+Angy|Ángela María Fernández González
+Anifernyen
+Ånima|Tresmilonce
+Anima Adversa
+Animal
+Animal Rojo
+Ánimos Parrec
+Ankhara
+Anma
+Annacrusa
+Anni B. Sweet|Annie B Sweet
+Annihilation
+Anntona
+Another Kind of Death
+Antalgia
+Antematterz
+Ànteros
+Anthill
+Anti-Clockwise
+Anti/Dogmatikss|Antidogmatikss
+Anti-Régimen
+Anticonceptivass
+ANTIDOTO
+Antier
+Antigua y Barbuda
+Antiguo Régimen
+Antihéroe
+Antikristo Vomitose
+Antinoë|Teresa Marraco
+Antiquus Scriptum
+Antitedax
+AntiVoid
+Anton Jarl's Kind of Metal
+Antonio Arias|Antonio Arias Solana
+Antonio Escobar|Antonio Escobar Núñez
+Antonio José|Antonio José Sánchez Mazuecos
+Antonio Luis Guillén
+Antonio Orozco
+António Rafael
+Antonio Rivas
+António Variações|António Joaquim Rodrigues Ribeiro
+Antonio Vega|Antonio Vega Tallés
+Antropoloops
+Antubel
+Añube
+Anübis
+Anunciaçom
+Anvil of Doom|Avnil Doom|Anil Doom
+ANZV
+Apartamentos Acapulco
+Apeiron
+Apenino
+Aphonnic
+Apocalypse
+Apolo 70
+Apologia
+Aposento
+Apotheus
+Apparition
+AppleSmellColour
+april june
+Aquelarre
+Aqui d'El-Rock
+Ara Malikian
+Ara Solis
+Arabian Shaped Guillermo
+Arakil
+Aran Prog Project
+Araxes
+Arcabuz
+Arcanus Tenebrae
+Archaeopteryx Ultraavantgarda
+Archaic
+Archaic Tomb
+Arco
+Arde El Mar
+Arde Marte
+ArdelHatxa
+Ardours
+Area 62
+Arendel
+Arenia
+Arenna
+Argar
+ARGI
+Aria Inferno
+Ariete
+Arista Fiera
+Arizona Baby
+Arkada Social
+Arkaik Excruciation|Kill As One
+Arkania
+Arkanoid
+Arkenstone
+Arkgabriel
+Arma Blanca
+Arma X|Francisco Carrio
+Armada
+ARNA
+Arny Division
+Aroah|Tremblay, Irene
+Arova
+Arpaviejas
+Arrajatabla
+Arrebol
+Arrest
+Arrotzak
+Ars Amandi
+Ars Diavoli
+Artabe
+Arte & Ofício
+Arthur Caravan
+Artnat
+Artrosis Cerebral
+Arufe
+Arvalastra
+Arwen
+As Light Dies
+Aschen
+A.S.C.O
+Asfáltika
+Asfalto
+Asgaroth
+Asgarth
+Ash Is a Robot
+Ashes from the Storm
+Ashes of Life
+Ashleys
+Asimov
+Aspencat
+Áspid
+Assekes
+Assot
+Asto Pituak
+Astral Warrior
+Astralia
+Astray Valley
+Astrodome
+Astronaut
+Astronauta
+Astronauta Desaparecido
+Astrud
+Astter
+Asturcón
+Asturiana Mining Company
+Asuntos Internos
+At the Altar of the Horned God
+Atadxs a Nada
+Ataque de Caspa
+Ataque Escampe
+Ataraxy
+Ataud Vacante
+Ataúdes Merche
+Atavismo
+Ataxia.F
+Atentado
+Atila
+Atlantic Valley
+A.T.Mödell
+Atmosphera Post Mortem
+Atom Rhumba
+Atomizador
+Atone
+Atrabilis
+Atrexial
+Atroz
+Attak
+Attick Demons
+Attürri
+Audience
+Audiolepsia
+Audiorrea
+Audio's Pain
+Aura
+Aura Noctis
+Aural Hallucinations
+Aurora Beltrán
+Autoa
+Autoescuela
+Autómatas
+Automatics
+Automotive
+Autumnal
+Auxili
+Ava Adore
+Avant-Dernières Pensées
+Aventuras de Kirlian
+Aversio Humanitatis
+Avesso
+Avida Dollars
+Avlak
+AVT
+Awaiting the Vultures
+Axis Ensemble
+Axolotes Mexicanos
+Ayllón
+Ayra
+Ayucaba
+Azabache
+Azahar
+Azero
+Azibi
+Azken Sustraiak
+Azok
+Azotemental
+Azrael
+Azuzena
+B-Violet
+Baalphegor
+Babylon Rockets
+Back to R'lyeh
+Backbone
+Badana
+Bait
+Baja California
+Bajo el Mar de la Desilusión
+BajopresióN
+Bajoqueta Rock
+Baka i Poyo
+Bala
+Balão Dirigível
+Balcanes
+Baldin Bada
+Baleia Baleia Baleia
+Baliza
+Balmog
+Balsa de Piedra
+Ban|Bananas
+Banda Des Femer
+Banda do casaco
+Banda Jachís
+Bang 74
+Banzai
+Bap!!
+Baphomet
+Barbarian Prophecies
+Barbarian Swords
+Barbaric Horde
+Barbuda
+Barcelona
+Barrio Tomillo
+Barry White Gone Wrong|BWGW
+Básico
+Bastards on Parade|Bastards
+Basura
+Basurita
+Bataälla
+Batec
+bateman206
+Battosai
+Bazka
+BB Bino
+BB sin Sed
+Be Careful This Is Serbia
+Be for You
+Beach Beach
+Beatnicks
+Beatriz Pessoa
+Beautality
+Beautiful Venom
+Beautify Junkyards
+Bebe
+Bécquer
+BEEA
+Beer Mosh
+Beethoven R.
+Before the Rain
+Before the Torn
+Bel Divioleta
+Beladrone
+Belén Arjona|Belén Arjona García
+Belgrado
+Bell Witch
+Bella Bestia
+Bellako
+Bellasombra
+Belle Indifference
+Beltain
+Beluga
+Bélver Yin
+Benito Kamelas
+Benito Lertxundi
+Benthik Zone
+Bering Hotel
+Berracos
+Berserk
+Bert Blackmont and The Bucks
+Beryllium
+Berzas|Los Berzas
+Best Youth|Best Youth & Moullinex
+Besta
+BestLife (UnderYourSeat)
+Betagarri
+Beth|Elisabeth Rodergas Cols
+Beti Mugan
+Betunizer
+Beyond Death's Throne
+Bide Ertzean
+Bifannah
+Big Bang
+Big City
+Big OK
+Big Red Panda
+Big Score
+Bigday Breaker
+BigSimon|Simón Echevarría Romero|Simón Echeberria
+Bijou
+Bikini Cigarette
+Bilintx
+BinBandits
+Biok
+[Biotech]
+Biscuit
+Bisonte
+Bizardunak
+Bizarra Locomotiva
+Bizarre
+Biznaga
+Bla
+Blacanova
+Black Aubergine
+Black Bombaim
+Black Cilice
+Black Coma
+Black Devil
+Black Earth
+Black Goat
+Black Hill Cove
+Black Howling
+Black Islands
+Black Lotus
+Black Maracas
+Black Mirror
+Black Mold
+Black Pig Meat
+Black Rock
+Black Shallow Waves
+Black Sheep Limbo
+Black Smoke Dragon
+Black Spirit
+Black Widows
+BlackØwl
+Blackallica
+Blackhearth
+Blackout
+BLAK
+Blame Zeus
+Blanca Star Olivera
+Blasfem0
+Blasfemea
+Blasphemium
+Blasted Mechanism
+Blau Llampec
+Blay Tritono
+Blazar
+Blazemth|Daemonum
+Bleeding Display
+Bleem
+Blessure
+Blind Desire
+Blind The Eye
+Blind Zero
+blindpoint
+Blister
+Blood
+Blood Filloas
+Blood Quartet
+Blood Realm
+Bloodhunter
+Bloodoline
+Bloodstain
+Bloody Crom
+Blooming Látigo
+Bloque
+Blowfuse
+Blue Madness
+Blue Moon
+Blue Omelet
+Blues Weiser
+Bocanada
+Bocc
+Bodybag
+Bogavantes Con Tirantes
+Böira
+Bolu2 Death
+Bomba Lapa
+bombazine
+Bombones
+Bomitoni Grup|Bomitoni Group
+Bon Braguer
+Bondage
+Bonecarver
+Boneflower
+Bones of Minerva
+Bongo Botrako
+Boni
+Bonzos
+Booby Trap
+Book of Giants
+Bora Shelly
+Boreal
+Boreals
+Born a Lion
+Born Slave
+Borne
+Bort
+Bosco
+Bosque
+Botswana
+Boulder
+BOUQUET
+Bourbon
+Boveda del Sol
+Braincase
+Braindead
+Brakaman
+Breaker
+Breath of Illusions
+Breathless
+Breed to Infest
+Bria Bella|Bria Fernández
+Briargh
+Bridges to Nowhere
+Brigada Totenkopf
+Brigade Loco
+Brigde To Nowhere
+Brighton 64
+Brigi Duke|Brígido Duque
+Brindis Al Sol
+Broken Legacy
+Broken Sidewalk
+Bruma Obscura
+Bruno Lomas
+Brutal Addition
+Brutalfly
+Brutalizzed Kids
+Brutus' Daughters
+Bubble Bones
+Buenas Noches Rose
+bueno.sair.es
+Buffalo
+Buhos
+Bule
+Búltur
+Bultz!
+Bum Motion Club
+Bürdel King
+Burial Ground for Butterflies
+Burial Ruthless
+Buried Alive
+Burned Blood
+Burning Kingdom
+burxa
+Bushido
+Buskin Method
+Butterfly
+Bye Bye Pedro
+Bypass
+C Z A R I N A|Czarina
+Cabalgata Cósmica
+Caballero Reynaldo|Luis Miguel González Martinez
+CABBRA
+Cabiria
+Cabo Norte
+Cachemira
+Cadillac
+Caedeous
+Caedis
+Café Lusitano
+Café Quijano
+Café Teatro
+Caffeine
+Cai
+Caimán
+Cain's Dinasty
+Caixão
+Cala Vento
+Calderum
+Califato ¾
+Calyx
+Camara
+Camarada Kalashnikov
+Camellos
+Camino al desván
+Campamento Ñec Ñec
+Campeón
+Camping
+Campingás
+Can Am des Puig
+Canallas|Los Canallas
+Canarios|Los Canarios
+Cancer Moon
+Candelabrum
+Candle Serenade
+Canker
+Cannibal Grandpa
+Cannon Fodder
+Cánovas, Rodrigo, Adolfo y Guzmán|C. R. A. G.|C.R.A.G.
+Cape of No Hope
+Capela Das Almas
+Capitan Entresijos
+Capitão Fausto
+Captains
+Captains of Sea and War
+Caratohard
+Carcharoth
+Cardenales
+Cariño
+Carlangas
+Carles Sabater
+Carlos Ann
+Carlos Arcay
+Carlos Buira («Boliche»)
+Carlos Hollers
+Carlos Sadness|Shinoflow
+Carlos Segarra|Carles Segarra
+Carma
+Carmilla Sioux
+Carmina Burana
+Carnage
+Cárnica Sound
+Carnivore Diprosopus
+Carnivorous Voracity
+Carolina Durante
+Carolina Otero & The Someone Elses
+Carrots
+Carving Colours
+Casablanca
+Casino
+Caskärrabias
+Cassete Pirata
+Casual|Causal
+Catacombe
+Catalonia
+Cathedral
+CATORCE
+CatPeople
+Catrina
+Catximba
+Cauldron
+Caustic
+Caustic Roll Dave
+Cave Story
+Cavemaster
+Cavilha
+Cecilia Ann
+Celestia
+Celestial Bums
+Celia Becks
+Celica XX
+Celtarpyros
+Celtibeerian
+Cemënteri
+Cendra
+Censurados
+Cepeda|Luis Cepeda
+Cerebral Corrosion
+Cerebral Effusion
+Cerebros Exprimidos
+Cero a la Izquierda
+Cetme 77
+Chacal
+Chains of Agony
+Chamito
+Chants
+Chaos Addiction
+Chaos Before Gea
+Chaos in Paradise
+Chapel of Samhain
+Chaqueta de Chándal
+Charades
+Cheeto's Magazine
+Chettah
+Chico y Chica
+Childhood
+Chinaskee
+Chingaleros
+Chiquita y Chatarra
+Chivo
+Chloral
+Chococrispis
+Chopper Chicks
+Christ Denied
+Christina Rosenvinge|Chrisina Rosenvinge|Christina Rosenvinge Hepworth
+Christina y Los Subterráneos|Cristina Y Los Subterráneos
+Chucho
+Chus Corral
+Chute de Esperma
+Ciclo Preparatório
+Ciclonautas
+Ciconia
+Ciempiés
+Ciencia Urbana
+Cientovolando
+Cigarette Vagina
+Cinder
+CineMuerte|Cine Muerte
+Cinnamon
+Círculo Vicioso
+Ciudad Jardín
+Ciudadano
+Cizaña
+Clã
+Clan
+Clara Plath
+Classificados
+Claustrofobia
+Clementine
+Clint
+Clockwork
+Clónicos
+Close To The Sky
+Club 430
+CO2
+Cobra
+Cobrafuma
+Cocadictos
+Coconot
+Código Neurótico
+Códize
+Coffeinne
+Cohen
+Cohete
+Coilbox
+Cola Jet Set
+Coldness
+Colisión
+Colleen
+Color Humano
+Colorbred
+Colosso
+Columna Ascaso
+Combo Dinamo
+Combo Paradiso
+Come Back From the Dead
+Comité Cisne
+Commando 9 mm|Commando 9mm
+Commando Ramone
+Cómo Vivir en el Campo
+Comodoro
+Companyia Elèctrica Dharma|Companyía Elèctica Dharma
+Cómplices
+Complot Soviet
+Concentration Summer Camps|CSC
+Conchita Velasco|Concepción Velasco Varona
+Concílio
+Concilium
+Conemrad
+Conexion
+Confeti de Odio
+Confined
+Confront Hate
+Confunksion
+Conjunto Académico João Paulo
+Conjunto Cuca Monga
+Conjuro
+Conkheror
+Conmutadores
+Consummatio
+Continuo Renacer
+Cooper
+Cop on Fire
+Copa Funda
+Copper Age
+CopyCats
+Coque Malla|J. Malla
+Coraje
+Corazones Eléctricos
+Corazones Negros
+Corcobado
+Cordura
+Corea
+Corizonas
+Cork
+Corn Flakes|Francisco Arcos Muñoz
+Corpo Diplomático
+Corpus Christii
+Corrupt Soul
+Corvus
+Cosecha Urbana
+Coses
+Cosmic City Blues
+Cosmic Rift
+Cotó-En-Pèl
+Counteractt
+Couple Coffee
+Coure
+Cowboy Lovers
+Cows Caos
+Crack
+Cráneo
+Cranky Geeks
+Creation Undone
+CREEPY
+Cremosity
+Criatura
+Criaturas Del Río Segura
+Cries of Saints
+Crim
+Crimson Colt
+Crimson Mourn
+Crimson Stone
+Cripta
+Cripta Oculta
+Cris Lizarraga
+Crise Total
+Cristina Llanos|Cristina Llanos Fayos Es Mi Amiga
+Cró!
+Crossed
+Crosstown Traffic
+Crosta
+Crucivore
+Crude Rock
+Crudo
+Crusade of Bards
+Crushing Sun
+Cruz
+Cruz de Ferro
+Cryfemal|Agaliareth
+Cryonomicon
+Crystalline Darkness
+CrystalMoors
+Cuarentena
+Cuarta Xusta
+Cubic Greyhound
+Cucharada
+Cuchillo
+Cuchillo de fuego
+Cuélebre
+Cuello
+Cuerno
+cult friends
+Culture Kultür|Cultur Kultür|Culture Kultuer
+Cuneo
+Cursed Disciples
+Curtain Falls
+Cuzo
+Cyclovoltators
+Cyhiriaeth
+D´Baldomeros
+Dæmonarch|Daemonarch
+Da Souza
+Da Vinci|Da Vinci (band)
+Dada Garbeck
+Daemon Forest|Demon Forest|Damon Forest
+Daemonlord
+Dale Ke Aun Respira
+Dallian
+Dame Area
+Dame de Comer
+Damn Sessions
+Damnor
+Dangerous Mutation
+Dani Argilés
+Dani Fernández|Daniel Fernández Delgado
+Dani Martín
+Dani Pérez
+Daniel Bacelar|Daniel Eugénio de Sousa Bacelar
+Daniel Bautista
+Daniel Catarino
+Daniel Garuz|Da
+Daniel Higiénico y la Quartet de baño Band|Daniel y la Quartet de baño Band
+Daniel Sevillano
+Daniel Soldevilla
+Daniel Vega
+Dantalion
+Danza Invisible
+Dark Embrace
+Dark Oath
+Dark Radio
+Dark Requiem
+Darkblazers
+Darkcrown
+Darksound
+Darksun
+Darkways
+Darna
+David Arthur Brown
+David Fau
+David Fonseca
+David Maranha Ensemble
+Dawn of Extinction
+Dawn of Tears
+Dawn of the Maya|DOTM
+Dawnlight
+Dawnrider
+Day Of Rising
+Day of the Dead
+Daymoon
+Days of Our Lives
+Dazkarieh
+DDT
+De la Cuna a la Tumba
+De Veneficas Inferi
+Dead Bronco
+Dead Combo
+Dead End
+Dead Mariachis
+Dead Meat
+Dead Parties
+Dead Procession
+Deadlines
+Deadmask
+Deadyard
+Deaf Devils
+Deaf Whale
+Deal NK
+Dealan
+Death & Legacy
+Death Keepers
+Death Over Threat
+Deathcraft|Demonomancy
+Deathless
+Deathwomb
+Debruces
+Decayed
+Decibelios
+Décima Víctima
+Decimals
+Declivity
+Decrapted
+Decrepitude
+Deemtee
+Deepbreath
+Deface
+Defensa Eslava
+Defuntos
+Degraey
+Degredo
+Deimler
+Dejadeath
+DELALMA
+Deldrac
+Delfins
+Delgado Escaño
+Delghetto
+Délirant
+Delirion
+Delirium Tremens
+Delito y Medio
+Delphos
+Deluxe
+Demian Band
+Demiurgo
+Demonios Salvajes
+DENA
+Denak
+Denea
+Depedro
+Depinfango
+Depresión Sonora
+Der Blaue Reiter
+Derby Motoreta's Burrito Kachimba
+Derrame
+Derribos Arias
+Derrota
+Derry
+Des-Kontrol
+Desakato
+Desärtico
+Desastre
+Desechables|Los desechables
+Desechos
+Desecrate
+Deserción
+Desert Mammooth
+Desert Smoke
+Desert Vipers
+Desgarro
+Desidia
+Desire
+Deskarga
+Desmadre 75
+Desperados
+Desperate Executives
+Despistaos
+Despit
+Destino Final
+Destroyers of All
+Destrucción
+Desvirgheitors
+Detergente Líquido
+Detrapo
+Deus Vult
+Deva
+Devian Lynx|DevianLynx
+Devil In Me
+Devil May Care
+Devilish Gloomy
+Deviot
+Devotion
+Dharma Project
+Dhuma
+Di Elas
+Día Sexto
+Diabo a Sete
+Diabo na Cruz
+Diabolical Mental State
+Diariu
+Diarrea Vokal
+Diego Mar
+Diego Martín
+Diego Pozo|Ratón|Diego Pozo Torregrosa
+Diego Vasallo|Diego Vasallo Barruso
+Dies Irae
+Difícil Equilibrio
+Digamma
+Dikers
+Dilaghran
+Dina
+Dina Konopleva
+Dinamita
+Dinamita pa los Pollos
+Dioivo
+diola
+Dios
+Dioxyde
+Dirty Army
+Dirty Dogs
+Dirty Shadow
+Dirty Younguers
+Dirua
+Disaffected
+Disagradablement
+Discípulos de Dionisos
+Discípulos de Otilia|Los Discípulos del Otilia
+Disco las Palmeras!
+Discordia
+Disface
+Disgorged
+Dishammer
+Disharmony
+Disidencia
+Disidentes
+Dismal
+Dispirited Spirits
+Dissocia
+Distant Shores
+Disturbance Project
+Disturbio
+Diva
+División 250
+DJ Amable
+Djalminha
+DO
+Doble Esfera
+Doce Fuegos
+Doctor Deseo
+Doctor Divago
+Doctor Explosión|Dr. Explosion
+Doctor Lobo
+Doctors of Space
+dogma 95
+DOGO
+DOI
+Dokuga
+Dolentia
+Dollar Llama
+Dolmen Gate
+Dolores
+Dom
+Domains
+Domo
+Don Cikuta
+Don Condor eta Ñora Alacran
+Donaranha
+Dont
+Don't Disturb My Circles
+Donuts hole
+Doom of Valyria
+Doomsday Club
+Dopemancer
+Dopes to Ethereal
+Döria
+Dorian
+Dormanth
+Dos Amigos
+Doss
+Double Horse
+Doutores & Engenheiros
+Down to Agony
+Downfall of Mankind
+Downliners Sekt
+Döxa
+Dr. Calypso
+Dr. Sapo
+Dracma
+Draconian
+Dragon Lord|Dragonlord
+Dragonfly
+Dragonslayer
+Drakum
+Dramah
+Dravernue
+Dream On
+Dream Pawn Shop
+Dream People|Dream People (band)
+Dreamaker
+Dreamweapon
+Drei Affen
+Dremen
+DREX
+Driive
+Drink Hunters
+Drogas Güays
+Druben
+Drunk Robots
+Dry River
+Dryweed
+dUASsEMIcOLCHEIASiNVERTIDAS|dUAS sEMIcOLCHEIAS iNVERTIDAS|dSCi
+Duble Buble
+Duelo
+Duende Rebelde
+Duh
+Dulce Pájara de Juventud
+Dulce Venganza
+Dumange
+Duna
+Duncan Dhu
+Dünedain
+Dunna
+Dupla
+Dûrga
+Dušan Jevtović
+Dust Idols
+Dut
+DVICIO
+Dwelling
+D'ZRT
+Eadem
+E.A.R.
+Earth Drive
+Easy Rider
+Easyway
+Ebony Ark
+Ebri Knight
+Eclipsed Moon Apparitions|E.M.A.
+eco
+Ecoband
+Ed Zero
+Edelweiss
+Éden
+Eden Lost
+Eden Synthetic Corps|ESC
+Eden's Apple
+Edhellen
+Eduardo Bort
+Eduardo Moreno
+Eduardo Rodríguez Rodway
+Edurne|Edurne García Almagro
+Eerie
+Efecto Pasillo
+Efermus
+Egan
+ego:tRip
+E.H. Sukarra
+Ejecutivos Agresivos
+Ekcetera
+Ekkaia
+Eko 4
+Ekon
+Ekzilo
+El Altar del Holocausto
+El Barrio
+El Beso del Escorpión
+El Bicho
+El Chaval de la Peca
+El Chivi
+El Clan
+El Columpio Asesino
+El Corazón del Sapo
+El Destello
+El Diablo en el Ojo
+El Doghouse
+El Hombre Burbuja
+El hombre de Pekín
+El Hombre Gancho
+El Hombre Linterna
+El Inquilino Comunista
+El iPhone de Marcelo
+El Jipi del Arroyo
+El joven Bryan|El joven Bryan superstar|El Joven Bryan Superestar
+El Koper
+El Lado Oscuro de la Broca
+El Meister
+El Nido
+El Niño Erizo
+El Noi Del Sucre
+El Norte
+El Palacio de Linares
+El Páramo
+El Pardo
+El Pescao
+El Pot Petit
+El Rey Lagarto
+El Rumbao
+El Saguaro
+El Santo Matrimonio
+El Ser Humano
+El Trono de Judas
+el tubo elástico
+El Último de la Fila|ElÚltimoDeLaFila
+El Último Sueño
+El Último Vecino
+El Yeti
+Ela Jaguar
+Eladio y Los Seres Queridos|Elodio y Los Seres Queridos
+Elbereth
+elbicho
+Eldorado
+Electra
+Electric Belt
+Electric Monolith
+Electric Poltergeist
+Electric Riders
+Electric Valley
+Electrica Eskorbuto
+Elefantes
+Elektroduendes
+Elektroyonkis
+Elephant Band
+Elephant Riders
+Elfo Negro
+Eliah Domus
+Eliah Smith
+Eliminator Jr.
+Elisa C. Martín|Elisa Candelas Martín
+Elísio Donas
+Elkin & Nelson
+Ella Baila Sola|EBS
+Ella Palmer
+Els Amics de les Arts
+Els Catarres
+Els més rics del cementiri
+Elsa
+Elsa Pinilla
+ELURE
+Emanation
+Emboque
+Emilia, Pardo y Bazán
+Emilio Aragón Álvarez|Milikito|Emilio Aragón
+Emissary
+Emma Get Wild
+Emmerson
+Emmy Curl
+Empty
+Empty Beaches
+En Tol Sarmiento
+En1
+ena b.|Verena Bachinger
+Ena Pá 2000
+Enac Ska
+Eñaut Elorrieta
+Enblood
+Enbor
+Enchantya
+Endemic
+EndGate
+Endless
+Endymion
+Enemic interior
+Engel
+Engorriment
+Enkore
+Enoch Ardon
+Enric Casasses
+Enter the Nightmare|ETN
+Entre Aspas
+Entrepapeles
+entropía
+Entröpiah
+Envidia Kotxina
+Epebo|εpεβο
+Epping Forest
+Equaleft
+Ered
+Ered Guldur
+Eremus
+Eric Baule
+Erich Zann
+Erik López
+Ernia
+ERO
+Eros + Massacre
+Errands
+Errebe|Víctor Rubio Bilbao
+Errobi
+Erruki Jauna
+Erzsébet
+Escala Dubai
+Escapismo
+Esclarecidos
+Escorbuto Cronico
+Escoria Oriental
+Escroto de Rata
+Esenia
+Esfera
+Esguinze De Frenillo
+Eskorzo
+Eskupitajo
+Espaldamaceta
+España
+Espasmódicos
+Esperanto
+Espígol
+Esquimales
+Essa Entente
+Estación Victoria
+Estampido
+Esteban Light
+Estertor
+ESTHER|Esther Querol Forner
+Estigiä
+Estirga
+Estirpe
+Estruç
+Esturión
+Eterna Penumbra
+Eterna Saudade
+Eternal Dream
+Eternal Mourning
+Eternal Night
+Eternal Storm|Death Valley
+Ethan
+Ethos
+Etsaiak
+EtsaiakEroak
+Etxale Apio!!!
+Etxekalte
+Euphoria
+Euterpe
+Evangelion
+Evaristo Páramos|Evaristo|Evaristo Y Otros
+Evaya
+Everto Signum
+Evil Hunter
+Evnen
+EVO
+evols
+Excalibur
+Exceso
+Excess
+Excurse
+ExCx
+Existence:Void
+Exkixu
+Exodium
+Exodo
+Experiência
+Expiration
+Exquirla
+Exquisite Pus
+Exterminio
+Extinción
+Extinctcide
+Extirpating the Infected
+Extirpation
+Extraños Aquí
+Extrechinato y Tú|Entrechinato y tu
+Extremauncion
+Exxasens
+Eyaculación Post Mortem
+Eye
+EYZE
+Ez Special|Ezspecial
+Ezpalak
+Fab!
+Fábio Guedes
+Fábula
+Fabuloso Combo Espectro
+Face of a Virus
+Face The Maybe
+Faced Out
+Factory Lane
+Factory of Dreams
+Fadomorse
+Faithfull
+Falç de Metzinera
+Falin Cáceres
+Fallen at Dawn
+Fallen Sentinel
+Família Fracàs
+Familia Real
+Family
+Family Gringo
+Family Time
+Famishgod
+Fanáticos
+Fantasmage
+Fantasy Opus
+Far Cove
+Faraón & Los Sarcófagos
+Farmacia de Guardia
+Far'n'Hate
+Faros Rotos
+Fascistectomy
+Fatal Injury
+Fatamorgana
+Fatum
+FAUL
+Faulklord
+Faunalord
+FAVX
+Fe de Ratas
+Fear the Lord
+Feliu Gasull|Feliu Gasul|Feliu Gasull i Altisent
+Femme Fatale
+Féretro
+Feretrum
+Ferida
+Fermento
+Fernando
+Fernando Cunha
+Fernando Lobo de Dueñas
+Fernando Mon
+Fernando Ponce de León|Fernando Ponce de León Abellán
+Fernando Ribeiro|Fernando Miguel Ribeiro
+Feromona
+Festering
+Fetitxe
+F.E.V.E.R.
+Feynman
+Fi-Asko
+Filarmónica Fraude
+Filarmónica Gil
+Filii Nigrantium Infernalium
+Finale
+Fira Fem
+First Aid Kit
+First Breath After Coma
+Fisherman's Horizon
+Fito Cabrales|Adolfo Cabrales|Adolfo Cabrales Mato
+Fix Me
+Fixation on Suffering
+Flagellum Dei
+Flak|João Pires de Campos
+Flamenco
+Flamingo Tours
+Flammivomitum
+Flash
+Flash Amazonas
+Flashback
+Flembaz
+FLITTER
+Floating In Space
+Flood
+Flood in Belief
+Flor Girino
+Flow
+Fly Shit
+FMM|Fantástico Mundo de Mierda
+FOBOS
+Fogbound
+Folkcore
+Fon Román|Alfonso Román Ramiro
+Fooz
+For The Glory
+For your Information
+Forbidden To Fly
+Forgotten Suns
+Forgotten Winter
+Forja
+Forma
+Fórmula V|Formula 5
+Forraje
+Fortune Tellers
+Foscor
+Föss
+Fotocopia
+Frägil
+Fragments of Paroxysm
+Frakture
+Fran Navarro Garcia
+Fran Perea
+Franc albir
+Francisco López
+Franklin
+Freak Show
+Fred i Son
+Freddie Dilevi
+Free City
+Free Ride
+Freeend
+Frenzy
+Frequency
+Fromheadtotoe
+Frozen Dawn
+frrb
+Frutería Toñi
+Fuck Off
+Fuckaine
+Fucking Party of Violence
+Fuckland
+Fuckop Family
+Füel
+Fuel Fandango
+Fuerza nueva
+FUET!
+Fulanos
+Fulcanelli
+Fumas Iskariote
+Fundación Francisco Frankenstein
+Fungus
+Fura
+Furguson
+Furia Animal
+Fusioon
+Fustilarian
+Futuro Terror
+Fuzz Forward
+Fuzzil
+Gabezia
+Gabi Delgado-Lopez|Delgado-Lopetz|Gabi Delgado
+Gabinete Caligari
+Gabriel Salvatore|Guilherme Dos Reis Rosal|cmeonrey
+Gabriel Sopeña
+Gabriel y Vencerás
+-gailü
+Gain
+Gajes del oficio
+Galáctica
+Galadriel
+Galathain
+Galavera
+Galaxina
+Galería Interior
+Galerías Preciados
+Gambardella
+Gamora
+Gandhabba|Manuel Batista|Gandhabba Live
+Ganesha
+Gangrena
+Ganso
+Ganzúa
+Garbayo
+Gàrgola
+Gari
+Garth Arum
+Gastelo
+Gaua
+Gecko Turner|Gekko Turner|Geckoturner
+Genderlexx
+Generadores
+General Winter
+Genocide
+Gertrudis
+Getaway Cactus
+Ghost Transmission
+Gimnástica
+Gin Lemon's
+Ginestà
+Ginferno
+Ginnungagap
+Gipsy Aliens
+Giranice
+Glam
+Glamour
+Glasswork
+Glasya
+Glaucs|Jofre Bardagí|Jofre Bardagí & Alexandre Rexach
+Glazz
+Glory Boys
+GLOW
+Glutamato Ye-Ye|Glutamanto Ye-Ye
+Go Cactus
+Go Graal Blues Band
+Goa
+Goar Iñurrieta
+Gobierno Militar
+Godiva
+God's Funeral
+Godüs
+Goldfish Kaseem
+Golgotha
+Golíat
+Goliath
+Golpe de Gracia
+Golpes Bajos
+Goma
+Gomad! & Monster
+Gomaespuma
+Gomeru
+Gomila Park
+Gomo
+Gonçalo Pereira|Gonçalo Baptista Matos Pereira
+Gone With the Pain
+Gonorriaga
+Good Night Sleep
+Goodbye Keppler
+Gorath
+Gore Gore Gays
+Gorthaur
+Gossos
+Gotfire
+Gòtic
+gracias x nada
+Grajo
+Granada
+Granada Goblin
+Grand Sun
+Grande-Marlaska
+Graves
+Graveyard
+Graveyard of Souls
+Gravislatro
+GRB
+Greasy Belly
+Great Fool
+Green Desert Water
+Greenfly
+Greengo
+Greengoat
+Greg Bounce
+Grey Giant
+Grieta
+Grievance
+Grim Comet
+Grim Funeral
+Grimah
+Grimlet
+Grinkis
+Griot
+Grip
+Grippers
+Gris-Gris
+Grises
+Gritando en Silencio
+Grog
+Grosgoroth|Ignacio Rafael Grosman von Walger
+Grotte
+Ground
+Gruesome Stuff Relish
+Grunt
+Grupo de Baile
+Grupo de Expertos Solynieve
+Grupo N.H.U.
+Grupo Salvaje
+Grupo Sub-1
+Gu Vo
+Guadalquivir
+Guadalupe Plata
+Gualberto|Gualberto García Pérez
+Guaraná
+Guarda de Ferro
+Guarda de Honra
+GuardianSorrow
+Guerilla Oi!
+Guerra despues de la fiesta G.D.D.L.F
+Guerrera
+Guerrilla Oi!
+Guerrilla Urbana
+Guieldu
+Guille Milkyway|Guillermo Vilella Falgueras|Guillem Vilella Falgueras
+Guillermo Izquierdo
+Guilles|Guilles de Rais
+Gunpowder
+Gwydion
+GYOZA
+Gzekhratüs
+Høbo
+Habeas Corpus
+Habitar La Mar
+Hackers
+Hadadanza
+Haizea
+Hakuna Group Music
+Half Foot Outside
+HÅND|H A N D
+Hands On Approach|Hand On Approach
+Handwrist
+Hans Laguna
+Har Belex
+Hard Buds
+Hard Days
+Hard Ups
+Hardreams
+Harla Horror
+Harnakis
+Harridan
+Harrison Ford Fiesta
+Hartz
+Hässlig
+Hasswut
+Hate in Flesh
+HateHordes
+Haunted Gods
+Hause Plants
+Havalina
+Havalina Blu
+Haze Caravan
+Head Control System|HeadControlSystem
+Headache
+Heavenwood|Heavenweed
+Heavy Beast|Heavy Beast and the Pink Toilet
+Heavy Cross of Flowers
+Hechos Contra el Decoro
+Heilnoz
+Heksa
+Hela
+Helde
+Heleven
+Helevorn
+Hellbilly Club
+Hellbound
+Hello Cuca
+Helltzales
+Help Me Devil
+Hemoglobina
+Hemorragia Social
+Her Name Was Fire
+Herald ov Wizborg
+Herba d'Hamelí
+Here the Captain Speaking, the Captain Is Dead
+Herejes
+Heresia
+Hermanastra
+Hermano Lono
+Herminio Molero
+Heróis do Mar
+Herr Container
+Hertzainak
+Hesian
+Hetta
+Hevia
+Hexitium
+HHH
+Híbrido
+Hic Iacet
+Hidden Tomb
+Hidrogenesse
+Highlights
+Hijos de Overón
+Hil Aiari
+Hil Baino Lehen
+Hilario Camacho|Hilario Camacho Velilla
+Hilerri
+Hills Have Eyes
+Himura
+Hiperion Tenebris
+Hiperkorë
+Hipnótica
+Hipoxia
+Hiranya
+Hirsut
+Hisashi 2.0
+Hitten
+Ho-Chi-Minh
+Hoarfrost Sky
+Hola a Todo el Mundo
+Holland Park
+Hollow
+Holocaust in Your Head
+Holocausto em Chamas
+Holochaös
+Holy Bouncer
+Holy Mushroom
+Holy Science
+Holycide
+Homeless
+Homo-Demen
+Hopeful
+Hopeless
+Hora Punta
+Hora Zulu
+Hordak
+Horizon
+Hormigon
+Horn of the Rhino|Rhino
+Horrible
+Horripilant
+Horrör
+Horror Business
+Hot Stuff
+Hotel Valmont
+Hoth
+Hourswill
+Hrizg
+Huecco
+Hugo Costa|Cyber G.
+HUIAS
+HUIR
+Human Bastard
+Human Mincer
+Human Waste
+Humanart
+Humanos
+Hummano
+Hunger
+HURACÁN
+Hurraco's Massacre
+Hurricäde
+Huts
+Hwæder
+Hybrid
+Hybrid Theory
+Hyde Abbey
+Hyedra
+Hysteria
+Hyubris
+I Am Dive
+I R R E A L|Irreal
+IAMTHESHADOW
+Ibéria
+Ibio
+Icarus Crash
+Iceberg
+icepop
+Icon & the Black Roses|Blue Obsession
+Ictus
+Idi Bihotz
+Idle Hand
+Idolos del Extrarradio
+IEPI
+Ignacio López
+Ignotus
+Igor Paskual
+Iguana Tango
+Iheskide
+Ikarie
+Iker Lauroba
+Ilbeltz
+Ill
+illinoise
+Ilsen
+Imán Califato Independiente
+Immorgon
+Imperial Jade
+Imperial Stöut
+Impur
+Impure
+In Chaos
+In Loving Memory
+In Mute
+In Nomine
+In Solitude
+In Vain
+In Verse
+In We Fall
+Inannima
+Inaudita
+Inbred
+Incidente Tunguska
+Incoming Chaos
+Incompetencia
+Inconscientes|La Inconsciencia de Uoho
+Incorporeals
+Incursed
+INDAR
+Indecadence
+Indian Jam|India Jam
+Indignu
+Índigo
+INDIX
+Indomables
+Indras
+Inèrcia
+Inerth
+Inertial Mass
+Inês Sousa
+Inexorable End
+Infected Flesh
+Infekzioa
+Inferitvm
+Infernal Dreams
+Infernal Hate
+Infernal Kingdom
+Infertile Surrogacy
+Infestus
+Infra
+Ingresó Cadáver
+Inhuman
+Inhuman Architects
+Inhuman Depravation
+Inhumankind
+Iñigo Muguruza
+Injector
+InMune
+Inner Darkness
+Inner Helvete
+Inntrance
+Inòpia
+Inordem
+Inoren Ero Ni
+Inorganic
+Inoxi
+Inperius
+I.N.R.I.
+Insalubre
+Insania
+Insaniae
+Insaniam
+Insanity
+Insanity Wave
+Insight After Doomsday
+Insolenzia
+Inspira
+Instinto
+interrogación amor
+Interterror
+Intervenzione
+InThyFlesh
+Intolerance
+Intronautas
+Invasión
+Inverno Eterno
+Iodine
+Irae
+Iratxe Mugire
+Irazi
+IRIS
+Irkaia
+Iron Curtain
+Iron Hunter
+Ironsword
+Isaac Ulam
+Isasa
+Ishinohana
+Isiphilon
+Iskanbila
+Islandia Nunca Quema
+Ismael Serrano
+Israthoum|Geryous|Grendel
+Isthar
+It Was the Elf
+Itnuveth
+Itoiz
+It's Not Not
+Itziarren Semeak
+IV Reich
+Iván Ferreiro
+Iyari
+IZAL
+Izukaitz
+J Martina
+Ja t'ho diré
+Jabier Muguruza
+Jack Bisonte
+Jack Knife
+Jacky Trap|Jackytrap
+Jade
+Jafu'mega
+Jaime Urrutia
+Jamarazza
+James Vieco
+Jamie 4 President
+Japan Bee
+Jardín de la Croix
+Jaula de Grillos
+JaunDone
+Javier Álvarez
+Javier Aramburu
+Javier Avilés
+Javier Bergia
+Javier Quilez
+Javier Rodríguez Macpherson
+Javier Ruibal|Francisco Javier Ruibal de Flores Calero
+Javier Sólo
+Javier Vargas
+Javisoul
+Jay
+Jero Ramiro|Jerónimo Ramiro Sánchez|Jeronimo Ramiro
+Jester
+Jesús Antúnez
+Jesús García|Maguila
+Jesus the Snake
+Jet Lag
+Jhufus
+Jimmy Barnatán|Jaime Barnatán Pereda
+Jineta y los Apocalípticos
+Jinko Vilova
+Jo Campos
+Joan Colomo
+Joan Trenchs
+Joana Espadinha
+Joana Serrat
+João Afonso
+João Borsch
+João Couto
+João Pedro Pais
+Joaquim Costa
+Joaquín Agüera|ultrazone
+Joaquín Cardiel
+Joaquín Pascual
+Joel Fausto
+John is Gone
+John Serrano
+Joia
+Joker
+Jolly Joker
+Jon Busselo
+Jon Tessier
+Jonas Doon
+Jorge Cruz
+Jorge Martínez|Jorge Ilegal
+Jorge Rossy|Jordi Rossy
+Jorge Salán & BJ
+José Alberto Batiz|Batiz
+José Andrëa|José Martínez Arroyo
+José Andrëa y Uróboros|José Andrëa Uróboros|Uróboros
+José Carlos Molina
+Jose Domingo
+José Ignacio Lapido
+José Luis Abel
+Jose Manuel Medina
+José María Granados
+Jose Rockalcohol
+José y Manuel
+Joseba Irazoki
+Joseba Irazoki Eta Lagunak
+Joseba Tapia
+Josele Santiago
+Joserra Senperenea
+Joss Jeffersøn
+Josu García
+Josu Zabala
+Jotakie
+Jotas
+Jotnar
+Joxe Bilbao
+Joxe Ripiau
+JP Lohian & Klonen Klana
+JP Simões|João Paulo Nunes Simões
+Juan Aguirre
+Juan & Junior
+Juan Perro
+Juan Valdivia
+Juana Chicharro
+Juanimisterfly|Misterfly|Mist3rfly
+Juanita y los Feos
+Juárez
+Juguetes Rotos
+Juicio de Dios
+Júlia
+julia amor
+Julián Maeso
+Julio de la Rosa|De La Rosa
+Junior Míguez|Junior Minguez|Luis Míguez Rambaud
+Juniper Moon
+Jupiter
+Jupiter Lion
+Justice Department
+Justine
+JUZZ
+Kabbalah
+Kabuto Jr.
+Kactus Jack
+Kafarnaun
+Kafka
+Kaka de Luxe
+Kalashnikov
+Kaleko Urdangak
+Kalte Sonne
+Kandia
+Kangrena
+Kannon
+Kant Freud Kafka
+Kante Pinrélico
+Kaos Etíliko
+Kaos Urbano|Kais Urbano
+Kapitalistas Podridão
+Karbón 14
+Karbunko
+Karetus
+Karkaba
+Karlahan
+Karma Police
+Karne Cruda
+Kashbad
+Kashmir
+Kaskezur
+Katabatic
+Katarsi
+Kauta
+Keemiyo|Keemyo
+Keloidrop
+Keltoi!
+Ken Zazpi|Kenzazpi
+Kenedy
+Kermit
+Kerobia
+Ketama|Toma
+Keu Agirretxea
+Keziah
+KGB
+Khael
+Khmer
+Khorus
+KHY
+Kiki D'Aki
+Kiko Veneno
+Kill The President
+Killimanjaro
+Killus
+Kilmara
+King Putreak
+Kings of the Beach
+Kitai
+Kitsch
+Kitsch a la cova
+Kiwis
+Klama Libertas
+Klaus & Kinski
+Klepht
+Kloakão
+KLS
+Knibal
+Knights of Blood
+Knives
+Kohatu
+Kokoshca
+Kolpeka
+Koma
+Komando Ñi
+Kometa
+Kommando Baphomet
+Kommintern
+Konsumo Respeto
+KOP
+Kopilott
+Körgull the Exterminator
+Korkut
+Korroskada
+Kostra Nostra
+Kotebel
+Kramp|Bronze
+Krápula
+KrazarK
+Krell
+Kremlin SS
+Krimen y Kastigo
+Krossfyre
+Kruddö
+Krull
+KruzifiX
+Kudai
+Kuero
+Kurai Hana
+Kuraia
+Kvlt des Todes
+Kyle Dearn
+kyOresu
+Kyori
+L-Kan
+L.A.
+La Banda Trapera Del Río
+La Bien Querida
+La Bossa d'Urina
+La Brigada Lincoln
+La Broma de Ssatán
+La Broma Negra
+La Buena Mujer
+La Cabra Mecánica
+La Caixa Fosca
+La Caja de Pandora
+La Casa Azul
+La Costa Brava|Costa Brava
+La Cruzada
+La Culpa
+La Dama se Esconde
+La Élite
+La Estrella de David
+La Fase
+La Frontera
+La Fúmiga
+La Furia
+La Granja
+La Gripe
+La Guardia|La Guardia del Cardenal Richelieu
+La Hija Del Carroñero
+La Iaia
+La Inquisición
+La Jetée
+La Kinky Beat
+La La Love You
+La Ley de Mantua
+La Ludwig Band
+La Madre
+La Maniobra de Q
+La Mano Tonta de Cervantes
+La Mode
+La Monja Enana
+La Muñeca de Sal
+La Musicalité
+La Paloma
+La Paquera de Jerez|La Parquera de Jeréz
+La Parade
+La Perra Blanco
+La Peste Negra
+La Plata
+La puerta de los sueños|La porta dels somnis
+La Pulquería|La Pulkeria
+La Quina
+La Quinta Estación|La 5a Estación
+La Rabia del Milenio|La Rabia
+La Romántica Banda Local
+La Secta
+La Shica|Elsa Rovayo
+La Skala de Richter
+La Sonrisa de Julia
+La Sonrisa Invertida
+La Trinca
+La Trinidad
+La Tumba De Nicolas Cage
+La Unión|La Union en Concierto
+La URSS
+La UVI
+La Vaca Güano|La Vaca Güano Injerto de Vinagre
+La Vacazul|La Vaca Azul
+La Vil Canalla
+La Voz del Desierto
+Labanda
+Laberinttto
+Lagartija Nick
+Lagarto Amarillo
+Lágrimas de Sangre
+Laguna Goons
+Laia
+Lamashtus
+Lamatumbá
+Laments of Silence
+LÂMINA
+Lamprea Explosiva
+Lancaster
+Lancelot
+Langsuyar|Langsugar T.R.|Languyar T. Rex
+Lanzallamas
+Lapsus Planck
+Larrua Truk
+Larsen
+Las Aspiradoras
+Las Culebras
+Las Desnortadas
+Las Grecas
+Las Janes
+Las Máquinas
+Las Nurses
+Las Orejas del Lobo
+Las Otras
+Las Penas
+Las Petunias|The Petunias
+Las Ratas
+Las Ruinas
+Las Víctimas Civiles
+Last Fair Deal
+Last Hope
+Last Knight
+Last One Standing
+Last Prophecy
+Last Rain
+Last Son
+Last Titans
+Latzen
+Laura Lara
+Lauroba
+Laverge
+Law of Contagion
+Lázaro
+Lazy Stacy
+Lazy Sundays|The Lazy Sundays
+LBM
+Le Cliché
+Le Divan
+Le Mans
+Le Petit Comite
+Le Punk
+Le temps du loup
+Le Tour de Force
+Le Traste
+Le Voyeur
+Lead coffin
+Leather Heart
+Leaves
+LEBEND
+Lebre Frita
+Lecciones de Vuelo
+Lee Perk
+Left Brothers
+Left Hook
+Legacy of Brutality
+Legacy of the Seas
+Legado de una Tragedia
+Legen Beltza
+Legion
+Leihotikan
+Leire Martínez|Leire Martínez Ochoa
+Leiva|José Miguel Conejo Torres
+Leize
+Lek mun
+Lele Laina|José Anselmo Laina
+Lemniscata
+l'Emperador
+Lena d'Água|Helena Maria de Jesus Águas
+Lendrone
+Lenha
+Leo Jiménez|Juan Daniel Jiménez González
+Leo Mariño
+León Benavente
+Leonor Andrade|Ella Nor|Leonor Margarida Coelho Andrade
+Leonor ss
+Lèpoka
+Leprophiliac
+Les Atxes
+Les Aus
+Les Panches Surfers
+Les Rencards
+Les Très Bien Ensemble
+Leslie
+Lesma
+Letargo
+Lethargus
+Leukoners
+Levial
+Leviatán
+Levitants|The Levitants
+Levy Pants
+Lewis & The Strange Magics
+Leyenda
+L'hereu escampa
+L'Home Brut
+Liberakzion
+Libertad Condicional
+Lice
+Lichis|Miguel Ángel Hernando Trillo|Miguel Ángel Hernando
+Lie Detectors
+Lif
+Life Theory
+Lifelost
+Ligadura
+Light Among Shadows
+Lightning
+Like Drone Razors Through Flesh Sphere
+Like Peter at Home
+Lilim
+Lilith
+Limousine
+Lin Ton Taun
+Linda Guilala
+Linea Maginot
+Líneas Aéreas
+Linqae
+LionHead
+Liquid Land
+Liquid Machine
+Liquid Sun
+Lisabö
+Lisasinson
+Lisker
+LiTi
+Litoral
+Litost
+Litrociti
+Livewire
+Living for a Poo-Poo
+Living Impressions
+Living Tales
+Lizard
+Lizzies
+Llacuna
+Llvme
+(lo:muêso)
+Loan
+Lõbison
+Lobos Humanos
+Lobötomics
+L'odi social
+Lodo
+Lois
+Loita amada
+Lombardi
+Lone Star
+Looking for an Answer
+Looking for It
+Loop
+Lord of Confusion
+Lord Sin
+Lord Summerisle
+Lords of Bukkake
+Lorefice
+Loren D
+Lorena Álvarez
+Loretta Martin
+Loretta's
+Lorien
+Los Alambres
+Los Angeles
+Los Archiduques
+Los Aslándticos
+Los Bengala
+Los Bichos
+Los Botines
+Los Buges
+Los Buhos
+Los Burros
+Los Cafres
+Los Califas
+Los caramelos
+Los Carradine|Los Carradines
+Los Cheyenes
+Los Chicos
+Los Clavos
+Los Continentales
+Los Coronados
+Los Coronas
+Los Coyotes
+Los Cucas
+Los Daggers
+Los Dalton
+Los Daytonas
+Los De La Torre
+Los de Marras
+Los del Gás
+Los Del Rayo
+Los Delinqüentes|Los delincuentes
+Los Deltonos|Los del Tonos
+Los Derrumbes
+Los Elegantes
+Los Elepés
+Los Enemigos
+Los Eskizos
+Los Estanques
+Los Estudiantes
+Los Extraños
+Los Feliz
+Los Flechazos|Flechazos, Los
+Los Fresones Rebeldes
+Los Gandules
+Los Ganglios
+Los Gatos Negros
+Los Ginkas
+Los Grimm
+Los Gritos
+Los Guajes
+Los Hermanos Dalton|Hermanos Dalton, Los|Los heramnos Dalton
+Los H.H.
+Los Huracanes
+Los Íberos
+Los Imposibles
+Los Inductores
+Los Inhumanos
+Los Iribarnes
+Los Jaguares de la Bahía
+Los jambos
+Los Javaloyas
+Los King's Boys
+Los Limones
+Los Locos
+Los Lügers
+Los Lunes|Los Lunes Que Quedan
+Los Malinches
+Los Mambo Jambo
+Los Manises
+Los Misterios
+Los Motores
+Los Muertos de Cristo
+Los Mustang
+Los Nabos
+Los Nastys
+Los Negativos
+Los Niñatos
+Los Nivram
+Los No
+Los Pájaros Locos
+Los Paniks
+Los Pantalones Azules
+Los Pantoja
+Los Pasos
+Los Perros
+Los Petersellers
+Los Piratas|Los Pirates|Piratas
+Los Punk Rockers
+Los Radiadores
+Los Rápidos
+Los Rebeldes|Rebeldes
+Los Reconoces
+Los Relámpagos
+Los Riscos
+Los Rizillos
+Los Romeos
+Los Ronaldos
+Los Salvajes
+Los Sara Fontan
+Los Saxos del Averno
+Los Sencillos
+Los Seres Vacíos
+Los Shakers
+Los Sírex
+Los Soñadores
+Los Suizidas
+Los Tiki Phantoms
+Los Toreros
+Los Toreros Muertos|Toreros Muertos
+Los Tronchos
+Los Vengadores
+Los Vinagres
+Los Wilds
+Los Zigarros
+Loser
+Lost Desert
+Lost Grave
+Lost Minnow
+Lost Tapes
+Lóstregos
+Loto
+Lou Anne
+Lovely Luna
+Low Torque
+Lúa Gramer
+Lubianka
+Lúcia Moniz|Ana Lúcia Pereira Moniz
+Luciana Abreu|Luciana de Abreu Sodré Costa Real
+Luciférnaga
+Lucifugum
+LUCY
+Ludok
+Lüger
+Luis Brea
+Luis García Montero
+Luis Mesa
+Luis Moro
+Luis Pastor
+Luís Represas|Luís Paulo Fontes Represas
+Lujuria
+Lukiek
+Lula
+Lululemon
+Luminaria
+Lumpem
+Lumpen
+Lunatic Asylum
+Lunavieja
+Lupe|Ana Guadalupe
+Lupo Di Mare
+Lura|Lura Criola|Maria de Lurdes Assunção Pina
+Luter
+Luther
+LUX
+Lux Divina
+Lux Ferre
+Lux Fontaine|David Martínez
+Luz Futuro
+Lvnae Lvmen
+Lvz Silenciosa
+Lycanthropic Winter Moon
+Lys Morke
+Lyzzärd
+M-ak
+M-Martin
+Møntsën
+Mäbu
+Macarrada
+Macedònia
+Mad Juana
+Mad Squad
+Madame Germen
+Madame Godard
+Made of Clay
+Madee
+Madeleine
+Madmess
+Madre
+Maelstrom
+Maese Tor
+Maestro Reverendo|Ángel Muñoz Alonso|Ángel Muñoz-Alonso López
+Mafalda
+Mafalda Veiga|Mafalda Viega
+maga
+Magdalena
+Magec
+Magenta
+Magia Bruta
+Magick Brother & Mystic Sister
+Magnética
+Mahara
+Mai Mai
+Maika Makovski
+Main Line 10
+Mairollosnouta
+Maíta Vende Cá|Maita Vendeca
+Mal Du Siècle
+Mala Gestión
+Mala Reputación
+Malabriega
+Malämmar
+Malas Cartas
+Malas Noticias
+Malasangre
+Maldição
+Maldita
+Malefixio
+Malevolence
+Malformaciones Kongénitas
+Malkeda
+Mallacán
+M.A.L.M.
+Malmö 040
+Malos Tratos
+Malos Vicios
+Mamá
+Mamvth
+Man Daitõrgul
+Managaitz
+MANDRA
+Mandrágora Negra
+Maneiro
+Manel Cruz|Manuel Cruz|Manuel Gomes Coelho Pinho da Cruz
+Maniac
+Maniática
+Mano de Mono
+Manoel Macía|Manolo Macía
+Manolo García|Manolo García-Pérez
+Manolo Kabezabolo|Manuel Méndez Lozano|Manolo Kabezabolo y los ke se van del bolo
+Manolo Tena
+Manta Ray
+Mantra
+Mantra for Saints
+Manu Cubedo Borsky
+Manuel Cardoso
+Manuel Martínez Pradas
+Manuel Quijano
+Manuel Ramil
+Manuel Seoane
+Manuela Moura Guedes|Maria Manuela Guedes Outeiro Pereira Moniz
+Maple
+Máquina!
+Màquina Total
+Mar Otra Vez
+Māra Lisenko
+Maragda
+Maraña
+Marasme
+Marbh
+Marble Hill
+Marbles
+Marc Grau
+Marcelo Criminal
+Mare Nostrum
+Mares
+Margarita
+Margarita Quebrada
+MargenZero
+Maria Arnal i Marcel Bagés
+Maria Coma
+María del Mal
+Maria Hein
+Maria Rodés
+Mário Lopes
+Mário Mata
+Marisa Liz|Marisa Pinto
+Markos Untzeta
+Marlango
+Marmol
+Maronda
+Martes Niebla
+Marthyrium
+Martin Templum Domini
+Mártir
+Marxthrone
+Más Allá
+Más Birras
+Mascara
+Mass Burial
+Massive Stone
+Master Dy
+Mata-Ratas
+Mata-Ratos
+Matarse en la Castellana
+Mate|Alberto Matesanz
+Materia
+Mato Grosso
+Mau Jesus
+Mau Olhado
+Mauricio Aznar
+Mausoleo
+Max Suba & the Flying Pets
+Max Sunyer
+Maxthor
+May Oliver
+Mayor Tom
+Mazo
+Mazoni
+MC Zeca|Tomás Reis|rapper lourinhanense
+M.C.D.|MCD (spanish punk)
+McEnroe
+MDMA
+Me and The Bees
+Mecánica Popular
+Medalla
+Medical Etymology
+Medicina
+mediopelo
+Mediterráneo
+Medium Avathar
+Medo
+Medusa
+Meeky
+Mégaphone ou la Mort
+MeHnai
+Melange
+Melanism
+Melasuda
+Melenas
+Melliza
+Melmak
+Melocos
+Meltdown
+Meltem
+Memocracia
+Memória De Peixe
+Menara|Paula Colmenares León
+Mendeku Itxua
+Mendetz
+Menog
+Mequetrefe
+Mercedes Ferrer
+Mercromina
+Mercurianos
+Mermelada
+Mery Su
+Mesclat
+Mestiza
+Meszaroth
+Metalkrüsa
+Method Beatniks
+Metralleta
+Metrics
+Mezquita
+MG 15
+¡Miau!
+MICE
+Micky
+Micky y Los Tonys|Micky & Los Tonis
+Micro Audio Waves
+Micro Colossal
+Midi Puro
+Midnight Priest
+Mientras las abejas duermen|MLAD
+Migala
+Miguel Ángel Benítez
+Miguel Ángel Muñoz
+Miguel Ângelo trio
+Miguel Campello|Miguel Campello Garzón
+Miguel Gameiro
+Miguel Herrero
+Miguel Luz
+Miguel Morales|José Miguel Morales Barretto
+Mihise
+mike le rossetti
+Mike Radix
+Mike Sain't Louis
+Mike Stamper|Aitor Gómez Ruiz
+Mikel Abrego
+Milana
+Mileth
+Milhanas|Carolina Milhanas|Carolina Milagre Milhanas
+Milk 404
+Milkhouse
+Millia Oz
+MIM
+Mind!
+Mind Driller
+Mind Poetry
+Mindfeeder
+MindTaker
+Mindust
+Minerva Mayo
+Minibús Intergalàctic
+MINIM|MNIM
+Minimus
+Minor Empires
+Minority of One
+Minta & The Brook Trout
+Miquel Abras
+Miqui Puig
+Mirada de Ángel
+Miriam Rodríguez|Miriam Rodríguez Gallego
+Mirror Spell
+Miscelánea
+Mise en Abyme
+Misiva
+Miss Caffeina
+Miss España
+Miss Lava
+MISS X
+Mistweaver
+Misty Grey
+Mixomatosis
+Moby Dick
+Model Slaves
+Modernos
+Modestia Aparte
+Módulos
+Mohama Saz
+Moho
+Moksha
+Mölldyer
+Monasthyr
+Moncho Alpuente y los Kwai|Montxo Alpuente y los Kwai
+Mondo Infiel
+Monegros Acid Resort
+Mónica Ferraz
+Mónica Naranjo|Mónica Naranjo Carrasco
+MOÑIGO
+Monogono
+Monomonkey
+Mons Veneris
+Monstruo
+Montalvor
+Monte del Oso
+Monte Penumbra
+Montesco
+Montevideo
+Moon Orchard
+Moon Vision
+Moonflower
+Moonloop
+Moonshade
+Moonshakers
+Moonshine Wagon
+Morbid Flesh|Undertaker
+Mordecai Mapper|Project Mo)))rd|Mordecai Carthographer
+Mordor
+More Than a Thousand
+Morenas
+Moribundo
+Morkulv
+MorphiuM
+Morta
+Mortales Ingredientes
+Morte Incandescente
+Morte Psíquica
+Motel
+MotherSloth
+Motociclón
+Motorastola
+MotorSex
+Motorzombis
+MOURA
+Mourn
+Mourning Lenore
+Movimientos Invisibles del Sol
+Mox Nox
+Mr. Freak Ska
+Mr Liquorice|Michael John Chown|PK Chown
+Ms. Missery
+Muchachito Bombo Infierno|Muchachito
+Mucho Mungo
+Muert
+Mugrind
+Mujeres
+Muletrain
+MUMA
+Mundo Cão
+Mundo Matadero
+Muñeco
+Múnich 72
+Munlogs
+Mürfila
+Murk
+Muro
+Mus
+Music in Low Frequencies
+Música Urbana
+Mustang
+Mutant|Mutant Squad
+Mute
+Muy poca gente
+Muyayo Rif
+My Enchantment
+My Expansive Awareness
+My Last Words
+My Sweet Torment
+Mydgard
+Mystagos|Chains ov Beleth
+Mysterium
+Mysthical
+Naakhum
+Nacha Pop
+Nacho Campillo|José Ignacio Campillo Reino
+Nacho Goberna
+Nacho Vegas|Ignacio González Vegas
+Nación Reixa
+Nada X Liberar
+Nadadora
+Nadia Schilling
+Nadie
+Nadine
+Nadsat
+Nagasaki Sunrise
+Nagera
+Naggaroth
+Nagyszeben
+NahemaH
+Naizroxa
+Nakar
+Naked Monks
+Nakkiga
+Nancy Boy
+Nanda Devi
+NAO|Nao Galiza
+Napoka Iria
+Nara
+Narbeleth
+Narco
+Nargash
+Narsilion
+Narwhale
+Nashgul
+Nasty Surgeons
+Nat Simons
+Natalia Jiménez|Natalia Altea Jiménez Sarmento
+Natribu
+Naturectomy
+Naughty Zombies
+Nazgul
+Néboa
+Necesidad De Luchar
+Necrobode
+Necrophiliac
+Necroracle
+Necroven
+Needle
+Nefastu
+Nefret
+Negativa
+Negra Calavera
+Negro
+Negrüme
+Nekromatics
+Nekromorphine
+Nelson Carrera
+Nemesis Occulta
+Neo Zelanda
+Neon Lights
+Neonates
+Nerbio Bulkada
+Nerve Agent
+Nestter Donuts
+Net Weight
+Ñete
+Neter
+Nethervault
+Neubat
+Neuropsy
+Neverness
+Neverside
+Névoa
+Nevver
+New Buildings
+New Day
+New Wave Kill
+New Winds
+Nexus 6
+Nexx
+N.Fushigi
+Nhaarg
+Ni No Ni Nada
+Nice Weather for Ducks
+Nick Gain|Niki Francesca
+Nico Roig
+Nicotine's Orchestra
+Nidernes
+Nidhögg
+Night Hearth
+Nightcars
+Nightdream
+Nightjar
+Nightshift
+Nihility
+Nikola Tesla
+Niña Coyote eta Chico Tornado
+Niña Polaca
+Nine Stories
+Niño y Pistola
+Níobeth
+Nixon
+Niza
+No Children
+No Crafts
+NO FUCKS
+No me pises que llevo chanclas
+No One Alive
+No Picky
+No Regret
+No Relax|NoRelax
+No Time to Waste
+Noah Histeria
+Noctívagus
+Noctu
+Nocturna
+Nocturnal Reveries
+Noel Soto|Manuel Eduardo Soto Palomino
+NÖIA
+Noidz
+Noise Box
+Noiserv
+Nómada
+Nomad's Grin
+N.O.N.
+Nopresion
+Noraezean
+Nordkapp
+Nortada Gelada
+Northland
+Nörthwind
+Norton
+Norwald
+Nosoträsh
+Nostalgia del Absoluto
+Nothink
+Novedades Carminha
+Novel Driver
+NoWayOut|No Way Out
+Nox Insultum
+Nox Interna
+NU:N
+Nuclear Assao
+Nuclear Revenge
+Núcleo Terco
+Nudozurdo
+Nuestroctubre
+Nueva Fuerza
+Nueva Vulcano
+Nueve Desconocidos
+Nuevenoventaicinco|995
+Nuevo Catecismo Catolico
+Nuevos Dolores
+Nuevos Horizontes
+Nuevos Mundos
+Null
+Numen
+Nunatak
+Nunca Mates o Mandarim
+Nunca Nada
+Nunnery
+Nuno Barroso
+Nuno Lupi
+NUSQUAM
+Nycrama
+NZZN
+O Bom, O Mau e O Azevedo
+O Cerco
+O Killeds
+O Leo de Matamá
+O Manipulador
+O Quarto Fantasma
+Oak
+Oath
+Obediencia
+Obeses
+Objetivo Birmania
+Objetivo Perdido
+Obscure
+Obsesion
+Obsessió
+Obsidian Kingdom
+Obsolete Rockers
+Obstetra
+Obval
+Ocaso Épico
+Occelensbrigg
+Occhi di Farfalla
+October Equus
+Octubre
+Odd Switch
+ODDHUMS
+OdeOnDreams
+Ódio
+Odio Kallejero
+Odolaz Blai
+Odyssey
+Ofrenda Floral
+O'funk'illo|O funkillo
+Oh! Ayatollah
+Oh, Libia!
+Ohil
+Oi! N'Ast
+Oi! The Arrase
+Okkultist
+Okkur
+Oktopussy
+Olaia Inziarte
+Olatz Salvador
+Olavo Bilac
+Old Future Crash
+Old Yellow Jack
+Oldlace Nest
+Olé Olé
+Æolian|Aeolian
+Oliba Gorriak
+Oliva Trencada
+Olivia & the Random!
+Olor a muerto
+Olvido
+OM
+Omesthesia
+Omeveigues
+Omie Wise
+Omission
+Omited Grass Reaction
+Omitir|Bahamut
+Omni
+On the Loose
+On The Raw
+Ona Nua
+One for Apocalypse|OFA
+One Hundred Steps
+One Last Word
+Oneiric Delusion
+Onirea
+Oniricous|Ghül
+Onirik
+Onirismo
+Onirophagus
+Onomasy
+Onyric Joy
+Onysus
+Onza
+Opció K-95|Opció K95
+Opium Tea
+Oprimits
+Opus Dead
+Opus Eclypse
+O'QueStrada
+Oracle
+Orangotango
+Ordem Satânica
+Orden Mundial
+Ordo Funebris
+Orina
+Orion, The Fallen
+Ornamentos del Miedo
+Ornatos Violeta
+Orthodoxy
+Ortigões
+ORUM
+Os Azeitonas
+Os Dias de Raiva
+Os Diplomáticos de Monte-Alto|Os Diplomáticos de MonteAlto|Os Diplomáticos
+Os Ekos
+Os Lacraus
+Os Pontos Negros
+Os Resentidos
+Os Tubarões
+Òscar Briz i els Cors d'Aram
+Oscar Salas
+Óscar Sancho
+Oscuro Culto
+Osezno
+Osmosis
+Oso Leone
+OsoLuna
+Ósserp
+Ossifar
+Ostots
+OTAN
+Ouija
+Our Next Movement
+Over the Range
+Overlife
+Overloud
+Ovidi Montllor
+Ovni
+Owl's Blood
+Oyra
+Ozzy Bloody Bastard
+P H O B I /\\
+Pabellön 314
+Pablo and Paula Guarderas
+Pablo Benegas
+Pablo Díaz Fanjul
+Pablo Domínguez
+Pablo García Fernández
+Pablo López|Pablo José López Jiménez
+Pablo Solo
+Pablo und Destruktion|Pablo García Díaz
+Pacífico
+Paco Bandeira|Francisco Veredas Bandeira
+Paco Mitos
+Paco Ventura|Francisco Ventura Cano
+Paco Ventura Black Moon
+Painstruck
+Paisiel
+Paisley Express
+Pájaro|Andrés Herrera Ruiz
+Pakita Pouco
+Pakolas
+PAL
+Palegazer
+Pálidos
+Palmar de Troya
+Palmera
+Palo Domado
+Pan & Regaliz
+Pan Total
+Panaderia Bolleria Nuestra Señora Del Karmen|P.B.N.S.D.K.|P.B.B.S.D.K.
+Pancho Varona|Francisco José López Varona
+Pánico al miedo
+Panorama
+Pantokrator 333
+Pantones
+Panty Pantera
+Panzer
+Papa Topo
+Papaya
+Paperhouse
+Parabellum
+Paracetamol
+Paraguaii
+Paraíso
+Paralítikos|Paralíticos
+Paramétrica
+Paranoia
+Paranormales
+Parasma
+Parquesvr
+Particula
+Partido|Partido, La Banda
+Pastora
+Path of Redemption
+Patrullero Mancuso
+Pau Donés|Pau Donés Cirera
+Paul Isola
+Paula Koops
+Paula Teixeira
+Pauline en la Playa
+Paulo Cuevas
+Paulo Gonzo
+PAUS
+Pé Roto
+Peace After Pain
+Pechuga Band
+Pedro Abrunhosa
+Pedro Lourence
+Peephole
+Peepshow
+PeerGynt Lobogris
+Pega Monstro
+Peibol
+Peix a la sorra|Low-fi Thoughts
+Pelax
+Penelope Trip
+Penitência|Nightrealm|Metal Oscuro
+pennycocks|Penny Cocks
+Pep Laguarda
+Pep Sala
+Per7ume
+Perennial Isolation
+Pereza
+Perpetratör
+Perpetual Night
+Perralobo
+Perro
+Perros Urbanos
+Pervy Perkin
+Peste
+Peste & Sida
+Pester
+Pesticum
+Pestifer
+Pestilência
+Pestilength
+Pestkraft
+Peter Clifton Solés
+Petra
+Petrus Castrus
+Peyote Brujo
+Phantom Vision
+Phase Transition
+PhaZer
+Phenocryst
+Phlegeton
+Phonocaptors
+Phrymerial
+Phthisis
+PI2
+Pic-Nic|Los Pic-Nic|Picnic
+Pica & Trilha
+Piedad os lo ruego
+Piedra Roja
+Pies Descalzos - Tributo a Shakira|Pies Descalzos|Pies Descalzos - Shakira Tribute
+Piggies
+Pigs in Mud
+Pilar Homem de Melo
+Pili y sus Lechones
+Pilseners
+PILT|Π L.T.|TT L.T.
+Pimeä Metsä
+Piñata
+Pinball Wizard
+Piñén
+Pionera
+Piorreah
+Piperrak
+PIS
+Pistones
+Pitt Marvel
+Plaggha
+Plastic d'amour
+Plastic Woods
+Plastica
+Plástico
+Plataforma
+Platero y Tú
+Plaza
+Plowshare
+Pluto
+Poetry
+Poetry of Shadows
+Pointing Finger
+Poire
+Polar
+Polar Beats
+Pólo Norte
+Polock
+Pomeray
+Poncho K
+Pony Bravo
+Pop Dell'Arte
+Pop Five Music Incorporated
+Pop Tops|The Pop Tops
+Popper Ladies
+Porquinhos da Ilda
+Porretas
+Posession
+Positiva
+Pota Potaje
+Potemkin
+Potrotaino
+Power Burkas
+P.P.M.
+Predicador
+Prehistoric Whales
+Primal Attack
+Primitive Reason
+Priscilla Hernandez
+Prisma Circus
+Prison Affair
+Prison Flag
+Process of Guilt
+Processing Cut Mode
+Proclamation
+product0
+Profesor Popsnuggle|Profesor popsnugle
+Profundis Tenebrarum
+Project K
+Projecte Teletienda
+Pronoise|Pronoise Industrial Corporation
+Propaganda
+Proscrito
+Protesta
+Prototype IX
+Providencial
+Provocación al incendio
+Psicolorama
+Psicomonio
+Psicosis Critica
+Psicotropia
+Psideralica
+Psilocybe
+Psychic Equalizer
+Psycho Loosers
+Psychotropic Swamp
+Puagh
+Publio Delgado
+Pujà Fasuà
+Pülse
+Puma Pumku
+Pumuky
+Puñal
+Punkenstein
+Punkgrossos
+Puput
+pura vida.
+Puro Odio
+Purple Vellocet
+Purrquake
+Putilatex
+Putnam Was The Bastard
+Putrid Torso
+Puturrú de Fuá
+P.V.P.
+Pvrgatorii
+Pycaya
+Pylar
+Pyramid
+Pyramidal
+Qa'a
+Qamar
+Qayin Regis
+Qbits
+Qloaqa Letal
+Quaoar
+Quarteto 1111
+Queen Marsa
+Quentin Gas & Los Zíngaros
+Qui Incenditur
+Quídam
+Quimi Portet
+Quinta do Bill
+Quinteto Académico
+Quique González
+R12
+Ràbia Positiva
+Rádio Macau
+Radio Océano
+Radiocrimen
+Radity
+Rafa Pons
+Rafa Val|Rafael Martínez Valverde
+Rafael Maia
+Rafael Pacha|Rafael Pacha Molina
+Rafael Xavier
+Rafael Yugueros
+RÄIA
+Raimundo Amador|Raimundo Amador Fernández|Amador
+Rain
+Rainha Cólera
+Rainover|In Memoriam|Remembrances
+Rainy Days Factory
+Rakel Winchester|Raquel Riquelme Jiménez
+Ramón Lage
+Ramoncín|José Ramón Julio Márquez Martínez
+Ramp
+Rampalion
+Ramper
+RamRom
+Random Walkers
+Raptore
+Raquel Ralha
+RARO
+Rasgo
+Rat-Zinger|Ratzinger|Razinger
+Rata Negra
+Råten
+Ratones Koloraos
+Ratpenat
+Ravensire
+RAWLA
+Raxar
+Ray Heredia
+Rayo
+Raze
+Razers
+Razl
+Re:Aktor|Reaktor
+Reacció
+Reaccion Corrupta
+Reaching the Void
+Reality Slap
+Rebaño de Dios
+Rebeca Jiménez
+Rebel Noise
+Rebery
+Reborn
+Rebrote
+Red Apple
+Red Balance
+Red Beard
+RED CAN
+Red Eye
+Red Eyes
+Red Fountain
+Red Vector
+Red Wine
+Redemptus
+Redimoni
+RedLizzard
+Redneck Surfers
+REDNICUIDO
+Redshark
+Reduce
+RedWhore
+Reek
+Reflejos
+Refree|Raül Fernandez Miró|Raül Refree
+Regent Death
+Regna
+Regresión
+Reia Cibele
+Reina Republicana
+Reincarnation
+Reino de Hades
+Reis do Asfalto
+Remate
+Remei de Ca la Fresca
+Remembrance
+Remences
+Renaldo & Clara
+Replicants Anònims
+Repugnator
+Resaka Permanente
+Resilience
+Resistência
+Rest In Me
+Restos Sin Gloria
+Reticulate
+Revengeance
+Reverent Tales
+Reversos
+Revolta 21
+Revólver
+Rey Lui
+Rhune
+Ricardo Amorim
+Ricardo Azevedo
+Ricardo Vicente|Ricardo Vicente Lorenzo
+Richie Gee
+Ricky Diamond
+Riki López
+Río Bravo
+Rio Grande
+Riot Propaganda
+Risas Pillas
+Rising Core
+Rising Curse
+Rita Calypso
+Rita Guerra
+Rita Redshoes|Rita Pereira
+Rivendel
+Rivendel Lords
+ṘO
+Röadscum
+Roberto García
+Roberto Lorente Pérez
+Robot Porn
+Rocco
+Rock D.A.M.
+Rockbender
+Rockcelona
+Rocket Queen
+Rodeo
+Roger Pistola
+Roger Usart
+Román
+Roman Konoplev
+Romanthica
+Rombo
+Rooms
+Roquivários|Rock & Varius
+Rosario|Rosario González Flores|Rosario Flores
+Rosemary Baby
+Roser
+Ross
+Rosy Finch
+Rotem
+Rotten Light
+Rotten XIII
+Rottest Slag
+Rotura
+Rouille
+route666
+Rozalén|María de los Ángeles Rozalén Ortuño
+Ruach Raah
+Rubén Frutos García
+Rubén Pozo
+Ruby Ann
+Rude Pride
+Rufus T. Firefly
+Rui Reininho
+Rui Veloso|Rui Veloso - Auto da pimenta #2
+Ruido de Rabia
+Ruidoactivo
+Ruinas
+Rulo y la Contrabanda
+Runaleiks
+Runic
+Rural Zombies
+Russian Blood
+Rusty Daneel
+Ruttenskalle
+RYM|Royal Mail
+Sabicas|Sabica|Agustín Castellón Campos
+Sabor de Gràcia
+Sacco
+Sacha na Horta
+Sacrifice
+Sacrificio
+Sacrosanta Decadencia Occidental
+Sacrosodomy
+Saevus Finis
+Saga
+Sagan
+Sageness
+Sagrat
+Saguzar
+Said Muti
+Saïm
+Salada de Frutas|Salada De Fruta
+SALEY
+Salqiu
+Saltimbankya
+Salto
+Salvador Domínguez
+Sálvate si puedes
+Sam Scares
+Samael|ᛋᚨᛗᚨᛖᛚ
+Samantha Sánchez
+Sambre
+Samesugas
+Samuel Úria
+Samuraï
+Sanctuarium
+Sanctus Nosferatu
+Sandford Music Factory
+Sandra Monfort|Sandra Monfort Oliver|Sandra Montfort
+Sandré
+Sangre
+Sangre Azul
+Sangre Cavallum|Sangre Cavvalum
+Sangtraït
+Sangue Lusitano
+Sanjays
+Sannyasin
+Santa Justa Klan|SJK
+Santa Planta
+Santabárbara|Santebarbara|Santa Barbara
+Santacreu
+Santelmo
+Santi Balmes
+Santi Campillo|Santiago Campillo
+Santiago Auserón
+Santo Rostro
+Santonegro
+Santos & Pecadores
+SARCOMA|Luna Jiménez Blanco
+Sargon
+Sartegos
+Sartenazo Cerebral
+Satan
+SatanasiA
+Satanic Reich
+Satanize
+Satellites
+Saterdum
+Sátira
+Saturna
+Saturnia
+SATZAOOGA
+Sau
+Sauna Bytes
+SAUR
+Savaged
+Savia
+Scaladei
+Scandelion
+Scar for Life
+Scarificare
+Scarlett Gloss
+Scars of Logic
+Scars of Oblivion
+Scatterbrainiac
+Scent of Death
+Schwarz|Schwrz
+Scila
+Screams of Pain
+Scrig
+Scumdogs
+Sea Oil
+Sean Riley & The Slowriders
+Searching For A Hidden Place
+Seattle Rain
+Sebastià Gris
+seBENTA
+Sechem
+SecoSecoSeco
+Secrecy
+Secret
+Secret Army
+Secret Lie
+Secta Sonica
+Seed
+Segunda Persona
+Segundo Banana
+Selenitas
+Selvanauta
+Selvática
+Semana Santa
+semivitae
+Sen Senra
+Senior i El Cor Brutal
+Senogul
+Señor No
+Sensa Yuma
+Sentimen Beltza
+Sepulchral
+Sepulcration
+Sepulcro
+Sepulcros
+SerapiS Project
+Serch.
+Sereias
+Sergi Estella
+Sergio Castillo
+Sérgio Godinho
+Serpent
+Serpentes
+Servitutem
+Sesiones Ácidas
+Sete Pés
+Seventh Storm
+Sevilla Distorsión
+Seward
+Sewer Brigade
+Sex Code
+Sex Sodio Sullivan
+SeXplosion
+Sexy Sadie
+Shadowmare
+Shallow Waters
+Shalom
+Shamanic Ritual
+Shameful Heaven
+Sharp Knives
+Shattered Sigh
+SHC
+She Pleasures Herself
+Sheidim
+Sheiks|The Sheiks
+Sheregano
+sherezade
+Sherpa
+She's
+She's Spanish, I'm American
+ShiMa
+Shinealike
+Shinova
+Shit S.A.
+Shiva
+Shock!
+Shock Treatment
+Shock Wave
+Shonen Bat
+Shrapnel
+Shroud
+Shuarma|Juan Manuel Álvarez Puig|Shuarma Tylor
+Shurakay
+Shurprimoh Squad
+Siberiä
+Sibyl Vane|Sybil Vane
+Siddharta
+Sidecars
+SideQuest
+Sidonie
+Sierra
+Sierra Nevada
+Siesta!
+Sigilu
+Sigma Ori
+Silence 4
+Silence Equals Death
+Silence the Earth
+¡Silencio, Ahora, Silencio!
+Silent Protocol
+Silent Scream
+Silitia
+Silla Eléctrica
+Siloé
+Silver Fist
+Simbiose
+Simdrome
+Simón del Desierto
+Simon Flames
+Sin Tregua
+Sindicato del Crimen
+Sindicato Malone
+Sindicato Vertical
+Síndrome de Abstinencia
+Síndrome Moscow
+Sinergia
+Sinistro
+Sinner Rage
+Sirius
+Siroll!
+Sisa|Maestro Armando Llamado
+Sísmicos
+Sitiados
+Six to Fix
+Skacha
+Skakeitan
+Skama la Rede
+Skanda
+Skaparapid|Skaparrapid
+Skarmento
+Skatalà
+Skeletal Crew
+Skinning
+Skontra
+Skunk D.F.
+Sky Beats
+Slang
+Slap Guru
+Sleazy Basterds
+Sleep of Thoth
+Slimmy
+Slips y Sperma|Slips & Sperma
+Slow Connection
+*SLX*
+Smack Dab
+Smile
+Smix Smox Smux
+Smoking Souls
+Sniper Alley
+Snow Bungalow
+Snowman
+Sobresiduos
+Sobrezero
+Sobrino Sobrado
+Sobrinus
+Social Antix
+Social Combat
+Sofa
+Sofire
+S.O.K.
+Soka
+Sokarrat
+Sol Lagarto
+SOLACE of LUNA
+Solar
+Solar Corona
+Solar Weave
+Soldier
+Solera
+SolNegre
+Solveig
+Soma Planet
+Sombra
+Some Electric Noise
+Somebody
+Somos la Herencia
+Son of Cain
+Son of Sorrow
+Sonata Nocturna
+Song of Anhubis
+Sonia|Pilarín Espí
+Sonido Alfredo
+Sonneillon BM
+Sonnöv
+Sonora
+SONOSYK
+Sonotones
+Sons of Sevilla
+Sophie And Me
+Sorkun|Sorkunde Rubio
+Sorotan Bele
+SÖT
+Sota Terra
+Sotabosc
+Sotomonte
+Sotrac
+Soul Bisontes
+Soul of Anubis
+Soul Rubbers
+Soulbane
+Sound Crush|SoundCrush
+Sound of Silence
+Sovengar
+Sowplot
+Space Deer
+Space Fox
+Space Muff
+Spansuls 15mg
+Spectre
+Spectrum Mortis
+Speedemon
+Sphinx
+Spidikflotes
+Spitfire
+SPPPACE
+Spunky|Rafael Monsalve Kagi
+Spyro
+Squalor
+SraSrSra
+Stagnat
+Standstill
+Starlite & Campbell
+Stay
+Stay Homas
+Steal Your Crown
+Stealing Orchestra
+Steel Dragster
+Steel Horse
+Steelfall
+Steelforce
+Steignyr
+Stench of Sorcery
+StereoGénea
+Stereohate
+Stereophobia
+Stereozone
+Sterkvind
+Stinkbrute
+Stone of Patience
+Stones of Babylon
+Stonevalley
+Storm Legion
+Stormvold
+Stormy Mondays
+Strangers
+Strangulation
+Stravaganzza
+Strawberry Hardcore
+Streetwise
+Stukas
+Stupa
+SUA
+Subjugated
+Sublevados
+Subterranean
+Sucio Progreso
+Suevicha
+Sugarhill
+Sugarless
+Sugus
+Sui Generis
+Suicidas
+Suite
+Sujeto K
+Sulfur Giant|Sulphur Giant|Búfalo
+Summer of Hate
+Summon
+Summum Malum
+Sun Mammuth
+Sun of the Dying
+Sundae
+Sunday German Flowers
+Sunflowers
+Sunny Girls
+Supa Scoopa
+Super Heavy Bricks
+Superlaser
+Supernova
+Supersubmarina
+Supporting
+Supremative
+Supreme Soul
+Surf-a-tomica
+Surfin' Bichos
+Surfin Kaos
+Surroca
+Suru
+Survael
+Surya
+Susan 6
+Susan Santos & PR Band
+Susana Re
+Suspenders
+Suspiral
+Suzio 13
+Suzy & Los Quattro
+Svartden
+Svdestada
+Sven Martín
+Svipdagr
+Svuco
+Sweet Oblivion
+Sweet Q
+Sweet rage
+Swim to Drown
+Switch Off the World
+Switchtense
+Syberia
+Sycantrhope
+Sycantrhophylia
+Sylvia González Bolívar
+Symmetry of Pain
+Synlakross
+Systemik Viølence
+Tabletom
+Taburete
+Tachenko
+Tagus
+Tahúres Zurdos|Thaures Zurdos
+Taifa
+Taken
+Talea Jacta
+Tales for the Unspoken
+Tallowate
+Tam Tam Go!
+Tambor
+Tannhäuser
+TANO!
+Tantra
+Tántrica
+Tao
+Tara Perdida
+Taranis
+Tarantula
+Tarzán
+Taser
+TASMANIAN
+Tatxers
+TDK|TDeK
+Teana
+Tears of Martyr
+Tédio Boys
+Teething
+Teksuo
+Telephones Rouges
+Témpano
+Templeton
+Ten Shots and K.O.
+Tente
+Tentudía
+Tenue
+Terbutalina
+Tercer Sol
+Ternura
+Terrestre
+Terror Empire
+Terror Noxpheratur
+Terroristars
+Terry Williams
+Tess
+Testus
+Tete Novoa
+Texxcoco
+Th3Climb
+ThanatoSchizO
+Thangorodrim
+Thaykhay
+The Act-Ups
+The Allnighters
+The Allstar Project
+The Amber Electric
+The Anti-Patiks
+The Autist
+The Bardulians
+The Bateleurs
+The Benturas
+The Bering
+The Big Bang
+The Birras
+The Bisons
+The Black Chillies
+The Black Panthys Party|TheBlackPanthysParty
+The Black Wizards
+The Blackjaw
+The Blows
+The Bluestone
+The Boo Devils
+The Boogie Punkers
+The Book of Intxixu
+The Braslips
+The Bright
+The Bright Dark
+The Brisks|Los Brisks
+The Broken Horizon
+The Capaces
+The Caries Company
+The Chapter
+The Cheese
+The Circle Project
+The Clayton
+The Clits
+The Constant
+The Cost
+The Covenant
+The Crab Apples
+The Crazy Left Experience
+The Crépitos
+The Crocodiles|Ex-Crocodiles
+The Dead Poets
+The Dealers
+The Demencials
+The Desert Orchestra
+The Devouring Void
+The Dirty Coal Train
+The Dreams Never End
+The Dry Mouths|Bocas Secas
+The Elven
+The Eternal Fall
+The Eyes
+The Fakeband
+The False Friends
+The Fatty Farmers
+The Fenicians
+The Finikitos
+The Fire This Time
+The Flame 69
+The Flauters
+The Flying Caravan
+The Flying Rebollos
+The Foxholes
+The Freak Fandango Orchestra
+The Fuzz Drivers
+The Ghoul
+The Gilbert's Feed Band
+The Gold
+the good company
+The Grassland Sinners
+The Graveyard Ensemble
+The Groggy Dogs
+The Guilty Brigade
+The Gundown
+The Gurus
+The Happiness Project|Happiness Project
+The Hellbuckers
+The Heretic
+The Hidden Road
+The Hot Dogs!
+The Indigo
+The Interzone
+The Jack
+The Japanese Girl
+The Joy of Nature|The Joy of Nature and Discipline
+The Kagas
+The Killer Barbies|Killer Barbies|Killer Barbys
+The Last 3 Lines
+The Last Dandies
+The Last Oblation
+The Last Request
+The Last Twilight
+The Lazy Faithful
+The Lemon Lovers
+The Liberty
+The Lizards
+The Longboards
+The Loud Residents
+The Low Flying Panic Attack
+The Meas
+The Megatones
+The Milkman Conspiracy
+The Missing Leech
+The Monster Ones
+The Mood Rings
+The Moonstones
+The Mothercrow
+The Mouldy Cave Society
+The Murder Industry
+The Nash
+The New Raemon
+The Noises
+The Noyrd
+The Nu Niles
+The Oddballs
+The Oldians
+The Olrait's
+The Ominous Circle
+The Orujo Rock Band
+The Pages
+The Painkillers
+The Parrots
+The Peeping Toms
+The Penguins Band|The Penguins
+The Pepper Pots
+The Phantom Dragsters
+The Pinker Tones|The Pinkertones|The Pinkertons
+The Pleasure Fuckers
+The Punishers
+The Quartet of Woah!
+The Ramble Riders
+The Ransack
+The Ratazanas
+The Raven Autarchy
+The Real McCoyson
+The Rebels
+The Red Crayon Aristocrat Club
+The Red Crow
+The Refrescos|Los Refrescos
+The Riff Truckers
+The Right Ons
+The Rippers
+The Rising Sun Experience
+The Royal Blasphemy
+The Royal Landscaping Society
+The Sadists
+The Sand Collector
+The Secret Society
+The Shooters
+The Silver Linings|TSL
+The Skull Guru
+The Sky Creepers
+The Small Hours
+The Smokers
+The Somberlain
+The Sorcerer
+The Soul Jacket
+The Soulbreaker Company
+The Spammers
+The Spiteful
+The Starvan
+The Stirrings
+The Storm|Storm
+The Stormrider
+The Straikerz
+The Stud
+The Suicide of Western Culture|TSOWC
+The Sunday Drivers|Sunday Drivers
+The Symbolist
+The Temple
+The Tennessee Boys
+The Third Grade
+The Trouper's Swing Band
+The Twist Connection
+The Unfinished Sympathy|Unfinished Sympathy
+The Vegetables
+The Vicious Five|The Vicious 5
+The V.O. Quartet
+The Wax
+The Weatherman
+The Wheels
+The Winnerys
+The Wizards
+The Youths
+The Zephyr Bones
+Thee Operators
+Thee Orakle
+Theriomorphic
+Thermic Boogie
+Thirst of Revenge
+Thirteen Bled Promises
+This Drama
+This Frontier Needs Heroes
+thom archi|Thomas Argibay
+Thor
+Thormenthor
+Those Barren Leaves
+Thragedium
+ThrashWall
+Three of Me
+Throes + The Shine
+Through Shadows
+Through Void
+Thy Black Blood
+Thybreath
+Thyrant
+Tiago Bettencourt|Manuel de Malta|Tiago de Albergaria Pinheiro Goulart de Bettencourt
+Tiago Guillul|Tiago Cavaco|Tiago de Oliveira Cavaco
+Tibosity
+Tiburona
+Tiempo 555
+Tiempos De Ira
+Tigres|Tigres de Metal|Tigres de Oro
+Tigres Leones
+Tijuana in Blue
+Tílburi
+Tim|António Manuel Lopes dos Santos
+Timeless Necrotears
+Tino Casal|T. Casal|José Celestino Casal
+Tipico Pero Cierto
+Tipuaixí
+Tiro en la Nuka
+T.N.T.
+To All My Friends
+TOC
+Tod Huetet Uebel|Tod hütet übel
+Todesreich
+Todo O Nada
+TodoMal
+Toke de Keda
+Tokyo Sex Destruction
+Tomasito|Tomás Moreno Romero
+Toni Gominola y Los Impostores
+Toni Xuclà
+Tonino Carotone
+Tonto
+Tony Hernando|Antonio García Hernando
+Tony Luz
+Tooth
+Toothless Cage
+Topo
+Toranja
+TORD
+Toreros After Ole
+Tori Sparks
+Tormentü
+Tornische
+Torquoise
+Tort
+Tórtel
+Total Cannabis Addiction
+Totälickers
+Totengott
+Toulouse
+Toxikull
+Trabalhadores do Comércio
+Traboute
+Traço
+Train
+Trajano!
+Trallery
+Trampas
+Tramuntana
+Trance
+Transfer
+Trascëndental
+Trasgu
+Trashbaile
+Trasmoth
+Trastienda RC
+Travesti Afgano
+Travo
+Trece Forajidos
+Trees, Clouds & Silence
+Trees Will Tell
+Treitum
+Treku Armendariz
+Tremenda Jauría
+Tren Go! Sound System
+Tres41
+Tribu
+Triburbana
+Tricycles
+Trilogy 666|Trilogy
+Trineo
+Trinidad
+Trinta & Um|Trinta e Um
+Tritón
+Trobar de Morte
+Troika
+Trollcave
+Trono Além Morte
+Trono de Sangre
+Tröpical Ice Land
+Troubled Mind
+Trovante
+True Mountains
+TT Syndicate
+Tu Carne
+Tufi Meme
+Tugurio
+Tulsa
+Tumulum|Frozen Cruelty
+Tündra
+Turbo Junkie
+Turdetans
+Turment Nocturn
+Turnstile
+Turtle shell
+Tuya
+Twelve Dolls
+Twelve2Go
+Twenty Fighters
+TwentyInchBurial|Twenty Inch Burial
+Twilight
+Twin Seeds
+Twinchargers
+Twisted Face of Fading Beauty
+Txandal Vandals
+Txarly Usher y Los Ejemplares
+Txarrena
+Txetxo Bengoetxea
+Txorromorro
+Txuma Murugarren
+Txus di Fellatio|Jesús María Hernández Gil|Texus
+Tyr
+U-Clic
+Uaninauei
+Udol
+UEK
+Uger
+Ugly Bastards
+Ulfsark
+Ulises Lima
+Ulls
+Últim Cavall
+Última Esperanza
+Ultimo Asalto
+Último Resorte
+Último Templo
+Ultra
+Ultracuerpos
+Ultraligera
+Ulträqäns
+Ultratruita
+ultravioleta
+Umbra
+Umvra
+Una Bèstia Incontrolable
+Una Hora Más
+UnaxManoxAlxCuello
+Unbegotten
+Unbounded Terror
+Uncanny Chamber
+Unchosen Ones
+Unconsecrated
+Uncreation
+Undead
+Under Cover
+Under Taiga
+Undersave
+Undershakers
+Undrop
+UNE
+Unexpectance
+Uni_Form
+Unicorn on Ketamine|Unicorn on K
+Unicornibot
+Uniforms
+Univers
+Universal Circus
+Universal Theory
+Unnatural
+Unreal Overflows
+Unsa Gbar
+Uppercut
+Ur
+Urban Trapeze
+Urco
+Urgatz
+Uri Gheller y Los Cucharas
+Ursa
+Úrsula
+Ursus
+Urtz
+Uruk-Hai
+Use of Abuse
+User Ne
+Usura
+Utopium
+Utsik
+Uzga!
+Uziel
+Uzzhuaïa|Uzzuhaïa
+Vøidwomb|Voidwomb
+V3ctors
+Vacaciones
+Vaci∅
+Vacvvm
+VaDeBo
+Vado Permanente
+Vaee Solis
+Vai-te Foder
+Valhalla
+Valkyria
+Vallum
+Vampyric Winter
+Vampyrsgard
+VanパのProd&Beats
+Vanesa Martín|María Vanesa Martín Mata
+Vanexxa
+Vargas Blues Band
+Vargstuhr
+Varry Brava
+Vatican Spectrum
+Vectis
+Vega|Maria de las Mercedes Mígel Carpio
+Veintiuno
+Velcro
+Velkhanos
+Velo Misere
+Velocista
+Velório
+Velvet Kills
+VEMA
+Venas Plutón
+Vendetta
+Veneno
+Veneno California
+Venereans
+Veni Vidi Vici
+Ventr
+Vera Fauna
+Veracruz
+VerdCel
+Verea
+Vermes
+Verminous Knight
+Vermis Antecessor
+Verónica
+Versus
+Versvs
+Vertical
+Verus Dominus
+Vetala
+Via Quarta
+Via Sinistra
+Viaje a 800
+Víbora
+Viceversa
+Víctor García
+Victor Torpedo
+Vidas Ejemplares
+Vídeo
+Vidres a la sang
+Vidus
+Vientos Moderados del Este
+Vilmort
+Vinila von Bismark|Irene López Mañas
+Vinodium
+Violblast
+Violent Headache
+Viralata
+Vircator
+Virgem Suta
+Virulency
+Visceral Damage
+Viscopaf
+Visigozus
+Visions of Tragedy
+Vita Imana
+Vituperator
+Viuda
+Viva Las Vegas
+Viva Suecia
+Vlack
+Vlad
+Vltimas
+VOËMMR
+Voice of Hate
+Void of the Serpent One
+Voidescent|Andhord
+Volkoff
+Voltaje Cadáver
+Vómito|Vomito Social
+Vomitous Iniquity
+Von Dänikens|Von Dönikens|VonDänikens
+Vortex
+Vortex Core
+Vortice
+Voul
+Vrademargk
+Vulk
+Vulpes|Las Vulpes|Vulpess
+Vulpus
+Vurdala'ka
+Vürmo
+VVV [Trippin'you]
+Wømb
+W.A.K.O.|We Are Killing Ourselves
+Walden Dos
+Waldheim
+Wallride
+Walpurgis Nacht
+Wanderer
+Wann
+War Cult Supremacy
+War Dogs
+War Forest
+War Master
+Warfront
+WARG
+Wargoatcult
+Warren y los Primitivos
+Warsong
+Waste Disposal Machine
+Wasted Militia
+Wastëland Riders
+Waterland
+Wau y los Arrrghs!!!
+Wave Flow
+Waw
+W.C. Noise
+We All Die! What a Circus!
+We are Impala
+We Are Mono|Möno
+We Are Standard|WAS|Standard
+We Are the Damned|We Are the Inglorious
+We Bless This Mess
+We Ride
+We Were Heading North
+Weak
+Weaponry
+Webelos|Webeloss
+Wells Valley
+Wendy Lecter
+Wereworld
+Werther
+Westhia
+Wet Cactus
+Whales
+Whisky Caravan
+White Bats
+White Blast
+White Chameleon
+White Coven
+White Hounds
+White Stones
+whitedemon
+Why Angels Fall
+Why Go
+Wicked Wizzard
+Wild
+Wild Animals
+Wild Freedom
+Wild Fuzz Trip
+Wild Honey
+Wild Krash
+Wild Opera
+Wild Ripple
+Wildchains
+William Nowik
+Wind Koala
+Wintermoon
+Wipeout
+Wire Fence Project
+Wistful
+Witches' Sabbath
+Witchtower
+With All My Hate
+Withering The Core
+Witness My Fall
+Wolfssturm
+Wolrus
+Wom! A2
+Womb
+Wonderland
+Wordsong
+Worth It
+Wraygunn|Wray Gunn
+Wreck Totem
+Wrong
+Wülfcrown
+Wulfheim
+Wuolja
+X-Acto
+X-Katedra
+X-Wife
+Xabier Montoia
+Xaluc
+Xanguito
+Xarhanga
+Xarim Aresté
+Xavi Metralla|Xavier Escudero Gonzálvez
+Xavi Reija
+Xavi Reija Trio
+Xavi Sarrià
+Xavier Calvet
+Xe Osti
+Xeerox
+X.EGO
+Xeic!
+Xendra
+Xenoautopsy
+Xeque-Mate
+Xerión
+Xil Ríos
+Xiula
+Xkrude
+Xmilk
+Xoel López
+Xosé Manuel Budiño
+Xquè?|X-Que|Xqué Vol. 8
+Xtasy
+Xucu-Pà
+Xure
+yasumiyasumi
+Yawners
+Yellow Pixoliñas|Yelow Pixoliñas
+Yersinia Pestis
+Ynterceptor
+Yo Diablo
+Yogur
+Yogures de Coco
+YORCH
+YORCHH
+You Can't Win, Charlie Brown
+Young Fire
+Yskelgroth
+YunKe
+Z Legacy|Zeta Legacy
+Za!
+Zahorí
+Zakarrak
+Zålomon Grass
+Zanussi
+Zarama
+Zartako
+Ze Esatek!
+Zé Nabo|José Eduardo Paiva Rodrigues
+Zé Pedro
+Zea Mays
+Zebra Libra
+Zeidun|Zeidum
+Zelators
+Zelion
+Zen
+Zena 9
+Zenobia
+Zenttric
+Zënzar
+Zer Bizio?
+Zero
+Zinc
+Zingira
+Zinkha
+Zinkin'prim
+Zinvmm|Z I N V M M
+Ziryab
+Zlatan
+Zodiacs
+Zombie Dolls
+Zombies
+ZOO
+Zurrapa
+Zutroi

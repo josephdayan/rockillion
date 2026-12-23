@@ -1,0 +1,40 @@
+prompt: Name a past or present member of ABBA, Roxette, a-ha or Europe.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Frida|Frida Lyngstad|Ani-Frid Lyngstad|Anni-Frid Lyngstad|Anni-Frid Synni Lyngstad|Annifrid Lyngstad|Anni Frid 'Frida' Lyngstad
+Benny Andersson|A. Andersson|Göran Bror Benny Andersson|Benny Goran Bror Goeran Andersson|Benny Anderson
+Björn Ulvaeus|Bjoern K. Ulvaeus|B. Ulvaeus|Björn Kristian Ulvaeus|Bjoern K. K. Ulvaeus
+Marie Fredriksson|Gun-Marie Fredriksson
+Per Gessle|Peer Gessle|Per Håkan|Håkan Gessle|Gessle|Per Gessel|Son of a Plumber|Per Ghessle|Per Gesle|Per Gessl|Thomas Nyberg|Per Håkan Gessle|Pyr Gessle
+Morten Harket
+Joey Tempest|Rolf Magnus Joakim Larsson
+[2]
+Magne Furuholmen|Magne F
+Paul Waaktaar-Savoy|Pal Waaktaar-Savoy|Pal Waaktaar|P. Waaktaar-Savoy
+John Norum
+Mic Michaeli|Michael Michaeli|Gunnar Mathias Michaeli
+Ian Haugland|Jan Håkan Haugland
+John Levén|John Gunnar Levén
+Tony Reno
+Ola Brunkert
+Clarence Öfwerman|M.C. King Carli
+Agnetha Fältskog|Agnetha Faeltskog|Agneta Fältskog|Agnetha Falskog|A. Feltskūga|Aghetha Fältskog
+Christoffer Lundquist
+[3]
+Anders Herrlin|Dr. Renault
+Mats Arne Persson|M.P. Persson
+Pelle Alsing
+Dea Norberg
+Jonas Isacsson
+Mats "Myrdal" Persson
+Mia Lindgren
+Micke "Nord" Andersson
+Micke "Syd" Andersson
+Staffan Öfwerman
+Vicki Benckert
+[5]
+Kee Marcello
+[4]

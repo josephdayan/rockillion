@@ -1,0 +1,431 @@
+prompt: Name a song by Joy Division or New Order.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Blue Monday|Blue Monday (5.1)|Blue Monday (Alabamahalle, Munich)|Blue Monday (Fade Out)|Blue Monday (Hardfloor dub)|Blue Monday (Lee Coombs & The Freakazoids Rerub)|Blue Monday (Razormaid)|Blue Monday (Reading Festival 98)|Blue Monday (Sunkist commercial)|Blue Monday (official lyric video)|Blue Monday (re-ordered)
+Love Will Tear Us Apart|Love Will Tear Us Apart (5.1)|Love Will Tear Us Apart (Joy Division song)|Love Will Tear Us Apart (The Martin Hannett Tapes)|Love Will Tear Us Apart (Tower Ballroom, Birmingham)|Love Will Tear Us Apart (video clip)|Love Willl Tear Us Apart
+Bizarre Love Triangle|Bizarre Love Triangle (5.1)|Bizarre Love Triangle (Married to the Mob)|Bizarre Love Triangle (Razormaid)|Bizarre Love Triangle (Reading Festival 98)|Bizarre Love Triangle (video clip)
+She's Lost Control|She's Lost Control (Hyde Park Wireless)|She's Lost Control (5.1)
+Transmission|Transmission (5.1)|Transmission (Joy Division song)|Transmission (music video)|Transmission (pitch corrected)|Transmission II
+Regret|Regret (5.1)|Regret (Tocadisco dub)|Regret (Baywatch)|Regret (Reading Festival 98)|Regret (video clip)
+True Faith|True Faith (5.1)|True Faith (7")|True Faith (Eschreamer dub)|True Faith (Morel's Calling Shifty Dub)|True Faith (Morel's Extra Dub)|True Faith (Philip Steir Dub)|True Faith (Razormaid!)|True Faith (Reading Festival 98)|True Faith (Sexy disco dub)|True Faith (True Dub)|True Faith (video clip)
+Disorder|Disorder (false start)
+[2]
+Temptation|Temptation (5.1)|Temptation ("The Temptation of Victoria")|Temptation (7″)|Temptation (New York 81)|Temptation (Reading Festival 98)|Temptation (video clip)
+Ceremony|Ceremony (5.1)|Ceremony (New York 81)
+Confusion|Confusion (Pump Panel Reconstruction)|Confusion (Blade)|Confusion (Confused Ooh-Wee dub)|Confusion (Metropol, Berlin)|Confusion (Trip 1- Ambient Confusion)|Confusion (Walking on Sushine)|Confusion (a cappella)|Confusion (accapella)|Confusion (ooh-wee dub)
+The Perfect Kiss|Perfect Kiss|Perfect Kiss (5.1)|The Perfect Kiss (The Perfect Film)|The Perfect Kiss (video clip)
+Shadowplay|Shadowplay (5.1)|Shadow Play
+Crystal|Crystal (5.1)|Crystal (Digweed & Muir Bedrock dub)|Cristal|Crystal (Lee Coombs dub)|Crystal (video clip)
+Atmosphere|Atmosphere (5.1)|Atmosphere (Hannett)|Atmosphere (Reading Festival 98)|Atmosphere (video clip)
+Everything's Gone Green|Everything Gone Green|Everything's Gone Green (Electric Green)|Everything's Gone Green (Green Gone Hard)|Everything's Gone Green (Green for Help)|Everything's Gone Green (New York 81)|Everything's Gone Green (Procession 7″)|Everything's Gone Green (Show Me Green)
+New Dawn Fades
+Insight|Insight (pitch corrected)
+Touched by the Hand of God|Touched by the Hand of God (Razormaid!)|Touched by the Hand of God (Reading Festival 98)|Touched by the Hand of God (dub)
+Krafty|Krafty (The Glimmers dub)|Krafty (5.1)|Krafty (DJ Dan's Acid dub)|Krafty (video clip)
+Age of Consent
+Atrocity Exhibition
+Fine Time|Fine Time (Razormaid!)|Fine Time (video clip)
+Digital|Digital (5.1)|Digital (pitch corrected)
+Wilderness
+Interzone
+Warsaw
+Colony|Colony (Unissued)
+Dreams Never End|Dreams Never End (New York 81)|Dreams Never End (tape flip)
+Procession|Procession (New York 81)
+These Days|These Days (5.1)|These Days (Unissued)|These Days (pitch corrected)
+Dead Souls|Dead Soulds|Dead Souls (pitch corrected)
+[3]
+State of the Nation|State of the Nation (Shame of the Nation)
+Day of the Lords
+Elegia
+Isolation|Isolation (Reading Festival 98)
+Ruined in a Day|Ruined in a Day (Rhythm Twins Dub)|Ruined In A Day (Dance Hall Groove)|Ruined in a Day (The Dance Hall Groove)
+Twenty Four Hours
+Tutti Frutti
+Restless|Restless (Agoria dub)
+Round & round|Round & Round (7″)
+Shellshock|Shellshocked|Shell Shock|Shellshock (12")|Shellshock (factory b-side)
+Thieves Like Us|Thieves Like Us (Alabamahalle, Munich)
+A Means to an End|Means to an End
+Love Vigilantes
+Leaders of Men|Leaders of Man
+Jetstream|Jetstream (Jacques Lu Cont dub)|Jetstream (Tom Neville dub)|Jet Stream|Jetsream|Jetstream (Pete Heller dub #2)|Jetstream (Pete Heller remix) (Phela Vox)
+Waiting for the Sirens' Call|Waiting for the Sirens' Call (5.1)|Waiting for the Sirens' Call (Asle dub)|Waiting for the Sirens to Call
+World|World (The Price of Love)|World (Price of Love)|World (The Price of dub)|World (The Price of Love) (Brothers Dubstrumental)|World (The Price of Love) (Pharmacy dub)|World (The Price of Love) (The Sexy disco dub)
+Spooky|Spooky (Night Tripper dub)
+Singularity|Singularity (JS Zeiter dub)
+Passover|Passover (cut in)
+60 Miles an Hour
+Novelty
+Glass|Glass (pitch corrected)
+Truth|Truth (New York 81)
+No Love Lost
+Here to Stay
+Ice Age|Ice Age (pitch corrected)|The Ice Age
+As It Is When It Was
+Blue Monday '88|Blue Monday '88 (dub)|Blue Monday '88 (video clip)|Blue Monday 88 (Mars)
+Sunrise
+Be a Rebel
+Denial|Denial (New York 81)
+Komakino|Komakino (Reconstructed)
+Hurt|Hurt (UK 7″)
+In a Lonely Place|In a Lonely Place (Detail)
+Senses|Senses (New York 81)
+Chosen Time
+Heart and Soul|Heart & Soul (Apollo '98)|Heart and Soul (Reading Festival 98)
+The Village|The Village (Uni-Mensa, Dusseldorf)
+Failures|Failures (of the Modern Man)|Failure
+I Remember Nothing
+Subculture|Sub-Culture|Subvulture
+The Only Mistake
+Autosuggestion|Auto Suggestion
+Candidate
+Face Up
+Leave Me Alone|Leave Me Alone (Recreation Centre, Tolworth)
+Plastic
+Paradise|Paradise (Reading Festival 98)
+Someone Like You|Someone Like You (James Holden Heavy dub)|Someone Like You (Gabriel & Dresden Voco-Tech dub)|Someone Like You (Futureshock Strip Down)|Someone Like You (G and D Voco Tech dub)|Someone Like You (Gabriel and Dresden's Voco-Tech dub)
+The Eternal
+We All Stand|We All Stand (Recreation Centre, Tolworth)
+Guilt Is a Useless Emotion|Guilt Is a Useless Emotion (5.1)|Guilt Is a Useless Emotion (DJ Dan Misshow)|Guilt Is a Useless Emotion (MARK!'s True N.O. Vox)|Guilt Is a Useless Emotion (MARK!'s True N.O. dub)|Guilt Is a Useless Emotion (Morel's Pink Noise dub)
+Dream Attack|Dream Attack (Hooky Bass Over Playback)|Dream Attack (Monitor Playback)
+This Time of Night|This Time of the Night
+World in Motion|World in Motion (The B-Side)|World in Motion (video clip)
+People on the High Line|People on the Highline
+The Him
+The Sound of Music|Sound of Music
+Vanishing Point
+[5]
+Your Silent Face|Your Silent Face (5.1)|Your Silent Face (The Hacienda, Manchester)
+[4]
+19 Don't Do It
+1963|1963 ('95)
+24 Hours
+4′33″
+5 8 6|5 8 6 (The Hacienda, Manchester)|5-8-6 (Razormaid!)
+5.8.6.
+60 Miles Per Hour
+60 MPH|60 MPH (5.1)|60MPH
+A Door Opening in a Darkened Room
+A Total Shock
+Academic
+All Day Long
+All of This for You
+All The Way
+Ambience Atmosphere Warm-Up
+Anarchy in the UK
+Angel Dust
+Announcement
+Another One of Our Dance Rock Things
+Are You Ready?
+Are You Ready Are You Ready Are You Ready for This?
+Are You Ready for This?
+As You Said
+At a Later Date|At a Later Day
+Atmosphere Setting Up
+Atomic Monday
+Atrocity
+Avalanche
+B R Right Vs Exctasy
+Bachelor in Paradise
+Bass and Keyboard Playing
+Beach Buggy
+Behind Closed Doors
+Bernard and Hooky Jamming
+Best and Marsh|Best & Marsh (7″)
+Bizarre Dub Triangle
+Bizarre Love Triangle-94
+Blue Mandy
+Blue Monday 1983
+Blue Monday 1988|Blue Monday 1988 (No Samples)|Blue Monday 1988 (No Samples, Start Missing)
+Blue Monday 2005
+Blue Monday - 2016 Remaster
+Blue Monday-95|Blue Monday-95 (Hardfloor dub)
+Blue Monday Alice
+Blue Monday Alive
+Blue Monday/The Beach|The Beach/Blue Monday
+Blue Monday vs Relax
+Blue Order
+Broken Promise
+Brutal|Brutal (5.1)|Brutal (Rollo eq'ed as master 1 but vox down)
+Californian Grass
+Can't Get Blue Monday Out of My Head
+Can't Get My Time of My Head
+Cantante Sepolto
+Castle on the Hill Vs Blue Monday
+Chance|Chance (Atmosphere)|Chance (aka "Atmosphere")
+Chemical
+Clapping Drums Clapping Prog *.* N4 Complete Full Track + Noise
+Close Range|Close Range (5.1)
+Confused Beats
+Confused Phantom
+Confusion 2002
+Confusion 2007
+Confusion 87 (Dub)|Confusion 87
+Confusion Beats
+Crafty
+Cries and Whispers
+Cups Smash "Synth Filters Sweeps" Take #1
+Curtis, Hannett, Gretton Interplay, Chit Chat and Cup Smashing
+Dead Souls Sound Check Drums Recognition Check...
+Decades
+"dickhead D.J."
+Digital Ambience Warmth, Rooms Warm-Up, Shakin Speaker Dust Off
+Digital Full Track
+Dirty Disco
+Don't Do It|Don't Do It (7″)
+Double Top Mix
+Doubts Even Here
+Dracula's Castle
+Drafty (5.1)|Drafty
+Dream On (original mix) (Close Range)|Dream On
+Drums and Bass Full Atmosphere Warm-Up Silence
+Dub-Vulture|Dubvulture
+Dubbi Anche Qui
+Earlier in the Day
+Ecstacy
+Ecstasy
+Every Little Counts|Every Little Counts (full length)
+Every Little Thing Counts
+Every Second Counts
+Everyone Everywhere
+Evil Dust
+Exercise One
+Exit
+Feelin' Blue (Monday)|Feelin' Blue
+Field (mix 1 vox up) (Player in the League)|Field
+Film: Autosuggestion
+Film: Bury Riot
+Film: Closer
+Film: Dead Souls
+Film: Disorder
+Film: Epilepsy
+Film: Hypnotism
+Film: New Order
+Film: Northern Soul
+Film: Punk
+Film: The Eternal
+Fine Line
+Five Eight Six
+Freefall (mix 2) (Someone Like You)|Freefall
+From Night to Day
+From Safety to Where...?
+Full Circle (mix 2) (Run Wild)|Full Circle
+Full Eternal Track
+Full Track Ice Age
+Full Track N4 Programming Bass Guitar
+Get Out
+Get Ready New Music Sweeper
+Gimme Your Heart
+Girls Don't Count
+Glass - Breakout Full Track
+Glastonbury Festival 2016, Day 2: Other Stage (Headline)|Glastonbury Festival 2016, Day 2: Other Stage
+Great Walls
+Gregorian Chant 1
+Gregorian Chant 2
+Guilt Is a Useless Emotion (album version (Stuart Price))|Guilt Is a Useless Emotion (album version )
+Guilty Partner
+Guitar and Bass Checks
+Gutz
+Hannett Speaks
+Hannett's Lift Recording 1
+Hannett's Lift Recording 2
+Haystack
+Hellbent
+Here Comes the Hard Pack
+Hey Now What You Doing
+Hi-Fi Hooky Riffing
+Hip, Hot and 21
+Homage
+Homeless Vehicle
+Hooky Bass (All the Way)|Hooky Bass|Hooky Bass (''The Him'' Style Riff)
+Hour
+Hypnosis
+I C B
+I Don't Care
+I Find It Very Pleasurable
+I Love Plastic
+I Told You So
+ICB|ICB (New York 81)
+Ice Age Bass Ambience Warm-Up
+Il Lui
+I'll Stay With You
+I'm Not Alone vs Blue Monday
+In Conversation
+In the Warehouse (Incubation)|In the Warehouse
+Incubation
+Inside the Line
+Instrumental
+Intermission by Alan Wise
+It's Most Notable for the Quality of Its Sleeve
+iTunes Originals
+I've Got a Feeling
+Jetstream (Pete Heller remix (Phela dub))|Jetstream (Pete Heller remix )
+Joy Division - A Film by Malcom Whitehead
+Joy Division Keyboard Doodles
+Joy Division Number False Start 1
+Joy Division Number False Start 2
+Kiss of Death|The Kiss of Death
+Leigh Festival Stage Announcements/Disorder
+Let Yourself Go
+Let's G...
+Let's Go|Let's Go (Nothing for Me)|Let's Go (Salvation)
+Liar
+Living in the Ice Age
+Lonesome Tonight|Lonesome Tonight (Metropol, Berlin)
+Love Less
+Love Will Tear Us Apart 2
+Love Will Tear Us Apart '95
+Loveless
+Low-Fi Hooky Riffing
+Luminos vs Sexy Boy vs Blue Monday
+Mean to an End
+Megaremix
+Mesh
+Metronome Initial Adjustments #1
+Metronome Initial Adjustments, No. 2 Industrial Build Up Etc...
+Misplaced
+More Hi-Fi Hooky Riffing
+More N4 Drum Programming Bass Guitar
+Morning Night and Day
+Mr. Disco|Mr. Disco (Hooky Bass Over Playback)
+Mr.Disco
+MTO
+Murder
+N4
+N4 Europop
+N4 Industrial
+N4 More Warm-Up
+Negazione
+Nineteen63
+Noise Drums Sine Warm-Up
+Nothing but a Fool
+Novelty II
+Now We Can't Be Friends
+Ode to Joy|Ode to Joy (UK flexi)
+Opening Music (Japanese National Anthem)|Opening Music
+Orario Prescelto
+People Like the New Numbers
+Perfect Pit
+Perfect Timing
+Pictures in My Mind|Pictures in My Mind (detail)
+Play Safe, Lose Out
+Player in the League
+Pon De Floor vs Blue Monday
+Post Chatter
+Pre Chatter
+Primitive Notion
+Reaction
+Recoil
+Recording 'As It Is When It Was' and 'State of the Nation'
+Rock the Shack
+Rocking Carol
+Round & Round '94
+Run
+Run 2
+Run This River Dry (recall from submix) (Sabotage)|Run This River Dry
+Run Wild|Run Wild (Hyde Park Wireless)|Runwild (mix 3) (Primitive Notion)
+"Run Wild" Is a Very Personal Track
+Sabotage
+Salvation Theme
+Schranzed Blade
+Sensi
+Seven Months, Three Days Later
+Shake It Up
+Shame of the Nation
+Shellcock|Shellcock (Factory B-Side)
+She's Lost Control Again
+Shipwreck (mix 2) (Turn My Way)|Shipwreck
+Shipwreck of a Broken Man ("Turn My Way" no Billy Corgan)|Shipwreck of a Broken Man
+Sirens
+Sister Ray
+Skullcrusher|Skullcrusher (full length)
+Sogni Per Sempre
+Some Notes on the Keyboard
+Something Must Break|Something Must Break (added post production)
+Sooner Than You Think
+Special
+Spooky - Fluke Mix
+Sputnik
+Square Heat Ambience Workout
+Stray Dog
+Such a Good Thing
+Sugarcane
+Superheated
+Synth Ambience Warm-Up
+Synth tone
+Synthetic Fun
+Synthetic Fun, the Radio Edit
+Tape Das Rheingold Vorspiel
+Tapping on the Kick Drum
+Tapping on the Microphone
+Tasteful Rubbish is Still Rubbish
+Tasty Fish
+Temptation - 12" Version
+Temptation '98
+That's One of the Legends Anyway
+The B-Side
+The Beach
+The Drawback|The Drawback (All of This for You)|All of This for You (The Drawback)
+The First Album "Movement" Was Very Tentative
+The Five Year Plan...
+The Game
+The Game - Mark Reeder spielt mit Stella Polaris
+The Happy One|Happy One
+The Kill|The Kill (detail)
+The Peter Saville Show Soundtrack
+"The Word Came Out of L.A."
+Theme
+Theme From "Best & Marsh"
+Then It All Started Going Wrong
+There Was No Great Plan
+They Walked in Line|They Walked in Line (added post-production)
+This Was Tomorrow
+Times Change
+Tokyo Drift - HYPERTECHNO
+Too Late
+Touched|Touched (Dear Tina dub)
+Touched by the Hand of Dub
+True Dub
+True Faith 2002
+True Faith '94|TrueFaith-94|TrueFaith-94 (Eschreamer dub)
+True Faith V1
+True Faith V2
+True Faith V3
+True Faith V4
+TrueFaith (Sexy Disco Dub)|TrueFaith
+Turn|Turn (5.1)
+Turn My Way
+Turn New Drum
+Turn the Heater On
+Ultraviolence|Ultraviolence (First Avenue, Minneapolis)
+Unknown #1
+Unknown #2
+Unlearn This Hatred
+Untitled
+Untitled 1
+Untitled 2
+Verità
+Vicious Circle
+Vicious Streak
+Video 5 8 6
+Video 586
+Video 586 - 1
+Video 586 - 2
+Vietnam
+Walked in Line
+Way Of Life
+We Don't Really Know What We're Doing
+Weirdo
+Welcome to the Atrocity Exibition
+Whatever Your Think of It
+When I'm With You
+Who's Joe|Who's Joe (5.1)
+Working Overtime
+World in Mothion (Reading Festival 98)|World in Mothion
+World in Motion 96
+Young Offender
+You're No Good for Me|You're No Good for Me (Warsaw Demos)

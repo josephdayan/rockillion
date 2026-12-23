@@ -1,0 +1,605 @@
+prompt: Name a song by Guns N' Roses, Velvet Revolver or Slash.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Welcome To the Jungle|Welcome To The Jungle (5.1 Surround Sound)|Welcome To The Jungle (Dirty Dub Hole)|Welcome To The Jungle (Music Video - 5.1 Surround Sound)|Welcome to the Jungle (cut)|Welcome to the Jungle (cuts in)
+Paradise City|Paradiese City|Paradise City (5.1 Surround Sound)|Paradise City (Music Video - 5.1 Surround Sound)|Paradise City (encore)
+November Rain|November Rain (piano)|Novemeber Rain|November Rain (USA '92)|November Rain I|November Rain II
+Sweet Child O' Mine|Sweet Child of Mine|Sweet Child O'Mine|Sweet Child O' Mine (5.1 Surround Sound)|Sweet Child O' Mine (Music Video - 5.1 Surround Sound)|Sweet Child On Mine|Sweet Child'o Mine
+Don't Cry|Don't Cry (Alt. Lyrics)|Don't Cry (cut)|Don't Cry (encore)
+Knockin' on Heaven's Door|Knocking on Heaven's Door|Knockin' on Heven's Door|Knockin' at Heaven's Door|Knockin' on Heaven Door|Knockin' on Heaven's Door (USA '87)
+Patience|Patience (5.1 Surround Sound)|Patience (Music Video - 5.1 Surround Sound)
+Slither
+[2]
+It's So Easy|It's So Aasy|It's So Easy (5.1 Surround Sound)|It's So Easy (Music Video - 5.1 Surround Sound)
+You Could Be Mine|You Could Be Mine (interrupted)
+Civil War|Civil War (coninued)|Civil War (continued)|Civil War (stopped)|The Civil War
+Estranged
+Nightrain|Night Train|Nightrain (5.1 Surround Sound)|Nightrain (interrupted)|Nighttrain
+Mr. Brownstone|Mr.Brownstone|Mr. Brownstone (5.1 Surround Sound)
+Yesterdays|Yesterday|Yesterdaze
+Rocket Queen|Rocket Queen (5.1 Surround Sound)|Rocket Queen (w/It Tastes Good, Don't It?)|Rocket Queen I|Rocket Queen II
+My Michelle|My Michelle (5.1 Surround Sound)
+Chinese Democracy|Chinese Democracy (new)
+Live and Let Die|Live & Let Live|Live n' Let Die
+Used to Love Her|Used To Love Her (5.1 Surround Sound)|Used to Live Her
+ROCKSTAR 101
+Shadow of Your Love|Shadow Of Your Love (5.1 Surround Sound)|Shadow Of Your Love (Lyric Video)|Shadow of You Love|Shadow of Your Life|Shadows of Your Love
+Move to the City|Move To The City (Lyric Video)
+Mama Kin|Mam Kin
+Double Talkin' Jive|Double Talking Jive|Double Talkin' Joe|Double Talkin' Live|Double Talkin'Jive
+Pretty Tied Up|Pretty Tied Up (The Perils of Rock n' Roll Decadence)
+Bad Obsession
+Better
+You're Crazy|You Are Crazy|You're Crazy (5.1 Surround Sound)|You're Crazy (cuts in)
+Out Ta Get Me|Out to Get Me|Outta Get Me|Out Ta Get Me (5.1 Surround Sound)
+The Garden|The Garden (Official Music Video)
+One in a Million
+[3]
+14 Years
+Attitude
+Dead Horse
+Think About You|Think About You (5.1 Surround Sound)
+Wild Horses|Wild Horse
+So Fine
+Fall to Pieces
+This I Love
+Dust n' Bones|Dust and Bones|Dust'n'Bones
+Back in the U.S.S.R.
+Whole Lotta Rosie|Whole Lotta Posie
+Oh My God|Oh My God (new)
+Heartbreak Hotel|Heart Break Hotel|Heartbreak Hotel (VMA '89)
+Down on the Farm|Down on the Farm (UK Subs)
+Godfather Theme|The Godfather Theme|Godfather Theme (Includes Solos)|Godfather's Theme
+You Ain't the First
+Perfect Crime
+Reckless Life
+Anything Goes|Anything Goes (5.1 Surround Sound)|Anything Goes (diff. lyrics)
+Back Off Bitch
+Jumping Jack Flash|Jumpin' Jack Flash|Jumping Jack Flash (electric)
+Right Next Door to Hell
+Beautiful Dangerous|Beautiful Dangerous (official music video)|Beautiful Dangerous (unedited)
+Nice Boys|Nice Boys (Don't Play Rock n' Roll)
+Madagascar|Madagasca|Madagascar (new)
+Only Women Bleed|Only Woman Bleed|Only Women Beeld
+Street of Dreams
+Garden of Eden
+By the Sword|By the Sword (video clip)
+Since I Don't Have You
+Dead Flowers
+Mother|Mother (encore)
+Set Me Free
+I.R.S.
+Crash Diet
+Just Another Sunday
+Get in the Ring
+Back From Cali|Back From Cali (official music video)
+Always on the Run|Always on the Sun|Always Of The Run
+No More Mr. Nice Guy
+Sentimental Movie
+The Seeker
+Train Kept A Rollin'|Train Kept a Rolin'|Train Kept a Rolling|Tran Kept A Rollin'
+There Was a Time|There Was a Time (T.W.A.T.)
+Bring It Back Home
+Free Fallin'|Free Falling|Free Falling (VMA '89)
+It's Alright|It's allright
+Tie Your Mother Down
+Don't Damn Me
+The Blues|Blues|The Blues (New)
+Catcher in the Rye
+Hair of the Dog
+She Builds Quick Machines
+Ain't It Fun
+Bad Apples
+Do It for the Kids
+Godfather|The Godfather
+Starlight|Star Light
+Sucker Train Blues
+Big Machine
+[5]
+Coma
+[4]
+21 Forever
+"68"
+A Flash and a Feeling
+A Little Blues Tune
+A Massage From SLASH
+A Prayer
+A Sight to Behold
+Abduction
+ABSURD
+Across the Universe
+After, After The Whole Drug Period... I Used To
+Ain't Goin' Down|Ain't Goin' Down (a.k.a. Meet & Beer Jam)
+Ain't Goin' Down No More
+Ain't Talkin' 'bout Love
+Ain't the First
+American Man
+Announcement
+Another Brick in the Wall, Part 2
+Another Brick in the Wall, Pt. 2
+Anxious Disease
+Atlas
+Awful Dream
+Axl Dives From the Stage
+Axl talks
+Axl's Blues
+Axl's Rant
+Axl's Talkin'|Axl's Talking
+Axl's Thanks
+Baba O'Riley
+Baby Can't Drive
+"Back From Cali" Live From The Roxy
+Bad Gigs
+Bad Rain (official video)|Bad Rain
+Bad Time
+Band Inrtoductions
+Band Instructions
+Band Jam #1 + Voodoo Chile
+Band Jam #2 + Only Slash
+Band Workouts
+Bayangan
+Beautiful
+Because I Dig Playing... A Lot of Fun
+Been There Lately
+Beggars & Hangers
+Beggars & Hangers-On
+Behind the Scenes From 'By the Sword Music'
+Bent To Fly
+Best of Both Worlds
+Big Legged Woman
+Black Hole Sun
+Black Leather
+Bleeding In
+Blues Jam #1
+Blues Jam #2
+Bodies
+Bohemian Rapsody
+Bohemian Rhapsody
+Booze Party
+Born Under a Bad Sign
+Brain drum solo + You Could Be Mine
+Brazilian Samba (Viradouro)|Brazilian Samba
+Break and Rejuvenate
+Breakdown
+Breaking In
+Brown Sugar
+Buckethead's Solo 1 (Ninja)|Buckethead's Solo 1
+Buckethead's Solo 2
+Buick Makane|Buick Makane (Big Dumb Sex)
+By the Sword - Behind the Scenes
+By the Sword - Music Video
+Can't Get It Out of My Head
+Chains and Shackles
+Childhood's End
+Civil War #1
+Civil War #2
+Civil War #3
+Closing
+Cold Welcome
+Colors
+Come On, Come In
+Come Together
+Communication Breakdown
+Concert
+Cool Kids
+Cornshucker
+Crackerman
+Crazy
+Credits
+Crossroads
+Crucify the Dead
+Cycles of the Moon (Legends Collide)|Cycles of the Moon
+Dark Dreams
+Deathstalker
+Deep Down Inside
+Did You No Wrong
+Dime Store Rock
+Dirty Little Thing
+Dirty Little Things
+Dizzy Reed
+Dizzy Reed Piano Solo (No Quarter)|Dizzy Reed Piano Solo
+Dizzy solo + The Blues
+DJ
+DJ Ashba
+DJ Ashba Guitar Solo (Ballad of Death)|DJ Ashba Guitar Solo
+Do Your Part
+Doctor Alibi
+Documentary Section I
+Documentary Section II
+Documentary Section III
+Documentary Section IV
+Documentary Section V
+Don't Cry Tonight
+Don't Damn Me #1
+Don't Damn Me #2
+Don't Drop That Dime
+Don't Forget
+Don't Fuckin' Kill Each Other
+Don't You Cry
+Double Talkin' Jive Motherfucker|Double Talkin' Jive Mother Fucker|Double Talkin' Jive Mother Fuckers
+Double Talking|Doubletalking
+Down for the Count
+Dracula's Brides (The Bride of Frankenstein Lives)|Dracula's Brides
+Dream On
+Drums +Bass+Guitar Solos
+Drumsolo - Matt Sorum
+Duett From Drum and Guitar
+Duett From Guitar and Piano
+Dust in the Wind
+DVD
+Elected
+Emerald
+Escape From the Machines
+Excerpts From "Voodoo Chile"
+F?!*in' Riot
+Falling to Pieces
+Final Act
+Finck solo + Sweet Child O' Mine
+Fix
+Footage From the Riot
+For a Brother
+Fourteen Days
+Fourteen Years
+Freewheelin'
+Fucking Crazy|Fucking Crazy (You're Crazy)
+Fucking Off (In G)|Fucking Off
+Gadfather Theme
+Gas and a Dollar Laugh
+Get Out the Door
+Ghost
+GN'R Logo Hologroove Hologram
+Going to California
+Goodnight Tonight
+Gotten
+Gravedancer
+Guitar Improvisation
+Guitar Solo - Godfather Theme
+Guitar Solo, Part 1
+Guitar Solo, Part 2
+Guitar Solo (Slash solo)|Guitar Solo|Guitar Solo (Slash)
+Guitarsolo Slash - Godfather Theme
+Guns a Blazing
+Guns n' Roses Megamix
+Gypsy
+Hard Skool
+Have Faith
+Headspace
+Hell of a Drug
+Here to Stay
+Here's to Us
+Herod's Song
+Hold Out for Love
+Hollywood Rose
+Honky Tonk Women
+Hoochie Coochie Man
+Hope
+How Metal
+Human Being
+I Can Breathe
+I Don't Care About You
+I Don't Live Today
+I Hold On
+I Keep Smiling
+I Live for the Weekend
+I Mean For Me Personally... Makes It Exciting
+I Think... Tired From Playing
+I Used to Love Her
+I'd Like to Help You With Your Problem
+"If I Were A Woman I'd Be A Jezebel Junkie"
+If the World
+Illegal i Song
+Imagine
+Immortal Curses (Legends Collide)|Immortal Curses
+In All Honesty... We Haven't Reached Before
+"In Closing..."
+In the Summertime
+Instantly Turned On
+Instrumental #1
+Instrumental Blues
+Instrumental Jam #1
+Instrumental Jam #2
+Instrumental Voodoo Chile
+Interlude
+Interstate 80
+Interstate Love Song
+It Takes a Lot to Laugh, It Takes a Train to Cry
+It Tastes Good, Don't It?
+It Varies... What Night It Is
+It's All an Illusion
+It's Easy
+It's Really Hard... In General, You Know
+James Bond Theme
+Junior's Eyes
+Jurassic Park
+Just Sixteen
+Kashmir
+Keep Smiling
+Key to the Highway
+Kharis the Mummy (Legends Collide)|Kharis the Mummy
+Kick It Up a Notch
+Killing Floor
+Kissed It
+Kollaborationen ohne Genre-Grenzen
+Lamb's Blood
+Last Flight
+Layla
+Let It Roll
+Live Again (The Bride of Frankenstein Lives)|Live Again
+'Live & Let Die'... That Given Song, You Know
+Living for the City
+Lock 'n' Load|Lock 'n' Load (He Dies)|Lock 'n' Load (He Lives)
+Locomotion
+Locomotive (Complicity)|Locomotive
+Locomotive - Los Angeles 30.07.91
+Look at Your Game, Girl
+Lost in America
+Love and Let Die
+Love Theme From the Godfather
+Loving the Alien|Loving the Alien (Sometimes)
+Lower
+Magic Carpet Ride
+Mary Mary
+Matt Sorum on Loveline
+Matt Sorum Solo (drum solo)|Matt Sorum Solo|Matt Sorum Solo (Drum Solo) (Ilive)
+Maybe It's Time
+Mean Bone
+Mean Bone - Live From MTV Classic Launch
+Meet & Beer (jam)|Meet & Beer
+Merry Christmas
+Messages
+Metal Chestnut
+Mi Amor
+Miles Away
+Mississippi Queen
+Money
+"Money Owns Money"
+Mongoloid
+Mother Maria
+Mother Paradise City
+Motivation|Motivation (Tommy Stinson song)
+Mustang Nismo
+My Generation Remix
+My Michelle - Stockholm 17.08.91
+My Relationship... To Say Anything
+My Way, Your Way|My Way - Your Way (Anything Goes)
+My World
+Negative Creep
+Neither Can I
+Never Say Die
+Neversoft
+New Rose
+New Work Tune
+Nite Train
+Nite Traine
+No More, No More
+No Safety in Numbers
+Not Really Tired... Short Hairs
+Nothin'
+Nothing Left to Fear
+Nothing to Say
+November Rain - 2022 Version
+November Rain, Part 1
+November Rain, Part 2
+Now or Never
+Objectify|Objectify (Bumblefoot song)
+Observations
+Obsession
+Obsession Confession
+Oh Well
+"On A Cold Winter's Night"
+On the Road
+On the Run
+One Choice, Two Fates
+One Fine Day
+One Giant Farm
+Only Piano
+Opening
+Origins
+Our Broken Home
+Over, Under, Sideways, Down
+Pain and Premonition, Pt. 1
+Pain and Premonition, Pt. 2
+Papa Was a Rollin' Stone|Papa Was a Rolling Stone
+Parchman Farm Blues
+Passion
+Patience/Imagine
+Patience, Part 1
+Patience, Part 2
+Patience, Part I
+Patience, Part II
+Perhaps
+Piano Improvisation
+Pills, Demons & Etc.
+Pink Panther Theme
+Pradise City
+Promise
+Prostitute
+Psycho Killer
+Raw Power
+Re-Evolution: Making of Libertad
+Really, the Only Way... the Next Gig
+Red House
+Retrieval
+Revelations
+Rhiad and the Bedouins
+Riad n' the Bedouins
+Richard Fortus Guitar Solo (Blacklight Jesus of Transylvania)|Richard Fortus Guitar Solo
+Riff Raff
+Right in Your Face
+Riot
+Rise Today
+Rock Infamy
+Rock Star
+Rock Superstar
+Rockin My Life Away
+Ron "Bumblefoot" Thal
+Sabbath Bloody Sabbath
+'Safe' Is Definitely Not... Different, You Know
+Sahara
+Sail Away Little Sister
+Sail Away Sweet Sister
+Sail Away Sweet Sister/Bad Time
+Sail Away Sweet Sister the One Sweet Child O' Mine
+Saint Is a Sinner Too
+Salf Of The Heart
+Salt of the Earth|Salt on the Earth
+Saturday Night
+Savior With a Razor
+Scrap Bar Daze
+Scraped
+Send Me to Rock 'n' Roll Heaven
+Sermon
+Sex Type Thing
+Shackler's Revenge
+Shadows in Your Love
+Shake Your Money Maker
+She Mine
+Shooting From the Hip
+Shooting Up
+Shotgun Blues
+Signed and Sealed
+Silent Secrets
+Silkworms|Silkworms (new)
+Singer Required, Apply Within
+Sister
+Slash chats to Jools Holland
+Slash Guitar Battle
+Slash Guitar Solo - Speak Softly Love
+Slash on 'Slash'
+Slash Solo 1
+Slash Solo 2
+Slash Solo/Let It Be
+Slash solo n° 3
+Slash solo n.1
+Slash solo n.2
+Slash's Improv. Part 1
+Slash's Improv. Part 2
+Slash's Improv. Part 3
+"Slither" (Acoustic) from the disc Contraband|"Slither" from the disc Contraband
+So Long Sin City
+Soma City Ward
+Somebody Out to Get Me
+Someboy Out to Get Me
+Sonic Reducer
+Sore Thumb
+Sorry
+Sorry Not Sorry|Sorry Not Sorry (Rock version) (XXXX explicit)
+Sossego (Robin Finck Solo)|Sossego
+Spay
+Speak Softly Love
+Spectacle
+Standing In The Sun
+Starlight - Live From MTV Classic Launch
+Stone Free
+STORM RIDERS|STORM RIDERS (Music Video)
+Stormy Monday
+Sucker Train
+Superhuman
+Surrender
+Sweet Licks
+Sweet Lorraine
+Sweet Secousse of Mine
+Sympathy for the Devil
+That's... That's Cool... Pulling the Stops, You Know
+The Avengers
+The Blame Game
+The Blood Is Life (The Bride of Frankenstein Lives)|The Blood Is Life
+The Blood Lust
+The Brown Stone
+The Budding of the Rose
+The Danse of the Dead
+The Decline
+The Edge of the Switchblade
+The End of Tomorrow
+The Fear
+The Final Scare
+The Flash
+The General
+The Godfather - Rocket Queen
+The Gypsy Theme
+The Hunted Becomes the Hunter (Bride of Frankenstein Lives)|The Hunted Becomes the Hunter
+The Hunter
+The Jiggalo
+The Last Fight
+The Making of "SLASH" Album
+The Monster Reborn (Bride of Frankenstein Lives)|The Monster Reborn
+The One
+The Only Thing That I... Significant, You Know
+The Origins of Slash
+The Ossuary
+The Perfect Circle
+The Phoenix Incident
+The Plague
+The Pusher
+The Reason That It's Cool... All That Really Matters
+The Reward For... Too Long
+The Road to Stull
+The Rose Has Died
+The Secret Tower
+The Sound of LA
+The Sweet Lick
+The Thing That Makes... I Would Imagine
+The Tooth
+The Wilting of the Flower
+The Wrestler
+Theme for "The Godfather"
+Theme From the Godfather
+They're Out Ta Get Me
+Tierra Roja, Sangre Roja
+TOMBSTONE TOWN
+Tommy Stinson
+Tonight We Met (And Now We're Going to Fuck)|Tonight We Met
+Too Fast to Live
+Too Much Too Soon|Too Much Too Son
+Trauma
+T.V. Eye
+Under My Wheels
+Universal Monsters Rising
+Unknown Title Song #1
+Untitled
+Uppers and Uppers
+Urgency
+Used to... Cornshucker
+Various Solos
+Vasoline
+Vengeance Is Mine
+Vocalise
+Voodoo Child
+Walk This Way
+War Pigs
+Watch This
+We Belong Dead
+We Will Rock You
+Welcome to Stull
+Welcome to The
+Welcome to the Jungle #1
+Welcome to the Jungle #2
+Welcome To The Jungle (Slam Version) 124 BPM|Welcome To The Jungle 124 BPM
+We're All Gonna Die
+West Coast Junkie...
+West Coast Junkie "Rap"
+What Do You Want to Be
+What I Want
+When Love Comes to Town
+Where Do I Begin?
+Where You Belong
+White Christmas
+Wiggle Wiggle
+Wish You Were Here
+Wish You Were Here/Layla
+Wreckless|Wreckless (Reckless Life)
+Wreckless Life
+Yeah I Still... Many People
+Yeah, Unfortunately... Been Playing
+Years
+You Can't Put Your Arm
+You Can't Put Your Arms Around a Memory
+You Can't Put Your Arms - Attitude
+"You Give Me Mixed Messages"
+You Got No Right
+"You Pushed My Buttons"
+You're All Talk
+И аз мога

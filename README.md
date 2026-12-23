@@ -31,12 +31,13 @@ npm run dev
 
 ## How it fits together
 
-- `bank/*.txt`: the questions. 35 closed lists written by hand and 35 wide-open ones generated from
-  MusicBrainz and Wikidata. `bank/added/<id>.txt` holds names found missing later.
+- `bank/*.txt`: the questions. 59 closed lists written by hand and 433 generated from MusicBrainz and
+  Wikidata, most of them wide open. `bank/added/<id>.txt` holds names found missing later.
   Format and rules: [docs/AUTHORING.md](docs/AUTHORING.md).
 - `src/data/schedule.json`: which seven questions run on which day. A question runs once. Days already
-  played must not change. **It covers 10 days; after that the plan starts over**, so add days before then.
-- `src/game/config.ts`: `LAUNCH_DATE` (day #001), timer length, price label.
+  played must not change. **It covers 70 days, from 2026-11-19 to 2027-01-27; after that the plan starts
+  over**, so add days before then. The game opened on 2026-12-19: the first 30 days exist only in the archive.
+- `src/game/config.ts`: `LAUNCH_DATE` (first day of the plan; moving it renumbers saved games), timer length, price label.
 - `src/game/matcher.ts`, `normalize.ts`: the answer matcher (nicknames, short names, typos).
 - `scripts/pack.ts`: refuses to build if two answers share a name, an alias leads to the wrong answer, or
   a question lacks its one Rockillion answer.
@@ -53,7 +54,7 @@ All are off until their variable in `.env.example` is set.
 
 ## Selling the archive
 
-The last 15 days cost $4.99 once, through the Stripe Payment Link in `PAYMENT_LINK` (`src/game/config.ts`;
+The past days (60 at most, `ARCHIVE_DAYS`) cost $4.99 once, through the Stripe Payment Link in `PAYMENT_LINK` (`src/game/config.ts`;
 `VITE_STRIPE_PAYMENT_LINK` overrides it). The link must send buyers back to
 `https://rockillion.app/?session_id={CHECKOUT_SESSION_ID}`.
 

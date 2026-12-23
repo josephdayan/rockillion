@@ -1,0 +1,108 @@
+prompt: Name a past or present member of Dire Straits, Supertramp, Simple Minds or Electric Light Orchestra.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Mark Knopfler|Mark Nofler|Mark Freuder Knopfler|Mark Knofler|Mark Knopfler & His Band
+Jeff Lynne|Jeff Lynn|Jeffrey Lynne|Otis Wilbury|Clayton Wilbury
+Rick Davies|Richard Davies
+David Knopfler|Knopfler, David
+Roy Wood|Roy Adrian Wood
+Roger Hodgson|Charles Roger Pomfret Hodgson
+Bev Bevan|Beverley Bevan
+[2]
+John Illsley
+Richard Tandy
+Guy Fletcher|Guy Edward Fletcher|Guy E. Fletcher
+Alan Clark
+John Helliwell|John A. Helliwell|John Anthony Helliwell
+Richard Palmer-James|Richard William Palmer-James
+Kelly Groucutt
+Pick Withers|David Withers
+Terry Williams
+Bob Siebenberg|Robert Layne Siebenberg|C. Benberg|Bob C. Benberg
+Dougie Thomson|Douglas Campbell Thomson
+[3]
+Mik Kaminski
+Fred Mandel|Frederick Lawrence Mandel
+Mark Hart|Mark G. Hart
+John Giblin|John Gilbin|John Joseph Giblin
+Scott Page
+Charlie Burchill|Charles Burchill
+Gregg Bissonette|Greg Bissonette|Gregg Bissonnette|Greg Bisonette|Gregg Bisonette|Gregg Steven Bissonette
+Mike Edwards
+Carl Verheyen|Karl Verheyen|Carl William Verheyen
+Louis Clark|Louis Clarke|Clark
+Mel Gaynor|Mel George Gaynor
+Melvyn Gale
+Chris White
+Derek Forbes
+Hugh McDowell|Hugh 'H' McDowell
+Matt Bissonette|Matt Scott Bissonette
+Michael MacNeil|Mick MacNeil
+Michael d'Albuquerque|Mike de Albuquerque|Michael de Albuquerque
+Wilfred Gibson|Wilf Gibson
+Brian McGee
+Cliff Hugo|Clifford Clyde Hugo
+Frank Farrell|Francis Anthony Farrell
+[5]
+Hal Lindes
+[4]
+Amy Langley
+Andy Craig
+Andy Gillespie
+Berenice Scott
+Bernie Smith
+Bill Hunt
+Brad Cole|Bradley Davis Cole
+Cassie Miller|Cassie Miller Thornburg
+Catherine Anne Davies|Catherine A.D.
+Chereene Allen
+Cherisse Osei
+Colin Walker
+Dave Morgan|David Raymond Morgan
+Dave Winthrop
+Donavan Hepburn
+Duncan Barnwell
+Eddie Duffy|Eddy Duffy
+Gabe Dixon
+Ged Grimes
+Gordon Goudie|Gordon Ronald Joseph Goudie|Gord Goudie
+Iain Hornal|Ian Hornall
+Jess Cox
+Jesse Siebenberg|Jesse Grey Siebenberg
+Jim Kerr|James Kerr|Pripton Weird
+Jim McDermott
+Jo Webb
+Keith Baker
+Kenny Hyslop|Kenneth John Hyslop
+Kevin Currie
+Lee Pomeroy|Lee K. Pomeroy|Lee Keith Pomeroy
+Lee Thornburg|Lee R. Thornberg|Lee Thornberg
+Malcolm Foster
+Marc Mann
+Marcus Byrne
+Mark Kerr|Mark Joseph Kerr
+Mark Schulman
+Mark Taylor
+Martin Smith|Martin Andrew Smith
+Marty Walsh|Martin K. Walsh
+Melanie Lewis-McDonald
+Mick Wilson
+Mike Ogletree|Michael Ogletree
+Mike Stevens|Michael William Stevens
+Milton McDonald
+Pablo Padilla
+Peggy Baldwin
+Robert Millar
+Robin Clark|Robin Clarke
+Rosie Langley
+Rosie Vela|Roseanne Vela|Roseanne Roberts
+Sarah Brown
+Sarah O'Brien
+Steve Reid
+Steve Turner
+Steve Woolam
+Tom Walsh
+Tony Donald

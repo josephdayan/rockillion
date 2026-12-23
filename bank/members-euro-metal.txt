@@ -1,0 +1,72 @@
+prompt: Name a past or present member of Scorpions, Rammstein, Helloween or Accept.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Till Lindemann
+Klaus Meine
+Richard Z. Kruspe|Richard Z. Kruspe-Bernstein|Richard Kruspe|Richard Kruspe-Bernstein|Richard Zven Kruspe|Scholle
+Paul Landers|Heiko Paul Hiersche|Heiko Paul Landers|Paul H. Landers
+Christian Lorenz|Christian "Flake" Lorenz|Doktor Christian Lorenz|Flake Lorenz|Flake
+Oliver Riedel|Orgien-Olli
+Christoph Schneider|Christoph Doom Schneider
+[2]
+Rudolf Schenker|Rudolph Schenker
+Kai Hansen
+Matthias Jabs
+Michael Kiske|Ernie
+Michael Schenker
+James Kottak
+Mikkey Dee|Mikkey D|Micael Kiriakos Delaoglou|Michael Delaouglou
+Udo Dirkschneider
+Uli Jon Roth|Ulrich Roth|Uli John Roth
+Ingo Schwichtenberg
+Francis Buchholz
+[3]
+Michael Weikath
+Wolf Hoffmann|Wolf Hoffman
+Andi Deris
+Paweł Mąciwoda|Paweł Mąciwoda Jastrzębski|Pawel Maciwoda
+Herman Rarebell
+Markus Grosskopf
+Peter Baltes
+Sascha Gerstner
+Stefan Schwarzmann
+Mark Tornillo
+Daniel Löble|Dany Loeble|Dany Löble|Daniel Loeble|Dani Löble
+Ulrich "Uli" Kusch|Ulrich Kusch
+Roland Grapow
+Hans-Jürgen Rosenthal|Jürgen Rosenthal
+Herman Frank
+Michael Wagener
+Michael Cartellone|Michael Crislin
+Stefan Kaufmann
+Barry Sparks
+Jörg Fischer
+Ken Mary
+Ralph Rieckermann
+[5]
+Lothar Heimberg
+[4]
+Achim Kirschning
+Christopher Williams
+Curt Cress|Kurt Cress|Ernest Ribka
+David Reece
+Dieter Rubach
+Frank Friedrich
+Gerhard Wahl
+Ingo Powitzer
+Jan Koemmet
+Jim Stacey|James Stacey
+Joachim Kirchhoff
+Joe Wyman
+Johan Franzon
+Karl-Heinz Vollmer
+Ken Taylor|Kenneth Taylor-King
+Mark Cross
+Michael White
+Rob Armitage
+Rudy Lenners
+Werner Löhr
+Wolfgang Dziony

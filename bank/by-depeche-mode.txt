@@ -1,0 +1,417 @@
+prompt: Name a song by Depeche Mode.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Enjoy the Silence|Enjoy the Silence (Ecstatic dub)|Enjoy the Silence (4t Thieves reconstruction)|Enjoy the Silence (Bass Line)|Enjoy the Silence (Borealis Ossification)|Enjoy the Silence (DJ Beats)|Enjoy the Silence (Do Not Give to Dogs What Is Holy)|Enjoy the Silence (Framewerk 4X4 dub rewerk)|Enjoy the Silence (Framewerk 4x4 rewerk)|Enjoy the Silence (Framewerk chillout rewerk)|Enjoy the Silence (Framewerk rewerk)|Enjoy the Silence (Harmonium)|Enjoy the Silence (JBS Dramapiano rework)
+Personal Jesus|Personal Jesus (And Touch Space)|Personal Jesus (Boys Noize rework)|Personal Jesus (Edogg66)|Personal Jesus (Eric Prydz remix) (Sean Tyas rework)|Personal Jesus (Funky Breaks)|Personal Jesus (Heartthrob rework 2)|Personal Jesus (Holier Than Thou Approach)|Personal Jesus (Pump & Stomp)|Personal Jesus (Reach Out dub)|Personal Jesus (Restomped Telephone)|Personal Jesus (Sie Medway-Smith dub)|Personal Jesus (The Real Beat Box)
+Never Let Me Down Again|Never Let Me Down Again (Synaptic dub)|Never Let Me Down Again (Technoversion '99)
+Policy of Truth|Policy of Truth (Beat Box)|Policy of Truth (Abstructure's Side of the Case)|Policy of Truth (Ambi dub °98)|Policy of Truth (Framewerk chillout rewerk)|Policy of Truth (Framewerk rewerk)|Policy of Truth (Pavlov's dub)
+Just Can't Get Enough|Just Can't Get Enough (Esca-chan's Groovy House bootleg)|Just Can't Get Enough (N-I Halcyon Beats)|Just Can't Get Enough (minimal voices)
+People Are People|Are People People?|People Are People (E-cut)
+[2]
+Stripped|Stripped (Akash's Sex-Shop-Extension)|Stripped (Down to the trance)|Stripped (Faskil's GF Hyperactive)|Stripped (Metropolis Experiment I)
+Walking in My Shoes|Walkin in My Shoes
+Behind the Wheel|Behind the Wheel (Barcelona montage)|Behind the Wheel (Jaap Ligthart retouch)|Behind the Wheel (Raw Ride)|Behind the Wheel (dub)
+Strangelove|Strange Love|Strangelove (Axis Smiling Heart dub)|Strangelove (Dual Personality)|Strangelove (Heart Beat)|Strangelove (Narf-Re-Blinded)|Strangelove (Prolonged)|Strangelove (long X-Tended dub)
+I Feel You|I Feel You (DJ Acid dub)|I Feel You (Diver in Fire club)
+In Your Room
+Precious|Precious (DJ Dan's 6AM dub)|Precious (Dominatrix dub V2)|Precious (Gonzalo Sacc, Rodrigo Lapena interpretation)|Precious (In My Eyes)|Precious (IsLanD PBL dub)
+Only When I Lose Myself|Only When I Lose Myself (Caustic dub)|Only When I Lose Myself (Classic Quixotic v.2)|Only When I Lose Myself (Framewerk 4X4 rewerk)|Only When I Lose Myself (Framewerk chillout rewerk)|Only When I Lose Myself (Framewerk rewerk)|Only When I Lose Myself (Framewerk's Manhattan rewerk)|Only When I Lose Myself (Funk da Brat)|Only When I Lose Myself (Itashi's Way 99)|Only When I Lose Myself (Trancegenic dub)|Only When I Lose Myself (a cappella v.2)|Only When I Lose Myself (deep strings & melody)|Only When I Lose Myself (light strings)
+A Pain That I'm Used To|A Pain That I'm Used To (Jacques Lu Cont dub)|A Pain That I'm Used To (making the video)
+Freelove|Freelove (Deep Dish Freedom dub)|Freelove (Deep Dish club dub)|Freelove (Deep Dish dub)|Freelove (Josh Wink dub)
+Barrel of a Gun|Barrel of a Gun (Beating the Brain dub)|Barrel of a Gun (Recocked)|Barrel of a Gun (Stone Cold Distortion dub)
+Condemnation
+Little 15|Little 15 (Subsonic re-touch)|Little 15 (dub)
+Martyr|Martyr (Gore Fest 12″)|Martyr (Montage)|Martyr (Paul van Dyk dub)|Martyr (a cappella)
+World in My Eyes|World in My Eyes (Mode to Joy)|World in My Eyes (Around the World)|World in My Eyes (Bogus Brothers' dub)|World in My Eyes (Dub in My Eyes)|World in My Eyes (JP)|World in My Eyes (Jon Marsh to Joy)|World in My Eyes (Mayhem Mode)|World in My Eyes (Moby's dub)|World in My Eyes (Mode 2 Cure)|World in My Eyes (new riff)|World in My Eyes (old riff)
+I Feel Loved|I Feel Loved (Danny Tenaglia's Labor of Love dub)|I Feel Love|I Feel Loved (Desert After Hours dub)|I Feel Loved (Framewerk 4X4 rewerk)|I Feel Loved (Framewerk chillout rewerk)|I Feel Loved (Framewerk rewerk)|I Feel Loved (Heavenly v.2)|I Feel Loved (Obscure Insecurity)|I Feel Loved (Snare)|I Feel Loved (The BRAT dub)|I Feel Loved (Umek remix) (loop)
+Halo|Halo (Darktone)|Halo (Silence Counts in Large Amounts)|Halo (Southtribe Funk dub)|Halo (To Have and to Change the Landscape)|Halo (reinterpreted)
+A Question of Time|A Question of Time (Tanzhouse)|Question of Time
+[3]
+Everything Counts|Everything Counts (Oliver Huntemann & Stephan Bodzin dub)|Everything Counts (Huntemann & Bodzin dub)|Everything Counts (in Larger Amounts)
+Dream On|Dream On (Morel's Pink Noise dub)|Dream On (Bushwacka Tough Guy dub)|Dream On (Eurotech Groove dub)|Dream On (Octagon Man dub)|Dream On (Rock on)|Dream On (Top of the Pops)|Dream On (releveled)
+It's No Good|It's No Good (Club 69 Funk dub)|It's No Good (Club 69 Future dub)
+Home|Home (Beat 901)|Home (LFO Meant to Be)|Home (The Noodles & the Damage Done)|Home (experiment)
+Waiting for the Night|Waiting for the Night (Gadi Mitrani bootleg)|Waiting for the Night (bare)
+Black Celebration|Black Celebration (Retyped)|Black Celebration (cut)|Black Celebration (short Re-Fx)
+Photographic
+Master and Servant|Master and Servant (An On-U Sound Science Fiction Dance Hall Classic)|Master and Servant (Dislexic Integration)|Master and Servant (Zeroed)|Master and Servant (voxless)
+Shake the Disease|Shake the Disease (Backing Tape '90 V3)|Shake the Disease (Understand dub)
+Suffer Well|Suffer Well (Alter Ego dub)|Suffer Well (Neo Matrix)|Suffer Well (Tiga dub)
+John the Revelator|John the Revelator (Tiefschwarz dub)|John the Revelator (Bill Hamel's Audio Magnetics dub)|John the Revelator (James T. Cotton dub)|John the Revelator (Murk Mode dub)|John the Revelator (UNKLE dub)|John the Revelator (UNKLE reconstruction)
+Fly on the Windscreen|Fly on the Windscreen (final)|Fly on the Windscreen (Odyssey)|Fly on the Windscreen (Parralox dub)
+Useless
+Rush|Rush (German Bunker v.2)|Rush (Rush for You dub)|Rush (Strange Thing)
+Somebody
+A Question of Lust|A Question of Lust (Frail Integration)|A Question of Lust (Virus dub)|A Question of Lust (minimal)
+Wrong|Wrong (Kernfusion)|Wrong (Moodler re-touch)|Wrong (Peter Rauhofer dub)|Wrong (Thin White Duke dub)|Wrong (Trentemøller club dub)
+Leave in Silence|Leave in Silence (Active Integration)|Leave in Silence (Electro dub)|Leave in Silence (Reactivate Subreligion)|Leave in Silence (Sentimental Journey)|Leave in Silence (longer)|Leave in Silence (quieter)
+Clean|Clean (bare)|Clean (unreleased 12″)
+Mercy in You
+Peace|Peace (The Exploding Plastic Inevitable JK disco dub)
+The Dead of Night
+It Doesn't Matter Two|It Doesn't Matter Two (Brief Integration)
+Blasphemous Rumours|Blasphemous Rumors|Blasphemous Rumours (Flashghost)|Blasphemous Rumours (Metall Retro Long)|Blasphemous Rumours (Sixteen Candles dub)|Blasphemous Rumours (Summer Day dance cut)
+New Life
+The Sinner in Me
+Goodnight Lovers|Goodnight Lovers (Sea's Bass Bounce)
+Higher Love|Higher Love (Stimulation AW)
+I Want You Now|I Want You Now (Dyslexic Integration)
+See You|See You (Overground Mass dub)|See You (The 901 House Special)
+Sister of Night|Sister of Night (Ida Engberg's Walking Through the Light dub)
+The Things You Said
+In Chains|In Chains (Myer vs Wilder Deconstruction)|In Chains (Short X-Ray dub)
+Should Be Higher|Should Be Higher (MPIA3 Definition)
+Here Is the House|Here Is the House (G and D)|Here Is the House (Gabriel & Dresden bootleg)
+Nothing's Impossible|Nothing's Impossible (Impossible dub)|Nothing's Impossible (bare)|Nothing's Impossible (re jack)
+Hole to Feed
+Route 66|Route 66 (ReMode dub)|Route 66 (Stone Cold Arizona dub)
+Soothe My Soul
+When the Body Speaks|When the Body Speaks (Pack Jam dub)
+It's Called a Heart|It's Called a Heart (Emotion dub)
+Lie to Me|Lie to Me (Australian dub)|Lie to Me (Different Mode)|Lie to Me (Slow Flow)
+Judas
+Nothing|Nothing (Waveline)
+Something to Do|Something to Do (901 Stomp)|Something to Do (Do Something V 0.02)|Something to Do (Generic dub)|Something to Do (Sonix dub)
+[5]
+Dressed in Black|Dressed in Black (Black Shadows)|Dressed in Black (Dominatrix)
+[4]
+4′33″
+80's Heroes: Depeche Mode
+A Broken Mix
+A Continuous Mix
+A People Are Forest
+A Photograph of You
+Addiction
+Agent Orange|Agent Orange (MM Integration)
+Air-Drop Epidermic Duck
+All That's Mine
+Alone
+Always
+Always Let Me Be High
+Always You
+And Then...
+Angel
+Any Second Now|Any Second Now (Voices)|Any Second Now (Kernfusion V2)
+Are You Happier With Who You Are Now?
+Before We Drown
+Behind the Mix
+Better Days
+Big Muff
+Black Day
+Black Masses Megamix
+Blasphemous Dreams
+Blasphemous Rumours / Somebody
+Blue Dress
+Blue Monday
+Boys Say Go!
+Breathe
+Breathing in Fumes|Breathing in Fumes (Metropolis Experiment II)
+Broken
+But Not Tonight
+Caroline's Monkey
+Celebration
+Celebration Mix
+Celebration Mix, Part 1
+Celebration Mix, Part 2
+Christmas Island|Christmas Island (901)
+Classic Modes
+Coda
+Comatose
+Come Back
+Condemnated New Dress
+Corrupt
+Cover Me|Cover Me (Erol Alkan White Light rework)|Cover Me (Alt Out)
+Credits
+Crucified (The Interlude)|Crucified
+Damaged People|Damaged People (IsLanD reconstruction)
+Dangerous|Dangerous (Granger dub)|Dangerous (Hazchedub)
+Dave, How Do You Deal With Putting Your Emotions Into Martin's Lyrics?
+Death's Door
+Depeche (megamix) Strange Mix!|Depeche Strange Mix!
+Depeche Mode 1980-81: Do We Really Have to Give Up Our Day Jobs?
+Depeche Mode 1982: The Beginning of Their So-Called Dark Phase
+Depeche Mode 1987-88: Sometimes You Do Need Some New Jokes
+Depeche Mode 1989-90: If You Wanna Use Guitars, Use Guitars
+Depeche Mode 1996-98: Oh Well, That's the End of the Band...
+Depeche Mode: A Short Film
+Depeche Mode: M
+Depeche Mode Ultramix Edit
+Depeche Royal Mega Mode
+Dirt
+Disconet Megamix
+DM Mania
+DM Minimix
+DMC Exciter Megamix, Part 1
+DMC Exciter Megamix, Part 2
+DMC Exciter Megamix, Part 3
+DMC Exciter Megamix, Part 4
+Do You Have a Favourite Depeche Mode Video?
+Do You Miss Being on the Road?
+Do You See Yourselves as Part of an Electronic Musical Lineage?
+Don't Leave
+Don't Say You Love Me
+Dreaming of Me|Dreaming of Me (Millennium)
+DREAMING ON
+Easy Tiger
+Electronic Titties Assault
+Enjoy the Silence '04
+Enjoy the Silence 2004|Enjoy the Silence 2004 (7up club dub)
+Enjoy the Silence 2005
+Enjoy the Silence 2008
+Esque
+Eternal
+Eternity vs Enjoy the Silence
+Everything Slow Counts
+Excerpt From: My Secret Garden
+Exciter Megamix
+Fail|Fail (Cinematic cut)
+Flexible
+Flexible Rights
+Fools|Fools (Bigger)
+Fools Work Hard
+For This Album You're Touring Again. Is It a Greatest Hits Tour?
+Fpmip
+Fragile Tension
+Free
+Freestate|Freestate (Mesmerizing)
+French Megamix
+Front Dep Nitz
+Further excerpts from: My Secret Garden
+Fusion
+Get Right With Me|Get Right with Me (Blast da Loopda Loop)
+Get the Balance Right|Get the Balance Right (Departed)|Get the Balance Right (InComboOut)
+Ghost
+Ghost of Modern Time
+Ghosts Again
+Give Yourself to Me
+Going Backwards|Going Backwards (The Belleville Three Deep Bass dub)|Going Backwards (The Belleville Three Raw Detroit dub)
+Gold Market
+Goodbye
+Had You Lost the Plot?
+Happens All the Time
+Happiest Girl
+Happy Birthday Martin Gore!
+Headstar|Headstar (Cypher's dub)
+Heaven|Heaven (Blawan dub)|Heaven (Freemasons dub)
+Heroes
+Hey Track
+How About 'Personal Jesus'?
+How Confident Did You Feel Whilst Making 'Violator'?
+How Did Discovering Samplers Affect Your Music?
+How Has the Depeche Mode Sound Evolved?
+I Am You|I Am You (dub)
+I Like It
+I Sometimes Wish I Was Dead|I Sometimes Wish I Was Dead (dxl's Firechild Variation)|Sometimes I Wish I Was Dead
+I Want It All|I Want It All (Roland M. Dill dub)
+I Want You Little 15
+Ice Machine
+If You Want|If You Want To
+In De Mode Megamix
+In Sympathy
+In the End
+In Your Memory
+Insight
+Interlude #1: Mission Impossible
+Interlude #2: Crucified
+Interlude #3
+Interlude #5
+Intropain Reprise
+Introspectre
+It Doesn't Matter
+It Doesn't Matter 2
+It's a Long Time Since You Last Toured. You Must Be Nervous.
+It's a Lot
+It's Called a Dub
+It's Not Free Love, Good Jesus Enjoys the Silence
+It's Time for a New Life Megamix
+Jazz Thieves
+Jezebel
+John the Revelator / Lilian
+Junior Painkiller
+Just Can't Feel Loved
+Kaleid
+Left Out
+Life 2.0
+Light
+Lilian|Lilian (Chab dub)|Lilian (Hybrid House Ambient)
+Little Reconstruction
+Little Soul|Little Soul (Thomas Fehlmann flowing funk dub)
+Long Time Lie
+Love, in Itself
+Love in Itself · 2
+Love in Itself ∙ 3
+Love, in Itself ∙ 4
+Lovetheme
+Macro|Macro (Diversited)
+Making the Angel
+Making the Universe (film)|Making the Universe
+Massive Mode megamix
+Master... Set Me Free
+Mega Depeche v.3
+Megamix|Megamix (81:85)
+Megamix, Part 1
+Megamix, Part 2
+Megamode 1
+Megamode 2
+Memento Mori: Mexico City
+Memphisto
+Miles Away/The Truth Is|Miles Away
+Mission Impossible
+Mix of Faith and Devotion
+Mixo Phone Mode
+Mode Mega-Chillmix
+Monument
+More Than a Party
+Music Factory Mastermix
+My Cosmos Is Mine
+My Favourite Stranger
+My Joy|My Joy (Fc.uK's Long Slow Slide)
+My Little Universe|My Little Universe (Audiotox & Watson)|My Little Universe (Klever Production Bootleg)
+My Secret Garden|My Secret Garden (Plasma vox)|My Secret Garden (unreleased 12″)
+My Secret Garden Further Excerpts From: History
+Never Let Me Down|Never Let Me Down (Framewerk chillout rewerk)
+Never Let Me Go
+New Disease Rumours
+New Dress
+New Faces
+New Mode Mecca '90
+Newborn|Newborn (Diversified)|Newborn (Dominatrix Kernfusion)
+Ninja mix
+No More (This Is the Last Time)|No More
+Nodisco|No Disco|Nodisco (Pop Silver Series)
+Nothing to Fear|Nothing to Fear (Bros)|Nothing to Fear (Noogman's Revenge)
+Now, This Is Fun
+Oberkorn (It's a Small Town)|Oberkorn
+Oh Well|Oh Well (Black Light Odyssey dub)
+Old School Megamix
+One Caress
+Pain
+Painkiller|Painkiller (7 Inch cut)
+People Are Everything
+People Are Good
+Perfect|Perfect (Ralphi Rosario dub)|Perfect (Roger Sanchez dub)
+Personal Fahrenheit (Olmega & El Ravi Mash up)|Personal Fahrenheit
+Personal J.
+Personal Jesus 2005
+Personal Jesus 2011
+Personal Leiermann
+Personal Man Made Jesus Machine (Dominatrix mash)|Personal Man Made Jesus Machine
+Personal Roadhouse Shout
+Pimp Mix
+Pimpf
+Pipeline|Pipeline (Chill Out dub)|Pipeline (Kernfusion)
+Playing the Angel
+Playing the Angel EPK
+Pleasure, Little Treasure
+Poison Heart|Poison Heart (Soulsavers re-work)
+Policy Zoom Megamix
+Poorman
+Precious ((o)†hers mix)|Precious ( †hers mix)
+Princess Di Is Stripped Mix
+Puppets|Puppets (Minimal rework)
+Real Outdoors
+Reason Man
+Sacred
+Sannis Dance Mix
+Satellite|Satellite (Silent Green)
+Scum
+Sea of Sin|Sea of Sin (Sensoria)
+Secret to the End
+Servant and Master Mix
+(Set Me Free) Remotivate Me|Remotivate Me
+Sfaction Master
+Shake da People
+Shame
+Shine
+Shouldn't Have Done That
+Shout
+Sibeling
+Slow
+Slowblow
+So Cruel
+So Much Love
+Some Great Reward (A Dark trance)|Some Great Reward
+Sometimes|Sometimes (Rippin' da Master)
+Sonata No. 14 in C♯m (Moonlight Sonata)|Sonata No. 14 in C♯m
+Soul With Me
+Sounds of the Universe (a short film)|Sounds of the Universe
+Spacewalker
+Speak to Me
+Spirits in the Forest
+Stjarna
+Stories of Old|Stories of Old (The X-tended Moonlight dub)
+Strangemix
+Surrender|Surrender (bare)
+Survive
+Sweetest Perfection
+Sweetest Pleasure Tonight
+Technology Megamix
+Television Set
+Tell Us About the 'Barrel of a Gun' Video.
+The Best of Depeche Mode, a Short Film
+The Bottom Line
+The Child Inside
+The Choosing: Never Let Me Down Again
+The Darkest Star|The Darkest Star (Holden dub)
+The Great Outdoors|The Great Outdoors (Re-Motivated)
+The Instrumentals
+The Landscape Is Changing|The Landscape Is Changing (The World Is Over dub)
+The Love Thieves|The Love Thieves (La Femme Nikita)
+The Meaning of Love
+The Official Megamix
+The Price of Love
+The Screening: Black Celebration
+The Screening: In Your Room
+The Screening: It Doesn't Matter Two
+The Screening: It's No Good
+The Screening: Waiting for the Night
+The Sun and the Moon and the Stars
+The Sun & the Rainfall|The Sun and the Rainfall (Black Light Odyssey's Further Excerpts dub)|The Sun and the Rainfall (Industrial Pray)
+The Sweetest Condition|The Sweetest Condition (Sweetestgloo)
+The Worst Crime
+This Is Fun (Dominatrix Project)|This Is Fun
+To Have and to Hold|To Have and to Hold (Spanish Taster)
+Told You So
+Tomorrow's Dance
+Tora! Tora! Tora!
+Tora! Tora! Tora! (Karlsson + Winnberg (from Miike Snow) remix)|Tora! Tora! Tora! (Karlsson + Winnberg remix)
+Tour Announcement
+Tour of the Universe Screens: Come Back
+Tour of the Universe Screens: Enjoy the Silence
+Tour of the Universe Screens: In Chains
+Tour of the Universe Screens: Personal Jesus
+Tour of the Universe Screens: Policy of Truth
+Tour of the Universe Screens: Precious
+Tour of the Universe Screens: Walking in My Shoes
+Touring the Angel Documentary
+Touring the Angel (I Want It All theme)|Touring the Angel
+Two Minute Warning
+Ultra Mega Mix
+Universal Soldier
+Uselink
+Usual Thing, Try and Get the Question in the Answer (film)|Usual Thing, Try and Get the Question in the Answer
+Violated Silence
+Violently Happy
+Wagging Tongue|Wagging Tongue (Edu Imbernon & Clemente 'Imbermind' Vision)|Wagging Tongue (official video)
+Warm People in the Cold
+Was 'Construction Time Again' Pivotal in Depeche Mode's Development?
+Was It Depressing That It Had Got This Bad?
+Was Vince Clarke the Creative Spark Behind 'Speak and Spell'?
+Welcome to My World
+Were You Aware You Were Pioneering New Ways of Recording?
+What Direction Is the Band Going in on 'Only When I Lose Myself'?
+What Was the Lyrical Theme Behind 'Ultra'?
+What's Your Name?
+When Did You Start Working With Anton Corbijn?
+Where's the Revolution|Where's the Revolution (Ewan Pearson Kompromat dub)|Where's the Revolution (Simian Mobile Disco dub)
+Who Is?
+Why Do You Think You Became So Successful in America?
+With the Last Album 'Ultra' You Didn't Tour. Was That a Good Idea?
+Work Hard
+World Full of Nothing
+You Move
+Your Fans Are Incredibly Loyal. Why Do You Think That Is?
+Zenstation

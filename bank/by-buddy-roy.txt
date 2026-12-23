@@ -1,0 +1,1021 @@
+prompt: Name a song by Buddy Holly or Roy Orbison.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Peggy Sue|Peggy Sue (Ed Sullivan Show)|Peggy Sue (KLLL jingle)
+Oh, Pretty Woman|Oh, Pretty Women|Oh Pretty Woman (Caisse d'épargne)|Oh, Pretty Woman (Encore)
+That'll Be the Day|That Will Be the Day|That 'll Be the Day|That Be the Day|That'Il Be the Day|That'll Be the Bay|That'll Be the Day (Ed Sullivan Show)|That'll Be the Day (fragment)|That'll Be the Day (greetings to Bill Randle)|That'll Be the Day (greetings to Bob Thiele)|That'll Be the Day (greetings to Murray Deutch)|That'll Be the Day (greetings to Murray Deutsch)|That'll Be the Day (jingle 1)
+In Dreams
+Only the Lonely|Only the Lonely (Know the Way I Feel)|Only the Lonely (Know How I Feel)
+Crying|Cryin'
+Not Fade Away|Not Fade Away (undubbed)
+You Got It
+Everyday|Every Day|Everday|Everyday (KLLL jingle)|Everyday (fragment)|Everyday (knee slapping)
+[2]
+Words of Love
+Ooby Dooby|Ooby Dooby (Alt)|Ooby Doby|Oooby Dooby|Oobey Doobey|Ooby Doobie|Ooby Dooby (...revive)|Ooby Dooby (Sun master)|Ooby Dooby (alt. 2)|Ooby Dooby (alt. 3)|Ooby Doody
+Crying, Waiting, Hoping|Crying, Waiting, Hoping (overdubbed)|Crying Hoping Waiting|Crying, Waiting, Hoping (undubbed)
+Heartbeat|Heart Beat|Hearbeat|Heartbreak
+True Love Ways|True Loves Ways
+Don't Ever Change
+I Drove All Night
+It's Over|It 's Over
+Running Scared|Runnin' Scared|Runnig Scared|Running Scarred
+Rave On
+Blue Angel
+Peggy Sue Got Married|Peggy Sue Got Married (overdubbed)|Peggy Sue Got Married (overdub)|Peggy Sue Got Married (undubbed)
+Claudette|Claudette (2)
+Raining in My Heart|Rainin' in My Heart
+Think It Over|Think It's Over|Think It Over (false start)|Think It Over (undubbed master)|Think It Over (undubbed)
+It Doesn't Matter Anymore|It Doesn't Matter Any More|It Does Not Matter Anymore
+Maybe Baby|Maybe Baby (overdubbed)|May Be Baby|Mayba Baby|Maybe Babe|Maybe Baby (fragment)|Mayby Baby
+Devil Doll
+Domino|Domino (Cat Called Domino)
+Mean Woman Blues|Mean Woman Blus|Mean Women Blues
+Rock Around With Ollie Vee|Rock Around With Ollie Vee (fragment)|Rock Around With Ollie Vee (without saxophone)|Rock Around With Ollie Lee|Rock Around With Ollie Vee (2)|Rock Around With Ollie Vee (No.1)|Rock Around With Ollie Vee (No.2)|Rock Around With Ollie Vee (Nov.)
+Love Me|Love Me (acetate)|Love Me (undubbed)
+Lana
+Oh Boy|Oh Boy (Ed Sullivan Show)|Oh Boy (undubbed)
+[3]
+Bo Diddley|Bo Diddley (overdubbed)|Bo Diddley (undubbed)|Bo Didley
+Dream Baby (How Long Must I Dream)|Dream Baby
+It's So Easy|It's So Easy (overdubbed)
+Rockhouse|Rock House
+Mean Little Mama|Mean Little Mama (Alt)|Mean Little Man|A Mean Little Mama|Mean Little Mam|Mean Little Mama (Undubbed)
+It's Too Late|It's Too Late (Undubbed)|It's Too Late (alt.)
+Pretty Paper|Pretty Prayer
+I'm Gonna Love You Too|I'm Gonna Love You To
+Chicken Hearted
+Send Me Some Lovin'|Send Me Some Loving|Send Me Some Levin'|Send Me Some Lovin' (undubbed)
+Go Go Go|Go Go Go (Down the Line)|Go Go Go (Move on Down the Line)|Go! Go! Go! (Movin'on Down the Line)
+Candy Man|Candyman
+Learning the Game|Learnin' the Game|Learning the Game (overdubbed)|Learning the Game (undubbed)
+Goodnight|Good Night
+Tell Me How|Tell Me Now
+Problem Child|Problem Child (Undubbed)|Problem Child (alt.)
+Reminiscing|Reminiscing (overdubbed)|Reminiscing (undubbed)
+I Never Knew|I Never Knew (Undubbed)|I Never Know
+Ready Teddy|Ready Teady|Reddy Teddy
+Too Soon to Know|To Soon to Know|Too Sone to Know
+Take Your Time|Take Your Time (false start no 1)|Take Your Time (false start no 2)
+This Kind of Love|This Kind of Love (2)|This Kind Of Love (Undubbed)
+Love's Made a Fool of You|Love Made a Fool of You|Love Has Made a Fool of You|Love's Made a Fool of You (overdubbed)|Love's Made a Fool of You (overdubbed, handclaps)|Love's Made a Fool of You (undubbed)|Lovers Made a Fool of You
+Blue Bayou|Blue Bajou
+Pretty Woman|Pretty Woman (Pretty Woman)|Pretty women
+Slippin' and Slidin'|Slippin' and Slidin' (overdubbed)|Slipin' and Slidin'|Slippin' & Sliddin'|Slippin' and Slidin' (undubbed)
+I'm Hurtin'|I'm Hurting|(Yes) I'm Hurting
+What to Do|What to Do (overdubbed)|What to Do (undubbed)
+Working for the Man|Workin' for the Man|Working For A Man
+A True Love Goodbye|True Love Goodbye
+Midnight Shift
+Penny Arcade
+Uptown|Up Town
+Because I Love You|Because I Love You (overdubbed)|Because I Love You (undubbed)
+Rock Me My Baby|Rock Me Baby|Rock My Baby|Rock My My Baby
+Early in the Morning|Early in the Mornng
+Listen to Me
+Love Hurts
+That's What They Say|That's What They Say (overdubbed)|That's What They Say (w/fragment)
+Brown Eyed Handsome Man|Brown Eyed Handsome Man (undubbed)|Brown Eyed Handsome Man (overdubbed)|Brown-Eyed Handsom Man
+Don't Come Back Knockin'|Don't Come Back Knocking|Don't Come Back Knockin' (acetate)
+Modern Don Juan
+Fool's Paradise|Fool's Paradise (undubbed master)|Fool's Paradise (undubbed)
+Sweet and Easy to Love|Sweet And Easy You Love|Sweet Nad Easy To Love
+You Are My One Desire|You Are My One Desire (false start)|You're My One Desire
+Moondreams|Moon Dreams
+Almost Eighteen
+I'm Changing All Those Changes|I'm Changin' All Those Changes|I'm Changin' All Those Changes (fragment)|I'm Changing All These Changes
+Paper Boy
+Bye Bye Love
+I Can't Stop Loving You|I Can't Stop Lovin' You
+Trying to Get to You|Tryin' to Get to You|Tryin'to Get to You|Trying To Get To You (Undubbed)|Trying to Get to You (As the Teen Kings)|Trying to Get to You (alt)
+Have You Ever Been Lonely|Have You Ever Been Lonely (Have You Ever Been Blue)|Have You Ever Been Lonely? (fragment 1)|Have You Ever Been Lonely? (fragment 2)
+Love Is Strange|Love Is Strange (overdubbed)
+Mama|Mama (German)
+The Cause of It All|Cause of It All
+The Great Pretender
+You're the One|You're the One (overdubbed)|You ´ Re the One|You're the One (undubbed)
+She's a Mystery to Me
+Today's Teardrops
+[5]
+Leah
+[4]
+22 Days
+A Cat Called Domino|Cat Called Domino|Cat Called Domino (Undubbed)
+A Fool Never Learns
+A Fool Such as I
+A Love So Beautiful
+A Mansion on the Hill
+A Message From Mr. and Mrs. Holley
+A Message From Mr. And Mrs. Holly
+A New Star
+A Sweet Love
+A Thousand Times Yes
+A Tribute to Buddy Holly the Crickets
+A Whole Lot of Lovin'
+Afraid to Sleep
+After All
+After It's Over
+After the Love Has Gone
+After Tonight
+Ain't Got No Home
+All by Myself
+(All I Can Do Is) Dream You|Dream You
+All I Have to Do Is Dream
+All I Have to Do Is Dream of You
+All I Need Is Time
+All Over You
+Almost
+Almost 18
+Amy
+An American Love Affair
+An Empty Cup (and a Broken Date)|An Empty Cup
+Another Lonely Girl
+April Avenue
+Aquarius
+As Good as Gone
+Atmore
+Baby Don't Stop
+Baby I Don't Care
+Baby It's Love|Baby It's Love (overdubbed)
+Baby Let's Play House|Baby Let's Play House (I Wanna Play House With You) (overdubbed)|Baby Let's Play House (overdubbed)
+Baby My Heart
+Baby Won't You Come Out
+Baby Won't You Come Out Tonight|Baby Won't You Come Out Tonight (overdubbed)|Baby Won't You Come Out Tonight (undubbed)
+Bachelor Girl
+Bad Cat
+Barbara
+Be Bop Alula
+Beaujolais
+Beautiful Dreamer
+Because
+Before I Grow Too Old
+Being Remembered
+Believe in Me
+Believe Me
+Belinda
+Best Friend
+Betty Sue's Still Breaking Jimmy Lee's Heart
+Big as I Can Dream
+Big Hearted Me
+Big Train
+Birth of Rock and Roll
+Blue Angel #1
+Blue Angel #2
+Blue Angel - Remastered
+Blue Avenue
+Blue Blue Day
+Blue Days|Blue Days (a.k.a. Blue Days, Black Nights)
+Blue Days, Black Nights|Blue Days - Black Night
+Blue Monday
+Blue Rain (Coming Down)|Blue Rain
+Blue Ridge Mountains
+Blue Sued Shoes
+Blue Suede Shoes
+Blue Teardrops Are Falling
+"Blue Velvet": In Dreams
+Blues in My Mind
+Bluesville
+Bony Moronie
+Boogie Baby
+Born to Be Loved by You
+Born to Love
+Born to Love Me
+Borne on the Wind|Born on the Wind
+Break It Easy
+Break My Mind
+Breakin' Up Is Breakin' My Heart|Breaking Up Is Breaking My Heart|Breakin' Up Is Breaking My Heart
+Bridge Over Troubled Water
+Broken Promises
+Buddy Holly Not Fade Away Tribute
+Buddy in Britain
+Buddy's Bop (Holly Hop)|Buddy's Bop
+Buddy's Guitar|Buddy's Guitar (aka. I Know I'll Have The Blues Again)
+Buddy's Phone Call to Paul Cohen of Decca Records
+Bullmoose
+By the Mission Wall
+Bye Bye, Love - Remastered
+Cabaret
+California Blue
+California Sun
+California Sunshine Girl
+Can I Make You Feel It
+Candy Man - Live
+Can't Forget
+Can't Wait
+Careless Heart
+Casting My Spell
+Casting My Spell on You
+Changes
+Changing All Those Changes|Changin' All Those Changes|Changin' All Those Changes (overdubbed)
+Chantilli Lace
+Chantilly Lace
+Cherished Memories
+Cheyenne
+Child Woman, Woman Child
+Childhood
+Circle
+City Life
+Class of '55
+Close Again
+Closing Chatter
+C.O.C.A. C.O.L.A (1 & 2)|C.O.C.A. C.O.L.A|C.O.C.A. C.O.L.A (2)
+Coca-Cola Au-Go-Go
+Cold, Cold Heart
+Come Back Baby
+Come Back To Me (My Love)|Come Back To Me
+Come Back to My Love
+Come On
+Come On Baby
+Coming Home
+Coming Home 1989
+Comminication Braekdown
+Communication Breakdown
+Corriendo asustada
+Cozumel
+Crawling Back|Crawlin' Back
+Crazy Baby
+Cruise in It
+Cry
+Cry Baby
+Cry Softly Lonely One
+Crying - Live
+Crying - Live 1965
+Crying - Live: Melbourne Festival Hall, Australia 26 Jan '67
+Crying - Live: Melbourne Festival Hall, Australia 27 Jan '67
+Crying - Remastered
+Crying Time
+Cut Across Shorty
+Dance
+Danny Boy
+Darkness
+Day Gig
+Daylight
+Days
+Dearest|(Ummm, Oh Yeah) Dearest (overdubbed)|Dearest (Um Yeah)
+Deborah
+Deck the Hall
+Deck the Halls
+Decoy Baker
+Defeated
+Destiny's Child
+Devil Dog
+Disco Rap Mix Revolution
+Distant Dreams
+Distant Drums
+Dixie Fried
+Do You Remember Buddy Holly
+Do You Think of Me Darling
+Do You Want to Be Loved
+Doby Doby
+Doby Dooby
+Doin' Like Elvis
+Doncha Know
+Donna
+Donnie
+Don't Be Cruel
+Don't Breathe a Word
+Don't Cha Know
+Don't Cry for Me Argentina
+Don't Do Me This Way
+Don't Say You Love Me
+Don't Tell Me That You Can't Come Out Tonight
+Don't Tell Me You Love Me
+Don't Think Twice, It's All Right
+Don't Treat Me This Way
+Don't Try to Change Me
+Dontcha Know
+Door to My Heart|Door to My Heart (overdubbed)
+Doubele Date
+Double Date
+Down the Line|Down the Line (#2)|Down the Line (overdubbed)
+Draggin' Chains
+Dream
+Dream Baby (How Long Must I Dream) - Live|Dream Baby - Live
+Dream Baby - Live 1965
+Dream Baby - Live: Melbourne Festival Hall, Australia 26 Jan '67
+Dream Baby - Live: Melbourne Festival Hall, Australia 27 Jan '67
+Dreamer
+Drift Away
+Drifting Away
+Drown in My Own Tears|Drown in My Own Tears (fragment)
+Easy Way Out
+Ed Sullivan Show Part One - That'll Be the Day
+Ed Sullivan Show Part Two - Peggy Sue
+El hombre de dulce
+Empty Walls (A Lonely Room)|Empty Walls
+Evergreen
+Everybody's Got a Little Problem
+Falling
+Far Far Away
+Fiddle Number Four
+Find My Baby for Me
+Find Out What's Happening
+Fine as Wine
+Flower of My Heart|Flower of My Heart (overdubbed)
+Flower to My Heart
+Flowers
+Flowers of My Heart
+Fools Hall Of Fame
+Fools Hall of Shame
+Footprints in the Snow
+Forever
+Forever 22
+Forever in Mind
+Forgive Me
+Friday Night
+From Me to You
+(Get a Little) Closer|Closer
+Gigoletto
+Girl Like Mine
+Girl of My Best Friend
+Girl on My Mind
+Give Me Something to Remember
+Give Myself a Party
+Give Up
+Go Away
+Go Boy Go
+Go On
+God Love You
+God Loves You
+Goin' Out Lovin'
+Going Back to Gloria
+Gone|Gone (fragment)|Gone (unissued)
+Gone #1
+Gone #2
+Good Morning Dear
+Good Rockin' Tonight|Good Rockin' Tonight (overdubbed)|Good Rocking Tonight
+Good Time
+Good Time Party
+Goodnight - Live 1965
+Got to Get You Near Me Blues
+Gotta Get Near Your Blues
+Gotta Get You Near Me Blues|Gotta Get You Near Me Blues (overdubbed)|Gotta Get You Near Me Blues (undubbed)
+Gotta Get You Near My Blues
+Great Balls of Fire
+Greenback Dollar
+Growing Up
+Growl
+Happy Song
+Harlem Woman
+Have You Ever Been Lonely? #1
+Have You Ever Been Lonely? #2
+Hayride
+Heading South
+Heartache
+Heartbreak Radio
+Heavy Load
+Help
+Help Me
+Help Me Rhonda
+Here Comes That Song Again
+Here Comes the Rain, Baby
+Hermoso Laura
+He's Got a Way With Women
+He's Old Enough to Know Better
+He's Too Late
+Hey, Good Lookin'
+Hey Miss Fannie
+Hidden Surprise
+HiStory (Spoken Word)|HiStory
+Hitchhike Out to Venus
+Holly Hop|Holly Hop (Possible Title)|Holly Hop (overdubbed)
+Holly Up
+Holly Would
+Honey Honey
+Honk Tonk
+Honky Tonk
+Hound Dog
+Hound Dog Man
+House Without Windows
+How Are Things In Paradise
+How Do You Start Over
+Humble Heart
+Hung Up On You
+I Ain't Got No Home
+I Believe in You
+I Belong to Him
+I Calmed My Heart
+I Can Read Between the Lines
+I Can Say Goodbye to You
+I Can't Help It
+I Care
+I Don't Really Love You
+I Don't Really Want You
+I Feel the Blues Comin' On
+I Fell In Love
+I Fought the Law
+I Gambled My Heart|I Gambled My Heart (overdubbed)
+I Give Up
+I Got a Thing About You Baby
+I Got Nothing
+I Gotta Know
+I Gotta Pass
+I Guess I Was a Fool|I Guess I Was a Fool (acetate)
+I Guess I Was Just a Fool
+I Guess I'm Lonely
+I Had a Dream
+I Just Don't Know What to Do With Myself
+I Know I'll Have the Blues Again #1
+I Know I'll Have the Blues Again #2
+I Like Love
+I Like You
+I Like Your Music
+I Overlooked an Orchid
+I Recommend Her
+I Remember When
+I Saw Her Standing There
+I Saw the Moon Cry Last Night
+I Sent You Roses
+I Think I've Caught the Blues
+I Wanna Hold Your Hand
+I Wanna Live
+I Wanna Play House With You|I Wanna Play House With You (aka "Baby, Let's Play House")
+I Want to Hold Your Hand
+I Want You, I Need You, I Love You
+I Was A Fool
+I Was A Fool - Alternate
+I Was Just a Fool
+I Was the One
+I Will Always
+I Will Rock and Roll With You
+I Wonder in Whose Arms
+I'd Be a Legend
+I'd Be a Legend in My Own Time
+(I'd Be) A Legend in My Time|A Legend in My Time|(I'll Be) A Legend in My Time
+(I'd Be) A Legend in Time|A Legend in Time
+If I Had a Woman Like You
+If Only for a While
+If You Can't Say Something Nice
+If You Don't Show Me So
+If You're Goin' Girl
+I'll Just Pretend
+I'll Miss My Heart
+I'll Never Tell
+I'll Say It's All My Fault
+I'll Say It's Fault
+I'll Say It's My Fault
+(I'm A) Southern Man|Southern Man
+I'm Changin' All Tho
+I'm Feeling Better
+I'm Feeling Sorry
+I'm Gonna Ruin Your Health
+I'm Gonna Set My Foot Down|I'm Gonna Set My Foot Down (overdubbed)|I'm Gonna Set My Foot Down (undubbed)
+I'm Gonna Set My Free Down
+I'm in a Blue, Blue Mood|I'm in Blue, Blue Mood
+I'm Looking For...
+I'm Looking for Someone to Love|I'm Lookin' for Someone to Love|I'm Looking for Somone to Love
+I'm Lost
+I'm Not a Bad Guy
+I'm Satisfied
+I'm So Lonesome I Could Cry
+I'm the Man on Susie's Mind
+I'm to Blame
+In Dreams - Live 1965
+In Other Words
+In the Real World
+Indian Summer
+Indian Wedding
+Instrumental
+It Ain't No Big Thing|It Ain't No Big Thing (but It's Growing)
+It Takes All Kinds of People
+It Takes One (To Know One)|It Takes One
+It Wasn't Very Long Ago
+It's a Wonderful Feeling
+It's Lonely
+It's My Fault
+It's Not My Fault|It's Not My Fault (overdubbed)|It's Not My Fault (undubbed)
+It's Over - Live 1965
+It's So Easy to Fall in Love
+I've Been Loving You Too Long (to Stop Now)|I've Been Loving You Too Long
+I've Got a Thing About You, Baby
+I've Got a Woman - Live
+I've Got A Woman - Live 1965
+I've Got a Woman (Mean Woman Blues)|I've Got a Woman
+I've Got to Be Me
+I've Had My Moments
+I've Had My Moments #1
+I've Had My Moments #2
+Jambalaya|Jambalaya (On the Bayou)
+Jenny
+Jingle for Bob Theile
+Jingle for Murray Deutch
+Jingle for Radio Station Klll|Jingle for the Radio Station KLLL
+Jingle for the Radio Station KSYD
+Jingle for the Radio Station WACK
+Johnny Get Angry
+Johnny, Roy & Jerry Lee
+Jole Blon
+Jolie
+Julie
+Jumping Jack #1
+Jumping Jack #2
+Just Another Name for Rock and Roll
+Just in Time
+Just Let Me Make Believe
+Just One Time
+Just This Once
+Kaw-Liga
+Keep a Knockin'|Keep-a-Knocking
+Keep My Motor Running
+Kiss of Love
+Lady in the Harbor
+Land of 1000 Dances
+Land of a 1,000 Dances
+Land of a Thousand Dances
+Last Night|Last Night (undubbed)|(Love Me Like You Did) Last Night
+(Last Night) I Heard You Crying in Your Sleep|I Heard You Crying in Your Sleep
+Late Night
+Laurie
+Lavender Lace
+Lawa
+Lawdy Miss Clawdy
+Lay It Down
+Lay Lady Lay Down
+Lazy Moe
+Léah - Live
+Leah - Live: Melbourne Festival Hall, Australia 26 Jan '67
+Leah - Live: Melbourne Festival Hall, Australia 27 Jan '67
+Leah - Remastered
+Lean
+Leave My Woman Alone
+Leaving Makes the Rain Come Down
+Lena
+Let the Good Time Roll
+Let the Good Times Roll
+Let's Get Together for a Coke Again (1)|Let's Get Together for a Coke Again|Let's Get Together for a Coke Again (2)
+Let's Make a Memory
+Let's Pretend
+Letter of Love
+Life Fades Away
+Life Is Fun When You're Refreshed (1, 2 & 3)|Life Is Fun When You're Refreshed|Life Is Fun When You're Refreshed (2)
+Little Baby
+Little Baby Anne
+Little Black Book
+Little Boy Blue
+Little Girl (In the Big City)|Little Girl
+Little Hollywood Girl
+Little Queenie
+Llorando
+Lola
+Loneliness
+Lonely Avenue
+Lonely Weekends
+Lonely Wine
+Lonesome Number One
+Lonesome Tears|Lonesome Tears (overdubbed)
+Long Time No Love
+Look at Me|Look at Me (overdubbed)
+Look to the Future
+Looking All Over Town
+Looking for Love|Lookin' for Love
+Looking for Someone to Love
+Losin' Streak
+Losing You
+Lost and Alone
+Lots of Luck
+Love Dumb Baby (fragment)|Love Dumb Baby
+Love in Time
+Love Is a Cold Wind
+Love Like This
+Love Made A Fool Of Us
+Love Me Tender
+Love Sick
+Love Star
+Love Storm
+Love Time
+Love You More Than I Can Say
+Love's Made a Fool
+Love's Made a Fool of Us
+Lovesick Blues
+Lovestruck|Love Struck
+Loving Touch
+Lucille
+Magic Fountain
+Mailman Bring Me...
+Mailman, Bring Me No More Blues|Mailman Bring Me No More Blues (overdubbed)|Mailman, Bring Me More Blues
+Make Believe|Make Believe (snippet)
+Man From Texas
+Maria Elena
+Maria Elena—Dearest
+Mary Lou
+Matchmaker
+Maybe
+Mean Woman Blues - Live 1965
+Mean Woman Blues - Live: Melbourne Festival Hall, Australia 26 Jan '67
+Mean Woman Blues - Live: Melbourne Festival Hall, Australia 27 Jan '67
+Medicine Man
+Memories|Memories (overdubbed)|Memories (undubbed)
+Memories Of Maria
+Memphis, Tennessee
+Midnight Special
+Milk and Gin
+Modern Don Juan (take 76 (sic))|Modern Don Juan (take 76 )
+Mona|Mona (I Need You Baby)|Mona (rehersal)
+Money
+Moonlight
+Moonlight Baby|Moonlight Baby (Baby, Won't You Come Out Tonight)|Moonlight Baby (a.k.a. Baby Won't You Come Out Tonight) (acetate)
+Moonlight Bay
+More
+More Than I Can Say
+Mother
+Mountain of Love
+Move on Down the Line
+Movin
+Mujer bella
+My Friend
+My Little Girl
+My Prayer
+My Rockin' Days
+My Two Timin' Woman
+Mystery Girl: Unraveled
+Never
+Never Love Again
+Newscast About Plane Crash|Newscast About the Plane Crash
+Newscast About Plane Crash 1
+Newscast About Plane Crash 2
+Newscast About the Planecrash
+Nigger Hatin' Me
+Night Life
+Night Owl
+Nightlife
+Nite Life
+No Chain at All
+(No) I'll Never Get Over You|I'll Never Get Over You
+No Kidding
+No One Knows
+No One Really Cares
+No One Will Ever Know
+Norman Petty Defends Himself
+Not Alone Any More|Not Alone Anymore
+Now and Then It's Gonna Rain
+Now Hear This
+Now We're One|Now We're One (fragment)
+O Boy!
+O Pretty Woman
+Obby Dooby
+Oh, Boy! Reinhören
+Oh, Pretty Woman - Live
+Oh, Pretty Woman - Live 1965
+Oh, Pretty Woman - PRETTY WOMAN
+Oh, Pretty Woman / Yo te Amo María
+Oh, Such a Stranger|Oh Such Stranger
+Oh You Beautiful Doll
+Old Love Song
+On My Mind Again
+On the Outside Looking In
+Once Again
+One Faded Rose
+One Lonely Night
+One More Time
+One of the Lonely Ones
+Only Alive
+Only The Lonely - Live|Only the Lonely (Know the Way I Feel) - Live
+Only The Lonely - Live: Melbourne Festival Hall, Australia 27 Jan '67
+Only the Lonely - Remastered
+Only the Loney (Know the Way I Feel)|Only the Loney
+Only With You
+Only You
+Oobie Doobie
+Ooh Las Vegas
+Our Love Song
+Pantomime
+Parisian Girl
+Party
+Party Heart
+Patty Baby
+Picture This
+Pistolero
+Plain Jane Country (Come to Town)|Plain Jane Country
+Playboy
+Playing by the Rules
+Please Don't Ever Change
+Please Please Me
+Pledging My Love
+Poor Baby
+Precious
+Pretend
+Pretty Baby
+Pretty Blue Eyes
+Pretty One
+Pretty Woman - Live: Melbourne Festival Hall, Australia 26 Jan '67
+Prettys Woman (original version) (Impuls)|Prettys Woman
+Promotional Spot for Bill Randle of WERE Radio, Ohio
+Promotional Spot for Bill Randle of WERE Radio, Ohio #2
+Promotional Spot for Don Passerby of Cornwall Radio, Canada #1
+Promotional Spot for Don Passerby of Cornwall Radio, Canada #2
+Promotional Spot for Don Passerby of Cornwall Radio, Canada #3
+Promotional Spot for Don Passerby of Cornwall Radio, Canada #4
+Promotional Spot for Freeman Hoover of KCSR Radio, Nebraska
+Promotional Spot for Red Robinson of CKWX Radio, Canada
+Putting on a Ritz
+Quando Quando Quando
+Que dije
+Queen of the Ballroom|Queen of the Ballroom (overdubbed)
+Queen of the Hop
+Racker Tacker
+Rainbow Love
+Raindrops
+Real Wild Child
+Red Cadillac and a Black Moustache
+Remember the Good
+Rhyme and Time
+Ride Away
+Right or Wrong
+Rings of Gold
+Rip It Up
+Rip It Up Lubbock
+Rita
+River
+Rock-a-Billy Gal
+Rock-a-Bye Baby
+Rock-a-Bye Rock|Rock-A-Bye Rock (overdubbed)|Rock-A-Bye Rock (undubbed)
+Rock and Roll (Fais-Do-Do)|Rock and Roll
+Rock and Roll Man
+Rock and Roll With Ollie Vee
+Rock Around
+Rock Around With Ollie Vee-Second Version
+Rockabilly Gal
+Rockabilly Girl
+Rockbilly Gal
+Rockin' 50's Rock & Roll
+Rockin' Pneumonia and Boogie Woogi Flu
+Rockin' Pneumonia and the Boogie Woogie Flu
+Rockin' Socks
+Rocking Pneumonia|Rockin' Pneumonia
+Rollin' On
+Roy Orbison - Oh, Pretty Woman
+Run, Baby, Run (Back Into My Arms)|Run, Baby, Run
+Run for the Sun
+Run the Engines Up High
+Running Scared - Live
+Running Scared - Live 1965
+Running Scared - Live: Melbourne Festival Hall, Australia 26 Jan '67
+Running Scared - Live: Melbourne Festival Hall, Australia 27 Jan '67
+Running Scared- Reprise
+Sad Eyes
+San Fernando|San Fernando (German)
+Say It Isn't So
+Say No More
+Say You ´re My Girl
+(Say) You're My Girl|You're My Girl|(Say) You're My Girl (fast)
+Scarlet Ribbons|Scarlet Ribbons (for Her Hair)
+Searchin'
+Seems to Me|Seem to Me
+Sentimental|(I Get So) Sentimental
+Shadaroba
+Shaddaroba
+Shahadaroba
+Shahdaroba
+Shake Rattle
+Shake, Rattle and Roll|Shake Rattle and Roll (overdubbed)|Shake Rattle and Roll (partial)
+Shanghaied
+She
+She Cheats On Me
+She Loves You
+She Wears My Ring
+She Won't Hang Her Love Out (On the Line)|She Won't Hang Her Love Out
+She's a Mystery
+She's OK
+Shook Up
+Shy Away
+Singing the Blues
+Sixteen Candles
+Sleep Hollow
+Sleepy Hollow
+Slippin' and Slidin' #1
+Slippin' and Slidin' #2
+Slippin' and Slidin' #3
+Slippin' and Slidin' #4
+Slow Down
+Smokey Joe's Cafe|Smokey Joe's Cafe (overdubbed)|Smokey Joe's Cafe (unedited)
+Smokey Joe's Cafe #1
+Smokey Joe's Cafe #2
+Smokie Joe's Cafe
+Smooth Guy
+So Good
+So Young
+So You're in Love
+Soft Place in My Heart|Soft Place in My Heart (overdubbed)|Soft Place in My Heart (undubbed)
+Sólo el solitario
+Somebody Like You
+Someday
+Someone, Someone
+Something They Can't Take Away
+Something You Can't Take Away
+Song Writing
+Sooner or Later
+Southbound Jericho Park
+Southbound Jericho Parkway
+Spanish Nights
+Spring Fever
+St Louis Blues
+Starlight
+Status Symbol
+Stay Close to Me
+Stay With Me
+Stayed Out Too Late (1 & 2)|Stayed Out Too Late|Stayed Out Too Late (2)
+Still
+Such a Stranger
+Sueña nena
+Sugar and Honey
+Sugar Love
+Sugar Man
+Sugartime
+Summer Love
+Summer Song
+Summersong
+Summertime Blues
+Sunglasses
+Sunset
+Surfin' Special
+Suzie
+Sweet and Easy to Love You
+Sweet and Innocent
+Sweet Caroline
+Sweet Daddy
+Sweet Dream Baby
+Sweet Dreams
+Sweet Little Sixteen
+Sweet Mama Blues
+Sweet Mamma Blue
+Sweet Memories
+Swing The Jingle With Coke
+T-Shirt
+Take Care of Your Woman
+Take These Shackles From My Heart
+Teardrops Fall Like Rain
+Tears
+Tennessee Owns My Soul
+That Lovin' You Feelin' Again|That Lovin' You Feeling Again
+That Loving You Feeling Again - Live
+That Makes It Tough|That Makes It Tough (overdubbed)|That Makes It Tough (undubbed)
+That's a No No
+That's All Right
+That's All She Wrote
+That's My Desire|That's My Desire (two false starts plus undubbed master)|That's My Desire (false start no 1)
+That's They Say
+The 90 Minute Definitive Story and Many More
+The Actress
+The Best in Me
+The Buddy Holly Story: It's So Easy
+The Buddy Holly Story: Peggy Sue
+The Bug
+The Clouds Will Soon Roll By
+The Clown|Clown|The Clown (alt.)
+The Comedians
+The Defector
+The Fastest Guitar Alive
+The Girl Can't Help It
+The Girl That Got Away
+The Golden Rocket
+The Little Bird
+The Loner
+The Morning After
+The Only One
+The Paul Cohen Phone Call
+The Real Buddy Holly Story
+The Same Street
+The Three Bells
+The Truth Is Still the Same
+The Way Is Love
+The Weekend
+The World You Live In
+There Won't Be Many Coming Home
+There'll Be No Teardrops Tonight
+(They Call Her) La Bamba|La Bamba|La Bamba (They Call Her)
+(They Call You) Gigolette|Gigolette
+Things Go Better With Coca
+Things Go Better With Coke
+This Diamond Ring
+This Is My Land
+This Is Your Song
+Thoughtless
+Three Piece
+Time After Time
+Time Changed Everything
+Time Changes Everything
+Time to Cry
+Time Will Tell
+Ting-a-Ling
+Tired of F***** Deez H***_pink
+Tired old country song
+TK Blues
+Todo termino
+Too Bad
+Too Much Monday Morning
+Too Soon To Know - Live: Melbourne Festival Hall, Australia 26 Jan '67
+Too Soon To Know - Live: Melbourne Festival Hall, Australia 27 Jan '67
+Trabajando para el
+Tribute to Buddy Holly by Mike Berry
+True Love
+Truly, Truly, True
+Try Me
+Try to Remember
+Tryin' to Get You|Trying to Get You|Tryin' to Get You (Alt)
+Twenty-Two Days|Twentytwo Days
+Twinkle Toes
+Twinklw Toes
+Two of a Kind
+Two of Us
+Two Timin' Woman
+Umm, Oh Yeah|Umm Oh Yeah (Dearest)
+Ummm, Oh Yeah
+Unchained Melody
+Under Suspicion
+Untitled Instrumental
+Uptown - Remastered
+Valley Of Roses
+Valley of Tears
+Velveteen Doll
+Viva La Matador
+Wait
+Wait 'Til the Sun Shines Nellie
+Wait Till the Sun Shine Nellie
+Wait Till the Sun Shines Nellie|Wait Till the Sun Shines Nellie (overdubbed)
+Walk On
+Walk Right Back
+Warm Hot Spot
+Wasn't It Nice in New York City?
+Waymore's Blues
+We Gotta Get Together
+We Remember the King
+Wedding Day
+Welcome to the Country
+Well... All Right
+Well... Alright
+We'll Take the Night
+Well...All Right
+Well...Alright
+(We're Gonna) Rock Around the Clock|Rock Around the Clock
+We're Into Something Good
+What About Me
+What a'You Gonna Do
+What I'd Say
+What Now My Love
+What'd I Say
+What'd Say
+When I Stop Dreaming
+When Sin Stops|When Sin Stops (instr. 1)|When Sin Stops (instr. 2)
+When You Ask About Love
+When You're in Love
+Where Have All The Flowers Gone
+Where Is Tomorrow
+Whirlwind
+Whishing
+Whole Lotta Lovin'
+Why A Woman Cries
+Why Did You Leave
+Why Hurt the One Who Love You
+Why Hurt the One Who Loves You
+Wild Hearts|Wild Hearts (...Time)|Wild Hearts (...voiceless)
+Wild Hearts Run Out of Time
+Willie and the Hand Jive
+Windsurfer
+Wings of Glory
+Wishing|Wishin'|Wishing (overdubbed, handclaps)
+With the Bug|With a Bug|With the Bug (Mo 546-2)
+With Till the Sun Shines Nellie
+WNOE Newscast About Plane Crash
+Wondering
+Words
+Workin' Dog Man
+Wreck of the Old '97
+Yes
+Yesterday and You
+Yesterday's Child
+Yo sufro
+Yo te amo Maria
+You
+You and I Are Through|You and I Are Through (overdubbed)|You and I Are Through (#1)
+You and I Are Trough|You and I Are Trough (undubbed)
+You Are My Desire
+You Are My Love
+You Can't Be in Between
+You Don't Know Me
+You Fool You
+You Gotta Know What You Want
+You Lay So Easy on My Mind
+You May Feel Me Crying
+You Tell Me
+You Win Again
+You'll Never Be Sixteen Again
+You'll Never Walk Alone
+Young Heartaches
+Your Cheatin' Heart
+Your M-M-Memory Is T-T-Torturing Me
+Your My Girl
+You're Gonna Cry|You're Gonna Cry (Alt)|You're Gonna Cry (Undubbed)
+You're Mine
+You're My Baby
+You're So Square (Baby I Don't Care)|You're So Square|Baby I Don't Care (You're So Square)
+You've Got Love
+You've Had It
+You've Lost That Lovin' Feelin'|You've Lost That Loving Feeling
+You've Really Had It
+Zig Zag
+Zigzag
+ZigZag: 'Zig Zag'
+オー・プリティ・ウーマン

@@ -7,8 +7,8 @@ import { Game } from './components/Game';
 import { Home } from './components/Home';
 import { HowTo, Paywall, StatsModal, SubmitIdea } from './components/Modals';
 import { Results } from './components/Results';
-import { ARCHIVE_DAYS, PAYMENT_LINK, QUESTIONS_PER_DAY, SECONDS_PER_QUESTION } from './game/config';
-import { dateOfDay, dayIndex, formatLongDate } from './game/dates';
+import { PAYMENT_LINK, QUESTIONS_PER_DAY, SECONDS_PER_QUESTION } from './game/config';
+import { dateOfDay, dayIndex, formatLongDate, pastDays } from './game/dates';
 import { indexFor } from './game/engine';
 import { feedbackEnabled } from './game/misslog';
 import { questionIdsForDay } from './game/schedule';
@@ -243,7 +243,7 @@ export function App() {
   // Routes that cannot be shown bounce somewhere sensible.
   useEffect(() => {
     if (playDay === null || !ids) return;
-    if (playDay > today || playDay < today - ARCHIVE_DAYS) navigate({ name: 'home' });
+    if (playDay > today || playDay < today - pastDays(today)) navigate({ name: 'home' });
     else if (!play && playDay === today) navigate({ name: 'home' });
     else if (!play && !unlocked) {
       navigate({ name: 'archive' });
@@ -369,6 +369,7 @@ export function App() {
       {modal === 'idea' && <SubmitIdea onClose={closeModal} />}
       {modal === 'paywall' && (
         <Paywall
+          today={today}
           onClose={closeModal}
           onDevUnlock={
             import.meta.env.DEV

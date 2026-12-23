@@ -1,0 +1,16 @@
+prompt: Name a song on Jagged Little Pill, Tragic Kingdom or No Need to Argue.
+note: Alanis Morissette 1995, No Doubt 1995, the Cranberries 1994.
+kind: title
+group: songs
+source: original track listings
+rejects: Linger; Dreams; Thank U; Hella Good; It's My Life; Uninvited; Salvation; Hey Baby; Underneath It All; Animal Instinct; Promises; Crazy; Ex-Girlfriend
+[1]
+Zombie; Don't Speak; Ironic; You Oughta Know; Just a Girl
+[2]
+Hand in My Pocket; You Learn; Head Over Feet; Ode to My Family; Spiderwebs; Sunday Morning; I Can't Be With You; Ridiculous Thoughts
+[3]
+All I Really Want; Perfect; Right Through You; Forgiven; Mary Jane; Not the Doctor; Wake Up; Your House; Excuse Me Mr.|Excuse Me Mister; Happy Now?; Different People; Hey You!; Tragic Kingdom; Twenty One|Twenty-One|21; Empty; No Need to Argue; Disappointment; Daffodil Lament
+[4]
+The Climb; Sixteen|16; World Go 'Round; End It on This; Everything I Said; Dreaming My Dreams
+[5]
+Yeats' Grave

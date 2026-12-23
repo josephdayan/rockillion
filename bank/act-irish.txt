@@ -1,0 +1,961 @@
+prompt: Name an Irish rock act.
+note: North or south, bands or solo artists.
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+rejects: The Beatles; Queen; The Doors; Elvis Presley; Bob Dylan; Freddie Mercury; The Rolling Stones; Avril Lavigne; Paramore; David Bowie; Lana Del Rey; Motörhead; Jimi Hendrix; John Lennon; Metallica; Pink Floyd; Lordi; Johnny Depp; Led Zeppelin; Linkin Park; Nirvana; Iron Maiden; Elton John; Shakira; Red Hot Chili Peppers; Coldplay; Nightwish; AC/DC; Ozzy Osbourne; Paul McCartney; Ringo Starr; Bruce Springsteen; Frank Zappa; Black Sabbath; Green Day; Rammstein; The Who; Eric Clapton; Janis Joplin; Radiohead; Guns N' Roses; Deep Purple; Chuck Berry; Bon Jovi; KISS; George Harrison; MILEY; Aerosmith; Muse; Megadeth; Bryan Adams; Jim Morrison; Carpenters; Thirty Seconds to Mars; Chester Bennington; The Beach Boys; Sting; Pearl Jam; The Clash; Oasis; Phil Collins; Dire Straits; Judas Priest; Michael Jackson; Brian May; Alanis Morissette; The Cure; Neil Young; Scorpions; Nine Inch Nails; Alice Cooper; Joe Cocker; Eagles; Yoko Ono; Arctic Monkeys; System of a Down; Marilyn Manson; Duran Duran; Patti Smith; The Velvet Underground; David Gilmour; Korn; Sex Pistols; Genesis; Kate Bush; Fleetwood Mac; Ramones; James Hetfield; Alice in Chains; Victor Tsoi; Keith Richards; My Chemical Romance; Evanescence; Peter Gabriel; R.E.M.; Madonna; Slipknot; Lou Reed; Roger Waters; The Killers; Limp Bizkit; Slayer; Rod Stewart; blink-182; Lenny Kravitz; Soundgarden; Foo Fighters; Blur; Iggy Pop; Jimmy Page; Courtney Love; Burzum; Robert Plant; Creedence Clearwater Revival; Maroon 5; Carlos Santana; Olivia Rodrigo; Sigur Rós; Yes; The Smiths; Syd Barrett; Joy Division; Bonnie Tyler; Buddy Holly; Def Leppard; Tool; Rage Against the Machine; Tori Amos; Lacuna Coil; Dream Theater; Deftones; The White Stripes; The Police; The Smashing Pumpkins; Simon & Garfunkel; John Cale; Prince; Franz Ferdinand; Blondie; Billy Joel; Måneskin; Jack Black; ABBA; Serj Tankian; Robbie Williams; Roy Orbison; Nickelback; The Offspring; Jon Bon Jovi; Sum 41; Sid Vicious; Sonic Youth; Avenged Sevenfold; Pantera; Cher; Weezer; Imagine Dragons; Bruce Dickinson; Selena Gomez; Anggun; Uriah Heep; Rush; The Kinks; Pussy Riot; Valery Yakovlevich Leontiev; Lynyrd Skynyrd; Kino; The Strokes; Talking Heads; Jefferson Airplane; Apocalyptica; Sepultura; Tina Turner; Sabaton; John Mayer; Opeth; King Crimson; Dave Grohl; Jethro Tull; Mayhem; Roger Taylor; Helloween; Children of Bodom; Beck; Morrissey; Meat Loaf; Fall Out Boy; Lorde; Bring Me the Horizon; Dimmu Borgir; Chris Cornell; twenty one pilots; HIM; Van Halen; Nina Hagen; ZZ Top; Disturbed; Europe; James Blunt; Hayley Williams; Florence + the Machine; Lars Ulrich; Chris Martin; Depeche Mode; Mick Jagger; Ronnie James Dio; Demi Lovato; Chris Rea; Anthrax; Billie Joe Armstrong; Stevie Nicks; Arcade Fire; Within Temptation; Queens of the Stone Age; Amy Lee; Grateful Dead; Zemfira; Jeff Beck; Toto; Faith No More; Placebo; Little Richard; Venom; Death; Slash; Elvis Costello; Kurt Cobain; Garbage; Billy Idol; PJ Harvey; Johnny Hallyday; Mark Knopfler; Manowar; Siouxsie and the Banshees; The Mars Volta; Jerry Lee Lewis; Kings of Leon; The Moody Blues; Pixies; Amy Macdonald; No Doubt; Tarja; Keane; Tokio Hotel; Cream; Björk; Bathory; New Order; Steven Tyler; Joe Satriani; The Rasmus; Tom Petty; Eddie Vedder; Katy Perry; Kirk Hammett; In Flames; Pete Townshend; Boston; Dark Tranquillity; Tame Impala; The Animals; Elliott Smith; Brian Wilson; Mötley Crüe; Cannibal Corpse; Electric Light Orchestra; Whitesnake; Dave Mustaine; Axl Rose; Amon Amarth; Yusuf Islam; Arch Enemy; Epica; Bullet for My Valentine; Dead Can Dance; Tears for Fears; Ian Gillan; Deborah Harry; X JAPAN; Rob Zombie; Art Garfunkel; MGMT; OneRepublic; Journey; Fiona Apple; Johnny Cash; Liam Gallagher; Noel Gallagher; Cocteau Twins; Edward Van Halen; Leonard Cohen; Bad Religion; Incubus; The Allman Brothers Band; Ewa Farna; Steve Vai; Panic! at the Disco; Jack White; Gary Numan; INXS; Supertramp; Papa Roach; Blind Guardian; Bauhaus; Melanie Martinez; Emerson, Lake & Palmer; Santana; Gojira; P!nk; Bryan Ferry; The Byrds; Manic Street Preachers; Joan Jett; Cradle of Filth; Mogwai; Behemoth; Kreator; BABYMETAL; Chicago; Nick Cave; John Lydon; Rainbow; 3 Doors Down; Porcupine Tree; Céline Dion; Yngwie Malmsteen; Accept; Darkthrone; David Coverdale; Anthony Kiedis; John Deacon; James Taylor; 5 Seconds of Summer; Status Quo; Beastie Boys; The Black Keys; Stratovarius; Audioslave; Sonata Arctica; Carcass; The Cardigans; Pat Benatar; One Direction; Foreigner; Bloc Party; Roxette; Finn Wolfhard; John Frusciante; Bill Haley; The Stooges; Napalm Death; Ghost; Richard Wright; Godspeed You! Black Emperor; Nick Mason; Tony Iommi; Suzi Quatro; Marianne Faithfull; Ritchie Blackmore; Korpiklaani; Crosby, Stills, Nash & Young; Neil Diamond; WILLOW; Mike Shinoda; Krist Novoselic; The Jimi Hendrix Experience; Travis; Cliff Burton; The Yardbirds; David Byrne; Laibach; Buckethead; Machine Head; NOFX; Dead Kennedys; Anathema; Hole; Bonnie Raitt; The Everly Brothers; Godsmack; Trent Reznor; Lemmy Kilmister; Glenn Frey; Flea; Pulp; Roxy Music; Blue Öyster Cult; Slowdive; Three Days Grace
+[1]
+U2|U2 Kiwi|U2 - Until The
+The Cranberries|Cranberries|The Cranberry Saw Us|The Cramberries
+Sinéad O'Connor|Sinnead O'Connor|Magda Davitt|Sinead O' Connor|Sinéad O'Conner|Suhada' Davitt|Sinéad Marie Bernadette O'Connor|Shuhada' Sadaqat|Shinead O'Connor|Mother Bernadette Mary|Shuhada' Davitt
+Snow Patrol
+My Bloody Valentine|MBV
+Van Morrison|Van Morrison and Friends|Van Morison|MORRISON Van|Van Morisson|Ulsterman van Morrison|George Ivan Morrison|George Morrison|Sir George Ivan Morrison|Sir George Morrison|Van the Man|Ivan Morrison
+Thin Lizzy|Thin Lizzie|Phil Lynott & Thin Lizzy
+[2]
+Bono|Paul David Hewson
+Gary Moore|Garry Moore|ARY MOORE ROBERT WILLIAM G|Robert William Gary Moore
+The Corrs|The Corrrs|The Coors|Corrs
+Bob Geldof|Bob Geldorf|Robert Frederick Zenon Geldof
+Hozier|Andrew John Hozier-Byrne|Andrew Hozier-Byrne
+The Script
+The Edge|David Evans|Dave Evans|David Howell Evans
+Dolores O'Riordan|Dolores Mary Eileen O'Riordan|Dolores Mary O'Riordan|Delores O'Riordan|Dolores O'Riordan Burton|Dolores O Riordan
+Glen Hansard|Glen James Hansard
+Phil Lynott|Phillip Lynott|Philip Lynott|Philip Parris Lynott
+Adam Clayton|Adam Charles Clayton
+Larry Mullen, Jr.|Larry Mullen|Laurence Joseph Mullen Jr.|Mullen Laurence|Lawrence Joseph Mullen, Jr.|Laurence Mullen|Lawrence Mullen|Lawrence Mullen, Jr.
+Them|Them Feat. Van Morrison|Them featuring Van Morrison|The Belfast Gypsies
+Therapy?
+The Undertones|Undertones
+The Boomtown Rats|Bob Geldof & The Boomtown Rats|Boomtown Rats
+Ash|The Ash
+God Is an Astronaut|GIAA
+Lesley Roy
+Two Door Cinema Club
+Niall Horan
+Fontaines D.C.|Fontaines
+Primordial|Forsaken
+Damien Rice|Damien George Rice|Rice
+Stiff Little Fingers|Highway Star
+Cruachan
+Kodaline
+Imelda May|Imelda Clabby|Imelda Higham
+Taste|The Taste
+The Divine Comedy|Divine Comedy, The|Divine Comedy
+[3]
+Danny O'Donoghue|Daniel O'Donoghue|Daniel Donoghue|Daniel John Mark Luke O'Donoghue|Daniel John O'Donoghue
+The Frames|The Frames DC
+Skid Row
+Kevin Shields|Kevin Patrick Shields
+The Answer|Answer
+Virgin Prunes|The Virgin Prunes
+Andrea Corr|Andrea Jane Corr
+Brian Downey|Brian Michael Downey
+Eric Bell|Eric Robin Bell
+Gavin Friday|Fionán Martin Hanvey
+EDEN|Jonathon Ng|The Eden Project
+Foy Vance
+Noel Hogan|N. Hogan|Noel Anthony Hogan
+Inhaler
+Hothouse Flowers|Hot House Flowers|Hohouse Flowers
+Waylander
+And So I Watch You From Afar
+Gemma Hayes
+Gilbert O'Sullivan|Raymond Edward O'Sullivan|Raymond O'Sullivan
+Caroline Corr|Caroline Georgina Corr
+JJ72|JJ 72
+James Vincent McMorrow
+Wolfe Tones|The Wolfetones|Wolf Tones|The Wolf Tones|The Wolfe Tones
+Rory Gallagher|GALLAGHER Rory
+Gama Bomb|Gamma Bomb
+Bell X1|BellX1|Bell X 1|Bell XI
+Black Star Riders
+Wild Youth
+Ricky Warwick
+Sharon Corr|Sharon Helga Corr
+Jim Corr|James Corr|James Steven Ignatius Corr
+Adebisi Shank
+The Thrills
+The Coronas
+Aslan
+Sinéad Mulvey
+The Saw Doctors|Saw Doctors|sawdoctors
+Mael Mórdha
+The Murder Capital
+Walking on Cars
+Just Mustard
+Black Daisy
+Mark Kelly|Mark Kelley|Mark Colbert Kelly
+Sweet Savage
+That Petrol Emotion|This Petrol Emotion
+Mourning Beloveth|Mouring Beloveth
+Cognitive Constellation Corps
+Duke Special|Peter Wilson
+Dave King|David King
+Celtic Thunder
+Eleanor McEvoy|Eleanor McEvay
+The Frank and Walters
+One Minute Silence
+SPRINTS
+The Scratch
+Florence Road
+Miracle of Sound|Gavin Dunne|Gavin Richard Dunne
+Mellow Candle
+Roy Harper|H. Ash
+Abaddon Incarnate
+Microdisney|Micro-Disney
+Little Green Cars
+Mark Sheehan|Mark Anthony Sheehan|Mark Anthony Sheean
+Altar of Plagues
+The Academic
+Keith Duffy|Keith Peter Thomas Francis Julian John Duffy
+Blood or Whiskey|Blood or Wiskey
+Paranoid Visions
+The Radiators From Space
+Robin McAuley|Rick McAuley|Robin Mc Auley
+Geasa
+Kiev Connolly
+Cathy Davey|Catherine Davey
+In Tua Nua
+The Blizzards
+Bernie Tormé|Arthur Guitar|Bernard Joseph Tormey
+Whipping Boy
+Gilla Band|Girl Band
+Liam Reilly
+Mickey Harte
+Bagatelle
+Graham Hopkins
+Jape
+Kerbdog
+Jump the Gun
+Richie Malone
+Andrew Strong
+A House
+Simple Kid|Ciaran McFeely
+Sultans of Ping F.C.|The Sultans of Ping
+Space Shepherds
+Alan Averill|Alan Maurice Averill
+David Holmes|Holmes|Death Before Disco|David Homes|David Peter Holmes
+Karpackonaut
+Jonathan Kelly
+Fionn Regan
+Camille O'Sullivan
+3epkano
+Colm Ó Cíosóig|Colm O'Ciosoig|Colm Cusack
+Danny Hutton|Daniel Anthony Hutton
+Don Baker|Don Joeseph Baker
+Stigma
+Cyclefly
+Something Happens
+Stormzone
+Dr. Strangely Strange
+Eventstellar
+The Walls
+The Devlins|Devlins
+The Outcasts
+David Kitt
+The Cast of Cheers
+The Minutes
+Wallis Bird
+Shane MacGowan and the Popes|Shane MacGowan's Popes|Shane McGowan & the Popes
+The Fatima Mansions|Fatima Masions|Fatima Mansion|Fatima Mansions
+Take Care
+Wild Rocket
+Into Paradise
+Loudest Whisper
+So Cow
+CMAT|Ciara Mary-Alice Thompson
+zhOra
+Tír na nÓg
+Silent Running
+Grand Slam
+The Bachelors|Batchelors|Bachelors
+Talos|Eoin Liam French|Eoin French
+Toasted Heretic
+Andy Cairns
+General Fiasco
+HAL
+Katie Kim|Katie Sullivan
+Vircolac
+Declan de Barra|Declan DeBarra
+Cactus World News
+Crow Black Chicken|The Crow Black Chickens
+Dread Sovereign
+The Stunning
+Adrian Crowley
+GNS
+Gurriers
+NewDad
+Partholón
+Lankum
+Paddy Casey
+Boyzone|B-Zone|Boy Zone|BZ
+YURT
+Pocket Billiards
+N.O.A.H.|Not Only A Hero
+The Pale
+Jerry Fish & The Mudbug Club
+Mundy
+Wilt
+Ronan Keating|Ronan Keeting|Roman Keating|Ronan Patrick John Keating
+Delorentos
+Rosie Carney
+sign crushes motorist
+David McWilliams|David Mc Williams
+Element X
+Jim Reilly|James G. Reilly
+M(h)aol|Mhaol
+An Emotional Fish
+Follow My Lead
+Meryl Streek
+Villagers
+TOOMS
+Third Island
+Tired Pony
+Celtic Legacy
+[5]
+Horslips|Horslips feat. Ulaid
+[4]
+20 Bulls Each
+21 Demands
+5daysandcounting|5 days and counting
+79Cortinaz|79 Cortinaz
+A Ritual Sea
+AaronMusic
+Abhor
+Aborted Earth
+Absolutist
+ABYSM
+Aces Wild
+Acrid Nebula
+Acrobat
+Adore
+After the Ibis
+Agency Panic
+ah!|Alan Hurley
+Ailbhe Reddy
+Alarmist
+Albatross
+Albert Niland
+Alias Empire
+All Girls Piss
+All the Luck in the World
+Alphastates
+Alpheidae
+Alps
+Amusement
+Anna Mieke
+Anna's Anchor
+Anthony Drennan|Anto Drennan
+Aoife Nessa Frances
+Apostate Viaticum
+Arborist
+Arcane Sun
+Ascend the Hollow|Xerosun
+Atlantic
+Auld Corn Brigade
+Aural Air
+Autamata
+Autumn Owls
+AZURE
+Bacchus
+Bad Dose
+Bambie Thug|Bambie Ray Robinson|Bambie
+Banrígan
+BATS
+Bawl
+Bedrooms
+Belinus
+Bellefire
+Ben Carrigan|Benjamin William Carrigan
+Between the Lines
+Bicurious
+Big Bag of Sticks
+Big Tears
+Biöcide
+Bitch Falcon
+Blink
+Bloody Mutants
+Blue Angels
+Blue in Heaven
+Blushing Boy
+Bodydrinkers
+Bokotono
+Bold Love
+Boss Volenti
+Bouts
+Bradley Marshall
+Brains
+Brake Loose
+Brendan Bowyer
+Brendan Tallon
+Bressie
+Brian
+Brian Bruno
+Brian McFadden|Bryan McFadden|Brain McFadden
+Broken Habit
+Bronagh Gallagher
+Brush Shiels
+BTS
+Bucket
+Buffalo Sunn
+Burnchurch
+Burning Realm
+Bushplant
+C!ties
+CABL
+Cacodemon
+cane141|cane 141
+Cardinals
+Carnún
+Carol Keogh|Carol Anne Keogh
+Cat Dowling|Catherine Dowling
+Catchers
+Cathal Coughlan|Co-Aklan|Cathal Ó Cochláin
+Cathal Francis
+Catholic Guilt
+Celtachor
+Celtic Dawn
+Celtus
+Chancer
+Channel One
+ChapelFlames
+CHEWIE|Chewing on Tinfoil
+Chicks
+Chirps
+Chocolate Love Factory
+Christian Wethered
+Christie Hennessy|Christine Hennessy
+Christy Dignam|Christopher Patrick Dignam
+Cliffords
+Cloud Castle Lake
+Cockney Goblins
+Codes
+Colm R. McGuinness|Colm McGuinness
+Colm Wilkinson|C. T. Wilkinson
+Columbia Mills
+Come On Live Long
+coMpaniOn
+Compulsion
+cOrners
+Coroza
+Corr Mhóna
+Coscradh
+Cowboy X|CowboyX
+Crackers
+Craig Walker
+Cramp
+Crimson Butchery
+Croíthe
+Cromwell
+Crossfire
+Croupier
+Crown The King
+Crumb
+Cry Before Dawn
+curtis walsh
+Cypress Mine
+Damian O'Neill
+Damien Dempsey|Dempsey|Damien Jude Patrick Dempsey
+Daniel Figgis
+Dave Couse
+David Geraghty
+David J Caron
+David Long
+Davy Spillane|David Spillane|Davey Spillane
+Days of Night
+Dead Calm
+Dead Heroes Club
+Death the Leveller
+Dec Burke
+Declan O'Rourke
+Delicious Sandwich
+Dennis McCalmont
+Dermot Kennedy|Dermot Joseph Kennedy
+Dermot Morgan
+Deserted
+Diabolicus
+Director
+Dirty Epics
+Disguise
+Distributor
+Divisions Ruin
+DJ Orphix
+Donal Quinn
+Dott
+Drainland
+Dream State
+Driveshaft
+Driveway
+Drying Weather
++DuLT+|Lilith Dult|ɗʉɭʈ☩
+Dunx
+Eamonn McCormack
+Easpa Measa
+East Island City
+Echoes Outside
+Edenfire
+EFÉ
+Effa Lente
+Electric Taurus
+Elevation Falls
+Emer Kenny
+Emerald Sabbath|Emerald Sabath|Emeral Sabbath
+Emily
+Emma O'Reilly
+Emperor of Ice Cream
+Endors
+Enecare
+Enemies
+Engine Alley
+Escape Act
+Eternal Helcaraxe
+Evolutions End
+Excuses
+Exile in the Kingdom
+Eyesclosed
+Ezra Williams|Smoothboi Ezra
+Fangclub|Fang Club
+Fat Pablo
+Fergal Lawler|Feargal Lawler
+Fiachna Ó Braonáin|Fiachna Seosamh Ó Braonáin
+FIELDS
+Fifth Dominion
+Fight Like Apes
+Fighting With Wire
+Five Go Down to the Sea?|5 Go Down To The Sea
+Fløyen
+Flicker Rate
+Flower Power
+Floyd Soul and the Wolf
+Foothill Roots
+Forge Hounds|ForgeHounds|Forger Hounds
+Fós
+Frame of Mind
+Frantic Sally
+Fred
+Freddie White
+Frustration
+Fuil Na Seanchoille
+Funeral Suits
+Funky Junction
+Future Kings of Spain
+Fyfe Ewing
+Gallowglass
+Gaoth
+Gary Street
+Gavin James|Gavin Wigglesworth
+Genesis Fawn
+Geraldine|Geraldine Branagan
+Gerry Cott
+Girl/Boy|girlboy
+Glyder
+Goats Don't Shave
+God Alone.
+Godfrey|Gordon Kerr
+Gourd
+Grand
+Granny's Intentions
+Grave Sermon
+Graveyard Dirt
+Grey Stag
+Grian Chatten
+Grief Eater
+Grit
+Groom
+GROT
+Hail the Ghost
+Halcyon Daze
+Hallowed
+Halves
+Ham Sandwich
+Harsh Discipline
+Harsh Out|HarshOut
+Harvester
+Hasturian Vigil
+Haud Mundus
+Heathers
+Hermitage Green
+Heuristica
+Hey Paulette
+Hilary Woods
+Hinterland
+Hogan
+hold
+Homecomings
+Hooligan
+Hooray for Humans
+Hotgirl
+Humanzi
+Hydropneumothorax
+Hytham Martin
+I Dreamed I Dream
+Ilenkus
+I'll Eat Your Face
+In Case of Fire
+In Motion
+Infidel
+Irish Clubland
+Iron Covenant
+Iron Mountain
+Jack Lukeman|Jack L
+Jailbirds
+James OR
+JANAJ
+Jasmine Wood
+Jeff Green
+Jeff Martin
+Jessie Buckley
+Jimi Slevin
+Jimmy Crowley
+Jimmy Hope
+JobSeekers
+Jody Has A Hitlist
+Joe Chester|Joseph Chester
+Joe Dolan|Joseph Francis Robert Dolan
+Joe O'Donnell
+John Blek & The Rats
+Johnny Duhan|John Christopher Duhan
+Johnny Johnson
+Jonathan Crean
+Jonathan Kelly's Outside
+Judas Diary
+Juniper
+Kaydee
+Keelan X|Keelan Cunningham
+Keeley
+Keith Burke
+Khôra
+Kid Karate
+Kieran Halpin|Kieran Peter Halpin
+Kieran Kennedy
+Kíla
+Kingdom of Crows
+Kippax
+Knifed
+Kopek
+Kortirion
+Krawwl
+Kynsy
+La Rocca
+LAMB.
+Larry Mathews
+Laurel Park
+Lauren Guillery
+Lavengro
+Lazyrevs
+Leanne Harte
+Left Iris
+Les Enfants
+Lifts
+Light
+Light A Big Fire|The Believers
+LiR
+Little Routes
+Little xs for Eyes
+Lluther
+Lord John White
+Luan Parle|Luan Maureen Parle
+Luggage
+Luka Bloom|Luca Bloom
+Luxury Mollusc
+M-Opus
+Mabus 666
+Madra Salach
+Magnus Nymo
+Maija Sofia
+Mainline|Souldrivers
+Make His Ribs Show
+Makings
+Malthusian
+Mánus Lunny
+Marc Carroll|Carroll
+Mares of Diomedes
+Maria Doyle Kennedy
+Maria Somerville
+Mark Greaney|Mark William Greaney
+Marr Not Meeger
+Mary Black
+Mary Coughlan
+MATT TAYLOR
+McGalligog
+MEGACONE
+MELTS
+Mexican Pets
+Mic Christopher
+Michael McKeegan
+Mike Hogan
+milk.
+miluv
+miserable teens club
+Mixtwitch
+MMOTHS
+Molekh
+Molly Buchan
+Moneypenny
+mono band
+monotypes.
+Moral Crusade
+Moral Support|Andy McCarroll & Moral Support
+Mortichnia
+Mother Mooch
+Mount Soma
+Moving Hearts
+Movment
+MrNorth
+Mushroom
+Music for Dead Birds
+Myrkr
+Na Cruithne
+Naddred
+Naked Lungs
+Naoise Roo
+Nautilus
+Neamh-mharbh
+Nebularis
+Necrokinesis
+Nemesis
+Neosupervital
+Nerdlinger
+Nero
+Nerves
+Neurofeith
+New Pagans
+NightCrawl
+Niwel Tsumbu
+No Monster Club
+No Spill Blood
+No Sweat
+Noella Hutton
+Noise Control
+Nöise Machine
+Nomatrix
+Noosed
+Norot
+Northlight
+Not Our World|N.O.W.
+O Emperor
+Odour of Death
+of all living things
+Oh Boland
+Ol' Times
+Old Season
+Oncology
+Onoff
+Orla
+Orla Gartland
+Otherkin
+Overhead, the Albatross
+Owensie
+OWLS
+Paddy Carty
+Paddy Hanna
+Paddy O'Connor|Paddy O'Connor & Friends|Paddy O'Conner
+:Panic :Over
+Paradox
+Parhelia
+Pat McManus Band
+Patricia Lalor
+Paul Cunniffe
+Paul Noonan|Paul Anthony Noonan
+Pebbledash
+Peggy's Leg
+Percolator
+Perdition
+Pete Briquette
+Pete Holidai|Pete Holida|Pete Holiday
+Piano Black
+Picture This
+Picturehouse|Picture House
+Pierce Turner
+Pillow Queens
+Pink Elephant
+Plagued
+Pól MacAmlaigh
+Pony Club
+Poser
+pôt-pot
+Power of Dreams
+Pretty Happy
+Primal Dawn
+Printer Clips
+Procession of Spectres
+Protex
+Pugwash
+Purple Haze|Puprle Haze|Purlpe Haze
+Putrefaction
+Q
+Raglans
+Raising Jupiter
+Rapha Ello
+Rats Blood
+Raum Kingdom
+Redwoods
+Reemo
+Reform
+Republic of Loose
+Rest
+Revile
+Rezo
+Rhythm Kings
+Richard Cook
+Richard Harris|Harris, Richard
+Rites
+Robert Mirolo
+Rocstrong|Andre J.P Bangala
+Rollers/Sparkers
+Rollerskate Skinny
+Royseven
+R.S.A.G.
+Rubyhorse
+Rudi
+Rushified (Ireland)
+Sack
+Sacred Animals
+Sacrilegia
+Saige
+Saint Tomorrow
+Samuel Eddy
+Sarah Buckley
+Sarah Crean
+Scáth Na Déithe
+Scattered Ashes
+Scavenger
+Schroeder's Cat
+Scotty Connor
+Scullion
+Scylla
+Sea Dog
+Sea Pinks
+Sean O'Hagan|Sean Michael O'Hagan
+Seán Tyrrell|Sean Tyrell
+Seannie Foy
+September Girls
+Sermon of Flames
+Shades of Ravaillac
+Shadows Calling
+Shag Haired Villains
+Shark Bait
+Shattered Skies
+Sherman M4
+Si Schroeder
+(sic)
+Silences
+Silverbacks
+Simon Crowe
+Sinéad Lohan|Sinéad Nora Lohan
+Sinead O'Brien
+Skewered
+Skinner
+Skint
+Skruff
+Skyfever
+Slain by Crows
+Slave Zero
+Sleepwalking Norma
+Sliotar
+Slung From a Tree
+SOAK|Bridie Mae Siobhan Monds-Watson|Bridie Monds-Watson
+Soda Blonde
+Sodb
+Some Images of Paradise
+Somebody's Child
+Song Sung
+Sonus Mortis
+Soothsayer
+Sorcha Richardson
+SPEAKER
+Spellbound
+Squarehead
+SSMMÜTT
+Stano|John Denver Stanley
+Steiner
+Stephanie Rainey
+Stephen Rennicks|Steven Rennicks|Stephan Rennicks
+Stereo Nasty
+Steve Averill
+Stevie Gox
+Still Blue
+Stitch Jones
+Stoat
+Strangers With Guns
+Stress
+Strikniën D.C.|Stricnien DC
+Stu Daly
+Subordinate
+Subrosa
+Sun Mahshene
+Sunburn
+Super Extra Bonus Party
+Superstatic
+Supply, Demand and Curve
+Svet Kant
+Sweet Jane
+Swords
+SYMPOS
+Tandem Felix
+Teknopeasant
+Temair
+Temple of Opposites
+Ten Past Seven
+Ten Speed Racer
+Ten Ton Slug
+Tension
+Tension Head
+Terry Wogan|Sir Terry Wogan|Dance Floral
+The #1s
+The Aftermath
+The Altered Hours
+The Amazing Pilots
+The Armada
+The Artemina Project
+The Atrix
+The Baby Snakes
+The Black Velvet Band
+The Blades
+The Blue Aces
+The Brilliant Things
+The Bucks
+The Butterfly Explosion|Butterfly Explosion
+The Cabin Collective
+The Cake Sale
+The Cassini Projekt
+The Cathodes
+The Chakras
+The Chalets|Chalets
+The Creatures
+The Dagda
+The Deadlians
+The Divils
+The Dragged
+The Drays
+The Driven
+The Duckworth Lewis Method
+The Dudley Corporation
+The Duggie Briggs Band
+The Dystopian Project
+The Echoes Of Unseen Objects
+The Fat Lady Sings
+The Finns
+The Flaws
+The Fleadh Cowboys
+The Fountainhead
+The Freebooters
+The Fuze
+The Glee Club
+The Golden Horde
+The Gorehounds
+The Grief
+The Harvest Ministers
+The Henry Girls
+The Immediate
+The Jades
+The Jimmy Cake
+The Josephs
+The KB Band|The Ken Baxter Band
+The Key Regimes
+The King
+The Kingbees
+The Last Tycoons
+The Last Vinci
+The Love Buzz
+The Mary Wallopers
+The Memories
+The Midnight Union Band
+The Mighty Stef
+The Movement
+The Nightcrawlers
+The Poke
+The Popes
+The Prayer Boat
+The Radiators|The Radiators Plan 9
+The Radio
+The Red Herrings
+The Redneck Manifesto|The Red Neck Manifesto|TRM
+The Refuge Three
+The Resistors
+The Revs
+The Riptide Movement
+The Risen Dread
+The Sewing Room
+The Shaker Hymn
+The Shanks
+The Shillelagh Bangers
+The So-Called
+The Stars of Heaven
+The Steam Pig
+The Strypes
+The Sullivan Brothers
+The Swans|The Wild Swans
+The Swarbriggs
+The Things
+The Tycho Brahe|Tycho Brahe
+The Unseen Guest
+The Urges
+The Vicious Head Society
+The Vipers
+The Winter Passing
+The Woods Band
+The Wormholes|Wormhole
+The Would Be's
+Theatre
+THEE U.F.O
+This Burning Effigy|The Burning Effigy
+Thomas McLaughlin|Thomas McLoughlin|Thom McLaughlin
+Those Handsome Devils
+Threat|The Threat
+THUMPER
+Thy Sinister Bloom
+Time Is a Thief
+Tiny Magnetic Pets
+To Blacken the Pages
+Tooth
+Touch Excellent
+Tower of Babel
+TOYGIRL
+Trevor Herion
+Trip Hazard
+Túcan
+Tuesday Blue
+Tupelo
+Turnstiles
+TV People
+Twinkranes
+Twisted Wrath|Reborn
+Undefined Lunar Aura
+Unkindness of Ravens
+uppergaff
+Usher's Island
+Vallium
+Van Panther
+Vaticanjail
+Venus Envy
+Venus Sleeps
+Verminous Serpent
+Verzauber
+Vyder
+W.A.L.K.E.R.
+Warlords of Pez
+Warpath
+We Cut Corners
+Weed Priest
+Well Hooray For Silence
+Wheel
+WildCard
+Windings
+Winter's Reign
+Witchhammer
+Withered Fist
+Wizards of Firetop Mountain
+WÖLFBAIT
+Wonderland
+Words That Burn
+World of Difference
+Worst
+Wound Upon Wound
+Wounds
+Yakuza
+Zealot Cult
+Zen Fuck-Ups
+ZOM

@@ -1,0 +1,353 @@
+prompt: Name an album by Neil Young or Tom Petty.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Harvest
+After the Gold Rush|After The Gold Rush (50th Anniversary)
+Rust Never Sleeps
+Everybody Knows This Is Nowhere
+On the Beach
+Zuma
+[2]
+Full Moon Fever
+Tonight's the Night
+Comes a Time
+Freedom
+Mirror Ball
+Ragged Glory
+American Stars 'n Bars
+Harvest Moon
+Hawks & Doves
+Americana|American Man
+Everybody's Rockin'
+Neil Young|Neil Young: A Hundred Times or More
+[3]
+Re·ac·tor|Reactor
+Silver & Gold|Silver & Gold (Paramount Theatre, Seattle)
+Broken Arrow
+Damn the Torpedoes
+Greendale|Greendale (A Film By Neil Young)
+Into the Great Wide Open
+Long After Dark
+Prairie Wind
+Psychedelic Pill
+Sleeps With Angels
+This Note's for You
+Tom Petty and the Heartbreakers
+Wildflowers|Wildflowers & All the Rest|Wildflowers: The Indulgent Version
+Fork in the Road
+Hard Promises
+Landing on Water
+Le Noise
+Life
+Living With War|Living With War: In the Beginning
+Time Fades Away|Time Fades Away / Chrome Dreams|Time Fades Away / Where the Buffalo Roam
+You're Gonna Get It!
+Are You Passionate?
+Chrome Dreams II|Chrome Dreams|Chrome Dreams (American Stars & Bars Sessions)
+Echo
+Hypnotic Eye
+Let Me Up|Let Me Up (I've Had Enough)
+Southern Accents
+The Monsanto Years
+Hitchhiker
+Homegrown|Home Grown
+[5]
+Trans
+[4]
+1970 Tour Compilation 2
+1973 Time Fades Away Tour Compilation|1973 Time Fades Away Tour Compilation (Peter Murphy Version)|1973 Time Fades Away Tour Compilation (Viglione Version)
+1977 Santa Cruz Compilation
+1994: USA|1994
+2008: European Winter Tour Compilation|2008
+A Face in the Crowd
+A Letter Home
+A Perfect Echo, Volume 1|A Perfect Echo|A Perfect Echo, Volume 2
+A Treasure
+A Wheel in the Ditch
+Absolutely Acoustic
+Accoustic Young Live
+Acoustic Electric
+Acoustic Tour 1976|Acoustic Tour 1976 (The Classic Unplugged Broadcast)
+Acoustic Young
+After Berlin: Non-Album Tracks|After Berlin|After Berlin: Non-Album Tracks (1982)
+Afternoon Acoustic
+Alive and Alone
+All Night Long
+Amsterdam '89|Acoustic Concert
+An Acoustic Tale of Greendale
+An American Treasure|Tom Petty - An American Treasure
+Anthology: Through the Years|Anthology
+Arc
+Archives Be Damned 2000
+Archives, Vol. I: 1963-1972|Archives|Archives, Vol. II: 1972-1976
+As Time Explodes
+Austin City Limits
+Back on the Farm: More Classic Festival Broadcasts: 1985-1995|Back on the Farm
+Bad Girl Boogie
+Barn
+Before and After
+Bluenote Café
+Breakdown
+Broadcast Collection '77-'93
+Carnegie Hall 1970
+Change Your Mind
+Chicago Hurricane
+Citizen Kane Jr. Blues - The Bottom Line, 1974|Citizen Kane Jr. Blues
+Coastal
+Colorado
+Coming Home
+Commemorative Edition
+Country Home
+Crime In The City
+Dead Man
+Dean E Smith Activity Center University of North Carolina Sept 13 1989
+Decade
+Diamond Head
+Don't Be Denied
+Don't Spook the Crazy Horse
+Don't Spook the Horse / Mansion on the Hill|Don't Spook the Horse
+Dorothy Chandler Pavilion, 1971
+Downtown
+Dreamin' Man Live '92
+Drivin' Down to Georgia - Non-Album Tracks|Drivin' Down to Georgia|Drivin' Down to Georgia - Non-Album Tracks (1993-1994)
+Dume
+Early Daze
+Early FM Radio Broadcast, Vol. 1|Early FM Radio Broadcast|Early FM Radio Broadcast, Vol. 2
+Early Songs: Mudcrutch & 1st Solo Record Outtakes|Early Songs
+Early Years|Early Years (1963-1968)
+Earth
+Eldorado
+Electric Prayers
+Elektra Demos 1965 & More
+Euro Tour 2001 - The Classic Broadcasts|Euro Tour 2001
+Eurotour 2001 Comp
+Event of the Season
+F*** Me Cause I'm Stoned
+Finally No. 1: The Fabulous Live Recordings|Finally No. 1
+Finding Wildflowers|Finding Wildflowers (alternate versions)
+Fire on the Mountain
+First Plane Outta Here!
+Florida 1993
+FM Radio Broadcast 1984
+Forever Young
+Free Fallin'
+Frisco|Fallen Angel in Frisco
+From Hank to Hendrix
+From the Horde to the Bridge
+Fu##in' Up
+Goin' Back To Canada
+Goodbye Waterface
+Greatest Hits
+Greendale Live at Vicar St.
+Hamburg 1999 1
+Hard to Find: Rarities on Compact Disc, Volume 17|Hard to Find
+Harvest Live
+Heart of Gold
+Heart of Gold, Live in USA 1992
+Heartbreakers Beach Party: The Soundtrack|Heartbreakers Beach Party
+High Flyin'
+High Grass Dogs: Live From The Fillmore|High Grass Dogs
+Highway Companion
+Hurricane Live|The Best Hurricane Live of Neil Young
+In Concert
+In Memory of the Mighty, but Bulldozed Apollo
+Joel Bernstein Tapes|Complete Joel Bernstein Tapes
+Journey Through the Past
+Kiss My Amps Live|Kiss My Amps Live, Vol. 2
+Last Album
+Le Grand Rex First Night
+Le Grand Rex Second Evening
+Learning to Fly: Into the Great Wide Open Tour - USA '91|Learning to Fly
+Live
+Live 1979
+Live 1991|Live 1991 (November 23 The Oakland Coliseum)
+Live 2013
+Live and Rare
+Live at Austin City Limits 1985
+Live at Fenway Park 2014
+Live at Massey Hall 1971
+Live at Saratoga Springs NY - Performing Arts Center|Live at Saratoga Springs NY
+Live at the Cellar Door
+Live at the Fillmore, 1997
+Live at the Fillmore East
+Live at the Palace Theatre
+Live at the Riverboat
+Live Broadcast
+Live in Chicago 1992
+Live in Chicago: Radio Broadcast|Live in Chicago|Live in Chicago: Radio Broadcast (commemorative edition)
+Live in Edinburgh 1982: The Gennaro Tapes|Live in Edinburgh 1982
+Live in Gainesville
+Live in Nagoya, Japan
+Live in New York 1969
+Live in Oakland
+Live in San Francisco
+Live in Stockholm
+Live Moments (In Europe) - Rockin' in the Free World|Live Moments (In Europe)
+Live On Air / The Lost Tapes, Vol. 1|Live On Air|Live On Air / The Lost Tapes, Vol.2
+Live on the BBC's Old Grey Whistle Test 1978
+Live on the River
+Live Radio Broadcast
+Live Rust
+Live Side of the Moon
+Live: The Record Plant '77
+Live USA|Live USA Vol. 1|Live USA Vol. 2
+Live: USA 2003
+London 1971
+Long Walk Home
+Louie Louie
+Love Art Blues
+Lucca 2012
+Lucky Thirteen
+Meets Buffalo Springfield and The Squires
+Mirror Man
+Mojo
+Mojo Tour 2010
+Moonstruck
+MTV Unplugged, the Unofficial Release, Los Angeles, February 7th, 1993
+My Father's Place, Roslyn, New York, November 29 1977|1977-11-29: My Father's Place, Roslyn, NY, USA
+My Father's Place, Roslyn NY, November 19, 1977
+Mystery Train
+Neil Young & Friends at Kezar Stadium, San Francisco, March 23, 1975
+Neil Young Archives, Vol. III|Archives, Vol. III: 1976-1987|Neil Young Archives
+Neil Young Live Unauthorised, Volume 1|Neil Young Live Unauthorised
+Neil Young with Pearl Jam
+New York, New York - Live At The World, NYC|New York, New York
+No Sleep 'Til L.A.
+Nobody's Children
+Noise & Flowers
+Oceanside Countryside
+Odeon-Budokan
+Official Live 'Leg
+Official Release Series Discs 1-4
+Official Release Series Discs 13, 14, 20 & 21
+Official Release Series Discs 22, 23+, 24 & 25
+Official Release Series Discs 26, 27, 28 & 29
+Official Release Series Discs 5-8
+Official Release Series Discs 8.5-12
+Old Gringo
+Old Man's Fancy
+Old Ways
+Old Ways #1
+Old Ways Unreleased
+On the Farm
+Only Love Can Break Your Heart
+Origins 1971-1978
+Pack Up the Plantation: Live!|Pack Up the Plantation
+Paradise Theater, Boston, July 16th, 1978
+Paradox
+Paris 1989
+Particular Ones
+Peace Trail
+Playback
+Playback Retail Sampler
+Prisoners of Rock 'n' Roll
+Raised on Promises|Raised on Promises (live Gainesville 1993, national broadcast)
+Rarities 1967-1998
+Recorded Live in Holland & USA
+Restless
+Retro Rock Radio Broadcast: 22nd February 1982|Retro Rock Radio Broadcast
+Retrospection
+Return to Greendale
+Ride My Motorcycle
+Road Rock, Volume 1: Friends & Relatives|Road Rock
+Rock am Ring
+Rock Am Ring Festival
+Rock 'n' Roll Cowboy: A Life on the Road 1966-1994|Rock 'n' Roll Cowboy
+Rolling Zuma Revue
+Roxy: Tonight's The Night Live|Roxy
+Royce Hall, 1971|Royce Hall
+Runnin' Down a Dream|Running Down a Dream
+Sacramento
+Sad Movies: A Secret History of Neil Young, 1973-1978|Sad Movies
+Second Song
+See the Sun Go Down|See the Sun Go Down (Live)
+Separate Ways|Separate Ways (Live at Torhout)
+Solo Trans
+Somewhere Under the Rainbow
+Songs and Music From the Motion Picture She's the One|Angel Dream (songs and music from the motion picture "She's the One")
+Songs for Judy
+Sound Stage
+Sourthanman 2000
+Southern Accents in the Sunshine State
+Storytellers
+Storytone
+Straight Into Darkness
+Studio Outtakes
+Sugar Mountain: Live at Canterbury House 1968|Sugar Mountain
+Summer Songs
+Superstar Concert Series
+Talk on the Street|Talk on the Street (Live 1977)
+Talkin to the Trees
+Tearjerker
+Ten Songs for You
+The BBC Sessions
+The Bernstein Tapes
+The Bridge School Benefit 1995: Radio Broadcast|The Bridge School Benefit 1995
+The Broadcast Collection 1984 - 1995|The Broadcast Collection 1984
+The Broadcast Rarities: Live|Broadcast Rarities Live|The Broadcast Rarities
+The Complete Studio Albums, Volume 1|The Complete Studio Albums|The Complete Studio Albums, Volume 1 (1976-1991)
+The Complex Sessions
+The Definite Collection From 1970-1996
+The European Concerts
+The Farm Aid Sessions
+The Fillmore 20th Night
+The Hamburg Docks
+The Homecoming Concert
+The Last DJ
+The Legacy Of...
+The Live Anthology|The Live Anthology - From The Vaults, Vol. 1
+The Mirror Ball Show|Smoke N' Mirrors
+The Mojo Collection|The Mojo Collection (10 Classic and Rare Neil Young Tracks)
+The New York Shuffle
+The Phoenix Festival
+The Rare & Unreleased Collection
+The Spectrum, Philadelphia
+The Times
+The Visitor
+There's a World
+Through the Cracks
+Time Fades Away Tour: Washington DC Broadcast 1973|Time Fades Away Tour
+Times Square
+Toast
+Tom Petty, Vol. 1|Tom Petty
+Tonight's the Night Acetate
+Tonight's Your Night
+Toronto 1973
+Torpedoes in Texas: The Houston Broadcast 1979|Live in Texas|Torpedoes in Texas
+Touch the Night
+Touch the Sky: The Broadcast Rarieties|Touch the Sky
+Trail of the Buffalo
+Trans World Tour
+Transmission Impossible
+Truth Kills / Rainbow Of Colors|Truth Kills|Truth Kills / Rainbow Of Colors (EP)
+Tulsa '89
+Tuscaloosa
+T.V. EP & Best Of The Unreleased
+Under the Covers|Under the Covers (The Songs He Didn't Write)
+Under the Skies So Blue
+Unknown
+Unplugged
+Unplugged & Live In San Francisco 1995
+Unreleased Unplugged
+USA 1987|USA 1987 (The Electric Set)
+USA 1990|USA 1990 (The Acoustic Set)
+USA 1992
+Waiting for the Moon: Gainesville '93|Waiting for the Moon
+Waldbühne, Berlin, Germany
+Warpath
+Way Down in the Rust Bucket
+Welcome to Your Dreams
+Weld
+Who's Gonna Stand Up?
+Winterlong
+world arena,|world arena,(live, 2004-02-29: Colorado Springs, CO, USA)
+World On A String
+World Record|World Record Disc 1
+World Tour 1978
+Year of the Horse|Year of the Horse (Live)
+Young Man's Fancy
+Young Shakespeare
+Youngs Heart Runs Free

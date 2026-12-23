@@ -1,0 +1,62 @@
+prompt: Name a past or present member of Slipknot, Korn, Linkin Park or System of a Down.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Chester Bennington|Chester Charles Bennington|Chester Bennington of Linkin Park
+Mike Shinoda|Spike Minoda|Michael Kenji Shinoda
+Serj Tankian|Tankian
+Daron Malakian|Daron V. Malakian|Malakian
+Brad Delson|Bradford Phillip Delson
+Corey Taylor
+Shavo Odadjian|Odadjian
+[2]
+Joseph "Joe" Hahn|Joe Hahn|Chairman Hahn|Mr. Hahn
+Rob Bourdon|Robert Gregory Bourdon
+David Michael Farrell|Phoenix Farrell
+John Dolmayan|John Hovig Dolmoyan|Dolmayan
+Jonathan Davis|J Devil
+Joey Jordison|Nathan Jonas Jordison|Nathan J. Jordison
+Emily Armstrong
+Paul Gray|Paul Dedrick Gray|Paul D. Gray
+Shawn Crahan|Clown|Shawn "Clown" Crahan|Michael Shawn Crahan
+Mick Thomson|Mickael Gordon Thomson
+Jim Root|James Donald Root
+[3]
+Head|Brian Welch|Brian Philip Welch|Brian "Head" Welch
+Craig Jones|Craig '133' Jones|133|Craig Michael Jones|Craig A. Jones
+Chris Fehn|Christopher Michael Fehn
+Munky|James Schaffer|James Christian Shaffer
+Fieldy|Reginald Quincy Arvizu|Reginald Arvizu
+Colin Brittain|Colin Cunningham
+David Silveria
+Ray Luzier
+Jay Weinberg
+Alessandro Venturella
+Donnie Steele
+Eloy Casagrande
+Zac Baird|Zachary Baird
+Mike Bordin|Mike "Puffy" Bordin
+Shane Gibson
+Scott Koziol
+Anders Colsefni
+Andy Khatchaturian
+C-Minus
+Davey Oberlin
+Greg Welts|Greg 'Cuddles' Welts|Cuddles
+Josh Brainard|Gnar
+[5]
+Ontronik Khachaturian
+[4]
+Alex Feder
+Brandon Darner
+Ian Hornbeck
+Kalen Chase
+Kyle Christener
+Mark Wakefield
+Michael Pfaff
+Ra Díaz|Roberto Díaz|Ra "Chile" Díaz
+Rob Patterson|Robert Christopher Patterson
+Sid Wilson|Sidney George Wilson
+Tye Trujillo

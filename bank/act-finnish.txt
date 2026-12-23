@@ -1,0 +1,7346 @@
+prompt: Name a rock act from Finland or Norway.
+note: Bands or solo artists.
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+rejects: The Beatles; Queen; The Doors; Elvis Presley; Bob Dylan; Freddie Mercury; The Rolling Stones; Avril Lavigne; Paramore; David Bowie; Lana Del Rey; Motörhead; Jimi Hendrix; John Lennon; Metallica; Pink Floyd; Johnny Depp; Led Zeppelin; Linkin Park; Nirvana; U2; Iron Maiden; Elton John; Shakira; Red Hot Chili Peppers; Coldplay; AC/DC; Ozzy Osbourne; Paul McCartney; Ringo Starr; Bruce Springsteen; Frank Zappa; Black Sabbath; Green Day; Rammstein; The Who; Eric Clapton; Janis Joplin; Radiohead; Guns N' Roses; Deep Purple; Chuck Berry; Bon Jovi; KISS; George Harrison; MILEY; Aerosmith; Muse; Megadeth; Bryan Adams; Jim Morrison; Carpenters; Thirty Seconds to Mars; Chester Bennington; The Beach Boys; Sting; Pearl Jam; The Clash; Oasis; Phil Collins; Dire Straits; Judas Priest; Michael Jackson; Brian May; Alanis Morissette; The Cure; Neil Young; Scorpions; Nine Inch Nails; Alice Cooper; Joe Cocker; Eagles; Yoko Ono; Arctic Monkeys; System of a Down; Marilyn Manson; Duran Duran; Bono; Patti Smith; The Velvet Underground; David Gilmour; Korn; Sex Pistols; Genesis; Kate Bush; Fleetwood Mac; Ramones; James Hetfield; Alice in Chains; Victor Tsoi; Keith Richards; My Chemical Romance; Evanescence; Peter Gabriel; R.E.M.; Madonna; Slipknot; Lou Reed; Roger Waters; The Killers; Limp Bizkit; The Cranberries; Slayer; Rod Stewart; blink-182; Lenny Kravitz; Soundgarden; Foo Fighters; Blur; Iggy Pop; Jimmy Page; Courtney Love; Robert Plant; Creedence Clearwater Revival; Maroon 5; Carlos Santana; Olivia Rodrigo; Sigur Rós; Yes; The Smiths; Syd Barrett; Joy Division; Bonnie Tyler; Buddy Holly; Def Leppard; Tool; Rage Against the Machine; Tori Amos; Lacuna Coil; Dream Theater; Deftones; The White Stripes; The Police; The Smashing Pumpkins; Simon & Garfunkel; John Cale; Prince; Franz Ferdinand; Blondie; Billy Joel; Måneskin; Jack Black; ABBA; Serj Tankian; Robbie Williams; Roy Orbison; Nickelback; The Offspring; Jon Bon Jovi; Sum 41; Sid Vicious; Sonic Youth; Avenged Sevenfold; Pantera; Cher; Weezer; Imagine Dragons; Bruce Dickinson; Selena Gomez; Anggun; Uriah Heep; Rush; The Kinks; Sinéad O'Connor; Pussy Riot; Valery Yakovlevich Leontiev; Lynyrd Skynyrd; Kino; The Strokes; Talking Heads; Jefferson Airplane; Sepultura; Tina Turner; Sabaton; John Mayer; Opeth; King Crimson; Dave Grohl; Jethro Tull; Roger Taylor; Helloween; Beck; Morrissey; Meat Loaf; Fall Out Boy; Lorde; Bring Me the Horizon; Chris Cornell; Gary Moore; twenty one pilots; Van Halen; Nina Hagen; ZZ Top; Disturbed; Europe; James Blunt; Hayley Williams; Florence + the Machine; Lars Ulrich; Chris Martin; Depeche Mode; Mick Jagger; Ronnie James Dio; Demi Lovato; Chris Rea; Anthrax; Billie Joe Armstrong; Stevie Nicks; Arcade Fire; Within Temptation; Queens of the Stone Age; Amy Lee; Grateful Dead; Zemfira; Jeff Beck; Toto; Faith No More; Placebo; Little Richard; Venom; Death; Slash; Elvis Costello; Kurt Cobain; Garbage; Billy Idol; PJ Harvey; Johnny Hallyday; Mark Knopfler; Manowar; Siouxsie and the Banshees; The Mars Volta; Snow Patrol; Jerry Lee Lewis; Kings of Leon; The Moody Blues; Pixies; Amy Macdonald; No Doubt; Keane; Tokio Hotel; Cream; Björk; Bathory; New Order; Steven Tyler; Joe Satriani; Tom Petty; Eddie Vedder; Katy Perry; Kirk Hammett; In Flames; Pete Townshend; Boston; Dark Tranquillity; Tame Impala; The Animals; Elliott Smith; Brian Wilson; Mötley Crüe; Cannibal Corpse; Electric Light Orchestra; Whitesnake; Dave Mustaine; Axl Rose; Amon Amarth; Yusuf Islam; Arch Enemy; Epica; Bullet for My Valentine; Dead Can Dance; Tears for Fears; Ian Gillan; Deborah Harry; My Bloody Valentine; X JAPAN; Rob Zombie; Art Garfunkel; MGMT; OneRepublic; Journey; Fiona Apple; Johnny Cash; Liam Gallagher; Noel Gallagher; Cocteau Twins; Edward Van Halen; Leonard Cohen; Bad Religion; Incubus; The Allman Brothers Band; Ewa Farna; Steve Vai; Panic! at the Disco; Jack White; Gary Numan; INXS; Supertramp; Papa Roach; Blind Guardian; Bauhaus; Melanie Martinez; Emerson, Lake & Palmer; Santana; Gojira; P!nk; Bryan Ferry; The Byrds; Manic Street Preachers; Joan Jett; Cradle of Filth; Mogwai; Kreator; BABYMETAL; Chicago; Nick Cave; John Lydon; Rainbow; 3 Doors Down; Porcupine Tree; Céline Dion; Yngwie Malmsteen; Accept; David Coverdale; Anthony Kiedis; John Deacon; James Taylor; 5 Seconds of Summer; Status Quo; Beastie Boys; The Black Keys; Audioslave; Carcass; The Cardigans; Pat Benatar; One Direction; Foreigner; Bloc Party; Roxette; Finn Wolfhard; John Frusciante; Bill Haley; The Stooges; Napalm Death; Richard Wright; Van Morrison; Godspeed You! Black Emperor; Nick Mason; Tony Iommi; Suzi Quatro; Marianne Faithfull; Ritchie Blackmore; Crosby, Stills, Nash & Young; Neil Diamond; WILLOW; Mike Shinoda; Krist Novoselic; The Jimi Hendrix Experience; Travis; Cliff Burton; The Yardbirds; David Byrne; Laibach; Buckethead; Machine Head; The Corrs; NOFX; Dead Kennedys; Anathema; Hole; Bob Geldof; Bonnie Raitt; The Everly Brothers; Godsmack; Trent Reznor; Lemmy Kilmister; Glenn Frey; Flea; Pulp; Roxy Music; Blue Öyster Cult; Slowdive; Three Days Grace
+[1]
+Lordi
+Nightwish|Nightiwish
+Burzum
+Apocalyptica|Apocalyptia|Apocaliptica
+Mayhem
+Children of Bodom|CoB
+HIM|HER|HIM (His Infernal Majesty)|His Infernal Majesty|Thulsa D
+The Rasmus|The Ramus|Rasmus
+a-ha|Aha
+[2]
+Dimmu Borgir|Dimmu Borgir (Live)
+Tarja|Tarja Soile Susanna Turunen|Tarja Soile Susanna Turunen-Cabuli|Tarja Turunen
+Darkthrone|Dark Throne
+Stratovarius|Stratovarious
+Sonata Arctica|Sonata Artica
+Korpiklaani|Shamaani Duo|Shaman
+Immortal
+Amorphis
+Ville Valo|Ville Hermanni Valo|VV|Valo
+Ensiferum
+AURORA|Aurora Aksnes
+Emperor|Emporer|W. Kaiser
+Gorgoroth
+Enslaved
+Ulver
+Satyricon|Satryicon|Eczema
+Finntroll|Finntrol|Fintroll
+Tuomas Holopainen|Tuomas Lauri Johannes Holopainen|I HOLOPAINEN TUOMAS LAUR
+Tristania
+Alexi Laiho|Markku Uula Aleksi Laiho|Aleksi Laiho|Alexi "Wildchild" Laiho|Epileps
+girl in red|Marie Ulven|Marie Ulven Ringheim|lyfsuxx
+Wintersun|Immemorial
+Alexander Rybak|Alexander ryback|Alexander Igorevich Rybak
+Theatre of Tragedy|Theatre of Tradegy|Theater of Tragedy
+Poets of the Fall
+The 69 Eyes|69 Eyes
+Sentenced
+Insomnium
+Blind Channel
+Moonsorrow
+[3]
+Sirenia
+Emppu Vuorinen|Erno Matti Juhani Vuorinen|Erno Kuorinen
+Jukka Nevalainen|Jukka Antero "Julius" Nevalainen
+Arcturus|Arcturus and the Deception Circus
+Sunrise Avenue|Sunrise Ave
+Borknagar
+Leningrad Cowboys|The Leningrad Cowboys|Lenigrad Cowboys|Lenningrad Cowboys
+Norther
+Liv Kristine|Liv Kristine Espenæs Krull|Liv Kristine Espenaes|Liv Kristine Espenaes Krull|Liv Kristine Espenæs
+Marko Hietala|Marko Tapani Hietala|Marco Hietala
+Hanoi Rocks
+Turboneger|Turbonegro|Turbo negro|Turbonegre|TRBNGR|Turbonegra|Turbo neger
+Euronymous|Øystein Aarseth
+Taake
+Carpathian Forest
+Wig Wam
+Ihsahn|Vegard Tveitan
+Windir
+1349
+Apulanta|Kauko Starr
+Pertti Kurikan Nimipäivät
+Teräsbetoni
+Leprous
+The Kovenant|Kovenant|Covenant|Thy Dyling Light
+Hanna Pakarinen|Hanna|Hanna Helena Pakarinen
+Shagrath|Stian Thoresen|Stian Tomt Thoresen|Stian Thorensen
+Battle Beast
+Motorpsycho|Motorphycho|Motorpsyco
+Turisas|Köyliö
+Turmion Kätilöt
+Waltari
+Satanic Warmaster
+Stam1na|Stamina
+Kaizers Orchestra|Kaizers Orkester
+Kvelertak
+Softengine
+Susanne Sundfør|Susanne Aartun Sundfør|Susanne A. Sundfør
+Kalmah
+Antestor|Crush Evil
+Impaled Nazarene|Impaled Nazarene (Finland)
+Michael Monroe|Matti Fagerholm|Mike Monroe|Matti Antero Kristian Fagerholm|The Flashing Psychedelic Kid
+Eppu Normaali|Eppu Normaali / Repullinen Hittejä
+Negative
+Swallow the Sun
+Einherjer
+Nocturno Culto|Nocturnal Cult
+Madrugada|Madraguda|Abbey's Adoption
+Battlelore|Battleore
+Kotiteollisuus|Hullu ukko ja kotiteollisuus
+Frost|Kjetil Haraldstad|Kjetil-Vidar Haraldstad
+TNT
+Datarock|Data Rock
+Jørn Lande|Allen/Lande
+Ancient
+Ida Maria|Ida Maria Børli Sivertsen
+Juice Leskinen|Pauli Matti Juhani Leskinen|Juhani Juice Leskinen|Juhani Leskinen
+Aura Noir
+Horna|Shadowed
+Limbonic Art|Limbonic 'Jam' Art
+Ajattara
+Dødheimsgard|DHG|Dodheimsgard
+Mors Principium Est|Mors Principum Est
+Green Carnation|Green Carnathon
+Helheim
+Archgoat
+Indica
+Timo Tolkki|Timo Tapio Tolkki|Tolkki
+Käärijä|Jere Pöyhönen
+Before the Dawn
+Trail of Tears|Trial of Tears
+Viikate
+Beast in Black
+Warmen
+Gothminister
+M.A. Numminen|M. A. Numminen|La Kamarado|Mauri Antero Numminen|Numminen|Mies Mauri Antero Numminen|MA Numminem
+Ildjarn
+Eternal Tears of Sorrow|EToS
+Barathrum|Darkfeast
+Rotten Sound
+Apoptygma Berzerk|Apoptygma Bezerk|Apoptygmaberzerk|Apoptygma Beserk|Apopthygma Berzerk|Apothygma Berzerk|Apop|Apotigma Bezerk|Apoptygma Berserk|Apotigma Berzerk|Apotygma Berzerk|Apb
+Sondre Lerche|Lerche, Sandra|Sondre Lerche & The Faces Down Quartet|Sondre Lerche Vaular
+TrollfesT
+Amberian Dawn|Atheme One
+Kampfar
+Ragnarok
+Gehenna
+Wigwam|Wigwam (band)
+Entwine
+PelleK|Per Fredrik Åsly
+Poisonblack|Poisionblack
+Reverend Bizarre|Reverend Bizzare|Reverand Bizarre|Reverend Bizare|Reverend Bizzarre
+The Sins of Thy Beloved
+22-Pistepirkko|22-P|22PP
+In the Woods...|I.t.W.
+Omnium Gatherum
+Timo Kotipelto|Timo Antero Kotipelto
+Kate Havnevik|Kate Cunningham Havnevik|Kate C. Havnevik
+PMMP|Paulan ja Miran Molemmat Puolet
+Behexen|Lords of the Left Hand
+Skepticism
+Haloo Helsinki!|Hello, Helsinki!|HH!
+Amoral
+Zyklon
+Klamydia
+Shape of Despair
+Janne Warman|Janne Jameson Warman|Janne Wirman|Janne Viljami Wirman|J.Wirman|J. Wirman|J. Warman|Janne "Warman" Wirman|Janne Viljami "Warman" Wirman
+Mokoma
+Pagan's Mind
+Espen Lind|Espen Lino
+Glittertind
+Thergothon
+Thorns
+Catamenia|Catemenia
+Silenoz|Erkekjetter Silenoz
+Sivert Høyem
+Morten Harket
+Dreamtale
+Charon
+KAUAN
+To/Die/For|ToDieFor|Mary-Ann
+Blood Red Throne|Blood Red Thorne
+Oranssi Pazuzu
+Ari Koivunen|Ari Mikael Koivunen
+Khold
+Susperia
+Isengard
+Kai Hahto
+Tuomari Nurmio|Hannu Juhani Nurmio|Hannu Nurmio|Judge Bone|Hande Nurmio|Judge Bean Jr.|Judge Barnhill|Dumari
+boy pablo|Nicolás Pablo Rivera Muñoz
+Vreid|Vried
+Circle
+ICS Vortex
+The 3rd and the Mortal|The Third and the Mortal
+Yö
+Lumsk
+De Press|DePress
+Linda Lampenius|Linda Cullberg Lampenius|Linda Magdalena Lampenius|Linda Magdalena Cullberg Lampenius|Linda Brava
+Hector
+Jahn Teigen|Jan Teigen
+Beherit|The Lord Diabolus|Horny Malformity|Pseudochrist
+Mr. Lordi
+Funeral
+Faust
+Gazpacho
+Tsjuder
+I
+Sargeist
+Markku Peltola
+Northern Kings
+Samu Haber|Samu Aleksi Haber
+Sami Vänskä
+Trine Rein
+Irwin Goodman|Antti Hammarberg|Antti Yrjö Hammarberg
+Jaani Peuhu|Jaani Tapani Peuhu
+Olavi Uusivirta
+Savoy
+For My Pain...
+Galder
+Ruoska
+Chrome Division
+Ved Buens Ende
+Terveet Kädet
+Cadaver|Cadaver Inc.
+Disco Ensemble
+Extol
+Jarkko Ahola|Jarkko Kalevi Ahola|J Ahola
+Kirka|Kirill Babitzin|Kirka Babitzin|Kirill "Kirka" Babitzin
+Uniklubi
+Jorn
+Kakkmaddafakka
+[5]
+Hurriganes
+[4]
+0 X í S T
+013
+018
+1099
+120 Days|The Beautiful People
+122 Stab Wounds|Agony
+126|1-2-6
+1981
+1984
+1991
+1G3B
+2:20
+2 Times Terror
+2 Wolves
+22
+2nd Suicide
+35 Tapes
+.357 Soundsystem
+359
+§3B|Section3B|Section 3B
+3rd Trip
+45 Degree Woman
+500 kg lihaa
+51koodia|51 Koodia
+55 Escape
+666
+66Crusher
+7 Days in Alaska
+7 Stout Clan
+A. Aalto|A. Aallon Rytmiorkesteri
+A Diaboli
+A Lie Nation
+A-Moe
+A Mother Engulfed in 3 Characters
+A Soul Called Perdition
+A Technicolor Dream
+A. W. Yrjänä|Aki Ville Yrjänä
+Aadal
+Aalto
+Aamunkajo
+Aamutähti
+Aapeli Kissala Antipatia
+Aardvark'
+Aarne Alligaattori & Viidakkorumpu|Arne Alligator & Djungeltrumman|Djungeltrumman
+Aarne Tenkanen
+Aarne Tenkanen & Tempuntekijät
+Aarni|Arni
+Abakas
+Abbath
+Abbath Doom Occulta|Olve Eikemo
+Abbot
+Abduktio
+Abhordium
+Abhorration
+Abhorrence
+Ablaze in Hatred
+Abnormal
+Abnormi
+Abomino Aetas
+Abortti 13
+Above Symmetry|Aspera|Illusion
+Absent
+Absent Silence
+Absinth
+Absolute Key
+Absolute Steel
+Absoluuttinen Nollapiste
+Abstrakt
+Absurd²
+Absurdus
+Abysmal
+ABYSMAL RITES
+Abyssal
+Abyssic
+Abyssion
+Acacia Avenue
+Acârash
+Accidents Never Happen
+Acid Sodomy
+Action & Tension & Space
+Actionfredag
+AD
+Ada Vada
+Adamantra
+Adastra
+Addiktio
+Aden Foyer
+Adjágas
+Admire the Grim
+Adornment
+Adramelech
+Adventure
+Adversus Semita
+Aedes
+Aegeon
+Aegrus
+Aeon Furnace
+Aeon Rite
+Aeonian Sorrow
+Aeonless
+Aerial
+Aero
+Aeronaut V
+Aesthus
+Aeternus|Aeturnus
+Aethyrick
+Afgrund
+Afire
+Afterglow
+Afternoon Astronauts
+Agarwaen
+Agathion
+Agazgul
+Åge Aleksandersen
+Åge Aleksandersen og Sambandet|Åge og Sambandet
+Age of Silence
+Åge Sten Nilsen|G'sten
+Agenda
+Ageness
+Agent Kooper
+Agents|Topi Sorsakoski & Agents
+Aggression Overload
+Agit Prop
+Agnes Pihlava|Agnieszka Ćwiklińska|Agnes
+Agnete Kjølsrud|Agnete Maria Forfang Kjølsrud
+Agnete Saba|Agnete|Agnete Kristin Johnsen Saba
+Agnus Dei
+Agon Origin
+Agonized
+Agonizer
+Ahkerat Simpanssit
+Ahma
+AHOLA
+A.H.P.
+Ai Phoenix
+AIDA O
+Aihos
+Aija Puurtinen
+Aijeke
+Aika
+Aikapommi
+Aikka Hakala|Alpo Antti Olavi Hakala|Teddy Guitar
+Äimä
+Aiming for Enrike
+Aimo Jaara|Ami Jaara
+Aina
+Ainoa|Minna Heikkinen
+Airbag
+Airdash
+Airi's
+Aivolävistys
+Aivoproteesi
+Akasha
+Akathartos
+Aki Hakala|Aki-Markus Juhani Hakala
+Aki ja Turo|Aki & Turo
+Aki Sirkesalo|Aki Pekka Antero Sirkesalo
+Aknestik
+Akolyytti
+Akseli Hiltunen
+Aktiv Dödshjelp
+Aktor
+Aku Syrjä|Aku Sakari Syrjä|Sakari Liimatainen
+Akutt 80
+Akutt innleggelse
+Al DeLoner|Atle Bystrøm
+"Alakulttuurin kusipäät"
+Alamaailman Vasarat
+Alarm
+Alas
+Alase
+Alasin
+Alavala
+Albert Järvinen
+Albinö Rhino
+Albino Slug
+Alchemaster's Apprentice
+Aldaria
+Aldrahn
+Aleksandar Dimitrijevic|Aleksander Dimitrijevic
+Aleksander With|Aleksander Denstad With
+Aleksi Sihvonen
+Alex|Aleksandra Naumik|Alexandra Sandøy
+Alex Rosén
+Alexander Kuoppala
+Alexander Nakarada
+Alexander von Mehren
+Alexandru Grindvoll|Alexandru Gros Grindvol|Alexandru
+Alf Emil Eik
+Alfa Obscura
+Alfred Hall
+Alghazanth
+Algorythms
+Ali Alikoski|Ali|Aarno Alikoski
+Ali & Rosvot
+Alien Heat
+Alien Ken
+Alison Selby
+Alitila
+Alivaltiosihteeri
+Alkamaton
+Alkuharmonian Kantaja
+All-Devouring Light
+All Dreams Dying
+All Is Quiet
+All Over Maniacs
+All Will Be Quiet
+Alle tiders duster
+Allfader
+Allison
+Alpine those myriads
+Altar of Betelgeuze
+Altar of Despair
+Altaria
+Alternative Norge
+Alttari
+Altti Veteläinen
+Alucard
+Alver|Jonas Alver
+Alwari Tuohitorvi
+Älymystö
+Alzheimer/Silverspurs
+A.M.
+Am I Blood
+Amania
+Amanita Virosa
+Amazing Tails
+Ambition
+Amen|Amen-Ra|Jussi Antero Sydänmaa
+Amendfoil
+American Suitcase
+Amession
+Amgala Temple
+Ami Aspelund|Anne-Marie Louise Aspelund|Anne-Marie Aspelund
+Amira
+Ammokrates
+Ammunition
+Amok
+Among the Prey
+Among Violet
+Amor Committed Suicide
+Amoth
+Amped Out
+Ampera
+Ampmandens Døtre
+Amputation
+Amputory
+Amulet
+Amuri
+AN
+Anakonda|Anaconda
+Anal Babes
+Anal Blasphemy
+Anal Jesus
+Anal Thunder
+Anapthergal
+Ancara
+Ancestor
+Ancestors Blood
+Ancestral Legacy
+Ancient Bear Cult
+Ancient Drive
+Ancient Hatred
+Ancient Obscurity
+...and Oceans
+And the Lefthanded|Larry and The Lefthanded|Larry and the Lefthand
+Anders Buaas
+Anders Kobro
+Anders Odden
+Andersson
+André Drage
+André Linman
+Andy McCoy
+Ane Brun
+Anéa|Silje Haugum Nymoen|Silya Nymoen
+Anfall
+Angel Sword
+Angell
+Angelo De Nile
+Angelscourge
+Anger Cell
+Angmar
+Angor Wat
+Angst Skvadron
+Anguish
+Angus Black
+Anima Hereticae
+Animal Alpha
+Animal Farm
+Animal Genie
+Anita
+Anita Auglend
+Anki|Agneta Elisabeth Lindqvist|Anki Lindqvist
+Ann Christine|Ann-Christine Alice Nyström|Ann-Christine Alice Nyström-Silén
+Ann Helene Hagen
+Anna Puu|Anna Puustjärvi|Anna Emilia Puustjärvi
+Anne Grete Preus|Anne Grethe Preus
+Anne Hvidsten
+Anne Lise Frøkedal|Frøkedal
+Anne-Marie Giørtz
+Anne Nurmi|Anne Marjanna Nurmi
+Annica|Annika Wiklund|Annica Wiklund
+Annie|Anne Lilia Berge Strand|Anne Lilia Bergen-Strand
+Annihilatus
+Annika Eklund|Annika|Annika Sofia Eklund
+Annika Salminen|Annika Andersson|Annika
+Anssi 8000 & Maria Stereo
+Anssi Kela|Anssi Matias Kela|K-LA
+Anssi Neuvonen
+Anssi Tikanmäki|Anssi Matti Tikanmäki
+Anssi Tikanmäki Orchestra
+Anstalt|Anstalt Flesh
+Ansur
+Antares Predator
+Antero Lindgren
+Antero Manninen
+Antero Raimo & Ovet|Antero Raimo ja Ovet
+Anthony
+Anthriel
+Anti-Depressive Delivery|Antidepressive Delivery
+Anti-Lam Front
+Antidote
+Antikeho
+Antikontråll|Anti Kontråll
+Antimateria
+Antipole
+Antipope
+Antony Hämäläinen|Anthony Hämäläinen
+Antti Autio
+Antti Einiö|Antti "Andy" Einiö|Andy Einiö
+Antti Ikonen
+Antti Kleemola
+Antti Martikainen|Antti Juhani Martikainen
+Antti Paalanen|Antti Jaakko Paalanen
+Antti Tammilehto|Antti Tapio Tammilehto
+Antti Tuisku
+Anyala
+Anzillu
+A.O.D.|Altars of Destruction
+Aokigahara|青木ヶ原
+A.P. Sarjanto|Ari-Pekka Sarjanto
+Äpärät
+Apartheid
+Apatia
+ApeX
+Apina
+Apocryfal
+Apocryphal Voice
+Apollo
+Apollyon|Ole Jørgen Moe|Ole Moe
+Apoplexy
+Apostasy
+Apostolit
+Appendix
+Appiukko
+Apples of Idun
+April
+Aptorian Demon
+Apua! Orkesteri
+Äpyli ja Utu ptrui tänne prutui
+Aquanaut
+Aquarius
+Årabrot
+Arabs in Aspic
+Aran
+Araqiel
+Aratic
+Archaios Ophis
+Arche
+Archemenia|Crimson Twilight
+Archimage
+Arctis
+Arctora
+Åreknuteknyterne
+Aresti
+A.R.G.
+Argath
+Argenthorns
+Ari Klem
+Ari Vaahtera
+Arild Hammerø
+Arild Nyquist
+Arion
+Ark
+Arkentype
+Arkhamin Kirjasto
+Armagedda
+Armanenschaft
+Armas Kesäketo & Kohteliaat Kukkaispojat
+Armath Sargon
+Armed
+Armed Revolution
+Armour
+Arnaut Pavle
+Arne Garvang
+Arne Jacobsen|Arne Jakobsen
+Arne Kjelsrud Mathisen
+Arne Sæther
+Arne Skage jr.|Arne Reidar Skage
+Arppa|Aaro Atte Aukusti Airola|Aaro Airola
+Arrival
+Ars Manifestia
+Arsonist Lodge
+Art Deco
+Artch
+ArthemesiA
+Artifact
+Artificial Heart
+Arto Järvinen
+Arto Sotavalta|Arto Sortavalta|Arto Arvo Juhani Sotavalta
+Arto Vilkko
+Artpop Kombo|Art Pop Combo
+Arttu Takalo
+Arttu Wiskari|Arttu-Pekka Aleksi Wiskari
+Arvas|Örth
+Arve Hålands Cajun Gumbo
+Arve Isdal
+Arve Tellefsen
+Arvet
+Arvinger
+Ary|Ariadne Loinsworth Jenssen
+Aryan Forest
+Aryan Hammer
+Aryan Rogue
+As Divine Grace
+As Serenity Fades
+As the Sun Falls
+Asa-Noir
+Asbjørn Krogtoft|Asa
+Ascended
+Asfalt
+Asgeir Mickelson
+Ashen Tomb
+Ashes to Ashes
+Ask Carol
+Ask Embla
+Aske
+Askel
+Askeregn
+Askil Holm
+Aslag Guttormsgaard
+Aslag Haugen
+Asle Beck
+Ásmegin
+Asmodeus
+Aspect Noir
+Asphodelus|Cemetery Fog
+Aspiration
+Assatur
+Assemble the Chariots
+Assimilate
+Astaroth
+Astral Bazaar
+Astral Corpse
+Astral Magic
+Astral Sleep
+Astralion
+Astray
+Astrid Swan|Eevi Astrid Joutseno
+Astro Lanes
+Astroburger
+Astrosaur
+Astroturf
+Asymmetry
+Atena
+Ater
+Athar Aghanon
+Atlanter
+Atlas
+Atlases
+Atle Bakken
+Atle Pettersen
+Atle Rakvåg|Leif Atle Nordrum Rakvåg
+Atomikylä
+Atomirotta
+Atretic Intestine
+Atropine
+Atrox|Suffocation
+Atrum Tempestas
+Attan
+Attanas
+Audiopain
+Audrey Horne
+Augmented Existence
+August Moon
+Aunt Mary
+Aura of Pestilence|The Liberator
+Aura Saturnal
+Auric Gloom
+Auriel
+Auringon Hauta|Solgrav
+Auringon Lapset
+Aus Tears
+Austkrigar
+Autere
+Author
+Autokarma
+Automatic Eye
+Autonomia
+Autumn Verses
+Autumn Whispers
+Autumnfall
+Avant Garden
+Avara
+Avarus
+Avaruusasema
+Avaruuskorpraali Paha Hirvi
+Avaruuslintu
+Avast
+Avathar
+Ave Sathanas
+AVKRVST
+Avmakt
+Avstand
+Awa
+Awake Again
+Axegressor
+Axel Skalstad
+Axeslaughter
+Aym
+Aytnachr
+Azaghal
+Azatoth
+Azazel
+Azgaroth
+Azrael Rising
+Azure
+Børres Kork
+Bøyen Beng
+Bøygard
+Baard Kolstad
+Baba Nation|Yee 'Ha Wanna Have a Baba
+Babel Fish
+Babes in the Abyss
+Babij Jar
+Bablo
+Baby Snakes
+Babylon Whores
+Backsliders
+Backstreet Girls
+Bad Evolution Theory
+Bad Habitz
+Bad Jesus Experience
+Bad Mankeys
+Bad Sign
+Bad Vibes
+Badding Rockers
+Baiage
+Bailltak
+Bak de Syv Fjell
+Baksmell
+Balance Breach
+Balegard
+Balls
+Balothron
+Baltimor
+Banana Airlines
+Bananaskin|The Banana Skin
+Band of Gold
+Bangkok Dollars
+Bannlyst
+Bapthomet
+Baptism
+Barbarian Fist
+Barbe-Q-Barbies
+Barbie Bones
+Bård Eithun|Bård G. Eithun|Bård Guldvik Eithun
+Bård Torstensen|Bård Sverre Torstensen
+Bare Egil Band|Egil Hegerberg|Ikke Bare Bare Egil Band Band
+Barn av Regnbuen
+Barock
+Barrel
+Barren Earth
+Barren Womb
+Bart
+bass'n Helen
+Bastard Son of Buddha|BSOB
+Bastards|The Bastards
+Bastarized
+Batboner
+Baton Rogue Morgue
+Battered
+Baulta
+Baxter Stockman
+Beachheads
+Beastcraft
+Beastmilk|Beast milk
+Beat the Meat
+Beaten to Death
+Beats and Styles
+Beautiful Betrayal
+Beautiful Sin
+Beckstrøm|Lars Fredrik Beckstrøm
+Beezewax
+Befouled
+Beglomeg
+Behind the Mirror
+BEHM|Rita Behm|Rita Marketta Behm
+Bel Canto|Bell Canto
+Beleriand
+Beleth's Trumpet
+Belfast Lads
+Belfast Muslims
+Belfrost
+Belial
+Bell of Mimir
+Below the Graves
+Belzebubs
+Ben Granfelt
+Ben Granfelt Band
+Bendik
+Bendik Singers
+Benea Reach
+Benefits Forgot
+Benjamin Dehli|Project Dehli
+Benothing
+Ben's Diapers
+Bent Bredesen|Steve Cooling
+Beranek
+Bergen Blues Band
+Bergtatt
+Bernelius
+Bernhoft|bern/hoft|Jarle Norman Bernhoft-Sjødin
+Bernt Moen
+Berusat Uppror
+Besatt
+Besra
+Bestial Noise
+Bestial Ritual
+Betelzeus
+Bethel
+Bethzaida
+Betong Hysteria
+Betrayal at Bespin
+Betrayer
+Bever
+Beyond Awareness
+Beyond Dawn
+Beyond Man
+Beyond Mara
+Beyond Seventh Dimension
+Beyond the Catacombs
+Beyond the Dream
+Beyond the Morninglight
+Bibi Hanuk
+Biff Malibu
+Big City
+Big Wave Riders
+BigBang|Big Bang
+BigFeet & LaLa
+Bikelane
+Bikini
+Bilmo
+Bina Band
+Bird Dogs
+Bird in the Bush
+Birgitta Alida|Birgitta Alida Hole
+Birkeland
+Biru Baby
+Bismarck
+Bitch Alert
+Bitches n Bastards|Bitches & Bastards
+Bitter Bois
+Bjørkø
+Bjørn Berge|Bjorn Berge
+Bjørn Eidsvåg|Bjxrn Eidsveg|Bjorn Eidsvag
+Bjørn Gunnar Sando
+Bjørn Hellfuck
+Bjørn Müller|Burn M Müller|B. Müller
+Bjørn Riis
+BLØSH
+Black .44
+Black Angels
+Black Audio
+Black Beast
+Black Comedy
+Black Crucifixion
+Black Death
+Black Death Ritual
+Black Debbath
+Black Devils
+Black Edifice
+Black Hole Generator
+Black Light Discipline
+Black Lizard
+Black Lodge
+Black Magic
+Black Magic Six|BM6
+Black Majesty
+Black Mammoth
+Black Mass
+Black Mass Pervertor
+Black Metal Raccoons
+Black Misery
+Black Moon Circle
+Black Rock
+Black Royal
+Black Scythe
+Black Sleep
+Black Stench
+Black Sun Aeon
+Black Sun Brotherhood
+Black Swan
+Black Temple
+Black Totem
+Black Twig
+Black Viper
+Black Void
+Blackhearted
+Blackment
+Blackstar Halo
+Blackthrone
+Bladed
+Blåhø
+Blake
+Blame Me!
+Blasphemer
+Blasphemous Evil
+Blastanus
+Blastered
+Blått & Rått
+Blåtur
+Blaupunkt
+Bleak
+Blind Date
+Blind Stare
+Blister
+Blitzkrieg Boys
+Block Buster
+Blodhemn
+Blodkarsk
+Blodkvalt
+Blodsgard
+Blodsmak
+Blodsoffer
+Blodstrupmoen
+Blomst
+Blood Chalice
+Blood Command
+Blood Red Fog
+Blood Region
+Blood Tsunami
+BloodCargo
+Bloodcross
+Bloodhammer
+Bloodlights
+Bloodpit
+Bloodred Hourglass|BRHG
+Bloodride
+Bloodrose|Hatework
+Bloodthorn
+Bloody Beach
+Bloody Falls
+Bloody Valkyria
+Blooming Carrions
+Blot
+Blowtorch
+Blue Eyed Sons
+Blues Section
+Bluesounds
+Bluesshakers
+Blutrache
+Blutumhang
+Boar
+Boastein|Broastein
+Bob Malmström
+Bobbysocks
+Bodom After Midnight
+Bokassa
+Bolt
+Bolverk
+BÖLYNDER
+Bomber
+Bömbers
+Bonehunter
+Bong Corleone
+Bong Voyage
+Bongskrap
+Bonk
+Boomhauer
+Boppin Pete Trio|Poppin Pete Trio
+Boredom Knife
+Born of Thorns
+Botan
+Boulevard
+Boycott
+Boys of Battle
+Brød & Sirkus
+Brødrene Thue
+Brainspoon
+Branded Women
+Brazen Abbot
+Breed
+brenn.
+Brent Jord
+Briard
+Bride Adorned
+Brides
+Brides In The Floodlights
+Bridges
+Bridgeville
+Briskeby
+Broadcast
+Broadway News
+Bronx
+Bronyfied
+Bronze Hall
+Brother Apollo
+Brother Firetribe
+Brothers
+Brotthogg
+Brüssel Kaupallinen
+Brutaali Magneetti
+Brutal Blues
+Brutal kuk
+Brutus
+Brymir
+Buck Jones & His Rhythm Riders
+Buckaduzz
+Bum
+Burden A.D.
+Burial Choir
+Burial Sun
+Buried in Baptism
+Burning Hearts
+Burning Motherfuckers
+Burning Point
+Burntfield
+Burr
+Burundi
+Burweed
+Buryfication
+Bushman's Revenge
+Busters|The Busters
+Butterfly Garden
+Buzz Off Evil
+Byfrost
+Byron
+Bythos
+Byting
+Cacodaemon
+CadaCross
+Cadaveric Incubator
+Caddy
+Cadgers
+Cadillac
+Caestus
+Cain's Offering
+Calf
+Caligonaut
+Call from Abyss
+Callidice
+Callisto
+Calvarium
+Camaros|The Camaros
+Camp Rock
+Can Can
+Candy Cane
+Canine Court One
+Cannibal Accident
+Canto Finlandia
+Canyon
+Capri
+Captain Caravan
+Cardiant
+Cardinal Noire
+Cardinals Folly
+Cardioid
+Carillo
+Carl August Tidemann|Carl Tidemann|Carl A. Tidemann
+Carl-Michael Eide|Aggressor|Czral
+Carmen Elise Espenæs
+Carmen Gray
+Carnal
+Carnal Demise
+Carnaticum
+Carnifex
+Caroline
+Carpathian Full Moon|Pendulum|Carpathian Fulmoon
+Carpe Tenebrum
+Carpticon
+Cartilage
+Carved in Wood
+Casa Murilo
+Casino Steel|Stein Groven
+Casiokids|Casio Kids
+Casket Lair
+Caskets Open
+Cassie
+Cast Iron
+Castanja
+Castro
+Castrum Doloris
+Cataleptic
+Catena Collapse
+Catharas|The Fallen One
+Cathedral Stivhet
+Cato Bekkevold
+Cato Salsa Experience
+Cato Sanden
+Cats of Transnistria
+Cats on Fire
+Catwalk
+Cauldron of Hate
+Cause for Effect
+Causemos
+Cavus
+Cay Karlsson|Cay Carlsson|Cay Karlson
+Cazadores
+CC Cowboys
+CCCP
+Ceased Sunfire
+Ceaseless Torment
+Celebratum
+Celestial Bloodshed
+Celestial Grave
+Celestial Scourge
+Celesty
+Cemetery Skyline|Cemetary Skyline
+Centipede
+Cerebrum
+Ceremonial Embrace
+Ceremonial Torture
+Ceresian Valot
+Cerrato
+Cessna
+Cezinando|Kristoffer Cezinando Karlsen
+Chain Collector
+Chainline
+Chainsaw Dismemberment
+Chainsmoker
+Chalice
+Chamber of Dismay
+Chamber of Unlight
+Chaos Creation
+Chaos Opera
+Chaos Research
+Chaosbreed|Chaos Breed
+Chaosweaver
+Charged
+Charlies
+Charming Timur
+Charnel Rift
+Charnel Winds
+Chephreon
+Cherry & the Vipers
+Chevalier
+Children of the Frost
+Chisu|Christel Sundberg|Christel Martina Sundberg
+Chocolate Overdose
+Chontaraz
+Chop Suey
+Chris Summers
+Christel Alsos
+Christer Engen
+Christer Knutsen
+Christian Forss
+Christian Hagen
+Christian Skår Winther
+Christina Skjølberg|Christina Haze
+Chthonian
+Church of the Dead
+Church of Void
+Cicuta
+Cigarette Crossfire
+Cim Dahlle & The Damage Done
+Ciminero
+Circle of Contempt
+Circle of Dawn
+Circle of Ouroborus
+Circus Maximus
+Cirius
+Cissa Og Planetene
+Cisse Häkkinen|Hugo Christer Häkkinen|Christer Häkkinen
+Claimstaker
+Clamosum
+Clamour
+Clandestine Blaze
+Clarkkent|Clark Kent
+Claudia
+Claws
+Cleaver
+Clifters
+Clifton Sextet
+Clink
+Clive Scott & The Skywegians
+Clock Paradox
+Clockwork Spirit|Amarantine
+Cloroform
+Cloud People
+Club Merano
+CMX|Cloaca Maxima
+C.N.T.
+Cobolt 60|Trioxin
+Cobra
+Cobra Force
+Cockroach Clan
+Cocktail Slippers|The Cocktail Slippers
+Code Eternal
+Code for Silence
+Codeon
+Coffin Storm
+Coffincraft
+Coitus Int.|Coitus Int 50 Revival|Mikko Alatalo & Coitus Inc.
+Cold Cold Ground
+Cold Mailman
+Coldbound
+Collarbone
+Colonel Roger
+Colosseum
+Coma Control
+Coma Doof
+Come Inside
+Come Taste The Band
+Comet Kid
+Cometfall
+Commander Agares
+Communic
+Conception
+Concrete Icon
+Concrete Swine
+Concrete Winds
+Condor
+Confusa
+Confusion Field
+Congestion
+Connected
+Conquest
+Consciousness Removal Project
+Conspiracy Coven
+Constables
+Contorted
+Convicted
+Convocation
+Convulse
+COPE
+Coprolith
+Coprophilia
+Cor Scorpii
+Coraxo
+Coraxul
+Coredust
+Cornflakes
+Cornigr
+Coronary
+Corporal Punishment
+Corpsessed
+Corpset
+Corpsumed
+Corroder
+Corruption Inc.
+Corvine
+Cosmic Church
+Cosmic Dropouts
+Cosmic Space Jorma
+Cosmo Jones Beat Machine
+Cosmobile
+Cosmos Tango
+Costello Hautamäki
+Costi|Costi Snellman
+Coughdust
+Count Absurdo
+Counting Hours
+Coupé de Ville
+Course of Fate
+Coventhrall
+Covetous
+Craneium
+Crash!|Already Taken
+Creamface
+Creation
+Creatura
+Creepy Crawlie
+Crest of Darkness
+Crib45
+Crime Zone
+Crimfall
+Crimson Blade
+Crimson Day
+Crimson Dimension
+Crimson Lotus
+Crimson Midwinter
+Crimson Sun
+Crimson Tears
+Crimsonic
+Critical Solution
+Cronian
+Cronos Titan
+Crossbreeze
+Crosswrecker
+Crownshift
+Crowtown
+Crucify the Faith
+Cruisers
+Cruor Deum
+Cryhavoc|Preprophecy|Ravensfall
+Cryogenocide
+Cryptborn
+Cryptic Hatred
+Crystal Gates
+Crystalic
+Cult of Endtime
+Cumbeast
+Cumulus
+Curimus
+Curse
+Curse Eternal
+Curse Upon a Prayer
+Custody
+Cut to Fit
+Cvlt Ov the Svn
+Cyan Kicks
+Cybele
+Cynabare Urne
+Cyranoi
+D Creation
+dødencvnt
+Dødkvlt
+Dødsdømt
+Dødsengel
+Dødsfall
+Dødskvad
+Døsti Cowshit|døsti cåwshit|Dusty Cowshit
+D.A.
+Da Vinci
+Daagh
+Dachau
+Dadafon
+Dadao Trio
+Daemonarchia
+Daemonlust
+Daffy
+Dag Ingebrigtsen|DD Dynamite|Vildensky
+Dag Spantell
+Dag Stokke
+Dai Kaht
+Daikini|Lauri Kemppainen
+Daimonion
+Dalit
+Dallas Wayne & The Dimlights
+Daltons
+Damage|Black Cross|Poliisivaltio
+Damage Control
+Damage S.F.P.
+Damian Cullen Band
+Damn Seagulls
+Damnation Plan
+Damnatör
+Damnatur
+Dan Johansen
+Dance With a Stranger|DWAS
+Danger!Man
+DANGERFACE
+Daniel Freyberg
+Daniel Lioneye
+Danny|Ilkka Johannes Lipsanen|Ilkka Lipsanen
+Danny & Armi
+Darcasis
+Darghl
+Dark Archive
+Dark Buddha Rising
+Dark Delirium
+Dark Elite
+Dark Komet
+Dark Sarah
+Dark Sonority
+Dark the Suns
+Darkempire
+Darkest Sins
+Darklaid
+Darkness Is My Canvas
+Darkstyle
+Darkwoods My Betrothed|Virgin's Cunt
+Dart
+Daryl Haywood Combo
+Dasputnik
+Data Morgana
+Datakluss
+Dauden
+Daudur
+Daufødt
+Dauntless
+Dave L. B. Inventive
+Dave Lindholm|Isokynä|Ralf Lindholm
+Davy Jones' Locker
+Dawn|Dawn [FIN]
+Dawn of Relic
+Dawn of Solace
+Day of the Jackalope
+D.D.E.|D.E.D.D.E.
+DDR
+DDRRÅHHNNE
+De Lirium's Order
+De Musikalske Dvergene
+De Sjenerte
+Dead Allison
+Dead By Gun
+Dead Cult Diaries
+Dead End 5
+Dead End Finland|Dead End
+Dead End Scene
+Dead Flowers
+Dead in the Water
+Dead Kommunist
+Dead Lips
+Dead Reptile Shrine
+Dead Samaritan|The Beauty of Dying
+Dead Serenity
+Dead Shape Figure
+Dead Swingers
+Dead Talks
+Dead Target
+Dead to This World
+Dead Trooper
+Deadeye Navigator
+Deadlight Sanctuary
+Deadneck
+Death Basket
+Death by Unga Bunga
+Death Citadel
+Death Crusader
+Death From Above
+Death Hawks
+Death Is Liberty
+Death Is Not Glamorous
+Death Obvious
+Death of Giants
+Death Toll 80k
+Death Trip
+Death With a Dagger
+Deathbound
+Deathchain
+Deathcult
+Deathgoat
+Deathhammer
+Deathkin
+Deathlike Silence
+Deathmarched
+DeathMetalKyle|Death Metal Kyle
+Deathmoon Covenance
+Deathraiser
+Deathrical
+Deathropy
+DeathRot
+Deathtrack
+Decaf
+Decaying
+Deceiver
+Deceiver Legion
+Decoryah|Decorayah
+Decoy
+Decreation
+Decrowned
+Deep Insight
+Deep River Acolytes
+Deep Space Destructors|DSD
+Deep Turtle
+Deepred
+Defect Designer
+Defiant
+Defiled Serenity
+Degenerate
+Deimhal
+Déjà-Vu
+DEL
+Delay Trees
+Deleted Waveform Gatherings
+deLillos|De Lillios|De Lillos
+deLillos'85
+Delirium Bound
+Delta Force II
+Delvoid
+Demigod
+Demilich
+Demogorgon
+Demolition 23.
+Demon Child
+Demonaz
+Demonaz Doom Occulta|Harald Nævdal
+Demonic
+Demonic Cremation
+Demonic Death Judge
+Demonic Torment
+Demonos Jetblack
+Demon's Gate
+Demonthrone
+Demonztrator
+Den 12. mann
+Den Saakaldte
+Denigrate
+Dennis Reksten|Sven Johan Reksten
+Denominate|Encrypted
+Dependentium
+Depravity
+dePresno
+Depressed Mode
+Depths of Titan
+Depui
+Der Greif
+Derelict
+Desecresy
+Desert Island Sessions
+Desert Lord
+Desert Song
+Desertment
+Design19
+Desire
+Desolate Realm
+Desolate Shrine
+Desolation Realm
+Desperado
+Destination Nowhere
+Destro
+Destroy
+Destrucktions|Destruktions
+Destructhor|Thor Myhren|Thor Anders Myhren
+Det Betales
+Det elektriske kjøkken
+Det glade vanvidd
+Det Skandaløse Orkester
+Deuteronomium
+Devar
+Devastracktor
+Devenial Verdict
+Devil
+Devil Dog Road
+Devillac
+Devilry
+Devil's Gateway
+Devil's Milk|Kari Peitsamo & Devil's Milk
+Devil's Vomit
+Devouring Star
+Dew
+Di derre
+[di: unru:]
+Diäb Soulé
+Diablerie
+Diablo
+Diaboli|Sigillum Diaboli
+Diabolica Hymnis
+Diabolical Breed|Black Rose
+Diabolus, Mecum Semperterne!
+Dick Dynamite and His Hot Lips
+Dicktator
+Die Schwarze Sonne
+Die System
+Die Zlaskhinx
+Dies Irae
+Diesel Dahl|Diesel Dahl & Friends|Morten Dahl
+Difference
+Dim Gray
+Dim Lights
+Dimension Act
+Dimension F3H
+Dimentum
+DIMM
+Dimman
+Dimmu Bongir
+Dingo
+Dipsomaniacs
+Dirge Rep|Per Husebø|Per Håvarstein
+Dirty Damage
+Dirty Fingernails
+Discard
+Disciples of the Void
+Discordia
+Disembody
+Disgrace
+Disguised Malignance
+Dishit
+Disillusion
+Disinter
+Disiplin|Desolation Squad
+Diskelmä
+Diskord
+Diskreator
+Dismal Euphony
+Dispair
+Dispyt
+Dissect
+Distant Stares
+Distress of Ruin
+Divercia
+Divided Multitude
+Divin' Ducks
+Divina Inferis
+Divine Decay
+Division 19
+Dizmal
+Djerv
+Djevel
+Djevelkult
+Dö
+Dobbeltgjenger
+Doctor No
+Doctor's Orders
+Doedsmaghird
+Doedsvangr
+Dog Age
+Dog Almighty
+Dog Days Revolution
+Dog Eat Dog
+Dokumentia
+Dold Vorde Ens Navn
+Dollie de Luxe|Dollie
+Dolorian
+Dome Runner
+Dominant
+Dominanz
+Domination Black
+Dominic
+Dominion
+Domovoyd
+Don Huonot
+Don Johnson Big Band
+Donna
+Doom Unit
+Doopy
+Door 964
+Doora
+Dorian
+Dorothy Polonium
+Dotma
+Down My Throat
+Dr. Fish
+Dragonknight
+Draken
+Drama
+Dråpe
+Draugnim
+Draugr
+Draugsang
+Draumir
+Drawn
+Dr.Crook's Magic Playground|Dr. Crook's Magic Playground
+Dreadmaw
+Dream
+Dream of Unreality
+Dream Police
+Dreamarcher
+Dreamslain
+Dreamtime
+Drearyym
+Drephjard
+Dreyri
+Drittmaskin
+Drive
+Droneslag
+Drongo
+Drop the Pilot
+Dropopop
+Drott
+Drottnar
+Drowsy|Mauri Heikkinen
+Druadan Forest
+Drunken Troopers
+Dryasdust
+Ducks
+Duckwalk Chuck
+Dumari Ja Spuget
+DumDum Boys|Dum Dum Boys
+Dummy
+Dunbarrow
+Dunderbeist
+Dunderhonning
+Dune Sea
+Dunkelheit
+Dust Mountain
+Duvel
+Dwaal
+DWNSTRS|Downstairs
+Dyecrest
+Dylan Mondegreen|Børge Sildnes
+Dynamo
+Dynamo Forte
+Dystopia Nå!|Dystopia Now!
+E
+E-76
+E. Sarmo & Elite
+Ea Othilde|Ea Othilde Heimdal Baklund
+earth moon transit
+Earthblood
+Earthbound Machine
+Earthly Form
+Easy
+Easy Riders
+Eavral
+Eberson
+Echo Is Your Love
+Echoes of the Extinct
+Eclipse
+Eddie & The Strawberries
+Eddy & the Lightnings
+Eddy Zoltan
+Edgars
+Edge of Haze
+Edu Kettunen|Erkka Lauri Kettunen|Erkka Kettunen
+Eeki Mantere & Kadonneet Pojat|Eeki & The Lost Boys|Eeki & Kadonneet Pojat
+Eemeli|Esko Olavi Toivonen|Esko Toivonen
+Eero Heinonen
+Eero ja Jussi|Raittiset
+Eero Lupari
+Eero Ojanen
+Eero Raittinen|Eero Nikodemus Raittinen
+Eero Raittinen & The Noisy Kinda Men
+Eero Rannio|Eero Rainio
+Egil Olsen
+Egil S. Olsen
+Egoeimi
+Egokills
+Egotrippi
+Ehkä
+Eicca Toppinen|Eino Matti Toppinen
+eie|Emilie Sæstad Eie|Emilie Eie
+Eigil Berg|Egil Berg
+Eilen
+Einar Selvik
+Einar Solberg
+Einvigi
+Eirik Hundvin|Pytten
+Eivind Staxrud
+Ekkolodd
+Ekrom
+Ektroverde
+El Caco
+El Cartel
+El Cuero
+Eläin
+Eläkeläiset|Elaekelaeiset
+Eläköön Elämä!
+Eldamar
+Elds Mark
+Eleanoora Rosenholm|Eleonoora Rosenholm
+Electric Deathbeat
+Electric Eye
+Electric Hobo
+Electric Ladyland
+Electric Monk
+Electric Void Summoner
+Electroconvulsive Treatment
+Elektrisk Regn|El Regn|ElRegn
+Element
+Elemental
+Elenium
+Elephant Bell
+Elephant9|Elephant 9
+ELF|Eric Lars Four
+elguitarTom
+Elias Gould
+Elias Viljanen
+Elina Siirala
+Elite
+Eliwagar
+Eljudner
+elle melle
+Elliot
+Ellips
+Elonkerjuu
+Elonkorjuu|Harvest
+Elusive
+Eluvian
+Elva
+Elva ísa|ísa
+Elvarhøi
+Elyzia|Elysia
+Emanating Void
+Emancer|Utumno
+Ember Falls
+Embla and the Karidotters
+Embraze
+Embryonic Slumber
+Emerson Burton|Janne Johannes Puurtinen
+Emilia|Anne Luoto
+Emissary
+Emma Salokoski
+Emmerhoff & The Melancholy Babies|Emmerhoff and The Melancoly Babies
+Emmi|Emmi Kangasjärvi
+Emmi Silvennoinen
+Emmie Lee
+Emperor Belsebub
+Enary|Erna Inari Kaarina Siikavirta
+Enchanted by Dawn
+Enchanted Silence
+End of Aeon
+End of You
+Endermic
+Endezzma|Dim Nagel
+Endstand|Enstand
+Enemies
+Enevelde
+Enfarce|EnfΔrce
+Enochian Crescent|Enochin Cresecent
+ENPHIN|PH|MrPH
+Enragement
+Ensio & Kusiset tassut
+Enslavement of Beauty
+Entelodont A.D.
+Enter
+Enter My Silence
+Entheomorphosis
+Enthral
+Enthring
+Enthrope
+EP & MrB
+Epäkristus
+Ephemera
+Ephemerald
+Epikurs Euforie
+EppuPopedaNormaali
+Equinox
+Eradication of the Unworthy Infants
+Erakko
+Eric Bibb|Eric Charles Bibb|E. Bibb
+Erik Kraemer
+Erik Ljunggren
+Erik Moll
+Erik Olivier Lancelot
+Eriksen
+Erilainen Edelläkävijä
+ErilaZ
+Erin|Erin Helena Maureen Anttila|Erin Helena Maureen Koivisto
+Eripura
+Erja Lyytinen|Erja Anneli Lyytinen
+Erkki Seppänen|E. Seppänen
+Erlend Caspersen
+Erlend Ropstad
+Erlend Øye|Eriend Oye|Erlend Oye
+Erna Siikavirta
+Erno|Erno Lindahl
+Ernos
+Erotic Support
+Erter, kjøtt og flesk
+Esa Eloranta
+Esa Holopainen|Esa Seppo Antero Holopainen
+Esa Kotilainen|Esa Antero Kotilainen
+Esa Nieminen|Esa Antero Nieminen
+Esa Pakarinen|Feeliks Esaias Pakarinen|Esaias Pakarinen
+Esa Pulliainen|Esa Pekka Pulliainen
+Esa Pulliainen C-Combo|Esa Pulliainen Cocktail-Combo
+Esa Saarinen
+Escalane
+Esk-Emo's
+Esko Järvelä Epic Male Band
+Espen Myklebust
+Essence of Mind
+EstherOrkester|Esther Buchmann
+Eternal Silence
+Eternality
+Eternity
+Ethnobabes
+Ettenmoor
+Etuala
+Eturivi
+Eunomia
+Euroboys|Euro Boys
+Eurooppa 3
+Euthanasia
+Euthanausea
+Eva + Manu
+Eva & the Heartmaker
+Eva on The Western Castle Island
+Evemaster
+Even Ormestad|Even Enersen Ormestad
+Event Relentless
+Everfrost
+Everlore
+Evig Din For Alltid
+Evig Hat
+Evig Natt
+Evigheten
+Evil Angel
+Evil Drive
+Evilnight
+Evoke
+Ex Caliga
+Excalion
+Exception to the Rule
+Exciter
+Excrement
+Excrement Specimen
+Excuse
+Execration
+Execution
+Executioner's Blade
+Exeloume
+Exhausted
+Exhumed
+Existence Depraved
+EXISTENTIAL DEAD
+Exit
+Exitium
+Exitus
+Exo
+Exordium
+Exoskeleton
+Expect
+Explicit Lyrics
+Exploding Head Syndrome
+Express|Espress
+Extinguished
+Eye Emma Jedi
+Ezellohar
+Ezra Brooks
+F|Fornjotr
+Føkkefjord
+Faarao Pirttikangas
+Fabel
+Fabrics
+Fader War
+Faerghail
+Faethon
+Faff-Bey
+Faith Circus
+Fake
+Fake Females
+FAKETHIAS|Mathias Humlen
+Falchion
+Falcon
+Falcons
+Fall of the Idols
+Fall of the Leafe|Fall of the Leave
+Fallen
+Fallen Forest
+Fallen Icons
+False by West
+Faltomy
+Famine Year
+Famulus ab Satanas
+Fanatic IV
+Fantasia
+Far Arden
+Farmakon
+FastLoaders
+Fata Morgana
+Fatal Fusion
+Father of a Thousand Kids
+Fatherland
+Faulk
+Fauna Timbre
+Faustcoven
+Faustian Death Manifesto
+Faustian Dripfeed
+Faustian Pact
+Fear of Domination
+Feastem
+Feber
+Fedrespor
+Feigd
+Feigdarbod
+Feiled
+Féleth
+Fenomenon|Fenomenom
+Fenrik Lane
+Fenris Vrede
+Fenriz|Gylve Fenris Mohawkwind Nagell|Gylve Fenris Nagell
+Fermented Masturbation
+Fernet Underground
+Ferris
+Fester
+Festerday
+Fever Knife
+Feversea
+Fiende
+Fight the Fight
+Filip Roshauw
+Filthdigger
+Filttiketju
+Fimbulvetr
+Fimbulwinter
+Fimir
+Final Dawn
+Finn Kalvik|Finn Bjørn Kalvik
+Finnbeat
+Finnentum|Blutschrei
+Finnforest
+Finnskogen
+Finnthomaz
+Finntrio|Finn Trio|The Finn Trio
+Fireal
+Firebeats Inc|Firebeats|The Firebeats
+Fires of Hell
+First Dawn
+Five Fifteen
+Fixation
+Fjøsnisse
+Fjorden Baby!
+Flagellant
+Flagg
+Flail
+Flame
+Flannelmouth
+Flash Gordons
+Flatbroke Trio
+Flatus
+Flauros
+Flax
+Flegeton
+Flesh Roxon
+Fleshdance
+Fleshkiller
+Fleshmeadow
+Fleshpress
+Fleshred
+Fleurety
+Flight
+Flight Mode
+Flinch
+Flounder
+Floyd|Tero Isohanni|Floyd Superstar
+Flush
+Flying Norwegians
+FM2000
+FOAMMM
+Foedus
+Fogteeth
+Folkswagen
+Folque
+For the Imperium
+Forbidden Forest
+Força Macabra
+Force
+Force Majeure
+Forcefed Horsehead
+Fordom
+Foredoomed
+Foreseen
+Forest Cult
+Forestwind
+Förgjord
+Forgotten Horror
+Forgotten King
+Forgotten Woods
+FORK
+Forlor|Depressive Void
+Forlorn
+Formloff
+Fornicatus
+Forsaken Land
+FORSSA 1903
+Fort & Gæli
+Forth
+Fossile
+Foudre Noire
+Four Jets
+Fra Lippo Lippi|Fra Lipo Lippi
+Fragile Dream
+Fragile Hollow|FragileHollow
+Frail
+Framtak
+Francine
+Frank Aleksandersen
+Frank Hammersland
+Frank Hovland
+Frank Robson|Frank Anthony Robson
+Frank Teboil Band
+Franklin
+Frantic Bleep|Frantic Sleep
+Fratres
+FREAK
+Freckleface
+Freddie Falcon
+Freddy Bolsø
+Freddy Dahl
+Freddy Holm
+Freddy the Dyke
+Fredrik Ness Sevendal|FNS
+Free Heart
+Free Ride
+Free Spirit
+Freedumb
+Freeman
+Freeweights
+Freezing Moon
+French Films
+French Kiss
+Frendz
+Freud Marx Engels & Jung
+Frida Amundsen|Frida Waage Amundsen
+Fridge
+Friendship
+Frio
+Frk. Fryd
+Fröbelin Palikat
+Frode Glesnes
+Frode Sivertsen|E.N. Death
+Frog Leap|Frog Leap Studios
+From Ashes
+From Grotto
+From the Vastland
+From the Void
+Front
+Front Page
+Frosk
+Frostbite
+Frostbitt
+Frostbitten Kingdom
+Frosthardr
+Frostland Darkness
+Frostmoon
+Frostnoise
+Frosttide
+Frozen Factory
+Frozen Flame
+Frozen Graves
+Frozen Land
+Frozen Orchard
+Frozen Tear|Thorny Wreath
+Fru Pedersen
+Fruitcake
+FTK
+Fuck Ups|The Fuck Ups
+Fuck-Ushima
+Fucking Finland
+Fucking Hands
+Fuckleberry Hinn
+Full Diesel
+Full Earth
+Fumble
+Fun
+Funcunt|F-Uncunt
+Funebre
+Funeral For Two
+Funeral Harvest
+Funerary Bell
+Funeris Nocturnum
+Funerium
+Fungi
+Fungus Liver
+Funkykarkurit
+Furia
+Furthest Shore
+Furze|Woe J. Reaper|Cursed
+Future Nostalgia
+Future Whirl
+Fuzzsuckers
+G-Litter
+Gaahl|Kristian Eivind Espedal|Kristian Espedal
+Gaahls Wyrd
+Gaahlskagg
+GAF
+Gaia Epicus
+Galacticka
+Galar
+Galgeberg
+Galvanizer
+Gandalf
+Gandr
+Gandreid
+Ganglion
+Gangrened
+Garbo
+Garcharot
+Garden of Delight
+Garden of Worm
+Gargantuan Blade
+Gartnerlosjen
+Gas Lipstick|Kaasu|Mika Kristian Karppinen
+GasGasGas
+Gasoline Girls & Petrol Boys
+Gaspard Oil
+Gasthaus Orkesteri
+Gåte
+Gate to Darkness
+Gaurithoth
+G.A.Z.E.
+Gazoo Bill
+Geir Bratland
+Geir Rönning|Geir Rønning
+Geir Sundstøl
+Geir Zahl
+Geisha
+Generators
+Genocide
+Genseric
+Gentle Knife
+Gentle Savage
+Georg Liemola|Vesa Georg Liemola
+George Babitzin|Georgij Babitzin|Ykä Babitzin
+George Keller Band
+Gerilja
+Getawaycab
+Getšemane
+Ghastly
+Ghetto Ghouls
+Ghost Avenue|Ghost
+Ghost Brigade
+Ghost Machinery
+Ghost of Jack Nance
+Ghost Voyage
+Ghosts on TV
+Ghoul-Cult
+Giant Robot|Giant Räbät|Giant Robots
+Giant Sky
+Gift of Gods
+Gigim Xul
+Gim Kordon
+Gimmel
+Girl From Saskatoon
+Gjendød
+Gjenferd
+Gjenferdsel
+Glød
+Gladenfold
+Glasgow Kiss
+Glassmanet
+Glen Cato Møllen
+Gloom
+Gloombound
+Gloomy Grim
+Gloria Morti
+Glow
+Gluecifer
+gnom
+Gnu
+Goat Serpent
+Goat the Head
+Goat Vulva
+Goatburner
+Goathammer
+Goatkraft
+Goatmoon
+Goatroach
+Goatron
+Goats of Doom
+Goatsignal
+Goatskullt
+Goatsodomy
+God Disease
+God Forsaken
+God Given Ass
+God Seed
+Godflesh Deformed
+Godlike
+Godsend
+Going Up North
+Gold Celeste
+Golden Core
+Gone at Last
+Goo-Hags
+Good Time Charlie
+Goodbye Things
+Goon
+Gorebag
+Goreclaw
+Goredoctore
+Gorekaust
+Gorelord
+Gorephilia
+Gorewinter
+Gorr
+Gösta Sundqvist|Gösta Erik Sundqvist
+Gotham O.D
+Gothony
+Gouge
+Grain of Pain
+Gramary
+Grand Alchemist
+Grand Atomic
+Grand Café
+Grand Island
+Grand Nocturne
+Grande Mahogany
+Grandma's Tea Party
+Grandmother Corn
+Granem
+Grannes
+Gravdal
+Grave Hex
+Grave Pleasures
+Grave Revelations
+Grave Siesta
+Grave Violator
+Graveborne
+Graven Sin
+Gravesoil
+Graveyard Bashers
+Gravlund
+Gravsang
+Gray State
+Grayscale
+Grease Helmet
+Great Galactic Ghoul
+Great News
+Great Wide North
+Green Abyss
+Green Cortinas
+Green King
+Greenhouse AC|Greenhouse
+Greenland Whalefishers
+Greenrose Faire
+Grendel|Crimson Sky
+Grenjar
+Grenseland
+Gretel's Moonlight Motel
+Grethe Svensen|Grete Svendsen
+Greymouth
+Grievance
+Griffin
+Grillin' Willie and the Vegetarians
+Grim|Erik Brødreskift
+Grim Overlord
+Grimfist
+Grimirg
+Grimm
+Grimorc
+Grind Crusher
+Grinding Fortune
+Gringos Locos
+Groms Plass
+Gromth
+Grönholm
+Groovector
+Groovy Eyes
+GROTESQUE HYSTERECTOMY
+Ground Zero System
+GrowN
+Grutle Kjellson|Kjetil Tvedte Grutle
+Guardians of Mankind
+Guardians of Time
+Guava
+Gueules Cassées
+Guitar Slingers
+Gulliver
+Gunnar Andreas Berg
+Guns of Glory
+Guns'n Lawyers
+Guro Skumsnes Moe
+Gustu
+Guts
+Hærverk
+Høst
+Haadeen
+Haakon Ellingsen
+Haalbuaer
+Haapoja
+Habakuk
+Hadal Sherpa
+Haddy N'Jie
+Hades
+Hades Almighty
+Hadiann
+Hagalas
+Hagalaz' Runedance
+Haggis
+Hagl
+Hagle
+Hagra
+Haikara
+Hail
+Hail Conjurer
+Häiriköt
+Häivähdys Purppuraa
+Häive
+Hajk
+Hakaristi
+Hakita
+Håkon Gebhardt|Gebhardt
+Hal Peters and his String Dusters
+Halavatun Papat
+Half-handed Cloud
+Haljōrūna
+HallanallaH
+Hallatar
+Halleyn Planeetta
+Hallucatus
+Halvdan Sivertsen
+Hämärä
+Hamilton Groove
+Hamlet
+Hammer
+Hämys
+Hanah
+Håndgemeng
+Hanging Garden
+Hank and His Milkmen
+Hank von Hell
+Hank von Helvete
+Hanna-Riikka Siitonen|Hanna
+Hanne Hukkelberg
+Hanne Kolstø|Hne Kå
+Hannes Horma
+Hannu Heinisaari|Hannu Saari
+Hannu Risku
+Hans-Erik Dyvik Husby
+Hans Inge Fagervik
+Hans Jørgen Undelstvedt
+Hans Kvist
+Hans Rotmo|Hans Per Rotmo|Kristian Schravlevold
+Happoradio
+Happy Fun Times
+Harald Medbøe & The Keys
+Hard Action
+Hard Luck Street
+Hard Rock Sallinen|Hardrock Sallinen
+Hardingrock
+Hardline
+Harhaisku
+Harhaoppisten Ylipapitar
+Harm
+Harmony Bop
+Harri Kuusijärvi
+Harri Marstio|Marstio|Harri Tapio Marstio
+Harry Lime
+Haruspex Ritual
+Harvest Aflame
+Harvest Bell
+Harvest Home
+Hass
+Hasse Farmen
+Hasse Walli
+Hassisen Kone
+Hat
+Hate Angel
+Hate Meditation|Neptunian Dream
+Hateform
+Hateframe
+Hatepulse
+Hatespirit
+Hattara
+Hauli Bros|The Hauli Bros
+Haunted by Silhouettes
+Hauraus
+Haust
+Hautajaisyö
+Hautakammio
+Hautakumpu
+Hautuumaa
+Havana Black|Havanna Black|Havana Blacks
+Håvard Jørgensen|Haavard|Havaard
+Havarikommisjonen
+Have You Ever Seen the Jane Fonda Aerobic VHS?
+Haven in Shadows
+Havoc Unit|Hävok Ünit
+Havukruunu
+Hay & Stone
+HB|Holy Bible
+HC Andersen
+Headache
+Healthy Choices
+Heart of Mary
+Hearthill
+Heartquake
+Heat Mobile
+Heathen Fist|Wintermute
+Heave Blood and Die
+Heaven
+Heaven-Gemini
+Heaven 'n' Hell
+Heaven Pierce Her
+Heavy Metal Perse
+Hebosagil
+HEC
+Hedge Hog|Hegde Hog|Hedgehog
+Hedvig Mollestad Trio
+Heezer
+Heidi Marie Vestrheim
+Heidi Parviainen
+Heigh Chief
+Heijaste
+Heikki Harma|Heikki Veikko Harma
+Heikki Hela|Heikki Juha Hela
+Heikki Silvennoinen|Heikki Johannes Silvennoinen
+Heimland
+Heinäsirkka|Anne Taskinen
+Hekatoxen
+Helena Iren Michaelsen
+Helge Gaarder
+Heli Luokkala-Nevalainen|Heli Luokkala
+Hell:Sector
+Hell Spirit|Hellspirit
+Hella|Henna-Riikka Paakkola|Plastic Chick
+Hellbillies|The Hellbillies
+Hellbox
+Hellcity 13
+Helldiver
+Helldorado
+Hellgate Necrosodomy
+Hellhammer|Jan Axel "Hellhammer" Blomberg
+Hellhound
+Hellish Outcast
+Hellkult
+Helvetespine|Mareritt
+Helvetican
+Helvitnir
+Helwetti
+Helwulf
+Hemnur
+Henkka Blacksmith|Henkka T. Blacksmith
+Henna & Houreet|Henna Emilia & Houreet
+Henning Andersen
+Henning Kvitnes
+Henri Sorvali|Trollhorn|Henri Antti Viljami Sorvali
+HENRIK!
+Henrik Klingenberg
+Heput
+Herbrand Larsen
+Herem
+Heresia
+Hermann Schenker
+Hero Dishonest
+Heroes & Zeros|Heroes & Zeroes
+Herr der Qual
+Herr Nilsson
+Herra Heinämäen Lato-Orkesteri
+Herra Ylppö & Ihmiset
+Herugrim
+Heureka
+Hevein
+Hevinkelium
+Hevisaurus
+Hevn
+Hex A.D.
+Hex Arcana|Devil Worshipper
+Hexdrive
+Hexenfyre
+Hexenhaus
+Hexerei
+Hexhammer
+Hexing
+Hexvessel
+Heyerdahl
+HGH|Haugen Gebhardt Hagfors|Hagfors Gebhardt Hickstars
+Hi-Fly Rangers
+Hi Ho Mustachio
+Hiawata!
+H.I.C. Systeemi
+Hideous Death
+Hidria Spacefolk
+Hieronymus
+Higgs Boson
+High Priest of Saturn
+High Tension
+Highasakite
+Highland Glory
+Highwalker
+Hiidenhauta
+Hiidenlintu
+Hiili Hiilesmaa|K. H. M. Hiilesmaa|Kaj Hiilesmaa
+Hiisi
+Hilde Heltberg
+Hiljainen Mies
+Hiljaistenmiestenlaakso
+Hill Bomb
+Hillbilly Blitzkrieg
+Hillel Tokazier
+Hilma Nikolaisen
+Himanes
+Himmelkraft
+Himmellegeme
+Himmelriket
+Himo
+Hin
+Hin Onde
+Hinsides
+Hinsidig
+Hintsanen Party Project
+Hirsi
+Hirviö
+Hisko Detria
+Hitmen 3
+Hjarnidaudi
+HJELVIK
+Hjerteslag
+Hoath
+Hoedown
+Hoel & Albrigtsen
+HOKKA
+Hole in the Wall
+Hollow Corpse
+Hollow Seasons
+Hollow Woods
+Hollywood
+Holokaust 666
+Holter
+Holy Cunt
+Holy Hell
+Holy Toy
+Hombre Malo
+Home Junior
+Homo Deus
+Honcho
+Honey Aaltonen|Isko Kaleva Honey Aaltonen|Annica Feeltonen
+Honey B. & T-Bones|Honey B and the T-Bones
+Honningbarna
+Hooded Menace
+Hootenanny Freaks
+Hopalong Knut
+Hope Is a Lie
+Hopeajärvi
+Hordagaard
+Horgh
+Horizon Ablaze
+Horizon Ignited
+Horrifier
+Horse Latitudes
+Horsepower
+Horte
+Hostages
+Hostian
+Hot Rod T
+Hot Thumbs O'Riley|Hot Thumbs O'Reilly
+Hounding
+Hour of Thy Voyager
+House of Mirrors
+Hovimuusikko Ilkka|Ilkka Ihamäki
+Hovmod
+Howl
+Howlin' Sun
+Howll
+Höyry-kone
+Huggin' Wayne
+Hugh Mingay|Hugh Stephen James Mingay
+Hukutus
+Hulda Huima|Minna-Kaisa Kallinen
+Hullu!
+Hullujussi
+Human Beings
+Human by Nature
+Human Temple
+Humane
+Humavoid
+Humbucker
+Huminoita
+Hunajamelonit
+Hundred Headless Horsemen
+Hundred Million Martians
+Hungry John
+Hunters
+Huntsville|Hunstville
+Huojuva Lato|Huojuva lato & ystävät
+Huolet ja Murheet
+Huomisen Tytöt
+Huora
+Huoripukki
+Hurma Band
+Hurmerinta-Sorvali Big Band
+Hurra Torpedo|HurraTorpedo
+Hurskas
+Hush
+Husky Rescue|Huskey Rescue
+Huumorin Weljekset
+Huuto!
+Hvitmalt gjerde
+Hwaino
+Hybrid Children
+Hymn
+Hymy Taskinen
+Hypermass
+I Am the Night
+I Am Your God
+I, Captain
+I do You do Karate
+I Flow in Depths
+I Rise in Flames
+I Sing My Body Electric
+I Walk the Line
+I Was a King
+I Was a Teenage Satan Worshipper
+Iamsin
+IANAI
+Iapethos
+Iben|Iben Hagtun Bøhler
+IC|IC-Rock
+IC Rex
+Iconcrash
+Iconofear
+Ida Jenshus|Ida Gjølga Jenshus
+Ida Paul & Kalle Lindroth
+Idar Burheim
+I'DeeS
+Idiootti|Idiooti
+Ido-59
+IEN
+If Nothing Is|Revocation|INI
+Igni Et Ferro
+Ignorance
+Ignore Tenderness
+Ihme ja Kyllä
+Ihmepoika
+Ihriel
+Ihtiriekko
+Iida Umpikuja
+Iina Kangasharju|Iina Maria Erika Kangasharju
+Iiwanajulma|Iiwana Julma
+Ikaros
+Ikinä
+Ikirouta
+Iku
+Iku-Turso
+Ikuinen Kaamos
+Il Brutto
+Ilari Hämäläinen
+Ild
+Ildfar
+Ildfrost
+Ildjarn-Nidhogg|Nivlheim
+Ile Kallio|Ilkka Tahvo Kallio|Ilkka Kallio
+Ile Kallio Big Rock Band
+Ilkka
+Ilkka Alanko|Ilkka Tapani Alanko
+Ilkka Rantamäki
+Ilkka Vainio|Ile Vainio|Ilkka Jussi Vainio
+ILLS
+Illuminated Soul
+Illusion Suite
+Illusions Dead
+Ilmari Pohjola|Väinö Ilmari Pohjola|Pohjolan Ilmari
+Ilona
+Ilpo Kaikkonen
+Ilpo Murtojärvi
+Image
+Imbalance
+Immortal Souls
+Impaled Rektum
+Imperanon
+Imperial Child
+Imperium
+Impi Riimi
+Impious Havoc
+Impugner
+In Depths of Winter
+In Lingua Mortua
+In Shade
+In Silentio Noctis
+In Vain
+Ina Forsman
+Incarnator
+Incest
+Inchi
+Incinerator
+Incriminated
+Inculter
+Indigo
+Indigo Clouds
+Indistinct
+Ine Hoem
+Inearthed
+Infant Death
+Infected Intestines
+Inferi|Vulture
+Inferia
+Infernal Darkness
+Infernal Wind
+Infernarium
+Infernö
+Infernus|Roger Tiegs
+Infidels Forever
+Infirmum
+Inflabitan
+Infringement
+Ingeborg Walther
+Ingenium
+Ingenting
+Inger Lise Rypdal|Inger Lise Andersen|Inger Lise
+Inger Nordvik
+Inglow
+Ingrid Olava
+Inhale
+Inhumane Deathcult|Path of Chaos
+Initiated
+Injustice System
+Inkvisitor
+Inquested
+Insideout
+Insidious Disease
+Instant
+Interment
+InTheosis
+Inthraced
+Intrauterine Demise
+Intrigue
+Inverted Virtue
+Ippe Kätkä|Ismo Paavo Matias Kätkä
+Ira Kaspi
+Irie Darlings
+Irina|Irina Joanna Marika Saari|Irina Joanna Marika Lahtinen
+Irina Björklund|Irina Felicia Björklund
+Irina Milan|Irina Englund
+Iris Caltwait|Vilde Iris Hartveit Kolltveit
+Iron Fist
+Iron Griffin
+Ironcross
+IronFister
+iRonica
+Irritate
+Irstas
+Irvikuvotus
+Irwinin lapset
+Isafjord
+Isänmaa
+Isarnheimr
+Isebel's Pain
+Isengrim
+Isenkram
+Iskald
+Iskias
+Islaja
+Ismo Alangon Radio|Ismo Alanko Radio
+Ismo Alanko|Ismo Kullervo Alanko|Jari Kullervo
+Ismo Alanko Säätiö|Ismo Alanko Säätilö
+Ismo Alanko Teholla
+Israelvis
+Issa|Isabell Øversveen|Isabel Oversveen
+Issolei
+Isvind|Ice Wind
+Itä-Saksa
+Iter Pactum
+Iterum Nata
+Itkevä tyttö
+Itsemurha
+Ivar Bjørnson
+Ivar Bjørnson & Einar Selvik|Skuggsjá|Hugsjá
+Ivar Enger
+Ivar Hovden
+Ivar Medaas
+Ivar Peersen|Ivar S. Peersen|Ivar Skontorp Peersen
+Ivory Woods
+Izakaya Heartbeat
+Izual
+J. Karjalainen|Jukka Tapio Karjalainen|J. Karjalainen Lännen-Jukka
+J. Karjalainen Electric Sauna|J. Karjalainen ja Electric Sauna|J. Karjalainen & Electric Sauna
+J. Karjalainen ja Mustat Lasit|J. Karjalainen & Mustat Lasit
+J. Karjalainen yhtyeineen
+J. Nordavind|Johnny Krøvel
+Jørgen Mathisen
+Jørgen Munkeby
+Jørn Christensen|Christensen
+Jørn Hoel
+Jørn Lande & Trond Holter
+Jørun Bøgeberg|Jorun Bogeberg
+Jørund Vålandsmyr
+j3xm
+Jaakko & Jay
+Jaakko Aukusti
+Jaakko Kangosjärvi
+Jaakko Löytty
+Jääportit
+JABBA|Jabba the Butt
+Jack in the Box
+Jack Smack|Jack
+Jack13's Panzercrow
+Jadudah
+Jaga Jazzist|Jaga
+Jagged Vision
+JAGGU
+Jakob|Jakob Ogawa|Jakob Elias Iversen Myklebust
+Jalankulkuämpäri
+Jalava
+Jam Rock Band|Jamrock Band
+James Puhto-Ren
+Jammerskrik
+Jamppa Kääriäinen
+Jan Axel Blomberg|Jan Axel von Blomberg|Von Blomberg
+Jan Groth
+Jan Jämsen|Jan Mikael Jämsen|Katla
+Jan Rohde
+Jan Stenfors|Jan-Markus Stenfors
+Jan Werner|Jan Werner Danielsen
+Jane Helen
+Jani & Jetsetters
+Jani Kemppinen
+Jani Liimatainen|Jani Allan Kristian Liimatainen
+Jani Stefanović|Zhakiah
+Jani Wickholm|Jani Juhani Wickholm
+Jann Wilde|Jan Wilde
+Jann Wilde & The Neon Comets
+Janna|Janna-Mari Hurmerinta|Janna Hurmerinta
+Janne Haavisto|Janne Pekka Haavisto
+Janne Haavisto & The Shubie Brothers
+Janne Heiskanen
+Janne Hurme|Janne Petteri Hurme
+Janne Kivilahti|Kiwi
+Janne Laurila|Janne Klaus Eevert Laurila
+Janne Louhivuori|Janne Verneri Louhivuori
+Janne Luukkonen & Luotisuora jakaus
+Janne Masalin
+Janne Mellin
+Janne Parviainen|Janne Olavi Parviainen
+Janne Puurtinen
+Janne Tolsa|Janne Heikki Tapani Tolsa
+Janne Tulkki
+Janne Westerlund|Janne Matias Westerlund
+Jannicke
+Jannika B|Jannika Ona Elisabeth Bergroth|Jannika Bergroth
+Janove Ottesen|Janove Ottensen|Jan Ove Ottesen
+January
+Janus
+Jaqueline|Dharma Garage
+Jardar
+Jargon
+Jari Kainulainen
+Jari Mäenpää|Jari Tapani Mäenpää|Jari Maeenpaeae
+Jari Rättyä
+Jari Tiura
+Jari Wahlman
+Jari Yliaho
+Järjestyshäiriö
+Jarkka Rissanen|Jari Rissanen|Jari "Jarkka" Rissanen
+Jarkka Rissanen & Sons of the Desert
+Jarkko Eve|Eve
+Jarkko Martikainen
+Jarkko Martikainen & Haaga Folk Machine
+Jarkko Martikainen & Luotetut Miehet
+Jarle H. Olsen
+Jarle Zimmermann|Zimmerman|Jarle Zimmermann Fjellanger
+Jarmo Jylhä
+Jarmo Nikku
+Jarmo Saari Republic
+Jarno Sarjanen
+Jartse Tuominen
+Jaska Raatikainen|Jaska W. Raatikainen
+Jasmine|Jasmine Tatjana Anette Valentin
+Jason muuttaa taivaaseen
+Jätkät
+Jatunheim
+JauwizD Of Fire
+Jay Ray
+Jazkamer|Jazzkammer
+Je Suis Animal
+Jean S.
+Jeavestone
+JEF
+Jeff Vicario
+Jenni Vartiainen|Jenni Mari Vartiainen
+Jenny Hval
+Jens Graasvoll
+Jere Haakana
+Jere Ijäs
+Jericho Fuzz
+Jerico
+Jeroan Drive|Distortion Deadline
+Jerry Kannu & Lentopetroolit
+Jerry Sultsina|Jerry Sultsina & Karelian Piirakat|Jerry Sultsina & Karelian Pies
+Jerry Takojärvi
+Jess and the Ancient Ones|JATAO
+Jesse Hasty & The Haywires
+JetBlack
+Jetsurfers
+Jewel Throne
+Jig-Saw
+Jim Pembroke|James Francis Pembroke
+Jim Pembroke Band
+Jim Protector
+Jim V och Fasa
+Jimbo|Jimbo's Rhythm Band
+Jimi Sumén|Jouko Tapani Sumén|Jouko Sumén
+Jimi Sumén Projekt
+Jimmy Iversen
+Jimsonweed
+Jippu|Meri-Tuuli Elorinne
+Jiri Nikkinen
+Jo Hope
+Joachim Nielsen|Joachim Nilsen
+Joakim Blattmann
+Joel Hallikainen|Joel Henrik Hallikainen
+Joel Lindfors
+Joensuu 1685
+Johanna Kurkela
+Johannes
+John McGregor
+John Noir Smith
+John Olav Nilsen & Gjengen
+John Olav Nilsen & Nordsjøen
+John Richardson
+John the Baptist
+Johndoe|John doe
+Johnny|Johnny Liebkind
+Johnny & the Dodgers
+Johnny Spunky|Juha Kaarsalo
+Johnny Trouble and The Razors
+Johnny Yen
+Johnny Yen Bang!
+Johns Quijote
+Jointhugger
+Jokke & Valentinerne|Jokke og Valentinerne
+Jokke med Tourettes|Tourettes
+Jolly Jumpers
+Jon Eberson Group
+Jon Eberson Stash
+Jon Wesseltoft
+Jon Øyvind Andersen
+Jonas Alaska|Jonas Aslaksen
+Jonas Fjeld|Dr. Fjeld|Dr. Jonas Fjeld
+Jonas Fjeld Band
+Jonas Fjeld Rock n' Rolf Band|Jonas Fjeld Rock and Rolf Band
+Jonas Lovv|Jonas Lovv Hellesøy
+Joni Ekman
+Joni Ekman & Koira
+Jonna Geagea|Jonna K.|Jonna Kosonen
+Jonna Tervomaa|Jonna Marika Tervomaa|Jonna
+Jonna's Problem|Johnson|The Johnson
+Jonne Aaron|Jonne Aaron Liimatainen
+Jonne Järvelä|Jonne Jari Juhani Järvelä
+Jono El Grande
+Joona Samuel
+Joonas Turner
+Joose Keskitalo
+Joose Keskitalo ja Kolmas Maailmanpalo
+Jordal Express
+Jordsjø
+Jordsjuk
+Jore Marjaranta|Jorma Olavi Marjaranta|Jorma Marjaranta
+Jori Roosberg|Jori Allan Petteri Roosberg|Jori Allan Petteri Sjöroos
+Jori Sjöroos
+Jorma Kääriäinen
+Jorma Kalenius & His Rock Devils|Jorma Kalenius orkestereineen
+Jorma Lover and the Others
+Jormas|The Beatmakers|The Finnish Beatmakers
+Jorun Stiansen
+Joska|Joska Saarinen
+Josva
+Jotunspor
+Jouko Kantola
+Jouko Mäki-Lohiluoma
+Jouni Apajainen
+Jouska
+Joviac
+JOWST|Joakim With Steen
+Joyless
+JR Ewing|JR Ewng
+Judas
+Juggling Jugulars
+Juha Jyrkäs|Juha Valtteri Jyrkäs
+Juha Kylmänen
+Juha Lehti
+Juha Mieskonen
+Juha-Pekka Leppäluoto|J-P Leppäluoto|JP Leppäluoto
+Juha Tapio|Juha Leevi Antero Tapio
+Juha Torvinen
+Juhani 2000
+Juhani Valkama
+Juho & the Jellyfish from Jupiter
+Juho Kauppinen
+Juho Salmi & Suuri Voima
+Juice
+Juice Leskinen ETC
+Juice Leskinen Grand Slam|Juice Leskinen Grand Slam Open|Grand Slam
+Juice Leskinen Slam|Juice Leskinen Slamfonia
+Juice Normaali
+Jukebox
+Jukka Alihanka
+Jukka Gustavson
+Jukka Gustavson Organ Fusion Band
+Jukka Gustavson's Alone Together Orchestra|Jukka Gustavsonin Yhdessä Yksin Orkesteri
+Jukka Hauru
+Jukka Hauru & Superkings
+Jukka Heino|Jouko Niuha
+Jukka Koskinen
+Jukka Kuoppamäki
+Jukka Lewis|Jay Lewis|Jukka Sakari Lewis
+Jukka Nousiainen
+Jukka Siikavire|Jukka Tapani Siikavire
+Jukka Takalo
+Jukka Tervonen
+Jukka Tolonen Band|JTB
+Jukka Tolonen Trio
+Jukka Törmä|Jukka Tapio Törmä
+Jukka Tuovila
+Julian Berntzen
+Juliet Jonesin Sydän|Juliet Jones|Juliet Jonesin
+Jumalainen Näytelmä
+Jumalhämärä
+Jumbo
+Jump
+Jungle Medics
+Jungle Yuppies
+Juni Habel
+Junipher Greene
+Jupi7er
+Jupiter
+Jupu Group
+Jussi 69|Jussi69
+Jussi Chydenius
+Jussi Hakulinen|Jussi Pekka Hakulinen
+Jussi Kinnunen
+Jussi Lehtisalo
+Jussi Mikkola
+Jussi Raittinen|Paavo Juhani Raittinen|Juhani Raittinen
+Jussi Selo
+Jussi Sydänmaa
+Jussi Sydänmäki
+Jussi Vuori
+Jussi Wickström
+Jussu
+Just 4 Fun
+Just Before Dawn
+Juustopäät
+Jydske Rev
+Jyrki 69|Jyrki69|Jyrki Linnankivi
+Jyrki Nissinen
+K-Jell
+K. M. Myrland|Knut Magne Myrland|KM Myrland
+K-X-P
+Kaada|John Erik Kaada
+Kaada/Patton
+Kaamos
+Kaamos Warriors
+Kaaos
+Kaare Og Partiet
+Kaarle Viikate & Marko Haavisto
+Käärmekristus
+Kaarne
+Kadotettu
+Kadotetut
+Kadotus|Grimsvötn
+Kaevum
+Kafka Prosess
+Kai Jämsä
+Kaija Kärkinen|Kaija Hannele Kärkinen
+Kaija Koo|Kaija Irmeli Kokkola|Kaija Kokkola
+Kaikki turhat haaveet
+Kaikkivaltias
+Kaimaaniorkesteri
+Kain Käärmeenpoika
+Kainin Lapset
+Kairo
+Kairon, IRSE!
+Kaisa Jouhki
+Kaisa Vala
+Kaiser
+Kaivo
+Kake Singers
+Kakka-hätä 77
+Kal-El
+Kalandra
+Kalashnikov
+Kaleidobolt
+Kalenda Maya
+Kalevala
+Kalevalan Viikingit
+Kalevi Falk
+Kalle Ahola
+Kalle Kaaja
+Kalle Löfström
+Kalle Päätalo
+Kallomäki
+Kallot
+Kalma
+Kalmankantaja
+Kalmar Union
+Kalterit
+Kamala
+Kamara
+Kamel Toast
+Kameleontti
+Kamferdrops|Heidi Musum
+Kamikaze Pilots
+Kampela|Sininen Kampela
+Kana
+Kanaan
+Kanerva|Anna Kanerva Pasanen
+Kangeheet
+Kaniba
+Kanonföde
+Kansalaistottelemattomuus
+Kansan Uutiset
+Kansanturvamusiikkikomissio|Kansanturvamusiikkikomitea|Ktmk
+Kant Kino
+Kantør
+Kantamus
+Kantatie
+Kanto Arboretum
+Kaos Krew
+Kaospilot
+Kaosritual
+Kap Kap
+kapri|Eirik Kolstad
+Käpykaarti
+Karanteeni
+Karaoke from Hell
+Karavan
+Kåre & the Cavemen
+Karelian Warcry
+Karelius Ihlang|Eldrasil
+Karen Jo Fields
+Kari Bremnes
+Kari Fall
+Kari Hillo
+Kari Peitsamo
+Kari Peitsamo & Hirttämättömät
+Kari Peitsamo ja Ankkuli|Kari Peitsamo & Ankkuli
+Kari Peitsamo Revival
+Kari Peitsamo Road Hogs
+Kari Peitsamon Skootteri
+Kari Purhonen
+Kari Pyrhönen
+Kari Rueslåtten|Kari
+Kari Tapiiri
+Karina
+Karkkiautomaatti
+Karma
+Karmic Void
+Kärsimys Maximus|Kärsimys
+Karsta
+Kärtsy
+Kärtsy Hatakka|Kari Arvo Ilari Hatakka
+Kaseva
+Kasper Mårtenson|Kasper Fredrik Mårtenson
+Kasperi Heikkinen
+Kassu Halonen|Kalervo Halonen|Osmo Väinö Kalervo Halonen
+Kastor
+Kasvain
+Katakombi
+Kataplexia
+Katariina Hänninen
+Katariina Souri|Minna Katariina Kärkkäinen|Minna Katariina Souri
+Katastrofialue
+Katastropha
+Kataya
+Katechon
+Katharina Nuttall
+kathinka
+Katho
+Kati Salo
+Katja Sutela
+Katra
+Katra Solopuro
+Katri Ylander
+Katri Ylander & Yksinäinen Yhtye
+Katujen Äänet
+Kätyrit
+Katzenjammer
+Kauko Röyhkä|Jukka-Pekka Välimaa
+Kauko Röyhkä & Narttu
+Kauko Röyhkä & Riku Mattila
+Kauniit Poliisit
+Kaunis Kuolematon
+Kaupungin Valot
+Kaupunginorkesteri
+Kausalgia|Hypotermia
+Kawaii
+Käyttöohje
+Keba
+Keep of Kalessin|Ildskjaer
+Kehrä
+Kehro
+Keijo|Keijo Aatos Virtanen
+Keiser
+Keldian
+Kelja
+Kemialliset Ystävät
+Kemopetrol
+Kenneth Ishak
+Kenodromia
+Kens Dojo
+Kenziner
+Keoma
+Kepa Härkönen
+Kepa Salmirinne
+Kêres
+Kerkko Koskinen|Kerkko Klemetti Koskinen
+Kerkko Koskinen Kollektiivi
+Keronsuo
+Kerrs Pink
+Kesä
+Ketil Stokkan
+Kettlehead
+Keuhkot
+Kevin
+Key
+Keystone Cops
+Khaos Aura
+Khaotus
+Khatarina
+Khert-Neter
+Kheta Hotem
+Khonsu
+Khroma
+Kid Astray
+Kieltolaki
+Kiima
+Kiira
+Kike Elomaa
+Kiki Pau
+Kilgore Trout
+Kilju
+Kill the Romance
+Killer
+Killer Aspect
+Killing Attack
+Killing for Company
+Killing Frost
+Killing People Brutally
+Killl
+Killtek
+Killville
+Kilpi
+Kilsorrow Klan
+Kilta
+Kim Ljung
+Kim Lönnholm|Kim Lasse Lönnholm
+Kim Rantala|Kim Tapani Rantala
+Kim Rune Hagen
+Kimaira
+Kimeera
+Kimi Kärki|Kimi Ervo Petteri Kärki
+Kimmo Blom|Kimmo Sakari Blom
+Kimmo Kuusniemi Band
+Kimmo Liskomäen Pitkät Kalsarit
+Kimmo Pörsti
+Kindred Fever
+Kinetic
+Kinetik Control
+King Company
+King Hüsky
+King Midas
+King of None
+King ov Hell|Tom Cato Visnes|Tom Visnes
+King Satan
+King Weird
+Kingdom of Agony
+Kings of Convenience|Kings of Convinience|King of Convenience
+Kings of Modesty
+Kings of the Valley
+Kingseeker
+Kingston Wall
+Kinsky
+Kirahvi nimeltä Tuike
+Kirje Kelalta
+Kirk Grim
+Kirkebrann
+Kirkkopalovaroitus
+Kirottu
+Kirottu Ääni
+Kirous
+Kirsti Huke
+Kirvasto
+Kismet
+Kispah|Kasper Dylan Dahl
+Kiss Disease
+Kissa
+Kisu
+KITA
+Kitchie Kitchie Ki Me O
+Kite
+Kiuas
+Kiukku
+Kiveskives
+Kivesveto Go Go|Kivesveto GoGo
+Kivimetsän Druidi
+Kiviranta
+Kjøtt
+Kjartan Kristiansen
+Kjell Elvis
+Kjetil Manheim
+Kjetil Nordhus
+Kjetil Ottersen
+KKANE
+kkoagulaa
+Klaus Wirzenius|Klaus-Erik Wilhelm Wirzenius|Klaus-Erik Wirzenius
+Klava
+Klimax
+KLM|KLM with Deja|Brødrene Dal
+kls.|Kiitän luojaani sinusta
+KLV|Kehitysvammaisen Lapsen Vanhemmat
+Knekklectric
+Knife
+Knife Girl
+Knokkelklang
+Know Your Nemesis
+Knucklebone Oscar|Knucklebone Oscar & His Hitmen|Oskari Martimo
+Knut Magne Valle
+Knut Schreiner|Euroboy
+Knut Skodvin
+Kobayashi
+Kobi
+KOBOL
+Kodeks
+Kohti Tuhoa
+Kohtukuolema
+Kohu-63
+Koirasoturit
+Kojo
+Kolahri
+Koldbrann
+Koljosen Tiekiista
+Kolkko
+Kollaa Kestää
+Kolmas Maailma
+Kolmas Nainen
+Kolossus
+KOM-teatteri|KOM
+Komboklubi
+Kometa
+Kongle
+Kontra|Kontravirtanen
+Konventio
+Koop Arponen
+Korgonthurus
+Koria Kitten Riot
+Korkeajännitys
+Korkkijalka
+Kormus
+Kornmo
+Korpimetsä
+Korpituli
+Korpsesoturi
+Korroosio
+Korrupte Oppkastere
+Koskelainen
+Kosmik Boogie Tribe
+Kosmodome
+Kosmonauts
+Kosmos
+Kostajat
+Kot-kat
+Kotipelto|Kotipelko
+Kotka Rankki Ohutta Yläpilveä
+Kotoisat Sävyt
+Kouvola United
+Kouzin Bedlam
+Kovaa Rasvaa
+Köysistö Et Cetera
+Krøyt
+Kraanium
+Kråbøl
+Kraken Duumvirate
+Kråkesølv
+Krakow
+Krampe
+Kratti
+Kriegzeit
+Krister Dreyer
+Kristi Brud
+Kristian
+Kristian Nicholas Lindseth|Kristian Linz|Langhåra Popfaen
+Kristian Ranta|Kride
+Kristin Asbjørnsen
+Kristin Fjellseth
+Kristoffer Oustad
+Kristoffer Rygg|Christophorus G. Rygg
+Kristopher Schau|Christian|Christopher Schau
+Kristorn
+Kronstad 23
+Krypt
+Krypt Axeripper
+Kryptamok
+Kryptograf
+Krypts
+KTU
+Kudos
+Kuha.
+Kuilu
+Kujanjuoksu
+Kukka
+Kultakuume
+Kumikameli
+Kumikristus
+Kumma Heppu & Lopunajan Voidellut
+Kummeli|Kari ja Karvattomat|Kummeli (Mauno Ahonen)
+Kummitus
+Kung Fu Girls
+Kuolema
+Kuoleman Galleria
+Kuoleman Nyplääjät
+Kuolemanlaakso
+Kuolleet Intiaanit
+Kuolleet Kukat
+Kuollut Etana
+Kuolo
+Kuparilinna
+Kupruileva Elefantti
+Kürøishi
+Kurki
+Kurkirku
+Kurre|Kurt Westerlund|Kurt Olof Westerlund
+Kurt Nilsen|Kurt Nilson|Kurt Nielsen
+Kusenpolttamaruumis
+Kustaa|Erkki Kukkonen
+Kuudes Silmä
+Kuuhullu
+Kuuk
+Kuusumun Profeetta|Kuusumun Profeeta|Kuusumum Profeeta
+Kuusuo
+Kuutar
+Kuvotus
+Kvad
+Kval|Khaossos
+Kvalvaag
+Kveldsmoerke
+Kveldulv
+Kvikksølvguttene
+Kvile
+Kvist
+Kvitrafn
+Kylähullut
+Kyle Sevenoaks
+Kylmä Sota
+Kylmä Vuori
+Kynnet
+KYPCK|Kursk
+Kyprian's Circle
+Kyrpä
+Kytäjä
+Kyy
+Kyyria
+Løver & Tigre
+La Casa Fantom
+La Sega Del Canto
+Laarhöne
+LAB
+Labor Intvs
+Lady Friend
+Lähdön Aika
+Lähiöbotox
+LAHO
+Laika & the Cosmonauts
+Laivue
+Läjä Äijälä|Veli-Matti Äijälä
+Lake Jons
+Lake Vanda
+Lakei
+Lala Salama
+Lama
+Lambs
+Lame Duck
+Lame Ducks
+Lamented Souls
+L.A.M.F.
+LAMORI
+L'Amourder
+Lamppukello
+Land of Tales
+Landssvik
+Langenneet
+Lano Places
+Lantern
+Lapin Helvetti
+Lapinlahden Linnut|Rampton Birds
+Lapinpolthajat
+Lapko
+Lapsus lupus
+Lapsuuden Loppu
+Lapsuus
+Larharyhmä
+Lark Echo
+Lars A. Nedland|Lars Are Nedland|Lars Nedland
+Lars Eikind
+Lars Eric Mattsson
+Lars Fredrik Frøislie
+Lars K. Norberg|Lars Norberg|Lars Koppang Norberg
+Lars Lønning|X-tra Lars|Sehr Lars
+Lars Lillo-Stenberg
+Lasa
+Laserdrift
+Laserguys
+Lash Out
+Lassa
+Lasse Hafreager
+Lasse Hyytinen Band|LHB
+Lasse Laakso
+Lasse Liemola|Lars-Erik Olavi Liemola|Lars-Erik Liemola
+Lasse Myrvold
+Lassi Valtonen
+Lassie n the Lads|LASSIE'N THE LADS
+Last Laugh
+Last of the Old Gods
+Last to Remain
+Lasten Hautausmaa
+LASTOUT
+Latebird
+Lathspell
+Lätsä|Lauri Mattila
+Latvala Bros
+Lauantain Toivotut
+Laughing Sam's Dolphin
+Laughing Stock
+Laura Joensuu|Laura Pakarinen
+Laura Sippola|Laura-Liina Sippola
+Laurenne / Louhimo
+Lauri Porra|Lauri Pietari Porra
+Lauri Tähkä|Jarkko Suo|Jarkko Tapani Suo
+Lauri Tähkä & Elonkerjuu|Lauri Tähkä & Elonkerjuuorkesteri
+Lauri Tuohimaa
+Laurila
+Lautakunta
+Lava
+Lavra
+Law of All
+Lazare|Lars Nedland
+Lazarus Device
+Lazersleep
+Lazy Bonez
+Le Futur Pompiste
+Le Roi
+Leafy
+Leavings-Orkesteri
+Lebensnacht
+Leena Nilsson|Leena Sisko Nilsson
+Leena Peisa|Lenja
+Leevi and the Leavings
+Legacies Unchain
+Legacy of Emptiness
+Legenda
+Legionnaire
+Lehtivihreät
+Leif & kompisane
+Lemarchand
+Lemmenpyssyt
+Lemon
+Lemonator
+Lena & The Slide Brothers
+Lende Mielihyvä
+Lene Marlin
+Lengsel
+Lennart Mårli
+Leo Moracchioli|Lego's Lost Project|Leo
+Leonov
+Lepistö & Lehti
+Lessons|LSSNS
+Lester
+Lester Peabody
+Let It All Burn
+Let Me Dream
+Letheria
+Letterbombs
+Levä
+Leverage
+Levi Henriksen
+Levynhävittäjät
+Libido
+Lichen Gumbo
+Licht des Urteils
+Lie in Ruins
+Liekki
+Life... But How to Live It?
+Lighthouse Sparrows
+Lights to Remain
+Lihasade
+Liikkuvat Lapset
+Liimanarina
+Liisa Ruuska & Viluinen Koira
+Liisa Tavi|Liisa Kaarina Tavi
+LiK
+Likbaal
+Liklukt
+Liksminke
+Likvann
+Lil Squeaky|Apollo Allen Ailus|XXX Biggie T
+Liliedugg|Lilliedugg|Liljedugg
+Lilja
+Lilli
+Lily Lazer|Linde|Linde Lazer
+Lily Löwe
+Lilyjets|Lily Jets
+Limonadi Elohopea
+Limos
+Linkopii
+Linnea Dale
+Liongeist
+Lionhide
+Lionhorse
+Liquid Grey
+Liquid Wolf
+Lisa Dillan
+Lithuria
+Litku Klemetti|Sanna Klemetti
+Litku Klemetti & Tuntematon Numero
+Little Sister
+Liturgia
+Liverbox
+LIVERUM
+Livin' Drops
+Livingstone
+Livløst
+Livstid
+Liz Tove Vespestad
+Ljå|Ljaa
+Ljungblut
+Loath
+Locomotives|The Locomotives
+Locomotora
+Lodger
+Loinen
+Loistava Polku
+Lojax
+Lola Ego
+LoMsk
+Lonely Kamel
+LoneStars|The LoneStars|The Lone Stars
+Long Night
+Longfield & Super Skeleton
+Loose Prick
+Loputon Suo
+Lord Fist
+Lord Mortvm
+Lord of Pagathorn
+Lord Vicar
+Lordamor
+Lorraine
+Los Bastardos Finlandeses
+Los Exploradores
+Los Jacopablos
+Los Olvidados
+Los Plantronics
+Lost at Last
+Lost Division
+Lost Girls
+Lost in Grey
+Lost in Tears
+Lost in Twilight
+Lost Society
+Lost Species
+Lotta|Lotta & the Band
+Loud Lights
+Loudguns
+Love Dance
+Love Messengers
+LOVE SPORT
+LoveLoveLove
+Lover
+Lovex
+Lovijatar
+Lowburn
+Lowemotor Corporation|Lowe Motor Corporation
+Lowlife Rock'n'Roll Philosophers
+Lubricant
+Lucid Dreams
+Lucidity
+Lucifer Was
+Lucky Lips
+Lucky Malice
+Lucy Swann
+Lucy Was Driving
+Luhtaniitty
+Luis and the Bots
+Lukestar
+Lullacry|Lullarcry
+Lumbago
+Lumberjacks
+Lumen Drones
+Lumina Polaris
+Lumo
+Luna Kills
+Lunar Outpost
+Lunaris
+Luomakunnan Kruunu
+Luomakunta
+Luonteri Surf
+Lurk
+Lusiferiinin Armosta
+LÜT
+Luukas Oja
+Lux Morti
+Luxury Toys
+Luxus Leverpostei
+Lyijykomppania
+Lyngfarer
+Lyyti|Lydia Hetastiina Lehtola
+M|Minja Koski
+Møblos
+Mørke
+Mørkelagt Bevegelse
+Mørket
+Mørketida
+Møster!
+Maailma
+Maailmanloppu
+Maakuntaradio
+Maansuru
+Maarit|Maarit Helena Hurmerinta|Maarit Helena Äijö
+Maaseudun Tulevaisuus
+MAC
+Machine Men
+Mactätus
+Mad Hatter's Den
+Madame George
+Mädätys
+MadCraft
+Madder Mortem|Mystery Tribe
+Mads Eriksen
+Magenta
+Magenta Harvest
+Magenta Skycode
+Magic Pie
+Magic Wave
+Magick Touch
+Magister Templi
+Magmakammer
+Magna Vice
+Magne Furuholmen|Magne F
+Magnet
+Magnum
+Magnus Børmark|Magnus Robot Børmark
+Magnus Berg
+Magnus Eliassen
+Magyar
+Magyar Posse
+Maho Neitsyt
+Maija Vilkkumaa|Maija Johanna Vilkkumaa
+Maj Karma|Maij' Karman Kauniit Kuvat|Maj Karman Kauniit Kuvat
+Maj Mason
+Major Label
+Major Parkinson
+Majorleap
+Make Ankee
+Make Tommila
+Making Marks|mylittlepony|My Little Pony
+Makkmat
+Makrofagi
+Malady
+Malamujér
+Malefic by Design
+Maleficia
+Malformed
+Malice in Wonderland
+Malicious
+Malicious Storm
+Malignament
+Malignant Eternal
+Mall Girl
+Malossi
+Malpractice
+Malsain
+Malum
+Mamba|Mamaba
+Man Maid
+Man the Machetes
+Mana|Antto Nikolai Tuomainen|The Bugjaws
+Mana Mana
+Manaja
+Mancoon
+Mandy Manala
+Manes
+Manet
+Mangoo
+Manhattan Skyline
+Manheim|Morbid Manheim
+Manhunter
+Maniac
+Manifesto Jukebox
+Manii
+Manimalism|Taarenes Vaar
+Manitou
+Manna
+Mannerheim
+Manngard
+Mannhai
+Mansion
+Mantric
+Many Happy Returns
+Manzana
+Maple Cross
+Mara & the Inner Strangeness
+Mara Balls|Maria Elina Mattila
+Maranata
+Maraton
+March 15
+Marco Bernard
+Mare
+Marekvist
+Marella
+Marenne
+MARG
+Mari Klingen
+Mari Persen
+Mari Rantasila|Ritva Leena Mari Rantasila|Ritva Leena Rantasila
+Maria Arredondo|Maria Sødal Arredondo
+Maria Hänninen
+Maria Haukaas Mittet|Maria Haukaas Storeng
+Maria Mena|Maria Viktoria Mena
+Maria Solheim
+Marianas Rest
+Maribel
+Marija Babitzin
+Marilin
+Marion Raven|Marion Ravn|Marion Elise Ravn
+Marionetti
+Mariska & Pahat Sudet
+Maritta Kuula
+Marius Danielsen's Legend of Valley Doom
+Marius Müller
+Marius Müller's Funhouse|Funhouse
+Marius Samuelsen
+Marius Vold
+Marja Mattlar|Marja Helena Pispa|Marja Helena Mattlar
+Marjo Leinonen
+Marjo Leinonen & Viranomaiset
+Mark Steiner
+Mark Steiner & His Problems
+Marketing
+Markku Blomqvist
+Markku Laamanen
+Markku Lappalainen|Markku Juha Lappalainen
+Markku Suominen
+Marko Annala|Marko Kristian Annala
+Marko Haavisto
+Marko Haavisto & Poutahaukat|Poutahaukat
+Marko Paasikoski
+Marko Saaresto
+Markus Hirvonen|Marcus Hirvonen
+Markus Kaarlonen|Markus Captain Kaarlonen
+Markus Nordenstreng
+Markus Toivonen
+Markus Vanhala
+Markus Vuorinen
+Marquee Band
+Marras
+Marrasaika
+Marrasmaat
+Marrasmieli
+M.A.R.S.
+Marte Wulff
+Martin Diesen
+Martin Hagfors
+Martti Pokela|Martti Eliel Pokela
+Martti Saarinen
+Martti Servo
+Martti Servo & Napander
+Martti Syrjä|Martti Ilmari Syrjä
+Martti Vainaa & Sallitut aineet
+Mary Ann Hawkins
+Mary Me Young
+Maryland
+Marzi Nyman|Markus Nyman
+MÄSÄ
+Masa Mainds
+Masåva
+Masheena
+Masi Luoma ja Luojanluomat
+Maskinskog
+Masokismi
+Masquerade
+Massacre
+Massemord
+Masteriis
+Mastord
+Mat McNerney
+Matar
+Matchstick Sun
+Mathias Lillmåns|Vreth
+Mathias Nygård|Mathias D.G. Nygård|Mathias Dan Gustav Nygård
+Matka Maailman Ympäri
+Matomeri
+Matru-Zebu
+Matterhorn
+Matthau Mikojan|Matti Mikkonen
+Matti Inkinen
+Matti Järvinen
+Matti Jasu and the Close Encounters
+Matti Johannes Koivu
+Matti Juva
+Matti Kervinen
+Matti Nykänen|Matti Ensio Nykänen|Matti Ensio Paanala
+Matti Pellonpää ystävineen
+Matti Røssland|Ray Morten Røssland
+Matti Rag Paananen
+Matti Sakari
+Mattsson
+Maukka & Nahkatakit
+Maukka Perusjätkä|Mauri Airta
+Mausoleum Gate
+Mausoleum of Death
+Maustetytöt
+Maveth
+Max on the Rox
+MayBee
+Mayflower Madame
+Mayhem Punks
+Maze of Roots
+MC Pöly
+MC Raaka Pee
+Me Wokkivihannekset
+Mecalimb
+Medeia
+MedicateD
+Medieval Art
+Meduza|Hjerterått
+Meer|Ted Glen Extended
+Meets Guitar
+Megaraptor
+Mehazaer
+Meiju Enho|Meiju Paulina Enho
+Mekaaniset Kakut
+Melderskin
+Melena
+Mellakka
+Mellow Yellow
+Mellowmars
+MELO|Niko Katavainen
+Melrose
+Melt Motif
+Melvin McRae Band
+Memoira
+Memoremains
+Men of Courage
+Menneisyyden Vangit|Vicky ja Menneisyyden vangit
+Mennen Men
+Mensen
+Mental Transformation
+Menticide
+Merchants of Venus
+Mercury Circle
+Mercury Motors
+Merging Flare
+Meripioneerit
+Merries
+MERTA
+MesaVerde
+Mesmer
+Messengers
+Messerschmitt
+Messiah Paratroops
+Messier 16
+Metakka
+Metallileka
+Meteor Vortex
+Metusalem
+Mezzerschmitt
+Mi and L'au
+MIAU
+Michael Krohn|Micky Faust|Tom Trussel
+Michael McDonald
+Mickey and the Students
+Midget in the Sink
+Midnattsvrede
+Midnight Bullet
+Midnight Choir|Midnight Chior|The Midnight Choir
+Midnight Sun
+Mielenhäiriö
+Mierko
+Mieskuoro Huutajat
+Miettiin
+Miika Tenkula|Miika Juhana Tenkula|M. Steelgrave
+Mika Häkki|Mika Harri Kristian Häkki
+Mika Ikonen|Mica Ikonen|Mica
+Mika Karppinen
+Mika Luttinen
+Mika Rättö
+Mika Sundqvist|Yrjö Mikael Sundqvist
+Mika Tauriainen
+Mike Bell & The Belltones
+Mikhael Paskalev
+Mikill
+Mikki Kauste
+Mikko Alatalo|Miika Hämeenoja|Juhani Hämeenoja
+Mikko Härkin
+Mikko Herranen
+Mikko Joensuu
+Mikko Karmila|Mikko Karmilla|M. Karmila
+Mikko Kuustonen|Ari-Mikko Kuustonen
+Mikko Lankinen
+Mikko Leppilampi|Mikko Johannes Leppilampi
+Mikko Lindström
+Mikko Löytty
+Mikko Nevalainen
+Mikko Pohjola
+Mikko Saarelan Siivet
+Mikko Sipola
+Mikko Sirén
+Mikko Syrjä|Mikko Juhana Syrjä|Pantse Syrjä
+Mikko Torvisen Viihdeorkesteri
+Mikrokosmos
+Mikromidas
+Milesmore
+Miljoonaliiga
+Miljoonasade
+Millpond Moon
+Mimorium
+Min Kniv
+Minä ja Ville Ahonen
+Minas
+Mind of Doll
+MindGrinder
+Mindtech
+Minerva
+Minneriket
+Minniva
+Minor Majority
+Minotauri
+Minutian
+Minuutti Hulluuteen
+MÍO
+Mion's Hill
+Mira Luoti|Mira Anna Maria Luoti
+Mirel Wagner
+Miriam
+Mirka Rantanen
+Mirkhall|Battle
+Mirror of Haze
+Mirzadeh
+Misanthropenum
+Misantropical Painforest
+Misery Inc.
+Misotheist
+Mist Season
+Mistakes|Pave's Mistake|Pave's Mistakes
+Misterer
+MistGuide
+Mistralth
+Mistreat
+Mistur
+Misty Coast
+Misty Woods of Underworld
+Misvita
+Mithrandir
+Mitti Skritti
+Mjolne
+MKE
+MK's Marvellous Medicine
+Moddi|Pål Moddi Knutsen
+Modern Love
+Modernistit
+Modesty Blaise
+Mods
+MoE
+MoHa!
+Moillrock
+Moise
+Mojo Blues
+Mojo Waves
+MÖK
+Molde Volhal
+Molested
+Mongo Ninja
+Monograf
+Monolithic
+Monomen
+Monopot
+Monster Blomster
+Monstereo
+Monsteriser
+Monsternaut
+Monstrosity
+Montage
+Montasje
+Montée
+Monumentum
+Monzano
+Moog & Morkoonit
+Moog in Bändi
+Moog Konttinen|Mauri Ilmari Konttinen
+Moogetmoogs
+Moon Relay
+Moon Shot
+Mooncitadel|Empire of Tharaphita
+Moonfall
+Moonfrost|Moon Frost|Behemoth
+Moonkult
+Moonlight
+Moonlight Sorcery
+Moonrise
+Moonscape
+Moonshine Mojo
+Moonshiner
+Moonwagon
+Moottörin Jyrinä
+Mopot
+Moppi ja Aivokurkiaiset
+M.O.R.A.
+Moraš
+Morax
+Morbid Evils
+Morbid Savouring
+Mörbid Vomit
+Morbidity
+Morbific
+Morbikon
+Mord
+Mordicus
+Morgal
+Morgans|The Buttons|The Night Riders
+Mörgothrium
+Morgvir
+Morian
+Morild
+Mork
+Mörkekraft
+Morkner
+Mörkö
+Mormânt de Snagov
+Morningstar|Testator|Thor's Hammer
+Moron Police
+Morpheus
+Mors Subita
+Mortal Agony
+Mortal Love
+Mortem
+Mortemia
+Morten Abel|Morten Abend
+Morten Iversen|Morten Bergeton Iversen
+Morten Mølster
+Morten Skogstad|Mr. Morten Skogstad|Morten "Kenneth Odiin" Skogstad
+Morten Veland
+Mortiis|Mortiiis
+Mortualia
+Morty Black|Morten Skaget
+Moses Hazy
+moshimoshi|Moshi Moshi
+Motelli Skronkle
+Mother Goose
+Mother Susurrus
+Motorfinger
+Motorspandex
+Mount Mary
+Mount Washington
+Mouritz
+Mournful Lines
+Möyhy-Veikot
+Mr. Breathless|Marko Julkunen
+Mr. Crabman and The Seaweeds
+Mr. Mallorca
+Mt. Mélodie
+Mulm
+Multa
+Multimediakonsultit
+Multishiva
+Mummi Kutoo
+Mummypowder
+Mumrunner
+Mundanus Imperium|Nattefall
+Murder Hollow
+Murdershock
+Murena
+Murmansk
+Murnau's Playhouse
+Muska|Muska Babitzin
+Muspellsheim
+Musta Joutsen
+Musta Kappeli
+Musta Köksä
+Musta Kuu
+Musta Lammas
+Musta Lokakuu
+Musta Myytti
+Musta Paraati
+Musta Risti
+Musta Romanssi
+Musta Siunaus
+Musta Surma
+Musta valo
+Mustajoki
+Mustan Kuun Lapset
+Mustarinta
+Mustasuo
+Mustat Enkelit
+Mustat Saappaat
+Mustis|Øyvind Johan Mustaparta|Øyvind Mustaparta
+Mutant Blast
+Mutautu
+Muzzlewhite
+My Fate
+My Favourite Nemesis
+My First Band
+My Funeral
+My Midnight Creeps
+My Reflection
+My Shameful
+My Torments
+myGRAIN
+Myon
+Myrholt
+Myriads
+Myring
+Myrkgrav
+Myrkkykieli
+Myrkraverk
+Myrkskog
+Myrkviðr
+Myrkvidr
+Mysterizer
+Mystery Dudes
+Mysticum
+Mystification
+Mystons
+Mythopoeic Mind
+Mythos
+Nærvær|Naervaer
+Naboens Rockeband
+Nachash
+Nachtvrucht
+Nadir
+Nag
+Naildown|Acid Universe
+Nailed Coil
+Nailgunner
+Naked
+Naked Idol
+Nanshe Kult
+Napalm Ted
+Narghazar
+Narkolepsia
+Narqath
+Naryan
+Nasty Suicide
+Natas
+Nathr
+National Napalm Syndicate
+National Nightmare
+NATO
+Natsipaska
+Nattefrost
+Nattehimmel
+Nattesorg
+Nattfog
+Nattverd
+Nattvind
+Nattvindens Gråt
+Nauravat Nakit
+Nauta
+Nauticus
+Nautilus
+Navetta
+Navigators
+Nazca
+Nazi Death Camp
+Ne Luumäet
+Ne Luupojat Surf
+Neøv
+Nebular Mystic
+Necessary Intergalactic Cooperation
+NECOTOPSY
+Necro Angel
+Necro Death Darkness
+Necrobiosis
+Necrobutcher|Jørn Stubberud
+Necroforge
+Necrogrinder
+Necromancer
+Necromonarchia Daemonum
+Necropsy
+Necrospiritual|Catatonia
+Necrotic Ooze
+Necrotoxin
+Necrovomitör
+Nedgravd
+Needlepoint
+Neetzach
+Negativ
+Nekonomicon
+Nekrodelirium
+Nekrofile Barnehagetanter
+Nekrokrist SS
+Nekrokyrpä
+Nekromantheon
+Nekropolis
+Nekroverse
+Neljä Baritonia
+Neljä Ruusua|Talouskukkaro|4R
+Nelli Milan|Nelli Tapaninen
+Nemecic
+Nemesis
+Nemo
+Neograss
+Neon 2
+Nephilim's Howl
+Nephrite
+Nephritis
+Nerdee|Nerdie
+Nerlich
+Nerve End
+Netta Laurenne|Netta Dahlberg|Netta
+Netta Skog
+Nettlecarrier
+Neu Zaum
+Neumann
+Neuroottiset Pelimannit
+Neurotic Doom
+Neutron Hammer
+Nevergreen
+New Better Spring Band
+New Breed
+New Drama
+New Jordal Swingers|New Jordan Swingers|NJS
+New Maps of Hell
+New Rising Suns
+Nexorum
+Next Life
+Ni Liv|Bygdabilly Band
+Nicepappi
+Nick Gore
+Nickels & Dimes
+Niclas Etelävuori
+Nico Hartonen
+Nicolas Pablo Muñoz
+Nicole
+Nicumo
+Nidhogg
+Nidhoggr
+Nidingr
+Niekku
+Niflhel
+Nifrost
+Night After
+Night Must Fall
+Night Nurse
+Night Shall Drape Us
+Nightfox
+Nightriders
+Nightside
+Nightstryke
+Nihil Mortum|Black Devour
+Niilin Jalokivi
+Niilo Sevänen
+Nikkeby Lufthavn
+Niko Hurme
+Nikolai Hængsle|Nikolai Hængsle Eilertsen|Nikolai Eilertsen
+Nikolo Kotzev|Nikolo Spassov Kotzev|Nikolo Kotzev's
+Nils K. Rue|Nils Gunleik Kvåle Rue
+Nimbus
+Nimetön
+Nimetön Hauta
+Nina
+Nine Lives
+Nipe Nyrén Kvartett
+Nirre
+NiteRain
+Nithe
+Nitrist
+Nitroforce 9
+Nitrospit
+Nitte Valo
+Nix & the Nothings
+No Hero
+No Man's Band
+No Shame
+Nobodies
+Nobody
+Noctis Terrores
+Nocturn
+Nocturnal Arts
+Nocturnal Breed
+Nocturnal Feast
+Nocturnal Winds
+Nodian
+Noen Hater Oss
+Noenum
+Nofield
+Noidankehä
+Nôidva
+Noise Waste
+Noitalinna Huraa!
+Noitapastori
+Noitasapatti
+Noitavalkea
+Noituma
+Nolla
+Nolla Nolla Nolla|000 .
+Nolo & Rähjä
+Nomicon
+Noora Louhimo
+Nordavind
+Nordgarden|Terje Nordgarden
+Nordic Twilight
+Nordishavet
+Nordjevel
+Nordvrede
+Norgez Bank
+Norma Sass|Enorma Sass
+Norns
+Noroses
+Norrhem
+Norsk Råkk
+Norske Gutter
+North Zemial|Zemial|Lord Zemial
+NorthBorne
+Northern Damnation
+Northern Discipline
+Northern Genocide
+Northern Incarnation
+Northern Tribe
+Northvoid
+Norwegian Evil
+Norwegian Recycling
+Nosdrama
+Nothingface
+Notodden Blues Band|Notodden Blues Band & Torild Sivertsen
+Notörious
+Noumena
+Nousukausi
+Nova
+Novembersoundsbetter
+Now We've Got Members
+Nowen
+Nox Ultima
+Noxagt
+NRI|Norsk Rock Invasjon
+Nukketeatteri
+Null$katte$nylterne|Null$katte
+Number Seven
+Number Seven Deli
+Numento
+Numinous
+Nummiranta & Takahahmot
+Nunfuckritual
+Nuoret Marttyyrit
+Nuoret Sankarit
+Nuoret Vihaiset Miehet
+Nykteria
+Nylon 66'ers
+Nylon Beat
+NYOS
+Nypykät
+Nyresvikt
+Nyrkkitappelu
+O
+O M N I
+Oak
+Oakland Rain
+Oakmord
+Oath
+Oath of Cirion
+Obcasus
+Oberon
+Oberst
+Obfuscation|Obscene
+Obligaatiot
+Obliteration
+Oblivion Gate
+Obnoxious Youth
+Obruthion
+Obscenum
+Obscurant
+Obscure
+Obscure Burial
+Obscurus
+Obseqvies|Obsequies
+Obtained Enslavement|Obtainted Enslavement
+Occasional Dreams
+Occult Astral
+Ocean Dark
+Ocean of Lotion
+Oceanhoarse
+Oceans Apart
+Oceanwake
+Oceill
+Ochre Room
+OctaThorn|Ignis Fatuus
+Octavia Sperati|Octavia
+October Falls
+Octohawk
+Octoploid
+Octopus
+Octopus Syng
+Odd|Odd Nordheim
+Odd Nordstoga|Odd Norstoga
+Odd René Andersen|René Andersen
+Oddarrang
+Oddland
+Oddtomatic
+Ode in Black
+Odio Deus
+Odiosior
+Odious Devotion
+Odium
+OfDoom
+Office Building
+Ofghost|File of Ghosts
+Oheisvasara
+Ohmwork
+O.J. Kivi
+Okkultokrati
+Oksennus
+Ola Buan Øien
+Ola Buan Øien & Vise Menn
+Ola Fløttum|Fløttum|Flottum
+Ola Uteligger
+Olaf Olsen
+Olav Bergene
+Olav Risan
+Olav Stedje
+Olav Tofte
+Old Funeral
+Old Gods of Asgard
+Old Man's Child
+Old Sorcery
+Ole Børud
+Ole Bjerkebakke
+Ole Devil & the Spirit Chasers
+Ole Evenrud|Evenrude|Ole Jacob Evenrud
+Ole I'Dole
+Ole Ivars
+Ole Olsen Trio
+Ole Petter Andreassen|O.P|Ollis Andreassen
+Ole Teigen
+Ole Øvstedal
+Olio Tähtien Takana
+Oliver Hohlbrugger
+Olli Helenius
+Olli Herman|Olli Herman Kosunen|H. Olliver Twisted
+Olli Lindholm|Olli Ilari Lindholm
+Olli-Pekka Laine|Oppu Laine|Olli-Pekka Mikael Laine
+Olli Tukiainen
+Olli Vänskä|Olli Yrjö Antero Vänskä
+Olotila
+Olympos Mons
+Omaisuusvahinko
+Omar Østli
+Omega
+Omegashift
+Omegathrum Moon
+Ominous
+Omit
+Omnipotence
+Omnivortex
+Omnus
+Ompakara
+On Volcano
+Once Awake
+Ondfødt
+Ondrim
+One Desire
+One Hidden Frame
+One Morning Left
+One Tail, One Head
+Onkalo
+OnklP & De Fjerne Slektningene
+Onségen Ensemble
+Onward
+Ook
+Opacity
+Operio|Opera
+Opium
+Opium Warlords
+Oppression
+Oppressive Melancholy
+Opus Forgotten
+Opus Symbiosis
+Opus X
+Ora the Molecule
+Orange Club
+Orango
+Orbiter
+ORBO & The Longshots
+Orcustus
+Order
+Order of Nosferat
+Order of the Living
+Order of the White Hand
+Ordinance
+Ordog
+Orfeus
+Orfvs
+Organ Grinder
+Oriental Sunshine
+Orion Nightfall
+Orions Belte
+Oriveden kenkätehdas|Mauri Antero Numminen
+Orjatalvi
+Orkan
+Orlok
+Ormabol
+Ormskrik
+Orne
+Orrenmaa Band
+Orvokki|Orvokki Oittila
+Oskaal
+Oslo Børs
+Oslo Ess
+Osmic
+Osmo & the Osmonts
+Osmo's Cosmos
+Osola
+Ossicles
+O.S.S.Y
+Otorten
+Otos-77
+Ottar "Big Hand" Johansen
+Otto Eskelinen
+Otto Grundström|Otto Pekka Grundström
+Otu
+Oulu Space Jam Collective
+Out of Babylon
+Out of Tune
+Outi Terho
+Outlasted
+Outo Elämä
+Ov Hell
+OvDeth
+Ove Thue
+Overdose
+Overhead
+Overlagt Drap
+Owane|Øyvind Owane Pedersen
+[ówt krì]
+OX|Samer el Nahhal|Samer Elnahhal
+Ozone Player
+Ozul
+Pää Kii
+Pääesiintyjät
+Pääkallo
+Pääkköset
+Paal Flaata|Pål Flåta
+Paal Nilssen-Love
+Paara
+Päät
+Paavo ja Zephyr|Zephyr
+Paavo Lötjönen
+Paavoharju
+Pablo Seppä|Pablo|Veli-Pekka Seppä
+Paganus
+Pagefire
+Paha Kaksonen
+Pahaa Verta
+Pain Confessor
+Painajainen
+Painflow
+Painted Romans
+Paisaunt
+Päistikka
+Päivänsäde
+Päivi Selo|Päivi Virkkunen
+Pakeni
+Pale Forest
+Pale Saarinen|Pauli Saarinen
+Palesloth
+Palor
+Panic I.C.
+Pånnivågn
+Panorama
+Panssarijuna
+Panssarituho
+Pantheon I
+Pantheon of Blood
+Panzerkvlt
+Panzerpappa
+PanzerPapper
+Papa Slide Band
+Pappas Eget Band
+Papu ja Pojat
+Para
+Paracrona
+Parade of Souls
+Paradigma
+Paradise Oskar
+Parakletos
+Parasite City
+Paraxism
+Pariisin Kevät
+Parish Road
+Parlamentarisk Sodomi
+Parsley
+Partakrist
+Pasa
+Pasi Kauppinen
+Pasi Koskinen
+Pasi "Paukku" Jääskeläinen
+Pasi Rantanen
+Pasin Liiga
+Paska
+Passionworks
+Past Glories
+Pastori Pohjalainen & Defiers
+Pate Mustajärvi|Pauli Antero Mustajärvi|Pauli Mustajärvi
+Patrick Linman
+Patrik Kvalvik Svendsen
+Patrik Mennander
+Paul Oxley's Unit
+Paula Koivuniemi|Paula Kristiina Koivuniemi|Paula Kristiina Lehti
+Pauli Hanhiniemen Perunateatteri
+Pauli Hanhiniemi|Pauli Aatos Hanhiniemi
+Pauli Hanhiniemi ja Testivoittaja
+Pauli Rantasalmi
+Pauli Räsänen
+Pave Maijanen|Pekka Juhani Maijanen|Paavo Maijanen
+Pawnshop
+Pax Americana
+Pax Romana
+Paynbird
+Pearly Drops
+Peccatum
+Pecu Cinnari|Pekka Vesa Kinnunen
+Pedestrian's Motor
+Pedro's Heavy Gentlemen|Pedro's Heavy Gentleman
+Peer Günt
+pehmoaino|Aino Morko|Aino Asta Marjatta Morko
+Pekka Heino
+Pekka Helin
+Pekka ja Susi
+Pekka Kasari|Veli Pekka Kasari
+Pekka Laine
+Pekka Laukkarinen|Pekka Oskari Laukkarinen
+Pekka Loukiala
+Pekka Myllykoski|Pekka Johannes Myllykoski
+Pekka Pohjola|Jussi Pekka Pohjola
+Pekka Pohjola Group
+Pekka Ruuska|Pekka Juhani Ruuska
+Pekka Streng|Pekka Valter Mattias Streng
+Pekka Tegelman
+Pekka Tiilikainen
+Pekko Käppi
+PELbO
+Pelko
+Pelle Miljoona|Petri Samuli Tiili
+Pelle Miljoona & 1980
+Pelle Miljoona & Linnunlaulu
+Pelle Miljoona & N.U.S.
+Pelle Miljoona & Rockers
+Pelle Miljoona Band
+Pelle Miljoona Oy
+Pelle Miljoona Unabomber!
+Pelle Miljoona United
+Pelle Parafins Bøljeband
+Pelle Parafins Missing Link
+Peltz
+Pen Lee
+Pendelirium
+Penitent
+Pennies by the Pound
+Penniless|Penniless People of Bulgaria
+Pepe Ahlqvist H.A.R.P.
+Pepe & Paradise|Pepe Willberg & Paradise
+Pepe Laaksonen|Pertti Juhani Laaksonen|Pertti Laaksonen
+Pépé Le Moko
+Pepe Willberg|Toivo Pertti Uolevi Willberg|Pertti Willberg
+Per Bergersen
+Per Granberg|Per Elvis Granberg
+Per Kristian Ottestad
+Per Øystein Sørensen
+Perdition Hearse
+Perdition Winds
+Perfect Crime
+Perihelion Ship
+Perished
+Perisynti
+Perkele
+Perpetual Rage
+Pertsa ja Väärä Osoite
+Pertti Metsärinteen yhtye
+Perttu Kivilaakso
+Pervogoat
+Pest
+Pestiferous
+Pestigore
+Pestilent Hex
+Pestilent Scars
+Pete Johansen
+Pete Parkkonen|Pete Eemeli Parkkonen
+Pete Sandberg
+Petja Turunen
+Petra|Petra Gargano|Petra Mauria
+Petri & Pettersson Brass
+Petri Kautto
+Petri Lindroos|Pete Lindroos
+Petri Munck|Petri Erik Munck
+Petri Pettersson|Ilkka Pettersson|Ilkka "Petri" Pettersson
+Petri Tiili|Petri Samuli Tiili
+Petter Baarli
+Petter Carlsen
+Petter Pogo
+Petteri Tolonen
+Petterssonit
+Phaedra|Ingvild Langgård
+Phallosopher
+Phantasmal
+Phantom 409
+Phantom Fire
+Phantom Leaf
+Pharaoh Overlord
+Phase Machine
+Philco Fiction
+Phlegein
+Phlegethon
+Phô
+Phobia
+Phoenix Effect
+Phoenix Rizing
+Pia Isa
+Pica Fierce
+Picidae
+Pietarin Spektaakkeli
+Pihasoittajat
+Pihka ja Myrsky
+Pikku Kukka
+Pikku-Orava
+Piledriver
+Pilemil
+Pillars of Crucifixion
+Pillupuhelin
+PIM
+Pimentola
+Pimeydentuoja
+Pimeys
+Pin Ups|The Pin Ups
+Pinja Hanski|Pinja Rautio
+Pink Dirt
+Pintandwefall|Pint and We Fall
+Pioneers
+Pipedream
+Pirate Love
+Pirulainen
+Pirunkultti
+Pish
+Piski
+PistePiste
+Pixie Ninja
+PK Keränen|P-K Keränen|Hannu Keränen
+Plague upon the Living
+Plague Vessel
+Plaguebreather
+Plaguebreeder
+Plain Ride
+Plan E
+Planeetta 9
+Planistry
+Plasma
+Plastic Tears
+Plastic Tones
+Play Girls Magazine
+Playboys
+Pleasure
+Plog
+Plum
+Plumbo
+Plunder
+Plutonium 74
+Pnakotic Fragments
+Pnakotic Vision
+Pod
+Podcasts
+Poetica
+Pogo Pops
+Pohakka
+Pohjannaula|Pohjanaula
+Pohjasakka
+Pohjoinen
+Pohjoinen Kuri
+Poison Face
+Pojat
+Pokal
+Polite Force
+Pöllöt
+Polyfrenetics
+Polymoon
+Pom Poko
+Pompel & the Pilts
+Poni
+Pooma
+Poor Bambi
+Poor Fellas
+Poor Rich Ones
+Popeda
+Popedan Ajajat
+Popol Ace|Popol Vuh
+Porcelain Moon
+Poropetra
+Porto Geese
+Portrait of David
+Positive Negative
+Possible Space
+POST
+Posterboys
+Postgirobygget
+Posthum
+Posthuman Code
+Poverty Bar
+Poverty Stinks|Powerty Stinks
+Pow Pow
+Power Surge
+Powerdong
+Praise the Sun
+Prayer
+Prepple Houmb|P. Houmb & Morten. Abel
+Pressure Points
+Prest
+Prestige
+Prevalent Resistance
+Prima Vera
+Prima Vista
+Primary Delusion
+Prime Mover
+Pristine|Pristine (NO)
+Private Line
+Pro Fide
+Problems?
+Procosmian Fannyfiddlers
+Profane Congregation
+Profane Omen
+Profeetta
+Professor Pez
+Professor Tip Top
+Professori Heikkerö
+Profetus
+Profezia
+Progeland
+Progeny of Sun
+Program 81|Program 82
+Project|PPRY
+Project Silence
+Promethean
+Pronssinen Pokaali
+Prophet|FragileHollow
+Proscription
+Proselytism
+Protected Illusion
+Protesti
+Prucel
+Prudence
+PS.
+Psudoku
+Psy Coma|Amund Svensson|Pzy-Clone
+Psychedelic Suns
+Psychema
+Psychoplasma
+Psykdom
+Psykisk Terror
+Psykoosi
+Psyyke
+Publiners
+Puhelinkoppi
+Puhelinseksi
+Puiset heilat
+Pujus of Jukra
+Puk
+Pulpital Corpse Tower
+Pulverhund
+Punaiset Messiaat
+PunaTerrori
+Punishment Park
+Punk Lurex OK
+Puoli yhdeksän uutiset
+Puolikuu
+Puolustusvoimien Varusmiessoittokunta|Varusmiessoittokunta|PVVMSK
+Pupsi|Toni Patanen
+Pure Evil
+Purgatör
+Purified in Blood
+Purity
+Purple Skies
+Purple-X
+Purtenance
+Purtenance Avulsion
+Pussies
+Putrefaction
+Putrid
+Putrid Defecation
+Puujumalat
+Puumaja
+PVC
+Pyhä Kuolema
+Pyhäkoulu
+Pyhät Nuket|Holy Dolls|The Holy Dolls
+Pylon
+Pymlico
+Pyromaniac
+Pyrotoxic
+Pystyyn Kuolleet Hipit
+Pyuria
+Q. Stone
+Quadrivium
+Quietus
+Qumma Connection
+Qwälen
+Ræva Rockers
+Raaka-Aine
+Raaka-Arska
+Raaka-Arska & Rengasraudat
+Raani
+Raate
+Rabbit Cult|Saruru
+Racer
+Radiance
+Radiant Frequency
+Radien
+Radio 9
+Radio Supernova
+Radiofantomene
+Radiofiskars Orchestra|RFO|Radio Fiskars Orchestra
+Radiopuhelimet
+Radux
+Raffe Leppänen
+Raga Rockers
+Rågbröder
+Rage My Bitch
+Ragnhild og
+Rahu
+Räime
+Rain
+Rain Diary
+Rain of Acid
+Rain of Terror
+Rainarea
+Rainbowlicker|Rainbow Licker
+Raine Salo
+Rainio Bros.
+Raivopäät
+Rajalla
+Räjäyttäjät
+Rakkauden Soturit
+Rakkaus
+Rale Koivisto|Rauli Koivisto
+Ram-Zet
+Rambambula
+Ramblers|The Ramblers
+Rambling Boys
+Rammsund
+Ramona's Tea Party
+Rancho Relaxo
+Random Seizure
+Ranger
+Rapid
+Rapture
+Raskasta Joulua
+Rasmus Roimela
+Rat Boogie
+Rat Lord
+Rats Will Feast
+Ratsia
+Rattlers
+Rättö ja Lehtisalo
+Rattus
+Rauli Badding Somerjoki|Rauli Aarre Tapani Somerjoki|Rauli Somerjoki
+Rauni
+Rauniot
+Rauta
+Rautarutto
+Rautavaris
+Ravage Ritual
+Raven|Ravn
+Raven Lord
+Ravencrown
+Ravendusk
+Ravenia
+Ravenstorm
+Raw Impact
+Rawage
+Raygun
+Raymond I. Rohonyi|Raymond Istvan Rohonyi
+Razika|razfika
+Razorbats
+Re-Armed
+Reach the Moon
+Reagan
+Real Ones
+Rebekka Holi
+Rebekka Karijord|Rebekka
+Rebels Revenge
+Recently Added
+Recitations
+Reckless Love
+Rectum
+Red Backlights Are On
+Red Cabaret
+Red Eleven
+Red Harvest
+Red Moon Architect
+Red Mountains
+Redclouds
+Redhill Rats
+Reds
+Refallen
+Reflections in Cosmo
+Reflex
+Reflexion
+Refusal
+Regere Sinister
+Regina
+Regn
+Rehtorit
+Rehupiikles
+Reidh
+Reindeer Kalashnikov
+Rejected
+Rektor
+RelaxTrio
+Relentless
+Relentless Aggression
+Remington super 60
+Remu Aaltonen|Remu|Henry Olavi Aaltonen
+Remu and His All Stars
+Remyl
+renate/cordate
+Rendezvous Point
+Renegade Angel
+Reprisal Scars
+Reptilian
+Repulsive Aggression
+Requiem
+Resept
+Resirkulert
+Rest of My Life
+Øresus|Oresus
+Ret Marut
+Retaliation
+Retaliatory Measures
+Retkibanaani
+Retrogression
+Return
+Revehiet
+Reveries End
+Revival Hymns
+Revolution Renaissance
+Revolver
+Revolver Avenue
+Revulsion
+Rex Rudi
+Rexi
+Rhys Marsh
+Ribozyme
+Ricochets
+Ride for Revenge
+Ridere Deus
+Rienaus
+Rietas
+Riff Raff
+Rifftera
+Rifles at Recess
+RIFU
+Rigid Horns
+Riipinen & Suomen Ääni
+Riippakivi
+Riistetyt
+Riitaoja
+Riitasointu
+Riivattu kissa
+Riivaus
+Riki Sorsa|Esko Richard Sorsa|Esko Sorsa
+Riksrevisjonen
+Riku Aarnio
+Rin Tin Tin
+Ring Van Möbius
+Rioghan
+Riot|Rio
+Rioter
+Riots|Goldcrush
+Rippikoulu
+Ripsipiirakka
+Ristinolla
+Risto
+Risto Hovi
+Rites of Regress
+Ritual Death
+Ritual Mist
+Ritualistic Evisceration
+Ritus de Cruor
+Riukupastori!
+Riutta
+Rivendell
+River String Lizards
+Riverdog Samson
+Rivette
+Rivologi
+Ørjan Stedjeberg
+Ørkenkjøtt
+Road
+Road Crew
+Roadkill|Damage Case
+Roadog
+Robert Burås
+Robert Ensio Niemistö
+Robert Post
+Robin|Esa Kari Simonen|Esa Simonen
+Robin Wikman
+RobinCosmos
+Rock-Jerry|Kaj Alvar Järnström|Jerry
+Rock Ola|Olli Pihlajamaa|Ola Pihlajamaa
+Rock-Ola & The Freewheelers
+Rock Siltanen Group
+RockAll
+Rockatansky
+Rockebandet Ændal
+Rockettothesky
+Rockin da North
+Rock'n'Roll Band|Rock 'n' Roll Band
+Rockressio
+Rocky Kramer
+Roctum
+Rodent Epoch|From the North
+Roger Græsberg & Foreningen
+Roger Rasmussen
+Rohto
+Rokets
+Rolf Graf
+Rolf Pilve
+Rollovers
+Romskip
+Rongeur
+Roni Martin & Jukka Orma Tanssiinkutsu
+Ronni Le Tekrø|Rolf Aagrim Tekroe
+Ronnie Österberg
+Ronnie Starr
+Ronny Pøbel
+Ronny Thorsen|R. Thorsen
+Ronya
+Room 100
+Roope Latvala|Roope Ukk Latvala|Roope Juhani Latvala
+ROOXX
+Rosa Faenskap
+Rose Heaven
+Rossman
+Rotlaus
+Rotör
+Rotox
+Rotten Moon
+Rotten River Blues Band
+Rottendawn
+rotwurm
+Rough Trade
+RoutaSielu
+Roving Sam
+Roy Gabriel
+Roy Khan|Roy Kahn|Roy Sætre Khantatat
+Royal Sorrow
+Royals
+RTPN
+Ruaste
+Ruben Dawnson
+Rubik
+Rückwater
+Rudi
+Rudi Golimo
+Rue of A-dam
+Ruho
+Ruin
+Ruinside
+Ruissalo Amping
+RULE OF TWO
+Rumble in Rhodos
+Runa de Luna
+Rune Arnesen
+Rune Grønn
+Rune Walle
+Runhild Gammelsæter
+RunQ
+Ruoto
+Ruotomieli
+Ruphus
+Rûr
+Russian Love
+Rust
+Rust n' Rage
+Rutonkantaja
+Rutto
+Ruttokorppi
+Ruttokosmos
+Ruumiinavaus
+Ruun
+Rymäkkä
+Rytmihäiriö
+Søt Hævn
+S-Tool
+SA-INT|Insaint
+Saara Suvanto
+Saaret
+Saaste
+Saattue
+Sabotør
+Sabotaasi
+Sabotanic Garden
+Sacellum Luciferi
+Sacerdos Ebrius
+Sacred Crucifix
+Sacrificium Carmen
+Sacrilegeous|Sacrilegeous Excrement
+Sacrilegious Impalement
+Sad Parade
+Sadetanssi
+Sadistic Drive
+Sadistik Forest
+Sadochrist
+Saft
+Sage Malone
+Sahg
+Saigon
+Saijaa Saijaa
+Saimaa|Saimaa-yhtye
+Saint Karloff
+Sairaat Mielet
+Sairio Shoreline Pathway
+Sakari Kuosmanen|Saku|Sakari Jyrki Kuosmanen
+Sakari Löytty
+Saksa Brothers
+Sakset
+Sala-Arhimo
+Salaiva
+Salaliitto
+Saligia
+Salla Flinkman
+Salmela Komitea
+Salomon
+Saltsower
+Salvatore
+Sam Huber
+Samae Koskinen
+Sambandet
+Samettivallankumous
+Sami Anttila
+Sami Hinkka|Sami Tapio Hinkka
+Sami Hurmerinta
+Sami Jokinen
+Sami Kujala
+Sami Kukka
+Sami Kukka & Pöly
+Sami Kukkohovi
+Sami Pitkämö|Sami Petteri Pitkämö
+Sami Uusitalo|Tundra|Sami Antero Uusitalo
+Sami Wolking
+Sami Yaffa|Sami Lauri Takamaeki|Sami Lauri Takamäki
+Sami Yli-Sirniö
+Sammal
+Sammale
+Sammas
+Sammas' Equinox
+Sammontakojat
+Sammuneet Katulyhdyt
+Sammy Babitzin|Aleksandr Babitzin|Alexandr Babitzin
+Samoth|Zamoth|Tomas Haugen
+Sampsa Astala
+Samuli Edelmann|Samuli Edelman|Samuli Casimir Edelmann
+Samuli Laiho
+Samuli Ponsimaa|Örmy
+Samuli Putro|Samuli Tapani Putro
+Samvirkelaget
+Sancnity
+Sanctimonious
+Sančuari
+Sanderfinger
+Sandman
+Sani|Saija Marjatta Aartela|Saija Aartela
+Sanktio
+Sanna ja lapset
+Santa Cruz
+Santa Lucia
+Santeri Kallio|Sande Kallio|Santeri Kyösti Kallio
+Santeri Kinnunen|Santeri Karl-Henrik Kinnunen
+Santhyricorion
+Sapata
+Sapattivuosi
+Sara
+Sarajah
+SaraLee|Restless
+Saraste
+Sarastus
+Sarath
+Sarcofagus|Sarcofagus Ltd
+Sargassus
+Sarke
+Sarkom
+Särkyneet
+SAROF
+Sarpedon
+Sarvekas
+Sarvipuutarha
+Sassybeat
+Sata lasta
+Satan & Kjartan
+Satanael
+Satanic Evil
+Satanic North
+Satanic Torment
+Satanist Terrorist
+Satan's Fall
+Satellite Stories
+Satin|Tom Satin
+Sätkynukke
+Satra
+Saturday Cowboys
+Saturnian Mist
+Saturnist
+Satyr|S. Wongraven|Sigurd Wongraven
+Saunabadh
+Sauropod
+SauruXet
+Sauvan Sankari
+Sâver
+Savn
+Sawhill Sacrifice
+Scandinavian Music Group|SMG
+Scapa Flow
+Scarecrow
+Scarecrow's Shadow
+Scariot
+Scarlet Youth
+Scars of Solitude
+Scenery Channel
+Scent of Flesh
+Sceptical Schizo
+Sceptrum Mortiferum
+Schaliach
+Schtöggminator
+Schweinhund
+Scorngrain|Scorngain
+Scourge Lair
+Scratch
+Scum
+Scumripper
+Scythe of Sorrow
+Scythrow
+Se
+Se, josta ei puhuta
+Se Lusiferin Kannel
+Sear
+Searing Meadow
+Second-Hand Apes
+Secret Mission
+Seer of Ages
+Sehr Schnell
+Seigmen|Seigmenn
+Seitsemäs Maailma
+Sekasorto
+Seksihullut
+Sekunda
+Selfish
+Seli Seli
+Selkkaus
+Selvhat
+Selvmord
+Seminaarinmäen mieslaulajat|Semmarit
+Semtex
+Senjahopen
+Senni Eskelinen
+Senseless Genocide
+Sensuuri
+Sepi Kumpulainen|Seppo Kumpulainen
+Seppo Lampela
+Seppo Närhi
+Seppo Paakkunainen|Paroni Paakkunainen
+Seppo Sillanpää
+Seppo Tammilehto
+Sepulcher
+Sepulchral Aura
+Sepulchral Curse
+Seraphiel
+Seremonia
+Serena-Maneesh
+Sergeant Petter|Petter Folkedal
+Sergei
+Serpent Ascending
+Serpent Warning
+Serpentes
+Serpentfyre
+Serpico
+Session
+Sethery
+Sethian
+Seven
+Seven Impale
+Sewer Altar
+S.E.X.|Neumann, Jussi, Pepe, Jippo
+Sex Judas feat. Ricky
+Sex Magick Wizards
+SFX
+SG.7
+Shaarimoth
+Shade Empire
+Shade of Sorrow
+Shadecrown
+Shades of Deep Water
+Shades of Nowhere
+Shadow Cut
+Shadow of Desolation
+Shadow Season
+Shadowplay
+Shadow's Mortuary
+Shadows Of Sunset
+shakabrah!
+Shake
+Shakma
+Shaman Elephant
+Shaman Ritual
+Shamblemaths
+ShamRain|Sham Rain
+Sharks & Whales
+Sharma
+Sharpeville
+Shatargat
+She Said Destroy
+Shear
+shedfromthebody|Shed From The Body
+Sheidi
+Shellyz Raven
+Shenanigans
+Shepherds Crook
+Shevils
+Shi No Numa
+Shikoswe
+Shining|Shining (Norway)|Shining [NOR]
+Shiraz Lane
+Shirleys Temple
+Shit City
+Shitter Limited
+Shock Tilt
+Shöcking Blü
+Shogun Kunitoki
+Shoot the Breeze
+Shot at Dawn
+Shotgun Rodeo
+Shotgun Whalers
+S.H.O.U.T
+Sibbe fra Sandnes|Sibbe
+Siberia
+SIBIIR
+Sibis Big Band
+Sick Urge
+Sickness
+Sidewalk Mafia
+Sidi & Hermottomat|Sidi & Hervottomat
+Sie Gubba
+Sieluhaaska
+Sielun Veljet
+Sielunvihollinen
+SIG
+Sigh & Explode
+Sightless|Withered Garden|Halls of Mandos
+Sigir
+Sigtyr
+Sigvart Dagsland
+Siinai
+Siiri Nordin|Siiri Aurora Nordin
+Sika
+Silence the Foe
+Silene
+Silent Majority
+Silent Millenia
+Silent Scream
+Silent Vanquish
+Silent Voices
+Silentium|SILENTIVM
+Silhuetit
+Silje Wergeland
+Silmäosasto
+Silmät
+Silmienvaihtajat
+Silu Seppälä|Antti Juhani Seppälä
+Silver
+Silver Bullet
+Silver End
+Silver Lining
+Silver Monochrome
+Silver Street
+Simen Hestnæs|Vortex
+Simo Frangén|Simo Juhani Frangén
+Simo Santapukki|Sipe Santapukki|Simo Johannes Santapukki
+Simone Larsen|Simone Eriksrud|Simone
+Simplefixty
+Sinamore|Halflife|H/L
+Sinergy
+Sinisthra
+Sink
+sinKing
+Sinsen
+Sir Elwood Duo
+Sir Elwoodin hiljaiset värit
+Sirakh|Siirappi
+Siri Gjære
+Sirius Sextet
+Sisare
+Siskot
+Sissy Spacek
+Sissy Wish
+Siste Dagers Helvete
+Sister
+Sister Flo
+Sister Rain
+Sister Sonny
+Siv Jakobsen
+Sivert Høyem & The Volunteers
+Siviilimurha|Siviil Imurha
+Sjølmord
+Sjodogg
+Sjuende Far I Huset
+SKADA
+Skädäm
+Skadefro
+Skadi's Evernight|Utuk Xul
+Skambankt
+Skanksters
+Skanky|Samuel Slay Dalheim
+Skaur
+Skein
+Skeletal
+Skidipops
+Skigis
+Skinjobs
+Skirmish
+Skitliv
+Skitne kroner
+Skjit-Lars
+Skoll
+Skrekk & Guro
+Skreppers|The Skreppers
+Skrymer
+Skuggeheim|Grimnisse
+Skuld
+Sküll
+Skulldemon
+Skulmagot
+Skumring
+Sky Dee and The Demons
+Sky of Forever
+SKYCRY
+Skygge
+Skyjoggers
+Skyward
+Sløtface|Slutface
+Slack Bird
+Slagmaur
+Slaughterhead
+Slave Hands
+Slavia
+Sleep of Monsters
+Sleeping in Seattle
+Sleepwellers
+Sleepy Sleepers|Sliipparit
+Slegest
+Slipping Stitches
+Sliteneliten
+Slogstorm
+Slomosa
+Slow Fall
+Slow Stepper
+Slowenya
+Slug Lord
+Slug Mammoth
+Slugathor
+Slumber Lord
+Slumgudgeon
+Slut Machine
+Smack
+Smackbound
+Smak
+Smalhans
+Small Affairs
+Smalltime Players
+Smoke Mohawk
+Smokin' Aces
+Snøskred
+Snakebearer
+Snakegod
+Sniper
+Snöras
+Snow White's Poison Bite
+SnowFall
+Snowmen
+Snuff
+Snuff Rider
+So Called Plan
+So Much Hate
+Sobre Todo Nombre
+Sobril
+Soft Power
+Sokea Piste
+Sokeus
+Sol Heilo|Solveig Heilo
+Sola Jonsen|Hans Olav Johnsen|Hans Olav Sola Johnsen
+Solacide
+Solaris
+Sole Remedy
+Solefald
+Solitaire
+Solium XI
+Solothus
+Solus
+Solution 13
+Somber Winds
+Sombering Sail
+Sombre Figures
+Somebody's Darling
+Something's at the Sky
+Somme
+Sonic Bandits
+Sonic Debris
+Sonic Poison
+Sonic Torture
+Sonic Visions
+Sons of Aeon
+Sons of Angels
+Sons of Kings
+Sonus Corona
+Sorboses
+Sorg
+Sorgen
+Sorgsvart
+Sorrowhearts
+Sort Storm
+Sorto
+SOS
+Sotahuuto
+Sotajumala
+Sotatila
+Soul Incursion
+Soul Shine Society
+Soul Tattoo
+Soulcage
+Soulcrux
+Soulfallen|Blacksmith
+Soulgrind
+Soulhavoc
+SoulHealer
+Soulrelic
+Souls
+Souls of Tide
+Soulset
+Soulstab
+Sound the Bell!
+Soup
+Source of Tide
+Sovereign
+Span
+Spectral Haze
+Spede Pasanen|Pertti Olavi Pasanen|Pertti Pasanen
+Speedtrap
+Spell Hammer
+Spell of Torment
+Sperm Angel
+Sphere|Sphere (NO)
+Spidergawd|Supergawd
+Spiders
+Spielbergs
+Spiha
+Spiral Architect
+Spiral Shades
+Spirit Disease
+Spirit of the Forest
+Spirits of the Dead
+Spiritual Holocaust
+Spiritual Impurity
+Spiritus Mortis
+Spiritwood
+Spit
+Spitfire
+Spookshow Inc.
+Sportswear
+Spotless Souls
+Sprague Dawley
+SPRGM|Spurgum
+Spurgux Puliz
+Spürma
+Spurv
+Spy i Satans Dass
+ssSHEENSss
+ssSHhh
+St. Mucus
+St. Petersaari
+St. Thomas
+Støv
+Staal
+Stabat Mater
+Stabber
+Staer
+Stage Dolls
+Stagedive Suicide
+Stahlhelm
+Stain Monsters
+Stala
+Stala & SO.
+Stalin
+Stalingrad Cowgirls
+Stålmenn
+Stalwart
+Standard Human Experience
+Standing Ovation
+Staota
+Star of Ash|STAROFASH
+Starboard
+Starcave|Star Cave
+Starflower
+Stargazer
+Stargazery
+Stars as Lights
+State of Us
+Statue
+Status Abnormis
+Status Minor
+Staut
+Stavangerensemblet
+Stavangerkameratene
+Stavros
+Steamgoblin
+Steel City
+Steel Mammoth
+Steen1 Orkestra
+Steff Nevers
+Stein Ingebrigtsen
+Stein Sund|Stein Roger Sund
+Stein Torleif Bjella
+Steinar Eikum
+Steinar Sverd Johnsen|Sverd|Steinar Sverd
+Steinsopp
+Stella
+Stench of Decay
+Stenfors
+Stengte Dører
+Stephen Ackles
+Stereo Junks!
+Stereopol
+Sterk Naken og Biltyvene
+Sterke Svakheter
+Steve 'n' Seagulls|Steve'n'Seagulls
+Stevnemøte
+Æsthetica
+Stian Hinderson|Nagash|Lex Icon
+Stian Johannsen|Cultoculus|Occultus
+Stian Nyquist
+Stian Westerhus
+Sticky Fingers
+Stigma|Stigma A
+Stigma Diabolicum
+Stillhet
+Stina Girs|Stina Annika Girs-Järvinen
+Stiv Kuk and The Negers
+STMBB
+Stockers!
+Stonaut
+Stone
+Stone Gazer|StoneGazer
+Stone Ship
+Stoned Statues
+Stoneflower
+Stonegard
+Stoner Kings
+Storm
+Stormheit
+Strandberg Project
+Stranded Mind
+Strandhugg
+Strandkaien
+Stream of Sorrow
+Street Legal
+Stressi
+Strid
+Striges
+Strigoi Mort
+Stringbeans
+Stringpurée Band
+Strunkiin
+Stryknin
+STUD
+Stumm
+Sturle Dagsland
+Sturm und Drang
+Sturmgeist
+Stutyr
+Styggmyr
+Stygian Ruin
+Stygiofilia
+Suamenlejjona
+Sub
+Subaudition
+Sublime Eyes
+Subspace Radio
+Suburban Savages
+Suburban Tribe|Sub-Urban Tribe
+Subway Safari
+Subway Suck
+Sudentaival
+Sudö
+Sue Van Doe
+Suffering
+Suffering Seas
+Sugarfoot
+Suicide Bombers
+Sukellusvene
+Sulo Aittoniemi|Sulo Eerikki Aittoniemi|Suti Aittoniemi
+Sulphur
+(Sulut)
+Sum of Seven
+Summit
+Sumukuu
+Sumuyö
+Sun Ritual|Black Sun Ritual|Verus Hostilis
+Suncraft
+Sundrowned
+Sunface
+Sunniva
+Sunride
+Sunshine Ink
+Suomen karvapääkuninkaat 1968
+Suomen Talvisota 1939-1940|Suomen Talvisota 1939-40
+Suomen Tulli
+Suot
+Suotana
+Super
+SUPER POWER
+Superchrist
+Superdeathflame
+Superdiesel
+Superfall
+Superfamily
+Superfjord
+SuperKings
+Superlynx
+Supertzar
+SUPO
+Supperheads
+Sur-rur
+Surferosa
+Surma
+Suruaika
+Surujuhla
+Suruni
+Surut
+Survivors Zero
+Suspenders
+Suurlähettiläät
+Suzi Sabotage
+Suzy Gang
+Svadilfare
+Svankropp
+Svart Framtid
+Svart Hav
+Svartahrid
+Svartalfheim|Calm
+Svartalv
+Svartedauen
+Svartediket
+Svartelder
+Svarthaueg
+Svartkraft
+Svartpest
+Svartskogg
+Svartsyn
+Svarttjern
+Svein Egil Hatlevik
+Svein Finjarn
+Svein Tang Wa
+Svelekameratane
+Sven Erik Kristiansen
+Svend Undseth
+Sver
+Sverdkamp
+Svikt
+Svölk
+Swallowed
+Swamp Babies
+Swansong
+Swarm
+Swath
+Sway
+Swaying Wires
+Sweam
+Sweatmaster
+Sweden
+Sweet Jeena and Her Sweethearts
+Sweetheart
+Sworn
+Sydän, sydän
+Sydänmaa
+Sykdom
+Sykofant
+Sylfrekt Orkester
+Sylvaine|Katherine Shepard
+Syme
+Symfonia
+Synestesia
+Syning
+Synkvervet
+Synthwailer
+Synti
+Syöpä
+Syrach
+Systeemi
+System Liliputt
+Syyskuu
+TÆL
+Tønes|Frank Tønnesen
+T. T. Oksala|TT Oksala|Timo Tapani Oksala
+Taakeferd
+Taakeheimen
+Taatsi
+Taboo
+Tabula Rasa
+Tacere
+Taethen
+Taiga Woods
+Taipuva Luotisuora
+Taivaanvuohi
+Tajuvana
+Takezo
+Taking Names
+Talmud Beach
+Talvi
+Talvihauta
+Talvisota
+Tamara Luonto
+Tammatoys
+Tampere SS
+Tampereen levyorkesteri
+Tampereen Popteatteri|Tampereen Popteatterin kuoro Ja orkesteri
+Taneli Jarva
+Taneli Mäkelä
+Tangle Edge
+Tanssiorkesteri Markojuhani Rautavaara
+Tantara
+Tao Tao
+Tapio Wilska
+Tappajatomaatit|Joey Luumäki & Tappajatomaatit
+Tarantula
+Targoltos
+Tarharyhmä
+Tarot
+TarpitOrchestra
+Tartaros|Charmand Grimloch|Joachim Rygg
+Tartharia
+Tarujen Saari
+Tasavallan Presidentti
+Taser
+Taskaha
+Tatanhammer
+Tatu & Tutkimusmatkailijat
+Tavaramarkkinat
+Tavat
+Tchort|Terje Vik Shei|Terje Shei
+Team Me
+Team Play
+Team Spirit
+Teardown
+Tears of Magdalena
+Technicolour
+Tectonic Shifts
+Ted Skjellum|Ted Arvid Skjellum
+Teddy and the Love Gang
+Teddy & the Tigers
+Teddy Nelson
+Teemu Hirvilammi|Teemu Hirvilampi
+Teemu Mäntysaari|Teemu "Manta Ray" Mäntysaari
+Teemu Raimoranta|Somnium
+Teenage Kicks
+Teencats
+Tehosekoitin|The Screamin' Stukas|Screamin' Stukas
+Teini-Pää|Teinipää
+Teksti-TV 666
+Telakka
+Teleks
+Telenovelas
+Tellus Requiem
+Teloch
+Tempel
+Tempelheks
+Temple Balls
+Temple Of The Stars
+Temples
+Tenderton
+Tenebrae
+Tenebras Omnia Vincit
+Tennis
+Teppo Nuorva
+Teque|Teque/Trauma
+Tera
+Terapia
+Teräsvilla
+Teresa Banks
+Terhen
+TERJE
+Terje Eide
+Terje Storli
+Terje Tysland
+Terje Wiik
+Terje Winterstø Røthing|Ted Winters
+Tero Arteli
+Tero-Petri
+Tero-Petri Suovanen
+Tero Vaaran maatakiertävä uusi Viihdeorkesteri
+Terra Odium
+Terrific Verdict
+Terromania
+Terror Cross
+Terrorcaust
+Tervaskanto
+Terveyskeskus
+Tetrasigil
+Tetrasun
+Teuras
+Teurastamo 5
+Texmanians
+Thales
+Thaurorod
+The 3rd Attempt
+The 3some|3Some
+The 99th Floor
+The Abbey
+The Achtungs
+The Aftons
+The Alexandria Quartet
+The Aller Værste!
+The Anaksimandros
+The Astronomies
+The Autobiographical Dancers
+The Avengers
+The Aviators
+The Bablers|Bablers
+The Barefoot Brothers
+The Barnhill Boys
+The Barnshakers
+The Batallion
+The Beat Tornados
+The Beatfools
+The Beatniks|Beatnicks|The Beatnicks
+The Bee Meeting
+The BESTE
+The Birds Are Spies, They Report to the Trees
+The Black Bisons
+The Black League
+The Blackbirds
+The BlackSheeps|Black Sheeps
+The Blanko|Blanko
+The Blaster Master
+The Blazers
+The Bleak Picture
+The Bodyguards
+The Boots Band
+The BopCats
+The Box of Mothers
+The Boys|Eero ja Jussi & The Boys|Jussi and The Boys
+The Brimstone Solar Radiation Band|Brimstone
+The British Standard
+The Candles Burning Blue
+The Cannons
+The Capital Beat
+The Captain & Me
+The Carburetors
+The Carnival
+The Chamberlain
+The Chant
+The Charades
+The Cheaters
+The Cherry Bombz
+The Chronicles of Father Robin
+The Clap|Clap
+The Climbers
+The Colors Turned Red
+The Commander-in-Chief|Berit Hagen
+The Contenders
+The Country Dark
+The Crash
+The Crescent
+The Crest
+The Cretins
+The Cumshots
+The Cut
+The Cute Crash Combo
+The Cyan Velvet Project
+The Daggers
+The Dahlmanns
+The Dandelion Deadbeats
+The Danny Cannon Show
+The Dark Element
+The Dead Beginners
+The Deviant
+The Devil and the Almighty Blues
+The Devil's Rejects
+The Dirty Callahans
+The Disciplines
+The Divisive
+The Dogs|Pera & The Dogs
+The Dredge
+The Duplo!|Duplo!
+The Embraced
+The Empire Strikes
+The Entropy
+The Escapist
+The Esquires
+The Essential Ether
+The Expected
+The Exploding Eyes Orchestra
+The Fall of Every Season
+The Farangs
+The Fathomless Deep
+The Fernets
+The Fërtility Cült
+The First|First
+The Five Comets
+The Flaming Sideburns|Flaming Sideburns
+The Flatfield
+The Flesh
+The Foggy Few
+The Freza
+The Fucking World|Fucking World
+The Gentleman Losers
+The Getaway People|Getaway People
+The Ghost I've Become
+The Gin and Tonic Youth!
+The Girlfriends
+The Good the Bad and the Zugly
+The Grammers
+The Grand
+The Great Escape
+The Greystone
+The Group
+The Hallingtons
+The Hate Colony
+The Hearing
+The Heartburns|Heartburns
+The High Water Marks
+The Hiveminds
+The Holy|Holy Roman
+The Hypnomen|Hypnomen
+The Impossible Green
+The Indigo
+The Iniquity Descent
+The Insult That Made a Man Out of Mac
+The International Tussler Society
+The Jan Holberg Project
+The Jasser Arafats
+The Jessica Fletchers|Jessica Fletchers
+The Jokers
+The Joy of Elephant
+The JP's
+The Kidney
+The Kids|Norsk the Kids
+The Killing Cure
+The Konsortium
+The Last Hurrah!!
+The Latebirds
+The Launderettes
+The Lieblings
+The Lifted Veil
+The Lionheart Brothers|Lionheart Brothers
+The Liquid Noise Orchestra
+The Local Band
+The Loch Ness Mouse|Loch Ness Mouse
+The Lone Madman
+The Lonely
+The Love Connection
+The Lovethugs
+The Low Frequency in Stereo
+The Lucky Bullets
+The Lunatunes
+The Lust-O-Rama|Lust Oh Rama|Lust O Rama
+The Machete
+The Machinist
+The Magnificent
+The Malefic
+The Man-Eating Tree
+The Margarets
+The Matthews|Matthews
+The Mean Ones
+The Megaphonic Thrift
+The Micragirls
+The Milestones
+The Mist from the Mountains
+The Monroes|Monroes
+The Moonhaze
+The Morendoes
+The Mormones
+The Moving Oos
+The Munsons
+The Murder Mystery
+The Mustangs
+The Mutants
+The National Bank
+The Needles
+The New Death Cult
+The New Strangers
+The New Tigers
+The Nights
+The Nights of Iguana
+The Norseman Company
+The Northern Belle
+The Northquakes
+The Opium Cartel
+The Other End
+The Oxydants
+The Pansies|Pansies
+The Parasite Paradise
+The Phantoms
+The Phoenix Foundation
+The Phonies
+The Pink Moon
+The Playground Boys
+The Potatoes|Potatoes
+The Propellers
+The Psycho Season
+The Puritan
+The Pussycats
+The Quiets
+The Rack Doll
+The Ragged Saints
+The Rain
+The Real Thing
+The Release Party|Release Party
+The Republic of Desire
+The Respatexans
+The Revolt
+The RMS
+The Road
+The Rockets
+The Rockin' 8-Balls
+The Rollstons|Rollstons
+The Ronski Gang|Ronski & Exotic|The Exotic
+The Royalties
+The Samuel Jackson Five
+The Samurai of Prog
+The Scaffolds|Cay & The Scaffolds
+The Scarecrows
+The Scavengers
+The Scenes
+The Scourger
+The Scum Orchestra
+The Second Moon
+The September When
+The Servant's
+The Shadow Dance
+The Shrieks
+The Sickening
+The Sickness
+The Silver
+The Sin:Decay
+The Skanks
+The Smell of Mutiny
+The Sörsselssöns
+The Souls
+The Sounds|The Hounds
+The South
+The Spectacle
+The Spectre
+The Spoonshiners
+The Spyro
+The Steelers
+The Stillwalkers
+The Strangers
+The Streets
+The Substitutes
+The Sugarrush|Sugarrush
+The Suicide Twins
+The Sultans
+The Sunbeams
+The Surftones
+The Tables
+The Tarjas
+The Teddybears
+The Terrifieds
+The Time Lodgers
+The Torrances
+The Touchables
+The Tracemen
+The Tronosonic Experience
+The True Werwolf
+The Tubs|Tubs
+The Tuesdays
+The Undertakers
+The Undivine
+The Vanguards
+The Vantages
+The Verticals
+The Vikings
+The Voltas|Voltas
+The W Likes
+The Wagtails
+The Wake
+The Wandering Midget
+The Watcher
+The Whalers
+The Wheel|The Wheel (2) ( Hard-Rock - Norway )
+The White Birch
+The Wicked
+The Windmill
+The Winyls
+The Wolverines
+The Wonderful World
+The Wooden Brain
+The Wretched End
+The Young Lords
+The Youngers
+The Yum Yums
+The Zoo
+Thea Hjelmeland
+Thee K-Otics
+Thee Ultra Bimboos|The Ultra Bimbos|Thee Ultra Bimbos
+Thelma's Dream
+Them Bird Things
+Themata
+Thence
+Theon
+Theresa|Theresa Rosenius|Teresa Rosenius
+Theriomorph
+Thermate
+They Stole a Million
+Think-Ink|TH!NK-!NK
+Thinkerbell
+This Daze
+This Empty Flow
+This Means War
+Thoby Loth
+Thomas Carlsen's Transmission
+Thomas Dybdahl|Thomas Dybdhal|Thomas Dyhdahl
+Thomas Seltzer|Happy Tom
+Thornbound
+Thornfrost
+Those Left Behind
+Those Lovely Hula Hands|Those Lovely Hulahands
+Thou Shalt Suffer|Xerasia|Embryonic
+Thrashgrinder
+Three Elves
+Three Star Hotel
+Threshold
+Throat
+Throes of Dawn
+Thromdarr
+Throne Misanthropica|Rise ov thy Shoah
+Throne of Chaos|TOC
+Throne of Katarsis
+Throne of Vampire
+Thule
+Thulsa Doom
+Thunderbolt
+Thundersson
+Thunderstone
+Thundra
+Thurs
+Thy Kingdom Will Burn
+Thy Raventhrone
+Thy Row
+Thy Serpent
+Thyabhorrent|Abhorrent
+Thyestean Feast
+Thyrane
+Thyrien
+Thyruz
+Tidfall
+Tiebreak
+Tigerbombs
+Tiikeri
+Tiina Sanila
+Tiisu
+Tij
+Tikanmäki Attack
+Tiktak|Tik N' Tak|Tik'n'Tak
+Tilintetgjort
+Tiluland
+Time Flies
+Time Traveller
+Timo Jämsen
+Timo Kämäräinen
+Timo Kiiskinen
+Timo Panell
+Timo Rautiainen|Timo Aulis Rautiainen
+Timo Rautiainen & Neljäs Sektori
+Timo Rautiainen & Trio Niskalaukaus|Trio Niskalaukaus
+Timo Schmidt|Timo Pekka Schmidt
+Timo Tapaninen
+Timo Tolkki's Avalon
+Timo Turpeinen
+Tindrum
+Tinneri
+Tinni|Timo Kuusisto
+Tiny Too
+Tipi & Ministerit|Tipi ja Ministerit
+Tipi & Sylvester Stallone
+Tirill Mohn|Tirill
+Titanic
+Titus Hjelm
+Tivol
+Tixa & Hevospistooli
+TJ Saarinen|Teppo Juhani Saarinen
+Tjalve|Andrè Kvebek
+Tjodalv|Kenneth Åkesson
+TKNKNTJ
+TMB
+To Cast a Shadow
+To Conceal The Horns
+To Separate the Flesh From the Bones
+Tobben & Ero|Tobben og Ero
+Today's Waste
+Todellisuus 666
+Tôg
+Tohtori Orff & Herra Dalcroze
+Toinen Suunta
+Tolerance
+Tom Erik Antonsen
+Tom Mathisen
+Toma
+Tomas Ek
+Tomb of Finland
+Tomboy
+Tombstoned
+Tombstones
+T.O.M.E.
+Tomi Joutsen|Tomi Juhani Joutsen
+Tomi Koivusaari|Tomi Samuel Koivusaari
+Tomi Nordlund
+Tomi Putaansuu|Tomi Petteri Putaansuu
+Tommi Kalenius
+Tommi Läntinen
+Tommi Saha & Vapaat Kuviot
+Tommie Mansfield
+Tommy Portimo
+Tommy Tokyo|Tommy Lorange Ottosen
+Tomorrow's Outlook
+Tonewielder
+Toni
+Toni Hallio
+Toni "Kape" Karppi|Toni Pitkäsalo|Toni Mikael Karppi
+Toni Rossi & Sinitaivas
+Toni Wirtanen|Toni Juhana Wirtanen|Toni W
+Tonic Breed
+Tonmi Lillman|Tommi Lillman|Otus
+Tonne
+Tony Kakko|Toni Kristian Kakko
+Too Far Gone
+Toot Toot
+Top Rank
+Topi Saha
+Topi Sorsakoski|Pekka Erkki Juhani Tammilehto|Pekka Tammilehto
+Topmost
+Tor Egil Kreken
+Tor Øyvind Syvertsen
+Torbjørn Johansen
+Torbjørn Sandvik
+Torch
+Torchia
+Tore Flatjord
+Tore Gjedrem|Tore Jazztobakk
+Tore Moren
+Tore Morten Andreassen
+Tore Østby
+Tore Syvertsen
+Tore Ylwizaker|Tore Ylvisaker
+Torgeir og Kjendisene
+Torgeir Waldemar|Torgeir Waldemar Engen
+Tori
+Torkjell Rød
+Tormentor|Bjørn Olav Telnes|Bjørn Telnes
+Tormentor Tyrant
+Torn
+Tornado
+Tornekrans
+Tornerose
+Torry Enghs
+Torso
+Torsofuck
+Torstai 6.12.1917
+Torstein Bieler|Torstein Biler|T. Bieler
+Torstein Flakne
+Torstein Lofthus
+Tortilla Flat
+Tortorum
+Torture Killer
+Torturium
+Törzburg
+Total Devastation|Total Devestation
+Totalselfhatred
+Totalvrak
+Totem
+Tottal Tømming
+Totuus
+Touch of Eternity
+Toujours
+Tove Bøygard
+Towards
+Töxik Death
+Toy Savoy
+Tracedawn|Moravia
+Traffic Island
+Tragediens Trone
+Tragedy Inc.
+Traitor's Burden
+Tramalizer
+Tramteatret|Tramteateret
+Transit
+Transuranic Heavy Elements
+Trashcan Darlings|Trash Can Darlings
+Trasig
+Trauma Field
+Traumat
+Traumefødt
+Tre Små Pønkere|3SP|Tre Små Punkere
+Treblinka
+Treeball
+Trell
+Trelldom
+Tremor
+Trendsettarklubben
+Tricky Beans
+Tries
+Trinacria
+Trinity
+Trio Erektus|Rampe ja Naukkis
+Trio Fratres
+Triosphere
+Tritonus
+Trivial Act
+Troll|Abbadon's Realm
+Trollheims Grott
+Trond Andreassen
+Trond Bråthen
+Trond Granlund
+Trond Henriksen|Trond Erik Henriksen
+Trond Ingebretsen
+Trotzreich
+Troublegum
+Troubles
+True Black Dawn|Black Dawn|The True Black Dawn
+True Blue
+Truls and the Trees
+Truls Sæther
+Trusties
+Tryer
+Tryglav
+Trygve Skaug
+Trygve Thue
+Trym Torson|Trym|Kai Mosaker
+Trypanon
+Tuco's Lounge
+Tude Lehtonen|Tuomas Lehtonen
+Tugboat
+Tuhat Kuolemaa Sekunnissa
+Tuhkalehto
+Tuhonsiemen
+Tuhoon tuomitut
+Tukkanuotta
+Tulus
+Tumppi Varonen
+Tumult
+Tuna Laguna
+Tundramatiks
+Tunrida
+Tuomari Nurmio & Kongontien orkesteri
+Tuomari Nurmio & Viides Kolonna
+Tuomari Nurmio ja Hugry Tribal Marching Band|Tuomari Nurmio & Hugry Tribal Marching Band
+Tuomas Henrikin Jeesuksen Kristuksen Bändi|THJKB
+Tuomas Kaila
+Tuomas Lintulaakso
+Tuomas Palonen
+Tuomas Planman
+Tuomas Seppälä
+Tuomas Skopa
+Tuomio
+Tuomiopäivän Lapset|Tuomionpäivän Lapset
+Tuomo & Markus
+Tuonela
+Tuoni
+Tuple Salmela
+Turdus Musicus
+TuriStene
+Turku Romantic Movement|Turun Romantiikka
+Turo's Hevi Gee
+Turun Tauti
+Tuska
+Tuska20
+Tusmørke|Tusmörke
+Tuula Amberla|Tuula Riitta Amberla-Eskelinen|Tuula Riitta Amberla
+Tuure Kilpeläinen|Tuure Eerik Kilpeläinen
+Tuvaband
+Tuvalu
+TV
+TV:n Orjat
+TV-Resistori
+Twang Gang
+Twilight Guardians
+Twilight Ophera|Twilight Opera
+Twilightning|Twilighting
+Twin Obscenity
+Twin Serpent
+Twisted Into Form
+Two Runes
+Two Witches
+Tyhjä
+Tyhjät Patterit
+Tyr|Erik Tiwaz|Jan Erik Torgersen
+Tyranny
+Tyrant
+Tyrantti
+Tyrävyö
+Tysfjord Sang & Sement
+Tytär
+Tyven
+Übertøs|Ubertos
+Uburen
+Ufo Mustonen|Mikko Sakari Mustonen
+Ugulishi
+Uhreja Kuten Me Kaikki
+Uhrijuhla
+Uhrilahja
+Uhrilehto
+Uhriristi
+Uhrisavu
+Uhrit
+Uinuos
+Ulcus|Ulcus Molle
+Ulf Risnes
+Ulthima
+Ultimatium
+Ultra Bra|UltraBra
+Ultramariini
+UltraNoir
+Ulvehyrde
+Ulvhedin
+Ulvhedner|Mithrim
+Umbra Nihil
+Umbrella
+Umpfel
+UN
+Unbeing
+Unborn-SF
+Unburied
+Uncle Deadly
+Uncle Wormwood's Medicine Show
+Uncreation's Dawn|Uncelestial
+Under The Oak
+Underground Witch Rock
+Undergrünnen
+Undertakers Circus
+Underwater Sleeping Society
+Underwing
+Unearthly Rites
+Unfyros
+Ung Død
+Ung pike forsvunnet
+Ungdomskulen
+Unge Frustrerte Menn
+Ungeziefer
+Unhola
+Unholy
+Unicef
+Union Street
+Unit Five|Junit Five
+United Seafood
+Universal Disorder
+Unjoy
+Unkind
+Unknown Subject
+Unni Wilhelmsen|Unni Willhelmsen|Unni Elisabeth Wilhelmsen
+Unsalvation
+Unshine
+Unspoken
+Unveiled
+Upright
+Upstrokes
+Uranus
+Urarv
+Urban Unreat
+Urdôl Ur
+Urgehal
+Urkraft
+Urn|The Urn
+Urolagnia
+Urpo
+Ursus Factory
+Uruk-Hai
+U.S.C.
+Use Me
+Uskonrauha
+Usva
+Usvart Gjenoppvåkning
+Utarm|Sindre Foss Skancke
+Utgard|Utgard-Loke|BurialMound
+Utopian Fields
+Uuge Päts
+Uusi Fantasia|Ussi Fantasia
+Uutuus
+Uzva
+V:28
+V for Violence
+V-KhaoZ
+Vømmøl Spellmannslag|Vømmøl Spelemannslag
+Værbitt
+Vaaralliset Lelut
+Vaarin Pojat
+Väärinkäsitys
+Vaasankatu SS
+Vaavi
+Vacant Coffin
+Våde
+Vagabond
+Vaina
+Vainaja
+Vaindustry
+Vaino
+Vaivatar
+Våkevandring|Vaakevandring
+Väki
+Valar
+Våld
+Valemon
+Valentourettes
+Valerie
+Valfar|Terje Bakken|Farmer
+Valgaldr
+Valgrind
+Valhall|Vallhall
+Valhalla Bound
+Vàli|Cristoffer Langlie
+Välikausitakki
+Valkeat
+Valkyrien Allstars
+Valmistusvirhe
+Valonkantajat
+Valonsurma
+Valontuoja
+Valravn
+Valse Triste
+Valtakunta
+Valtatyhjiö
+Valtava Kääpiö
+Valtiokolhoosi
+Valtter Vin
+Valve
+Valvomo
+Vama Marg
+Vamma
+Vamp
+Vampyric Blood
+Van Dammes
+Van Hurskas
+Vanaheim
+Vancleef
+Vandaalit
+Vando Suvanto|Pekka Suvanto
+Vandrer
+Vanessa
+Vanfrejd
+Vanguard
+Vanguardian
+Vanha Isäntä
+Vanity Beach
+Vapaa Pääsy
+Vapaudenristi
+Vapautus
+Varaque
+Varaus
+Varde
+Vardok Nalt
+Vargrav
+Väri Avaruudesta
+Varjo
+Varjo-Orkesteri
+Varjosielu
+Vårsøg
+Varvara
+Vassendgutane
+Vau!!
+Vaurio
+Vazelina Bilopphøggers|Vazeline Bilopphøgers
+Veeti Kallio|Fedja Seliverstow|Veli-Matti Kallio
+Vegard Sverre Tveitan|Vegard Tveitan
+Veijon kaverit
+Veil of Secrets
+Veislakt
+Velcra
+Veljessurma
+Veltto Virtanen
+Velvet Belly
+Vemod
+Vendetta
+VENE
+Venenum Dei
+Venerian Dawn
+Venus Flycatchers
+Venus Star
+Veps
+Verandan
+Verdelet
+Verdelt
+Verenpisara
+Verge
+Vergil
+Verhext
+Verikalpa
+Verikaski
+Verikaste
+Verikyyneleet
+Verivala
+Verjnuarmu
+Vermilia
+Versace Henrik|Janne Ahtiainen
+Vertical Hair Factory
+Vesa Lattunen & Company
+Vesa Ranta
+Vesala|Paula Julia Vesala|Paula Anneli Kivivuori
+Vesen
+Vesilinja
+Vesku Jokinen|Vesa "Vesku" Jokinen|Vesa Jokinen
+Vesku Jokinen & Sundin pojat
+Veslefrikk
+Vesperith
+Vesta|Vesta Rebekka Burman
+Vestamaran
+Vesterinen Yhtyeineen
+Vestindien
+Vestlandsfanden
+Vettche
+Vetten Äpärät
+Vetter
+Vevstol
+Vexi Salmi|Veikko Olavi Salmi|Veikko Salmi
+Vibeke Saugestad
+Vibeke Stene
+Vicinity
+Vicotnik
+Viction
+Victor Borge|Victor Cito Borge
+Vidar Busk
+Vidar Busk & His True Believers
+Vidar Vang
+Videonauhat
+Vidsyn
+Viewmasters
+Viggo Krüger
+Viggo Sandvik
+Vigrid
+Viha
+Vihameditaatio
+Vihamieli
+Vihan Messu
+Vihan Muna
+Vihollisen Äänet
+Viides Piiri
+Viihteen Uusi Aalto
+Viima
+Viimeinen Kolonna
+Viimeinen Oodi Vapaudelle|VoV
+Viimeinen Päivä
+Viinamäki
+Viitapiru
+Viitasen Piia
+Viking Priests
+Vilde Bye|Vilde Bye Martinsen
+Viljami Kukkonen
+Ville Friman
+Ville Härkönen & Velvet
+Ville Karttunen
+Ville Laihiala
+Ville Leinonen
+Ville Leinonen & Valumo
+Ville Leinosen Unilehto
+Ville Leppänen
+Ville Liimatainen
+Ville Pusa
+Ville Sorvali
+Ville Vänni
+Ville Veikka|Ville Veikka Varpula
+Ville Wannabe
+Villieläin
+Villiviini
+Villskudd
+Vilperin Perikunta
+Vimma
+Vinjefolk
+Vinnfrost
+Vinoristi
+Vinskvetten
+Vinterbris
+Vintersemestre
+Vintlechkeit
+Vinum Sabbatum
+Viola
+Violent Hammer
+Violet Road
+VIP
+Viper Solfa
+Virgin in Veil
+Virginia Hill|Phillie And The Cruel Faces
+Virhe
+Virkelig
+Vironsusi
+Virta
+Virtanen
+Virtuocity
+Virus
+Virvatulet
+Virve Rosti|Vicky|Vicky Rosti
+Visegard
+Visekongene
+Vishnu
+Visiteur
+Vitkaste
+Vitne|Joseph Kimbrell
+Vitriolic
+Vitsaus
+Voices of Winds
+Void Cruiser
+Void Eater
+Void of Hope
+Voidfallen
+Voidship
+Voluspaa
+Volymian
+VOM
+Vomit
+Vomiturition
+Von Hertzen Brothers
+Von Konow
+Vond
+Vonülfsrëich
+VORARE
+Vorbid
+Vordr
+Vordven
+Vörjeans
+Vorna
+Vornat|Bagalhaj Kurvbaur
+Vortech
+Vorum|Haudankaivaja
+VOX
+Vrajitor's Tenebrarium
+Vredehammer
+Vritra
+Vritrahn-Werwolf
+Vuk|Emily Cheeger
+Vulsion
+Vulture Club
+Vulture Industries
+Vulture Lord
+Vulturehead
+Vultyr
+Vuohenkieli
+Vuohi
+Vuohivasara
+Vuoret
+Vvlad
+Vvorse
+VVOV
+Vyl|Vegar Larsen
+Vyrm
+Waeltaja
+W.A.I.L.
+Wakboth
+Waklevoren
+Walhalla
+Wallachia
+Waltteri Väyrynen
+Wanderer
+Wango
+Wanna-Bees
+Wannskrækk|Wannskraek|Wannskraekk
+Wanted
+Wanton
+War Against the Sun
+Warchief
+Wardruna
+Wares
+Warlocks Voice
+Warloghe
+Warmath
+Warmoon Lord
+Warp Transmission
+Wårpath
+Warpicks
+Warskull
+Wasama Quartet
+Wasara
+Washington
+Waste a Saint
+Waste of Space Orchestra
+Wasted
+Wasteland Valley
+Watch Me Fall
+Wåttamezz
+Wauwatosa
+Wax - Real Time Orchestra
+Wayreth
+WDM
+WE
+We Are The Cult
+We Are the Illusion
+Weak Trees
+Wedding Crashers
+Weh
+Weld
+Wellu Rowaltz
+Wengele|Mengele|Insomnia
+Wentus Blues Band
+Werewolves on the Moon
+Wet Dreams
+What Awaits Us
+Wheel
+When
+When the Empire Falls
+Whisper
+Whispered
+Whispering Void
+Whistle Bait
+White Death
+White Flame
+White Minority
+White Rune
+White Terror
+White Tundra
+White Void
+White Willow
+White Wolves Kommando
+Whopper
+Whoredom Rife
+Whorion
+Whose Rules
+Widescreen Mode|Wide Screen Mode
+Widows
+Wiidakko
+Wild Fauna
+Wild Ivy
+Wild Water band
+Wild Willy Bendiksen|Willy Ragnar Bendiksen|Willy Bendiksen
+Wildcard
+Wildnite
+William Hut|Willy Marhaug
+Willie and the Goodsouls
+Wilma
+Wind
+Wind of Pain
+Winds
+Wingdom
+Wings
+Winha
+Winterborn
+Wintercrown
+Wintermoon
+Winterwolf
+Wishing Well
+Witch Club Satan
+Witch Throne
+Witchcraft|Blasphemous Witchcraft|Black Feast
+Witches Hollow
+Witchflame
+Witchhammer
+WitchTribe
+Withem
+Wither
+Witheria
+Withering
+Within Range
+Wizards of Hazards
+WIZRD
+Wizzard
+Wobbler
+Wojciech
+Woland
+Wolfgang
+Wolfheart|Auroral
+Wolfhorde|Lycaon
+Wolfmen
+Wolfnaut
+Wolftopia
+Wolftower
+Wolftrap
+Wolves Like Us
+Wolves of Perdition
+Womack
+Wömit Angel
+Wonderfools|The Wonderwools
+Wooden Shadow
+Wooden Throne
+Woodland
+Woodoo
+Woodrue
+Woods of Belial
+World at Large
+World of Damage
+Wormphlegm
+Worms
+Wotanic Commando
+Woude
+Woundation
+Wow-Dees
+WÖYH!
+Wraithmaze
+Wrath Passion
+Wrathage
+Wrathrone
+Wrongler
+WRTX
+Wrum
+Wudewuse
+Wunderkammer
+Wurdulak
+Wyrd
+Wyrmwoods
+X-Pulssion
+X-Queen of the Astronauts
+Xavarthan
+Xenophobic Ejaculation
+XL
+Xtaasi
+Xysma
+Yap Yap Yap
+Yari
+Yari & Onnensoturit
+Ydinaseeton Pohjola
+Ydinlataaja
+Ydinperhe
+Yearning
+Yellow
+Yellow Plague
+Yersinia Pestis
+Yesmeansyes|Yes means yes
+Yesterdaze
+Yeti
+Yggr
+Yhteiskunnan Ystävät?
+YL:n Pelimiehet
+Yleiset Syyt
+Ylvis
+Ym:stammen|The Ym-Tribe
+Ymir
+Ymir's Blood
+Yobrepus
+Yoga Fire
+Yölintu|Tanssiorkesteri Yölintu|Yölintu-Yhtye
+You Could Be A Cop
+Young Dreams
+Your Headlights Are On
+Yournalist
+Youth Pictures of Florence Henderson|Youth Pictures of Florence Hen
+Ypö-Viis
+Yrrthorn
+Øystein Dolmen|Knutsen|Feskhandler Thorske
+Øystein G. Brun|Øystein Brun|Øystein Garnes Brun
+Øystein Greni|Greni
+Øystein Sunde|Sunde|Øystein Olaf Sunde
+Ytimenjatke
+YUP|Yhdistyneet Urbaanit Puoskarit|Young Urban Perverts
+YUP Instrumental
+Yurei
+Yusaf Parvez
+Z-Off
+Zacharius Carls Group
+Zachary Hietala|Sakari Harri Pekka Hietala
+Zaga Box
+Zangoma
+Zape Leppänen
+Zargenzein
+Zebulon
+Zeenon
+Zelbo
+Zen Café
+Zeno Morf
+Zensor
+Zepar
+Zephyrous
+Zero Industry
+Zero Nine|Zero Nince
+ZeroCharisma
+Zeromancer|ZMR
+Zerozonic
+Zetor
+Zialand
+Zombie Eater
+Zombie Rodeo
+Zoo
+Zook
+Zotch
+Zustand Null
+Zyklon-B
+Zyprexa
+Ø

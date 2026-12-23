@@ -11,22 +11,24 @@ import re
 import sys
 from multiprocessing import Pool
 
-from words import SONG
+from twists import SONG, twists_of
 
-MB, WORK = sys.argv[1:3]
-CREDITS = pickle.load(open(f"{WORK}/credits.pkl", "rb"))
+# "(live at…)", "(remastered)": says which recording it is, and is not part of the title
+TAIL = re.compile(
+    r"\s*[\(\[][^\(\)\[\]]*(?:\b(?:live|remaster\w*|versi\w+|\w*mix\w*|edit\w*|demo|takes?|feat\w*|ft|acoustic\w*|session\w*|instrumental|bonus|mono|stereo|reprise|"
+    r"from|with|single|album|outtake|karaoke|cover|unplugged|tracks?|studio|rehearsal|radio|extended|parts?|pt|alternat\w+|original\w*|tv|bbc|soundcheck|intro|outro|excerpt|"
+    r"recorded|recording|vocals?|guitar|performed|by|tribute|7\"|12\")\b|\d{4}|^\s*[\(\[]\d+)[^\(\)\[\]]*[\)\]]\s*$",
+    re.I,
+)
+
+
+if __name__ == "__main__":
+    MB, WORK = sys.argv[1:3]
+    CREDITS = pickle.load(open(f"{WORK}/credits.pkl", "rb"))
 
 
 def song_worker(job):
     start, end = job
-    twists = list(SONG.items())
-    # "(live at…)", "(remastered)": says which recording it is, and is not part of the title
-    tail = re.compile(
-        r"\s*[\(\[][^\(\)\[\]]*(?:\b(?:live|remaster\w*|versi\w+|\w*mix\w*|edit\w*|demo|takes?|feat\w*|ft|acoustic\w*|session\w*|instrumental|bonus|mono|stereo|reprise|"
-        r"from|with|single|album|outtake|karaoke|cover|unplugged|tracks?|studio|rehearsal|radio|extended|parts?|pt|alternat\w+|original\w*|tv|bbc|soundcheck|intro|outro|excerpt|"
-        r"recorded|recording|vocals?|guitar|performed|by|tribute|7\"|12\")\b|\d{4}|^\s*[\(\[]\d+)[^\(\)\[\]]*[\)\]]\s*$",
-        re.I,
-    )
     skip = re.compile(r"\[(untitled|unknown|silence|data track)|interview|medley|commentary| / |^track \d+", re.I)
     out, dull = {}, set()
     with open(f"{MB}/recording", "rb") as f:
@@ -47,7 +49,7 @@ def song_worker(job):
                 if skip.search(title):
                     continue
                 while True:
-                    cut = tail.sub("", title)
+                    cut = TAIL.sub("", title)
                     if cut == title or not cut:
                         break
                     title = cut
@@ -56,7 +58,7 @@ def song_worker(job):
                     continue
                 have = out.get(key)
                 if have is None:
-                    hits = [k for k, t in twists if t.hit(title)] if len(title) <= 60 else []
+                    hits = twists_of(title) if len(title) <= 60 else []
                     if not hits:
                         dull.add(key)
                         continue

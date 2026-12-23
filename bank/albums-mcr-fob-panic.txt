@@ -1,0 +1,96 @@
+prompt: Name an album by My Chemical Romance, Fall Out Boy, Paramore or Panic! at the Disco.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Three Cheers for Sweet Revenge
+The Black Parade|The Black Parade / Living With Ghosts|The Black Parade (Deluxe Edition)|The Black Parade / Living With Ghosts (The 10th Anniversary Edition)|The Black Parade: The B-Sides
+I Brought You My Bullets, You Brought Me Your Love
+All We Know Is Falling|All We Know Is Falling (Deluxe Edition)|All We Know Is Falling (Deluxe)
+Brand New Eyes
+A Fever You Can't Sweat Out|A Fever You Can't Sweat Out (5 Song Advance)
+[2]
+From Under the Cork Tree
+Infinity on High
+Danger Days: The True Lives of the Fabulous Killjoys|The Mad Gear and Missile Kid|Danger Days
+Paramore|Paramore: Self-Titled Deluxe
+Save Rock and Roll|Save Rock And Roll (commentary)
+Folie à Deux
+Take This to Your Grave
+American Beauty/American Psycho
+This Is Why
+Life on the Murder Scene
+After Laughter
+M A N I A
+[3]
+The Summer Tic EP
+Evening Out With Your Girlfriend
+The Final RIOT!
+The Black Parade Is Dead!
+Viva las Vengeance
+Live in the UK 2008|2008-02-30: Live at the Apollo, Manchester, UK
+Greatest Hits: Believers Never Die
+May Death Never Stop You: The Greatest Hits 2001-2013|May Death Never Stop You
+**** Live in Phoenix
+Conventional Weapons
+Live & Rare
+My Heart Will Always Be the B-Side to My Tongue
+2010 Summer Tour EP
+Leaked in London
+Singles
+Like Phantoms, Forever
+¡Venganza!
+Live Session
+Make America Psycho Again
+PAX•AM Days
+America's Suitehearts: Remixed, Retouched, Rehabbed and Retoxed|America's Suitehearts
+Death of a Bachelor
+Pray for the Wicked
+Pretty. Odd.
+So Much (for) Stardust
+Too Weird to Live, Too Rare to Die!
+Vices & Virtues
+iTunes Festival: London 2011|iTunes Festival
+Nicotine
+...Live in Chicago
+[5]
+RIOT!
+[4]
+Acoustic EP
+All My Friends, We're Glorious: Death of a Bachelor Tour Live|All My Friends, We're Glorious
+AOL Sessions
+Dreams of Stabbing and/or Being Stabbed
+Fall Out Boy
+Fans of Compilations
+From Under the Cork Tree Demos
+FUCT: The Lost Songs|FUCT
+Greatest Hits
+Greatest Hits: Believers Never Die, Volume Two
+Greatest Songs
+Hallelujah
+ICON
+Introducing... Panic at the Disco|Introducing
+iTunes Live
+Lake Effect Kid
+Live Acoustic on 89.1 in 2003
+Live at Koko
+Live In Anaheim 2006
+Live In Denver
+Live in Tokyo
+Living With Ghosts
+Llamania
+MTV Unplugged
+Panic! at the Disco Video Catalog
+Paramore, Live At Bonaroo 2023
+Projekt Revolution
+Re: This Is Why
+So Much For (2our) Dust: Live From Madison Square Garden|So Much For (2our) Dust
+The B-Sides
+The Black Parade Tour 2026|Turnê The Black Parade 2026
+The Paper Kingdom|The Paper Kingsom
+The Return Tour - Swarm Live|The Return Tour
+Thnks Fr Th Mmrs Remix EP
+VH1 Unplugged Session
+Warped Tour '05: Bootleg Series|Warped Tour '05|Warped Tour '05: Bootleg Series (live at Warped Tour 2005)
+Welcome to the Rare Shit

@@ -1,0 +1,33 @@
+prompt: Name a past or present member of Red Hot Chili Peppers, Jane's Addiction or Rage Against the Machine.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Anthony Kiedis
+Flea|Michael Balzary|Michael Peter Balzary
+John Frusciante|John Anthony Frusciante
+Tom Morello|Thomas Baptiste Morello
+Zack de la Rocha|Zach De La Rocha|Zacharias Manuel de la Rocha
+Chad Smith|Chad Gaylord Smith
+Hillel Slovak|Hillel Slovek
+[2]
+Josh Klinghoffer|Josh Adam Klinghoffer
+Dave Navarro|David Navarro|David Michael Navarro
+Brad Wilk
+Cliff Martinez|Clif Martinez|Cliff Martines|Martinez|Cliff Robert|Robert Martinez|Ciff Martinez|Clyff Martinez|Cliff Martinz|Cliff Martins|Cliff Martiniz|Cliff Robert Martinez
+Jack Irons
+Tim Commerford|Tim Bob|Timothy Robert Commerford|Timothy Commerford
+Perry Farrell|DJ Peretz|Perry Bernstein|Perry Ferrell
+Arik Marshall
+D.H. Peligro|Darren Eric Henley
+DeWayne "Blackbyrd" McKnight|Blackbyrd McKnight|Blackbird McKnight|Black Bird|B. McKnight
+Jesse Tobias|Jesse Alejandro Tobias
+[3]
+Eric Avery
+Stephen Perkins|Steve Perkins
+Chris Chaney|Christopher A. Chaney
+Chuck Biscuits
+[5]
+Jack Sherman|Jack Morris Sherman
+[4]

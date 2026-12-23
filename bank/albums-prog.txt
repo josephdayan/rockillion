@@ -1,0 +1,698 @@
+prompt: Name an album by Rush, Yes, King Crimson or Jethro Tull.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+In the Court of the Crimson King|In the Court of the Crimson King: An Observation by King Crimson
+Close to the Edge|Closer to the Edge
+Fragile|Fragile (Deluxe)
+In the Wake of Poseidon
+Islands
+Larks' Tongues in Aspic
+[2]
+Thick as a Brick
+2112|2112 (Gold Remaster)|2112: Seattle Night
+Red|The Road to Red
+Discipline
+Lizard
+Moving Pictures|Moving Pictures (40th Anniversary Super Deluxe)|Moving Pictures: Live 2011
+Rush
+The Yes Album|The Yes Album / Going for the One
+90125
+Fly by Night
+A Farewell to Kings|A Farewell to Kings (40th Anniversary Deluxe 3CD)
+Aqualung
+[3]
+Caress of Steel
+Hemispheres
+Relayer
+THRAK
+Clockwork Angels
+Going for the One
+Grace Under Pressure
+Stand Up
+Tales From Topographic Oceans
+The Power to Believe
+A Passion Play
+Drama
+Permanent Waves|Permanent Waves Fortieth Anniversary CD1
+Power Windows
+Presto
+Signals
+Test for Echo
+Time and a Word
+Yes
+A|A (A La Mode) - The 40th Anniversary Edition
+Beat
+Big Generator
+Counterparts
+Crest of a Knave
+Heavy Horses|Heavy Horses / Songs From the Wood
+Hold Your Fire
+Roll the Bones
+Songs From the Wood|Songs From the Wood: The Country Set (CD Only)
+Talk|Talk (collector's edition)
+The ConstruKction of Light|The ReconstruKction of Light
+[5]
+Starless and Bible Black|Starless
+[4]
+10 Great Songs|10 Great Songs: The Best Of
+12th & Porter, Nashville, TN - Jun 16, 2001|12th & Porter, Nashville, TN
+1974: Penn State University|1974
+1982: Dortmund Rockpop Festival, Westfalenhalle, Germany|1982
+1984
+20 Years of Jethro Tull|20 Years of Jethro Tull: Highlights|20 Years of Jethro Tull: The Definitive Collection
+2014 NYC
+2112 Days
+2112 in Concert
+2nd Show, Teatro Broadway, Buenos Aires 15 Oct 1994
+3 Decades of 3 Stooges
+30 Years Strong
+40th Anniversary Tour Box
+5 Album Set
+50 for 50
+50th Anniversary Collection
+7 From 71 Volume 1 - Dagenham, UK|7 From 71
+90125 Rehearsals
+9012Live: The Solos|9012Live
+A Beautiful Sight
+A Beginner's Guide to the King Crimson Collectors' Club
+A Digital Forum
+A Far Cry in Bristow
+A Gentle Hand
+A Jethro Tull Collection
+A Little Light Music
+A MOJO Anthology - Rare, Classic, Unusual and Live 1969-2019|A MOJO Anthology
+A New Reality
+A Night at the Spectrum
+A Pass Through Mountain View
+A Passage to Oslo
+A Sackful of Trousersnakes 2
+A Show of Hands
+A Strange Peculiar Breed
+A Young Person's Guide to King Crimson
+AAA Sampler
+ABC 1974
+Absent Lovers: Live in Montreal 1984|Absent Lovers
+Acoustic Ladder
+Across the Airwaves 1974-1980
+Across the Lake
+Aichi Kosei Nenkin Kaikan, Nagoya, Japan|Aichi Kosei Nenkin Kaikan, Nagoya, Japan (April 20, 2003)
+All the Best
+All the World's a Stage
+Alle 40 goed: Jethro Tull|Alle 40 goed
+An Evening With 1997
+An Introduction to Jethro Tull
+Animals That Like the Blues
+Animated|Mistress of the Dark
+Anniversary of Decade
+Another Test
+Anthem for Cleveland
+Aqua-Brick
+Aqualung Live
+Archives
+Arlington 1973, Part One|Arlington 1973|Arlington 1973, Part Two
+Around the World Live
+Astral Traveller|Astral Traveller: The BBC Sessions
+At the Opera - Symphonic Tour 2001|At the Opera
+At the Veterans Memorial
+Atmosphere
+Atmospheric
+ATTAKcATHRAK
+Audio Diary
+Audio Diary 2014-2018
+Aug 7, 2008 - Chicago - Park West|Aug 7, 2008
+August 15, 2001 - State Uni. Open Air Theater, San Diego|August 15, 2001
+Aurora
+Autumn Woods & Winter Skies|Nassau Coliseum 1982
+Back in USA
+Back to the Family
+Back to the Wind
+BBC Classic Tracks
+B'BOOM: Official Bootleg - Live in Argentina|B'BOOM
+Beggar's Farm Jethro Tull Recordings
+Benefit
+Best of Ian Anderson & Jethro Tull
+Between the Ferris Wheels
+Bigger & Better in Texas!|Bigger & Better in Texas! (titanium version)
+Birmingham '88
+Black Forest|1979-05-28: Stadthalle, Offenbach, Germany
+Bone the Rolls
+Book of Saturday|Cloudy Air
+Boston Tea Party, Boston 1970
+Buenas Nochas! Motor City
+Bursting Out
+Cans and Brahms
+Capitol Punishment
+Careful With That Axe, Alex|Red Barchetta|Red Stars of the Solar Federation
+Castles in the Distance
+Cat Food: 50th Anniversary Edition - EP|Cat Food
+Catfish Rising
+Caught in the Crossfire
+Champaign-Urbana Sessions, January 17-30, 1983|Champaign-Urbana Sessions
+Chicago of Heaven: 4 June 79|Chicago of Heaven
+Chronicles
+Cinderella Kings
+Cinema Sessions
+Circus of Heaven|1979-04-18: Le Colisee' de Quebec, Quebec City, QC, Canada|1979-04-18: Le Colisée, Quebec City, QC, Canada
+Cirkus: The Young Person's Guide to King Crimson Live|Cirkus
+Clasping the Weathercock at Midnight
+Classic Masters
+Classic Yes
+Cleveland 1974|Cleveland 1974 (live)
+Clockwork Angels Tour
+Close to VIII Progressors
+Collection|The Collection
+Collection 2000
+Collectors' King Crimson Box 2|Collectors' King Crimson Box 2 (1971-1972)
+Collectors' King Crimson Box 3|Collectors' King Crimson Box 3 (1972-1974)
+Collectors' King Crimson Box 4|Collectors' King Crimson Box 4 (1981-1982)
+Come In and Feel the Show
+Complete BBC Sessions 1968/69
+Cool Under Fire|Bottle of Booze
+Critical Mass
+Curious Ruminant
+Currently in Vogue
+Cyclops
+Cygnus X-1
+Darker Than Ebony
+Darkness and Light
+Dec 14, 2001 - Beacon Theater|Dec 14, 2001
+Déjà Vu
+Desert Light
+Diamonds in the Waste
+Different Stages Live
+Different Stages Sampler
+Digital Dozen
+Digital Reels & Master Reels
+Doctor D
+Driven to the Edge
+Earthbound
+Echoes on the Stages
+EleKtriK
+Endless Dream
+Epitaph
+Epitaph, Volumes 3 & 4
+Epitaph, Volumes One & Two
+Essential Elements
+Essentially
+European Tour
+Evening Sunburst 1998
+Exit... Stage Left|Exit|Exit... Stage Right
+Experience to Extremes
+Expo Hall, Osaka, Japan|Expo Hall, Osaka, Japan (December 12, 1981)
+Extended Versions|Extended Versions: The Encore Collection
+Eyes Wide Open
+Farm on the Freeway
+February 11, 1972: Armory, Wilmington, Delaware|February 11, 1972
+February 17, 1972: Grande Ballroom, Detroit, MI|February 17, 1972
+February 19, 1972: Arie Crown Theatre, Chicago, IL|February 19, 1972
+February 25, 1972: Auditorium, Miami Beach, FL|February 25, 1972
+February 27, 1972: Kemp Coliseum, Orlando, FL|February 27, 1972
+Feedback
+Feel the Circuits Blowing
+Finding My Way|Finding My Way (live)
+First Part of Counters|First
+First Time
+FirstSteps
+Fly From Here|Fly From Here: Return Trip|Fly From Here Complete Return Trip
+Fly in the Night
+FM Broadcast August 1974
+For the Benefit of Inverness
+Frame by Frame: The Essential King Crimson|Frame by Frame
+Free Fall|1974-12-16: Finding Prime: Agora Ballroom, Cleveland, OH, USA|A Change of Seasons
+Frejus, France, August 27, 1982
+Frisco Spacer
+From a Page
+Gangster of Boats
+Garden Road: Rush Recordings|Garden Road
+Geographic Potions
+Giganty Rocka
+Gimme More
+Going Around
+Gold
+Gorge Rider
+Grace Stroke
+Grace Under Pressure Tour|Grace Under Pressure 1984 Tour|Replay X 3: Grace Under Pressure Tour Soundtrack
+Grand Collection
+Grand Designs: The Power Windows Demos|Grand Designs
+Great Woods and Summer Skies
+Greatest Video Hits
+Hackney Empire, London, England - September 07, 2015|Hackney Empire, London, England
+Happy With What You Have to Be Happy With
+Hard Times of Old England|Hard Times of Old England (Freiburg broadcast 1982)
+Heart of the Rising Sun
+Heaven & Earth
+Heavy ConstruKction
+Heretic
+Heroes
+High Occupancy Vehicle
+High Vibration
+Highlights: The Very Best of Yes|Highlights
+Hippodrome Breath
+Hope & Glory
+House of Yes: Live From House of Blues|House of Yes
+Hyde Park - London - 4 Sep 1971|Hyde Park
+Hydrocephalus
+Icon
+Icon 2
+iMPRoVaTTaKc, Volume # 1|iMPRoVaTTaKc
+In a Word: Yes|In a Word|In a Word: Yes (1969- )
+In Concert (BBC) Hammersmith 1991
+In Stockholm 2007
+In the Beginning|In the Beginning, Volume 2
+In the Mood|In the Mood (live)
+In the Present: Live From Lyon|In the Present|In the Present: Live From London
+Introducing: Yes|Introducing
+It's All About the Music
+J-Tull Dot Com
+Jersey City|Jersey City (the 1976 broadcast)
+Jethro Tull|Jethro Tull (live)|Jethro Tull - Live in Concert
+Jethro Tull 36 Greatest Hits
+John Peel Top Gear Session: 23rd July 1968|John Peel Top Gear Session
+Jul 31, 1982 - Asbury Park - Paramount Theater|Jul 31, 1982
+Jun 27, 2000 - Barcelona - Zeleste|Jun 27, 2000
+June 28, 1974 - Casino, Asbury Park, New Jersey|June 28, 1974
+Kakodo, Nagoya, Japan December 10, 1981
+Kanagawa Kenmin Hall, Yokohama, Japan October 1, 1995
+KC50 Series|KC50 Series (Tracks 1-26)|KC50 Series (Tracks 27-50)
+KC50, Vol. 33 - Form #1|KC50|KC50, Vol. 48 - I Talk to the Wind
+Keep On Riding III
+Keys to Ascension
+Keys to Ascension 2|Keys to Ascension II
+Keys to Ascension, Volumes 1 & 2
+Keystudio
+King Biscuit Flower Hour
+King Crimson 1969-1972
+Kingdom of Fire|Kingdom of Fire (Chapter 1)
+Kokusai Hall, Tokyo, Japan December 18, 1981
+Koseinenkin Kaikan, Tokyo, Japan October 3, 1995
+La Villa Strangiato
+Ladies of the Road
+Leaving Omaha, Again|1988-04-02: Omaha Civic Center, Omaha, NE, USA
+Legendary Works
+Level Five|Level Five / Pie Jesu
+Life Is a Long Song
+Like It Is: Yes at the Bristol Hippodrome|Like It Is|Like It Is: Yes at the Mesa Arts Center
+Live|Live (Unapproved)
+Live 1975 at Q.P.R., Vol. 1|Live 1975 at Q.P.R.|Live 1975 at Q.P.R., Vol. 2
+Live and Solo
+Live Anthem 1975|1975-06-25: In the Beginning: Massey Hall, Toronto, ON, Canada
+Live at Cap d'Agde 1982
+Live at Carnegie Hall 1970
+Live at Duke University, Durham, North Carolina, November 11, 1972
+Live at Fillmore East, 1969
+Live at Glastonbury Festival 2003
+Live at Jacksonville 1972
+Live at Madison Square Garden 1978
+Live At Maple Leaf Gardens, Toronto, Ontario, Canada, October 31, 1972
+Live at Moles Club, Bath - April 30, 1981|Live at Moles Club, Bath
+Live at Montreux 2003
+Live at Ottawa Civic Centre, Ottawa, Ontario, Canada, November 1, 1972
+Live at Palais d'Hiver, Lyon, France 25 Sept 1982
+Live at Plymouth Guildhall May 11, 1971
+Live at Radio City Music Hall, New York City 2019, NY
+Live at Summit Studios, Denver March 12, 1972
+Live at the Academy of Music
+Live at the House of Blues
+Live at the London Hippodrome
+Live at the Lonestar
+Live at the Marquee 1969
+Live at the Marquee: August 10, 1971|Live at the Marquee
+Live at the Newport Pop Festival 1969
+Live at the Orpheum
+Live at the Pier, New York - August 2, 1982|Live at the Pier, New York
+Live at the Rainbow, December 13, 1972
+Live at the Seaside!
+Live at the Tower Theatre, Philadelphia USA '87
+Live at the Wiltern: July 1, 1995|The Collectors' King Crimson: Live at the Wiltern July 1, 1995 (disc 1)|Live at the Wiltern
+Live at the Zoom Club
+Live At University Of Georgia, Athens, Georgia, November 14, 1972
+Live at Wembley
+Live From Baloise Session Basel 15/11/2008|Live From Baloise Session
+Live From the Electric Ladyland Studios 1974|By-Tor 74|Electric Lady Land Studios 1974
+Live in Argentina, 1994
+Live in Atlanta 1973 + Pittsburgh 1975
+Live in Berkeley, CA - August 13, 1982|Live in Berkeley, CA
+Live in Berlin 1985
+Live in Brighton - October 16, 1971|Live in Brighton
+Live in Central Park, NYC 1974
+Live in Chicago
+Live in Concert '85
+Live in Den Haag 1980
+Live in Denver, CO: March 13, 1972|Live in Denver, CO
+Live in Detroit, MI, December 13, 1971
+Live in Guildford, November 13, 1972
+Live in Heidelberg - March 29, 1974|Live in Heidelberg
+Live in Hyde Park July 5, 1969
+Live in Japan 1995
+Live in Kassel: April 1, 1974|Live in Kassel
+Live in Mainz: March 30, 1974|Live in Mainz
+Live in Mexico City
+Live in Milan, June 20, 2003
+Live in Montreal|Live in Montreal (July 11, 1984)
+Live in Montreal November 23, 2000
+Live in Munich: September 29, 1982|Live in Munich
+Live in Nashville, TN: November 9 & 10, 2001|Live in Nashville, TN
+Live in New Haven, CT: November 16, 2003|Live in New Haven, CT
+Live in Newcastle: December 8, 1972|Live in Newcastle
+Live in Philadelphia, PA: July 30, 1982|Live in Philadelphia, PA
+Live in Philharmonie, Munich - May 5, 1995|Live in Philharmonie, Munich
+Live in Stockholm
+Live in Switzerland
+Live in Toronto|Live in Toronto - June 24, 1974
+Live in Toronto 1986
+Live in Vienna
+Live in Zurich|Live in Zurich (November 15, 1973)
+Live on Air|Live on Air (Legendary Radio Broadcasts)
+Live on Air Tonight
+Live Radio '69 / '70: Live Radio Broadcast|Live Radio '69
+Live USA
+Living in the Past|Still Living in the Past|Live at Hammersmith '84
+Living on the Road: Cleveland '74|Living on the Road
+Living With the Past|Living With the Past / Nothing Is Easy: Live at the Isle of Wight 1970
+Mad Dog Fagin'
+Madrigal Mystery Tour
+Magnification
+Mainichi Hall, Osaka, Japan|Mainichi Hall, Osaka, Japan (December 13, 1981)
+Majestic Symphonies
+Making for the Complete One
+Manicured Noise
+Mar 27, 1974 - Augsburg|Mar 27, 1974
+March 10, 1972: The Barn, Peoria, IL|March 10, 1972
+March 11, 1972: FairGround Coliseum, Indianapolis, IN|March 11, 1972
+March 14, 1972: Sound Track, Denver, CO|March 14, 1972
+March 14, 2003 - Park West, Chicago, Illinois|March 14, 2003
+March 19, 1974: Palazzo Dello Sport, Udine, Italy|Live in Udine, Italy March 19, 1974|March 19, 1974
+March 21, 1972: Winterland Arena, San Francisco, CA|March 21, 1972
+March 31, 1972: Municipal Auditorium, New Orleans, LA|March 31, 1972
+March 6, 1972: Stanley Warner Theatre, Pittsburgh, Pennsylvania|March 6, 1972
+March 8, 1972: Riverside Theatre, Milwaukee, Wisconsin|March 8, 1972
+Mardi Gras|1992-02-23: New Orleans 1992
+Master of Dream
+Masterworks Songs
+Meltdown: Live in Mexico|Meltdown (live in Mexico, 2017)|Meltdown
+Midnight in Chicago|Midnight in Chicago (live 1970)
+Milk
+Millenaris Centre, Budapest, Hungary July 15, 2003
+Millenium Collection|Millennium Collection
+Minstrel in the Gallery
+Mirror to the Sky
+Mirrors|Rush 'n' Roulette '92
+Moment of Glory
+Moments
+Moths
+Mr Stormy's Monday Selection, Vol 13|Mr Stormy's Monday Selection|Mr Stormy's Monday Selection, Vol 14
+M.U. - The Best of Jethro Tull|M.U.
+Music Is Our Friend: Live in Washington and Albany, 2021|Music Is Our Friend
+Music Is Paramount|1974-11-19: Paramount Theater, Seattle, WA, USA
+Music of the Spheres
+My Apologies... Brilliant|My Apologies
+My God!
+Mystery Eyes
+Mystic Dreams
+Nagoya Shimin Kaikan, Nagoya Japan, October 8, 1995
+Nashville Rehearsals, 1997
+National Auditorium, Mexico City, Mexico November 19, 2003
+National Concert Hall 2011
+Neal and Jack and Me
+Never Stands Still
+New in Town
+Niagara Falls|Niagara Falls Revisited
+Nightcap: The Unreleased Masters 1973-1991|Nightcap
+No Opportunity Necessary
+No Way to... Slow Down!|No Way to
+Noah's Ark
+North Sea Oil
+Northern Heroes
+Northern Territories
+Nothing Is Easy: Live at the Isle of Wight 1970|Nothing Is Easy
+November 14, 2003 - Ulster Performing Arts Centre, Kingston, New York|November 14, 2003
+Nuts and Bolts|Dreaming Out Loud
+October 20, 1995 - Zellerbach Auditorium, Berkeley, CA|October 20, 1995
+On (and Off) the Road
+On Broadway 1995
+On the Dutch Freeway
+One Big Victory
+Open the Gates
+Open Your Eyes|Open Your Ears
+Orchard Hall, Tokyo, Japan|Orchard Hall, Tokyo, Japan (December 17, 2015)
+Original Album Series|Original Album Series: Volume Two
+Original John Peel Session: 5th November 1968|Original John Peel Session
+Original Masters
+Out of Reality
+Over the Europe
+Overnight Delivery
+Owner of a Lonely Heart
+Palazzo dello Sport, Brescia, Italy, March 20, 1974
+Pavillion Feedback
+Pensacola
+Performing Arts Centre, Milwaukee, WI, June 22, 1974
+Permanent Waves World Tour 1980
+Perpetual Change
+Petofi Csarnok, Budapest, Hungary June 19, 1996
+Philadelphia Freedom
+Philadelphia Project
+Pilgrim's Progress
+Pinkpop 1979
+Pinktop
+Platinum, Part I: 1968-1975|Platinum|Platinum, Part II: 1976-1994
+Power Windows Demo Tape
+Praying for the Light|A Right to Passage|Rushian Roulette
+Presto Demo Tape|Presto Demo Tape (Rough Mixes)
+Progeny: Seven Shows From Seventy-Two|Progeny|Progeny: Highlights From Seventy-Two
+Quasi Mystical Vision|1976-06-17: Roosevelt Stadium, Jersey City, NJ, USA
+R30: 30th Anniversary World Tour
+R40
+R40 Live|R40 Live (Live At Air Canada Centre, Toronto, Canada / June 2015)
+Radical Action to Unseat the Hold of Monkey Mind
+Rainbow, London, England October 26, 1973
+Rare Gems From the Vaults: The Very Best of Rush Broadcasting Live|Rare Gems From the Vaults|Rare Gems From the Vaults: The Very Best of Rush Broadcasting Live, Vol. 1
+Re-Evolution
+Red Stages
+Rehearsals & Blows: May-November 1983|Rehearsals & Blows
+Repeat: The Best of Jethro Tull, Volume II|Repeat
+Replay X3
+Retrospective 3
+Retrospective I: 1974-1980|Retrospective I
+Retrospective II: 1981-1987|Retrospective II
+Return to Cleveland
+Revealing Science of San Diego
+Rhino Hi-Five: Yes|Rhino Hi-Five
+Richfield Coliseum 1978
+Ring Out, Solstice Bells
+Rock Island
+Rockline|Rockline (live studio)
+Rocks on the Road
+RökFlöte|RökFlöte (alternative mixes)
+Roll Of The Dice
+Rolling Into Steel City
+Ron's Vault Release #6
+Roosevelt Stadium ● Jersey City ● 17 June 1976
+Roots to Branches
+Roundabout|Roundabout (Boston 1974, London 1978)|Roundabout: The Best of Yes Live
+Roundabout & Other Hits
+Run From the Fans
+Rush 50
+Rush in Rio
+Rush Through Time
+RushHour
+Rushian Whiskey 74
+Sailors' Tales|Sailors' Tales (limited edition)
+Say Yes
+Seasonal Migrations
+Seattle Supersonic
+Sector 1
+Sector 2
+Sector 3
+See You Again Sometime
+September 28, 1994: Prix D'Ami, Buenos Aires, Argentina|September 28, 1994
+September 29, 1994: Prix D'Ami, Buenos Aires, Argentina|September 29, 1994
+Serenade for a Coocoo|Serenade for a Coocoo (live 1988 USA - 1885 UK)
+Sheltering Skies|Sheltering Skies (live in Fréjus, August 27th 1982)
+Signals From London Remaster
+Sin City Flames
+Sleepless: The Concise King Crimson|Sleepless
+Slipstream|A / Slipstream
+Snakebites in Tampa
+Snakes & Arrows|"Snakes & Arrows" - European Leg|"Snakes & Arrows" - European Leg (Second Coming to Oslo 2007-10-26)
+Snakes & Arrows Live
+Something Old, Something New|Hyperspace
+Something's Coming: The BBC Recordings 1969-1970|Beyond and Before: The BBC Recordings 1969-1970|Something's Coming
+Song for Jeffrey
+Songs From Bethlehem|Songs From Bethlehem (Live at Bethlehem, PA, 9/8/2003)
+Songs From the Wooden Grammophone
+Songs From Tsongas: 35th Anniversary Concert|Songs From Tsongas
+Southern Trails, Part 1|Southern Trails
+Special Sampler
+Spirit of the Airwaves
+Split Hares
+Stadthalle, Heidelberg, Germany March 29 1974
+Steel Breeze
+Stellar Dynamics
+Storm in St. Petersburg
+Stormwatch
+Strange Tales of the Sailors
+Sunrise in a Layby
+Supercharged Through L.A.
+Superstar Concert Series
+Sweet Dreams
+Symphonic Live
+Tales From MSG NYC Feb 18 1974
+Tales From the Crystal Flute
+Tales From Topographic Tours
+Tales From Universal Rituals
+Taurus Pedals From Hell
+Teatro Broadway, Buenos Aires 2nd Show
+Ten Songs for You
+That's Entertainment
+The 21st Century Guide to King Crimson, Volume 1: 1969-1974|The 21st Century Guide to King Crimson|The 21st Century Guide to King Crimson, Volume 2: 1981-2003
+The 25th Anniversary Box Set
+The Abbreviated King Crimson: Heartbeat|The Abbreviated King Crimson
+The Acoustic Radio Sessions
+The Age of Buggles U.S.A. 1980
+The Alternate Generator
+The Beat Club, Bremen 1972
+The Best
+The Best Of
+The Best of Acoustic Jethro Tull
+The Best of Jethro Tull: The Anniversary Collection|The Best of Jethro Tull
+The Best of Rush
+The Best of Yes: 1970-1987|The Best of Yes
+The Broadcast Collection 1974-1980
+The Broadsword and the Beast
+The Château d'Hérouville Sessions 1972
+The Collectable King Crimson, Volume 4 - Live in Warsaw 2000|The Collectable King Crimson|The Collectable King Crimson, Volume 5 - Live in Japan 1995
+The Collectors' King Crimson, Volume Eight|The Collectors' King Crimson|The Collectors' King Crimson, Volume Five
+The Compact King Crimson
+The Complete 1969 Recordings
+The Complete Mercury Years
+The Condensed 21st Century Guide to King Crimson: 1969-2003|The Condensed 21st Century Guide to King Crimson
+The ConstruKction of Light Rehearsals
+The Deception of the Thrush: A Beginners' Guide to ProjeKcts|The Deception of the Thrush
+The Definitive Rock Collection
+The Double Trio
+The Early Years
+The Elements: 2014 Tour Box|The Elements|The Elements: 2015 Tour Box
+The Essential|Essential
+The Festivus of Summer
+The Fifth Order of Angels
+The First Three
+The First US Tours
+The Golden Age
+The Great Deceiver
+The Greatest Hits
+The Jethro Tull Christmas Album
+The Ladder
+The Lost Broadcasts
+The Lunar Ladder
+The Magic Piper
+The Masterworks
+The Mighty Three: 1994 Encores & Things|The Mighty Three
+The Mission
+The Nightwatch: Live at the Amsterdam Concertgebouw November 23rd 1973|The Night Watch (live at the Concertgebouw, Amsterdam, Nov. 23, 1973)|The Nightwatch
+The Ohio Runaround
+The Originals
+The Pied Piper
+The Pretentious Necromancer
+The ProjeKcts
+The Pulse to Passion
+The Quest
+The Return of the Crimson King
+The Royal Affair Tour: Live From Las Vegas|The Royal Affair Tour
+The Secret Touch
+The Solid Gold Collection
+The Spirit of Radio: Greatest Hits 1974-1987|The Spirit of Radio
+The Steven Wilson Remixes
+The Story of Relayer
+The Studio Albums: 1969-1987|The Studio Albums
+The Studio Albums 1989-2007
+The Summit Board
+The Three Magicians
+The Triple Album Collection
+The Ultimate Live Yes Recordings, Volume 4: Close to the Edge Tour|The Ultimate Live Yes Recordings
+The Ultimate Yes: 35th Anniversary Collection|The Ultimate Yes
+The Very Best Of
+The Very Best of Jethro Tull
+The Very Best of Yes
+The VROOOM Sessions
+The Wide Receiver
+The Word Is Live
+The Work of Gifted Hands
+The Yes Story: Gold|The Yes Story
+The Zealot Gene
+They!
+They Are Back
+This Was
+THRaKaTTaK
+Three of a Perfect Pair|Three of a Perfect Pair: Live in Japan
+Three of an Unlike Pair
+Through the Years
+Time Is Now Again
+Time Machine 2011: Live in Cleveland|Time Machine 2011
+Time Stand Still: The Collection|Time Stand Still
+Tinted Windows
+TivoliVredenburg, Utrecht, Netherlands - September 24, 2015|TivoliVredenburg, Utrecht, Netherlands
+Tom Sawyer
+Too Old to Rock 'n' Roll: Too Young to Die!|Too Old to Rock 'n' Roll
+Too Old to Rock, Too Young to Roll|Too Old to Rock, Too Young to Roll (live in Philadelphia)
+Topographic Drama: Live Across America|Topographic Drama
+Topography: The Yes Anthology|Topography
+Tormato|Tourmato|Tourmato (Part 1+2)
+Tracks Through Time
+Transmission Impossible
+Tribute to J.S. Bach
+Tribute to the Love Generation, Tokyo, Japan, October 02, 2000
+Tunnel of Love
+Tuxedo Tuesday
+Twelve Inches on Disc
+Twelve Inches on Tape
+UFOs Over Boston
+Uncertain Times|Uncertain Times: Rome 2018
+"Uncertain Times" European Tour 2018
+Under Wraps|Under Wraps: The Unwrapped Edition / Walk Into Light|Under Wraps (The Unwrapped Edition)
+Union
+Union 30 Live|Union 30 Live: Shoreline Amphitheatre
+Union 30 Live Bonus Tracks & Tour Extras
+Union Live
+Upper Darby
+USA
+Vapor Trails|Vapor Trails Remixed
+Velez Sarfield Stadium, Buenos Aires, Argentina. February 9th, 1985
+Velvet Flute
+Visions & Illusions
+Volkshaus Zurich 1995-05-06
+VROOOM
+VROOOM VROOOM
+War Paint
+WarChild|WarChild II|WarChild II (Steven Wilson stereo remix)
+We Have Wembley
+We Make Believe
+When Minstrels Came to Play
+Wonderous Stories From Budapest
+Wonderous Stories: The Best of Yes|Wonderous Stories
+Working Man|Working Man (live)
+Working Men
+XM Aqualung Then Again Live
+Yes 50 Live
+Yes Acoustic: Guaranteed No Hiss|Yes Acoustic
+Yes + Friends
+Yes, Friends and Relatives|Yes, Friends and Relatives, Volume 2
+Yes on Tour
+Yes Remixes
+Yes-Today
+Yessessions
+Yesshows
+YesShows 77
+YesShows '88
+Yessingles
+Yessongs
+YesStage|YesStage (The Best of Yes on Stage)
+Yesstories
+YesStory
+YesSymphonic
+Yesterdays
+Yestower
+YesYears|Yes Years
+Zoom Club, Frankfurt, Germany - April 13, 1971|Zoom Club, Frankfurt, Germany

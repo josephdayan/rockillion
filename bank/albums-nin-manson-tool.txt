@@ -1,0 +1,225 @@
+prompt: Name an album by Nine Inch Nails, Marilyn Manson or Tool.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Antichrist Superstar
+Eat Me, Drink Me|Eat Me Drink Me / The High End of Low
+Mechanical Animals
+The Golden Age of Grotesque
+The High End of Low
+10,000 Days
+[2]
+Holy Wood|Holy Wood (In The Shadow Of The Valley Of Death)|Holy Wood (In The Shadow Of The Vallye Of Death) Advance CD
+Lateralus
+Portrait of an American Family
+Ænima|Ænima (Demo)
+The Pale Emperor|The Pale Emporer
+Undertow
+Born Villain
+Pretty Hate Machine
+Fear Inoculum
+Heaven Upside Down
+With Teeth
+The Downward Spiral|The Downward Spiral (Re-Constructed)
+[3]
+Year Zero|Year Zero (Paranomalous mix)|Year Zero (DJ Dott mix)
+Lest We Forget: The Best Of|Lest We Forget: The Best Of (Regional Sampler)|Lest We Forget
+The Slip
+The Last Tour on Earth
+Broken
+Hesitation Marks
+Smells Like Children|Uncut
+Opiate
+We Are Chaos
+Remix & Repent
+Salival
+Things Falling Apart
+Bad Witch
+Y34RZ3R0R3M1X3D|Year Zero Remixed
+Live: Beside You in Time
+The Nobodies|The Nobodies (2005 Against All Gods mix)
+Add Violence
+Closure
+Not the Actual Events
+Guns, God and Government World Tour
+Nine Inch Noize
+The Fight Song
+72826
+The Manson Family Album
+Lunch Boxes & Choklit Cows
+Ghosts I-IV
+Ghosts V: Together|Ghosts V
+Ghosts VI: Locusts|Ghosts VI
+Live 2013
+One Assassination Under God, Chapter 1
+[5]
+The Fragile|The Fragile Instrumentals|The Fragile: Instrumental
+[4]
+10.000 Nights
+1995: Ocean Way Studios, Hollywood, CA, USA - D'Amour Demos|1995
+20 Greatest Hits
+24.24.2.2527|24.24.2.2527 [Deceased]
+A Million Miles Away
+A Mix of All That Was
+A Pill to Make You Dumb
+Abusive Hits
+All That There Ever Was|All That There Ever Was (1988-2008)
+And All That Could Have Been|Still
+Another Version of the Truth
+At Satan's Request
+B-Sides and Other Rarities
+Banged and Blown Through
+Beyond the Spiral: B-Sides and Rarities|Beyond the Spiral
+Birth of the Anti-Christ
+Birth of the Antichrist
+Bleedthrough
+Blue Lies
+Bootlegged Best
+Coke and Sodomy
+Cyclops Live
+Dancing With the Antichrist
+Dark Adventures
+Dead in Chicago 1995
+Dead Souls
+Dead to the World
+Demos & Remixes|Live at the Right track|Purest Feeling II
+Demos in My Lunchbox, Volume 1|Demos in My Lunchbox|Demos in My Lunchbox, Volume 2
+Ejacula
+Family Values
+Fixed
+Flood: Demos and Outtakes 1991 - 1995|Flood
+Fragile in Berlin
+Fragiliglade
+Fragmentation Bomb
+Fresno's Dental Hygiene
+From Highway to Hell: The Ultimate Cover Collection|From Highway to Hell
+From Obscurity 2 Purgatory
+Further Down the Spiral
+Genesis of the Devil / From the Vaults|Genesis of the Devil
+Ghosts V-VI
+God Damn Little Children
+Greatest Hits
+Guns, God & Government
+Hallucinate in High Fidelity|Hallucinate in High Fidelity (2013-2014)
+Halo I-IV
+Hammar Hard
+Hanging Like Jesus on This Cross
+Hellbound: Woodstock '94|Hellbound
+Hellraisers
+Hellywood
+Hole in Your Head|1994-04-27: Hollywood Palace, Los Angeles, CA, USA
+Homeboy Reznor
+I Feel Evil
+I Wasn't Born With Enough Middle Fingers
+In Store Play
+In This Twilight: Live 2005-2007|In This Twilight
+Jack's Wasted Life
+Kill Your Idols
+Killer B's
+Killer Instinct
+Killer Wasps: The Real Ultra Rare Tracks|Killer Wasps
+Lights in the Sky: Over North America 2008 Tour Sampler|Lights in the Sky
+Lights Over Portland|2008-12-07: Rose Garden, Portland, OR, USA
+Lights Over Victoria
+Limited Edition Previously Unreleased Live Tracks
+Live and Deconstructed in Chicago|The CRC Sessions
+Live and Unreleased Studio Demos 1993
+Live as Hell
+Live, Cold & Ugly - Live Broadcast Recording 1993|Live, Cold & Ugly
+Live Dallas 1993
+Live in Lille
+Lollapalooza in Texas|Starplex Dallas '93 (live)|Lollapalooza in Texas (Dallas broadcast 1993)
+Love It to Death
+Loving the Alien
+Manson Massacre
+March of the Devil
+Marilyn Manson & The Spooky Kids Live
+Misery Machine
+Misery Trash
+Missletwister
+Monkey Massacre
+Music Box
+My Monkey
+Nails in My Head
+Newcastle 1991
+NIN 2013 Festival Rehearsals
+NIN/JA 2009 Tour Sampler
+NIN x Basic Space
+Obscured by Fuckheads
+Obsessional Neurosis
+One Assassination Under God, Chapter 2
+Opium Den
+Over and Over Again|Over and Over Again (1988-2018)
+Painful Convictions
+Poppodium '98
+Portrait Rehersals
+Prison Sex
+Psychogenic Amnesia
+Purest Feeling|Pretty Hate Machine Sessions
+Radikal
+Rare and Remixes
+Rarities and Remixes
+Remix 2014
+Return of the Killer Wasps
+Rusty Lunchbox
+Sam, Son of Man
+Selections From Ænima
+Sex, Pain and Rock & Roll
+Shock Glam Rock Show
+Show Up or Throw Up...
+Slate
+Slaves
+Sober
+Solid Gold Hell
+Son of Man
+Spooky Kids Announcement Cassette
+Stranglehold|Stranglehold (The Kalamazoo Broadcast)
+Sucked My Own Dick
+Sweet Dreams
+Tainted Love
+Tales From the Darkside
+The 5000 Fingers of Marilyn Manson
+The Antichrist Dance: The Remixes|The Antichrist Dance
+The Best of Marilyn Manson (Live), Vol. 1|The Best of Marilyn Manson (Live)
+The Best of Marilyn Manson, Vol. 2|The Best of Marilyn Manson
+The Black Album
+The Complete Broadcasts
+The Complete Spooky Kids Tapes
+The Definitive Nine Inch Nails: Deep Cuts|The Definitive Nine Inch Nails|The Definitive Nine Inch Nails: Heavy Tracks
+The Downward Spiral + With Teeth
+The Downward Spiral Live
+The Early Years, Volume One|The Early Years|The Early Years, Volume Two
+The Final Solution to the Yankee Problem
+The Fragile Remixes
+The Limitless Potential
+The Lost Media
+The Man That You Fear
+The New Flesh
+The Raw Boned Psalms
+The Remix Collection
+The Ultimate Ultra Rare Trax
+tim8r remixes
+Time to Suck
+Tool Live
+Tool's Power
+ToolTime
+Transmission Impossible
+Trent's Nasty Babes
+TRON Ares: Divergence|TRON Ares
+TRON: Ares: Original Motion Picture Soundtrack|TRON
+TV-Fucked by Plastic Queens
+Ultra Rare Tracks
+Ultra Rare Trax|Ultra Rare Trax, Volume 2
+Uncoiled
+Undertow Outtakes
+Untitled
+Very Best
+Vincent Furnier's New Nightmare
+Wave Goodbye|Wave Goodbye (live at the O2)
+Welcome to the Hatemachine
+Where Darkness Doubles, Where Light Pours In
+White Trash|White Trash (Live)|White Trash, Volume One
+Year Zero Instrumental
+You Give Us Control

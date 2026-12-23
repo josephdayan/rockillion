@@ -1,0 +1,861 @@
+prompt: Name a song by Chuck Berry or Little Richard.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Lucille|Lucielle|Lucile|Lusille
+Good Golly Miss Molly|God Golly Miss Molly|Good Golly Miss Mi\\\\olly|Good Gully, Miss Molly|Goog Golly Miss Molly
+Maybellene|Maybelline|Mabellene|Mahybellene|Maybeliene|Maybellen|Maybellene (Mabellene)|Maybellenne|Maybellline
+Tutti Frutti|Tutti Fruitti|Tutti Fruiti|Tutti Fruti|Tuti Frutti|Tutti Frutti (Ausschnitt)|Tutti Frutti (Cocktail)|Tutti Frutti (Penniman)|Tutti Frutti (screen test)|Tutti Frutty|Tuttie Frutti|Tutto Frutti|Tuttu Frutti
+Long Tall Sally|Long Tall Sally (The Thing)|Long Tail Sally|Long Tall Sally (screen test)|Long Tall Saly|Long Tall Selly
+Johnny B. Goode|Johnny B. Good|Johnny Be Good|Johnny Be Goode|Johnny B.Goode|Johhny B. Goode|Johnnie B. Goode|Jonny B Goode
+Roll Over Beethoven|Rol Over Beethoven|Roll Over Beetoven
+My Ding-A-Ling|My Din a Ling|My Dingaling
+You Never Can Tell|You Can Never Tell|You Never Can Tell (Pulp Fiction)
+[2]
+Sweet Little Sixteen|Sweet Little Sixteen (Surfin' USA)|Sweet little siteen
+Rock and Roll Music|Rock 'n' Roll Music|Rock'n'Roll Music|Rock'n Roll Music
+Carol|Carole
+No Particular Place To Go|No Particual Place to Go|No Particuliar Place to Go|No Paticular Place to Go
+The Girl Can't Help It|Girl Can't Help It|The Gilr Can't Help It|The Girl Can't Help|The Girl Cant't Help It
+School Days|School Day|School Day (Ring! Ring! Goes The Bell)|Schooldays|School Day (aka Hail Hail Rock 'n' Roll)|School Days (Ring! Ring! Goes the Bell)|School Day (Hail ! Hail ! Rock'n'Roll)|School Day (Hail Hail Rock 'n' Roll)|School Days (Hail Hail Rock 'n' Roll)|School Days (Ring Goes The Bell)|Schoolday|Schoolday (Instrumentalsolo und Strophe 5)|Schoolday (Ring Ring Goes the Bell)
+Brown Eyed Handsome Man|Brown eyed handsom man
+Too Much Monkey Business|Too Much Money Business
+Let It Rock|Let It Rock (Rockin' On The Railroad)
+Rip It Up|Rit It Up|Rip It Pup
+Reelin' and Rockin'|Reelin' And A Rockin'|Reeling and Rocking|Reelin' & Rocking|Reelin and a Rocking|Reelin' 'n' Rockin'|Reelin' and Rocckin'|Reelin' and Rollin'|Reelin'and Rockin'|Reeling And A Rocking
+Around and around
+Come On
+Nadine|Nadine (Is It You?)|Nadine (Is That You)
+She's Got It
+Keep a Knockin'|Keep on Knockin'|Keep On Knocking|Keep a Knocking|Keep Knockin'|Keep a Rockin'
+Promised Land|The Promised Land|Promies Land
+Little Queenie|Little Queeny
+Ooh! My Soul
+Run Rudolph Run|Run Rodolph Run|Run Rudolf Run|Run Rudlolph Run|Run Ruldolph Run|Run Run Rudolph|Run, Rudoplh Run
+Baby Face|Babyface
+Slippin' and Slidin'|Slippin' and Slidin' (Peepin' and Hidin')|Slippin' an' Slidin|Slippin' 'n Slidin'|Slippin' An' A-Slidin'|Slippin' And A - Slidin'|Slippin' and Sliddin'|Slippin' and Slidin' (Peppin' and Hidin')
+Ready Teddy|Ready Teady|Reddy Teddy
+Jenny, Jenny
+[3]
+Send Me Some Lovin'|Send Me Some Loving
+Merry Christmas Baby
+Memphis Tennessee|Memphis Tennesee|Memphis Tennesse|Menphis Tennesse|Menphis, Tennessee
+Back in the U.S.A.|Back in the U S A|Back to the USA
+Hound Dog
+Wee Wee Hours|The Wee Wee Hours|Wee Wee Hours (Blues)
+Miss Ann|Miss Anne|Miss An
+No money down
+Money Honey|Money Money
+You can't catch me|You Can' Catch Me|You Can´t Catch Me
+Oh Baby Doll
+Whole Lotta Shakin' Goin' On|Whole Lotta Shakin' Going On|Whole Lotta Shaking Going On|A Whole Lotta Shakin' Goin' On|Whole Lotta Shakin Going|Whole Lotta Shakin'Goin'Ön|Whole Lotta Shakin'n Goin' On
+True Fine Mama|True Fine Mamma|True Fine Mam|True Fine Mama (True Fine Baby) (incomplete)
+Thirty Days|Thirty Days (To Come Back Home)
+Worried life blues|Wooried Life Blues
+Sweet Little Rock and Roller|Sweet Little Rock 'N' Roller|Sweet Little Rock And Roll|Sweet Little Rock'n'Roller|Sweet Little Rock'n Roller|Sweet Litte Rock and Roller
+Can't Believe You Wanna Leave|Can't Balieve You Wanna Leave
+Short Fat Fanny|Short Fat Fannie|Short Fan Fanny|Short Fat Nanny
+Almost grown|Almost green
+All Around the World
+Havana moon|Havanna Moon
+Route 66|(Get Your Kicks on) Route 66
+Bama Lama Bama Loo|Bam Lama Bama Lou|Bama Bama Bama Loo|Bama Lama Bama Lou
+Deep Feeling|Deep Feeing|Deep Feelin
+Guitar Boogie
+Memphis|Memphis (Memphis Tennessee)|Memphis (Tenneesse)
+By the Light of the Silvery Moon|By the Light of the Silver Moon
+I Got to Find My Baby
+Bye Bye Johnny
+Confessin' the Blues|Confessing the Blues
+Baby
+Childhood sweetheart|Chilhood Sweetheart
+Directly From My Heart
+Groovy Little Suzy|Groovy Little Suzie|Groovy Little Suzi
+Jo Jo Gunne|Joe Joe Gunne
+Kansas City|Kansas City (Hey Hey Hey)
+Blueberry Hill|Blue Berry Hill
+Get Rich Quick
+Blue Feeling
+Cherry Red
+Drifting heart
+Beautiful Delilah|Beautiful Deliliah|Beautifull Delilah
+Mad Lad
+I Got It|I Got It (chatter & master)
+Go Go Go|Go Go Go (Johnny B. Goode)
+Too Pooped to Pop|Too Pooiped to Pop|Too Pooped to Top
+Don't You Lie to Me
+Maybe I'm Right
+Shake a Hand|Shake a Hand (If You Can)|Shake a Hand (undubbed)
+Downbound Train|Down Bound Train|The downbound train|The Down Bound Train
+Driftin' Blues|Drifting Blues
+Hey Pedro|Hey Pedro (Lazy Pedro)
+I'm just a Lonely Guy|I'm Just a Lonely Guy (All Alone)|I'm Just a Lonely Boy|I'm Just a Lovely Guy
+Lawdy Miss Clawdy|Lawdy Miss Clawdie
+She Knows How to Rock|She Knows How to Rock (Rock Me)
+Vacation Time
+Betty Jean
+Jaguar and Thunderbird|Jaguar and the Thunderbird
+Without Love|Without Love (There Is Nothing)
+All Night Long
+[5]
+Tulane
+[4]
+01 Johnny B. Goode
+02 School Days
+03 Roll Over Beethoven
+04 Rock & Roll Music
+05 No Particular Place to Go
+06 Too Much Monkey Business
+07 Brown Eyed Handsome Man
+07. Route 66
+08. Run Rudolph Run
+08 Sweet Little Rock and Roller
+09 Carol
+10 You Never Can Tell
+11 Promised Land
+12 Back in the U.S.A.
+13 Memphis
+14 Let It Rock
+15 Little Queenie
+16 Around and Around
+17 Maybellene
+18 Sweet Little Sixteen
+21 Blues
+22 Blues
+3/4 Time (Enchiladas)|3/4 Time
+30 Days
+A Deuce
+A Little Bit of Something (Beats a Whole Lot of Nothing)|A Little Bit of Something
+Adulteen
+After It's Over
+Aimlessly Driftin'
+Ain't No Tellin'
+Ain't Nothing Happening|Ain't Nothin' Happenin'
+Ain't That Good News
+Ain't That Just Like a Woman
+All Aboard
+All About It
+Always
+Amazing Grace|Amazing Grace (a capella)
+Anne Is Back
+Annie Is Back
+Annie Is Black
+Annie Lou
+Annie's Back
+Anthony Boy
+Anyway You Want Me
+Away from you
+Baby Doll
+Baby Don't You Tear My Clothes
+Baby Don't You Want a Man Like Me
+Baby What You Want Me to Do
+Back to Memphis
+Bad Luck, Heartaches and Trouble
+Bailando el twist
+Baime Laima Baima Loo
+Band Intros
+Be Bop a Lula
+Beautiful Delilah Tks. 15 & 16
+Beer Drinking Woman
+Belle Star
+Belle starr
+Belly Starr
+Berry Pickin'|Berry Picking
+Big Ben Blues|Big Ben
+Big Boys
+Big House Reunion
+Bio|Bio (KBCO-FM Boulder, CO. Early 90s)
+Blue on Blue
+Blues #1
+Blues for Hawaiians|Blues For Hawaiins
+Blues Tune
+Bo Diddley
+Bo Hoo Hoo Hoo (I'll Never Let You Go)|Bo Hoo Hoo Hoo
+Bon Soir Cherie
+Bonie Moronie
+Bonsior Chéri
+Bonsoir Cherie
+Bony Maronie
+Bony Moronie
+Boo Hoo Hoo Hoo (I'll Never Let You Go)|Boo Hoo Hoo Hoo|I'll Never Let You Go (Boo Hoo Hoo Hoo)
+Boo Hoo Hoo (I'll Never Let You Go)|Boo Hoo Hoo
+Boo Hoo (I'll Never Let You Go)|Boo Hoo
+Bordeaux in My Pirogue
+Bordeaux in My Pirough
+Born on the Bayou
+Bo's Beat
+Bound to Lose
+Brenda Lee
+Bring Another Drink
+Bring Another Woman
+Bring It Back Home to Me
+Broken arrow
+Broken Arrow/Childhood Sweetheart
+Brown Eyed Handsome Man - 1956 Version
+Brown Sugar
+Burning Up With Love
+But I Try
+Butterscotch
+By the Light of a Sivery Moon
+By the Light of the Moon
+California (I'm Comin')|California
+Call His Name
+Call My Name
+Campus Cookie
+Can I Count on You
+Can't Believe You
+Can't Believe You Wanna Leave 1978
+Caro_
+Carol Chuck
+Carol/Little Queenie
+Casper the Friendly Ghost
+C.C. Rider|C. C. Rider
+C.C. Rider - Live at Fillmore Auditorium, San Francisco, CA/1967
+Certainly Lord
+C'est La Vie
+Chain of Fools (Chain, Chain, Chain)|Chain of Fools
+Chains of Love
+Changed
+Check Me Out
+Chicken Little Baby
+Christmas
+Chuck Berry Dialog
+Chuck Berry Megamix
+Chuck's Beat
+Chuckwalk
+Club Nitty Gritty
+Come Back Maybelline
+Come by Here, My Lord
+Come Together
+Coming Home
+Concerto In "B Goode"
+Country Line
+County Line
+Crazy Arms
+Cross Over|Crossover
+Crying in the Chapel
+Crying Steel
+Dance What You Wanna
+Dancin' Around the World
+Dancin' Round the World
+Dancing All Around the World|Dancin' All Around the World|Dancin' All Around the World (Dance a Go Go)
+Dancing All Over the World
+Dancing in the Street
+Darlin'
+Dear Dad
+Destination
+Destruction
+Dew Drop Inn|Dewdrop Inn
+Día escolar
+Dialog 1
+Ding-A-Ling
+Diploma for Two
+Directly From My Heart to You|Directly from Heart to You
+Directly From the Heart
+Do It-To It
+Do Lord
+Do Lord Remember Me
+Do You Care
+Do You Feel It
+Do You Love Me|Do You Love Me (unreleased)
+Dock of the Bay|(Sittin' on) The Dock of the Bay|The Dock of the Bay
+Documentary
+Does Jesus Care
+Don't Deceive Me (Please Don't Go)|Don't Deceive Me
+Don't Lie to Me
+Don't You Know
+Don't You Know I
+Down the Road a Piece|Down the road apiece|Down the Road Apiece (Raye)
+Downtown Train
+Driftin' Blues - Live at Fillmore Auditorium, San Francisco, CA/1967
+Dust My Broom
+Dutchman
+Early One Morning|Early One Morning (Blues)
+Elevator Operator
+Elle est terrible
+End Credits: School Days (underscore)|End Credits: School Days
+Every Day We Rock and Roll
+Every Hour
+Every Night About This Time|Everynight About This Time
+Every Time I Feel the Spirit
+Every Time I Think About You
+Everybody We Rock and Roll
+Everyday I Have the Blues
+Everyday We Rock & Roll
+Everytime I Feel the Spirit
+Eyes of Man
+Fast B 6
+Feelin' It
+Feelin It - Live at Fillmore Auditorium, San Francisco, CA/1967
+Festival
+Fillmore Blues
+Fillmore Blues - Live at Fillmore Auditorium, San Francisco, CA/1967
+Fireball
+Fish & Chips
+Flying Home|Flyin' Home
+Flying Home - Live at Fillmore Auditorium, San Francisco, CA/1967
+Fool at the Wheel
+Fraulein
+Freedom Blues
+Freedom Ride
+Function at the Junction
+Funk Proof
+Funky Dish Rag
+Gawrsh Golly Goofy
+Gawsh Golly Goofy
+Gene Nobles' 'Royal Crown' Hairdressing Ad
+Gerald Jones
+Get Down
+Get Down With It|Get Down With It (Do the Jerk)
+Get Rhythm
+Ghetto Rock
+Girl From Central High
+Go Bobby Soxer
+Go, Johnny Go (a.k.a. Johnny B. Goode)|Go, Johnny Go
+Go Shabba Go
+God Is Real
+God's Beautiful City
+Goin' Home|Going Home
+Going Home Tomorrow|Goin' Home Tomorrow|Goin'Home (Tomorrow)
+Goinn' Home (Tomorrow)|Goinn' Home
+Golden Arrow
+Golly Miss Molly
+Good Lookin' Woman|Good Looking Woman
+Good Lovin' Woman|Good Loving Woman
+Good Morning Little School Girl
+Good Morning Little Schoolgirl
+Goode
+Goodnight Irene
+Goodnight Sweetheart Goodnight (aka Bonsoir Cherie)|Goodnight Sweetheart Goodnight
+Goodnight, Well It's Time to Go|Goodnight Well It's Time To Go (Goodnight Sweetheart)|Goodnight Well It´s Time To Go
+Goonight It's Time to Go
+Got It and Gone
+Got my mojo werking
+Got My Mojo Working
+Got to Find My Baby
+Grand Slam
+Great Gosh A' Mighty!
+Great Gosh a'Mighty|Great Gosh A'Mighty! (It's a Matter of Time)
+Green Power
+Greenwood, Mississipp
+Greenwood, Mississippi
+Gun
+Hail Hail Rock 'n' Roll|Hail Hail Rock and Roll
+Hail Hail Rock'n'Roll
+Happy Endings
+Have Mercy Judge
+Have Yourself Merry Christmas Baby
+He Got What He Wanted (but He Lost What He Had)|He Got What He Wanted|He Got What He Wanted (but Lost What He Had)
+He Is Real
+Hebbie Jeebies
+Heeby-Jeebies|Heebie Jeebies|Hebby-Jebbies
+Heeby-Jeebies Love
+Hello Little Girl Goodbye
+Here Today
+Here We Go Loopty-Loo
+He's Got the Whole World in His Hands
+He's My Star
+He's Not Just a Soldier
+Hey Hey Hey
+Hey-Hey-Hey-Hey|Hey-Hey-Hey-Hey! (Going Back to Birmingham)|Hey Hey Hey Hey (Goin' to Birmingham)
+Hi Heel Sneakers
+His Daughter Caroline
+Hole in the Wall
+Holy Mackeral
+Holy Mackerel
+Honest I Do
+Honey Honey
+Honey Hush
+Hoochi' Coochi' Man
+Hoochie Coochie Man
+Hoochie Kootchie Man
+Hoocie Coochie Man
+Hootchie Coochie Man
+Hootchie Kootchie Man
+Hot Nuts
+House Lights
+House Of Blue
+House of Blue Light
+House Of Blue Lights
+How High the Moon
+How High the Moon #2
+How you've changed
+Hurry Sundown
+I Ain't Never
+I Asked the Lord
+I Bought It All on Myself
+I Brought It All On Myself
+I Brought It on Myself
+I Can't Believe
+I Can't Believe You
+(I Can't Get No) Satisfaction|Satisfaction
+I Do Really Love You|I Really Do Love You
+I Don't Know What You Got|I Don't Know What You Got (but It's Got Me)
+I Don't Know What You've Got
+I Don't Know What You've Got but It's Got Me
+I Don't Know What You've Got but It's Got Me, Part I
+I Don't Know What You've Got but It's Got Me, Part II
+I Don't Know What You've Got but It's Got Me Parts 1 & 2
+(I Don't Stand) A Ghost of a Chance|A Ghost of a Chance
+I Don't Want to Discuss It
+I Feel Pretty
+I Found My Way
+I Git a Little Lonely
+I Got a Booking
+I Got a Woman
+I Just Want to Make Love to You
+I Know the Lord
+I Love Her, I Love Her
+I Love My Baby|I Love My Babe
+I Love You
+I Need Love
+I Need You Baby
+I Never Thought
+I Saw Her Standing There
+I Still Got the Blues
+I Surrender All
+I Want Jesus to Walk With Me
+I Want to Be Your Driver
+I Will Not Let You Go
+If I Pick Her Too Hard (She Comes out of Tune)|If I Pick Her Too Hard
+If I Were
+If You Pick Her Too Hard (She Comes Out of Tune)|If You Pick Her Too Hard
+If You're Happy and You Know It
+If You've Got the Lord on Your Side (Everything Will Be All Right)|If You've Got the Lord on Your Side
+I'll Fly Away
+I'll Keep on Living After I Die
+I'll Never Let You Go
+I'm a Man (Berry's Blues)|I'm a Man
+I'm a Rocker
+I'm Back
+I'm Gonna Tell God All My Troubles
+I'm in Love Again
+I'm In The Danger Zone
+I'm in the Twilight Zone
+I'm Just a Lucky So and So
+I'm Just a Name
+I'm Quittin' Show Business|I'm Quitting Show Business
+I'm Quitting Show Business Part 1
+I'm Quitting Show Business Part 2
+I'm Quitting Show Business, Pt. 1
+I'm Quitting Show Business, Pt. 2
+I'm So Lonesome I Could Cry
+I'm Taking About You
+I'm Talking About You|I'm Talkin' About You
+I'm Talking 'Bout You
+I'm Through With Love
+I'm Trampin'|I'm Tramping
+I'm Your Hoochie Choochie Man
+I'm Your Hoochie Coochie Man
+I'm Your Hootchie Cootchie Man
+In-Go
+In My Heart
+In the Middle of the Night
+In the Name
+In the Wee Hours
+In the Wee Wee Hours|In The Wee Wee Hours (I Think Of You)
+In Times Like These
+Ingo
+Instrumental|Instrumental (Testing)
+Instrumental Boogie
+It Ain't Watcha Do|It Ain't Watcha Do (It's the Way How You Do It)
+It Ain't What You Do, It's the Way How You Do It
+It Ain't Whatcha Do
+It don' take but a few minutes
+It don't take but a few minutes
+It Hurts Me Too
+It Hurts Me Too - Live at Fillmore Auditorium, San Francisco, CA/1967
+It Is No Secret|It Is No Secret (What God Can Do)
+It Takes Everything to Serve the Lord
+It Wasn't Me|It Wasn't Me (Undubbed)
+It's a Miracle
+It's My Own Business
+It's Real
+It's to Dark in There
+It's Too Dark In There
+Itsy Bitsy Spider
+I've Changed
+I've Just Come From the Fountain
+Jamaica Farewell
+Jamaica Farewell Song
+Jamaica Moon
+Jambalaya
+Jenny Jenny Jenny
+Jesus Walked This Lonesome Valley
+Jesus Walked This Way
+Jhonny B. Goode
+Jo Jo Gun
+Joe Joe Gun
+Johnny B. Blues
+Joy Joy Joy|Joy, Joy, Joy (Down in My Heart)
+Joy to the World
+Just a Closer Walk With Thee
+Kansas City + Hey-Hey-Hey-Hey!|Kansas City - Hey Hey Hey Hey
+Keep It Up
+Key To the Highway
+Keys To The Highway
+King of Rock and Roll
+La Jaunda|La Jaunda (Espanola)|La Jaunda (Español)
+La Juanda|La Juanda (Española)
+Lady B. Goode
+Lady Miss Claudie
+Lajauda
+Lajaunda
+Lajuaunda
+Land of Thousand Dances|Land of a Thousand Dances
+Lang Tall Sally
+Last Year's Race Horse (Can't Run in This Year's Race)|Last Year's Race Horse
+Laugh and Cry
+Lawdie Miss Claudie
+Lawdy Miss Claudie
+Let It Roll
+Let Me Sleep Woman
+Let's Boogie
+Let's Do Our Thing Together
+Let's Pray for Peace
+Let's Twist Again
+Lifetime Friend
+Little Fox
+Little Marie
+Little Richard Radio Station Id
+Little Richard's Boogie
+Little Richard's Testimony: What Am I Supposed to Do Without Jesus
+Little Star
+Liverpool Drive
+London Berry Blues
+Lonely All The Time (Crazy Arms)|Lonely All The Time|Crazy Arms (Lonely All the Time)
+Lonely Guy
+Lonely School Days
+Lonely School Days #2
+Lonely Schooldays
+Lonesome and Blue
+Long Live Rock 'n' Roll|Long Live Rock and Roll
+Lord Have Mercy|Lord Have Mercy (I'm So Lonely)
+Lord, I Want to Be a Christian (in My Heart)|Lord, I Want to Be a Christian
+Louie Louie
+Louie to Frisco
+Louis to Frisco
+Lovesick Blues
+Low Feeling
+Low Feeling Slow Blue Feeling)
+Lucky So and So
+Ma Dear
+Ma Dear, Ma Dear
+Mabelline
+Mamphis Teenessee
+Maybeline|Maybeline (sic)
+Maybellene/Wee Wee Hours
+Mean Old World
+Megamix: Good Golly Miss Molly
+Megamix: Whole Lotta Shakin' Going On
+Memories Are Made Of This
+Merrily We Rock and Roll
+Merry Christmas Baby/Run Rudolph Run
+Midnight Special
+Midnite Special
+Milky White Way
+Misery
+Mississippi
+Mockinbird Sally
+Mockingbird Sally
+Mojo Hand
+Money|Money (That's What I Want)|Money (Whith jimi hendrix)
+Money Is
+Move It
+Movin' on Down the Line
+Mum's the Word
+My Babe
+My Bellene
+My Desire
+My Ding-a-ling (live (1972/Lanchester Arts Festival))|My Ding-a-ling (live )
+My Ding-A-Ling - Live at Fillmore Auditorium, San Francisco, CA/1967
+My Ding-a-ling (live single edit (1972/ at Lanchester Arts Festival))|My Ding-a-ling (live single edit )
+My Dream|My Dream (poem)
+My Heart Will Always Belong to You
+My Little Love-Light
+My Little Lovelight
+My Mustang Ford
+My Pad (Poem)|My Pad
+My Tambourine
+My Wheels Are Slippin'
+My Wheel's Been Slipping All the Way|My Wheels Been Slippin' All The Way
+My Wheels They Are Slippin' All the Way
+My Woman
+Need Him
+Never Gonna Let You Go
+Night Beat
+No Particular Place...
+Nuki Suki
+O Baby Doll
+O Rangutang|O'Rangutang
+Off of Rampart Street
+Oh Baby Doll/Lajaunda
+Oh Captain
+Oh Carol
+Oh Louisiana
+Oh Maria
+Oh My Soul
+Oh What a Thrill
+Oh Where, Oh Where Has My Little Dog Gone?
+Oh Why?
+Oh Yeah
+Ohh My Soul|Ohh! My Soul (speeded up master)
+Old Baby Doll
+Old MacDonald
+Old Ship of Zion
+On the Magic School Bus
+On Top of Spaghetti
+One for My Baby (And One More for the Road)|One for My Baby|One for My Baby (And One for the Road)
+One O'Clock Jump|One O'Clock Jump (unreleased)
+One Ray of Sunshine
+One Sixty Nine AM
+Only You|Only you (and you alone)
+Ooh Boop Be Doo
+Open Up the Red Sea
+Operator
+Our Little Rendezvous|Our little rendez-vous|Our Little Rendevous
+Over Yonder
+Pass Away
+Please Have Mercy On Me
+Poor Boy Paul
+Poor Dog (Who Can't Wag His Own Tail)|Poor Dog
+Precious Lord
+Precious Lord, Take My Hand
+Prophet of Peace
+Pulp Fiction
+Pulp Fiction - Chuck Berry - You Never Can Tell
+Puppy Dog Song
+Put Her Down
+Queenie
+Rain Eyes
+Ramblin' Rose
+Ramona Say Yes
+Reelin' andere rockin'
+Reelin' 'n' Rockin' Someday
+Reelin', Rollin', And Rockin'
+Reelin's - Rockin
+Rice, Beans and Turnip Greens
+Rice, Read Beans and Turnip Greens
+Rice, Red Beans and Turnip Greeens
+Rice, Red Beans and Turnip Greens
+Richard's Commercial
+Ride on King Jesus
+Riding Along (KBCO-FM Boulder, CO. Early 90s)|Riding Along
+Right It Up
+Right Off Rampart Street
+Rip It Rip
+Rittle Marie
+Roch 'n' Roll Music
+Rock at the Philharmonic
+Rock Cradle Rock
+Rock Island Line
+Rockin'
+Rockin' at the Fillmore
+Rockin' At The Philarmonic
+Rockin' at the Philharmonic|Rocking At The Philharmonic
+Rockin' Robin (Skeemegamash)|Rockin' Robin
+Rockin' Rockin' Boogie
+Rockin' With the King
+Rocking Chair
+Rocking on the Railroad
+Rocky Mountain Way
+Roll Away
+Roll Back the Rock (To the Dawn of Time)|Roll Back the Rock
+Roll 'em Pete
+Roll 'em Pete (live single edit (at Lanchester Arts Festival))|Roll 'em Pete (live single edit )
+Roll Over the Clock
+Rolli Polli
+Roly Poly|Rolly Polly
+Roolin' and Rockin'
+Roolin'and Rockin'
+Rose Marie
+Rose Mary
+'Round and 'Round
+Royal Crown Hair Dressing Ad
+Rubber Duckie
+Run around
+Run Joe
+Sad Day, Long Night
+San Francisco Dues
+Sanctified, Satisfied Toe-Tapper
+Say You'll Be Mine
+School Day (Ring! Ring! Goes The Bell)/Deep Feeling|School Day /Deep Feeling
+School Days aka Hail, Hail Rock and Roll
+Scuba Party
+Search Me
+Search Me Lord
+Second Line
+Send Me Lovin'
+Send Me Some Lovin' 1978
+Settin' the Woods on Fire
+Shake Rattle & Roll
+She Broke Down
+She Once Was Mine
+She Still Loves You
+She'll Be Comin' Around the Mountain
+She's My Star|She's My Star (a cappella)
+She's Together
+Short Fat Annie
+Sittin' Here Drinkin' Again|Sittin' Here Drinking Again
+Slipin' & Slidin' (Peepin' and Hidin')|Slipin' & Slidin'
+Slippin' and Slidn' (Peepin' and Hidin')|Slippin' and Slidn'
+Sneak the Freak
+So Long
+Solo by Chuck Berry
+Some People
+Somebody Saw You
+Somebody's Comin'
+Someone Cares
+Somethin' Else
+Something Moves in My Heart|(Everytime I Think About You) Something Moves in My Heart
+Song of My Love|The Song of My Love
+Soul Man
+Soul Rockin
+Soul Train
+South of Her Border
+South of the Border
+Southern Child
+Spending Christmas|Spending Christmas (My Blue Christmas)
+Spreadin' Natta, What's the Matter?
+St. Louis Blues
+St. Louis to 'Frisco
+Star Spangled Banner/School Day
+Star Spangled Banner/School Days
+Stay Sharp
+Steal Miss Liza (Steal Liza Jane)|Steal Miss Liza
+Still Got the Blues
+Still Miss Liza Jane
+Stingy Jenny
+Stinkey
+Stop and listen
+Studio chatter
+Sue Answer
+Sumpin' Jumpin'
+Surfin' Steel|Surfin' Steel (Cryin' Steel)|Surfing Steel
+Surfin' U.S.A.
+Surfing Street
+Swanee River
+Sweet Little 16
+Sweet Little Rock'
+Sweet Little Sixteen - Single Version
+Sweet Little Sweet Sixteen
+Sweet Sixteen
+Talin' About You
+Talkin' About My Buddie
+Talkin' About My Buddy
+Talkin' About Soul
+Talkin' About You
+Talkin' 'Bout Soul|Talking 'Bout Soul
+Talkin'Bout Soul
+Tall Sally
+Taxi Blues
+Tell God All My Troubles (All About It)|Tell God All My Troubles
+Tell God My Troubles
+Tell Me You Love Me
+That´s the Only Way to Live
+That's My Desire
+That's None of Your Business
+The Barry Richard's Theme
+The Blues
+The Captain Calls for You
+The Commandments of Love
+The Hokey Pokey
+The Little Girl From Central
+The Little Girl From Central High
+The Love I Lost
+The Man and the Donkey|Man and the Donkey
+The Mix
+The Most Can Offer
+The Most I Can Offer|The Most I Can Offer (Just My Heart)
+The Most That I Can Offer (Just My Heart)|The Most That I Can Offer
+The Power
+The Promise Land
+The Question (Wha'cha Gonna Do?)|The Question
+The Rill Thing
+The Saints
+The Things I Used to Do
+The Twist
+The Way It Was Before
+The Way You Do the Things You Do
+The World Can't Do Me
+There Is Someone (Worse Off Than I Am)|There Is Someone
+(There Will Be) Peace in the Valley (for Me)|Peace in the Valley
+Things I Use to Do
+Think of You
+Thinkin' About My Mother|Thinking About My Mother
+Thinkin' 'Bout My Mother
+Thirteen Question Method
+Thirteen questionmethod
+Thirteen Questions Method
+Thirty Days (To Come Back Home)/Together|Thirty Days /Together
+This Land Is Your Land
+Thomasine
+Thriteen Questions Method
+Time Was
+To Piiped to Pop
+Together (We Will Always Be)|Together|Together (We'll Always Be)
+Too Late
+Too Much
+Too Pooped to Pop "Casey"
+Travelin' Shoes
+Travellin' Shoes
+Trick or Treat
+Troubles of the World
+Try Some of Mine
+Try to Help Your Brother
+Turn on the Houselights
+Tuti-fruti
+Tutti Frutti - Beginn
+Tutti Frutti Reloaded
+Tutti Frutti vs Beats
+Twebty One Blues
+Twinkle, Twinkle, Little Star
+Twins
+Two-Time Loser
+Unknown Spanish Song
+Untitled
+Untitled Instrumental
+Valley of Tears
+Vaya Con Dios
+Viva Viva Rock 'n' Roll|Viva Viva Rock and Roll|Viva Rock and Roll
+Walk With Me
+Wang Dang Doodle
+Want to Be Your Driver
+We Shall Walk Through the Valley (in Peace)|We Shall Walk Through the Valley
+We We Hours
+Wee Baby Blues
+Wee Hour Blues
+Wee Hours Blues
+Welcome Back Pretty Baby
+Well
+Well All Right
+Well Alright
+What Am I Supposed to Do Without Jesus
+What's It All About?
+When the Saints Go Marching In
+Where Will I Find a Place to Sleep This Evening?
+Whole Lot Of Shakin' Going On|Whole Lot of Shakin' Goin' On
+Whole Lot O'Shakin' Going On
+Whole Lotta Shakin'
+Why Did You Leave Me
+Why Don't You Change Your Ways
+Why Don't You Love Me|Why Don't You Love Me (Like You Used to Do)
+Why Should We End This Way
+WLAC Commercial
+Wonderful Woman
+Wonderin'
+Woodpecker
+Wuden't Me
+You and My Country
+You Are My Sunshine
+You Better Stop
+You Came a Long Way From St. Louis
+You Go to My Head
+You Gotta Feel It
+You Keep a Knockin'
+You Two
+You'd Better Stop
+Your Lick
+Zip-a-Dee-Doo-Dah

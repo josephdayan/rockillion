@@ -1,0 +1,659 @@
+prompt: Name a song by R.E.M..
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Losing My Religion|Loosing My Religion|Losing My Religion (5.1 surround sound)|Losing by Religion
+Man on the Moon|Man of the Moon|Man on the Moon (music video)|Man on the Moon (orchestral)
+The One I Love|One I Love
+Shiny Happy People|Shiny Happy People (5.1 surround sound)|Shiny Happy People (Furry Happy Monsters)|Shiny Happy People (music video)
+It's the End of the World as We Know It|It's the End of the World
+Everybody Hurts|Everybody Hurts (music video)
+[2]
+Love Is All Around
+Imitation of Life|Imitation of Life (Um anjo caiu do céu)|Imitation of Life (broadcast during Jeremy Vine show)
+Stand|Stand (Cuts In)
+Orange Crush|Orange Crash
+Drive|Driver|Drive (music video)
+Fall on Me
+Daysleeper|Day Sleeper|Day Sleeper (music video)|Daysleeper (Uptake performance)
+Finest Worksong|Finest Work Song
+Bad Day|Bad Day (5.1 surround sound)
+Electrolite|Electrolyte
+(Don't Go Back to) Rockville|Rockville
+Leaving New York
+Pretty Persuasion|Pretty Persuasions
+The Great Beyond|Great Beyond|The Great Beyond (5.1 surround sound)
+Supernatural Superserious|Supernatual Superserious
+Radio Free Europe|Radio Free Europe (Hib Tone)
+What's the Frequency, Kenneth?|What's the Frequency, Kenneth? (music video)
+Find the River|Find the River (music video)
+[3]
+Bang and Blame|Bang and Blame (music video)
+Gardening at Night
+Strange Currencies
+Disturbance at the Heron House|A Disturbance at the Heron House|Disturbance at Heron House|Disturbance at the Herion House
+Perfect Circle
+Crush With Eyeliner|Crush With Eyeliner (music video)
+Tongue|Tongue (music video)
+Begin the Begin
+Half a World Away|Half a World Away (5.1 surround sound)|Half a World Away (music video)
+Sitting Still
+Walk Unafraid
+Radio Song|Radio Song (5.1 surround sound)|Radio Song (Breakdown)|Radio Song (hard)|Radio Song (music video)|Radio Song (soft)|Radiosong
+Lotus|Lotus (Uptake performance)|Lotus (music video)
+Driver 8
+Get Up
+Swan Swan H|Swan Swan
+Superman
+So. Central Rain|So. Central Rain (I'm Sorry)|So.Central Rain
+At My Most Beautiful|At My Most Beautiful (Uptake performance)|At My Most Beautiful (music video)|At My Most Beautuful
+I Believe
+Little America
+Animal|Animal (5.1 surround sound)
+Hollow Man
+I'll Take the Rain
+1,000,000
+Just a Touch
+Low|Low (5.1 surround sound)|Low (music video)
+Ages of You
+Exhuming McCarthy|Exuming McCarthy
+Hyena
+I've Been High|Ive Been High (Knowbody Dahoud Darien for 12 Nations)
+Welcome to the Occupation
+Belong|Belong (5.1 surround sound)|Belong (music video)
+Pop Song 89|Popsong 89
+Second Guessing|Second Coessing
+World Leader Pretend
+Suspicion|Suspicion (Uptake performance)
+She Just Wants to Be
+Wolves, Lower
+Wendell Gee
+These Days
+Windout|Wind Out
+The Sidewinder Sleeps Tonite|The Sidewinder Sleeps Tonite (music video)
+Star 69|Star 69 (music video)
+White Tornado
+[5]
+Country Feedback|Country Feedback (5.1 surround sound)|Country Feedback (music video)
+[4]
+10K Minimal
+165 Hillcrest
+20th Century Boy
+2JN
+32 Chord Song
+40 Sec.
+40 Second Song
+6-8 Passion & Voc
+6 Days (short film)|6 Days
+7 Chinese Bros.
+7 Chinese Brothers
+8 Miles High
+9-9
+9-9 Wind Out
+#9 Dream
+9-Nine
+99 Windout
+A Different Girl|Different Girl
+A Girl Like You
+A Joyful Noise in Time With REM Mike Mills ID
+A Joyful Noise in Time With REM Peter Buck ID
+A Month of Saturdays
+A Profound Love of Music
+A Song That Should Have Been a Hit
+Academy Fight Song|Accademy Flight Song
+Accelerate
+Accelerated
+Action
+Adagio
+After Hours|Afterhours
+Aftermath
+Afterthought
+Ain't No Sunshine
+Airliner
+Airportman
+Alive and Living Now
+(All I Have to Do Is) Dream|Dream|Dream (All I Have to Do)
+All I Want
+All the Best
+All the Right Friends|All the Right Friends (5.1 surround sound)
+All the Way to Reno (You're Gonna Be a Star)|All the Way to Reno
+Alligator_Aviator_Autopilot_Antimatter
+AM Boo
+Ambulance Blues
+Andy Gets Fired
+Arabic Feedback
+Arms of Love
+Around the Sun|Around the Sun (SOS Kinderdorf)
+Around the Sun Redux
+Auctioneer (Another Engine)|Auctioneer
+Audience
+Automatic Press Kit (promotional video)|Automatic Press Kit
+Aw Shit Man
+Baby, Baby
+Baby Come
+Baby I
+Bad Moon Rising
+Band Intros
+Bandwagon
+Barney Miller Theme
+Be Mine
+Beachball
+Beat a Drum
+Because the Night
+Bill's Acoustic
+Binky the Doormat
+Bird Sail
+Birdshead
+Bitter Sweet Me '96
+Bittersweet Me
+Bizzare Love Triangle
+Black Sky 4-14
+Blackbirds
+Blue
+Body Count|Bodycount
+Born to Run
+Bouzouki Song
+Boy in the Well|The Boy in the Well
+Bubblegum Pop
+Burning Down|Burning Down (U.K. double-pack)
+Burning Hell
+C to D Slide 13
+California Dreamin'|California Dreaming
+Camera
+Can't Get There From Here
+Carnival of Sorts (Boxcars)|Carnival of Sorts|Carnival of Sorts (Box Cars)
+Catapult
+Cello Scud
+Centerfield
+Chained to the Wall
+Chance (dub)|Chance
+Chappaquiddick
+(chat)
+Chicken Train
+Chorus and the Ring
+Christmas (Baby Please Come Home)|Christmas
+Christmas Griping
+Christmas in Tunesia
+Christmas in Tunisia
+Christmas Time Is Here
+Christmas Time (Is Here Again)|Christmas Time
+Circus Envy
+Come on and Let It Show
+Coming Full Circle
+Conclusion
+Cranky 4-29
+Crazy
+Crazy Like a Fox
+Credits
+Crisis Point
+Cushy Tush
+Cuyahoga
+Dallas
+Dangerous Time
+Dangerous Times
+Dark End of the Street
+Dark Globe
+Dark Glove (fanclub release)|Dark Glove
+Dead Medium
+Deck the Halls
+Deja Vu All Over Again
+Departure
+Devil Rides Backwards
+Disappear
+Discoverer
+Discussion 1
+Discussion 2
+Discussion 3
+Discussion 4
+Discussion 5
+Discussion 6
+Disguised
+DJ talks
+Do You Believe in Magic
+Documentary
+Don't Fear the Reaper
+Don't Give Up
+Draggin' the Line
+Drive '92
+Driver Eight
+E-Bow the Letter
+Eastern 983111
+Eight Miles Eight
+Electrolyte Follow Up
+Electron Blue
+Eleventh Untitled Song
+Emphysema
+(Encore Cheering)
+End of the World|The End of the World
+End of the World as We Know It
+Endgame|End Game|Endgame (5.1 surround sound)
+Endless Possibilities
+Every Day Is Yours to Win
+Everyday Is Yours to Win
+Experiment 4-28
+Failed Symbolist
+Fall on Me, Part 1
+Fall on Me, Part 2
+Falls to Climb
+Fascinating
+Favorite Writer
+Feeling Gravity's Pull|Feeling Gravity Pulls|Feeling Gravity S Pull
+Femme Fatale
+Final Straw|The Final Straw
+Fireplace
+First We Take Manhattan
+Folsom Prison Blues
+Fortunate Son
+Forty Second Song
+Fretless
+Fretless 1
+Fruity Organ
+Funtime|Fun Time
+Funtime - Radio Free Europe
+Furry Happy Monsters
+Galveston
+Gardening
+Gentle on My Mind
+Get on Their Way|Get On Their Way (What If We Give It Away?)
+Ghost Reindeer in the Sky
+Ghost Rider|Ghostrider|Ghostrider (fanclub release)
+Ghost Riders
+Ghost Riders in the Sky
+Ghostrider in the Sky
+Ghostriders in the Sky
+Glastonbury 1999: Pyramid Stage (Saturday Headline)|Glastonbury 1999: Pyramid Stage
+Gloria
+Good Advices
+Good King Wenceslas
+Gov. of WV Declares R.E.M. Day
+Gravity
+Green
+Green Grow the Rushes
+Ha (We Get Paid for It)
+Hairshirt
+Half a World Away Out of Time
+Hallelujah
+Happy Birthday
+Happy When I'm Crying
+Harborcoat|Harbour Coat|Harbourcoat
+Harlan County With Whistling
+Harpers
+Hastings and Main
+Have You Ever Seen the Rain
+Hello in There
+Heron House
+Hey Hey Nadine
+Hey Little Girl
+Hey Love
+High Speed Train
+Highland Fling 4-29
+Hippie Shake
+Hootenanny
+Hootenany
+Hope
+Horse to Water
+Hot Java
+Houston
+How the West Was Won and Where It Got Us
+Howler Monkey
+Hyema
+I Can Only Give You Everything
+I Can't Control Myself
+I Don't Sleep, I Dream
+I Got You Babe
+I Remember California
+I Shall Be Released
+I Took Your Name
+I Walked With a Zombie
+I Wanna Be Your Dog
+I Wanted to Be Wrong
+I Will Survive
+If I Could Turn You Inside Out
+If You Go Away
+Ignoreland
+I'm Gonna DJ
+I'm Not Over You
+(I'm Not Your) Steppin' Stone|Steppin' Stone
+In the Year 2525
+Indian Summer
+Inside "The Outsiders"
+Instinct
+Instrumental
+Isolated Quote 1
+Isolated Quote 10
+Isolated Quote 2
+Isolated Quote 3
+Isolated Quote 4
+Isolated Quote 5
+Isolated Quote 6
+Isolated Quote 7
+Isolated Quote 8
+Isolated Quote 9
+It Happened Today
+It's a Free World Baby
+It's a Mystery
+It's the of the World as We Know It (And I Feel Fine)|It's the of the World as We Know It
+It's Written in the Wind
+Itunes Originals
+I've Got a Charm
+I've Got You Babe
+Jackson
+Jackson/Dallas
+Jacques Cousteau
+Java
+Jesus Christ
+Kerouac No. 4
+Kerouac No.4
+King of Birds|King of the Birds
+King of Comedy
+King of the Road
+Koala Story
+Kohoutek
+Last Date
+Laughing|Laughing (cut)
+Leave
+Left of Reckoning
+Let It Come Back
+Let Me In
+Letter Never Sent|Letters Never Sent
+Life and How to Live It
+Lightnin' Hopkins|Lightning Hopkins
+Lisa Said
+Lisa Says
+Listen (to Me)|Listen
+Little Girl
+Live for Today
+Living Well Is the Best Revenge
+Living Well Jesus Dog
+Living Well's the Best Revenge
+Losing My Religion 1
+Losing My Religion 2
+Lost Song
+Low Desert
+Low Part 1 & 2
+Lucky
+Lynne and Andy
+Magnetic North
+Make It All Okay
+Man-Sized Wreath
+Mandolin Strum
+Mano negra mala vida
+Maps and Legends
+March Song (King of Birds)|March Song
+Massachusetts
+MC Carthy
+Me in Honey|Me in Honey (5.1 surround sound)
+Me, Marlon Brando, Marlon Brando and I
+Me on Keyboard
+Me on Keys
+Mediocrity
+Memphis Train Blues
+Merry Xmas Everybody
+Michael's Organ
+Midnight Blue
+Midnight Train to Georgia
+Mike's Gtr
+Mike's Pop Song
+Milk and Cookies
+Million
+Mine Smell Like Honey
+Miracle
+Monster
+Monty Got a Raw Deal|Monty I Got a Raw Deal
+Moon River|Moonriver
+Moral Kiosk
+Mr. Richards
+Mr. Tambourine Man
+Mr. Tamburine Man
+Mrs. Robinson
+Munich
+My Most Beautiful
+My Roof Your Roof
+My Youngest Son Came Home Today
+Mystery to Me
+Narrator
+Near Wild Heaven|Near Wild Heaven (5.1 surround sound)|Near Wild Heaven (music video)
+Near Wild Heaven 1
+Near Wild Heaven 2
+Nervous Breakdown
+New Adventures in Hi-Fi EPK
+New Orleans Instrumental #2
+New Orleans Instrumental No. 1
+New Orleans Instrumental No. 2
+New Test Leper
+Night Swim
+Night Swimming '93
+Nightswimming
+No Matter What
+Nola-4/26/10
+Oddfellow's Local
+Oddfellows Local 151
+Oddsfellows Local 151
+Oh My Heart
+Old Man Kensey|Old Man Kensey (fades out)|Old Man Kinsey
+On the Fly
+One
+Only in America
+Opening (Uptake performance)|Opening
+Organ Song
+Out in the Country
+Out of Tune
+Paint It Black
+Pakiderm
+Pale Blue Eyes
+Parade of the Tin Soldiers
+Parade of the Wooden Soldier
+Parade of the Wooden Soldiers
+Parakeet|Parakeet (Uptake performance)
+Passenger|The Passenger
+Peace, Love and Understanding
+People Have the Power
+Permanant Vacation
+Permanent Vacation
+Peter's New Song
+Pete's Acoustic Idea
+Pete's Hit
+Photograph
+Pilgrimage
+Pills
+Pop Song
+PSA (Bad Day)|PSA|Psa (Bad Day) (cut)
+Public Service Spot
+Radar Love
+Radio - Acoustic
+Radio - Band
+Radio Dub
+Radio Ethiopia
+Radio Free Dub
+Radio Free Europe '81
+RadioAcoustic
+Radiosong '91
+Rave On
+Reaching Clarity in Lyric Writing
+Reckoning Coda
+Red Head Walking
+Redefining Pop History
+Redhead Walking
+Reduced
+R.E.M. Live, Volume 3
+R.E.M. Outdoor Projections
+Remember Me
+Reno
+Retrospective
+Revolution
+Revolution 4-21
+Roadrunner
+Rocker
+Rockin' in the Free World
+Romance|Romances
+Rotary 11
+Rotary Eleven
+Rotary Ten
+Route 66
+S. Central Rain (I'm Sorry)|S. Central Rain
+Sad Professor|Sad Professor (Uptake performance)
+Salsa (Underneath the Bunker)|Salsa
+Santa Baby
+Saturn Return
+Scheherazade
+Scherezade
+Secret Agent Man
+See No Evil
+Seven Chinese Bothers
+Seven Chinese Bros.
+Seven Chinese Brothers
+Sex Bomb
+Shakin' All Over
+Shaking Through
+She Just Wants
+Sheherazade
+Shiny Happy People 1
+Shiny Happy People 2
+Shiny People
+Silver Bells
+Sing for the Submarine
+Six Stock Answers
+Skank
+Skin Tight
+Slow Sad Rocker
+Small Town Girl|Smalltown Girl
+Smoking in the Boys Room
+Smoking in the Boysroom
+So Fast, So Numb
+So You Wanna Be a Rock 'n' Roll Star
+So You Want to Be a Rock 'n' Roll Star
+South Central Rain
+Southern Central Rain|Southern Central Rain (I'm Sorry)
+Speed Metal
+Sponge|Sponge (Chicago Dressing Room)
+Spooky
+Sputnik 1
+Star Me Kitten
+Staring Down the Barrel of the Middle Distance
+Station ID
+Strange
+Stumble
+Stumble/Skank
+Stumble-Skank-Saturday Night
+Sugar Cane
+Summer Turns to High
+Summertime
+Surfing the Ganges
+Swan & Swan 8
+Swan Swan Hummingbird
+Sweet Jane
+Sweetness Follows
+Tainted Obligation|Tainted Obligation (Community Trolls)
+Take Seven
+Talk
+Talk 1
+Talk 10
+Talk 11
+Talk 12
+Talk 13
+Talk 2
+Talk 3
+Talk 4
+Talk 5
+Talk 6
+Talk 7
+Talk 8
+Talk 9
+Teenage Kicks
+Texakana
+Texarkana|Texarkana (5.1 surround sound)
+Texarkana 1
+Texarkarna
+That Beat
+That Someone Is You
+The Apologist
+The Ascent of Man|Ascent of Man
+The Ballad of Cat Balou
+The Beginning
+The Biggest College Band in the World
+The Biggest Surprise Hit
+The Cause and Effect of Pageant
+The Dark Horse Favorite Album
+The Flowers of Guatemala|Flowers of Guatemala
+The Impact of Bill Berry Leaving the Band
+The Last Day of Our Acquaintance
+The Lifting|The Lifting (Knowbody Dahoud Darien for 12 Nations)
+The Lion Sleeps Tonight
+The Outsiders
+The Paper Commercial
+The Promised Land
+The Rising
+The Sidewinder Sleeps Tonight
+The Two Most Political Songs on the Record
+The Wake-Up Bomb|Wake Up Bomb
+The Worst Joke Ever
+The Wrong Child
+Theme from Two Steps Onward
+There She Goes Again
+This and That
+This Friendly World
+This Is Not a Show: Live at the Olympia in Dublin
+This Way Up (press kit)|This Way Up
+Throw Those Trolls Away
+Tighten Up
+Time After Time (Annelise)|Time After Time
+Time After Time Etc.
+Time Is on Mike's Side
+Time Piece
+Tired of Singing Trouble
+To Love Somebody
+To the One I Love
+Tom's Diner
+Tony Thrown Out
+Toyland
+Toys in the Attic
+Trash Metal Song
+Tricycle
+Try Not to Breathe
+Turn You Inside Out
+Tusk
+Two Steps Onward
+Überlin
+Underneath the Bunker
+Undertow
+Until the Day Is Done|Until the Day Is Gone
+Up
+Up (hi-resolution audio)
+Uptake (performance)|Uptake
+Uptempo Mo Distortion
+Uptempo Ricky
+Video Documentary
+Voice of Harold
+Wait
+Wake Her Up
+Walk It Back
+Wall of Death
+Walters
+Walter's Theme
+Wanderlust
+We All Go Back to Where We Belong
+We Walk
+Wendell G
+West of the Fields|West of the Fields (false start)
+Wh. Tornado
+What Do I Get?
+What If We Give It Away?
+What's the Frequency
+When I Was Young
+Where's Captain Kirk?
+White Train
+Why Not Smile
+Wichita Lineman
+Wicked Game
+Wicked Games
+Wild Thing
+Winged Mammal Theme
+Yellow River
+You
+You Ain't Goin' Nowhere
+You Are the Everything|You Are Everything
+Your Academy
+You're in the Air
+Zither

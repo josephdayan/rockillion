@@ -1,4 +1,4 @@
-import { LAUNCH_DATE } from './config';
+import { ARCHIVE_DAYS, LAUNCH_DATE } from './config';
 
 const DAY_MS = 86_400_000;
 
@@ -18,6 +18,9 @@ function daysBetween(a: Date, b: Date): number {
 export function dayIndex(now: Date = new Date(), launch: string = LAUNCH_DATE): number {
   return Math.max(0, daysBetween(parseLocal(launch), now));
 }
+
+/** How many past days can be played today. */
+export const pastDays = (today: number): number => Math.min(today, ARCHIVE_DAYS);
 
 export function dateOfDay(day: number, launch: string = LAUNCH_DATE): Date {
   const d = parseLocal(launch);

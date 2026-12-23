@@ -1,0 +1,833 @@
+prompt: Name a song by ZZ Top, Lynyrd Skynyrd or the Allman Brothers Band.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Free Bird|Freebird
+Jessica
+La Grange|La Grande|La Grange (beginning cut)|La Grange (continued)|La Grange (includes Sloppy Drunk)
+Simple Man
+Sharp Dressed Man|Sharp Dressed Man (DJ Beats)
+Gimme All Your Lovin'|Gimme All Your Loving|Gime All Your Lovin
+Ramblin' Man|Rambin' Man|Ramblin' Way
+Sweet Home Alabama|Sweet Home Alabama (solo)
+[2]
+Whipping Post|Whippin' Post|The Whipping Post|Whippen Post|Whipping Post (Allman Brothers Band)
+Tush
+Legs
+Statesboro Blues|(Happy New Year) Statesboro Blues|Stateboro Blues|Statewboro Blues
+Midnight Rider|Midnight Rider (spliced)
+In Memory of Elizabeth Reed|In Memory of Elizabeth Reed (incomplete)|Elizabeth Reed|In Memory of Elizabeth Reed (continued)
+Melissa
+One Way Out
+Trouble No More
+You Don't Love Me
+Dreams
+Gimme Three Steps|Gimme Three Sleeps
+Cheap Sunglasses
+Stormy Monday|(They Call It) Stormy Monday
+Done Somebody Wrong
+Southbound|South Bound|Southboud
+Got Me Under Pressure
+Hot 'Lanta|Hot'Lanta
+Tuesday's Gone
+Don't Keep Me Wonderin'|Don't Keep Me Wondering|Don't Keep Me Wondrin'
+That Smell
+Tube Snake Boogie|Tubesnake Boogie
+Saturday Night Special
+Blue Sky
+[3]
+Rough Boy
+It's Not My Cross to Bear
+Black Hearted Woman|Blackhearted Woman
+Don't Want You No More
+Call Me the Breeze|Call Me The Breze
+Ain't Wastin' Time No More|Ain't Wasting Time No More
+What's Your Name|What´s Your Name
+Hoochie Coochie Man|Hootchie Koochie Man
+Revival|Revival (Love Is Everywhere)|Revival (encore)
+I Ain't the One
+Soulshine
+Announcements|Announcement
+Arrested for Driving While Blind
+No One to Run With|No One to Run With (encore)
+Velcro Fly
+Leave My Blues at Home
+Pincushion|Pincussion
+Jesus Just Left Chicago
+Sleeping Bag
+Every Hungry Woman
+Double Trouble
+Come and Go Blues|Comes and Go Blues
+End of the Line
+The Same Thing|Same Thing
+Waitin' for the Bus|Waiting for the Bus
+Les Brers in A Minor|Les Brers in A Minor (spliced)
+Wasted Words
+Woman Across the River
+Stand Back
+You Got That Right
+Workin' for MCA|Working for MCA|Workin' for the MCA|Working for MCA (main riff)|Working for MCA (solo)|Working for the M.C.A.
+I Know a Little
+Little Martha|Little Martha (bass solo)
+Rockin' Horse|Rocking Horse
+Gimme Back My Bullets|Gimme Back My Bullet|Gimmie Back My Bullets
+Jamabubu
+Just Got Paid|Just Get Paid
+Viva Las Vegas
+Desdemona
+Down South Jukin'|Down South Junkin'
+Heard It on the X|Head It on the X
+I'm Bad, I'm Nationwide|I'm Bad|I'm Bad, I'm Naionwide|I'm Bad, I'm Nation Wide
+Jailhouse Rock
+Good Clean Fun
+Stages
+Gambler's Roll
+Doubleback
+I Thank You
+She Loves My Automobile
+Who's Been Talking|Who's Been Talkin'
+Come On In My Kitchen|Come On Into My Kitchen
+Instrumental Illness
+Don't Ask Me No Questions|Don't Ask Me Questions
+TV Dinners
+Get On With Your Life
+Manic Mechanic
+Travelin' Man|Travellin' Man
+Pearl Necklace
+Can't Lose What You Never Had
+I Walk on Gilded Splinters|I Walk on Guilded Splinters
+[5]
+Brown Sugar
+[4]
+2000 Blues
+36-22-36
+44 Blues
+7 Turns
+99 & 99
+A Fool for Your Stockings|Fool for Your Stockings|A Food for Your Stockings
+Ad for Show
+Afro Blue
+Ain't My Cross
+Ain't No Good Life
+Ain't No Good to Cry
+Ain't No Love in the Heart of the City
+Ain't That Loving You Baby
+Ain't Too Proud to Pray
+Ain't Wastin' Time|Ain't Wasting Time
+Album Version
+All Along the Watchtower
+All Funked Up
+All I Can Do Is Write About It
+All I Can Do Is Write About You
+All I Have Is a Song
+All My Friends
+All Night Train
+Alley-Gator
+Almost Cut My Hair
+Am I Losin'
+Amazing Grace
+An Intimate Backstage Visit With the Band
+And It Stoned Me
+Angeline
+Announcement 3
+Announcement 4
+Another Pretty Country Song
+Antenna Head
+Anyday
+Anything Goes
+Anyway You Want It, That's the Way I Want It to Be
+Apologies to Pearly
+Arrested While Driving Blind
+As Time Goes By
+Asleep in the Desert
+Avalon Hideaway
+Back Down Home With You
+Back Where It All Begins
+Backdoor Love Affair
+Backstreet Crawler
+Bad Boy Blues
+Bad Girl
+Bad Rain
+Bag End
+Balinese
+Band
+Band Ramblin' Man
+Bang Bang
+Banks of the Deep End
+Bar-B-Q
+Barefootin'
+Bass
+Bass-Drums-Guitar Jam /
+Bass Solo /
+Beatbox
+Bedroom Thang
+Beer Drinkers & Hell Raisers|Beer Drinkers Hell Raisers|Beer Drikers & Hell Raisers
+Before the Bullets Fly
+Belt Buckle
+Berneice
+Best Things in Life
+Big Shiny Nine
+Bill Graham Announcement
+Billy & Sammy Sanchez
+Billy Gibbons on the Montreux Jazz Festival
+Billy Rap
+Black Fly
+Blame It on a Sad Song
+Blind Love
+Blind Willie McTell
+Blue Jean Blues|Blue Jean Blues (beg)|Blue Jean Blues (concl)
+Blue Sky #1
+Blue Sky #2
+Blue Sky #3
+Blue Sky #4
+Blue Yodel ("T" For Texas)|Blue Yodel
+Blues
+Blues Ain't Nothin'|Blues Ain't Nothing
+Blues Is Alright
+Bo Diddly, Mountain Jam, Bo Diddly
+Born In Chicago
+Born to Boogie
+Born to Run
+Born Under a Bad Sign
+Breakaway
+Brightest Smile in Town
+Bring It On
+Bring It on Home
+Brothers of the Road
+Buck Nekkid
+Burger Man
+Call It Stormy Monday (But Tuesday Is Just as Bad)|Call It Stormy Monday
+Call Me the Breeze - Live
+Callout Hook
+Can't Find My Way Home
+Can't Stop Rockin'|Can't Stop Rocking
+Can't Take It With You
+Can't Take That Away
+Can't You See
+Cast Off All My Fears
+Catfish
+Celebrating 50 Years Documentary
+Celebrating 50 Years Documentary Audio
+Certified Blues
+Change Is Gonna Come
+Change My Way of Living
+Chartreuse
+Cheatin' Woman
+Checkin' Up on My Baby
+Cherry Red
+Chevrolet
+Chico duro
+Christmas Time Again
+Classical Christmas
+Closing & Credits
+Cocaine
+Come Down and Get Me
+Come Into My Kitchen
+Comin' Back for More
+Comin' Home|Coming Home
+Concert Lobby
+Concrete and Steel
+Consumption
+Country and Lynyrd Skynyrd
+Cover Your Rig
+Cowboy Movie
+Crawl
+Crazy Love
+Cross to Bear
+Crossroads
+Crucifixx-A-Flatt
+Crunchy
+Cry for the Bad Man
+Cry for the Bad Man - Live
+Cryin' for My Baby
+Cryin' Shame
+Curtis Loew
+Dallas Show Day
+Dazed and Confused
+Dead Man Walkin'
+Deal Goin' Down
+Decision or Collision
+Delirious
+Desert Blues
+Devil In The Bottle
+Did Somebody Wrong
+Dimples
+Dipping Low (In the Lap of Luxury)|Dipping Low
+Dirty Dog
+Dixie
+Do It Up Right
+Done Something Wrong
+Don't Mess Up a Good Thing
+Don't Misunderstand Me
+Don't Tease Me
+Don't Think Twice
+Don't Think Twice, It's All Right
+Don't Think Twice, It's Alright
+Don't Want You
+Double Cross
+Down Brownie
+Down South Jukin' - Live
+Dreadmonboogaloo
+Dreams I'll Never See
+Dreams to Remember
+Drive By Lover
+Driving While Blind
+Drums
+Drums and Bass
+Drunken Hearted Boy
+Duane's Tune
+Dusk Till Dawn
+Dust My Broom|Dust in My Broom
+Dusted
+Early Morning Blues
+Edge of Forever
+Egypt
+El Degüello
+El diablo
+Electric Fusion
+Elizabeth Reed Revival
+Encore: One Way Out|One Way Out (encore)
+Encore: Whipping Post
+End of the Road
+Enjoy and Get It On
+Esther Be the One
+Every Mother's Son
+Everybody's Got a Mountain to Climb
+Everybody's Talking
+Everything
+Faces Without Names
+Famous Last Words
+Farewell
+Farewell Message
+Fearless Boogie
+Feel Like Breakin' Up Somebody's Home|Feel Like Breaking Up Somebody's Home
+Feel So Bad
+Feelin' Alright
+Find the Cost of Freedom
+Firing Line
+FLA
+Floyd
+Flyin' High
+Forty Four Blues
+Four Walls of Raiford
+Four Walls of Ratford
+Foxey Lady
+Foxy Lady
+Francene (English)|Francene|Francene (Spanish)
+Francine
+Franklin's Tower
+Free Bird Instrumental
+Freebird - Live
+From the Madness of the West
+Full Moon Night
+Funky Cold Medina
+Future Blues
+Fuzzbox Voodoo
+Georgia Peaches
+Gifted Hands
+Gimme All Your Lovin' 2000
+Gimme Three Steps - Live
+Girl in a T-Shirt
+Give It Up|Give It Up (2,800 Mile dub)|Give It Up (D.O.R. dub)
+God & Guns
+God Rest His Soul
+Goin' Down Slow
+Goin' Down the Road|Going Down the Road
+Goin' Down the Road Feelin' Bad
+Goin' Down to Mexico
+Goin' So Good
+Gone Fishin'
+Gonna Ride Away (On a Rainy Day (I Feel So Bad))|Gonna Ride Away (On a Rainy Day )
+Good King Wenceslas
+Good Lovin'
+Good Lovin' Is Hard to Find
+Good Lovin's Hard to Find
+Good Luck, Bad Luck
+Good Morning Little School Girl|Good Morning Little Schoolgirl
+Good Teacher
+Good Thing
+Good Time Feeling
+Got the Same Old Blues
+Gotta Go
+Grandma's Hands
+Greensleeves
+Grits Ain't Groceries
+Groovy Little Hippie Pad
+Guenevere Green
+Gun Love
+G.W.T.G.G.
+Hairdresser
+Have a Little Mercy
+Have Mercy
+Have You Heard?
+Heart of Stone
+Heartache in Blue
+Heartbreak Hotel
+Heaven, Hell or Houston
+Hell & High Water
+Hell or Heaven
+He's Alive
+Hey Bartender
+Hey Joe
+Hey Mr. Millionaire
+Hi
+Hi Fi Mama
+Hide Your Face
+Hideaway, You Upset Me
+Hifi Mama
+High Cost of Low Living|The High Cost of Low Living|The High Cost of Living Low
+High Falls
+Highway 61 Revisited
+Highway Call
+Hillbilly Blues
+Hobo Kinda Man
+Holiday I.D.
+Home Is Where the Heart Is
+Homegrown
+Homeless Child
+Honey Hole
+Honky Tonk Night Time Man
+Hot, Blue and Righteous
+How Blue Can You Get?
+How Soon We Forget
+HTOA
+Hummbucking, Part 2
+I Beg of You
+I Can't Let Go
+I Don't Wanna Lose, Lose, You
+I Don't Want to Go Down There
+I Don't Want You No More
+I Got a Right to Be Wrong
+I Got the Message
+I Got the Same Old Blues
+I Got the Six
+I Gotsta Get Paid
+I Heard It on the X
+I Know a Little - Live
+I Know I Oughta Leave
+I Know You Rider
+I Love the Woman
+I Loved a Woman|I Loved the Woman
+I Need You
+I Need You Tonight
+I Need Your Love So Bad
+I Never Dreamed
+I Shall Be Released
+I Walked From Dallas
+I Wanna Drive You Home
+I'am A Country Boy
+If I Could Only Flag Her Down
+If I Leave Here Tomorrow: A Film About Lynyrd Skynyrd
+If I'm Wrong
+I'll Change for You
+I'm a Country Boy
+I'm Goin' Down
+I'm Gonna Move to the Outskirts of Town
+I'm Nationwide
+I'm No Angel
+I'm Not Crying
+In a Silent Way
+In Memory of Elizabeth Reed reprise
+In Memory of Liz Reed
+In the Morning When I'm Real
+In the Studio Greatest Bit: Free Bird
+Influence of Lynyrd Skynyrd
+Instrumental Illness reprise
+Into the Mystic
+Isn't Love Amazing
+It Ain't My Cross to Bear
+It Ain't Over Yet
+It Makes No Difference
+It Takes a Lot to Laugh, It Takes a Train to Cry
+It's a Killer
+It's Only Love
+It's So Hard
+It's Too Easy Mañana
+I've Been Loving You Too Long|I've Been Lovin' You Too Long
+I've Been Your Fool
+I've Seen Enough
+Jabuma
+Jacksonville Kid
+Jake
+Jelly Jelly
+Jesus Left Chicago
+Jesus Left Form Chigago
+Jitter Bug
+John Staten, Drums
+Johnny B. Goode
+Jun Kie|Junkie
+Just Ain't Easy
+Just Another Love Song
+Just Another Rider
+Just Before the Bullets Fly
+Just Got Back From Baby's
+Keep on Keepin' On
+Keep On Smilin'
+Keeping the Faith
+Key to the Highway
+Kiko
+Kind of Bird
+Kiss Your Freedom Goodbye
+Ko Ko Blue
+Kryptonite
+La Grange/Sloppy Drunk/ Bar-B-Q
+Last Of A Dyin' Breed
+Last Of The Street Survivors
+Layla|Layla (encore)
+Leavin'
+Leavin' Trunk|Leaving Trunk
+Leila
+Lend a Helpin' Hand
+Les Brers in A minor, Pt. 1
+Les Brers in A Minor, Pt 2
+Let It Ride
+Let Jesus Make My Dying Bed
+(Let Me Be Your) Teddy Bear|Teddy Bear
+Let Me Ride
+Life's Lessons
+Life's Twisted
+Linda Lou Mary Lou
+Liquor
+Little by Little
+Little Lou
+Little Thing Called You
+Little Wing
+Lizard Life
+Loaded
+Loaded Dice
+Loan Me a Dime
+Lonely Man Blues
+Long Road
+Long Time Gone
+Look on Yonder Wall
+Lost Lover Blues
+Louisiana Lou and Three Card Monty John
+Love Don't Always Come Easy
+Lovething
+Low Down Dirty
+Low Down Dirty Mean
+Low Down in the Street
+Lowdown in the Street
+Lowdown in the Streets
+Lucky Man
+Lynyrd Skynyrd Confidential
+Mad Hatter
+Made In The Shade
+Made Into a Movie
+Main Menu Page Loop
+Mama (Afraid to Say Goodbye)|Mama
+Mama's Song
+Manic Depression
+Mary's
+Master of Sparks
+Maybe We Can Go Back to Yesterday
+Maydell
+Me So Stupid
+Mean Streets
+Mean Woman Blues
+Megamix
+Memphis
+Memphis Soul Stew
+Mescalero
+Mexican Black Bird
+Mexican Blackbird
+Michelle
+Midnight Blues
+Midnight Man
+Midnight Rambler
+Miller's Farm
+Minimix
+Minutes Seem Like Hours
+Mississippi Blood
+Mississippi Kid
+Money Back Guarantee
+Money Man
+Morning Dew
+Morning Glory
+Mountain Jam (continued)|Mountain Jam|Mountain Jam (reel-change gap)
+Mountain Jam, Part I
+Mountain Jam, Part II
+Mountain Jam Reprise 2
+Mountain Jam (theme from "First There Is a Mountain"), Part 1|Mountain Jam , Part 1
+Mountain Jam (theme from "First There Is a Mountain"), Part 2|Mountain Jam , Part 2
+Move Me On Down the Line
+Mr. Banker
+Multicolored Lady
+Mushmouth Shoutin'
+My Favorite Things #1
+My Favorite Things #2
+My Favorite Things #3
+My Head's in Mississippi
+My Mind Is Gone
+My Mind Is Rambling
+Mystery Woman
+Nasty Dogs and Funkky Kings
+Nasty Dogs and Funky Kings|Nasty Dogs, Funky Kings
+Need All My Friends
+Need Your Love So Bad
+Needle and the Damage Done
+Neighbor, Neighbor
+Never Knew How Much (I Needed You)|Never Knew How Much
+Never Too Late
+Nevertheless
+New Instrumental
+New Shoes Blues
+Ninja Shack
+No One Can Take Your Place
+No One Left to Run With
+No Trouble No More
+Nobody Knows
+Nobody Knows You When You're Out and Down
+Nobody Left to Run With
+None of Us Are Free
+Not Fade Away
+Not My Cross to Bear
+Nothing Comes Easy
+O Little Town of Bethlehem
+Oh Carol
+Okie From Muskogee
+Old Before My Time
+Old Friend
+Old Man
+Old Time Feeling|Old Time Feelin'
+On The Hunt
+Oncoming Traffic
+One Day at a Time
+One in the Sun
+One More Ride
+One More Time
+One Night With You
+One Thing
+Only You Know And I Know
+Ophelia
+O.R.R.
+Outskirts of Town|Outskirts of Town (end cut)|Outskirts of Town (reel-change gap)
+Outta Hell in My Dodge
+Over You
+Pan Am Highway Blues
+Party on the Patio
+Patchwork Quilt
+PCH
+Pegasus
+Penthouse Eyes
+Photo Shoot
+Pick 'Em Up
+Piece
+Planet of Woman
+Planet of Women
+Please Be With Me
+Please Call Home
+Poison Whiskey
+Poke Chop Sandwich
+Poker Game
+Politician
+Pony Boy
+Poor Man's Dream
+Preacher Man
+Preacher's Daughter
+Preachin' Blues
+Precious and Grace|Precius and Grace
+Prettyhead
+Program #212 Air Week of 5/25/75
+Program Start
+Punk Ass Boyfriend
+Pure & Simple
+Qué lástima
+Queen of Hearts
+Radio Edit
+Railroad Song
+Rain
+Rain at Home
+Rain Delay
+Raining in My Heartland
+Rattlesnake Shake
+Ready to Fly
+Red House
+Red White and Blue|Red White and Blue (Love It or Leave)
+Red White and Blue - Live
+Reflections
+Reverberation (Doubt)|Reverberation
+Rhythmeen
+Right to Be Wrong
+Rock Me Baby
+Rockin' Little Town
+Roll Gypsy Roll
+Roll Gyspy Roll
+Rough Around the Edges
+Rough Girl
+Rudolph the Red-Nosed Reindeer
+Run Run Rudolph|Run Rudolph, Run
+Rythmeen
+Sad Song
+Sail Away
+Sailin' Across the Devil's Sea
+Sailin' 'Cross the Devil's Sea|Sailin' 'Cross the Devilʼs Sea
+Sailing
+Salt Lick
+Same Ol' Blues
+Sanctify
+Santa Claus Wants Some Lovin'
+Santa's Messin' With the Kid
+Saturday Night Special - Live
+Save My Life
+Save Up
+Searching|Searchin'
+Session
+Seven Turns
+Shadow Dream Song
+Shake Down Street
+Shake for Me
+Shapes of Things
+She Don't Love Me, She Loves My Automobile
+She Has Funny Cars
+She's a Heartbreaker
+She's Just Killing Me
+Shiek
+Shine It On
+Sick and Tired
+Sign of the Times
+Simple Life
+Simple Man - Live
+Sinpusher
+Sixteen Tons
+Skynyrd Family
+Skynyrd Nation
+Slide
+Slow Blues in G
+Smokestack Lightning
+Snappy Kakkie
+So Long
+So Many Roads, So Many Trains
+(Somebody Else Been) Shaking Your Tree|Shaking Your Tree|(Somebody Else Been) Shakin' Your Tree
+Something to Live For
+Soul Serenade|Soul Serenade (in memory of King Curtis)
+South of Heaven
+Southern Ways
+Southern Women
+Spanish Key
+Spoonful
+Spots of Time
+Squank
+Stackin' Paper
+Stage Announcement
+Stage Noise
+Start Livin' Life Again
+Statesborough Blues
+Steady Rollin' Man|Steady Rolling Man
+Steal Away
+Stephen R. Smith
+Still Unbroken
+Stone Pony Blues
+Stones in My Passway
+Stop Breakin Down Blues
+Storm
+Stormy Monday Blues
+Stormy Nights
+Straight From the Heart
+Sugaree
+Suggested Callout Hook
+Suggested Callout Hook #1
+Suggested Callout Hook #2
+Sure Got Cold After the Rain Fell
+Swamp Music
+Sweet Home Alabama - Live
+Sweet Little Missy
+Sweet Mama|Sweet Mama (Lay Your Burdens Down)
+T for Texas|T for Texas (Blue Yodel No. 1)|T for Texas (Blue Yodel No.1)
+T for Texas, Part 2
+Take Your Time
+Talked Myself Right Into It
+Teach Your Children
+Tell It
+Temptation Is a Gun
+Ten Dollar Man
+Ten Foot Pole|Ten Foot Pole (Flying Mojito Bros Refrito)
+Thank You
+That Ain't My America
+That Smell - Live
+That's All Right Mama
+That's How I Like It
+The Ballad Of Curtis Loew|Ballad of Curtis Loew
+The Heat Is On
+The High Cost of Low Loving
+The Judgment
+The Last Rebel
+The Magnificent Seven
+The Needle and the Spoon|Needle and the Spoon|Needle and Spoon
+The Night They Drove Old Dixie Down|Night They Drove Old Dixie Down
+The Real Thing
+The Seasons
+The Sky Is Crying|The Sky Is Cryin'
+The Way
+The Weight
+Them Changes
+There Will Be a Light
+These Days
+They Call Me the Breeze
+Things Goin' On|Things Going On
+Things You Used to Do
+Thirsty for Your Kisses
+Those Things That You Used to Do
+Three Steps
+Threshold of a Breakdown
+Through It All
+Thug
+Thunderbird
+Tombstone Eyes
+Tomorrow's Goodbye
+Tramp
+Trippin'
+Truck Drivin' Man|Truck Driving Man
+True Gravity
+Trust
+Try It One More Time
+Tuesday's Gone - Live
+Turn On Your Love Light
+Turn On Your Lovelight
+Two Rights
+Two Ways to Play
+Unknown
+Unwrite That Song
+Vincent Price Blues
+Voodoo Lake
+Walk on Guilded Splinters
+Was I Right Or Wrong?
+We Ain't Much Different
+Well I Know Too Well
+What It Is Kid
+What Would You Do
+What's Done is Done
+What's Up With That
+What's Your Name - Live
+When You Got Good Friends
+Where It All Begins
+Whiskey Rock-A-Roller|Whiskey Rock & Roller|Whisky-Rock-A-Roller
+Whiskey'n Mama
+Whisky'n Mama
+White Dove
+White Knuckle Ride
+Who to Believe
+Why Does Love Got to Be So Sad
+Will the Circle Be Unbroken
+Win, Lose or Draw
+Wino
+Wish You Were Here
+Woke Up With Wood
+Woman of Mine
+Workin'
+Workin' for MCA - Live
+Working Class Hero
+World of Swirl
+Worried Down the Blues
+Worried Down With the Blues
+Write Me a Song
+You Can't Lose What You Never Had
+You Got That Right - Live
+You Know and I Know
+You Run Around
+Your Cheatin' Heart
+Zipper Job
+Zugabe (Publikum)|Zugabe
+Дай Ми Цялата Си Любов

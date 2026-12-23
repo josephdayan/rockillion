@@ -1,0 +1,736 @@
+prompt: Name a song by Weezer.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Buddy Holly|Buddy Holly (Radioactiva)
+Island in the Sun
+Say it Ain't So
+Hash Pipe|Hashpipe
+Beverly Hills|Beverly Hills Na
+Undone - The Sweater Song|Undone|(Undone) Sweater Song|Sweater Song|Undone - The Sweater Song (Kitchen Tapes)|Undone - The Sweater Song (band)|Undone - The Sweater Song (redone)
+Africa
+[2]
+The Good Life|Good Life
+El Scorcho
+My Name Is Jonas|My Name Is Jonas (My Name Is Alex)
+Dope Nose
+Pink Triangle
+Pork and Beans|Pork and Been
+Troublemaker|Trouble Maker
+Perfect Situation|The Perfect Situation
+Keep Fishin'|Keep Fishin' (Franklin Mint)|Keep Fishin' (cdrom video)|Keep Fishing
+Tired of Sex|Tired of Sex (tracking rough)
+Photograph
+Surf Wax America|Surf War America|Surfwax America
+Only in Dreams
+No One Else
+Why Bother?|Why Brother?
+(If You're Wondering If I Want You To) I Want You To|I Want You To|(IYWIIWYT) I Want You To
+In the Garage
+We Are All On Drugs|We Are All on Drugs (video)
+[3]
+The Greatest Man That Ever Lived|The Greatest Man That Ever Lived (Variations on a Shaker Hymn)
+The World Has Turned and Left Me Here
+Butterfly
+Holiday
+You Gave Your Love to Me Softly
+I'm Your Daddy
+This Is Such a Pity
+Across the Sea
+Don't Let Go
+Falling for You
+Getchoo|Getchoo (tracking rough)
+Jamie
+No Other One
+Burndt Jamb
+Death and Destruction
+I Just Threw Out the Love of My Dreams
+Memories
+Superstar
+Slob
+Take Control
+December
+Devotion
+Happy Hour
+Knock-Down Drag-Out
+Modern Dukes
+Can't Stop Partying
+Longtime Sunshine|Long Time Sunshine
+Mad Kow
+Slave
+Too Late to Try
+Waiting on You
+Records
+California Snow
+All My Favorite Songs
+Tragic Girl
+Go Away
+Hero|Hero (Piano)
+Fall Together|Fall Together (pre-show warmup)
+King
+Mykel and Carli
+O Girlfriend
+Prodigy Lover
+Represent
+Ruling Me
+Starlight
+[5]
+Suzanne
+[4]
+1 More Hit
+1000 Years
+367 04/22/2002
+367 07/02/2002
+367 07/16/2002
+A Boat On The Sea
+A Little Bit of Love
+A Milli + Troublemaker
+Acapulco
+Acapulco 01/09/2002
+Acapulco 01/11/2002
+Acapulco 07/02/2002
+Across the Meadow
+Across the Sea Piano Noodles
+Ain't Got Much Time
+Ain't Got Much Time 01/06/2002
+Ain't Got Nobody
+All My Friends Are Insects
+All the Good Ones
+All This Love
+Almost Beautiful
+Aloo Gobi
+Always|Always (Jack Joseph Puig Remix) (Inédit)
+American Gigolo
+American Gigolo 01/01/2002
+American Gigolo 01/03/2002
+American Gigolo 01/12/2002
+American Gigolo 01/20/2002
+American Gigolo 01/21/2002
+American Gigolo 12/17/2001
+American Gigolo 12/19/2001
+American Gigolo 12/22/2001
+American Gigolo 12/29/2001
+American Gigolo 12/30/2001
+American Girls
+Anastasia!
+Aneurysm
+Angels on Vacation
+Anonymous
+Any Friend of Diane's
+Are Friends Electric
+Automatic
+Autopilot
+B-Roll From Japan Concert
+Baby
+Back to the Shack
+Basketball
+Beach Boys
+Been in the Storm
+Beginning of the End
+Bet on You
+Better Off Alone
+Better Off Alone 12/18/2001
+Beverly Hills vs Fresh Rhymes and Videotape
+Big Chip
+Big Chip 01/02/2002
+Big Me
+Billie Jean
+Bird With a Broken Wing
+Blast Off|Blastoff
+Bless The Whole Wide World
+Blew
+Blowin' My Stack
+Blue Album TV Spots
+Blue Dream
+Blue Like Jazz
+Booby Trap
+Booby Trap 07/02/2002
+Brain Stew
+Brave New World
+Breed
+Brightening Day
+Broken Arrows
+Broken Arrows 01/03/2002
+Broken Arrows 01/04/2002
+Brown Eyed Girl
+Buddy Holly News
+Buddy Holly's Imagination
+Burndt Jamb 01/08/2002
+Burndt Jamb 01/10/2002
+Burndt Jamb 01/11/2002
+Byzantine
+California
+California Girls
+California Kids
+Can't Dance, Don't Ask Me
+Can't Knock the Hustle
+C.E.O.
+Change the World
+Change the World 01/08/2002
+Change the World 01/11/2002
+China Grove
+Christmas Celebration
+Christmas Song|The Christmas Song
+Clean Version 1
+Clean Version 2
+Cleopatra
+Cold Dark World
+Come to My Pod
+Conclusion
+Conquistadors of Nothing
+Conversationalist
+Countdown
+Crab
+Credits
+Cuomoville
+Cygnus X
+Da Vinci
+Dark Enough to See the Stars
+Dawn Sets Upon Us
+Dead Roses
+Death and Destruction 01/05/2002
+Death and Destruction 01/06/2002
+Death and Destruction 01/07/2002
+Death and Destruction 01/11/2002
+Death and Destruction 01/12/2002
+December 01/01/2002
+December 01/02/2002
+December 01/05/2002
+December 01/06/2002
+December 01/12/2002
+December 01/23/2002
+December 01/24/2002
+December 12/18/2001
+December 12/21/2001
+December 12/22/2001
+Dive
+Do What Is Best For You
+Do You Believe
+Do You Wanna Get High?
+Don't Make It Weird
+Don't Pick on Me
+Don't Pick on Me 01/04/2002
+Don't Pick on Me 01/08/2002
+Don't Pick on Me 01/09/2002
+Dope Nose 01/01/2002
+Dope Nose 01/02/2002
+Dope Nose 01/04/2002
+Dope Nose 01/07/2002
+Dope Nose 01/12/2002
+Dope Nose 01/16/2002
+Dope Nose 02/02/2002
+Dope Nose 02/11/2002
+Dope Nose 02/12/2002
+Dope Nose 12/20/2001
+Dreamin'
+Dude, We're Finally Landing (Good News!)|Dude, We're Finally Landing
+Dukes of Hazard
+Dukes Of Hazzard|The Dukes of Hazzard
+Empty Nest
+Endless Bummer
+Enter Sandman
+Eulogy for a Rock Band
+Eurotrash
+Everybody Get Dangerous
+Everybody Go Away
+Everybody Needs Salvation
+Everybody Wants to Rule the World
+Everyone
+Everything Happens for a Reason
+Ev'ry Night
+Ev'ry Nite
+Ex-Girlfriend
+Faith
+Faith in the Light
+Fake Smiles and Nervous Laughter
+Fall Together 01/05/2002
+Fall Together 01/06/2002
+Fall Together 01/12/2002
+Fall Together 01/21/2002
+Fall Together 01/22/2002
+Feels Like Summer
+Fontana
+Fontana 07/02/2002
+Fontana 07/16/2002
+Foolish Father
+Francesca
+Freak Me Out
+Friday Feeling
+Friend of a Friend
+Get Me Some
+Get Off on the Pain
+Get Right
+Get You
+Getting Up and Leaving
+Gimme Some Love
+(Girl We Got a) Good Thing|Good Thing
+Glorious Day
+Gone to Stay
+Gonna Make My Move
+Grapes of Wrath
+Gravity Will Bring You Down
+Green Album TV Spot
+Hang On
+Happy Together
+Hark! The Herald Angels Sing
+Hash Pipe CD-ROM Video
+Haunt You Every Day
+Heart Songs
+Here Comes My Girl
+Here Comes the Girl
+Here Comes the Rain
+Hey Domingo
+Hey Domingo 06/29/2002
+Hey Domingo 07/02/2002
+Hey Domingo 07/16/2002
+Hey Nonbeliever
+High as a Kite
+High Up Above
+High Up Above 12/18/2001
+Hippies
+Hold Me
+Homewrecker
+Hoops
+Hot For Teacher
+Hot tub
+How Long
+How Long 01/05/2002
+How Long 12/19/2001
+How Long 12/21/2001
+How Long 12/22/2001
+How Long 12/29/2001
+How Long 12/30/2001
+I Can Love
+I Can't Forget This Way
+I Can't Stop Partying
+I Do
+I Don't Wanna Let You Go
+I Don't Want to Let You Go
+I Don't Want Your Lovin'|I Don't Want Your Loving
+I Hear Bells
+I Love the USA
+I Love You So
+I Need Some of That|I Need Some of That (R.O.)
+I Swar It's True
+I Swear It's True
+I Think We're Alone Now
+I Wanna Know
+I Want a Dog
+I Want a Girl
+I Want to Be Something
+I Woke Up In Love This Morning
+I Won't Flake On You
+Iambic Pentameter
+If I Fell
+If You Want It
+I'm a Believer
+I'm a Robot
+I'm Just Being Honest
+I'm Tired of Having Sex
+In the Mall
+Inside a Smile
+Interlude
+It's Always Sunny in Bikini Bottom
+It's Been So Long
+It's Easy
+I've Had It Up to Here
+Ivory Telephone
+Jacked Up
+Just What I Needed
+Keep Fishin' 01/03/2002
+Keep Fishin' 01/05/2002
+Keep Fishin' 01/06/2002
+Keep Fishin' 01/12/2002
+Keep Fishin' 01/17/2002
+Keep Fishin' 01/20/2002
+Keep Fishin' 02/11/2002
+Keep Fishin' 02/13/2002
+Keep Fishin' 12/20/2001
+Keep Fishin' 12/21/2001
+Keep Fishin' 12/22/2001
+Keep Fishin' 12/23/2001
+Keep Fishin' 12/29/2001
+Keep Fishin' 12/30/2001
+Kids/Poker Face
+King of the World
+La Brea Tar Pits
+L.A. Girlz
+La Mancha Screwjob
+Lawn Chair
+Le Schorcho
+Leader of the Pack
+Let It All Hang Out
+Let's Sew Our Pants Together
+Life Is What You Make It
+Like a Good Neighbor
+Listen Up
+Listen Up 01/07/2002
+Listen Up 12/18/2001
+Listen Up 12/21/2001
+Listen Up 12/22/2001
+Listen Up 12/31/2001
+Little Songs
+Little Songs 07/02/2002
+Living in L.A.
+Living Without You
+Living Without You 01/07/2002
+Living Without You 01/08/2002
+Living Without You 01/10/2002
+Living Without You 01/12/2002
+Living Without You 04/02/2002
+Lonely Girl
+Los Angeles
+Losing My Mind
+Lost in the Woods
+Love Explosion
+Love Explosion 01/08/2002
+Love Explosion 01/09/2002
+Love Explosion 01/10/2002
+Love Explosion 01/12/2002
+Love Is the Answer
+Love My Way
+Loveable Loser
+Lullaby
+Lullaby 07/02/2002
+Lullaby for Wayne
+Lullabye 07/16/2002
+Lullabye for Wayne
+LV
+Mad Kow 03/08/2002
+Mad Kow 07/02/2002
+Mad Kow 07/16/2002
+Mad Kow - Acoustic Warm-Up
+Maladroit TV Spot
+Mansion of Cardboard
+Mansion of Cardboard 06/29/2002
+Mansion of Cardboard 07/02/2002
+Mansion of Cardboard 07/16/2002
+Maria's Theme
+Mexican Fender
+Mirror Image
+Miss Sweeney
+Misstep
+Misstep 04/22/2002
+Misstep 07/02/2002
+Mo Beats
+Mo Beats 07/02/2002
+Modern Dukes 03/08/2002
+Modern Dukes 07/02/2002
+Morning Glory
+Mr. Blue Sky
+Mr. Moustache
+Mr. Taxman
+Mr. Taxman 01/03/2002
+Mr. Taxman 01/07/2002
+Mr. Taxman 12/17/2001
+Mrs. Robinson
+My Bark Is Worse Than My Bite
+My Best Friend
+My Brain
+My Day Is Coming
+My Evaline
+My Weakness
+Narcissus Blooming
+New Song
+No-One Hears Me
+No Scrubs
+Not in Love
+Now I Finally See
+Nowhere
+Numbers
+O Come All Ye Faithful
+O Girl
+O Holy Night
+O Lisa
+Oddfellows Local 151
+Ode to Joy
+Oh Jonas (Maria's Theme)|Oh Jonas
+Oh Lisa
+Oh No, This Is Not for Me
+On the Edge
+Only in Dreams, Part 1
+Only in Dreams, Part 2
+Opening Night
+Outlog
+Outta Here
+Paperface|Paperface (Kitchen Tapes)
+Paranoid
+Paranoid Android
+Pardon Me
+Peace
+Peace and Quiet
+Piece of Cake
+Piece of the Pie
+Pig
+Pinkerton TV Spots
+Playing My Piano
+Please Don't Shake Me Down
+Please Remember
+Porcupine
+Porcupine 01/02/2002
+Porcupine 01/06/2002
+Porcupine 12/31/2001
+Portia
+Possibilities
+Possibilities 01/04/2002
+Possibilities 01/22/2002
+Possibilities 01/23/2002
+Possibilities 12/22/2001
+Possibilities 12/30/2001
+Preacher's Son
+Precious Metal Girl
+Private Message
+Private Message 04/21/2002
+Private Message 07/02/2002
+Private Message 07/16/2002
+Prodigy Lover 04/22/2002
+Prodigy Lover 07/02/2002
+Prom Night
+Puerta Vallarta
+Puerto Valarta
+Pumped Up Kicks
+Purification of Water
+Put Me Back Together
+QB Blitz
+Queen of Earth
+Queen of Earth 06/25/2002
+Queen of Earth 07/02/2002
+Queen of Earth 07/16/2002
+Quick Picture
+Rainbow Connection
+ReadMe.txt
+Reason to Worry
+Reason to Worry 07/02/2002
+Resurgam Fidei
+Rosanna
+Run Away
+Run Over by a Truck
+Run, Raven, Run
+Running Man
+Running Man 07/02/2002
+Running Man 07/16/2002
+Sacrifice
+Sacrifice 07/02/2002
+Saction
+Sandwiches
+Sandwiches Time
+Sandwiches Time 01/01/2002
+Sandwiches Time 01/02/2002
+Sandwiches Time 12/28/2001
+Saturday Night
+Saturday Night 01/06/2002
+Saturday Night 12/20/2001
+Saturday Night 12/21/2001
+Saturday Night 12/22/2001
+Say It Ain't So - Live on Late Night With David Letterman
+Say Yes
+Screens
+Seafaring Jamb
+Seafaring Jamb 01/09/2002
+Seafaring Jamb 01/10/2002
+Seafaring Jamb 01/12/2002
+Semper Fidelis
+Serendipity
+Serendipity 01/09/2002
+Serendipity 01/10/2002
+Serendipity 01/11/2002
+Serendipity 12/22/2001
+She Needs Me
+She Who Is Militant
+She Who is Militant 07/02/2002
+She Who is Militant 07/16/2002
+She Who is Militant 2002/04/22
+Sheila Can Do It
+Shenanigans
+Sheraton Commander
+She's Had a Girl
+Shine Again
+Should I Stay or Should I Go
+Should She Stay or Should She Go
+Silent Night
+Simple Pages
+Sing My Blues Away
+Slave 01/01/2002
+Slave 01/02/2002
+Slave 01/04/2002
+Slave 01/05/2002
+Slave 01/12/2002
+Slave 01/26/2002
+Slave 12/22/2001
+Sliver
+Slob 01/10/2002
+Smart Girls
+Smile
+Song 2
+Space Rock
+Space Rock 01/06/2002
+Space Rock 01/07/2002
+Space Rock 01/08/2002
+Space Rock 01/10/2002
+Space Rock 01/12/2002
+Space Rock 01/24/2002
+Space Rock 01/25/2002
+Space Rock 12/28/2001
+Spacerock
+Spend Some Time
+Spend Some Time 12/19/2001
+Spend Some Time 12/21/2001
+Spend Some Time 12/22/2001
+Spoken
+Stand by Me
+Stay With Me Tonight
+Stoopid Fresh
+Such A Long Way To Heaven
+Sugar Booger
+Summer Elaine and Drunk Dori
+Superfriend
+Superman
+Superstar 07/02/2002
+Superstar 07/16/2002
+Swap Meet
+Sweet Adeline (My Evaline)|Sweet Adeline
+Sweet Dreams (Are Made of This)|Sweet Dreams
+Sweet Mary
+Take Control 01/02/2002
+Take Control 01/03/2002
+Take Control 01/04/2002
+Take Control 01/05/2002
+Take Control 01/06/2002
+Take Control 01/08/2002
+Take Control 01/12/2002
+Take Control 01/15/2002
+Take Control 12/28/2001
+Take on Me
+Talk Dirty to Me
+Tastes Like Pain
+Teenage Dirtbag
+Teenage Victory Song
+Tell Me What You Want
+Thank God for Girls
+Thank You and Good Night
+The Angel and the One
+The Answer Man
+The British Are Coming
+The Cobo Challenge
+The Damage in Your Heart
+The Dawn
+The Deep and Dreamless Sleep
+The End of the Game
+The First Noel
+The Futurescope Trilogy: I. The Waste Land
+The Futurescope Trilogy: II. Anonymous
+The Futurescope Trilogy: III. Return to Ithaka
+The Garden of Eden
+The Girl Got Hot
+The LA Sound
+The Last Days of Summer
+The Making of Make Believe
+The Odd Couple
+The One That Got Away
+The Opposite of Me
+The Organ Player
+The Organ Player 07/02/2002
+The Organ Player 07/16/2002
+The Other Way
+The Prettiest Girl in the Whole Wide World
+The Prince Who Wanted Everything
+The Quiet Storm
+The Rat Race
+The Rules of Life
+The Show Must Go On
+The Sister Song
+The Sound of Drums
+The Spider
+The Story Is Wrong
+The Story is Wrong 07/02/2002
+The Story of My Life
+The Sweater Song
+The Underdogs
+The Victor
+The Victor 04/22/2002
+The Victor 07/02/2002
+The Victor 07/16/2002
+The Waste Land
+The Way I Hate You
+The Weight
+The World Has Turned and Left Me
+There Is No Other One
+These Things That You Do
+Thief, You've Taken All That Was Me
+Think Fast
+Thought I Knew
+Thrown It All Away
+Time
+Time Flies
+Tirbo S&A
+Too Many Thoughts in My Head
+Trainwrecks
+Trampoline
+Trippin' Down the Freeway
+Trooper
+Turn Me Round
+Turning Up the Radio
+Unbreak My Heart
+Undone - Y-100 Sonic Sessions
+Unspoken
+Untenable
+Untenable 07/02/2002
+Untenable 07/16/2002
+Up in the Clouds
+Uptown Girl
+Velouria
+Viva la Vida
+War Pigs|Warpigs
+We Go Together
+We Go Together 01/10/2002
+We Might as Well Be Strangers
+We Stick Together
+We Wish You a Merry Christmas
+Weekend Woman
+Weezer Goes to New York: The Making of the Blue Album
+Weezer Goes to Van Nuys: The Making of Pinkerton
+Welcome Aboard
+What America Needs
+What Happens After You
+What Is This I Find
+What Is This That I Find?
+What You Wanna Be
+What's The Good Of Being Good
+Where's My Sex?
+Who You Callin' Bitch?
+Why Can't You Shut Your Mouth?
+Why Don't You Get Me
+Wig Fishin'
+Wild at Heart
+Wind in Our Sail
+Windows Down
+Working Man
+World Has Turned|The World Has Turned
+Worry Rock
+Yellow Camaro
+Yellow Camaro 03/08/2002
+Yellow Camaro 04/21/2002
+You Could Take Me Anywhere
+You Gave Love to Me
+You Might Think
+You Were Right Here All Along
+You Won't Get Me Tonight
+You Won't Get With Me Tonight
+Your Room
+Your Room 01/02/2002
+Your Room 01/12/2002
+Your Room 12/20/2001
+Your Room 12/21/2001
+Your Room 12/22/2001
+Your Room 12/29/2001
+Your Room 12/30/2001
+Your Sister
+You're Beautiful To Me
+You're Prettier Than You Think You Are
+Zep Jamb
+Zep Song|Zep Song (Not in Love)
+Zep Song 01/09/2002
+Zombie Bastards
+メリクリ

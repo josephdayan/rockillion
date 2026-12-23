@@ -1,0 +1,630 @@
+prompt: Name a song by Fleetwood Mac.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Dreams
+Go Your Own Way
+Rhiannon|Rhiannon (Will You Ever Win)|Rhiannon (Fingerman's Late Nite Rework)|Rhiannon (nightcore)
+Don't Stop
+Little Lies|Little Lies (dub)
+The Chain
+Landslide
+Everywhere|Everywhere (dub)
+[2]
+Oh Well
+You Make Loving Fun|You Make Lovin' Fun
+Man of the World
+Gold Dust Woman|Gold Dust Woman (Flying Mojito Bros Refrito)
+Gypsy|Gypsey|Gypsy (Gitana)|Gypsy (Gui Pimentel Rework)
+Albatross|Albatros|Albatross (09.10.68)
+Say You Love Me
+Black Magic Woman|Black Magic Women|Black Magic Woman (09.04.68)
+Big Love|Big Love (House on the Hill dub)|Big Love (piano dub)
+Tusk|Tusk (7/19/79)
+Need Your Love So Bad
+Over My Head
+Never Going Back Again|Never Goin Back Again
+Seven Wonders|Seven Wonders (dub)
+I'm So Afraid
+Second Hand News
+Songbird|Song Bird
+World Turning
+[3]
+Madison Blues
+Rattlesnake Shake|Rattle Snake Shake|Rattleshake Shake
+Oh Daddy
+Got to Move
+Blue Letter
+World in Harmony
+The Green Manalishi|Green Manalishi
+Hold Me
+Sisters of the Moon|Sister of the Moon|Sisters of the Moon (11/12/78)
+Like It This Way
+Silver Springs
+Stranger Blues
+Monday Morning
+Sara|Sara (3/10/79)
+Not That Funny|Not That Funny (5/19/79)
+Isn't It Midnight
+Only You
+Sandy Mary
+Eyes of the World
+Love in Store
+I Don't Want to Know
+Coming Your Way|Comin' Your Way
+I Held My Baby Last Night
+South Indiana
+Angel
+Peacekeeper
+Station Man
+The Sun Is Shining|Sun Is Shining
+Watch Out
+Save Me|Save Me (fade)
+Oh Diane
+Think About Me|Think About It|Think About Me (2/18/79)
+Say You Will
+Great Balls of Fire
+I Believe My Time Ain't Long
+I Can't Hold Out
+Brown Eyes|Brown Eye|Brown Eyes (9/20/78)
+Jumping at Shadows|Jumpin' at Shadows
+Talk With You|Talk With You (27.08.68)
+Worried Dream|The Worried Dream
+I Need Your Love
+Merry Go Round
+Teenage Darling|Teenage Darlin'
+Sentimental Lady
+Long Grey Mare
+[5]
+Hypnotized|Hypnotised
+[4]
+A Fool No More
+A2 VS Only over You
+Affairs of the Heart
+Ain't Nobody's Business
+Albatroß (Fritz von Runte Nudges)|Albatroß
+All Over Again|All Over Again (aka I've Got a Good Mind to Give Up Living)
+Allow Me One More Show
+Although the Sun Is Shining
+Another Woman
+As Long As You Follow
+Baby Don't You Want to Go (Sweet Home Chicago)|Baby Don't You Want to Go
+Baby Please Set a Date
+Baby What You Want Me to Do
+Bad Loser
+Bare Trees
+Beautiful Child|Beautiful Child (10/9/78)
+Beauty and the Beast (blues jam)|Beauty and the Beast
+Bee-I-Bicky-Bop
+Before the Beginning
+Behind the Mask
+Believe Me
+Believe My Time Ain't Long
+Benifolds
+Bermuda Triangle
+Black Jack Blues
+Bleed to Love Her
+Bleeding Heart
+Blood on the Floor
+Blow by Blow
+Blue Monday (jam)|Blue Monday
+Blue Suede Shoes
+Blues in B Flat Minor
+Blues With a Feeling|Blues With a Feelin'
+Bo Diddley|Bo Diddley (27.08.68)
+Bobby's Rock
+Book of Love
+Book of Miracles
+Born Enchanter
+Bright Fire
+Brushes (Never Going Back Again)|Brushes|Brushes (Never Going Back)
+Buddy's Song
+Butter Cookie (Keep Me There)|Butter Cookie
+Buzz Me
+Buzz Me Baby
+Can't Afford to Do It
+Can't Believe You Wanna Leave
+Can't Go Back
+Can't Hold On
+Can't Live Without You
+Can't Stop Lovin'|Can't Stop Loving
+Can't Stop Loving My Baby
+Can't Walk Out of Here (The Ledge)|Can't Walk Out of Here
+Caroline
+Caught in the Rain
+Child of Mine
+Christine McVie and Band Incarnations
+Closing My Eyes
+Cold Black Night
+Cold Dust Woman
+Come
+Come a Little Bit Closer
+Come Back Baby
+Come On Baby (Never Forget)|Come On Baby
+Come Softly to Me
+Coming Home
+Cool Water|Cool Water (Agua Fresca)
+Crazy About You (Can't Hold Out Much Longer)|Crazy About You
+Crazy 'Bout You Baby
+Crazy for My Baby
+Creepin'
+Crutch and Cane
+Crutch and Kane
+Crystal
+Danny's Chant
+Dead Shrimp Blues|Dead Shrimp Blues (27.05.68)
+Death Bells
+Deja De Molestar (Stop Messin' Round)|Deja De Molestar
+Destiny Rules
+Did You Ever Love Me
+Dig You
+Dissatisfied
+Do You Give a Damm for Me?
+Do You Give a Damn for Me
+Do You Know
+Docter Brown
+Doctor Brown
+Doesn't Anything Last
+Don't Ask Me
+Don't Be Cruel
+Don't Give Up
+Don't Go Please Stay
+Don't Know Which Way to Go|Don't Know Wich Way to Go
+Don't Let Me Down Again
+Don't You Let Me Down Again
+Down at the Crown
+Down Endless Street
+Dr. Brown
+Dragonfly
+Dreamin' the Dream
+Dreaming of Drumming
+Drifting
+Dust
+Dust My Blues
+Dust My Broom
+Earl Gray
+Early Morning Come|Early Morning Come (10.06.69)
+Emerald Eyes
+Emotional Hell - The Making of Rumours
+Empire State
+End Credits
+Evenin' Boogie|Evening Boogie|Evening Boogie (26.08.68)
+Everybody Finds Out
+Everyday I Have the Blues|Everyday I Have The Blues (1)|Everyday I Have The Blues (2)
+Evil Woman Blues
+Excesses and Intrigue
+Falling in Love
+Family Man|Family Man (I'm a Jazz Man dub)|Family Man (I'm a Jazzman dub)
+Family Party
+Farewell
+Fast Talking Woman Blues|Fast Talkin' Woman Blues
+Fighting for Madge
+Fireflies
+First Train Home
+Fleetwood Mac
+Fool That I Used to Be
+For Duster (The Blues)|For Duster
+For Your Love
+Forever
+Freedom
+Funky Money
+Future Games
+Gate and Garden
+Get Like You Used to Be
+Go Insane
+Gold Dust Woman #1
+Gold Dust Woman 2
+Gone Into the Sun
+Good Morning Blues (17.03.69)|Good Morning Blues
+Good Things (Come to Those Who Wait)|Good Things
+Goodbye Angel
+Goodbye Baby
+Got a Mind to Give Up Living
+Green Manalashi|The Green Manalashi
+Green Thoughts
+Hang On to a Dream
+Hard Feelings
+Hard Work
+Has Anyone Ever Written Anything for You
+Has Anyone Written Anything for You?
+Have a Good Time
+Have You Ever Loved a Woman?
+Heart of Stone
+Heavenly
+Hellhound on My Trail|Hell Hound on My Trail
+Heroes Are Hard to Find
+Heroes Are to Find
+Hey Baby
+Hi Ho Silver
+Him and Me
+Hollywood (Some Other Kind of Town)|Hollywood
+Homeward Bound
+Homework
+Honey Boy Blues
+Honey Hi|Honey Hi (10/11/78)
+Honey Hush
+Horton's Boogie Woogie
+Hot Rodding (17.03.69)|Hot Rodding
+How Blue Can You Get
+How Still My Love
+Hungry Country Girl
+Hypnotized Gypsy (Plies)|Hypnotized Gypsy
+I Believe
+I Can't Hold Out Anymore
+I Can't Stop Loving Her
+I Do
+I Got a Mind of My Own
+I Got It In for You
+I Got the Blues
+I Gotta Mind to Give Up Living
+I Gotta Move
+I Have to Laugh
+I Know I'm Not Wrong|I Know I'm Not Wrong (11/2/78)
+I Like It This Way
+I Loved Another Woman
+I Need Religion
+I Need Some Air
+I Need You, Come On Home to Me
+I Need Your Love So Bad
+I Wonder Why
+I'd Rather Go Blind
+If I Loved Another Woman
+If It Ain't Me
+If You Be My Baby|If You Be My Baby (01.09.68)
+If You Let Me Love You
+If You Want to Be Happy
+If You Were My Love
+I'll Dust My Broom
+Illume (9-11)|Illume
+(I'm a) Road Runner|Road Runner
+I'm Coming Home to Stay
+I'm on My Way
+I'm Ready
+I'm So Lonely and Blue
+I'm Worried
+Improvisation
+In the Back of My Mind
+Instrumental
+Intergalactic Musicians Walking on Velvet|Intergalactic Musicians Walking on Velvet (27.05.68)
+Introspection: A New Beginning
+It Takes Time
+It Was a Big Thing
+It's Alright Now
+I've Got a Mind to Give Up Living
+I've Lost My Baby
+Jailhouse Rock
+Jam #2
+Jenny Jenny
+Jenny Lee
+Jenny Take a Ride
+Jeremy's Contribution to Doo Wop
+Jewel Eye Judy
+Jewel Eyed Judy
+Jigsaw Puzzle Blues
+Juliet (run-through)|Juliet
+Just Crazy Love
+Just the Blues
+Just the Blues With Eddy Boyd
+Keep A Knocking|Keep A Knockin'|Keep A Knockin' (incomplete)
+Keep Me There
+Keep On Going
+Kiss and Run
+Lady From the Mountain
+Last Night
+Lay It All Down
+Lazy Poker Blues
+Leaving Town Blues
+Lemon Squeezer
+Let Me Go|Let Me Go (Leave Me Alone)
+Let's Dance
+Lies
+Like Crying
+Like Crying Like Dying
+Linda
+Lindsey Buckingham and Stevie Nicks
+Lindsey's Song #1 (I Know I'm Not Wrong)|Lindsey's Song #1
+Lindsey's Song #2 (That's All for Everyone)|Lindsey's Song #2
+Little Child of Mine
+Little Lies 2008 (Hardware's Liar Liar Revamp)|Little Lies 2008
+Lizard People
+London Circa 1963
+Lonely Without You
+Long Tall Sally
+Looking for Somebody|Looking for Somebody (danaga rework)
+Looking for Someone
+Love Is Dangerous
+Love It Seems
+Love Shines
+Love That Burns
+Love That Woman
+Loving Kind
+Make Me a Mask
+Man of Action
+May I Have a Talk With You
+MC
+Mean Mistreatin' Mama
+Mean Old Fireman
+Mean Old World|Mean Old World (26.02.68)
+Meeting John McVie
+Memories of Childhood
+Mic the Screech
+Mic the Screecher
+Mighty Cold
+Mighty Long Time
+Miles Away
+Mind of My Own|A Mind of My Own|A Mind of My Own (27.08.68)
+Miranda
+Miss Fantasy
+Mission Bell
+Morning Rain
+Mujer de magia negra (Black Magic Woman)|Mujer de magia negra
+Murrow Turning Over in His Grave
+Muy bien, parte 1
+Muy bien, parte 2
+My Baby
+My Baby's a Good Un
+My Baby's Gone
+My Baby's Good to Me
+My Baby's Skinny
+My Baby's Sweet|My Baby's Sweeter
+My Dream
+My Heart Beat Like a Hammer
+My Heart Beats Like a Hammer
+My Little Demon
+My Love Depends on You
+Mystery Boogie
+Mystery to Me
+Mystified
+Need Your Love So Bad (version #2 (remake), take 3)|Need Your Love So Bad (version #2 , take 3)
+Need Your Love So Bad (version #2 (remake), take 4)|Need Your Love So Bad (version #2 , take 4)
+Need Your Love So Bad (version #2 (remake), takes 1 & 2)|Need Your Love So Bad (version #2 , takes 1 & 2)
+Need Your Love Tonight
+Never Forget|Never Forget (6/29/78)
+Never Going Back
+Never Make Me Cry|Never Make Me Cry (2/8/79)
+New Worried Blues (17.03.69)|New Worried Blues
+Night Watch
+Nights in Estoril
+No More Doggin'
+No Place to Go
+No Question Asked
+No Questions Asked
+Not Make Believe
+Nothing Without You
+October Jam (1)|October Jam|October Jam (2)
+October Jam No. 1
+October Jam No. 2
+Oh Baby
+Oh! Susannah
+Oh Well, Part 1
+- Oh Well - Part 2
+Oh Well, Part I
+Oh Well, Part II
+Oh Well-Parts 1 and 2
+Oh Well, Pt. 1
+Oh Well, Pt. 2
+Oh Well, Pt. I
+One More Night
+One More Time (Over & Over)|One More Time
+One-Sided Love
+One Sunny Day
+One Together
+Only Over You
+Ooh Baby
+Ooh My Love
+Open the Door
+Opening
+Out on the Road|Out on the Road (That's Enough for Me)
+Outrage
+Outside the Rain
+Over & Over|Over & Over (4/2/79)
+Own Up
+Paper Doll
+Peggy Sue Got Married|Peggy Sue Got Married (09.04.68)
+Peter Green
+Phyllis
+Planets of the Universe
+Playing With The Cheynes
+Please Find My Baby|Please Find My Baby (09.04.68)
+Preachin'
+Preachin' Blues|Preaching Blues|Preachin' the Blues
+Prep School
+Prove Your Love
+Psychedelic Head
+Psychedelic Send-Up Number
+Psychedelic Song
+Purple Dancer|The Purple Dancer
+Put a Candle in the Window (run-through)|Put a Candle in the Window
+Rambling Pony|Ramblin' Pony
+Rambling Pony No. 2
+Rambling Pony No.2
+Ready Teddy
+Red Hot Mama|Red Hot Mamma|Red Hot Momma
+Red Rover
+Remember Me
+Revelation
+Ricky
+Rihannon
+Rikki
+Rock Me Baby
+Rockin' Boogie
+Rollin' Man
+Running Through the Garden
+Sad Angel
+Safe Harbour
+Sands of Time
+Sandy Mary Real
+Save Me a Place|Save Me a Place (10/18/78)
+Say Goodbye
+Searching for Madge
+Shady Little Baby|Shady Little Baby (17.03.69)
+Shake Your Moneymaker|Shake Your Money Maker
+She Needs Some Loving
+Sheila|Sheila (27.05.68)
+Shelia
+She's Changing Me
+Show-Biz Blues
+Show Me a Smile
+Showbiz Blues
+Silver Girl
+Silver Heels
+Skies the Limit
+Smile at You
+So Many Natural Ways
+Solo in Africa
+Somebody
+Somebody Watchin' Me
+Somebody's Gonna Get Their Head Kicked in Tonight
+Somebody's Gonna Get Their Head Kicked In Tonite
+Someday Baby
+Someday Soon Baby
+Someone's Gonna Get Their Head Kicked In Tonight
+Someone's Gonna Get Their Head Kicked In Tonite
+Something Inside of Me
+Sometimes
+Song #1 (I Know I'm Not Wrong)|Song #1
+Song #3 (Walk a Thin Line)|Song #3
+Sooner or Later
+Soul Dressing
+Spare Me a Little
+Spare Me a Little of Your Love|Spare Me a Litte of Your Love
+Special Kind of Love
+Stand Back
+Stand on the Rock
+Start Again
+Steal Your Heart Away
+Stevie's Black Van
+Stone
+Stop Dragging My Heart Around
+Stop Messin' Round|Stop Messin' Around|Stop Messing Around
+Storms|Storms (6/2/79)
+Straight Back
+Street Walkin' Blues
+String-A-Long
+Sugar Daddy
+Sugar Mama
+Sugar Man Blues
+Suma's Walk aka Can't Go Back
+Sunny Side of Heaven
+Sweet Girl
+Sweet Home Chicago
+Sweet Little Angel|Sweet Little Angel (16.01.68)
+Talk 1
+Talk 2
+Talk 3
+Talk 4
+Talk 5
+Talk 6
+Talk 7
+Talk 8
+Talk 9
+Talkin' Shit
+Talkin' to My Heart
+Tallahassee Lassie
+Tango in the Night
+Tear It Up
+Teen Beat
+Tell Me All the Things You Do
+Tell Me All the Things You Do, Part 1
+Tell Me All the Things You Do, Part 2
+Tell Me From the Start
+Tell Me You Need Me
+Temperature Is Rising (100.2°F)|Temperature Is Rising|Temperature Is Rising (98.8 Degrees F)
+Temporary One
+That Ain't It|That Ain't It (27.05.68)
+That's All for Everyone|That's All for Everyone (10/20/78)
+That's Alright
+That's Enough For Me|That's Enough for Me (9/28/78)
+(That's What) I Want to Know|I Want to Know
+That's Wrong
+The Beginning of Fleetwood Mac
+The Big Boat|The Big Boot
+The Big Boat With Eddy Boyd
+The City
+The Dealer
+The Derelict
+The Dream
+The Farmer's Daughter|Farmer's Daughter
+The Ghost
+The Green Manalishi (With the Two Prong Crown) / World in Harmony|The Green Manalishi / World in Harmony
+The King Speaks|The King Speaks (Narrative)
+The Ledge|The Ledge (3/13/79)
+The Madge Sessions (1)|The Madge Sessions|The Madge Sessions (2)
+The Madge Sessions No. 1
+The Madge Sessions No. 2
+The Rosebud Film
+The Second Time
+The Way I Feel
+The Woman That I Love
+The World Keeps On Turning|The World Keep on Turning|World Keeps On Turning
+Then Play On
+These Strange Times
+This Is the Rock
+Thoughts on a Grey Day
+Thrown Down
+Tiger
+Too Late for That Now
+Trinity
+Trouble
+Trying So Hard to Forget
+Tune Up
+Tusk "Stage Riff"
+Tutti Frutti|Tuti Frutti
+Twist and Shout
+Underway
+Unissued Jam Version 1
+Unissued Jam Version 2
+Unissued Jam Version 3
+Unissued Jam Version 4 (BostonGold raw tape)|Unissued Jam Version 4
+Walk a Thin Line|Walk a Thin Line (3/13/79 song #3)|Walk a Thin Line (4/6/79)
+Walkin'
+Warm Ways
+Watch Out for Me
+Watch Out for Me Woman
+(Watch Out for Yourself) Mr. Jones|Mr. Jones
+Welcome to the Room... Sara|Welcome to the Room...Sara
+What a Shame
+What Makes You Think You Are the Only One
+What Makes You Think You're the One|What Makes You Think You're the One (2/24/79)
+What's the World Coming To
+When I See My Baby
+When I See You Again
+When It Comes to Love
+When the Sun Goes Down
+When Will I Be Loved
+When You Say
+Where We Belong
+Where You Belong|Where You Belong (16.01.68)
+Whole Lot of Loving
+Whole Lotta Love
+Why
+Why Did You Go Away
+Willie & The Hand Jive
+Winds of Change
+Wine Whiskey and Women|Wine, Whiskey, Women|Wine Whiskey and Women (01.09.68)
+Wish You Were Here
+Without You|Without You (27.08.68)
+Woman of 1000 Years
+Woman of a Thousand Years
+World Keeps Turning
+World's in a Tangle|Words in a Tangle
+Worried Mind
+Yonder's Wall
+You and I
+You and I, Part 1
+You and I, Part I
+You and I, Part I & II
+You and I, Part II
+You and I Parts 1 & 2 (Rock Over London)|You and I Parts 1 & 2
+You Got Me Drooling
+You Gotta Move
+You Making Loving Fun
+You Need Love|You Need Love (27.08.68)
+You Never Know What You're Missing
+You'll Be Mine (17.03.69)|You'll Be Mine
+You're a Mean Mistreater
+You're a Mean Mistreater, Mama
+You're So Evil
+You're the One

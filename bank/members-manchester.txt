@@ -1,0 +1,29 @@
+prompt: Name a past or present member of Joy Division, New Order, the Smiths or the Stone Roses.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Morrissey|Morrisey|Steven Patrick Morrissey|Morissey|Morrissey, Moz, Mozza, Mozzer|Whores in Retirement
+Ian Curtis|Ian Kevin Curtis
+Johnny Marr|John Martin Maher|Marr
+Peter Hook|Peter Woodhead
+Andy Rourke|Andrew Michael Rourke
+Ian Brown|Ian George Brown
+Bernard Sumner|Bernard Dickin|Bernard Dicken|Bernard Albrecht
+[2]
+Gillian Gilbert|Gillian Lesley Gilbert
+Stephen Morris|Stephen Paul David Morris
+John Squire
+Mike Joyce
+Phil Cunningham|Philip Cunningham
+Aziz Ibrahim|Aziz-Ur-Rahman Ibrahim|Aziz
+Tom Chapman|Thomas Louis Chapman
+Dale Hibbert
+James Maker
+Mani
+Reni
+[3]
+[5]
+Craig Gannon
+[4]

@@ -1,0 +1,43 @@
+prompt: Name a past or present member of Duran Duran, Depeche Mode, Tears for Fears or INXS.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Dave Gahan|David Gahan|Dave Grahan|Gahan
+Andrew Fletcher|Andy Fletcher|Andrew John Fletcher|Fletch|Andrew John Leonard Fletcher
+Martin L. Gore|ML Gore|M. Gore|Martin Lee Gore|Martin Gore
+Michael Hutchence
+Simon Le Bon|Simon Lebon|Simon John Charles Le Bon
+Vince Clarke|Vincent John Martin Clarke|Vincent John Martin|Vincent Clarke
+Alan Wilder|Alan Charles Wilder
+[2]
+John Taylor|Nigel John Taylor
+Terence Trent D'Arby|The Incredible E.G. O'Reilly|Terense Trent D'Arby|Trence Trent D'Arby|Terrence Trent D'Arby|Terance Trent Darby|Sananda Maitreya|TTD|Terence Trent Howard|Sananda Francesco Maitreya|T. T. D'arby|The Incredible E. G. O'Reilly
+Andy Taylor|Andrew Arthur Taylor
+Nick Rhodes|Nicholas James Bates
+Roland Orzabal|Roland Jaime Orzabal de la Quintana
+Roger Taylor|Roger Andrew Taylor
+Curt Smith|Mayfield
+Oleta Adams|Adams, Oleta|Oletta Adams|Oleta Angela Adams
+Jimmy Barnes|Jim Barnes|Jimmy Barns|James Dixon Swan
+Sterling Campbell
+Stephen Duffy|Stephen 'Tin Tin' Duffy|Stephen 'Tintin' Duffy|Stephan Tin Tin Duffy|Stephen Anthony James Duffy
+[3]
+Ian Stanley
+Manny Elias|Many Elias
+Tim Farriss|Timothy William Farriss
+J. D. Fortune|JD Fortune
+Andrew Farriss|Andrew Farris
+Garry Gary Beers|Garry Beers|Garry Williams Beers
+Kirk Pengilly
+Jon Farriss|Jonathan James Farriss|Jon Farris
+Freya Ridings
+Andy Wickett
+Nick D'Virgilio|NDV|Nicholas Adam D'Virgilio
+Ciaran Gribbin
+Jon Stevens
+Michael Wainwright|Wainwright
+[5]
+Warren Cuccurullo|Warren Bruce Cuccurullo|Warren Cucurullo
+[4]

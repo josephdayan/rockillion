@@ -1,0 +1,16 @@
+prompt: Name a song on War, The Joshua Tree or Achtung Baby.
+note: U2, 1983, 1987 and 1991.
+kind: title
+group: songs
+source: original track listings
+rejects: Beautiful Day; Vertigo; Pride (In the Name of Love); Desire; I Will Follow; Elevation; Stuck in a Moment You Can't Get Out Of; Lemon; Gloria; Bad; All I Want Is You; Discotheque
+[1]
+With or Without You; Sunday Bloody Sunday; One; I Still Haven't Found What I'm Looking For; Where the Streets Have No Name
+[2]
+New Year's Day; Mysterious Ways; Even Better Than the Real Thing; The Fly; Who's Gonna Ride Your Wild Horses; Bullet the Blue Sky; Running to Stand Still
+[3]
+Two Hearts Beat as One; In God's Country; Red Hill Mining Town; One Tree Hill; Mothers of the Disappeared; Until the End of the World; Ultraviolet (Light My Way)|Ultraviolet; Zoo Station; Acrobat; Love Is Blindness; Seconds; 40; So Cruel; Exit
+[4]
+Trip Through Your Wires; Drowning Man; Like a Song...|Like a Song; Surrender; Tryin' to Throw Your Arms Around the World; Refugee|The Refugee
+[5]
+Red Light

@@ -1,0 +1,182 @@
+prompt: Name an album by Alice Cooper or Meat Loaf.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Bat Out of Hell|Bat Out of Hell / Dead Ringer
+Trash
+Bat Out of Hell II: Back Into Hell...|Bat Out of Hell II
+Hey Stoopid|Hey Stoopid / The Last Temptation
+Brutal Planet|Shock Rock: The Early Days
+Constrictor|Constrictor / Raise Your Fist and Yell
+[2]
+Welcome to My Nightmare|Welcome to My Nightmare: Live at The Forum, Los Angeles, 6/17/75|1975-06-17: The Forum, Los Angeles, CA, USA|Alone in His Nightmare|1975-06-17: King Biscuit Flower Hour, Los Angeles Forum, Los Angeles, CA|1975-06-17, LA Forum, Los Angeles
+Along Came a Spider
+Dirty Diamonds|Dirty Diamonds / The Eyes of Alice Cooper
+Lace and Whiskey
+Alice Cooper Goes to Hell
+Dragontown
+From the Inside
+Raise Your Fist and Yell
+The Eyes of Alice Cooper
+Flush the Fashion|Flush the Fashion / Special Forces
+Special Forces
+The Last Temptation
+[3]
+Welcome 2 My Nightmare
+Zipper Catches Skin
+Dead Ringer
+Detroit Stories
+Welcome to the Neighbourhood
+Bat Out of Hell III: The Monster Is Loose|Bat Out of Hell 3: The Monster Is Loose|Bat Out of Hell III
+Blind Before I Stop|Blind Before I Stop / Bad Attitude
+Midnight at the Lost and Found
+Bad Attitude
+Couldn't Have Said It Better
+Hang Cool Teddy Bear
+Paranormal
+A Fistful of Alice
+Road
+The Alice Cooper Show
+Bat Out of Hell Live
+Hell in a Handbasket
+Live at Montreux 2005
+The Life and Crimes of Alice Cooper
+Braver Than We Are|Braver Than We Are (Bonus Version)
+The Very Best of Meat Loaf
+Brutally Live
+The Definitive Alice Cooper
+Alice Cooper Classicks
+Live at Wembley
+Mascara & Monsters: The Best of Alice Cooper|Mascara & Monsters
+Prince of Darkness
+Hits Out of Hell|All Time Best
+Live Around the World
+Live at the Bottom Line 1985
+[5]
+DaDa
+[4]
+3 Bats Live
+...A Nice Nightmare
+A Paranormal Evening at the Olympia Paris
+A Piece of the Action
+Alice
+Alice Cooper
+Alice Cooper 1: All Time Hits 1970-1978|Alice Cooper 1
+Alice Does Alice
+Alice Is Back
+Alive in Hell
+Anthology
+Anything to Live
+Back From Hell Again! The Very Best of Meat Loaf, Vol. 2|Back From Hell Again! The Very Best of Meat Loaf
+Back From Hell! The Very Best of Meat Loaf
+Bat - Back to Hell Tour '93
+Bat On The Road 1977|Bat On The Road 1977 (Live)
+Bat Out of Hell & Hits Out of Hell
+Beauty of the Beast: The Very Best, Vol. 1|Beauty of the Beast
+Best Ballads
+Best of Meat Loaf|The Best of Meat Loaf
+Bizarre Rock
+Broadcast Collection 1971-1995
+Brutal Planet/Dragontown
+CD Sampler
+Classicks / Trashes the World|Classicks
+Classics
+Collected Hits
+Collection|The Collection
+Collections
+Dead Ringer for Love / Bat Out of Hell|Dead Ringer for Love|Dead Ringer for Love: The Meat Loaf Collection
+Definitive Collection
+Extended Versions
+Fallen Angel
+FM Broadcast
+FM Broadcast May 1978
+For Crying Out Loud
+Four Tracks From Alice Cooper
+Freedom for Frankenstein: Hits & Pieces 1984-91|Freedom for Frankenstein
+From Hell to Paradise|Hell To Everywhere|From Hell to Paradise (live in New York 1993)
+Go to Hell
+Goes to Hell / Zipper Catches Skin|Goes to Hell
+Greatest Hits
+Greatest Hits: Steel Box Collection
+Greatest Music Gallery
+Guilty Pleasure Tour: Live from Sydney, Australia|Guilty Pleasure Tour
+Halloween Horror
+Heaven Can Wait: The Best Ballads of Meat Loaf, Volume 1|Heaven Can Wait|Heaven Can Wait: The Best Of
+Hell Is
+He's Back
+Hit Collection
+How You Gonna See Me Now
+I Never Cry / Didn't We Meet / Wake Me Gently / You Gotta Dance|I Never Cry
+I'd Do Anything for Love Tour 1993
+Inside Out Live 1979: Live Radio Broadcast|Inside Out Live 1979
+It's Me
+Lace and Whiskey/Alice Cooper Goes to Hell
+Legends
+Live|Live (My Father's Place)
+Live & Alive
+Live & More
+Live From the Apollo Theatre Glasgow Feb 19.1982|Live at the Apollo Theatre, Glasgow 19-02-82
+Live in Cleveland
+Live in Hell
+Live in U.S.A. 1978/1980
+Live USA
+Live: Wendler Arena 1978
+Look Back Into Hell
+Love and Death and an American Guitar
+Meat Loaf
+Meat Loaf and Friends
+Milestones
+No More Mr. Nice Guy|No More Mr. Nice Guy: Live!|2011-10-29: No More Mr Nice Guy Live: Alexandra Palace, London, UK
+Nobody Likes Me!
+Original Album Classics|Triple Feature
+Original Album Series, Vol. 2|Original Album Series
+Paradise by the Dashboardlight: The Very Best of Meat Loaf|Paradise by the Dashboardlight
+Paranormal Stories
+Peter and the Wolf in Hollywood
+Playlist: The Very Best of Alice Cooper|Playlist|Playlist: The Very Best of Meat Loaf
+Poison
+Prime Cuts
+Raise the Dead: Live From Wacken|Raise the Dead
+Rock 'n Roll Dreams Too
+Rock 'n' Roll Hero
+Rockin' With the Beast
+School's Out Live: The Los Angeles Forum, 17th June 1975|School's Out Live
+Side by Side
+Simply the Best
+Slicker Than a Weasel
+Spark in the Dark: The Best of Alice Cooper|Spark in the Dark
+Super Duper Alice Cooper: Welcome to His Nightmare|Super Duper Alice Cooper
+Super Hits
+The Best Of
+The Best of Alice Cooper
+The Breadcrumbs EP|Breadcrumbs
+The El Paso Show|El Paso County Coliseum 1980
+The Epic Years
+The Essential Alice Cooper: The Epic Years|The Essential Alice Cooper
+The Essential Meat Loaf
+The History of Rock, Volume Thirty Seven|The History of Rock
+The Little Box of Alice Cooper
+The Masters
+The Nightmare
+The Nightmare Returns
+The Singles
+The Sound of A
+The Studio Albums 1969-1983
+The Studio Albums 1975-1978
+The Ultimate Clip Collection
+The Very Best of Alice Cooper: Gone to Hell|The Very Best of Alice Cooper
+Theatre of Death: Live at Hammersmith 2009|Theatre of Death
+Theatre of Death Tour 2009: Live in Nottingham|Theatre of Death Tour 2009
+Three Temptations From Alice
+To Hell and Back|To Hell and Back: Alice Cooper's Greatest Hits
+Transmission Impossible
+Treasures: A Vinyl Collection|Treasures
+Twelve Inch Mixes
+Two Out of Three Ain't Bad
+VH1 Storytellers
+Video Trash
+Waiting Till the Edge Kiss My Neck
+Whiskey a Go Go 2011
+You Took the Words Right Out of My Mouth

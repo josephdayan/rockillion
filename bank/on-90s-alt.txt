@@ -1,0 +1,16 @@
+prompt: Name a song on Siamese Dream, Weezer's Blue Album or August and Everything After.
+note: The Smashing Pumpkins 1993, Weezer 1994, Counting Crows 1993.
+kind: title
+group: songs
+source: original track listings
+rejects: 1979; Bullet With Butterfly Wings; Tonight, Tonight; Island in the Sun; Beverly Hills; Hash Pipe; A Long December; Zero; El Scorcho; Accidentally in Love; Big Yellow Taxi; Ava Adore; Pork and Beans; Hanginaround
+[1]
+Mr. Jones; Buddy Holly; Today; Say It Ain't So; Disarm
+[2]
+Cherub Rock; Undone - The Sweater Song|The Sweater Song|Undone; My Name Is Jonas; Round Here; Rocket; Mayonaise|Mayonnaise; Rain King; Only in Dreams
+[3]
+Hummer; Quiet; Soma; Geek U.S.A.; Surf Wax America; The World Has Turned and Left Me Here; In the Garage; Holiday; No One Else; Omaha; Anna Begins; Time and Time Again; A Murder of One; Perfect Blue Buildings; Spaceboy
+[4]
+Silverfuck; Luna; Ghost Train; Sullivan Street; Raining in Baltimore
+[5]
+Sweet Sweet

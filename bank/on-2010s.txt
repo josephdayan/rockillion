@@ -1,0 +1,16 @@
+prompt: Name a song on AM, El Camino or Only by the Night.
+note: Arctic Monkeys 2013, the Black Keys 2011, Kings of Leon 2008.
+kind: title
+group: songs
+source: original track listings
+rejects: Fluorescent Adolescent; Tighten Up; 505; Pyro; Howlin' for You; Cornerstone; Molly's Chambers; Radioactive; Brianstorm; Supersoaker; The Bucket; Crying Lightning; Everlasting Light; On Call
+[1]
+Do I Wanna Know?; Sex on Fire; Use Somebody; Lonely Boy; R U Mine?
+[2]
+Why'd You Only Call Me When You're High?; I Wanna Be Yours; Gold on the Ceiling; Snap Out of It; Arabella; Little Black Submarines; Closer; Notion; One for the Road
+[3]
+No. 1 Party Anthem|Number 1 Party Anthem; Mad Sounds; Fireside; Knee Socks; Dead and Gone; Money Maker; Run Right Back; Sister; Hell of a Season; Stop Stop; Crawl; Manhattan; Revelry; 17|Seventeen
+[4]
+I Want It All; Nova Baby; Mind Eraser; I Want You; Be Somebody
+[5]
+Cold Desert

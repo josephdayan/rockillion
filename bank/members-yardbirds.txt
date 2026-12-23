@@ -1,0 +1,41 @@
+prompt: Name a past or present member of the Yardbirds, Cream, the Animals, the Small Faces or the Faces.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Eric Clapton|Eric Patrick Clapton|Slowhand|Eric Claption
+Jimmy Page|Jimmy Page & Friends|Jimi Page|James Patrick Page|James Page
+Rod Stewart|Roderick Stewart|Roderick David Stewart|Rod Steward
+Jeff Beck|BECK Jeff|Geoffrey Arnold Beck|Jeff Beck & His Band
+Ronnie Wood|Ronald David Wood|Ron Wood
+Eric Burdon|Eric Victor Burdon|Eric Burden|Eric Burton
+Ginger Baker|Peter Edward Baker
+[2]
+Jack Bruce|John Symon Asher Bruce|Jack
+Alan Price
+Bryan "Chas" Chandler|Chas Chandler|Bryan James Chandler
+Steve Marriott|Marriott
+Ian McLagan|Ian McLagen|Ian "Mac" McLagan|Ian Patrick McLagan
+Ronnie Lane
+Chris Dreja|Christopher Walenty Dreja
+Kenney Jones|Kenny Jones
+John Steel
+Jimmy McCulloch
+Keith Relf
+[3]
+Jim McCarty|James Stanley McCarty
+Paul Samwell-Smith
+Rick Wills|Richard William Wills
+Jimmy Winston|James Edward Winston Langwith
+Mick Gallagher|Mickey Gallagher|Micky Gallagher
+Top Topham|Sanderson Rasjid Topham
+Dave Rowberry
+John Idan
+Tetsu Yamauchi|山内テツ
+Alan Glen
+Barry Jenkins
+Ray Majors|Ray Smith|Ray Major
+[5]
+Hilton Valentine|Hilton Stewart Paterson Valentine
+[4]

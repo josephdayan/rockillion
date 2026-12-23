@@ -1,0 +1,34 @@
+prompt: Name a past or present member of Radiohead, Coldplay, Muse, Travis or Keane.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Chris Martin|Christopher Anthony John Martin
+Thom Yorke|Thomas Edward Yorke|Thomas Yorke|Yorke
+Matt Bellamy|Matthew James Bellamy|Bellamy
+Christopher Wolstenholme|Chris Wolstenholme|Christopher Tony Wolstenholme
+Guy Berryman|Guy Rupert Berryman
+Jonny Greenwood|Johnny Greenwood|Jonathan Greenwood|John Greenwood|Jhonny Greenwood|Jon Greenwood|Jonny Greenwod|Jhon Greenwood|Jonny Grenwood|Jonn Greenwood|Jonny Green Wood|Jonathan Richard Guy Greenwood|Greenwood
+Jonny Buckland|Jonathan Mark Buckland|Jon Buckland
+[2]
+Will Champion|William Champion|William Elan Champion
+Dominic Howard|Dominic James Howard
+Ed O'Brien|Edward John O'Brien|EOB|O'Brien
+Philip Selway|Phil Selway|Philip James Selway|Selway
+Tom Chaplin|Thomas Oliver Chaplin|Thomas Chaplin
+Tim Rice-Oxley|Timothy James Rice-Oxley
+Fran Healy|Francis "Fran" Healey|Francis Healy
+Richard Hughes|Richard David Hughes
+Dominic Scott
+Andy Dunlop
+Dougie Payne|Douglas Payne, Jr.
+[3]
+Nigel Godrich|Nigel Timothy|Timothy Godrich|Godrich|Nygel Godrich|Nigell Godrich|Nigel Goldrich|Nigel Gordich|Nigel Godirch|Nigel Timothy Godrich
+Jason Falkner|Jason Faulkner
+Jesse Quin
+Phil Harvey|Philip Christopher Harvey
+Stanley Donwood|Dan Rickwood
+[5]
+Neil Primrose
+[4]

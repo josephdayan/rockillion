@@ -1,0 +1,71 @@
+prompt: Name a past or present member of Deep Purple, Rainbow or Whitesnake.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Ronnie James Dio|Ronald Padavona|R. Padavona|Ronald James Padavona|Ronie James Dio
+Jon Lord|John Lord|John Douglas Lord
+Ritchie Blackmore|Richie Blackmore|Richard Blackmore|Richard Hugh Blackmore
+David Coverdale|Coverdale David
+Ian Gillan|Ian Gilian|Ian Gillian
+Joe Satriani
+Steve Vai|Vai, Steve|Steven Siro Vai
+[2]
+Roger Glover|Roger David Glover|Butterfly Ball & Roger Glover|Guilty Party/Roger Glover|Roger Glover and Guests|Rodger Glover|Roger Clover
+Ian Paice|Ian Anderson Paice
+Steve Morse|Steven J. Morse|Steve|Morse
+Glenn Hughes|Flenn Hughes|Funk Man|Glen Hughes|Glenn William Hughes
+Cozy Powell|Crazy Powell
+Don Airey|Don Airy|Donald Smith Airey
+Tommy Bolin|Thomas Richard Bolin
+Joe Lynn Turner|Joseph Arthur Mark Linquito
+Nick Simper
+Vivian Campbell|Vivian Patrick Campbell
+Dino Jelusick|Dino Jelusić|Dino Jelusik
+[3]
+Jimmy Bain
+John Sykes|John James Sykes
+Tommy Aldridge
+Doug Aldrich|Douglas Layng Aldrich
+Aynsley Dunbar|Aynsley Thomas Dunbar
+Graham Bonnet|Graham Bonnett
+Neil Murray
+Rudy Sarzo|Rudi Sarzo
+Bob Daisley|Robert John Daisley|Robert "Bob" Daisley|Daisley Robert John
+Reb Beach|Richard Earl Beach, Jr.
+Adrian Vandenberg|Adrianus van den Berg|Ad van den Berg
+Bernie Marsden|Bernard John Marsden|Bernard Marsden
+Tony Carey|Tony Cary|Friends|Anthony Lawrence Carey|Friends of Tony Carey
+Mel Galley|Melville John Galley|Melville Galley
+Micky Moody|Mick Moody|Michael Joseph Moody
+Bob Rondinelli|Robert Rondinelli|Bobby Rondinelli|Bobby Rondenelli
+Doogie White|Douglas White
+Marco Mendoza
+Brian Tichy|Brian Thomas Tichy
+Craig Gruber
+David Rosenthal|Dave Rosenthal
+Gary Driscoll|G. Driscoll
+[5]
+Rod Evans
+[4]
+Bob Nouveau
+Chris Frazier
+Dave Dowle
+David Keith
+David Stone
+Joel Hoekstra|Joel David Hoekstra
+John O. Reilly|John O'Reilly
+Michael Devin
+Michele Luppi
+Mickey Lee Soule|M. Soule
+Paul Mirkovich
+Paul Morris
+Peter Solley|Pete Solley
+Ronnie Romero|Ronald Romero
+Simon McBride
+Tanya O'Callaghan
+Timothy Drury
+Tony Franklin|Anthony James Franklin
+Uriah Duffy
+Warren DeMartini|Warren Justin DeMartini

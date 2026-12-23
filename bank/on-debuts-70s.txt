@@ -1,0 +1,16 @@
+prompt: Name a song on the first album by Boston, Van Halen or Dire Straits.
+note: 1976, 1978 and 1978. Each is named after the band.
+kind: title
+group: songs
+source: original track listings
+rejects: Jump; Panama; Money for Nothing; Walk of Life; Don't Look Back; Amanda; Hot for Teacher; Brothers in Arms; Romeo and Juliet; Unchained; Dance the Night Away; A Man I'll Never Be; Tunnel of Love
+[1]
+More Than a Feeling; Sultans of Swing; Runnin' With the Devil; You Really Got Me
+[2]
+Eruption; Ain't Talkin' 'bout Love; Jamie's Cryin'; Peace of Mind; Foreplay/Long Time|Long Time|Foreplay; Down to the Waterline; Ice Cream Man
+[3]
+Rock & Roll Band; Smokin'; Hitch a Ride; Let Me Take You Home Tonight; Atomic Punk; I'm the One; Feel Your Love Tonight; Little Dreamer; On Fire; Water of Love; Wild West End
+[4]
+Something About You; Setting Me Up; Six Blade Knife; Southbound Again; In the Gallery
+[5]
+Lions

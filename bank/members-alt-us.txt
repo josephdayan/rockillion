@@ -1,0 +1,42 @@
+prompt: Name a past or present member of Pixies, Sonic Youth, Weezer or Dinosaur Jr..
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Lee Ranaldo|Lee Renaldo
+Thurston Moore|Moore, Thurston|Thurston Joseph Moore
+Kim Gordon|Kim Althea Gordon
+Rivers Cuomo|Rivers Cuomo & Friends|Rivers Como|River Cuomo|E. O. Smith|Rivers Cumo|Rivers Cuemo
+Kim Deal|Mrs. John Murphy|Kimberley Ann Deal
+Joey Santiago|Joseph Alberto Santiago
+Paz Lenchantin
+[2]
+Dave Lovering|David Lovering
+J Mascis|J Macsis|Joseph Mascis
+Jim O'Rourke|James Bernard O'Rourke
+Kim Shattuck|Kimberly Dianne Shattuck
+Patrick Wilson|Pat Wilson|Patrick George Wilson
+Lou Barlow|Louis Barlow
+Matt Sharp
+Brian Bell
+Scott Shriner|Scott Schriner|Scott Gardner Shriner
+Mikey Welsh
+Steve Shelley
+[3]
+Bob Bert
+Jason Cropper
+Jim Sclavunos|James Sclavunos
+Mark Ibold
+Mike Johnson
+Murph
+Josh Freese
+Anne DeMarinis
+David Elitch|Dave Elitch
+Daniel Brummel|Daniel Gorciak Brummel
+Emma Richardson
+Black Francis|Paley & Francis
+Bobby Schneck
+[5]
+Richard Edson
+[4]

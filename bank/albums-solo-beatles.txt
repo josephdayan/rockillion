@@ -1,0 +1,428 @@
+prompt: Name an album by one of the Beatles on his own.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Imagine|Imagine: The Ultimate Collection|Imagine: John Lennon: Music From the Motion Picture|Imagine: All the Outtakes|Imagine: The Alternate Album|Imagine (The Raw Studio Mixes)|Imagine - The Sessions|Imagine Sessions|Imagine: The Elements Mixes|Imagine: The Evolution Documentary|Imagine: The Out-takes|Imagine: The Raw Studio Mixes Limited Rsd|Imagine: The Ultimate Mixes
+John Lennon/Plastic Ono Band
+Double Fantasy|Double Fantasy - Working Version|Double Fantasy / Stripped Down
+Band on the Run|Band on the Run (Underdubbed Mixes)
+McCartney
+All Things Must Pass|All Things Must Pass: The Apple Acetates
+[2]
+RAM
+Tug of War|Tug Of War - Archive Collection|Tug of War / Pipes of Peace
+Wild Life|Wings Wild Life|Wild Life / Venus and Mars
+Red Rose Speedway|Red Rose Speedway (Paul McCartney Archive Collection)|Red Rose Speedway CD2 - Bonus Audio|Red Rose Speedway / McCartney II
+Venus and Mars
+McCartney II|McCartney III
+Mind Games|Mind Games - The Elemental Mixes|Mind Games The Elements Mixes 2024|Mind Games (The Evolution Documentary)|Mind Games (The Out-takes)|Mind Games (The Raw Studio Mixes)|Mind Games (Alternates And Demos)|Mind Games (Meditation Mixes)|Mind Games - The Ultimate Mixes|Mind Games EP|Mind Games: 9 Tracks From the Deluxe Edition
+New
+Rock 'n' Roll|Rock'n'Roll.
+Some Time in New York City|Sometime In New York City
+Walls and Bridges|Bridges & Walls
+Back to the Egg
+[3]
+Egypt Station
+Flowers in the Dirt|Flowers In The Dirt (Archive Collection)|Flowers in the Dirt (Special Edition)
+Memory Almost Full
+Pipes of Peace
+London Town
+Milk and Honey
+Brainwashed
+Chaos and Creation in the Backyard
+Cloud Nine
+Flaming Pie
+Off the Ground|Off The Ground - The Complete Works
+Press to Play
+Wings at the Speed of Sound
+Driving Rain
+Ringo
+The Boys of Dungeon Lane
+Thirty Three & 1/ॐ|Thirty Three & 1/3
+Снова в СССР|Snóva v SSSR|CHOBA B CCCP|The Russian Album
+Dark Horse
+George Harrison
+Gone Troppo
+Living in the Material World
+Sentimental Journey|Sentimental Journey / Beaucoups Of Blues
+Extra Texture|Extra Texture (Read All About It)
+Give My Regards to Broad Street
+Goodnight Vienna|Goodnight Vienna / Rotogravure
+Liverpool 8
+Ringo's Rotogravure
+Run Devil Run
+Shaved Fish
+[5]
+Beaucoups of Blues
+[4]
+12 Arnold Grove
+1970 Plastic Ono Band - Home & Studio|1970 Plastic Ono Band
+197x-Xx-Xx: Let's Have a Party|Let's Have A Party|197x-Xx-Xx
+1987 Demos
+4|4: John Paul George Ringo
+4-Starr Collection
+4th Night Revisited: The Lost Tapes|4th Night Revisited
+8LP Exclusive Color Vinyl Bundle
+A Guitar's All Right John But You'll Never Earn Your Living By It
+A Royal Performance
+A Spaniard in the Works
+A True Legend
+Absolute Elsewhere: The Ultimate Mind Games Anthology|Absolute Elsewhere
+Acetates and Alternates|Acetates and Alternates, Vol 2
+Acoustic
+Acoustic Masterpieces
+Acoustic Rarities: Live and Studio Collection 1995-2010|Acoustic Rarities
+Acoustic Versions|Acoustic Versions (1969-1970)
+After The Remember
+All Over America 1976
+All the Best!|All the Rest
+All Things Must Pass Me By
+All Things Must Pass Rehearsal
+Alternate Takes 1993-1997
+Alternates of Free as a Bird, Real Love and 14 Other Songs
+Amoeba Gig
+Amoeba's Secret
+Anthology
+Apple Jam
+Archives Volume Eight|Archives|Archives Volume Five
+Art of Darkness
+Art of Dying
+At Home
+Awaiting on You All
+B-Sides George
+"B" Sides Himself
+Back in the U.S. Live 2002
+"Back in the U.S.A."|"Back in the U.S.A." (Vol. 2)|"Back in the U.S.A." (Vol. 3)
+Back in the World
+Back to the Big Egg
+Back to the Egg Sessions
+Back to the Good Times Music|Back to the Good Times Music (Richard Starkey)
+Bad Boy
+Banda En Fuga
+Baton Rouge
+Baton Rouge 1974
+BBC Electric Proms 2007: Paul McCartney|BBC Electric Proms 2007
+BBC in Concert 1973|BBC in Concert 1973 (live radio broadcast)
+Beatles Classic Hits
+Beautiful Night
+Before Play August 1980
+Best 16
+Best of Dark Horse 1976-1989
+Best of Lennon, McCartney, Harrison, Ringo
+Best Selection
+Between the Lines: Complete Home Recordings 1975-1980|Between the Lines
+Beware of ABKCO!|Beware of ABKCO! / Live in Japan
+Beware of Darkness
+Blast From Your Past
+Borrowed Time
+Breakup
+Brighton Live 1979
+Bring on the Lucie
+British Blue Jam
+Building the Material World
+Can't Fight Lightning
+Change the World
+Chant and Be Happy! Indian Devotional Songs
+Cheer Down|Cheer Down (1989)
+Choose Love
+Christmas Present
+Cloud Nine Rough Cuts
+Cold Turkey.
+Collected Works 1962-1990
+Collector's Edition
+Come On, Listen to Me
+Complete 'Cold Cuts' Collection
+Complete Flaming Pie Sessions & Beyond|Complete Flaming Pie Sessions & Beyond (1997-1998)
+Complete Live Lennon Tapes
+Completed Rarities|Completed Rarities (Vol. 1)|Completed Rarities, Vol. 3
+Compositions
+Cow Palace 1976
+Crooked Boy
+Deep Cuts 1. Imagine: The Ultimate Collection.|Deep Cuts 1. Imagine
+Deliverance Live
+DeLuxe Collection
+Descubriendo a Lennon
+Double Fantasy Recording Sessions
+Dreaming of the Past
+Early Takes, Volume 1|Early Takes
+East & West, Yin & Yang
+Ecce Cor Meum
+Eggs Up
+Electronic Sound
+EP3
+Essentials
+Excerpts From John Lennon Anthology
+Family
+Far East Man: Live Rarities|Far East Man
+Fear of Flying: Acoustic Songs|Fear of Flying|Fear of Flying: Acoustic Songs (1971-1982)
+Filming The Fantasies
+First Flight 1972
+Flowers in the Dirt Sessions
+Fort Worth Express
+Free as a Bird: The Dakota Beatle Demos|Free as a Bird
+G. Harrison / Somewhere in England|G. Harrison
+Gemeente Amsterdam 1972
+Gemeente Groningen 1972
+Georgeous
+Gimme Some Truth
+Give More Love
+Give My Regards To Broad Street Sessions
+Give Peace a Chance
+Give Us That Knowing Wink
+Gold Ballads
+Gone From This Place
+Good Evening New York City
+Good Times Comin'
+Got Any Toothpicks?|Got Any Toothpicks? (Live 1972)
+Got Back London 2024
+Got Back Sydney Day 1
+Got Back Sydney Day 2
+Grand Collection
+Great Woods Mansfield
+Greatest Hits
+Greatest Hits, Vol. 1
+Greatest Hits Vol. 2
+Greatest Hits, Volume 2
+Hari + Splinter's Dark Horse
+Hero.
+Hey Tokyo!
+Holidays
+Holy Grails, Upgrades & Reconstructions Vol.1
+Home
+Hope for the Future
+Hot Hits - Cold Cuts|Hot Hits
+Hot Night In Charlotte
+Hushed Bells Over
+I Found Out
+I Wanna Be Santa Claus
+Icon
+Imagine in Liverpool|Imagine in Liverpool (The Comeback)
+Imagine...More Session Tapes
+In Red Square: A Concert Film|In Red Square
+In the Middle of a Cloud
+Instant Karma: All-Time Greatest Hits|Instant Karma
+It's Gonna Be Alright
+iTunes Festival: London 2007|iTunes Festival
+iTunes Live from Capitol Studios
+John Lennon
+Karaoke Lennon & McCartney
+Karma.
+Kisses on the Bottom
+Last Flight:The Complete 1979 Glasgow Concert
+Last Live Show
+Left Alone With My Heart
+Legend of a Leg End Volume 2|Legend of a Leg End|Legend of a Leg End, Volume 1
+Lennon
+Lennon Legend: The Very Best of John Lennon|Lennon Legend
+Let 'Em Out, Vol. 3: Outtakes & Upgrades|Let 'Em Out|Let 'em Out Vol. 4: World Tour Rehearsals
+Let It Roll: Songs by George Harrison|Let It Roll
+Let's Hear One for Lord Budda
+Listen to This...
+Listen . . . To What the Man Said
+Live
+Live at Glastonbury Festival 2004
+Live at Soundstage
+Live at The Cavern Club
+Live in Glasgow
+Live in Japan
+Live in New Castle 1973
+Live in New York City
+Live in Rome
+Live in Vienna #FreshenUp
+Liverpool May 1960
+Liverpool Oratorio
+Liverpool Sound Collage
+Living in the Alternate World
+Living in the Underground
+London Town Roughs & Demos
+London Town Sessions
+Long Long Road
+Look At Me
+Look Up
+Looking for Changes
+Lost In Weybridge
+Love|Love (Meditation mixes)
+Love Is Long|Love Is Long (The Ultimate RAM Anthology)
+Love One Another
+Maida Vale Studios 2013
+Man on the Run: Music From the Motion Picture Soundtrack|Man on the Run
+Maxi-Singles Collection Vol. 1|Maxi-Singles Collection|Maxi-Singles Collection Vol. 3
+McCartney I II III
+McCartney III Imagined
+Menlove Ave.
+Milk and Honey Recording Sessions
+Mind Games Sessions
+Mind Games Sessions 1973
+Miscellaneous Tracks
+Motor of Love
+Naughty Boys
+Never Stop Doing What You Love
+New Moon Over Macca
+News Of The Day
+Ocean's Kingdom
+Oddities|Oddities Volume 2|Oddities Volume 3
+Off The Walls|Off The Walls (Summer Of 1974)
+Ohnothimagen
+Old Friends From Montserrat
+Old Wave|Old Wave / Stop and Smell the Roses
+One Hand Clapping|One Hand Clapping - The Backyard|One Hand Clapping - The Backyard (One Hand Clapping Sessions)
+"One to One" Rehearsals Vol. 1|"One to One" Rehearsals|"One to One" Rehearsals Vol. 2
+Oobu Joobu, Part 1 & 2|Oobu Joobu|Oobu Joobu, Part 10
+Out Of The Blue
+Over Europe Summer '72 Volume 1|Over Europe Summer '72|Over Europe Summer '72 Volume 2
+Over Walls, Under Bridges
+Paul Is Live
+Paul McCartney and Wings
+Paul McCartney Live in Los Angeles|Live in Los Angeles|The Mail on Sunday: Paul McCartney Live in Los Angeles
+Paul McCartney Rocks
+Paul McCartney's Rupert and the Frog Song
+Peace.
+Peace, Love & Truth
+Phasing Phun With Your Clothes On
+Photograph: The Very Best of Ringo|Photograph
+Pirate Songs|Pirate Songs (Remastered Edition)
+Pizza and Fairy Tales
+Plastic Ono Band Sessions
+Platine Collection
+Played to press
+Plugged And Unplugged
+Postcards From Paradise
+Power to the People: The Hits|Power to the People|Power To The People (New York City - The Ultimate Mixes)
+Press To Play Sessions / Press To Play Album Party|Press To Play Sessions
+Pure Lennon
+Pure McCartney
+Put It There
+Rare Tracks
+Rarities|Rarities: 23 Fab Gear Rare Tracks
+Real
+Remember
+Remember Lennon
+Return to Pepperland: The Unreleased 1987 Album|Return to Pepperland
+Rewind Forward
+Ringo 2012
+Ringo 5.1: The Surround Sound Collection|Ringo 5.1
+Ringo Rama
+Ringo the 4th
+Rio 1990
+Rockshow
+Roots: John Lennon Sings the Great Rock & Roll Hits|Roots
+RRRRRROOOCK SHOW
+Say Hello to Paul McCartney
+Scouse The Mouse / Ringo Starr And His All-Starr Band|Scouse The Mouse
+Scrambled Egg
+Serve Yourself
+Session at Columbia Studio
+Shanghai Surprise|Shanghai Surprise (Orange 23)
+Signature Box|Home tapes|Singles
+Singles & Home Tapes
+Smashing It
+Somewhere in England
+Somewhere in Utopia
+Songs By George Harrison
+Songs for Patti
+Spirits in the Material World
+Spotify Singles: Paul McCartney Box Set|Spotify Singles
+St. Regis Hotel & Hotel Syracuse, New York
+Standing Stone
+Starr Struck: Best of Ringo Starr, Vol. 2|Starr Struck
+Stop and Smell the Roses
+Studio Tracks, Volume 4|Studio Tracks|Studio Tracks Vol. 3
+Sunny Side Up
+Sweet Toronto
+Telecasts
+The 7″ Singles
+The Albums 1970-2002
+The Alternate Band On The Run
+The Alternate Double Fantasy
+The Alternate London Town
+The Alternate Mind Games
+The Alternate Mind Games & Shaved Fish
+The Alternate Plastic Ono Band
+The Alternate Red Rose Speedway
+The Alternate Rock 'n' Roll
+The Alternate Shaved Fish
+The Alternate Some Time in New York City
+The Alternate Venus And Mars
+The Alternate Walls And Bridges
+The Apple Years 1968-75
+The Best of George Harrison
+The Complete Lost Lennon Tapes - Volume 1 & 2|The Complete Lost Lennon Tapes, Volume 1|The Complete Lost Lennon Tapes, Volume 2
+The Concert for Bangladesh
+The Dark Horse Anthology, Vol.1
+The Dark Horse Years 1976-1992
+The Demo Sessions
+The Dream Is Over
+The Family Way: Original Soundtrack Recording|The Family Way
+The Gold Collection
+The Greatest
+The Househusband Years: The Complete Home Recordings 1975-1980|The Househusband Years
+The John Lennon Collection
+The Lost Lennon Rehearsal
+The Lost Lennon Tapes Volume 10|The Lost Lennon Tapes|The Lost Lennon Tapes, Volume 1
+The Lost Sleepy Blind Lemon Lennon Album
+The Love We Make
+The Magic Is Here Again
+The Making Of All Things Must Pass
+The McCartney/MacManus Collaboration
+The McCartney Years
+The Nashville Sessions
+The Soundcheck Songs Vol. 1|The Soundcheck Songs|The Soundcheck Songs Vol. 2
+The Space Within US|The Space Within Us - Ultimate Archive Collection
+The Trevor Jones Collection, Vol. 1|The Trevor Jones Collection
+The U.S. vs. John Lennon: Music From the Motion Picture|The U.S. vs. John Lennon
+The Very Best of Paul McCartney
+The Village Tapes - Last Sessions|The Village Tapes
+The World Tonight
+This Is An Unlicensed Recording of Paul McCartney Live Vol. 2|This Is An Unlicensed Recording of Paul McCartney Live
+Through All Those Years
+Through Many Years
+Time Takes Time
+Together on Stage 2003
+Toronto A. C. C.
+Tripping the Live Fantastic|Tripping the Live Fantastic: Highlights!
+Truth.
+Tug of War Demos
+UK Singles Collection Vol 01|UK Singles Collection|UK Singles Collection Vol 02
+UK Singles Collection Vol.04
+Unbootlegged 08 - Get That Fly|Unbootlegged 08
+Undercover Volume 1|Undercover|Undercover Volume 1 (The Lost Tapes)
+Unfinished Music No. 1: Two Virgins|Two Virgins|Unfinished Music No. 1
+Unfinished Music No. 2: Life With the Lions|Life With the Lions|Unfinished Music No. 2
+Unplugged: The Official Bootleg|Unplugged
+Unsurpassed Masters, Volume 2|Unsurpassed Masters
+Venus and Mars Sessions
+Vertical Man
+VH1 Storytellers
+Walls and Bridges Sessions
+Washington 1990
+Watching the Wheels
+Wedding Album
+What's My Name
+Wild Life Demos
+Wild Life Sessions
+Willowbrook Rehearsals
+WINGS
+Wings 1971-73
+Wings at the Speed of Sound Sessions
+Wings From the Wings
+Wings Greatest
+Wings Over America|Wings Over America II
+Wings Over Amsterdam
+Wings Over Australia 1975
+Wings Over Europe
+Wings Over Los Angeles
+Wings Over St. Paul
+Wingspan: Hits and History|Wingspan
+Wingspan Remixes
+Wonderwall Music
+Wonsaponatime
+Working Class Hero: The Definitive Lennon|Working Class Hero
+Working Classical
+World Ballads Collection
+Y Not
+Yer Blues
+Yin Yang
+Young Boy
+Zoom In

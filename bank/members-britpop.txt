@@ -1,0 +1,65 @@
+prompt: Name a past or present member of Oasis, Blur, Pulp or Suede.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Noel Gallagher|Noel Thomas Gallagher|Gallagher
+Liam Gallagher
+Damon Albarn
+Jarvis Cocker|Jarvis Branson Cocker|Darren Spooner
+Graham Coxon|Graham Leslie Coxon
+Brett Anderson|Brett Lewis Anderson|Anderson
+Gem Archer|Gem Arthur|Colin Murray Archer
+[2]
+Andy Bell|Andrew Piran Bell
+Alex James|Steven Alexander James
+Richard Hawley|Wayne Marsden|Richard Willis Hawley
+Bernard Butler|Bernard Joseph Butler
+Paul Arthurs|Paul Benjamin Arthurs|Bonehead|Paul "Bonehead" Arthurs|Bonehead Arthurs
+Dave Rowntree|David Alexander de Horne Rowntree|David Rowntree
+Justine Frischmann|Justine Elinor Frischmann|Justine Eli Nor Frischmann
+Paul McGuigan|Paul Francis McGuigan
+Alan White
+Alex Lee
+Neil Codling|Neil John Codling|Codling
+[3]
+Leo Abrahams|Leo Matthew Kelvin Abrahams|Leo Abraham
+Richard Oakes|Richard John Oakes|Oakes
+Zak Starkey
+Joey Waronker|Joseph Waronker|Joey Waronka
+Mat Osman|Mat David Osman|Mathew David Osman
+Steve Mackey|Steve Mackie|Stephen Patrick Mackey|Stephen Patrick McKey
+Simon Gilbert|Simon Charles Gilbert
+Candida Doyle|Candida Mary Doyle
+Justin Welch|Justin Welsh
+Russell Senior
+Antony Genn|Anthony Genn|Ant Genn
+Mark Andrew Webber|Marcus Andreas Weber|Mark Webber
+Simon Hinkler|Simon Thomas Hinkler
+Chris Sharrock
+Captain Sleep
+David Hinkler
+David Lockwood|David 'Fungus' Lockwood
+Garry Wilson
+Ian Dalton
+Jamie Pinchbeck
+Jean Cook
+Jill Taylor
+[5]
+Tony McCarroll
+[4]
+Jimmy Sellars
+Magnus Doyle
+Mark Swift
+Michael Paramore
+Nick Banks|Nicholas David Banks
+Peter Boam
+Peter Dalton
+Peter Mansell|Peter Patrick Mansell|Peter Duncan Mansell
+Philip Thompson
+Saskia Cocker
+Steve White
+Steven Havenhand
+Tim Allcard
+Wayne Furniss

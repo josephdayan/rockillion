@@ -1,0 +1,847 @@
+prompt: Name an album by Elvis Presley.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Elvis Presley|Elvis Presley (La grande storia del rock)|Elvis Presley - Blue Hawaii|Elvis Presley, Volume 2: Four Classic Albums Plus EP's and Singles|Elvis Presley: 15 Original Albums|Elvis Presley: 8 Classic Albums Plus Bonus Singles|Elvis Presley: Music, Volume 7
+Elvis Is Back!
+From Elvis in Memphis
+Elvis|No.2|Fool|Elvis: 2nd to None|Elvis: Viva Las Vegas|Elvis, Volume 1|Elvis: 30 Suosituinta|Elvis: Artist of the Century|Elvis: Artist of the Century (Promotion Sampler)|Elvis: Original Hits Restored & Remastered|Elvis: Original Recordings|Elvis: Seine 100 besten Hits|Elvis: The 100 Top Hits Collection
+Promised Land
+Something for Everybody
+[2]
+Elvis Country: I'm 10,000 Years Old|Elvis Country
+Elvis Sings the Wonderful World of Christmas
+From Elvis Presley Boulevard, Memphis, Tennessee|From Elvis Presley Boulevard, Memphis Tennessee. Recorded Live
+That's the Way It Is|That's The Way It Is (50th anniversary collectors edition)
+Raised on Rock / For Ol' Times Sake|Raised On Rock
+Today
+Blue Hawaii|Blue Hawaii: The Expanded Alternate Album
+Elvis Now
+Elvis for Everyone!
+Good Times
+Love Letters From Elvis
+On Stage
+[3]
+The Sun Sessions
+As Recorded at Madison Square Garden|ELVIS as Recorded at Madison Square Garden
+Elvis Recorded Live on Stage in Memphis
+Loving You
+Clambake
+Double Trouble
+Elvis' Golden Records|Elvis' Golden Records, Volume 3
+Fun in Acapulco
+Girl Happy
+Spinout|Spinout / Double Trouble
+50,000,000 Elvis Fans Can't Be Wrong: Elvis' Gold Records, Volume 2|50,000,000 Elvis Fans Can't Be Wrong: Elvis' Gold Records, Vol. 2|50,000,000 Elvis Fans Can't Be Wrong
+Almost in Love
+Aloha From Hawaii via Satellite
+Elvis' Gold Records Volume 4|Elvis' Gold Records|Elvis' Gold Records, Volume 5
+From Memphis to Vegas / From Vegas to Memphis|From Memphis to Vegas
+King Creole: The Music|King Creole|King Creole Vol. 1|King Creole Vol. 2
+A Date With Elvis|A Date With Elvis / Elvis Is Back!
+A Legendary Performer, Volume 1|A Legendary Performer|A Legendary Performer, Volume 2|A Legendary Performer Vol. 10|A Legendary Performer Vol. 11|A Legendary Performer Vol. 12|A Legendary Performer Vol. 13|A Legendary Performer Vol. 5|A Legendary Performer Vol. 6|A Legendary Performer Vol. 7|A Legendary Performer Vol. 8|A Legendary Performer, Volume 3|A Legendary Performer, Volume 4
+Elv1s: 30 #1 Hits|30 #1 Hits (Google Play Bonus Track Version)|Elv1s
+For LP Fans Only|The Perfect Blues Collection: 25 Original Albums
+It Happened at the World's Fair|It Happened at the World's Fair / Fun in Acapulco
+NBC-TV Special
+Let's Be Friends
+Welcome to My World
+C'mon Everybody
+I Got Lucky
+Jailhouse Rock|Jailhouse Rock / Love Me Tender|Jailhouse Rock, Volume 2|Jailhouse Rock: 50 Greatest Hits of Elvis Presley
+Separate Ways
+An Afternoon in the Garden
+Burning Love and Hits From His Movies|Burning Love and Hits From His Movies Vol. 2
+[5]
+Pot Luck
+[4]
+14 Classic Tracks
+14 Favourite Hits
+16 Rock'n Roll
+16 Superhits of the Sixties
+18 Film Hits
+18 Greatest Love Songs
+18 Greatest Rock'n Roll Hits
+20 Country Hits
+20 Country Hits To Remember
+20 Fantastic Hits
+20 Golden Hits
+20 Love Songs
+20 Original Albums
+20 Rock & Roll Hits
+2000: Best of the King|2000
+20th Anniversary Sampler
+24 Carat Gold
+24 Karat Hits!
+28 Essential Greats
+30 #1 Hits / 2nd to None|30 #1 Hits
+30 Greatest Hits
+3000 South Paradise Road
+32 Film-Hits,Vol 1
+32 Film-Hits, Vol 2|32 Film-Hits
+35 Hits
+40 Greatest Hits
+40 Years On: Greatest Hits and More|40 Years On
+50 Australian Top Ten Hits 1956-1977
+50 Jahre Elvis in Deutschland
+50 Worldwide Gold Hits, Volume 1|50 Worldwide Gold Hits
+50 Years: 50 Hits|50 Years
+60 Million TV Viewers Can't Be Wrong
+7 O'Clock Rock
+70th anniversary of Elvis' Sun Records sessions
+75 Aniversário
+75 years
+80th Anniversary Special Edition
+827 Thomas Street
+A Boy From Tupelo: The Complete 1953-55 Recordings|A Boy From Tupelo|A Boy From Tupelo: The Sun Masters
+A Bright Midnight With Elvis
+A Canadian Tribute
+A Celebration of Elvis 1935-1977
+A Golden Celebration
+A Holy Rockin' Christmas
+A Little Less Conversation: The Greatest Hits of Elvis Presley|A Little Less Conversation
+A mi manera
+A Million Dollar Quartet
+A Minnesota Moment
+A Portrait
+A Portrait in Music
+A Shy Humble Country Boy: 1970 Recordings|A Shy Humble Country Boy
+A Touch of Gold, Volume 1|A Touch of Gold|A Touch of Gold, Volume 2
+A Touch of Platinum: A Life in Music|A Touch of Platinum|A Touch of Platinum: A Life in Music, Volume 2
+A Tribute to Elvis Presley Rock Series
+A Tribute to the Million Dollar Quartet
+A Valentine Gift for You
+Adios the Final Performance
+All Hail the King: 1969-76|All Hail the King
+All Shook Up
+All the Best|All the Best, Vol. 1-2
+Aloha Rehearsal Show: Kui Lee Cancer Benefit|Aloha Rehearsal Show
+Always Elvis|Always Elvis (King Of Belgium Vol. 2)
+Always on My Mind|Always on My Mind: The Ultimate Love Songs Collection
+Amarillo '77
+Amazing Grace: His Greatest Sacred Performances|Amazing Grace
+America
+America the Beautiful
+American Crown Jewels
+American Music Legends
+American Music Legends Christmas Favorites
+American Sound 1969
+An American Icon
+An American Trilogy: January-February 1972|An American Trilogy
+An Elvis Double Feature: Speedway, Clambake|An Elvis Double Feature
+An Evening Prayer
+Animal Instinct
+Anniversary Rock 'n' Roll Edition
+Another Saturday Night|Another Saturday Night (Shreveport 1975)
+Any Way You Want Me
+Are You Lonesome Tonight?
+Artist Collection: Elvis Presley|Artist Collection
+Artist of the Century
+As Recorded at Boston Garden '71
+At 3AM Sahara Tahoe Lake Tahoe 1973
+At Christmas
+At the Hayride Tonight
+August Season In Vegas|August Season In Vegas (Hilton Hotel, 1974)
+Back-In Living Stereo
+Back in Memphis
+BD Music Presents Elvis Presley
+Before Anyone Did Anything, Elvis Did Everything|Elvis: Before Anyone Did Anything, Elvis Did Everything|Daily Mail: Before Anyone Did Anything, Elvis Did Everything
+Behind Closed Doors
+Best Hits in Japan
+Best of Artist of the Century
+Best of Elvis '56 - '77|Best of Elvis '56
+Big Boss Man
+Blue Christmas|Blue Christmas (20 Classic Christmas Songs Remastered)
+Blue Christmas Christmas Hits|Blue Christmas Christmas Hits (Krone-Edition Christmas)
+Blue Suede Shoes: The Ultimate Rock 'n' Roll Collection|Blue Suede Shoes
+Born to Be King|Born to Be a King
+Bossa Nova Baby: The Ultimate Elvis Presley Party Album|Bossa Nova Baby
+Brilliant Elvis: The Collection|Brilliant Elvis
+Bruce Jackson on the Road With Elvis
+B.T.
+Burbank 68
+Burning Love|Burning Love: 40 Greatest Hits of Elvis Presley
+By Request
+Cafe Europa
+Cafe Europa G.I. Blues, Vol. 2|Elvis in Café Europa G.I. Blues Vol. 2|Cafe Europa G.I. Blues
+Can't Help Falling in Love: Hollywood Hits|Can't Help Falling in Love|Can't Help Falling in Love: The Greatest Love Songs of Elvis Presley
+Change of Habit
+Chicago Stadium
+Christmas
+Christmas Classics
+Christmas Classics With Elvis Presley
+Christmas Duets
+Christmas Favorites
+Christmas Peace|Christmas Peace - The Mail on Sunday Compilation Nov '10|Christmas Peace (disc 1)
+Christmas Remixes
+Christmas Wishes
+Christmas With Elvis
+Christmas With Elvis and the Royal Philharmonic Orchestra
+Christmas With Elvis Presley
+Chronicle 1954-1963
+Classic Elvis
+Classic Love Ballads
+Close Up|Close Up (sampler)
+Closing Night
+Collection Baladas
+Collectors Collection|Collectors Collection Disc 1|Collectors Collection Disc 10
+Collector's Gold
+Come What May
+Command Performances: The Essential 60's Masters II|Command Performances
+Complete 1956-1962 Albums
+Complete Single Collection
+Country|Country (Special Edition)
+Country Classics
+Crying in the Chapel
+Cut Me and I Bleed
+Desert Storm
+Destination USA
+Devil In Disguise - Best Of Elvis Presley II|Devil In Disguise|Devil in Disguise: The 'Lost Album' Sessions
+Die ersten 20 Chart-Hits
+Die Hits der Deutschen Charts
+Dinner at Eight
+Discover Elvis Presley
+Disque D'or / "Pure Gold"|Disque D'or
+Dixieland Delight
+Dixieland Rocks
+Don't Be Cruel|Don't Be Cruel: The Greatest Hits of Elvis Presley
+Double Dynamite
+Double Goldies
+Dragonheart
+Early Elvis
+Early Recordings|The Early Recordings
+Easter Special
+Easy Come Easy Go|Easy Come, Easy Go / Speedway
+Electrifying
+Elvis #1 Hits
+Elvis #1 Singles
+Elvis 100 Hits
+Elvis 2
+Elvis 20 aniversario 1977-1997
+Elvis 48 Original Hits
+Elvis 56
+Elvis 6363 Sunset
+Elvis 75|Elvis 75: Good Rockin' Tonight|Elvis 75: The Anniversary Collection
+Elvis '77: The Final Curtain|Elvis '77
+Elvis 80
+Elvis Aaron Presley
+Elvis & Friends Christmas Album
+Elvis at His Romantic Best
+Elvis at Madison Square Garden
+Elvis at Stax
+Elvis at Sun
+Elvis at Sun Records
+Elvis at the International
+Elvis at the Movies
+Elvis Back in Nashville
+Elvis Ballads, II
+Elvis Big Hits 1
+Elvis Birth of a Legend
+Elvis Blues
+Elvis by Request: Flaming Star|Elvis by Request
+Elvis by the Presleys
+Elvis Chante Mort Shuman & Doc Pomus
+Elvis Christmas|Elvis Christmas: Hits and Ballads
+Elvis' Christmas Album|It's Christmas Time
+Elvis' Christmas Album + His Hand in Mine
+Elvis Elvis Elvis: 100 Greatest Hits|Elvis Elvis Elvis
+Elvis for Babies
+Elvis Forever|Elvis Forever, Volume 2|Elvis Forever: 32 Hits
+Elvis Forever 30 Hits
+Elvis Gold
+Elvis Gospel
+Elvis' Greatest Jukebox Hits
+Elvis' Greatest Shit!!
+Elvis Hits the Charts
+Elvis in Alabama: The Last Double Date|Elvis in Alabama|Elvis in Alabama: The Last Double Date (Huntsville, September 6, 1976)
+Elvis in Atlanta
+Elvis in California
+Elvis in Concert
+Elvis in Demand
+Elvis in Hollywood
+Elvis in Nashville
+Elvis in Paris
+Elvis in Person at the International Hotel
+Elvis in Rock
+Elvis in Tender Mood
+Elvis in the movies
+Elvis Inspirational
+Elvis Is Back Sessions
+Elvis Lake Tahoe '74
+Elvis Las Vegas Hilton 1973
+Elvis Live|Elvis Live: 1955 Hayride Shows
+Elvis Live 1972
+Elvis Live From Las Vegas
+Elvis Love Songs
+Elvis Meets The Beatles
+Elvis Movies
+Elvis Now In Person 1972
+Elvis on Film
+Elvis on Television 1956-1960: The Complete Sound Recordings|Elvis on Television 1956-1960
+Elvis on Tour|Elvis on Tour: The Rehersals
+Elvis On Tour 1974 - Amarillo Texas|Elvis On Tour 1974|Elvis On Tour 1974 - South Bend, Indiana
+Elvis on Tour, Deluxe Edition
+Elvis Presley 1
+Elvis Presley 2
+Elvis Presley '55: Recorded Live at the Louisiana Hayride|Elvis Presley '55
+Elvis Presley & The American Music Heritage, Vol. 1: 1954-1956|Elvis Presley & The American Music Heritage|Elvis Presley & The American Music Heritage, Vol. 2: 1956-1957
+Elvis Presley and the Original Rock 'n' Roll Kings
+Elvis Presley "Heartbreak Hotel"
+Elvis Presley Integral 1954-1962
+Elvis Presley Live|Live
+ELVIS PRESLEY NEW REMIX
+Elvis Presley Sings the Great British Songbook
+Elvis Presley's Greatest Hits
+Elvis R&B
+Elvis Reborn Vol. 2: More Mono to Stereo Mixes|Elvis Reborn|Elvis Reborn: New Mono to Stereo Mixes
+Elvis Remix Collection
+Elvis Restored|Elvis Restored (Digitally Remastered)
+Elvis Rock
+Elvis, Scotty and Bill: In the Beginning|Elvis, Scotty and Bill
+Elvis Sings...
+Elvis Sings Beatles' Songs
+Elvis Sings Country
+Elvis Sings Flaming Star|Elvis Flaming Star|Singer Presents Elvis Singing Flaming Star and Others
+Elvis Sings For Children And Grownups Too!
+Elvis Sings Guitar Man
+Elvis Sings Inspirational Favorites
+Elvis Sings Leiber and Stoller
+Elvis Sings Memphis, Tennessee
+Elvis Studio Sessions '56 The Complete Recordings
+Elvis svenska hits
+ELVIS The Complete 1954-62 U.S.A. SINGLES
+Elvis-The King & Friends Disc 1
+ELVIS the 'King' of Rock 'n' Roll: The Original 'Hayride' Recordings|ELVIS the 'King' of Rock 'n' Roll
+Elvis The Last Movies
+Elvis The Very Best Of
+Elvis Through the Years, Volume 08: Are You Lonesome Tonight|Elvis Through the Years|Elvis Through the Years, Volume 7: Fame and Fortune
+Elvis Ultimate 50 CD2
+Elvis's Nordstrom's 2-Pack
+Endless Encore|Elvis's Nordstrom's 2-Pack, Disk 2
+Essential
+Essential Elvis|Essential Elvis, Volume 3: Hits Like Never Before|Essential Elvis, Volume 4: A 100 Years From Now
+Essential Original Albums
+Fame and Fortune
+Fashion for a King
+Finding the Way Home
+Flaming Star
+Flashback
+Follow That Dream
+For Elvis Fans Only
+For LP Fans Only Special Edition
+For the Asking|For the Asking (The Lost Album)
+Forever Gold
+Forever in Love
+Forth Worth, Texas 1974
+Forty Eight Hours to Memphis
+Four Classic Albums
+Four Classic Albums Plus|Four Classic Albums Plus (Second Set)
+Frankie and Johnny|Frankie and Johnny / Paradise, Hawaiian Style
+From Boy to Man
+From Elvis at American Sound Studio
+From Elvis in Nashville
+From Elvis With Love
+From Georgia to Florida
+From Hawaii to Las Vegas
+From His Roots|From His Roots, The 60's|From His Roots, the 70's
+From Louisiana And Memphis
+From Memphis to Hollywood
+From Nashville to Memphis: The Essential 60's Masters|From Nashville to Memphis
+From Sunset to Las Vegas
+From the Heart
+From the Vaults: '50s|From the Vaults|From the Vaults: '60s
+From Vegas to Macon
+From Vegas to Tahoe
+Fun in Acapulco Sessions
+Get Down And Get With It|Get Down And Get With It (MGM Studio's-Stage 1, Culver City July 16 1970)
+G.I. Blues
+G.I. Blues, The Cafe Europa Sessions
+Girls! Girls! Girls!
+Go Cat Go
+Gold Collection Vol. 1|Gold Collection|Gold Collection Vol. 2
+Gold: Greatest Hits|Gold|Gold: The Very Best of the King
+Golden Boy
+Goldies CD3
+Good Rockin': Live in '55|Good Rockin'
+Good Rockin' Tonight|Good Rockin' Tonight: The Best of Elvis, Vol. 1|Good Rockin' Tonight: The Great Original 'Hayride' Recordings
+Goodbye Memphis
+Gospel 1957-1971: Known Only to Him|Gospel 1957-1971
+Gospel Treasury
+Graceland Blues
+Great Country Songs
+Great Performances|The Great Performances
+Greatest Film Hits
+Greatest Hits|The Greatest Hits|The Greatest Hits: Can't Help Falling in Love
+Greatest Love Songs
+Greatest Number One Hits
+Greatest Rock & Roll Hits
+Greetings From Germany
+Guitar Man|Guitar Man - The '67/'68 Sessions
+Harum Scarum|Harum Scarum / Girl Happy
+he King and Friends Disc 2
+He Touched Me|He Touched Me: The Gospel Music of Elvis Presley
+He Walks Beside Me: Favorite Songs of Faith and Inspiration|He Walks Beside Me
+Heart & Soul
+Heartbreak Hotel
+Heartbreak Hotel, Hound Dog & Other Top Ten Hits
+Heartbreaker
+Here I Go Again
+Heroes of Rock 'n' Roll
+Het Beste Van Elvis Presley
+High Sierra
+His 27 Best Songs
+His Greatest Hits
+His Hand in Mine
+His Songs of Praise, Volume One|His Songs of Praise|His Songs of Praise, Volume Two
+Historia de la música rock - 26|Historia de la música rock
+Hits of the 70's
+Hitstory|Hitstory (cd2)|Hitstory (cd1)
+Holiday Season in Vegas
+Hometown Shows
+Hot August Night
+Hound Dog
+Hound Dog & Other Hits
+Houston - Fort Worth - Baton Rouge, 1974|Houston
+How Great Thou Art
+I Am an Elvis Fan
+I Believe: The Gospel Masters|I Believe
+I Can Help
+I Found My Thrill
+I miti musica: Elvis|I miti musica
+I Sing All Kinds|I Sing All Kinds (The Nashville 1971 Sessions)
+I Wish You a Merry Christmas
+Icon Series
+Icons
+If Every Day Was Like Christmas
+If I Can Dream|If I Can Dream: The Very Best of Elvis
+If You Talk in Your Sleep
+Il Mito
+I'll Remember You
+In a Private Moment
+In Florida|In Florida (April 1975)
+In Memory Volume 2|In Memory|In Memory Volume 3
+In West Texas|In West Texas (Odessa, May 30, 1976)
+Inspirations
+Introducing Elvis|Introducing Elvis (Elvis Presley Official Masters) (disc 1)|Introducing Elvis (Elvis Presley Official Masters) (disc 2)
+It Feels So Right
+It's Midnight
+It's Now or Never|It's Now or Never: More Than 40 of His Greatest Hits|It's Now or Never: The Greatest Hits
+Jailhouse Rock Man in Concert
+June '75
+Junichiro Koizumi Presents My Favorite Elvis Songs
+Just Because
+Just Elvis
+Just for You
+Kansas City Blues
+Kicking and Rolling
+Kid Galahad|Kid Galahad / Girls! Girls! Girls!
+King Creole & More: New Mono-To-Stereo Mixes|King Creole & More
+Kissin' Cousins|Kissin' Cousins / Clambake / Stay Away, Joe
+La Légende 1954-56: Rock' N Roll|La Légende 1954-56
+La Légende 1954-57: Romantique|La Légende 1954-57
+La Légende 1954-58: Country|La Légende 1954-58
+La Légende 1956-57: En concert|La Légende 1956-57|La Légende 1956-57: En concert (Ed Sullivan Shows)
+La Légende 1957-60: Rock 'N Roll|La Légende 1957-60|La Légende 1957-60: Romantique
+La Légende 1957: Films|La Légende 1957
+La Légende 1958: Films|La Légende 1958
+La Légende 1960-61: Romantique|La Légende 1960-61
+La Légende 1960: Films|La Légende 1960
+La Légende 1961-62: Rock' n Roll|La Légende 1961-62
+La Légende 1961: Films|La Légende 1961
+La Légende 1962-66: Romantique|La Légende 1962-66
+La Légende 1962-69: Country|La Légende 1962-69
+La Légende 1963-68: Rock 'n Roll|La Légende 1963-68
+La Légende 1967-70: Romantique|La Légende 1967-70
+La Légende 1969-70: Country|La Légende 1969-70
+La Légende 1969: En concert|La Légende 1969|La Légende 1969: En concert (International Hotel, Las Vegas Vol. 2)
+La Légende 1970-71: Country|La Légende 1970-71
+La Légende 1971-76: Country|La Légende 1971-76
+La Légende 1973: En concert|La Légende 1973|La Légende 1973: En concert (Aloha From Hawaii - Volume 1)
+La Légende 1974: En concert|La Légende 1974|La Légende 1974: En concert (Recorded Live on Stage in Memphis)
+La Légende: Spécial Gospel|La Légende|La Légende: Spécial Noël
+La Voix du rock
+Las Vegas 1975
+Las Vegas '71
+Las Vegas '74
+Las Vegas Hilton 1973
+Las Vegas Hilton Presents Elvis Closing Night 1972
+Las Vegas Hilton Presents Elvis 'Down In The Alley'|Las Vegas Hilton Presents Elvis 'Down In The Alley' (Opening Night 1974)
+Las Vegas Hilton Presents Elvis Opening Night 1972
+Las Vegas International Presents Elvis|Las Vegas International Presents Elvis (January Thru February 1970)|Las Vegas International Presents Elvis: Now 1971
+Las Vegas International Presents: Elvis - September 1970|Las Vegas International Presents
+Las Vegas Summer Festival 1972
+Lead Me, Guide Me
+Lean, Mean and Kickin' Butt
+Legendary
+Legendary Radio Brodcast Recordings Coffret
+Legendary Rarities
+Les 100 Titres du King
+Les 40 Plus Grands Succes Originaux
+Let It Roll
+Let Me Be There|Let Me Be There (January 28, 29, February 1, 1974, Hilton Hotel, Las Vegas)
+Let Yourself Go: The Making of Elvis the Comeback Special|Let Yourself Go
+Like a Black Tornado: Live at Boston Garden 1971|Like a Black Tornado
+Little Sister
+Live 1969
+Live a Little Love a Little
+Live & Unplugged
+Live at the Louisiana Hayride
+Live Elvis! Elvis! Elvis!
+Live in Dallas
+Live in LA
+Live in Las Vegas
+Live In The 50's: The Complete Concert Recordings|Live In The 50's
+Live in Vegas|Live in Vegas (August 26, 1969 Dinner Show)
+Long Live the King|Compilation of His Greatest Hits
+Long Lonely Highway
+Louisiana Hayride Shows 1954-56
+Love, Elvis
+Love in Las Vegas
+Love Me Tender|Love Me Tender (Music from the Original Soundtrack Recording)|Love Me Tender - Romantic Elvis
+Love Songs|The Love Songs
+Lovin' Elvis
+Made in Germany|Made in Germany (The Complete Private Recordings)
+Made in Memphis
+Maybellene
+Méér Dan Het Beste Van
+Mega Elvis: The Essential Collection|Mega Elvis
+Memories of Christmas
+Memories: The '68 Comeback Special|Memories
+Memphis
+Memphis Sessions
+Memphis To Nashville '61
+Merry Christmas
+Merry Christmas With Elvis Presley
+Merry Christmas...Love, Elvis
+Mess O' Blues
+Millennium Masters: The Ultimate Collection Hits|Millennium Masters
+Mono Stereo: The Complete Rca Studio Masters 1956|Mono Stereo
+Moody Blue
+Moody Blue & Other Great Performances
+More Romantics
+Most Famous Hits
+Movie Magic
+Murfreesboro '74
+Music City|Music City (The '56 Nashville Recordings)
+Muzică de colecție: ediție specială|Muzică de colecție
+My Christmas #1
+Mystery Train, The SUN Recordings
+Nevada Nights
+New Haven '76
+New Year's Eve
+New Year's Eve '76|New Year's Eve '76 (CD2)
+New York - RCA Studio 1: The Complete Sessions|New York
+Norske favoritter
+Number One U.S. Singles, 1956-62
+O Sole Mio
+Off Duty With Private Presley
+Off-On Stage
+Old Times They Are Not Forgotten
+Omaha, Nebraska '74
+On Air: The Elvis Broadcasts 1954-1956|On Air
+On the Road Again
+One Night In Pearl Harbor
+One Night in Vegas
+One Night With Elvis Presley
+One Night With The King
+Opening Night - January 1970|Opening Night
+Original Album Classics|Original Album Classics (At The Movies)
+Our Memories of Elvis|Our Memories of Elvis, Volume 2
+Out in Hollywood
+Paradise, Hawaiian Style
+Payin' the Dues|Payin' the Dues (Songs & Interviews of the early Years)
+Peace in the Valley|Peace in the Valley: The Complete Gospel Recordings
+Pine Bluff to Madison '76
+Pink Cadillac
+Platinum: A Life in Music|Platinum|Platinum: In-Store Sampler
+Playlist: The Very Best Elvis Presley Movie Songs|Playlist|Playlist: The Very Best Gospel of Elvis Presley
+Please Don't Stop Loving Me
+Polk Salad Annie|Polk Salad Annie (Las Vegas, February 1970)
+Portrait d 'une légende, Volume 1 - 1954-1961|Portrait d 'une légende
+Pot Luck With Elvis Plus For LP Fans Only
+Prince From Another Planet|Elvis: Prince From Another Planet
+Pure Diamonds, Volume 3: Gospel Greats and Stax|Pure Diamonds
+Pure Gold
+Purely...
+Radio Recorders, Hollywood CA, January 12 & 13, 1957
+Radio Recorders - The Complete '56 Sessions|Radio Recorders
+Range
+Raw Live
+Re:Loaded
+RE:MIXES
+Re:Versions
+Rebel With a Cause '56
+Reconsider Baby
+Red-Hot In Richmond, Standing Room Only Tapes, Volume 2|Red-Hot In Richmond, Standing Room Only Tapes
+Remembering
+Return of the Rocker
+Rock & Roll Legend|Rock 'n' Roll Legend
+Rock and Roll N° 2
+Rock and Roll N° 3
+Rock and Roll N°4
+Rock and Roll Nº 1
+Rock and Roll Nº 5
+Rock Around the Bloch
+Rock 'n' On, Volume 2|Rock 'n' On|Rock 'n' On: 24 Legendary Hits
+Rock 'n' Roll
+Rock 'n Roll Hero
+Rock 'n' Roll Only: The Original Recordings 1957-1961|Rock 'n' Roll Only
+Rocker
+Rockin' Across Texas
+Rockin' Tonight Live! at the Louisiana Hayride 1954-1956
+Rockin' With Elvis New Years' Eve
+Rock'n Roll
+Rock'n Roll Legend
+Rock'n'Roll Forever
+"Rocks" - Blue Suede Shoes|"Rocks"
+Romantique
+Roots Revolution: The Louisiana Hayride Recordings|Roots Revolution
+Roustabout
+Seine 40 Grössten Hits
+Setlist: The Very Best of Elvis Presley 1950's Live|Setlist
+Shake, Rattle and Roll
+Showtime! Birmingham / Dallas '76|Showtime! Birmingham
+Signature Collection
+Silver Screen Stereo
+Sings Country and Gospel|Sings Country and Gospel CD2
+Sings Hits From His Movies
+So High
+Sold Out!
+Solid Rocks
+Something for the Girls
+Songs from the Movies
+Southern Nights
+Spanish Eyes
+Speedway
+Spirit of Jackson, Ms
+Spring Tours 77
+St. Louis & Spokane
+St. Paul to Wichita
+Stage Rehearsal
+Standing Room Only
+Stateline Sahara 1974
+Stay Away, Joe
+Stereo '57|Stereo '57 (Essential Elvis, Volume 2)
+Strictly Elvis
+Stuck on You
+Studio B: Nashville Outtakes 1961-1964|Studio B
+Such a Night
+Such A Night In Pearl Harbor
+Summer Festival
+Summer Festival 1970|Summer Festival 1970 (The Rehearsals)
+Summer Nights|Summer Nights (June '74)
+Summer of '61
+Summer of '76
+Sunrise
+Sunset Boulevard
+Super Hits
+Surrender By Elvis - Studio B Sessions Volume 1|Surrender By Elvis
+Suspicious Minds|Suspicious Minds: 60 Greatest Hits of Elvis Presley|Suspicious Minds: The Memphis 1969 Anthology
+Swedish Hit Collection
+Sweet Songs
+Take My Hand: Gospel Favourites|Take My Hand
+Takin' Tahoe Tonight
+Taking Care of Business: In a Flash|Taking Care of Business
+Teddy Bear
+Tell Me Why
+That's All Right
+That's All Right Mama
+The 50 Greatest Hits
+The 50 Greatest Love Songs
+The 8th Wonder Of The World
+The Album
+The Album Collection
+The All Time Greatest Hits
+The Alternate Aloha
+The American Way Volume Four|The American Way|The American Way Volume Four (Sound of the City)
+The Best Hits: Elvis Presley|The Best Hits
+The Best of British: The HMV Years 1956-1958|The Best of British|The Best of British: The RCA Years 1957-1958
+The Best of Elvis
+The Best of Elvis Presley
+The Best Of Legends Of Music
+The Best of the '68 Comeback Special
+The Bicentennial Elvis Experience
+The Bicentennial Show
+The Brightest Star on Sunset Boulevard, 1
+The Brightest Star on Sunset Boulevard, 2
+The Christmas Album
+The Christmas Collection
+The Chronological Classics 1953-1954
+The Chronological Classics - 1954-1955|The Chronological Classics
+The Classic Christmas Album
+(The Classic Years) Pure Originals
+The * Collection|The Collection, Volume 1|The Collection, Volume 2
+The Collection of Master Pieces
+The Complete '50s Albums Collection
+The Complete '50s Movie Masters & Alternate Recordings
+The Complete '50s Movie Masters & Session Recordings
+The Complete '56 Sessions
+The Complete '57 Sessions
+The Complete '58 Sessions
+The Complete '60s Albums Collection, Vol. 1: 1960-1965|The Complete '60s Albums Collection|The Complete '60s Albums Collection, Vol. 2: 1966-1969
+The Complete '68 Comeback Special|'68 Comeback Special: 50th Anniversary Edition
+The Complete '70s Albums Collection
+The Complete Bonus Songs
+The Complete Burbank Sessions, Volume 1|The Complete Burbank Sessions|The Complete Burbank Sessions, Volume 2
+The Complete Elvis Presley Masters
+The Complete Follow That Dream Sessions... Plus|The Complete Follow That Dream Sessions
+The Complete Louisiana Hayride Archives 1954-1956
+The Complete Releases 1954-1962
+The Complete Sun Sessions|The Sun Sessions CD: Elvis Presley Commemorative Issue
+The Complete USA Singles
+The Complete Works, 1953-1955
+The Concert: 1999 World Tour|The Concert
+The Country Side Of
+The Country Side of Elvis
+The Definitive Country Album
+The Definitive Film Album
+The Definitive Gospel Album
+The Definitive Love Album
+The Definitive Rock & Roll Album
+The Dutch Collection
+The Early Years
+The Early Years White Rock 'n' Roll, Volume 2|The Early Years White Rock 'n' Roll
+The Elvis Gospel Album
+The Elvis on Tour Recordings
+The Elvis Presley Collection|The Elvis Presley Collection - Fun At The Movies|The Elvis Presley Collection: Christmas
+The Elvis Presley Collection Rhythm & Blues
+The Elvis Show: The Essential Early Elvis|The Elvis Show
+The Essential Collection
+The Essential Elvis Presley|The Essential Elvis Presley {2008 Bonus} (disc 3)
+The Final Homecoming
+The First Hits
+The Forgotten Album
+The Golden Collection
+The Golden Years, Volume 2|The Golden Years
+The Gospel Songs
+The Greatest
+The Greensboro Concert
+The Hillbilly Cat!
+The Hillbilly Cat Live
+The His Hand in Mine Sessions
+The History of Rock, Volume One|The History of Rock
+The Holiday Collection
+The Home Recordings
+The How Great Thou Art Sessions
+The Impossible Dream
+The International Hotel, Las Vegas, Nevada, August 23, 1969
+The Jungle Room Sessions
+The Kid Galahad Sessions
+The King
+The King in the Ring
+The King of Rock 'n' Roll: The Complete 50's Masters|The King of Rock 'n' Roll|King of Rock 'n Roll
+The King of Western Bop
+The King Unadulterated Recordings
+The King...Elvis
+The Kings of Christmas
+The Last Concert
+The Last Live Session
+The Last Tours Volume 1|The Last Tours|The Last Tours, Volume 2
+The Legend|The Legend (German Limited Edition)
+The Legend Lives On
+The Legendary Elvis Presley
+The Live Greatest Hits
+The Louisiana Hayride Archives, Volume 1|The Louisiana Hayride Archives
+The Love Collection
+The Making of Blue Hawaii
+The Making of Viva Las Vegas
+The Memphis Flash
+The Memphis Record
+The Million Dollar Four
+The Mono Masters 1960 - 1975|The Mono Masters 1960
+The Movie Songs
+The Movie Soundtracks: 20 Original Albums|The Movie Soundtracks
+The Music of Elvis Presley: The 1950s|The Music of Elvis Presley
+The Nashville Marathon
+The Nation's Favourite Elvis Songs
+The Number One Collection|The Number One Collection (17 Original Number 1 Hits)
+The Number One Hits
+The Number One Hits 1956-1962
+The On Stage Season|The On Stage Season: The Opening And Closing Shows, 1970
+The Only Elvis Presley Album You'll Ever Need
+The Original Elvis Presley Collection
+The Original Hit Albums
+The Original Hits
+The Original Sun Hits
+The Other Sides: Worldwide Gold Award Hits, Volume 2|The Other Sides
+The Platinum Collection
+The Pot Luck Sessions
+The Real Elvis
+The Real... Elvis 60's Collection|The Real|The Real... Elvis Presley at the Movies
+The Request Box Shows
+The Return to Vegas
+The Rise of the King: Elvis Presley's 200 Essential Hits|The Rise of the King
+The Rock 'n' Roll Era: Elvis Presley: 1954-1961|The Rock 'n' Roll Era|The Rock 'n' Roll Era: Elvis Presley: 1956-1961
+The Rockin' Days
+The Rockin' Years
+The Romantic
+The Searcher: The Original Soundtrack|The Searcher
+The Something for Everybody Sessions
+The Sun Collection
+The Sun Recordings
+The Sun Studio Sessions
+The Time-Life Elvis Presley Collection: Treasures 1960-1963|The Time-Life Elvis Presley Collection
+The Top Ten Hits
+The Ultimate Christmas Collection
+The Ultimate Collection|The Ultimate Collection - Elvis Lovin'|The Ultimate Collection - Elvis Rockin'
+The Very Best Elvis Presley Movie Songs
+The Very Best of Elvis Presley
+The Very Best of Love
+The Way It Was: An Audiovisual Documentary|The Way It Was
+The West Coast Tour '76
+The Wild One '56
+The Wonder of You|The Wonder of You: Recorded Live in Las Vegas, August 13, 1970
+The Wonder of You & If I Can Dream|Elvis Symphonique
+The World of Elvis Presley
+This Is Elvis
+Through the Lens of Philip Harrington
+Tickle Me
+Tickle Me Vol.2
+Tiger Man
+Today, Tomorrow & Forever
+Together
+Tomorrow Is a Long Time
+Tomorrow Night
+Too Much Monkey Business
+Top 40 Elvis|Top 40 Elvis (His Ultimate Top 40 Collection)
+Totally Stung!
+Treasures 1953-1958
+Triple Feature
+True Love
+True Love Travels on a Gravel Road
+True Studio Magic
+Tucson '76
+Tupelo Mississippi Flash
+Ultimate Christmas
+Ultimate Collection Rockabilly
+Unchained Melody
+Uncovered|Uncovered, Vol. 2
+Unedited Masters: Hollywood to Nashville 1972 - 1980|Unedited Masters|Unedited Masters: Nashville 1970
+U.S. EP Collection 1955-1962
+Viva Elvis|Viva Elvis: The Album
+Viva Las Vegas|Viva Las Vegas / Roustabout|Viva Las Vegas: Elvis Presley's Greatest Movie Songs
+Volume 1: Movie Hits|Volume 1
+Volume 2: Love Ballads|Volume 2
+Volume 3: Rockin' Around|Volume 3
+Volume 4: Hits and More|Hits And More|Volume 4
+Volume One: Elvis Presley|Volume One
+Walk a Mile in My Shoes: The Essential 70's Masters|The Essential 70's Masters|Walk a Mile in My Shoes
+Way Down in the Jungle Room
+Weihnachten mit Elvis
+Welcome Home Elvis 1960
+What Now My Love: The Midnight Shows, August 1972|What Now My Love
+Where No One Stands Alone
+Where The Heart Is - Selected Ballads|Where The Heart Is
+White Christmas
+White Collection
+Wild in the Country
+Wildcat
+With a Humble Heart
+Words and Music: 10th Anniversary - Commemorative Album|Words and Music
+World Hits Vol. 3|World Hits|World Hits, Vol. 4
+World-Shaker
+Worldwide 50 Gold Award Hits, Vol. 1|Worldwide 50 Gold Award Hits
+You'll Never Walk Alone
+Young Man With the Big Beat

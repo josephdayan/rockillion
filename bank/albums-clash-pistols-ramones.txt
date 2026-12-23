@@ -1,0 +1,301 @@
+prompt: Name an album by the Clash, the Sex Pistols or the Ramones.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Never Mind the Bollocks Here's the Sex Pistols|Never Mind the Bollocks & Spunk/This Is Crap|Never Mind the Bollocks Here's the Sex Pistols (alternative takes)
+Ramones|Ramones - Ramones 40th Anniversary Deluxe Edition
+The Clash|The Clash / Give 'Em Enough Rope
+Give 'Em Enough Rope|Give 'em Enough Dope
+Combat Rock
+Sandinista!|Sandinista! - Remastered
+[2]
+Leave Home
+Rocket to Russia|Rocket to Russia / Greatest Hits Live
+Combat Rock + The People's Hall
+Cut the Crap
+End of the Century
+¡Adios Amigos!
+Acid Eaters
+Animal Boy
+Brain Drain
+Halfway to Sanity
+Mondo Bizarro
+Pleasant Dreams|Pleasant Dreams (The New York mixes)
+[3]
+Road to Ruin
+Too Tough to Die
+Ramones Mania
+The Great Rock 'n' Roll Swindle
+It's Alive|It's Alive II
+Loco Live
+Greatest Hits|Hey Ho Let's Go: Greatest Hits
+Live at Shea Stadium
+Black Market Clash
+Flogging a Dead Horse
+From Here to Eternity: Live|From Here to Eternity
+Greatest Hits Live
+Super Black Market Clash
+The Essential Clash
+The Singles
+We're Outta Here!
+Anthology: Hey Ho, Let's Go!|Hey! Ho! Let's Go: The Anthology|Hey! Ho! Let's Go: Ramones Anthology|Anthology
+Clash on Broadway|Clash on Broadway: The Trailer
+Ramones Mania 2
+Weird Tales of the Ramones
+All the Stuff (and More), Volume 1|All the Stuff (and More)|All the Stuff (and More), Volume 2
+Best of the Chrysalis Years
+Filthy Lucre: Live|Filthy Lucre
+Kiss This
+Loud, Fast Ramones: Their Toughest Hits|Loud, Fast Ramones
+The Chrysalis Years
+The Story of The Clash, Volume 1|The Story of The Clash
+You Don't Come Close
+NYC 1978
+Spunk
+[5]
+Subterranean Jungle
+[4]
+1977
+1977 Revisited
+2in1: Ramones / Rocket to Russia|2in1
+5 Go Mad in the Roundhouse
+5 Studio Album CD Set
+76-77
+A Fashion Mall Production
+Acoustic Daze|Acoustic Daze (Gate's Head Station 1995-11-05)
+Agents of Anarchy
+Alive
+All the Best
+All the Hits
+Alle 40 goed: Ramones|Alle 40 goed
+Anarchy in the UK|Anarchy in the USA|No Future U.K.?
+Anarchy Live in Chile
+Anarchy Tour '76
+Anarchy World Wide
+Armageddon
+Back and There Again
+Back to Basics
+Best of British: Sex Pistols|Best of British
+Better Live Than Dead
+Birthday Bash
+Blitzkrieg '76
+Bondage at Bonds
+Bonzo Goes to Bitburg
+Buy or Die !!!
+Capital Radio E.P.
+Capitol Radio Shakedown
+Cardiff Live: July 22, 1977|Cardiff Live
+Career Opportunities
+Cash From Chaos
+Chaos
+Charlie Don't Surf
+Chasing the Night / Howling at the Moon|Chasing the Night|Chasing the Night / Howling at the Moon (Sha-La-La)
+Che Guevara
+Clampdown
+Clash Bash
+Clash Calling
+Clash City Rockers
+Clash On Broadway 4: The Outakes|Clash On Broadway 4
+Clash on Broadway Outtakes
+County Jail
+Crucial Music: The Clash Collection|Crucial Music
+Deadly Serious
+Disco Clash
+D.O.A.
+Early Daze: The Studio Collection|Early Daze
+Essential
+Europe 1992
+Extended Versions: The Encore Collection|Extended Versions
+Extreme
+Fan Club Singles Issues 1-7
+Fighting the Law
+Five a Live
+For All the Young Punks / Demo Collection|For All the Young Punks
+France 1981
+From Here to Eternity II|From Here to Eternity II (an outtake compilation)
+Gabba Gabba Hey|Gabba Gabba Hey (Fuck the Grind)
+"Give 'Em Enough Rope" Demos + Outtakes
+Going to the Disco
+Golden Bullets
+Gun Control
+Halfway to Russia
+Halmstad, Beach Disco|Halmstad, Beach Disco (live 1977-07-15)
+Hate and War
+Hey Ho... It Was Twenty Years Ago|Hey Ho
+Hey, Ho! Let's Go! Legendary Live Broadcast
+Hits Back
+Holidays in the Sun
+Howling at the Moon
+HTV Music History
+I Fought the Law
+I Wanna Be Me
+If Music Could Talk, Vol. 1|If Music Could Talk|If Music Could Talk, Vol. 2
+Il grande rock: The Clash|Il grande rock
+In Concert New York 1982
+Indecent Exposure|Destroy (live at the 76 club)
+Into the 80's
+Jimmy Jazz|Jimmy Jazz - Part One|Jimmy Jazz - Part Two
+Jubilee
+Kill the Hippies
+Kingston Advice: Live in Jamaica 1982|Kingston Advice
+Kingston Krashers
+Last Gang In Town
+Let's Dance
+Lifestyles of the Ramones
+Limited Supply
+Live|Live (Unapproved)
+Live 1978-01-09 Baton Rouge, Kingfish Club|Live 1978-01-09 Baton Rouge, Kingfish Club (Fuller version)
+Live '76
+Live and Loud!
+Live at Chelmsford Top Security Prison|Live at Chelmsford Prison
+Live at Cromer Links December 24th 1977
+Live at German Television: The Musikladen Recordings|Live at German Television
+Live at Mont de Marsan
+Live at the NY Palladium '79, Part 1|Live at the NY Palladium '79|Live at the NY Palladium '79, Part 2
+Live at the Palladium, New York, NY|Live at the Palladium, New York, NY (12/31/79)
+Live at The Roxy August 12, 1976
+Live at the U.S. Festival: 1983-05-29|Live at the U.S. Festival
+Live at Winterland 1978
+LIVE FM Radio Broadcast Concert|Summer in the City: Live in San Francisco, 1979
+Live in Amsterdam
+Live In Concert
+Live in New Jersey
+Live in New York, 1976
+Live in New York '79
+Live in Paris & Demo 1976
+Live in Rome
+Live in San Bernardino
+Live in Stockholm
+Live in the U.S.A. 1978
+Live in Tokyo '82
+Live in Trondheim 21st July 1977
+Live, January 7, 1978 at the Palladium, NYC
+Live: My Father's Place, NY, 20 July 1982
+Live on Radio California '83, Part 1|Live on Radio California '83|Live on Radio California '83, Part 2
+Live on the Anarchy Tour 1976
+Live USA
+London Calling|London Calling / Combat Rock
+London Calling to Collect
+London to Jamaica
+Lost Treasures
+March of the Pinheads
+Masters of Rock
+Meltdown With the Ramones
+Montevideo 14/11/94
+More Product
+More Unreleased Tracks
+Morrissey Curates The Ramones
+Never Trust a Hippy
+New Jersey 1980, Part 1|New Jersey 1980|New Jersey 1980, Part 2
+New York 1979, Part 2|New York 1979
+No Feeling, No Fun!
+No Feelings
+No Fucking Way
+No Mind to Lose|No Mind to Lose (Cleveland '81)
+No More Heroes
+Paco Ramone Pour Homme
+Palladium, New York, January 7th, 1978|Palladium, New York, January 7th, 1978 (Remastered, Live On Broadcasting)
+Party Till You Puke With The Sex Pistols
+Patriots of the Wasteland
+Pinheads in Buenos Aires
+Pirates of Destiny
+Pistol Whipped: The Sex Pistols Live|Pistol Whipped
+Platinum Collection
+Police and Thieves
+Power of the Pistols
+Pretty Blank
+Pretty Vacant
+Radio Brixton
+Radio Clash
+Raisin' Hell
+Rat Patrol From Fort Bragg|Another Combat Rock|Rat Patrol From Fort Bragg: Combat Rock Studio Tapes
+Raw
+Raw and Live
+Rebellos Garajos (Demos & Outtakes) 1977-1984
+Recorded Live in 1976 by Dave Goodman
+Revolution Rock
+Rockaway Beach
+Rocker Station
+Rockers Galore
+Rude Boy - The Directors Cut|Rude Boy
+Safe European Home
+San Bernardino 1983, Part 1|San Bernardino 1983|San Bernardino 1983, Part 2
+Sandinista Now!
+Selections From The Clash Live: Revolution Rock|Selections From The Clash Live
+Sex Pack
+Sex Pistols Box Set
+Sex Pistols Tapes|Sex Pistols Tapes (live)
+Sex Pistols - The Interviews|Sex Pistols|The Sex Pistols
+She Ain't No Human Being
+Silver Jubilee 25th Anniversary Collection
+Solid Gold
+Something to Believe In
+Sound System
+Sound System Extras
+Soundtrack From the Movie Rude Boy
+Spanish Bombs
+Spider-Man
+Spunk & Spedding Demos
+Spunk Studio Cuts|Spunk Studio Cuts (1976-1977)
+Stay Free - Part Two|Stay Free
+Steel Reserve Jingles
+Street Rats
+Summer of '89
+Sundragon Sessions
+The 12" Tape
+The 1975 Sire Demos
+The Best of the Ramones
+The Best of the Sex Pistols Live
+The Blitzkrieg Live!!
+The Boston Tapes 1982
+The Broadcast Archive: Live Recordings From the 1970s, 1980s & 1990s|The Broadcast Archive
+The Chinese Wall
+The Clash Presents A Midnight Special
+The Collection
+The Cost of Living E.P.
+The Cretin Hop|The Cretin Hop (live broadcast from the Second Chance Saloon February 1979)
+The Essential Ramones
+The Fan Club EPs, Vol. 1-6|The Fan Club EPs
+The Filth & the Fury|The Filth & the Fury (original motion picture soundtrack)
+The Final Tour: Classic 1996 Broadcast|The Final Tour
+The Italian Job
+The Late Late Show CBGB's 77
+The Mini Album
+The New Jersey Sessions
+The Only Band That Matters The Legendary Broadcasts
+The Original Pistols Live|The Best of & the Rest of Original Pistols
+The Original Recordings
+The Party in Hell
+The Rare Best of the Sex Pistols
+The Right Profile
+The Sex Files I: Anarchy in the U.K.|The Sex Files I
+The Sex Files II: Anarchy in the U.S.A|The Sex Files II
+The Sire Albums 1981-1989
+The Sire Years 1976-1981
+The Sire Years 1976-1989
+The Swindle Continues
+The Vanilla Tapes
+The Very Best of Sex Pistols and We Don't Care
+The World According to The Clash
+There Is No Future
+There'll Always Be an England
+This Is Radio Clash
+Tokyo Riot
+Transmission Impossible
+Trash Surfin'
+Tribal Stomp
+Ultimate Collection
+Uncovered: Sex Pistols|Uncovered
+Unreleased Tracks
+Up and at Em!
+U.S.A. 1979|U.S.A. 1979 (Live)
+We Are Punk Generation
+Welcome to the Rodeo
+We've Cum for Your Children|We've Cum for Your Children (Wanted: The Goodman Tapes)
+What You Gonna Do About It|What You Gonna Do About It (live)
+Where Were You in '77?
+Whiskey A Go-Go, Los Angeles, CA Nov 24th, 1977
+White Men in Hammersmith Odeon
+Yellow Riot

@@ -1,0 +1,394 @@
+prompt: Name an album by Metallica or Megadeth.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Kill 'Em All|Kill 'Em All (Deluxe / Remastered)|Kiel 'Em All
+Master of Puppets|Master Of Puppets (Remastered Deluxe Box Set)|Master Of Puppets (Deluxe Box Set / Remastered)
+Ride the Lightning|Ride The Lightning (Deluxe / Remastered)
+Metallica|Black Album|The Black Album|Metallica (Remastered Deluxe Box Set)|Metallica, Vol. 2
+...And Justice for All|...And Justice for All Reissue|Seattle '89|One
+Death Magnetic
+[2]
+Reload
+Load
+St. Anger
+Hardwired... to Self-Destruct|Hardwired...To Self-Destruct (Deluxe Edition)|Hardwired
+72 Seasons
+Rust in Peace|Rust In Peace (2004 Remix / Expanded Edition)|Rust in Peace: Live
+Garage Inc.
+Killing Is My Business... and Business Is Good!|Killing Is My Business
+Peace Sells... but Who's Buying?|Peace Sells...But Who's Buying|Peace Sells
+S&M
+Countdown to Extinction|Countdown to Extinction: Live|Countdown to Extinction / Rust in Peace|2 for 1: Countdown To Extinction + Rust In Peace
+The $5.98 E.P.: Garage Days Re-Revisited|The $5.98 E.P.|The $5.98 E.P.: Garage Days Re-Revisited ...and More
+[3]
+The System Has Failed
+Youthanasia
+The World Needs a Hero
+United Abominations
+Cryptic Writings
+Risk
+Th1rt3en
+Endgame
+Live Shit: Binge & Purge|Live Sh*t: Binge & Purge (Live In Mexico City)|Live Shit
+Super Collider
+Dystopia|Melt The Ice Away
+The Sick, the Dying... and the Dead!|The Sick, the Dying
+Beyond Magnetic
+Megadeth
+The Big 4: Live From Sofia, Bulgaria|The Big 4
+Hidden Treasures
+Greatest Hits: Back to the Start|Live At Fillmore 12-27-1999
+Rude Awakening
+Capitol Punishment: The Megadeth Years|Capitol Punishment
+Cunning Stunts
+That One Night: Live in Buenos Aires|That One Night
+S&M2
+The Videos: 1989-2004|The Videos
+Français pour une nuit: Live aux arènes de Nîmes 2009|Français pour une nuit
+Orgullo, pasión, y gloria: Tres noches en La Ciudad de México|Orgullo, pasión, y gloria
+Still, Alive... and Well?|Still, Alive
+Warchest
+Live at Grimey's
+Quebec Magnetic
+Some Kind of Monster
+[5]
+So Far, So Good... So What!|So Far, So Good
+[4]
+15 Pieces of Live Shit: Binge & Purge|15 Pieces of Live Shit
+17 Years in the Life of Metallica
+1989: USA|1989
+200% Ultra Hits
+2024-8-4 - M72 World Tour- Foxborough, MA|2024-8-4
+30 Years of Justice
+40 Years: Chase Center San Francisco, CA Dec 17, 2021|40 Years|40 Years: Chase Center San Francisco, CA Dec 19, 2021
+Acoustic Metal
+Ali Sami Yen Stadium, Istanbul, TUR, June 13, 1999
+All Treasures: The Non-Album Tracks & Bonus Tracks|All Treasures
+Amsterdam 2023|Apr 27, 2023 Amsterdam, NLD
+Anarchy in France
+& Heavy Friends The Metal Covers At The Fillmore
+Angels From Hell
+Anthology: Set the World Afire|Anthology
+Arsenal of Megadeth
+At Woodstock
+Athens Magnetic: Sonisphere - Terra Vibe Park Athens, GRC Jun 24, 2010|Athens Magnetic
+Auckland Magnetic
+Austin Magnetic
+Back at the Farm
+Bay Area Thrashers: The Early Days|Bay Area Thrashers
+Bay Area Trashers
+Berserker|Berserker (The Copenhagen Broadcast 1996)
+Best Ballads|The Best Ballads
+Best Collection|Best Collection (The Best)
+Best of the Best... 1983-2003|Best of the Best|The Best of the Best
+Black Shadows
+Blackened Friday Sampler
+Blitzkrieg on Wembley
+Breadline
+By Request|By Request: Basel, Switzerland, July 4, 2014|By Request: Bogota, Colombia
+By Request, Rome, Italy
+Call of Duty Black Ops
+Caught in the Act...
+Christchurch Magnetic
+Classics Live|Classics Live, Volume 2
+Cliff 'em All!
+Cliff's 1st Show
+Covering 'em|Covering 'em, Volume II
+Creeping Death|Creeping Death / Jump in the Fire
+Cryptic Sounds: No Voices in Your Head|Cryptic Sounds
+CyberArmy Exclusive Tracks
+Damaged Justice 1985
+Dave 'Em All
+Dead Heroes|Dead Heroes (Damage Inc. Tour 1986 In Des Moines)
+Demo Magnetic
+Demo Pack
+Denver, CO - June 27, 2025|Denver, CO|Denver, CO - June 29, 2025
+Des Moines Magnetic: Wells Fargo Arena Des Moines, IA Oct 26, 2008|Des Moines Magnetic
+Destroy Garage
+Destroyed in the Mosh
+Destroyer
+Devil's Dance
+Do You Like Our Sound?
+Dying Time Is Here
+Dynamo Open Air '99
+Enter Mudman: Live From Woodstock|1994-08-13: Woodstock '94: Saugerties, NY, USA|Woodstock 1994 (Live)
+Enter Sandman, Volume 2|Enter Sandman
+Escape From the Park|1995-08-26: Monsters of Rock, Donington Park, Donington, UK|1995-08-26: Monsters of Rock Festival, Donington, UK
+Europe 1993
+European Tour 2009
+Extended Versions
+Fade To Black Part 2|Fade To Black
+Fan Can #1
+Fan Can #2
+Fan Can #3
+Fan Can #4: ...And All This for You|Live at the Reunion Arena, Dallas, TX 5 Feb '89|Fan Can #4
+Fan Can 5: Live Rehearsals at the Fillmore, San Francisco, CA|Fan Can 5
+Fan Can VI
+February 1, 2018 Lisbon, Portugal
+February 9, 2017 Copenhagen, Denmark|2017/02/09 Copenhagen, Denmark
+Ferro
+Ferro 1997
+Fight Fire With Fire
+First U.K. Gig
+For Fans Only
+Four Horseman In Brooklyn
+Foxborough, Massachusetts - August 2, 2024|Foxborough, Massachusetts
+Frantic Elektra Studio Live
+Franticness
+Friday 13
+Friends of Misery
+Fuck in' Peoria
+Full Loaded
+Garage Complete: The Early Unofficial Anthology: 1981-1983|Garage Complete
+Garage Days 3
+Garage Days and More
+Garage Days Far Behind
+Garage Days, Part II|Garage Days Pt. II|Garage Days
+Garage Days Revisited
+Garage Sessions, Volume 2|Garage Sessions
+Glasgow, Scotland, Glasgow Green, June 2, 2004
+Gone Insane
+Grand Olympic Auditorium, Los Angeles, February 25th, 1995
+Greatest Hits|The Greatest Hits
+Halifax Garrison Grounds, Halifax, NS Jul 14, 2011
+Halloween
+Heavy Best
+Heavy Load
+Hell Wasn't Built in a Day
+Helping Hands... Live & Acoustic at the Masonic|Helping Hands
+Hero of the Day EP
+Horsemen of the Apocalypse
+Houston, Texas - June 11, 2017|Houston, Texas
+Hung Out to Dry
+Icon
+In for the Kill|In for the Kill ('82 Outtakes)
+In the Beginning
+In the City of Brotherly Love
+In Vertigo You Will Be
+Jump in the Fire / Creeping Death / Garage Days Re-Revisited|Jump in the Fire
+June 16, 2017 Dallas, Texas
+June 16, 2019 . Brussels, Belgium . Koning Boudewijnstadion
+June 7, 2017 Denver, Colorado Sport Authority Field At Mile High
+June 9, 2017 Newton, Iowa
+Kill/Ride Deluxe Edition 14-Track Sampler
+Kingdom and Eternity
+La bamba
+L.A. for a Fuckin' Beer
+Last Caress
+Last Rites
+Latino '93 Part 2|Latino '93|Latino '93, Part 1
+Leftovers From the Black Album Box Set
+Liberté, Égalité, Fraternité, Metallica!
+Limited Edition! Megadeth Live
+Limited-Edition Vinyl Box Set
+Listen to This, Vic!
+Live at Bridge School Benefit 1997
+Live at Day on the Green, Oakland, CA, 10/12/91
+Live at Ferrocarril Oeste
+Live At Festival Hall, Osaka, Japan November 18th, 1986
+Live at Gund Arena, Cleveland, OH January 1, 2000
+Live at House of Vans London, England November 18th, 2016
+Live at Maimarktgelände, Mannheim, Germany, 05/22/93
+Live at Mercedes-Benz Stadium, Atlanta, GA, Nov 6, 2021
+Live at Rock in Rio
+Live at San Diego 1992
+Live at Sportovni Hala, Prague, CZ Sep 9 1996
+Live at Starplex Amphitheater, Dallas, Texas August 3, 2000
+Live at Tushino Airfield, Moscow, Russia / September 28th, 1991|Live at Tushino Airfield, Moscow, Russia
+Live at Webster Hall, New York, NY - September 27, 2016|Live at Webster Hall, New York, NY
+Live at Wembley Stadium
+Live at Wembley Stadium, London, England / April 20th, 1992|Live at Wembley Stadium, London, England
+Live at Woodstock
+Live at Woodstock 99
+Live At X Games: June 6, 2015|Live At X Games
+Live at Yankee Stadium
+Live From Sofia, Bulgaria
+Live in Abu Dhabi
+Live in Argentina
+Live in Argentina '93-'17
+Live in Brazil|Live in Brazil (1993 - 2017)
+Live in Brazil 1991
+Live in Brisbane
+Live in Chile|Live in Chile (1993 - 2017)
+Live in Christchurch September 22nd 2010
+Live in Concert|Live at Arco Arena, Sacramento, CA, 01/11/92
+Live in Gothenburg
+Live in Las Vegas 11-26-18
+Live in Lisbon • Altice Arena • Portugal • February 1st 2018
+Live in London: Antipodean Tour Edition|Live in London
+Live in Mexico City|Live in Mexico City: Sports Palace Mexico City, MX Aug 7, 2012
+Live in Quebec City - September 14, 2015|Live in Quebec City
+Live in Seoul
+Live in Sydney
+Live Metal Up Your Ass
+Live Metallica: Berkeley, CA|Live Metallica|Live Metallica: Berkeley, CA (April 16, 2016)
+Live of Puppets
+Live Symphony
+Live Trax
+Live Trax II
+Live U.S.A.
+Live Wire
+Load Your B-Sides
+Loaded for Bear
+Loadin' Barcelona
+Los Angeles, California, December 15th, 2016
+Los Angeles Magnetic: The Forum Los Angeles, CA Dec 18, 2008|Los Angeles Magnetic
+Losing Game
+Loud Park 2006
+M72 World Tour: Auckland, NZL|M72 World Tour|M72 World Tour: Bologna, Italy
+Mandatory
+Mandatory Metallica
+Mandatory Metallica 03
+March 3, 2004 Tucson, AZ, T.C.C.
+Master of the Universe
+Maximum Megadeth
+May 10, 2019 • Zurich, Switzerland
+May 14, 2017: East Rutherford, New Jersey|May 14, 2017
+McGovneys Garage 1982|McGovneys Garage 1982 (40th Anniversary Revised)
+Megabest
+Melbourne Magnetic - November 18 2010|Melbourne Magnetic
+Metal Beast
+Metal Up Your Ass
+Metallica Live in Concert
+Metallicaction
+Metallurgy
+Mistreated
+Monsters of Rock Broadcast|Monsters of Rock Broadcast (Moscow, Russia 1991)
+More Than Just Metal
+Moscow 2001
+Moscow '2019
+Moscow Magnetic: SK Olimpiisky, Moscow, Russia Apr 24, 2010|Moscow Magnetic|Moscow Magnetic: SK Olimpiisky, Moscow, Russia Apr 25, 2010
+Musique Plus TV Show: Montreal, QC, Canada|Musique Plus TV Show
+Naughty, Volume 2|Naughty
+Never Released
+New Skulls for the Old Ceremony
+Newark Magnetic
+Night of the Living Megadeth - Live in New York City|Night of the Living Megadeth
+No Life 'Til Leather|No Life 'Til Leather: Definitive Edition
+No Life 'til Power
+No More Mistakes
+No Remorse at the Lyceum
+Nothing Else Matters: Live in Europe|Nothing Else Matters|Nothing Else Matters: Live in Europe (part 3)
+Oakland, California, December 17th, 2016
+Old Testaments
+One Last Visit
+One Live
+One of 282
+Open Graves
+Orlando, Florida - July 5, 2017|Orlando, Florida
+Oslo Overload
+Past Magnetic
+Platinum Collection'2000|Greatest Ballads Platinum Collection
+Plays the Ramones
+Poor Touring Me
+Power Metal
+Prepare for Battle
+Presidio
+Promotional EP
+Punishment Is Due
+Puppets in El Paso
+Rains of Blood
+Rare Tracks & Covers
+Rigor Mortis
+Riverside Studio 2003
+Roaming in Sweden
+Rock Torhout|Rock Torhout (July 3, 1993)
+Ron McGovney's '82 Garage Demo
+Rough Justice
+Royal Oak 85
+Run With the Devil
+Rye the Lightning
+S&M Sampler
+Saint Anger Promo
+San Antonio, Texas - June 14, 2017|San Antonio, Texas
+San Francisco '85
+San Francisco, CA-February 9, 2015
+San Francisco, CA-March 15, 1985
+Santa Clara, CA June 20, 2025
+Santa Clara, CA June 22, 2025
+Santa Monica Magnetic
+Satan Sort Them
+Seattle 1989: Live Radio Broadcast|Seattle 1989
+Secret Demos
+Seek and Destroy
+September 10, 2017 Paris, France
+Shanghai, China, August 14, 2013
+Shanghai, China - January 15, 2017|Shanghai, China
+Sharpening the Axe
+Shoreline Amphitheater, Mountain View, CA Jul 22, 1994
+Six Feet Down Under EP
+Six Feet Down Under, Part II|Six Feet Down Under
+Skull And Snake
+Slashes, Crashes & Hits
+Smegma Breath
+So F@&kin' What! Kuip Rotterdam June 12th 1993
+So What?
+Stone Cold Crazy
+Sucking My Love
+Suicide Solution
+Tales From the Cliff
+Texas 1989
+Texas '89
+The 30th Anniversary Celebration|The First 30 Years
+The 6½ Year Anniversary Live E.P.
+The Amsterdam Sessions
+The Apocalypse
+The Best 2001
+The Best of Metallica
+The Broadcast Archive
+The Broadcast Collection 1988 - 1994|The Broadcast Collection 1988
+The Complete Garage Days...
+The Essential Hit's
+The Four Horsemen
+The Garage Remains the Same
+The Golden Unplugged Album
+The Good the Bad & the Live: The 6½ Year Anniversary 12″ Collection|The Good the Bad & the Live
+The Heaviest Nights of Their Life
+The Metal Masters
+The Metallica Collection
+The Originals
+The Other Side Of...
+The $9.98 C.D. Garage Days Re-Revisited + B Side & Demos
+The Sandman Cometh: The Broadcast Anthology 1983 - 1996|The Sandman Cometh
+The Story So Far
+The Ultimate Rarities
+The Ultimate Roots of Metallica
+The Unforgiven
+The Unnamed Feeling E.P.
+The Walls Are Closing In
+They Only Come Out at Night: Live at Budokan|They Only Come Out at Night
+Thirteen Year Stretch: 1984-1997|Thirteen Year Stretch
+This Anger Lives
+Thrashing Thru Europe '84
+Through the Never|Metallica Through The Never (Music from the Motion Picture)|Through the Never (Music From the Motion Picture)
+To Live Is to Die: Live American Radio Sessions|For Whom the Bell Tolls|For Whom The Bell Tolls (Live)
+Today's Hero Tomorrows Lost
+Too Cruel to Die...
+Too Heavy 4 Halftime
+Toronto Magnetic: Air Canada Centre, Toronto, ON 2009-10-26|Toronto Magnetic
+Total Destruction
+Touring Europe '08
+Transmission Impossible
+Tribute to Chris Cornell
+Udine
+Ultimate Rare Tracks... But Who's Listening?|Ultimate Rare Tracks
+Ultra Rare Trax
+Unplugged
+Unplugged + Live Traxx|Unplugged: Live in Buenos Aires 1997
+Unplugged in Boston
+Unplugged in Philly
+Until The Studioshit Load 2000 Unreleased
+Very Best '98
+Wakin' Up the Dead
+Warheads on Foreheads
+Washington, DC - January 15, 2009|Washington, DC
+What Happened in Vegas...
+Wherever We May Roam Tour '92
+Woodstock 1994
+Woodstock Jam 99
+World Magnetic Tour: Frankfurt|World Magnetic Tour
+WorldWired In Europe: 2017/2018|WorldWired In Europe
+Zurich, Switzerland May 27, 2026

@@ -1,0 +1,639 @@
+prompt: Name a song by Tom Petty, with or without the Heartbreakers.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Refugee|Refugees
+Mary Jane's Last Dance|Mary Jane's Last Chance
+Learning to Fly
+American Girl|American Girl (Dolby Atmos)|American Girl (extended version) (Dolby Atmos)
+I Won't Back Down|I Won't Backdown
+Free Fallin'|Free Falling|Free Fallin' (Oakland 24.11.91)|Free Fallin' (clicktrack)
+Runnin' Down a Dream|Running Down a Dream|Runnin' Down a Dream (end credits)|Runnin' on a Dream
+[2]
+Breakdown|Break Down|Breakdown ('Hit the Road Jack' interlude)|Breakdown (extended version) (Dolby Atmos)
+Don't Come Around Here No More
+Listen to Her Heart|Listen to Her Heart (Dolby Atmos)|(She's Gonna) Listen to Her Heart (It's Gonna Tell Her What to Do)
+Here Comes My Girl
+Into the Great Wide Open|Into the Great White Open|Into the Great White Open (Oakland 24.11.91)
+I Need to Know|I Need to Know (Dolby Atmos)
+The Waiting
+Jammin' Me|Jamming Me
+Southern Accents
+Don't Do Me Like That
+Even the Losers|Even the Loosers
+You Got Lucky
+You Wreck Me
+Fooled Again (I Don't Like It)|Fooled Again|Fooled Again (Dolby Atmos)|Fooled Again (I Don't Like It) (Old Grey Whistle Test '78)|Fooled Again (I Don't Like It) (extended version) (Dolby Atmos)
+Strangered in the Night|Strangered in the Night (Dolby Atmos)|Strangers in the Night
+Anything That's Rock 'n' Roll|Anything That's Rock & Roll|Anything That's Rock & Roll (Top of the Pops '77)|Anything That's Rock 'n' Roll (Dolby Atmos)|Anything That's Rock'n'Roll
+Change of Heart
+Shout
+You Don't Know How It Feels
+Love Is a Long Road|Love Is Long Road
+Psychotic Reaction|Psychotic Reation|Psycothic Reaction
+Surrender|Surrender (Dolby Atmos)
+It's Good to Be King|It's Good To Be A King|It's Good to Be the King
+Kings Highway
+[3]
+Too Much Ain't Enough|Too Much Ain't Enough (extended version) (Dolby Atmos)|Too Much Ain't Enought
+Handle With Care
+Swingin'
+Yer So Bad
+Free Girl Now
+Alright for Now|All Right for Now
+Out in the Cold|Out in a Cold
+Room at the Top
+Route 66|(Get Your Kicks on) Route 66|(Get Your Kicks on) Route 66 (Dolby Atmos)|Route 66 (encore)
+Too Good to Be True
+The Last DJ
+Angel Dream|Angel Dream (No. 2)|Angel Dream (No. 4)|Angel Dreams
+Ballad of Easy Rider|The Ballad of Easy Rider
+Between Two Worlds
+Bye Bye Johnny|Bye Bye Jonny
+Something in the Air
+Thirteen Days
+Walls|Walls (Circus)|Walls (No. 3)
+Green Onions
+I'm Tired Joey Boy|I'm Tired Joey Bou
+Knockin' on Heaven's Door
+Luna|Luna (Dolby Atmos)
+Spike
+The Wild One, Forever|The Wild One, Forever (Dolby Atmos)
+You're Gonna Get It|You're Gonna Get It (Dolby Atmos)|Your Gonna Get It
+Wildflowers
+Stop Draggin' My Heart Around
+I Should Have Known It
+Ben's Boogie
+Finding Out
+Honey Bee|Honey Bee (SNL '94)|Honeybee
+I Got a Woman|I Gotta Woman
+Insider
+Makin' Some Noise|Making Some Noise|Making Some Noise (Dolby Atmos)
+Stories We Could Tell|Stories We Could Tell (Record Plant, Hollywood '82)
+Rebels
+Casa Dega
+Don't Bring Me Down
+Gloria
+Good Enough
+I Fought the Law
+Keeping Me Alive|Keeping Me Alive (Record Plant, Hollywood '82)
+So You Want to Be a Rock 'n' Roll Star|So You Want to Be a Rock & Roll Star|So You Want to Be a Rock'n Roll Star
+Storytellers Dialog
+Take Out Some Insurance
+Think About Me
+Wake Up Time
+A Thing About You
+A Woman in Love (It's Not Me)|A Woman in Love|Woman in Love|A Woman in Love (It's No Me)
+Across the Borderline|Across the Borderline (I)
+Born in Chicago
+Call Me the Breeze
+Carol
+County Farm|Country Farm
+Cry to Me|Cry to Me (Dolby Atmos)|Cry to Me (Mudcrutch)
+Guitar Boogie Shuffle
+Heartbreakers Beach Party
+I Forgot More Than You'll Ever Know
+I'll Remember You
+Just Like a Woman
+[5]
+Straight Into Darkness|Strait Into Darkness
+[4]
+105 Degrees
+13 Days
+400 Days
+A Broken Bond
+A Face in the Crowd
+A Feeling of Peace
+A Hard Rain's A-Gonna Fall
+A Higher Place|Higher Place
+"A Little Spiritual Boogie"
+A Mind With a Heart of Its Own
+A One Story Town|One Story Town
+A Self-Made Man
+A Wasted Life
+A Women in Love
+About to Give Out
+Accused of Love
+Admiration for Jeff Lynne
+Ain't Love Strange
+Ain't No Sunshine
+Airport
+Al Kooper & Denny Cordell Intros
+All Along the Watchtower
+All Mixed Up
+All or Nothin'
+All the Wrong Reasons
+All You Can Carry
+American Dream Plan B
+Angel Dream #4
+Ankle Deep
+Another Lonely Night|Another Lonely Night (Dolby Atmos)
+Any Way You Want It
+Anyway You Want
+Anyway You Want It
+Around and Around
+Around the Roses
+Asshole
+Baby, Let's Play House
+Baby Please Don't Go
+Baby Please Stop Crying|Baby Please Stop Crying (fragment)
+Baby's a Rock 'n' Roller|Baby's a Rock 'n' Roller (extended version) (Dolby Atmos)
+Back on the Road
+Background Vocals
+Ballad of a Thin Man
+Band Intros|Band Intros (Dolby Atmos)
+Band of the Hand
+Beauty And The Beast
+Benmont
+Benmont's Boogie
+Big Boss Man
+Big Weekend
+Billy the Kid
+Black Leather Woman
+Blowin' in the Wind
+Blue Moon of Kentucky
+Blue Sunday
+Bob Dylan
+Boogie Chillen
+Boogie Chillun'
+Build to Last
+Built to Last
+Burnt Out Town
+Bus to Tampa Bay
+B.Y.O.F. (Build Your Own Festival)|B.Y.O.F.
+Cabin Down Below
+California
+Candy
+Can't Get Close to You
+Can't Get Her Out
+Can't Get Het Out
+Can't Judge a Book By It's Cover
+Can't Stop the Sun
+Century City
+Change the Locks
+Change Your Ways
+Cheer Down
+Christmas All Over Again
+Circle of Friends
+Clean Cut Kid
+Clear the Aisles
+Climb That Hill
+Climb That Hill Blues
+Come On Down to My House
+Come Together
+Confusion Wheel
+Counting on You
+Country Girls Run Dry
+Cracking Up
+Crawling Back to You|Crawlin' Back to You
+Crazy Mama
+Credits
+Damaged by Love
+Dead Man Dead Man (I)|Dead Man Dead Man|Dead Man Dead Man (II)
+Deals
+Death Roy Boogie
+Deliver Me
+Depending on You
+Depot Street|Depot Street (Dolby Atmos)
+Diamond Head
+Did Someone Say Heartbreakers Beach Party? (spoken interlude)|Did Someone Say Heartbreakers Beach Party?
+Diddy Wah Diddy
+Dogs on the Run|Dog on the Run|Dog on the Run (Dolby Atmos)
+Doing Great
+Done Somebody Wrong
+Don't Come Around
+Don't Fade on Me
+Don't It Get Weird
+Don't Make It Any Easier
+Don't Make Me Walk the Line
+Don't Pull Me Over
+Don't Think Twice, It's All Right
+Don't Treat Me Like a Stranger
+Down Home Girl
+Down South
+Down the Line
+Dragons Guitar
+Dreams
+Dreamville
+Driving Down to Georgia|Drivin' Down to Georgia
+Drug Store Truck Drivin' Man
+Echo
+Edge Of Seventeen
+Eight Miles High
+Elvis
+Emotionally Yours
+End Credits
+Everybody Must be Stoned
+Everybody Must Get Stoned
+Everyone Loves Benmont (spoken interlude)|Everyone Loves Benmont
+Everything Is Broken
+Face in the Ground
+Fast Forward
+Fault Lines
+Favorite Songs
+Feel a Whole Lot Better
+Find My Baby (Locked Up in Love Again)|Find My Baby
+First Flash of Freedom
+Flirting With Time
+Footage of the recording of the CD (QuickTime video)|Footage of the recording of the CD
+For Real
+For What It's Worth
+Forget About Me
+Forget More Than You'll Ever Know
+Forgotten Man
+Free Girl
+French Disconnection
+Friend of the Devil
+Fuel
+Full Grown Boy
+Gainesville
+Gainesville 2006
+Gator on the Lawn
+Getting a Kick
+Girl From the North Country
+Girl from the North Pole Country
+Girl of the North Country
+Girl on LSD
+Girls Were Made To Love
+Give Me Back My Job
+God's Gift to Man
+Gold Dust Woman
+Goldfinger
+Good Evening (spoken interlude)|Good Evening
+Good, Good Lovin'
+Good Rockin' Mama
+Good to Be King
+Goodnight Irene
+Goodnight (spoken interlude)|Goodnight
+Got My Mind Made Up
+Gotta Serve Somebody
+Grew Up Fast
+Hard on Me
+Hard Rain
+Harry Green
+Have Love Will Travel
+Heart of Mine|Heart of Mine (I)|Heart of Mine (II)
+Heart Of Stone
+Heartbreak Hotel
+Hello
+Help Me
+Hey Mona
+High Heel Sneakers
+High in the Morning
+Hip Hugger
+Home
+Hometown Blues|Hometown Blues (Dolby Atmos)
+Hope on Board
+Hope You Never
+House in the Woods
+How Many More Days
+How Still My Love
+How We Doin' on Tape?|How We Doin' on Tape? (Dolby Atmos)
+Howie
+Hung Up and Overdue
+Hurt|Hurt (Dolby Atmos)
+I and I|I and I (I)|I and I (II)
+I Can't Fight It|I Can't Fight It (Dolby Atmos)
+(I Can't Get No) Satisfaction|Satisfaction
+I Done Somebody Wrong
+I Done Something Wrong
+I Don't Belong
+I Don't Know What to Say to You
+I Don't Wanna Fight
+I Found My Baby
+I Just Want to Make Love to You
+I Love L.A.
+I Need You
+I Shall Be Released|/ Shall Be Released (I)|/ Shall Be Released
+I Want You Back Again
+I Will Run To You
+I'd Like to Love You Baby
+If Anyone Falls
+I'll Be Your Baby Tonight
+I'll Feel a Whole Lot Better
+I'm a King Bee
+I'm a Man
+I'm Cryin'|I'm Crying
+I'm in Love
+I'm Moving On
+(I'm Not Your) Steppin' Stone|Steppin' Stone
+I'm Walkin'
+Image of Me|The Image of Me
+In England with Bob Dylan
+In the Garden|In the Garden (I)|In the Garden (II)
+Instrumental
+Intros
+It Ain't Me Babe
+It Ain't Nothin' to Me
+It Won't Be Wrong
+It'll All Work Out
+It's All Over Now
+It's Alright, Ma|It's Alright, Ma (I'm Only Bleeding)
+It's Rainin' Again
+Jack
+Jaguar
+Jaguar & Thunderbird|Jaguar and Thunderbird (Dolby Atmos)
+Jeff, Roy, and Bob Dylan
+Jefferson Jericho Blues
+Joe
+John
+John Brown
+John Lee Hooker, Ladies and Gentlemen (spoken interlude)|John Lee Hooker, Ladies and Gentlemen
+Johnny B. Goode
+Justine
+Keep a Little Soul
+Keep One Eye on You
+King of the Hill
+Kings Road
+Ladies and Gentlemen...
+Last Dance With Mary Jane
+Lay Down My Old Guitar
+Lay Down My Ole Guitar
+Lay Down That Ol' Guitar
+Lay Down That Old Guitar
+Leather And Lace
+Leave Virginia Alone
+Lenny Bruce
+Let Me Up (I've Had Enough)|Let Me Up
+Let Yourself Go
+Let's Hear It for Howie and Scott (spoken interlude)|Let's Hear It for Howie and Scott
+Let's Hear It for Mike (spoken interlude)|Let's Hear It for Mike
+Letting You Go
+License to Kill|License to Kill (I)
+Like a Diamond
+Like a Rolling Stone
+Listen to Your Heart
+Little Bit o' Soul
+Little Girl Blues
+Little Maggie
+Little Red Rooster
+Living Everyday
+Lonely Weekends|Lonely Weekend
+Lonesome Dave
+Lonesome Sundown
+Lonesome Town
+Long Way|Long Way (Dolby Atmos)
+Long Way From Home #1
+Long Way From Home #2
+Lost Children
+Lost Highway
+Lost in Your Eyes|Lost in Your Eyes (Dolby Atmos)
+Lost Without You
+Louie Louie
+Louisiana Rain
+Lover's Touch
+Lucille
+Lucky Old Sun
+Luoie Louie
+Maggie's Farm
+Magnolia|Magnolia (Dolby Atmos)
+Make It Better (Forget About Me)|Make It Better
+Make That Connection
+Mary's New Car
+Masters of War
+Maybe I Don't Wanna
+Melinda
+Mike
+Mind Your Own Business
+Mistery Man
+Mona
+Money Becomes King
+Moon Pie
+Mr. Roger McGuinn (spoken interlude)|Mr. Roger McGuinn
+Mr. Tambourine Man
+My Back Pages|My Back Page
+My Life/Your World
+Mystery Man|Mystery Man (Dolby Atmos)
+Mystery of Love
+Mystic Eyes
+Near the End
+Needles and Pins
+Never a Negative Moment
+Never Be You
+Never Gonna Be the Same Again
+New Year's Announcement
+New Year's Eve Countdown
+Night Driver
+Nightwatchman
+No More
+No Reason to Cry
+No Second Thoughts|No Second Thoughts (Dolby Atmos)
+Not Fade Away
+Nowhere
+Oh Well
+Oh Well, Part 1
+On the Street
+Once Upon a Time Somewhere
+One More Day, One More Night
+One More Shot
+One of Life's Little Mysteries
+One on One
+One Too Many Mornings
+Only a Broken Heart
+Outside The Rain
+Parade of Loons|Parade of Loons (Dolby Atmos)
+Peace in L.A.
+Peggy Sue
+Petty's Shuffle
+Playing Dumb
+Pleasure Train
+Pocahontas
+Poet
+Positively 4th Street
+Positively Fourth Street
+Power Drunk
+Pre-Show|Pre-Show (Dolby Atmos)|Pre-show (spoken interlude)
+Radio Promotion Spot
+Rainy Day Woman
+Rainy Day Woman #35
+Rainy Day Woman Nos. 12 & 35
+Rainy Day Women
+Rainy Day Women #12 & 35|Rainy Day Woman #12 & 35
+Rainy Day Women Nos. 12 & 35
+Rebel
+Recording Every Tour
+Red Cadillac & a Black Mustache (I)|Red Cadillac & a Black Mustache|Red Cadillac & a Black Mustache (II)
+Red River
+Red Rooster|The Red Rooster
+Restless|Restless (extended version) (Dolby Atmos)
+Restless - Extended Version
+Retro Rock Radio Broadcast: 22nd February 1982
+Rhino Skin
+Rip It Up
+Rock & Roll Heaven
+Rock 'n' Roll Star
+Rockin' Around|Rockin' Around (with You) (Dolby Atmos)
+Rocky Road Blues
+Roll Another Joint
+Rollin' in My Baby's Arms
+Rollin' in My Sweet Baby's Arms
+Ron & Stan
+Round & Round
+Round Trip
+Roy Went Out on Top
+Runaway Train
+Runaway Trains
+Running Man's Bible
+Runwaway Trains
+Sara
+Satisfy Yourself|Satisfy Yourself (Dolby Atmos)
+Save Me|Save Me (Dolby Atmos)
+Save Your Water
+Saving Grace
+Scott
+Seeing the Real You at Last
+Senor (fragment)|Senor
+Serves You Right to Suffer
+Shadow of a Doubt (A Complex Kid)|Shadow of a Doubt|A Shadow of a Doubt (A Complex Kid)
+Shadow People
+Shake
+Shake Rattle and Roll
+Shakin' All Over
+She's a Screamer
+Shot of Love
+Should I Stay or Should I Go
+Sin City|Sin City (Dolby Atmos)
+Since You Said You Love Me|Since You Said You Love Me (Dolby Atmos)
+Since You Said You Loved Me
+Sing Me Back Home
+Sins of My Youth
+Slaughter on 10th Avenue
+Slaughter on Tenth Avenue
+So Long Good Luck and Goodbye
+So You Wanna Be A Rock-N-Roll Star
+So You Want to Be a R-N-R Star
+Solo Freedom
+Somethin' Else|Something Else
+Somethin' Else (live (5.1 mix))|Somethin' Else (live )
+Something Big
+Something Could Happen
+Something Good Coming
+Somewhere Under Heaven
+Sorry, I've Just Broken My Amplifier (spoken interlude)|Sorry, I've Just Broken My Amplifier
+Spiritual Boogie
+Square One
+Stand Back
+Stay
+Steve
+Stories We Can Tell|The Stories We Can Tell
+Strange Coincidences
+Supernatural Radio
+Sweet William
+Takin' My Time
+Talk 1
+Talk 10
+Talk 11
+Talk 12
+Talk 13
+Talk 14
+Talk 2
+Talk 3
+Talk 4
+Talk 5
+Talk 6
+Talk 7
+Talk 8
+Talk 9
+Tangled Up in Blue
+Taxman
+Telstar
+Thank God|Thank God (Chabad-Lubavitch Benfit 198)
+That Lucky Old Sun
+The Apartment Song
+The Ballad of Harry, Neil and Tillie|The Ballad of Harry, Neil, and Tillie (Dolby Atmos)
+The Best of Everything
+The Bottom Line
+The Criminal Kind
+The Damage
+The Damage You've Done
+The Dark of the Sun
+The Date I Had With That Ugly Old Homecoming Queen
+The Funeral
+The Golden Rose
+The Internet, Whatever That Is (spoken interlude)|The Internet, Whatever That Is
+The Joint
+The Last DJ Sessions
+The Letter
+The Man Who Loves Women
+The Psychedelic Dragon
+The Running Kind
+The Same Old You
+The Trip to Pirate's Cove
+There Goes Angela (Dream Away)|There Goes Angela
+There's a Break in the Rain (Have Love Will Travel)|There's a Break in the Rain
+Third
+This Old Town
+This One's for Me
+This Was My Love (I)|This Was My Love|This Was My Love (II)
+Tight Connection to My Heart
+Time Is on My Side
+Time to Move On
+Titanic
+To Find a Friend
+Tom Petty and the Heartbreakers
+Tom Talks - Live 1995
+Tom Talks, Pt.2 - Live 1995
+Tonight Will Be My Night
+Trailer
+Travelin'
+Trouble
+Trust Yourself
+Turn This Car Around
+Turning Point
+Tweeter and the Monkey Man
+Two Gunslingers
+Two Men Talkin'|Two Men Talking
+U Get Me High
+Under the Boardwalk
+Unheard of Kind of Hero|Unheard of Kind of Hero (Dolby Atmos)
+Union Sundown
+Up in Mississippi Tonight|Up in Mississippi Tonight (Dolby Atmos)
+Uranium Rock
+U.S. 41
+Wait for Tonight
+Waitin' in School
+Waiting for Tonight
+Walkin' From the Fire
+Walls Fall Down
+Watching the River Flow
+Way to Be Wicked
+Ways to Be Wicked
+We Got a Long Way to Go (spoken interlude)|We Got a Long Way to Go
+We Had It All
+We Stand a Chance
+What Are You Doin' in My Life?|What Are You Doing in My Life
+What's in a Name
+When a Kid Goes Bad
+When the Night Comes Falling
+When the Night Comes Falling From the Sky
+When the Time Comes|When the Time Comes (Dolby Atmos)
+While My Guitar Gently Weeps
+Wild Eyes|Wild Eyes (Dolby Atmos)
+Wild Thing
+Willin'
+Won't Last Long
+Wooden Heart
+You Ain't Going Nowhere
+You and I Will Meet Again
+You and Me
+You Are My Sunshine
+You Can Get Lucky
+You Can Still Change Your Mind
+You Can't Judge a Book by Its Cover
+You Can't Judge a Book by the Cover
+You Come Through
+You Don't Care
+You Get Lucky (Adam Dutch Segue)|You Get Lucky
+You Get Me High
+You Really Got Me
+You Saw Me Comin'
+You Tell Me
+You Wreck Me Baby
+You're Driving Me Crazy
+You're Gonna Change (or I'm Gonna Leave)|You're Gonna Change
+You're Gonna Learn|You're Gonna Learn (Dolby Atmos)
+You're So Bad
+Zero From Outer Space
+Zombie Zoo

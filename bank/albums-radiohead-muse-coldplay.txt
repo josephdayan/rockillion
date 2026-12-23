@@ -1,0 +1,258 @@
+prompt: Name an album by Radiohead, Muse or Coldplay.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+The Resistance
+Viva la Vida or Death and All His Friends|Viva La Vida (Prospekt's March Edition)
+X&Y
+Black Holes and Revelations
+In Rainbows|In Rainbows: From the Basement
+Kid A
+[2]
+Absolution|Australian Live Bonus Disc
+Pablo Honey
+Parachutes|Parachutes (Bonus EP)|Parachutes / A Rush of Blood to the Head / Live 2003 DVD
+Showbiz|Showbiz (Instrumental)
+A Rush of Blood to the Head|A Rush of Blood to the Head (instrumental)
+The 2nd Law
+The Bends|Live EP|The Bends (Pinkpop edition)
+Amnesiac
+Origin of Symmetry|Origin of Symmetry (Instrumental)|Origin of Symmetry (XX Anniversary RemiXX)
+Hail to the Thief|Hail to the Thief (Special edition)|Hail to the Thief: Live Recordings 2003-2009|Hail to the Thief (B-Sides)
+Mylo Xyloto
+A Head Full of Dreams|A Head Full Of Dreams (2CD Australian & New Zealand Tour Edition)|A Head Full of Dreams (Japan Tour Edition)|A Head Full Of Dreams (Parlophone - 0825646982158)|A Head Full of Dreams / Instrumentals
+[3]
+Ghost Stories|Ghost Stories (Instrumentals)
+Drones
+A Moon Shaped Pool
+Creep
+Music of the Spheres
+HAARP
+Hullabaloo Soundtrack
+Live 2003
+Moon Music
+Muscle Museum EP
+Prospekt's March EP
+Simulation Theory|Simulation Theory (Deluxe)
+Will of the People
+LeftRightLeftRightLeft|Left Right Left Right Left
+My Iron Lung
+The Blue Room E.P.
+Muse EP
+Safety EP
+Absolution Tour
+Airbag / How Am I Driving?|Airbag
+Random 1-8
+Com Lag: 2plus2isfive|Com Lag: 2+2=5|Com Lag
+Drill
+Hyper Music|Hyper Music Box
+Itch
+The Best Of|Best Of
+OK Computer|OK Computer: OKNOTOK 1997 2017|OK Computer (remastered 2017)
+No Surprises / Running From Demons|No Surprises
+The Wow! Signal
+Live 2012
+[5]
+I Might Be Wrong: Live Recordings|I Might Be Wrong
+[4]
+10 Great Songs: The Best Of|10 Great Songs
+1992: Unknown Venue|1992
+2+2=5, Are You Listening?
+2000 Light Years From Home
+27 5 94: The Astoria London Live|1994-05-27: Astoria, London, UK|Live at The Astoria, London, 27/05/1994
+4 Song Sampler
+5 Album Set
+8 Outtakes From Amnesiac
+A Head Full of Dreams Demos
+A MUSEcal History
+A Rush of B-Sides to Your Head|A Rush of B-Sides to the Head
+A Total Waste of Time
+Acoustic
+After After Before
+Album Box Set
+Ale to the Thieves
+Amnesiac College
+Anyone Can Play Guitar
+Aprils Showers
+At the Beacon Theatre, NYC 2003
+At the Hollywood Bowl
+B Sides|B-Sides, Vol. 1|B-Sides, Vol. 2
+B-Sides & Rarities
+Back to the Other Place|Back to the Other Place (The King of Limbs Tour)
+BBC in Concert 601: Glastonbury Festival 1994|BBC in Concert 601
+BBC in Concert: Live at Brixton Academy|BBC in Concert
+BBC Radio 1 Session
+Best of Muse
+Best of You
+Bittersweet Distractions
+Black Holes and Revelations Remixed
+Black Sessions
+Blue Eyes
+Bootleg No. 2: Do Not Tell Me..|Bootleg No. 2
+Breaks and Beats
+Capitol Records Promo DVD
+Capitol Records VHS
+Castles
+Champion of the World / Daddy|Champion of the World
+Climbing Up the Walls
+Coldplay|Coldplay: Reimagined
+Coldplay 4 CD Catalogue Set
+Coldplay Live Leak on MTV
+College EP
+College Karma EP
+Complete B-Sides
+Computer K.O.
+Coup d'État
+Crossing Borders, Volume 3|Crossing Borders
+Data Complete|1996-04-13: Data Complete: The Avalon, Boston, MA, USA
+Do We Need This: B-Sides & Rarities|Do We Need This|Do We Need This: B-Sides & Rarities (1998-2007)
+Don't Eat the Yellow Ice|Do Not Eat the Yellow Ice
+Eurocks 2002
+Every Last Crumb
+Everyday Life
+Everything Is in Its Right Place|Everything Is in Its Right Place (Afefe Iku re-edit)
+Fond, but Not in Love: The B Sides|Fond, but Not in Love
+For Your Consideration - The Live EP Work Tapes|For Your Consideration
+Fucking Rarities
+Fuji Rock Festival 2015
+Futurism
+Gagging Order: Acoustic Renditions|Gagging Order
+Ghost Stories Live 2014
+Go to Sleep
+Greatest Hits
+Greatest Hits 98
+Greatest Songs
+Ground Control to Major Thom
+Hail and Backtrack
+High & Dry: Live Package|High & Dry
+Highlights
+Hovering Above the Tower
+Hullabaloo: Live at Le Zenith, Paris|Hullabaloo
+Idiot Computer
+In Rainbows Disk 2
+Infinity Station Sessions
+Inspirations, Part I|Inspirations|Inspirations, Part II
+iTunes Festival: London 2011|iTunes Festival
+Kaleidoscope EP
+Kangaroo Blues
+Kid 17
+KID A MNESIA
+Kid Alive
+Kid Amnesiac
+Kid Eh?
+Kill All the Rarities
+Leftover Computer|B-Sides Computer
+Les Enfants Terrible
+Les Eurockéennes
+Life Is for Living
+Live at BBC Radio 1992
+Live at Cardiff
+Live at Earls Court
+Live at Glastonbury Festival, England
+Live at iTunes Festival 2012
+Live at KCRW's Morning Becomes Eclectic
+Live at Koln - Gloria Theatre|Live at Koln
+Live at Moody Theatre
+Live at Rome Olympic Stadium
+Live at T-In the Park
+Live at the Astoria
+Live at the HP Pavillion, San Jose
+Live at the Royal Albert Hall
+Live au Forum
+Live From Climate Pledge Arena
+Live From Planet Earth
+Live From Spotify London
+Live in Buenos Aires
+Live in Charlotte
+Live in London 2012|Live in London 2012 (BBC Radio Theatre)
+Live in Madrid
+Live in Rainbows
+Live in Toronto 2006
+Live in Vienna
+Live @ Lowlands|Live @ Lowlands (24.08.2001)
+Live on 89.9 KCRW Radio: The Showbiz Acoustics|Live on 89.9 KCRW Radio
+London 2001 & Radio Sessions
+Look Up to the Sky
+Looking Back At...
+Lost Treasures 1993-1997
+Love in Tokyo
+Metreon, San Francisco CA, September 22, 2003
+Micro Cuts on Stage
+Mince Spies
+MINIDISCS|OK Minidisc|MINIDISCS [HACKED]
+Mne$i@¢
+Moonlight
+Muse Exclusive Enhanced Sampler
+Music Planet 2nite
+not my fault.|2003-06-04: KROQ Session, Electric Lady Studios, New York City, NY, USA|2003-06-04: Electric Lady Studios, New York City, NY, USA
+Nottingham Rock City
+NPA Live|2001-04-28: Canal+ Studios, Paris, France
+OK MTV
+OK OUTTAKES
+OKNOTOK: White Cassette Tape|OKNOTOK
+On a Friday
+On a Friday Demos 1
+On a Friday Demos II
+Optimistic
+Origin of Muse|Origins Of Muse
+Oxford Angels: The Rarities|Oxford Angels
+Oxford Devils
+Oxford's Angels
+Painkiller
+Paragons of Virtue
+Pop Is Dead
+Postcards From Glasgow
+Poznan for Earth|Poznan for Earth (25/08/2009, Poland)
+Radio Eins Live
+Radiohead
+Radiohead Box
+Radiohead TV Covers
+Radiotick Tracks
+Radiotick Tracks 2
+Raretrax 2
+Rarities
+Remix Project
+Rock Werchter Festival 2011
+Rocks Germany 2001
+Rounding The Bends
+Sail to Montreux
+Sampler 2005: X&Y|Sampler 2005
+Secrets to Be Told
+Songs for the One I Love
+South Park: Complete, Live & Uncut|2001-07-07: Southpark, Oxford, UK|South Park
+Special Live CD
+Summer Stadiums 2010 EP
+Take Me Back: Live Recordings 2000-2018|Take Me Back
+Talk Show Host
+That Hits
+The Best
+The Best of Radiohead
+The Best Thing That You Ever Had
+The Golden Unplugged Album
+The Kid A Theory
+The King of Limbs
+The Remixes|The Remixes (vinyl)
+The Resistance Instrumentals
+The Singles 1999 - 2008|The Singles 1999
+Thieves in New York
+This Is a Muse Demo
+Thumbs Down|Thumbs Down (Webcast)
+TKOL RMX 1 2 3 4 5 6 7
+Towering Above the Rest
+Transmission Impossible
+Tribe, Volume 29: The Beautiful World of Coldplay|Tribe
+Trouble: Norwegian Live EP|Trouble
+Twisted Logic in Copenhagen
+Un-wired & Raw
+Uncut
+Unplugged|Unplugged: The Complete Acoustic Sessions
+Unplugged Again
+Unplugged and Unreleased
+Updated Experimentation
+Viva La Vida|Viva La Vida (Remixes)|Viva La Vida / X&Y
+Without Parachutes
+World Ballads Collection
+X&Y Bonus
+X&Y Live 2005

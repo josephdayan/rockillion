@@ -1,0 +1,35 @@
+prompt: Name a past or present member of Kings of Leon, the Black Keys, Imagine Dragons or Maroon 5.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Adam Levine|Adam Noah Levine
+Dan Reynolds|Daniel Reynolds|Daniel Coulter Reynolds
+Jesse Carmichael|Jesse Royal Carmichael
+Wayne Sermon|Daniel Wayne Sermon
+Dan Auerbach|Daniel Quine Auerbach|Auerbach
+Daniel Platzman|Daniel James Platzman
+James Valentine|James Burgon Valentine
+[2]
+Ben McKee|Benjamin Arthur McKee|Benjamin McKee
+Mickey Madden|Michael Madden|Michael Allen Madden
+Patrick Carney|Patrick James Carney|Pat Carney|PJ Carney|Carney
+PJ Morton
+Caleb Followill
+Sam Farrar|Sam John Farrar
+DANiiVORY|Theresa Flaminio|Theresa Danielle Flaminio
+Jared Followill
+Matthew Followill
+Nathan Followill
+Andrew Beck
+[3]
+Andrew Tolman|Andrew Vaughn Tolman
+Aurora Florence
+Brittany Tolman|Brittany Aliene Robinson
+Dave Lemke
+Matt Flynn
+Ethan Luck
+[5]
+Ryan Dusick|Ryan Michael Dusick
+[4]

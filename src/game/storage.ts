@@ -36,18 +36,31 @@ export interface Save {
   seenIntro: boolean;
 }
 
-const KEY = 'rockillion:v1';
+const KEY = 'rockillion:v2';
+/** Until 2026-12-23 day 0 was 2026-12-19; 30 archive days were then put in front of it. */
+const OLD_KEY = 'rockillion:v1';
+const DAYS_ADDED = 30;
 const empty = (): Save => ({ v: 1, plays: {}, unlock: null, seenIntro: false });
 
 let memory: Save | null = null;
 
+function parse(raw: string | null): Save | null {
+  const save = raw ? (JSON.parse(raw) as Save) : null;
+  return save && save.v === 1 && save.plays ? { ...empty(), ...save } : null;
+}
+
+/** A save from before the archive days were added, with its games moved to their new day numbers. */
+export function renumber(save: Save): Save {
+  const plays = Object.values(save.plays).map((p) => ({ ...p, day: p.day + DAYS_ADDED }));
+  return { ...save, plays: Object.fromEntries(plays.map((p) => [p.day, p])) };
+}
+
 export function loadSave(): Save {
   try {
-    const raw = localStorage.getItem(KEY);
-    if (raw) {
-      const parsed = JSON.parse(raw) as Save;
-      if (parsed && parsed.v === 1 && parsed.plays) return { ...empty(), ...parsed };
-    }
+    const save = parse(localStorage.getItem(KEY));
+    if (save) return save;
+    const old = parse(localStorage.getItem(OLD_KEY));
+    if (old) return renumber(old);
   } catch {
     // private mode / blocked storage: play on from memory
   }

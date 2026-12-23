@@ -1,0 +1,146 @@
+prompt: Name a song by the Police.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Every Breath You Take|Every Breath You Take (clicktrack)|Every Breathe You Take
+Message in a Bottle|Message in a Bottle (S.O.S.)
+Walking on the Moon|Walkin on the Moon|Walking on the Moon (Drum n Bass)|Walking on the Moon (Roger Sanchez Darkside of the dub)|Walking on the Moon (Roger Sanchez Eva dub and Bass)|Walking on the Moon (cut)
+Don't Stand So Close to Me|Don't Stand So Close to Me (cut)
+Roxanne|Roxanne (encore)
+Every Little Thing She Does Is Magic|Every Little Things She Does Is Magic|Every Little Thing She Does Is Magic (DJ Beats)|Every Little Thing She Does Is Magic (video)
+[2]
+Can't Stand Losing You|(cut) Can't Stand Losing You|Can't Stand Loosing You|Can't Stand Losing You (Old Grey Whistle Test)|Can't Stand Losing You (encore)
+De Do Do Do, De Da Da Da
+King of Pain
+Invisible Sun
+Wrapped Around Your Finger
+Next to You|Next to You (Old Grey Whistle Test)
+So Lonely|So Lonely (videoclip)
+Driven to Tears|Driving to Tears
+Fall Out|Fallout
+Truth Hits Everybody|Truth Hurts Everybody
+The Bed's Too Big Without You|Bed's Too Big Without You|The Bed's Is Too Big Without You
+Synchronicity II|Synchronicity I|Synchronicity|Syncronicity I|Syncronicity II
+Hole in My Life|Hole in My Life (cut)
+Bring On the Night|Bring On the Night (videoclip)
+Spirits in the Material World|Spirits in a Material World
+Walking in Your Footsteps|Walking in Your Footsteps (derangement)
+Voices Inside My Head|Voices Inside My Head (Leo Zero re-work)|Voices Inside My Head (Roger's Underground Voices)|Voices Inside My Head (Roger's Voices a cappella)|Voices Inside My Head (Roger's Voices acappella)|Voices Inside My Head (a cappella)|Voices Inside My Head (videoclip)
+Tea in the Sahara|Tea in the Sahara (derangement)
+[3]
+Deathwish|Death Wish
+When the World Is Running Down (You Can't Go Wrong)|When the World Is Running Down
+Peanuts
+Landlord
+Shadows in the Rain
+One World (Not Three)|One World
+Murder by Numbers
+Born in the 50's
+Man in a Suitcase|Man in a Suitecase
+Demolition Man
+O My God
+Secret Journey
+Don't Stand So Close to Me '86
+Roxanne '97
+Reggatta de Blanc|Regatta de Blanc
+Visions of the Night|Vision of the Night|Visions of the Night (Encore)
+Hungry for You|Hungry for You (J'aurais toujours faim de toi)
+No Time This Time
+Oh My God
+Contact
+On Any Other Day
+Be My Girl
+Dead End Job
+Does Everyone Stare
+I Burn for You
+Mother
+Be My Girl - Sally|Sally, Be My Girl
+Friends
+I Shall Be Released
+It's Alright for You|It´s Alright For You|It's Allright for You
+Masoko Tanga
+Miss Gradenko
+Nothing Achieving
+Behind My Camel
+Andy's Gallery
+Better Than Therapy
+Born in the Fifties
+Canary in a Coalmine|Canary in a Coalmine (videoclip)
+Danny's Gallery
+Don't Stand So Close
+Don't Stand So Close It's Slippery
+Don't Think We Could Ever Be Friends
+Every Bomb You Make
+Flexible Strategies
+Low Life
+[5]
+Shambelle
+[4]
+A Kind of Loving
+A Sermon
+All This Time
+Black Spot on the Sun
+Bombs Away
+Bonanza Theme
+Break
+Buenos Aires, 1980. A Remembrance (Credits)|Buenos Aires, 1980. A Remembrance
+Can't Stand Losing You Pt. 2
+Clouds in Venice
+Credits
+Darkness
+De Do Do Do, De Da Da Da '86
+De Doo Doo Doo, De Da Da Da
+Different Gear (dub)|Different Gear
+DJ Comment|DJ Comments
+Don't Give Up Your Daytime Job
+Don't You Believe Me Baby
+Don't You Look at Me
+End Credits
+Everything Little Thing She Does Is Magic
+Fortress Around Your Heart
+Games to Play (Kids to Blame)|Games to Play
+Goodbye Tomorrow
+Guitar Man
+Happy Birthday Sting
+Happy Christmas From the Stars
+How Are You?
+How Stupid Mr. Bates
+I'm Blind
+It's My Life (And I Do What the Fuck I Want)|It's My Life
+It's Never Too Late
+Loch
+Ωmegaman
+Message in the Nile
+Not Exactly Voices
+Nothing 'Bout Me (cut)|Nothing 'Bout Me
+Once Upon a Daydream
+Perfect vs. Every Breathe You Take vs. Africa
+Police in Montserrat (documentary)|Police in Montserrat
+Radio DJ
+Radio DJ Talk
+Ragged Man
+Rehumanize Yourself
+Rock and Roll Music
+Sally
+She's Too Good for Me
+SOS
+Studies in Synchronicity
+Synchronicity 2
+Talk 1
+Talk 2
+Talk 3
+Talk 4
+Talk 5
+The Other Way of Stopping
+The Yellow Rose of Texas
+Three O'Clock Shift
+Three Steps to Heaven
+Too Much Information
+Truth Hits Everybody '83
+Voices inside my head D&A Tropical Bootleg
+Voices Inside My Head When the World Is Running Down
+When the World Keeps Running Down
+Why Don't You Answer
+Wooden Ships on the Moon

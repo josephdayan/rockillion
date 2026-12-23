@@ -1,0 +1,134 @@
+prompt: Name a song by the Strokes.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Last Nite
+Hard to Explain
+Someday|Someday (Before U Get Bored)
+You Only Live Once
+Reptilia
+The Adults Are Talking
+[2]
+New York City Cops|New York City Cops (Hard to Explain B-Side)
+Take It or Leave It
+The Modern Age|Modern Age
+Soma
+Barely Legal
+12:51
+Is This It
+Heart in a Cage
+Juicebox|Jucebox|Juice Box
+Trying Your Luck
+The End Has No End
+When It Started|When It Started (Last Nite B-Side)
+Alone, Together|Alone, Together (behind the scenes)
+Meet Me in the Bathroom
+Under Cover of Darkness
+Taken for a Fool
+The Way It Is
+Under Control
+[3]
+Automatic Stop
+I Can't Win
+One Way Trigger
+This Life
+All the Time
+Ask Me Anything
+NYC Cops
+Clampdown
+Fast Animals
+Hawaii
+In Her Prime
+Last Night
+Oblivius
+Red Light|Redlight
+Threat of Joy
+Vision of Division
+What Ever Happened?
+You Talk Way Too Much
+You're So Right
+Between Love and Hate
+Drag Queen
+Electricityscape|Electricitycape
+Life's a Gas
+Mercy Mercy Me (The Ecology)|Mercy Mercy Me
+Ode to the Mets
+At the Door
+Bad Decisions
+Elephant Song
+Games
+Going Shopping
+Gratisfaction
+I'll Try Anything Once
+Killing Lies
+Modern Girls & Old Fashion Men|Modern Girls & Old Fashion Men (Reptilia B-Side)
+Rhythm Song|The Rhythm Song
+Selfless
+TYL (This Life)|TYL
+Welcome to Japan
+Ze Newie|Ze Newie (New Song)
+15 Minutes
+15 Minutes of Pain
+50/50
+80's Comedown Machine
+A Minor 4
+A Minor 4-4
+[5]
+Ize of the World|The Ize of the World
+[4]
+Behind the Public Glare
+Brooklyn Bridge to Chorus
+Call It Fate, Call It Karma
+Call Me Back
+Chances
+Clear Skies
+Dancing on a Moonbeam
+Dine N'Dash
+Encore
+Entering
+Eternal Summer
+Evening Sun
+Falling out of Love
+Fast and Furious
+Favorite Son
+Fear of Sleep
+Going to Babble On
+Happy Birthday Julian
+Happy Ending
+I Never Needed Anybody
+Into the Music
+Irrepressible Hype
+Laying Down Foundations, Creating a Blueprint
+Leaving Stage
+Liar's Remorse
+Life Is Simple in the Moonlight
+Lonely in the Future
+Machu Picchu|Machu Piccu
+Metabolism
+Mordern Age
+Never Needed Anybody
+New Song
+Not the Same Anymore
+Obstinate
+On the Other Side
+Partners in Crime
+Psycho Shit
+Razorblade
+Sagganuts|Sagganuts (Run Run Run)|Saggauts
+Salvation of Rock 'n' Roll
+Showered by Awards
+Slow Animals
+Smooth Strokes
+Soho Shuffle
+Tap Out
+The Fruits of Conquest
+Two Kinds of Happiness
+Tyrants of the Mellow Moon
+Unstoppable Momentum
+Untitled
+Untouchable Mystique
+Why Are Sundays So Depressing
+World Is Waiting (Conclusion)|World Is Waiting
+Yellow Room

@@ -1,0 +1,118 @@
+prompt: Name a past or present member of Journey, Toto, Foreigner or Boston.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Steve Lukather|Steve Luthaker|Steven Lee Lukather|Steve Lukather & Friends
+Jason Bonham
+Steve Perry|Stephen Ray Perry
+Randy Jackson|Randy "Love Man" Jackson|Randall Darius Jackson|Randy D. Jackson|Randall Jackson|Randall Darnell Jackson
+Simon Phillips
+Steve Porcaro|Steven M. Porcaro|Steven Porcaro|Steven Maxwell Porcaro
+Jeff Porcaro|Jeffrey Porcaro|Jeffrey Thomas Porcaro
+[2]
+Lou Gramm|GRAMMATICO LOUIS A (ANDREW)|L. Gramm|Louis Andrew Grammatico
+Bobby Kimball|Robert T Kimball|Robert Toteaux|Bobby
+David Paich|David Paitch|David F. Paich|David Frank Paich
+Joseph Williams|Jospeh Williams|Joseph Stanley Williams
+Neal Schon|Neil Schon|N. Schon|Neal Joseph Schon
+Ian McDonald|Ian Richard McDonald
+Jeff Scott Soto
+Narada Michael Walden|Narada|Michael Walden
+Brad Delp|Bradley Delp|Bradley E. Delp
+Mike Porcaro|Michael Porcaro
+Greg Phillinganes|Gregory Arthur Phillinganes|Greg Phillingames|G. Phillinganes
+[3]
+Mick Jones|Michael Leslie Jones|Micky Jones|Mick Jones (USA)|M. Jones|Michael Jones|Mick Leslie Jones
+Tom Scholz
+David Hungate
+Arnel Pineda
+Gregg Rolie|G. Rolie
+James Newton Howard|James Newton Howard & Friends|Howard|Newton|James Newtown Howard|James Newton|James Howard|Newton Howard
+Steve Smith|Steven Bruce Smith|Steven Smith
+Michael Sweet|Michael Harrison Sweet
+Deen Castronovo
+Jonathan Cain|Jonathan Caine|Jonathan Leonard Friga
+Sib Hashian|John Thomas Hashian
+Brian Tichy|Brian Thomas Tichy
+Rick Wills|Richard William Wills
+Jeff Pilson
+Scott Page
+Chuck Garric|Charles August Garric
+Dennis Elliott|Dennis Leslie Elliott
+Keith Carlock
+Kelly Hansen|Kelly Hanson|Kelly Hanson (Hurricane)
+Steve Augeri|Steve Auger
+Jean-Michel Byron|Byron
+Al Greenwood|Alan R. Greenwood
+[5]
+Aynsley Dunbar|Aynsley Thomas Dunbar
+[4]
+Alessandro Esseno
+Amy Keys|Amy E. Keys|Amy Elizabeth Keys
+Anthony Cosmo
+Barry Goudreau
+Bruce Turgon
+Bruce Watson
+Buddy Hyatt
+Chas West|Chaz West
+Chris Frazier
+Chris Trujillo
+David Santos|Dave Santos
+Denny Carmassi|Dennis J. Carmassi
+Denny Dias|Dennis Dias
+Dominique Xavier Taplin|DominiqueXavier
+Donna McDaniel|Donna Mc Daniel
+Fergie Frederiksen
+Fran Cosmo
+Fran Sheehan
+Fred White|Frederick C. White|Freddie White
+Gary Pihl
+George Tickner|George Tyndall Tickner
+Gregg Bissonette|Greg Bissonette|Gregg Bissonnette
+Jacci McGhee
+Jason Sutter
+Jeff Babko
+Jeff Jacobs
+Jeff Neal
+Jenny Douglas-Foote|Jenny McRae|Jenny Douglas
+Jim Masdea
+Joel Hoekstra|Joel David Hoekstra
+John James
+John "JJ" Jessel
+Johnny Edwards
+Jon Farriss|Jonathan James Farriss|Jon Farris
+Jon Smith
+Jory Eve|Jory Eve Steinberg|Jory Steinberg
+Keith Landry
+Kimberley Dahme
+Leland Sklar|Leland Bruce Sklar|Lee Sklar
+Lenny Castro|Lennie Castro|Leonard Castro
+Luis Conte|Louis Conte|Luis Cristobal Conte
+Luis Maldonado|Luis Carlos Maldonado
+Mabvuto Carpenter
+Mark Schulman
+Michael Bluestein
+Mike Baird|Michael Gary Baird
+Nathan East|Nathan Harrell East
+Omar Hakim
+Paul Mirkovich
+Paulette Brown|Paulette K. Brown
+Prairie Prince|Charles Lempriere Prince Jr.|Prarie Prince
+Ralf Rickert
+Ricky Lawson|Richard David Lawson
+Robert Fleischman
+Robert Searight|Robert "Sput" Searight
+Ross Valory|Ross Lamont Valory
+Shannon Forrest
+Shem von Schroeck
+Sofia Bender
+Stevie Roseman|Steve Roseman|Stevie Keys Roseman
+Timothy B. Schmit|Timothy B. Schmitt|Timothy Bruce Schmit
+Tom Gimbel|Thomas Ellis Gimbel|Thom Gimbel
+Tom Kelly|Thomas Kelly|Thomas F. Kelly
+Tommy DeCarlo
+Tony Spinner
+Travis Thibodaux
+Warren Ham|Warren Hamm|Warren lee Ham

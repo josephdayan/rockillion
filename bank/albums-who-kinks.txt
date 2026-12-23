@@ -1,0 +1,351 @@
+prompt: Name an album by the Who or the Kinks.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+My Generation|My Generation Box|My Generation - The Very Best of The Who
+Tommy|Tommy (disc 2)|Tommy: Live at the Royal Albert Hall|Tommy: Original Broadway Cast Recording
+Who's Next|Who's Next 50th Anniversary
+A Quick One
+The Who Sell Out
+Quadrophenia|Quadrophenia: Live in London
+[2]
+Live at Leeds
+Who Are You|Who Are You / The Kids Are Alright
+Kinda Kinks
+Endless Wire|Endlesswire
+Face Dances
+It's Hard
+The Who by Numbers
+Arthur|Arthur (or The Decline and Fall of the British Empire)
+Kinks|You Really Got Me|Anthology of Recorded Events, Volume One|The Kinks|Anthology of Recorded Events|Kinks / Kinda Kinks|Kinks (You Really Got Me) / Kinda Kinks|The Kinks: A 60th Anniversary Sampler|You Really Got Me (Best)|You Really Got Me: The Best of The Kinks 1964-1967|You Really Got Me: The Very Best of The Kinks
+Something Else by The Kinks
+The Kinks Are the Village Green Preservation Society
+Face to Face
+[3]
+Lola Versus Powerman and the Moneygoround, Part One|Lola Versus Powerman and the Moneygoround|Lola Versus Powerman and the Moneygoround, Part One / Percy
+Muswell Hillbillies|Muswell Hillbillies / Everybody's in Showbiz - Everybody's a Star
+The Kink Kontroversy
+Everybody's in Show-Biz
+Give the People What They Want
+Low Budget
+Phobia
+State of Confusion
+Misfits
+Odds & Sods
+Schoolboys in Disgrace
+Sleepwalker
+WHO|WHO (Deluxe & Live At Kingston)|The Who
+Word of Mouth
+Meaty Beaty Big and Bouncy
+Preservation Act 1
+Soap Opera
+Think Visual
+UK Jive
+Who's Last|Who's Lost
+BBC Sessions
+Join Together
+Kinkdom
+Kinks-Size
+Magic Bus: The Who on Tour|Magic Bus|Magic Bus / My Generation
+Live at the Isle of Wight Festival 1970
+The Kids Are Alright
+One for the Road
+Then and Now
+Thirty Years of Maximum R&B
+[5]
+Preservation Act 2
+[4]
+1996 "Quadrophenia" World Tour
+20 Golden Greats
+20 Rock Shots: 1964-1967|20 Rock Shots
+2007: Rotterdam, NL 05.06.07|2007
+20th Anniversary Box Set
+20th Anniversary Edition: A Compleat Collection|20th Anniversary Edition
+20th Century Masters: The Millennium Collection: The Best of The Who|20th Century Masters
+25 Years: The Ultimate Collection|25 Years
+30th Anniversary Sampler
+40th Anniversary SACD Sampler
+60s Classics
+'64-'74 / The Best of the Last Ten Years|'64-'74
+70s Classics
+A Birthday Bash at MSG
+A Compleat Collection
+A Portrait of The Kinks
+A Quick Live One
+A Quick One (Happy Jack) / The Who Sell Out|A Quick One (Happy Jack)
+All Day and All of the Night
+All the Hits ... and More|All the Hits
+Alternate Rarities
+Amazing Journey: The Story of the Who|Amazing Journey
+Another Great Lost Kinks Album
+Aquarius and Orpheum
+Artificial Light
+Audiobiography
+Back at the Fillmore|Back at the Fillmore (New York broadcast 1969)
+Back to the Who 51: Oberhausen 09-10-2016|Back to the Who 51
+Backtrack Fourteen: The Ox|Backtrack Fourteen
+Backtrackin'|Backtrackin', Volume One|Backtrackin', Volume Two
+BBC Sessions 1964 → 1977
+BBC Sessions 1967-1968
+Best Of|The Best Of
+Best of The Kinks: 1964-65|The Best of The Kinks 1964-1965|Best of The Kinks
+Best of The Kinks 1966-67
+Best of the Sixties
+Borders Compilation
+Bridge School Benefit XIII, 10
+Broadcast Archives: Rare Radio Transmissions From the 1960s & 1970s|Broadcast Archives
+Candy from Mr. Dandy
+Cardiff 10.06.04
+Castle Masters Collection
+Celluloid Heroes: The Kinks' Greatest|Celluloid Heroes
+Chart Toppers
+Classics: The Best of The Kinks|Classics
+Closer to Queen Mary
+CNE Stadium Toronto 6/23/89
+Cobo Hall, Detroit MI
+Colorful Fruit
+Come Dancing With The Kinks: The Best of The Kinks 1977-1986|Come Dancing With The Kinks
+Dangerous
+Danish Treat
+Dave Davies Hits
+Death of a Clown: 20 Greatest Hits|Death of a Clown
+Dedicated Kinks
+Did Ya
+Die ersten 20 Chart-Hits
+Direct Hits
+Down All The Days|Down All The Days (Till 1992)
+Drivin'
+Dublin, Eire 08.07.06
+Essential
+Eternal Mods
+Exciting The Who
+Fab Forty: The Singles Collection 1964-1970|Fab Forty
+Federal Capital Paranoia Blues
+Fillmore East
+First Singles Box
+Fresno, CA 02.25.07
+From Lifehouse to Leeds
+From the Soundtrack of the Film 'Percy'
+God's Children
+Gold: Greatest Hits|Gold
+Golden Hour of The Kinks|Golden Hour of The Kinks, Vol. 2|A Golden Hour of The Kinks
+Golden Stars International
+Got Love If You Want It
+Greatest Hits
+Greatest Hits 1970-1986
+Greatest Hits: Includes 6 Mod Anthems
+Greatest Hits Live
+Greatest Hits: The Kinks Are Well Respected Men
+Greatest Hits, Volume One
+Greatest Hits, Volume Two
+Gutter Punks at a Warehouse
+High Numbered|High Numbered (More BBC and TV Sessions 1965-1970)
+Hit Singles
+Hit the Road
+Holiday
+Hooligans
+Houston 11/20/75
+Hyde Park U.K. 02.07.06
+ICON
+Icon 2
+I'm a Boy
+In Koncert 1965
+Instant Party: The Complete UK & US Singles Collection|Instant Party
+Isle of Wight 12·06·04
+It's Face Demos
+It's The Kinks
+Kink-Size Kollektion · The Very Best Of The Kinks
+Kinks Best: You Really Got Me|Kinks Best
+Kinks Greatest Hits|The Kinks Greatest Hits!
+Kinks Kollekted: Complete History 1964-1994|Kinks Kollekted
+Kinks-Size Kinkdom
+Kinksize Hits
+Kinksize Session
+Kollectables
+Kovers
+Kwack Kinks
+Kwyet Kinks
+Largo 1973
+Last Stand With Keith Moon
+Lifehouse Live
+Live
+Live & Alive
+Live at Charlton 1974
+Live at CNE Stadium Toronto, Ontario 9 October 1982
+Live at Eden Project 25/07/2023
+Live at Hull 1970
+Live at Kelvin Hall
+Live at Shea Stadium 1982
+Live at Tanglewood, 1970
+Live at The Fillmore East 1968
+Live at the Isle of Wight 2004 Festival
+Live at the Oval 1971
+Live at the Royal Albert Hall
+Live > Birmingham 07-06-04
+Live Collector's Item
+Live From Toronto
+Live in Amsterdam
+Live in Boston
+Live in Hyde Park
+Live in London 1973/1977
+Live in San Francisco 1969
+Live in Texas '75
+Live: Irvine 2002
+Live: Las Vegas Nevada
+Live Maple Leaf Gardens
+Live USA
+Live Washington DC 1973
+Lo mejor de The Who
+Lola
+London 22·03·04
+London 24·03·04
+London 25·03·04
+London 29·03·04
+Lost & Found|Lost & Found (1986-89)
+Loud Vibration Land: Amsterdam Broadcast, 1969|Loud Vibration Land
+Lyon, FR - 17.07.06|Lyon, FR
+Maximum Acoustic
+Maximum As & Bs
+Melbourne 31.07.04
+Mister Pleasant
+Mountain View, California July 3, 2002
+MSG 9/14/79
+Music Must Change: The Pete Townshend Demos for the Who Are You Album|Music Must Change
+New York, NY 09.18.06
+New York, NY 09.19.06
+Next Sessions
+Number Two
+Opus Collection
+"Percy"|"Percy" / The Album That Never Was
+Phases
+Picture Book|Picture Book, Volume 1
+Pinball Wizard: The Collection|Pinball Wizard
+Pop History, Vol. 4|Pop History
+Preservation: A Play in Two Acts|Preservation
+Pure Rock Theatre
+Radio Sessions 1965
+Rainbow Theatre 77
+Rare Anthology, Volume Two|Rare Anthology
+Rare Collection, Vol. 2|Rare Collection
+Rarities 1966-1972, Vol. I / Rarities 1970-1973, Vol. II|2 For 1, Back 2 Back: Rarities Volumes I & II|Back 2 Back, 2 For 1: Rarities Volumes I & II
+Rarities, Volume 1: "1966-1968"|Rarities|Rarities, Volume 2: "1970-1973"
+RCA Years
+Ready Steady Who
+Ready Steady Who Three
+Ready Steady Who Two
+Recollections: 14 Classic Hits|Recollections
+Remembers The High Numbers
+Rock & Roll
+San Francisco 1971
+Schoolboys on Stage
+"See Me, Feel Me"
+Single Hits 1964-1970
+Sings My Generation / Sell Out|Sings My Generation
+Sleep on the Beach
+Soap Opera in Concert
+Soap Opera Tour 1975
+Soccer Rock
+Sparks on the Bay
+Spotlight on The Kinks|Spotlight on The Kinks, Vol. 2
+Substitute
+Summer
+Sunny Afternoon|Sunny Afternoon: The Very Best Of
+Superman
+Sydney 28·07·04
+Tales From The Who
+Tanglewood 1970
+The 1969 Soundboard Tapes, Volume 1|The 1969 Soundboard Tapes
+The 25 Best Songs
+The Anthology 1964-1971
+The Best and Kollektable Kinks
+The Best of Kinks 1964-1971
+The Best of The Kinks 1964-1970
+The Best of the Who
+The Broadcast Collection 1965-1975
+The ★ Collection
+The Complete Amsterdam 1969|1969-09-29: Concertgebouw, Amsterdam, The Netherlands
+The Complete Collection
+The Complete Singles Collection 1964-1970
+The Days EP
+The Definitive Collection
+The Early Years
+The EP Collection|The EP Collection, Vol. Two
+The EP Collection 2
+The Essential Kinks
+The Fall 1969 Soundboard Tapes, Vol. 1 - State University of N.Y.|The Fall 1969 Soundboard Tapes|The Fall 1969 Soundboard Tapes, Vol. 2 - Capitol Theater
+The File Series: The Kinks|The File Series
+The Gold Collection
+The Great Lost Kinks Album|The Great Lost Kinks Album / Album That Never Was
+The Journey, Part 2|The Journey|The Journey, Part 3
+The King Biscuit Flower Hour Presents: The Kinks|The King Biscuit Flower Hour Presents
+The Kink Kronikles
+The Kinks Are Well Respected Men
+The Kinks at the BBC
+The Kinks Collection|The Kinks Collection, Volume 1|The Kinks Collection, Volume 2
+The Kinks in Mono
+The Kinks Remastered|60 Rock Shots: 1964-1967
+The Kinks Story|The Kinks Story, Volume 1 · 1964-1966
+The Marble Arch Years
+The Mono Collection
+The Origins
+The Pye Album Collection
+The Pye History of British Pop Music: The Kinks|The Pye History of British Pop Music|The Pye History of British Pop Music: The Kinks, Vol. 2
+The Reaction Singles
+The Road
+The Singles
+The Singles Collected 1964-68
+The Singles Collection|The Singles Collection / Waterloo Sunset
+The Songs We Sang for Auntie: BBC Sessions Outtakes 1964 → 1994|The Songs We Sang for Auntie
+The Story of The Kinks
+The Story of The Who
+The Studio Albums
+The Track Record Singles 67-73
+The Ultimate Collection
+The Very Best Of
+The Very Best of The Kinks|The Very Best of The Kinks: Diamond Star Collection
+The Who 2006: Philadelphia, PA 11.25.06|The Who 2006
+The Who at Kilburn
+The Who at Live Aid|The Who at Live Aid (live at Wembley Stadium, 13th July 1985)
+The Who Collection
+The Who Hits 50!|The Who Hits 50: 04-15-2015 Tampa|The Who Hits 50: 2016-05-17 Portland
+The Who Live: The Blues to the Bush 1999|The Who Live
+The Who, The Bee Gees, Joe Cocker, Procol Harum
+The Who With Orchestra: Live at Wembley|The Who With Orchestra
+The Young Vic Rehearsals
+Thirty Years of Maximum R&B Live
+This Is My Generation
+This Strange Effect
+Tired of Waiting for You
+To the Bone
+Tommy and Quadrophenia Live With Special Guests
+Tommy Live
+Tommy's Generation
+Top of the Rocks
+Transmission Impossible
+Two Originals
+Two's Missing
+View From a Backstage Pass
+Waterloo Sunset|Waterloo Sunset: The Very Best of The Kinks & Ray Davies
+Waterloo Sunset '94 EP
+Well Respected Kinks
+Who Put the Boot in 1976|Who Put the Boot in 1976 (live at Swansea City Football Ground)
+Who's Back
+Who's Best Kept Secrets
+Who's Better, Who's Best
+Who's Breakthroughs
+Who's Greatest Hits
+Who's Missing|Who's Missing / Two's Missing
+Who's on First?
+Who's on Repeat, Who Knew?
+Who's on Stage
+Who's Zoo
+Wild Collection
+Winter Time Trip|Winter Time Trip (1969)
+Wire & Glass: Six Songs From a Mini-Opera|Wire & Glass
+Won't Get Fooled Again
+Woodstock 1969|Starring The Who! Woodstock Festival - August 17, 1969
+Woodstock Festival 1969: The Full Broadcast|Woodstock Festival 1969
+Yesteryear Series
+Young Vic Blues

@@ -1,0 +1,217 @@
+prompt: Name an album by Fleetwood Mac or the Eagles.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Rumours|Rumours [35th Anniversary Edition]
+Hotel California|Hotel California (40th Anniversary Expanded Edition)|Hotel California (Live)|Hotel California / The Long Run
+Their Greatest Hits 1971-1975|Eagles - Their Greatest Hits 1971-1975
+Eagles|Eagles / On the Border|Eagles / One of These Nights|The Eagles / Desperado|The Eagles
+One of These Nights
+Fleetwood Mac|Fleetwood Mac (live)|Fleetwood Mac / Rumours|Fleetwood Mac / Rumours - 2 On 1 Original Albums|Fleetwood Mac: 1969 to 1974
+[2]
+On the Border
+The Long Run
+Desperado|Desperado / Hotel California / The Long Run
+Long Road Out of Eden
+Tusk|Tusk (Deluxe Edition)
+Tango in the Night|Tango En La Noche
+Mr. Wonderful
+Then Play On|They Play On
+Mirage
+Penguin
+Behind the Mask
+Mystery to Me
+[3]
+Time
+Bare Trees
+Future Games
+Heroes Are Hard to Find
+Say You Will
+Hell Freezes Over|Hell Freezes Over - the Second Night -
+Eagles Live
+Greatest Hits, Volume 2|Greatest Hits, Vol.2|Eagles Greatest Hits, Volume 2
+The Dance
+English Rose
+Greatest Hits
+Live
+Selected Works 1972-1999
+The Very Best Of / The Complete Greatest Hits|The Very Best Of
+The Very Best of the Eagles
+Extended Play
+50 Years - Don't Stop|50 Years
+The Very Best of Fleetwood Mac
+25 Years: The Chain|25 Years
+Farewell I Tour: Live From Melbourne|Farewell I Tour|Farewell Tour I
+Live in Boston|Live in Boston, Volume One|Live In Boston - Volume One - Remastered|Boston - Volume One|Live in Boston, Volume Three|Boston - Volume Three|Live In Boston - Volume Three - Remastered|Live in Boston, Volume Two|Boston - Volume Two|Live In Boston - Volume Two - Remastered
+Black Magic Woman|Black Magic Woman: The Best of Fleetwood Mac
+Falling Star
+Live at the BBC
+Next Stop: Main Road|Next Stop
+Peter Green's Fleetwood Mac
+The Best of Eagles
+The Kings of Hollywood: California Broadcast 1980|The Kings of Hollywood
+The Pious Bird of Good Omen
+Albatross|Albatross / Jigsaw Puzzle Blues / Merry Go Round / Hellhound on My Trail
+[5]
+Kiln House
+[4]
+14 Greatest Hits of Eagles
+1972: Oklahoma City, OK, USA|1972
+[1975.10.17] KBFH Broadcast
+2 Originals of Fleetwood Mac
+A Night at the Marquee
+A Night to Remember|A Night to Remember (live)
+Acoustic the Eagles & James Taylor
+Aladdin Center, Las Vegas, August 25th, 1977
+Albatross But Not Around My Neck
+Alive
+Alternate Live
+Alternate Mirage
+BBC Sessions 1968-69
+Before the Beginning: 1968-1970 Live & Demo Sessions|Before the Beginning|Before the Beginning: Live at Fillmore West 1970
+Best Ballads
+Best of 1969-1974
+Best Selection
+Black Magic: The Best of the Early Years|Black Magic
+Bleeding Heart
+Blues Jam at Chess|Fleetwood Mac in Chicago|In Chicago
+Blues Jam in Chicago, Volume One|Blues Jam in Chicago|Blues Jam in Chicago, Volume Two
+Bonus - 3 Brand New Songs|Bonus
+Boston Blues
+Capitol Theatre Passaic, New Jersey, May 3rd, 1975
+Carry On|Carry On (live Sausalito '74)
+Chalk Farm Blues|Chalk Farm Blues (London Broadcast 1970)
+Collection|The Collection
+Collection Gold
+Crazy About the Blues
+Current Versions of Eagles Singles
+Dark Desert Highways: The Legendary Broadcasts|Dark Desert Highways
+Eagles Live in Lucca
+Earlybird: BBC 1973|Earlybird
+Extended & Remixed
+Fleetwood Mac 1975 to 1987
+Fleetwood Mac & Peter Green
+From The Forum 1982
+Get Freeze It
+Gold Dust Radio 1975-1988|Gold Dust Radio 1975-1988 (The Legendary Broadcasts)
+Good Day in Hell
+Gothenburg 1969
+Grand Collection
+Greatest Hits 1974-1987
+Greatest Hits 2014
+Greatest Hits Live
+Green Shadows
+Heartache Tonight
+Hey Baby
+History of the Eagles: The Story of an American Band|History of the Eagles
+Hits|Hits (live)
+In Concert
+In Concert 1982
+Into the Eighties
+Las Vegas 1977
+Leather and Lace Live
+Legacy
+Life Becoming a Landslide: Passaic New Jersey Broadcast 1975|Life Becoming a Landslide
+Life in the Fast Lane
+Like Crying: The Songs of Danny Kirwan|Like Crying
+Like It This Way
+Live 1975
+Live & Others
+Live at BBC, London, January 1970
+Live at Lucca Summer Festival
+Live at Oklahoma City
+Live at the Forum '76
+Live at The Marquee
+Live at The Record Plant in Los Angeles 19th September 1974
+Live at the Summit, Houston 1976|At the Summit, Houston, 1976|Live, Houston Texas 1976
+Live From the Forum MMXVIII
+Live in Amsterdam 1969
+Live in California Mike Millard Tape
+Live in Helsinki|Live in Finland 1969
+Live in London 1968
+Live in New Orleans 1970
+Live New York 1994: Live Radio Broadcast|Live New York 1994
+Live... Rumours Tour, LA 1978
+Live... The Record Plant 1974
+Live USA
+Lives of Outlaw Men
+London Live '68|'68 Live|Fleetwood Mac In London
+Looking Back On
+Love That Burns: The Blues Years|Love That Burns
+Madison Blues
+Madison Blues Live
+Man of the World
+Men of the World: The Early Years|Men of the World
+Mirage Tour '82
+New Zealand Concert
+Nürburgring, Germany 1988|Nürburgring, Germany 1988 (live radio broadcast)
+Oh Well: Greatest Hits Live|Oh Well
+Opus Collection
+Original Album Classics
+Original Album Series
+Osaka 2011 First Night|Osaka 2011 First Night (live at Kyocera Dome)
+Over My Head in Nashville
+Perfect in Every Way
+Preaching the Blues
+Rarities
+Rattlesnake Shake
+Retro Gold
+Rock Legend
+Rockin' Roots Of The Eagles
+Roots: Live in Concert|Roots
+Rumours Live
+Rumours Outtakes
+Second Hand TV News|Second Hand TV News (live)
+Selections From 25 Years: The Chain|The Chain (Selections From 25 Years)|Selections From 25 Years
+Selections From Live in Boston - Volume 1|Selections From Live in Boston|Selections From Live in Boston - Volume 2
+Seven Bridges Road
+Show-Biz Blues: 1968 to 1970, Volume 2|Showbiz Blues 1968-1970|Show-Biz Blues
+Shrine '69
+Singles & B-Sides
+Soul Pole, Vol. 3|Soul Pole
+Take It to the Summit|Take It to the Summit (Houston, TX 16th Nov '76)
+The Alternate Collection
+The Alternate Fleetwood Mac
+The Alternate Rumours
+The Alternate Tango in the Night
+The Alternate Tusk
+The Best of Fleetwood Mac
+The Best of Peter Green's Fleetwood Mac
+The Best of the Original Fleetwood Mac
+The Blues Collection
+The Blues Years
+The Boston Box|Boston
+The Complete Blue Horizon Sessions: 1967-1969|The Complete Blue Horizon Sessions
+The Complete Warehouse Tapes 1970
+The Dream
+The Eagle Has Landed|The Eagle Has Landed, Vol. I|The Eagle Has Landed, Volume II
+The Eagles Live Unplugged 1994, Vol. 2|The Eagles Live Unplugged 1994
+The Early Years
+The Essential Fleetwood Mac
+The Frisco Kids|The Frisco Kids (the complete sixteen track broadcast)
+The Hits of Fleetwood Mac
+The Last Goodbye
+The Legend of Eagles
+The Lost Broadcasts
+The Magic Collection: Hits of the Eagles|The Magic Collection
+The Millennium Concert
+The Original Fleetwood Mac
+The Shape I'm In|The Shape I'm In (live 1972)
+The Studio Albums 1972-1979
+The Vaudeville Years: 1968 to 1970|The Vaudeville Years
+The Very Best
+The Vintage Years Live
+The Warehouse Tapes
+Their Greatest Hits, Volumes 1 & 2|Greatest Hits, Volumes 1 & 2
+Their Very Best Through the Years
+To the Limit: The Essential Collection|To the Limit
+Transmission Impossible|Transmission Impossible - Legendary Broadcasts From the 1970s-1990s
+Trilogy
+Ultimate Greatest Hits
+Unplugged 1994|Unplugged 1994: The Second Night
+Vintage Mac
+Vintage Years
+Wasted Time|Wasted Time (Minneapolis 25-02-1995)
+Who's the New Girl?

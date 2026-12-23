@@ -1,0 +1,522 @@
+prompt: Name a song by Simon & Garfunkel or Paul Simon.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Mrs. Robinson|Mrs. Robinson (Dick Cavett Show)
+50 Ways to Leave Your Lover
+The Sound of Silence|The Sounds of Silence|Sound of Silence|Sounds of Silence
+Bridge Over Troubled Water|Bridge Over Trouble Water|Bridge Over Troubled Waters
+The Boxer|The Boxer (Ausschnitt)|Πυγμάχος (Boxer)|Πυγμάχος
+You Can Call Me Al|You Can Call Me All|You Can Call Me Al (Groove Armada dub Redemption)|You Can Call Me Al (Music Videos)
+Scarborough Fair|Scarborough Fayre
+[2]
+Homeward Bound
+Graceland
+For Emily, Whenever I May Find Her|For Emily, Wherever I May Find Her|For Emily, Where Ever I May Find Her
+At the Zoo
+I Am a Rock|I Am Rock
+America
+Still Crazy After All These Years|Still Crazy After All This Years
+A Hazy Shade of Winter|A Hazy Shade Winter|Hazy Shade of Winter
+Late in the Evening
+The 59th Street Bridge Song (Feelin' Groovy)|The 59th Street Bridge Song|59th Street Bridge Song|The 59th Bridge Street Song (Feelin' Groovy)|The 59th Bridge Street Song
+A Poem on the Underground Wall
+Cecilia
+Diamonds on the Soles of Her Shoes|Diamonds on the Soles of Her Shoes (Music Videos)
+The Boy in the Bubble|Boy in the Bubble|The Boy in the Bubble (Music Videos)
+The Dangling Conversation
+Kodachrome
+Me and Julio Down by the Schoolyard|Me and Julio Down by the School Yard|Me and Julio Down by the Schooll Yard
+Anji
+Punky's Dilemma
+Bye Bye Love
+Song for the Asking
+My Little Town
+Blessed
+Mother and Child Reunion|Mother and Chile Reunion
+[3]
+A Most Peculiar Man|The Most Peculiar Man
+Benedictus
+Richard Cory
+Homeless
+Old Friends
+Overs
+April Come She Will
+Fakin' It
+Sparrow
+Father and Daughter
+Kathy's Song
+Leaves That Are Green|The Leaves That Are Green
+So Long, Frank Lloyd Wright
+Wednesday Morning, 3 A.M.
+Why Don't You Write Me
+You Don't Know Where Your Interest Lies
+Something So Right
+Born at the Right Time
+The Coast|The Coast (Breakdown)|The Coast (Encore)|The Coast (False Start)|The Coast (work-in-progress)
+Under African Skies
+Slip Slidin' Away|Slip Sliding Away
+Cloudy|Cloudly
+The Obvious Child|Obvious Child
+He Was My Brother|He Is My Brother
+I Know What I Know
+That Was Your Mother
+The Afterlife
+American Tune
+Gone at Last
+The Only Living Boy in New York
+Loves Me Like a Rock|Love Me Like a Rock|Loves Me Lke a Rock
+A Church Is Burning|The Church Is Burning|Church Is Burning
+Gumboots|Gumboot
+Red Rubber Ball
+Rewrite
+So Beautiful or So What
+The Cool, Cool River
+You're the One
+The Late Great Johnny Ace
+Bleecker Street|Bleaker Street|Bleeker Street
+Bookends Theme
+Duncan
+Baby Driver
+Dazzling Blue
+El Condor Pasa|El cóndor pasa (If I Could)
+Hurricane Eye
+Keep the Customer Satisfied|Keep the Customer Statisfied
+Last Night I Had the Strangest Dream
+Patterns
+Play Me a Sad Song
+The Big Bright Green Pleasure Machine
+Crazy Love, Vol. II|Crazy Love, Vol. Il
+Darling Lorraine|Daling Lorraine
+Flowers Never Bend With the Rainfall
+Old
+That's Where I Belong
+Train in the Distance
+Wake Up Little Susie
+Go Tell It on the Mountain
+Knockin' on Heaven's Door
+[5]
+Hearts and Bones|Heart and Bones
+[4]
+A Chance in a Million
+A Charmed Life
+A Different Kind of Love
+A Different Perspective
+A Good Foundation for Love
+A Heart in New York
+A Hole in the Ground
+A Mile Out of Memphis
+A Simple Desultory Philippic
+A Soldier and a Song (Light Your Way)|A Soldier and a Song
+Ace in the Hole
+Adios Hermanos
+All Around the World or the Myth of Fingerprints
+All Because of You
+All Through the Night
+Allergies
+Amazing Grace
+Amulet
+An Angel Cries
+Anna Belle
+Another Galaxy
+Armistice Day
+Baby Talk
+Back Seat Driver
+Bad Dream
+Bad News Feeling
+Barbara Ann
+Barbriallen
+Barney Rachabane
+Be-Bob-A-Lula
+Be-Bop-A-Lula
+Beach Blanket Baby
+Beat Love|Beat Love (Harmony)
+Beautiful
+Bees on Parade
+Bernadette
+Bigger and Better Things
+Biko
+Black Slacks
+Blues Run the Game
+Bookends
+Born in Puerto Rico
+Born to Run
+Bring Him Back Home
+California Girls
+Can I Forgive Him
+Can't Help but Wonder Where I'm Bound
+Can't Run But
+Cards of Love
+Carlos & Yolanda
+Carlos Dominguez
+Carmen
+Carolina on My Mind
+Cars Are Cars
+Chimes
+Christmas in the Mountains
+Citizen of the Planet
+Clip From Paul Simon Graceland: The African Concert
+Clip From Yankee Stadium Tribute to Joe DiMaggio
+Club Culture: Under the Covers, Part 10
+Comfort and Joy
+Comme si' bella
+Comparing Notes
+Congratulations
+Cool Papa Bell
+Crazy Love
+Crazy Love Vol. 2
+Crazy Love Vol.2
+Crazy Love, Volume II
+Cry Little Boy Cry
+Cuba Si - Nixon No
+Dance to a Dream
+Dancin' Wild|Dancing Wild
+Diamonds
+Diamonds Dub
+Diamonds on the Soles of Her Shoes - Drums
+Ding Dong
+Do You Think People Are Going to Like This?
+Don't Say Goodbye|(Pretty Baby) Don't Say Goodbye
+Dream Alone
+Dream Alone, Pt. 1
+Dream Alone, Pt. 2
+Dreams Can Come True
+DVD
+Educated Fool
+El Coqui
+El Malecon
+Encore: Bridge Over Troubled Water *
+Encore: Loves Me Like a Rock
+Encore: The Boxer
+Ending
+Esmeralda's Dream
+Every Girl
+Every Night When I Turn Out the Light
+Everything About It Is a Love Song
+Everything Put Together Falls Apart
+Express Train
+Fast Car
+Feelin' Groovy
+Feuilles-O
+Feuilles-Oh
+Fifty Ways to Leave Your Lover
+Fightin' Mad
+Flame
+For Emily
+Forgive Me
+Fortune Teller Cookies
+Frame Without a Picture
+Funny Little Girl
+Further to Fly
+Get Up and Do the Wobble
+Getting Ready for Christmas Day
+"Getting Ready For Christmas Day" Music Video
+Glory Days
+God Bless the Absentee
+Going to the Zoo
+Gospel Ship
+Green Turn to Brown
+Groundhog
+Guarda Satisfecho a Tu Cliente (Keep the Customer Satisfied)|Guarda Satisfecho a Tu Cliente
+Guitar Piece 3
+Gumboots/ Whispering Bells
+Handball Game
+Harry Bellafonte
+Have a Good Time
+Haven't You Hurt Me Enough
+Hello My Baby
+Helpless
+Here Comes the Sun
+Hey Mrs. Robinson
+Hey Schoolgirl
+Hiding in the Chapel
+Hobo's Blues
+Horace and Pete
+How Can You Live in the Northeast?
+How the Heart Approaches What It Yearns
+How We Begin To Remember
+H.R. Pufnstuf
+Hugh Masekela
+I Begin to Think Again of You
+I Begin (To Think of You)|I Begin
+I Do It for Your Love
+I Don't Believe
+I Don't Believe Them
+I Grew Up Last Night
+I Love You (Oh Yes I Do)|I Love You
+I Only Have Eyes for You
+I Walk the Line
+I Walk the Line/The Wanderer
+I Want to Know All About You
+I Want You in My Stocking
+I Wish I Weren't in Love
+I Wish You Could Be Here
+I'd Like to Be
+I'm Lonely
+I'm Lonesome
+Immediate Praise?
+In a Parade
+In Mayaguez
+In the Garden of Edie
+Insomniac's Lullaby
+Invisible
+It Means a Lot
+It Means a Lot to Them
+It's All in the Game
+Jamming
+Jesus Es Mi Senor
+Jesus Is the Answer
+Jinkel E Maweni
+Jonah
+Just a Boy
+Just a Kid
+Just to Be With You
+Killer Wants to Go to College
+Killer Wants to Go to College II
+King of Kings (Closing Credits)|King of Kings
+Late...
+Laurels
+Learn How to Fall
+Let Me Live in Your City (work-in-progress)|Let Me Live in Your City
+Let's Make Pictures
+Lighthouse Point
+Lighthouse Point #1
+Lighthouse Point #2
+Lightnin' Express|Lightning Express
+Like a Rat in a Maze
+Like a Rock
+Lisa
+Lives Well Lived, Series 3, #15, "Beyond the Sound of Silence"
+London Sessions
+Loneliness
+Long, Long Day
+Look at That
+Lookin' at You|Looking at You
+Looking for Love
+Love
+Love & Blessings
+Love and Hard Times
+Love Is Eternal Sacred Light
+Love Is Like a Braid
+Make a Wish
+Man With the Blues
+Manhunt
+Many Rivers to Cross
+Motorcycle
+My Only Defense
+My Professional Opinion
+Mystery Train, Wheels
+New Sensations
+New York Is My Home
+New York State of Mind
+Night Game
+Nkosi Sikelel' Iafrika
+N'Kosi Sikeleli Africa
+Nobody
+Noise
+North Wind
+Oh, Marion
+Old Friends/Bookends
+On the Side of a Hill
+Once Upon a Time There Was an Ocean
+One Lonely Boy
+One Man's Ceiling Is Another Man's Floor
+One Summer Night
+One Trick Pony
+One Way Love
+Only Love Can Break Your Heart
+Only One You
+Open Mic
+Opening Montage (America inst.)|Opening Montage
+Our Song
+Outrageous
+Papa Hobo
+Paranoia Blues
+Paul Introduces Band & Thank You
+Paul Introduces Graceland Band
+Paul on Folk Rock
+Paul Simon Introduces the Blues Project
+Paul Simon Introduces the Mamas and the Papas
+Paul Simon Live
+Paul Takes Requests
+Peace Like a River
+Peggy-O
+Pigs, Sheep and Wolves
+Please Me Forever
+Pledging My Love
+Pretty Boy Floyd
+Pretty Day
+Pretty Thing
+Pretty Words
+Private World
+Proof
+Proof of Love
+Puente Sobre Aguas Turbulentas (Bridge Over Troubled Water)|Puente Sobre Aguas Turbulentas
+Puerto Rican Day Parade
+Quality
+Questions for the Angels
+Quiet
+Ray Phiri
+Remember Me
+Rene and Georgette Magritte With Their Dog After the War
+Ring a Rock
+Rock and Roll Music|Rock and Roll Music (finale all artists)
+Rockabilly Music
+Rockabily Music
+Rock'n Roll Skaters Waltz
+Rose of Aberdeen
+Roving Gambler
+Roy Halee Goes to Work
+Run That Body Down
+Runaround Sue
+Sal's Last Song
+Santero
+Satin Summer Nights
+Save the Life of My Child
+Scarborough Fair/Canticle
+Señorita With a Necklace of Tears
+Setting a Tone of Hope
+Seven Psalms
+Sexual Healing (Ronson refix)|Sexual Healing
+She Moves On|She Moves Me
+Shelter of Your Arms (unreleased work-in-progress)|Shelter of Your Arms
+Shopliftin' Clothes|Shoplifting Clothes (unreleased)|Shoplifting Clothes
+Shy
+Silent Eyes
+Silent Night
+Silver Haired Daddy
+Silver Haired Daddy of Mine
+Sleepy Sleepy Baby
+Sleepy, Sleepy Baby #1
+Sleepy, Sleepy Baby #2
+"So Beautiful Or So What" Live Recording
+Soft Parachutes
+Some Folks' Lives Roll Easy
+Someday One Day
+Somewhere They Can't Find Me
+Song About the Moon
+Songs of America
+Soweto Blues
+Sparrow/Don't Cry Lady
+Spiral Highway
+Spirit Voices|Spirit Voices (work-in-progress)
+St. Judy's Comet
+Star Carol|The Star Carol
+Stimela
+Stranded in a Limousine
+Stranger to Stranger
+Street Angel
+Sunday Afternoon
+Sunday Morning With the Sensational Nightingales (poem)|Sunday Morning With the Sensational Nightingales
+Sure Don't Feel Like Love
+Surfer Girl
+Surfin' U.S.A.
+Surrender, Please Surrender
+Sweeney Sisters
+Take Me to the Mardi Gras
+Talk
+Teen Age Blue
+Teenage Fool
+Teenage Moron
+Teenager in Love|A Teenager in Love
+Tell It to Your Heart
+Ten Years
+Tenderness
+That Forever Kind of Love
+That Silver Haired Daddy of Mine
+That's How I Feel
+That's Me
+That's My Story
+That's Why God Made the Movies
+The 58th Bridge Song
+The 59th Bridge Song|The 59th Bridge Song (Feelin' Groovy)
+The 59th St Bridge Song (Feeling Groovy)|The 59th St Bridge Song
+The Beginning of the End
+The Blues
+The Breakup
+The Clock
+The Graduate: The Sound of Silence
+The Greatest Story Ever Told
+The Harder They Come
+The Harmony Game
+The House Carpenter Song (The Daemon Lover)|The House Carpenter Song
+The Lipstick on Your Collar
+The Lipstick on Your Lips
+The Lone Teen Ranger
+The Lord
+The Making Of So Beautiful Or So What
+The People in Th Story
+The People in the Story
+The Rhythm of the Saints
+The Riverbank
+The Roots of the Rhythm Remain
+The Rutles: Deleted Scene 2
+The Sacred Harp
+The Side of a Hill
+The Story of "Graceland"
+The Sun Is Burning
+The Teacher
+The Times They Are A-Changin'
+The Vampires
+The Wanderer
+The Wedding Waltz
+The Werewolf
+The Wobble
+Thelma
+Think Too Much|Think Too Much (a)|Think Too Much (b)
+This Is Real
+Tick Tock
+Time Is an Ocean
+Tom and Jerry Story
+Tom Wilson Rap
+Tony Hernandez
+Too Many Memories
+Township Jive
+Trail of Volcanoes
+Trailway Bus
+Trailways Bus
+True or False
+Two Hearts on a Chain
+Two Teenagers
+Um vento passou (Para Paul Simon)|Um vento passou
+(Uncle Simon's) Tia-Juana Blues|Tia-Juana Blues
+Unomathemba
+Up and Down the Stairs
+Vietnam
+Virgil
+Virgil & The Warden
+Voices of Old People
+Wahzinak's Duet
+Wahzinak's First Letter
+Wahzinak's Last Letter
+Wait
+Walk on the Wild Side
+Walk Tall
+Wartime Prayers
+Was a Sunny Day
+We Belong Together
+We've Got a Groovey Thing Goin'
+We've Got a Groovie Thing Goin'
+We've Got a Groovy Thing Goin'
+(What a) Wonderful World|Wonderful World
+When Numbers Get Serious
+When You Come Back to School
+While I Dream
+Whispering Bells
+Whoopi Goldberg
+Wild Flower
+Wildflower
+Wow Cha Cha Cha
+Wristband
+You Can Tell the World
+You Could Make a Killing
+You Don't Know
+You Fucked Up My Life
+Your Forgiveness
+(Your Love Keeps Lifting Me) Higher and Higher|Higher and Higher
+You're Kind
+You're Mine
+Zimbabwe
+サウンド・オブ・サイレンス

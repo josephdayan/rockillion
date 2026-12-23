@@ -1,0 +1,44 @@
+prompt: Name a past or present member of KISS, Van Halen or Mötley Crüe.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Edward Van Halen|Edward Lodewijk Van Halen|Eddie Van Halen
+Gene Simmons|Reginald van Helsing|Chaim Witz|Eugene Klein|The Demon
+David Lee Roth|DLR Band|Roth, David Lee|David Lee Rith|DLR Band (David Lee Roth)
+Paul Stanley|Stanley Harvey Eisen|P. Stanley|Stanley Bert Eisen|The Starchild
+Ace Frehley|Paul Daniel|Paul Frehley|Daniel Frehley|Ace Frehly|Frehley|The Spaceman|Spaceman|Space Ace|Ace Freley|Ace Frelhey|Ace Frheley|Paul Daniel Frehley
+Tommy Lee|Thomas Lee Bass
+Nikki Sixx|Frank Carlton Serafino Feranna, Jr.
+[2]
+Eric Carr|Paul Charles Caravello
+Tommy Thayer|Thomas Cunningham Thayer
+Eric Singer|Eric Doyle Mensinger|Eric Lee Singer
+Vince Neil|Vincent Neil Wharton
+Peter Criss|George Peter John Criscuola
+Bruce Kulick|Bruce Howard Kulick
+Sammy Hagar|Hagar, Sammy|Sammy Haggar|Samuel Roy Hagar
+Alex Van Halen
+Vinnie Vincent|Vincent John Cusano
+Mark St. John|Mark Leslie Norton
+Mick Mars|Robert Alan Deal
+[3]
+Wolfgang Van Halen|Wolfie Van Halen
+John 5|John5|John Lowery|John William Lowery|John Five
+Michael Anthony
+Gary Cherone|Gary Cerone
+Randy Castillo|Randolph Castillo
+Derek Sherinian|Derek Sherinan|Derek G. Sherinian|Derrick Sherinian
+Will Hunt|William Martin Hunt
+Josh Freese
+Samantha Maloney|Sam Maloney
+Morgan Rose
+Mark Stone
+Frank Zummo|Frank Charles Zummo|Frank Cynthia Zummo
+DJ Larceny
+Glen Sobel
+Motley Crew
+[5]
+John Corabi|John Corabi (Union)|John Nicholas Corabi
+[4]

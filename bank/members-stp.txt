@@ -1,0 +1,31 @@
+prompt: Name a past or present member of Stone Temple Pilots, Velvet Revolver, Creed or Nickelback.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Chester Bennington|Chester Charles Bennington|Chester Bennington of Linkin Park
+Slash|Saul Hudson
+Duff McKagan|Duff
+Chad Kroeger|Chad Kroger|Chad Robert Turton
+Scott Weiland|Scott Richard Weiland
+Matt Sorum
+Daniel Adair
+[2]
+Mark Tremonti|Mark Thomas Tremonti
+Scott Stapp|Anthony Scott Flippen
+Mike Kroeger|Michael Douglas Henry Kroeger
+Ryan Peake|Ryan Anthony Peake
+Brian Marshall
+Scott Phillips|Thomas Scott Phillips|Thomas Scott "Flip" Phillips|Flip Phillips
+Dean DeLeo
+Robert DeLeo|Robert Emile DeLeo|Robert De Leo
+Eric Kretz
+Jeff Gutt
+Ryan Vikedal|Ryan "Nik" Vikedal
+[3]
+Brandon Kroeger
+Mitch Guindon
+[5]
+Dave Kushner|David G. Kushner
+[4]

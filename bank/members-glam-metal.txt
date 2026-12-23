@@ -1,0 +1,73 @@
+prompt: Name a past or present member of Bon Jovi, Def Leppard, Poison or Skid Row.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Jon Bon Jovi|Jon Bon|John Francis Bongiovi, Jr.|J. Bon Jovi|John Bon Jovi|John Bongiovi|John Francis Bongiovi|J.B.
+Richie Sambora|Richard S. Sambora
+David Bryan|David Rashbaum|David Bryan Rashbaum
+Bret Michaels|Brett Michaels|Bret Michaels {Of Poison}|Bret Michael Sychak
+Sebastian Bach|Sebastian Bach & Friends|Sebastian Philip Bierk
+Tico Torres
+Alec John Such
+[2]
+Rick Allen|Richard John Cyril Allen
+Hugh McDonald|Hugh John McDonald|Hugh MacDonald|Huey McDonald
+Joe Elliott|Joseph Elliott|J. Elliott|Joseph Thomas Elliott, Jr.
+Vivian Campbell|Vivian Patrick Campbell
+Steve Clark|Stephen Clark|Stephen Maynard Clark|S. Clark
+Phil Collen|Philip Kenneth Collen
+Rick Savage|Richard Savage
+Richie Kotzen|Ritchie Kotzen|Richard Dale Kotzen Jr.
+Dave "The Snake" Sabo|David Michael Sabo
+ZP Theart
+Phil X|Phil Xenidis|Philip Eric Xenidis|Phil Theofilos Xenidis
+[3]
+C.C. DeVille|Bruce Anthony Johannesson
+Rikki Rockett|Richard Allan Ream
+Erik Grönwall|Pär Erik Magnus Grönwall
+Johnny Solinger|John Preston Solinger Jr.
+Keri Kelli|Kenneth Fear, Jr.|Kerri Kelli
+Rachel Bolan|James Richard Southworth
+Scotti Hill|Scott Lawrence Mulvehill
+Blues Saraceno
+Bobby Dall|Robert Harry Kuykendall
+Rob Affuso
+Tracii Guns|Tracy Richard Irving Ulrich|Tracii Richard Ulrich
+Tony Harnell|Tony Hansen|Antony Harnell
+Alex Grossi|Alexander Nicholas Grossi
+Matt Fallon
+Phil Varone
+Dave Gara|Davee G|Dave "Davee G" Gara
+Matt Smith
+Taime Downe|Taime Down (The Newlydeads/Faster Pussy Cat)
+John Shanks|John Matthew Shanks|Shanks John M
+Timothy DiDuro|Tim DiDuro|Timbo|Timothy M. DiDuro
+Eric Brittingham
+Charlie Mills
+[5]
+Pete Willis|Peter Andrew Willis
+[4]
+Bobby Bandiera|Robert Bandiera|Bob Bandiera
+Bobby "Tango" Gibb
+Cody Howell
+Everett Bradley|E. Bradley|Everette Bradly
+Frank Noon
+Fred Coury|Frederick Emile Coury
+Jeff Kazee
+Jim Yuhas|Jim Yuhaz|Yuhaz
+John Purdell|John R.W. Purdell
+John Ratkowski, Jr.
+Kurt Johnston
+Kurtis Jackson
+Lorenza Ponce|Lorenzo Ponce
+Mark Konrad
+Matt O'Ree
+Rich Scanella
+Rob Hammersmith
+Ryan Spencer Cook|Ryan Cook
+Shawn Mars
+Steve Brotherton
+Stu Simone
+Will Doughty

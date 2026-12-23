@@ -1,0 +1,850 @@
+prompt: Name a rock musician called Jeff, Jeffrey or Geoff.
+note: Stage name or real name. Full names, please.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Jeff Beck|BECK Jeff|Geoffrey Arnold Beck|Jeff Beck & His Band
+Jeff Hanneman|Jeffrey John Hanneman
+Jeff Lynne|Jeffrey Lynne|Otis Wilbury|Clayton Wilbury
+Jeff Buckley|Jeffrey Scott Buckley
+Jeff Ament
+Geoff Downes|Geoffrey Downes|G. Downes
+Jeff Porcaro|Jeffrey Porcaro|Jeffrey Thomas Porcaro
+Jeff Scott Soto
+[2]
+Geoff Nicholls|Geoffrey James Nicholls
+Jeff Young|Jeff Scott Young
+Jeffrey Hammond Hammond
+Jeff Loomis
+Jeff Walker|Jeffrey Walker
+Geoff Tate|Geoffery Wayne Tate|Jeffrey Wayne Tate|Jeff Tate
+Jeff "Skunk" Baxter|Jeff Baxter|Jeffrey Baxter|Jeffrey Allen Baxter
+Geoff Barrow|Geoffrey Paul Barrow
+Jeff Jones|Jeffrey Robin Jones
+Jeff Schroeder|Jeffrey Kim Schroeder
+Jeff Pilson
+Jeff Rich|Jeffery Dennis Rich
+Jeff Waters|Jeffrey Bruce Waters
+Jeff Mangum|Milk
+Jeff Healey|Jeff Heale|Norman Jeffrey Healey|Jeff Healey & The Jazz Wizards
+Jeffrey Foskett|Jeff Foskett|Jeffrey Warren Foskett
+Geoff Britton
+Geoff Emerick
+Jeff Dahlgren
+Jeff Gutt
+Jeff Singer
+Geoffrey Richardson|Geoff Richardson
+[3]
+Geoffrey Gurrumul Yunupingu|Gurrumul|Dr G Yunupingu|Geoffrey Gurrumul Yunupuyŋu|Geoffrey Gurrumul Yunupuynu|Gudjuk
+Geoffrey Oryema|Geoffrey Dryema|Geoffrey Oceng Oryema
+Jeff Berlin|Jeffrey D. Berlin|Jeffrey Arthur Berlin
+Jeff Labes|Jef Labes|Jeffrey A. Labes|Jeffery Labes
+Jeff Coffin
+Jeff LaBar|Jeffrey Phillip LaBar
+Jeff DaRosa
+Jeff Penalty|Jeff Alulis
+Jeff Kazee
+Jeff Neal
+Geoff Kresge
+Jeffrey Dunn|Jeff Dunn
+Jeff Plate
+Geoff Bridgford
+Jeff Babko
+Jeff Cressman
+Jeff Jacobs
+Jeff Matika
+Jeff Toal
+Jeff Ward
+Jeffery Sova
+Jeff Keith|Jeffrey Lynn Keith
+Jeffrey Lee Pierce|Jeffery Lee Pierce
+Jeff Nelson
+Jeff Tweedy|Jeffrey Scot Tweedy|Tweedy
+Jeff Simmons
+Jeff Friedl
+Jeff Pogan
+Jeff Caxide
+Jeff Cease
+Jeff Bhasker|J. Bhasker|Billy Kraven|U.G.L.Y.|Jeffrey Bhasker|Jeffrey Nath Bhasker
+Geoff Rickly|Geoffrey William Rickly|Geoff Rickley
+Jeff Rosenstock|Jeffrey Ernest Rosenstock
+Jeff Fabb
+Jeff Watson|Jeffrey Victor Watson
+Geoff Dunn
+Jeff Martin
+Jeff Hughell
+Jeff Blando|Jeff Bland|Blandini
+Jeff Salen|Jeffrey Marvin Salen
+Jeffrey Catania|Jeff Catania
+Jeff Barry|J. Barry|Joel Adelberg
+Jeff Clyne|Jeff Cline
+Jeff Parker
+Jeff Andrews|Jeffrey Andrews|Jeff Michael Andrews
+Jeff Gellis
+Jeff Richman
+Jeff Feinburg
+Jeff Holdsworth
+Geoff Foot
+Geoff Kerry
+Jeffrey Nothing
+Jeff Russo|Jeffrey J. Russo
+Geoff Dugmore|G. Dugmore|Geoff Dougmore|Jeffrey Dugmore|Jeff Dugmore|Geoff Dugmare
+Jeff Klaven
+Jeff Hamilton
+Jeff Peters
+Geoff Blythe|Geoffrey Blythe|Jeff Blythe|Jeffrey Blythe
+Jeff George|Jeffrey Scott George
+Jeff Coffey|Jeffrey Scott Coffey
+Jeff Ling
+Jeff Mercel
+Jeff Becerra
+Jeff Breeh
+Jeff Brown
+Jeff Howell|Jeffrey Leonard Howell
+Jeff Janiak|JJ Janiak
+Jeff Tuttle
+Jeffrey Kendrick|Jeff Kendrick
+Jeff Chimenti
+Jeff Ballard
+Jeff Cook|Jeffrey Alan Cook
+Jeff Chambers
+Jeff Wood
+Geoff Callaghan
+Jeff Turner|Stinky Turner|Jeffrey Paul Geggus|Jeff Geggus
+Jeff Matz|Jeff Paul Matz
+Geoff Muldaur
+Jeff Rose|Jeffrey Rose
+Jeff Olson
+Jeff Adams
+Jeff Tamelier|Jeffrey Tamelier
+Jeff Wayne|J. Wayne|Jeff Wayne et al|Wayne, Jeff|J.Wayne|Jeffry Wayne
+Jeff Carlisi
+Jeffrey Wegener
+Jeff Golden
+Jeff Thal
+Jeffrey David Okoneski
+Geoff Leigh
+Jeff Duncan|Jeffrey Ross Duncan
+Jeff Phillips
+Jeff Hanna|Jeffrey Hanna
+Jeff Victor
+Jeff Dahl
+Geoff Berner
+Jeff Juszkiewicz
+Jeff Williams
+Jeff McDonald
+Jeff Bird
+Jeff Hickey
+Jeff Magnum
+Jeff Burrows
+Jeff Moskovciak
+Jeff Boggs|Jeffrey Boggs
+Jeff Macdonald
+Jeff Bova|Jeffrey S. Bova
+Jeff Martinek
+Jeff Allen|Jeffrey Leon Allen
+Jeff Fenholt
+Geoff Bergman
+Jeff Campitelli
+Jeffrey Revet
+Jeff Abercrombie
+Jeff Conrad
+Geoffrey Ficco
+Jeff Valentine|Jeffery Allen Valentine
+Jeff Ventimiglia
+Jeff "Stan" Fountain
+Jeff Fatt|Jeffrey Wayne Fatt
+Jeff "Woop" Warner|Jeffrey William Warner
+Jeff Cotton|Jeffrey Ralph Cotton
+Jeff Walter
+Jeff Barrett
+Geoff Garlock
+Geoff Myles
+Jeffrey Salane
+Jeff Christie|Jeffrey Christie
+Geoffrey Neau
+Jeff Beres|Jett Beres|Richard Jeffrey Beres
+Jeffery Czum
+Jeffrey Moreira|Jeffrey Juan Fidel Garcia-Rodriguez Moreira
+Geoff Cox|Cox
+Geoff Thorpe
+Jeff Fisher
+Geoff Armstrong
+Jeff Clark
+Jeff Lords
+Geoff Wigington
+Geoff Moore
+Jeffrey Cain
+Geoffrey Higgins
+Jeff Jourard
+Jeff Lang
+Jeff Wootton
+Jeff Wilson
+Jeff Hiatt
+Jeff Lohrber
+Jeff Potts
+Jeff Aust
+Geoff Farina
+Jeff Goddard
+Jeff Saltzman|Jeff Stuart Saltzman
+Geoff Levin|Jeffrey Harris Levin
+Jeffrey Steele|Jeffrey LeVasseur|Dž. Stīls
+Geoff Mann
+Jeff Gretz
+Jeff Estes
+Geoff Bub
+Jeff Cloud
+Jeff Beninato
+Geoff Reading
+Jeff Reid
+Jeff Hanson
+Jeff Worley
+Geoffrey Burton
+Jeff Klein
+Jeff Luciani
+Geoff Daking
+Geoff Crosby
+Jeff Pehrson
+[5]
+Jeff Pezzati
+[4]
+Aaron Brown|Jeffrey Aaron Brown
+A.J. Dunning|Jeffrey Joseph Dunning
+Al James|Geoffrey Betts
+Antennae Jimmy Semens|Jeffrey Ralph Cotton
+ATTLAS|Jeffrey Hartford
+Carter Albrecht|Jeffrey Carter Albrecht
+Chi Xu|Jeffrey Chiao
+C.J. Vanston|Jeffery C.J. Vanston|Jeffery Lynn Vanston
+Creed Bratton|William Charles Schneider|Jeff Bomondo
+Cyazon|Jeffrey Turner
+Deon Estus|Deon Estos|Jeffrey Deon Estus
+Devours|Jeff Cancade
+Ekoh|Jeff Anton Thompson
+Fritz Catlin|Hashashan|Schizo-P
+Gedalya|Gedalya Folk Rock Rabbi|Geoffrey Sloshay
+Geff Harrison|Geoff Harrison
+Geoff Achison|Geoff Aichison
+Geoff Appleby
+Geoff Barone
+Geoff Barradale
+Geoff Bate
+Geoff Beavan
+Geoff Bell
+Geoff Bickford
+Geoff Black
+Geoff Brady
+Geoff Brent
+Geoff Brown
+Geoff Butler
+Geoff Chase
+Geoff Creeting
+Geoff Deane|Geoffrey Deane
+Geoff Eyles|Odium
+Geoff Eyre
+Geoff Farndell
+Geoff Firebaugh
+Geoff Foster
+Geoff Gayer
+Geoff Gill|Geoffrey Robert Gill
+Geoff Gray
+Geoff Hicks
+Geoff Hill
+Geoff Hoani
+Geoff Holroyde|Geoffrey J. P. Holroyde
+Geoff Hughes|Jeff Hughes
+Geoff Jenkins
+Geoff Kinde
+Geoff Lea|Geoffrey Joun Lea|Geoff Leaa
+Geoff Lemmon|Geoffrey Lemmon
+Geoff Lewit
+Geoff Lidyard
+Geoff Lloyd
+Geoff Maddock
+Geoff McClelland
+Geoff McCusick
+Geoff McOuat
+Geoff Melkonian
+Geoff Milne
+Geoff Morris
+Geoff Nicholson
+Geoff Palmer|Geoffrey Palmer
+Geoff Panting
+Geoff Peacey|Geoffrey Peacey
+Geoff Peterkin
+Geoff Pushkin|Agent Pushkin
+Geoff Reu
+Geoff Riley
+Geoff Robertson
+Geoff Robinson
+Geoff Rockwell|Geoffrey Daniel Rockwell
+Geoff Sanoff
+Geoff Siegel|Geoffrey Wayne Siegel|Jet Freedom
+Geoff Simpson
+Geoff Skewes
+Geoff Smith
+Geoff Soule
+Geoff Sprung
+Geoff Stephens|Geoff Stevens
+Geoff Suggett
+Geoff Taylor
+Geoff Thompson
+Geoff Towle
+Geoff Towner
+Geoff Turner
+Geoff Turney
+Geoff Turton
+Geoff Tyson|Jeff Tyson
+Geoff V.
+Geoff Waddington
+Geoff Ward
+Geoff Weers
+Geoff Westen
+Geoff Whitbread
+Geoff Whitehorn|Geoffrey Charles Whitehorn
+Geoff Whiting
+Geoff Wilkinson|Wilkinson|G Wilkinson
+Geoff Wilson
+Geoffrey Chung|Jeffrey Chung
+Geoffrey Day|GeoffPlaysGuitar
+Geoffrey Kelly
+Geoffrey Landers
+Geoffrey O'Connor
+Geoffrey Omadehbo|Geoffrey Omadhebo
+Geoffrey Stapleton
+Geoffrey Symons
+Geoffrey Todd Culbertson
+Geoffrey Verhulst
+Izzy Stradlin|Iz|Jeffrey Dean Isbell
+Ja Rule|Jeffrey Bruce Atkins|Jeffrey Atkins
+Jarvis Leatherby|Jeffrey Michael Hershey
+JD Pinkus|Jeffrey Pinkus|Jefferson David Pinkus
+J.D. Simo|Jeffrey Daniel Simo
+Jef De Visscher|Jozef De Visscher|Jeff De Visscher
+Jef Lee Johnson|Jeff Lee Johnson
+Jef Streatfield|Jeffrey Stuart Streatfield
+Jeff
+Jeff Aafedt
+Jeff Albelda
+Jeff Almond
+Jeff Alpin|Jeffrey Marc Alpin
+Jeff Altieri|Jeff Enrage Altieri
+Jeff Anderson
+Jeff Andrea
+Jeff Andrew
+Jeff Angell
+Jeff Apruzzese
+Jeff Arnold
+Jeff Atta
+Jeff Aug|Jeffrey Mark Aug
+Jeff Ayers, Jr
+Jeff Baars
+Jeff Baker
+Jeff Bannister
+Jeff Baron
+Jeff Barow
+Jeff Barton
+Jeff Batts
+Jeff Baucom
+Jeff Baustert
+Jeff Bayly
+Jeff Bebe
+Jeff Beckman
+Jeff Begley
+Jeff Bellew
+Jeff Benison
+Jeff Bennison|Jeff "Heffman" Bennison
+Jeff Berkley
+Jeff Berman
+Jeff Bills
+Jeff Birkby
+Jeff Black|Jeffrey Thomas Black|Geoff Blackwell
+Jeff Blackburn|Jeffery Blackburn|Blackburn Jeff
+Jeff Blanston
+Jeff Boaz
+Jeff Bobula
+Jeff Bodart|Jeff Bodaert|Jean-François Bodart
+Jeff Bodzer
+Jeff Boetto
+Jeff Bohnhoff
+Jeff Bolt
+Jeff Booth
+Jeff Borgman
+Jeff Bossin
+Jeff Boswell
+Jeff Bouck
+Jeff Boullt|Jeffrey Boullt
+Jeff Boult|Jeffrey Gordon Boult
+Jeff Bowders
+Jeff Boyle
+Jeff Bradbury
+Jeff "Brahma Bull" McCool
+Jeff Braithwaite
+Jeff Brian Palmitteri
+Jeff Bridges|Jeffrey Leon Bridges
+Jeff Broadnax
+Jeff Burgess|Fern Burgess
+Jeff Burke
+Jeff Bursley
+Jeff Burstin|Jeff Burston
+Jeff Butz
+Jeff Byers
+Jeff Byron
+Jeff Caissie|Jeffrey Caissie
+Jeff Campbell
+Jeff Cannata
+Jeff Capra
+Jeff Carabine
+Jeff Carey
+Jeff Carter
+Jeff Case
+Jeff Caudill
+Jeff Chegwin
+Jeff Claeys|Joeffrey Claeys|Jeff Claesy
+Jeff Clarke
+Jeff Claus
+Jeff Clayton
+Jeff Collins
+Jeff Conaway
+Jeff Conolly
+Jeff Consi
+Jeff Cowell
+Jeff Cox|Jeffrey Alan Cox
+Jeff Crane
+Jeff Cranford
+Jeff Crosby
+Jeff Cunningham
+Jeff Curenton
+Jeff Curran
+Jeff Daniels
+Jeff Danna|Danna|Jeff Dana
+Jeff Darcy
+Jeff Davidson
+Jeff Davis
+Jeff Daw
+Jeff Day
+Jeff Dean
+Jeff DeGolier
+Jeff Delage
+Jeff Delisanti|Jeff Dellisant|Jeff Delasante
+Jeff Dennis
+Jeff Deyo|Jeff Deyo of SONICFLOOD
+Jeff Diehm
+Jeff Dimpsey|Jeffery Dimpsey
+Jeff Dope|Jeffery Moore
+Jeff Doyle
+Jeff Drake|Jeff Scandal
+Jeff Eager
+Jeff Eber
+Jeff Ehrenberg|Jef Lepard
+Jeff Ellsworth|Jeffery Ellsworth
+Jeff Engel
+Jeff Enzor
+Jeff Eubank
+Jeff Fell
+Jeff Feucht
+Jeff Feuerzeig|J. Feuerzeig|Jeff Freurzieg
+Jeff Fieldhouse
+Jeff Filmer
+Jeff Fletcher
+Jeff Fortin|Jean-François Fortin|Jef Fortin
+Jeff Fortson
+Jeff Fowlkes|Jeffrey Fowlkes
+Jeff Frankenstein
+Jeff Funburg
+Jeff Gaither|Gator Bill
+Jeff Garber
+Jeff Gardner
+Jeff Geller
+Jeff Gensterblum
+Jeff Germain
+Jeff Gerstmann
+Jeff Gitelman|Jeffrey Gitelman|Jeff Gitty
+Jeff Gorman
+Jeff Gramm
+Jeff Grand
+Jeff Grant
+Jeff Green
+Jeff Groves|Jeff David Groves
+Jeff Guitare
+Jeff Gunnells
+Jeff Gutcheon
+Jeff Halley
+Jeff Ham
+Jeff Hammer|Jeffrey Robert Hammer
+Jeff Hansel
+Jeff Hardy|Jeffrey Nero Hardy|Jeffrey Houston Hardy
+Jeff Harford
+Jeff Haschmann
+Jeff Hatrix|Jeffrey Lewis Hetrick
+Jeff Hays
+Jeff Hayward
+Jeff Hazen
+Jeff Henry
+Jeff Herrera
+Jeff Hibshman
+Jeff Hill
+Jeff Hirshberg
+Jeff Hobson
+Jeff Hodges
+Jeff Hooven|Jeffrey David Hooven
+Jeff Hoskins
+Jeff Host
+Jeff Howe
+Jeff Hunt
+Jeff Hupp
+Jeff Hurley
+Jeff Huskins
+Jeff Hutchison
+Jeff II
+Jeff Innes|Jeffrey Innes
+Jeff Irizarry
+Jeff Irwin
+Jeff Jacquay
+Jeff Jagielo|Jeffrey Steven Jagielo
+Jeff James
+Jeff Jarvis
+Jeff Jelen
+Jeff Jenkins
+Jeff Jewhurst
+Jeff Jinx
+Jeff Johnson
+Jeff Johnston
+Jeff Jordan
+Jeff Kalal|Kalal|J.S. Kalal
+Jeff Kamalian
+Jeff Kandefer
+Jeff Karlsen
+Jeff Katz|Jeffry Katz
+Jeff Kekenj
+Jeff Kelly
+Jeff Kenniston
+Jeff Kent
+Jeff Kincaid
+Jeff Kiney
+Jeff King
+Jeff Kite
+Jeff Klahr
+Jeff Kleinman|Black Monday|Begging Dog
+Jeff Kollman|Jeff Collman|Jeffrey James Kollman
+Jeff Koster
+Jeff Kummer
+Jeff Lain
+Jeff Lake
+Jeff Laliberte|Jeffrey Scott Laliberte|BuRniE BaKer
+Jeff Larsen
+Jeff Larson|Jeffrey Neal Larson
+Jeff Lascola
+Jeff Lataille
+Jeff Lawrence
+Jeff Leach
+Jeff Lear
+Jeff LeBlanc
+Jeff Lee
+Jeff Lehman
+Jeff Leonard
+Jeff Lepper
+Jeff Lett
+Jeff Leyda
+Jeff L'Heureux
+Jeff Liberman|Jeff Lieberman
+Jeff Lin|Jeff J. Lin
+Jeff Linsenmaier
+Jeff Litke
+Jeff Lloyd
+Jeff Lock
+Jeff Locke
+Jeff London
+Jeff Long
+Jeff Loucks
+Jeff Loven
+Jeff Lowe Robbins
+Jeff Lownsbury
+Jeff Lynn
+Jeff Lyszczarz
+Jeff Maluleke|Jeffrey Makhokhela Maluleke|Papa Jeff
+Jeff Mann
+Jeff Mardanes
+Jeff Martinez
+Jeff Maser
+Jeff Massey
+Jeff Mather
+Jeff Mattern
+Jeff Mattison
+Jeff Mattson
+Jeff McCarty
+Jeff McErlain
+Jeff McGovern
+Jeff McGowan
+Jeff McGregor|Jeffrey Owen McGregor
+Jeff Meier
+Jeff Meininger
+Jeff Mellin
+Jeff Merriam
+Jeff Metajan
+Jeff Meyer
+Jeff Michaels
+Jeff Milam
+Jeff Miller
+Jeff Mills|Jeffery Eugene Mills|Jeffery Mills
+Jeff Mitchell
+Jeff Mohr
+Jeff Monday
+Jeff Monn
+Jeff Montano
+Jeff Mooridian Jr.
+Jeff Morgan|Jeff S. Morgan
+Jeff Morris
+Jeff Mosier
+Jeff Mueller
+Jeff Mullins
+Jeff Mundt
+Jeff Murphy
+Jeff Myer
+Jeff Naideau
+Jeff Nardone
+Jeff Nawrot|Jeffrey Daniel Nawrot
+Jeff Neighbor|Jeffrey Neighbor
+Jeff Neill
+Jeff Neumann|Rhino
+Jeff Nowlen
+Jeff Nystrom
+Jeff O'Connell|Jeffrey Philip O'Connell
+Jeff Olener|Jeffrey A. Olener
+Jeff Oliphant
+Jeff Ott
+Jeff Ottenbacher|Jeffrey Thomas Ottenbacher
+Jeff Owen
+Jeff Owens
+Jeff Palmer
+Jeff Paris|Geoffrey Brilllhart Leib|Geoff Leib
+Jeff Parsons
+Jeff Patlingrao
+Jeff Patterson
+Jeff Paulick
+Jeff Pearce
+Jeff Pence|Jeffrey Crutis Pence
+Jeff Perholtz
+Jeff Perlin
+Jeff Pevar
+Jeff Pickman
+Jeff Pilsen
+Jeff Piper
+Jeff Pitchell|Jeffrey George Pitchell
+Jeff Plankenhorn
+Jeff Plavcan
+Jeff Poleon
+Jeff Pollard
+Jeff Porter
+Jeff Powers
+Jeff Raglus
+Jeff Raines
+Jeff Ramuno
+Jeff Raphael
+Jeff Ratner
+Jeff Rees
+Jeff Reilly
+Jeff Rice
+Jeff Richmond|Jeffrey Wayne Richmond
+Jeff Ringer
+Jeff RJFski|Jeff Ardziejewski
+Jeff Roberts
+Jeff Roffredo
+Jeff Rona|Jeffrey C. Rona|Jeffrey Carl Rona
+Jeff Rowe
+Jeff Rudes
+Jeff Ruzich
+Jeff Ryan|Myopic
+Jeff Sahyoun|Jeffrey Sahyoun
+Jeff Schartoff
+Jeff Scheel
+Jeff Scheetz|Jeff Sheetz
+Jeff Scheven
+Jeff Schneeweis
+Jeff Schneider
+Jeff Schroeck
+Jeff Schwob
+Jeff Scioli
+Jeff Scott
+Jeff Senske
+Jeff Seopardie
+Jeff Shankin
+Jeff Shapiro
+Jeff Sheinkopf
+Jeff Shelton
+Jeff Sheppard
+Jeff Sherman
+Jeff Shernov
+Jeff Shoop
+Jeff Sichler
+Jeff Silva
+Jeff Simon
+Jeff Sipe
+Jeff Smith
+Jeff Smook
+Jeff Snow
+Jeff Snyder
+Jeff Sousa
+Jeff Speers
+Jeff Spencer
+Jeff Stein
+Jeff Stepanek
+Jeff Stephens
+Jeff Stewart
+Jeff "Stick" Davis
+Jeff Stickley
+Jeff Stieber|Jeffrey Matthew Stieber
+Jeff Stoddard|Jeffrey William Starr Stoddard
+Jeff Stofan
+Jeff Stolz
+Jeff Stratton
+Jeff Strong
+Jeff Sturges
+Jeff Suffering
+Jeff Sugarman
+Jeff Sullivan
+Jeff Suthers
+Jeff Sutton
+Jeff Swanson
+Jeff Symonds
+Jeff T. Smith
+Jeff T. Suri
+Jeff Taft
+Jeff Tapia
+Jeff Taylor|productionJeff Taylor
+Jeff Teel
+Jeff Terranova
+Jeff The Epic
+Jeff Thomas
+Jeff Thomass
+Jeff Tiu
+Jeff Tobias
+Jeff Townsin
+Jeff Triece
+Jeff Trott|J. Trott|Jeffrey Robert Trott
+Jeff Tucker|Jeff Ryan Tucker
+Jeff Tuohy
+Jeff Turzo|Jeffrey Turzo
+Jeff Uberti
+Jeff Ulmer
+Jeff van Dyck|Jeff Dyck
+Jeff Van Helvoort
+Jeff Van Newkirk
+Jeff Vicario
+Jeff Wade
+Jeff Walls
+Jeff Ware
+Jeff Warmouth
+Jeff Warren
+Jeff Waryan
+Jeff Wasch
+Jeff Wasserman|Jeffrey Allen Wasserman
+Jeff Watts
+Jeff Wave
+Jeff Weigand
+Jeff Werckle
+Jeff Werner
+Jeff West
+Jeff Whalen
+Jeff Whittle
+Jeff Wilganoski
+Jeff Winterberg
+Jeff Witscher
+Jeff Worton
+Jeff Zeigler
+Jeff Ziga
+Jeff Zwart
+Jeffery Bischoff
+Jeffery James Samanen
+Jeffery Jordan
+Jeffery Laine
+Jeffery Lee Jefferson
+Jeffery Leigh
+Jeffery Little
+Jeffery McNulty
+Jeffery Scoot Lee II
+Jeffery Warchief
+Jeffery Zampillo
+Jeffree Lerner
+Jeffrey Alexander
+Jeffrey Allen
+Jeffrey Arevalo|Jeffrey Lane Arevalo
+Jeffrey Blum
+Jeffrey Brown
+Jeffrey Bryan Rijnsburger|Jeffrey Rijnsburger
+Jeffrey Calvert|Jeff Calvert
+Jeffrey Clark
+Jeffrey Clemens
+Jeffrey Comanor
+Jeffrey Daniel
+Jeffrey Daniels
+Jeffrey Darnell
+Jeffrey Eaton
+Jeffrey Erik Mack
+Jeffrey Evans|Monsieur Jeffrey Evans
+Jeffrey Fayman
+Jeffrey Foucault|Jeffery Foucault
+Jeffrey Frederick
+Jeffrey Gaines|Jeffery Gaines|Jeff Gaines
+Jeffrey Hatcher
+Jeffrey Hellfucker
+Jeffrey Hoad
+Jeffrey Howell
+Jeffrey J. Jensen
+Jeffrey Jacob Mendel
+Jeffrey Jaeger
+Jeffrey Kane
+Jeffrey Kowalkowski
+Jeffrey Kust
+Jeffrey L. Clark
+Jeffrey Lamoureux
+Jeffrey Lewis|Jeffery Lewis
+Jeffrey Leynor
+Jeffrey Lohn|Jeff Lohn
+Jeffrey Luck Lucas
+Jeffrey Lyster
+Jeffrey Martin
+Jeffrey McCormack
+Jeffrey McKinney
+Jeffrey Nead|Jeffrey Frank Nead
+Jeffrey Novak
+Jeffrey Owens
+Jeffrey Prystowsky|Jeff Prystowsky|Jeffrey Carl Prystowsky
+Jeffrey Rettberg
+Jeffrey Richards
+Jeffrey Roberts|Jeffery Roberts|Jeffrey M. Roberts
+Jeffrey Romanyk
+Jeffrey Rosenberg|Jeff Rosenburg
+Jeffrey Runnings
+Jeffrey Saenz
+Jeffrey Scott Spry
+Jeffrey Staton
+Jeffrey V. Daniels
+Jeffrey van der Schilden
+Jeffrey Walton|Jeff Walton
+Jeffrey Willkomm
+Jeffrey Zimmitti|Jeff Zimmitti
+Jeffrey Zimran
+Jerry Jeff Walker|Gypsy Songman|Ronald Clyde Crosby
+Jethro Cross|Jeffrey D. Rice
+Jittery Jeff Gammill|Jeff Gammill
+JJ Revell|Jeffrey Charles Revell
+JK Northrup|Dick Cox|J K Northrup
+Joey Ramone|Jeffrey Ross Hyman|Jeffrey Hyman
+Kenneth Jefferson Jones
+Kepi Ghoulie|Jeffrey Willson Alexander
+Kim Bullard|Jeffrey Kim Bullard
+Klaus Flouride|Geoffrey Lyall
+Leanor Ortega|Jeff the Girl|Leanor "Jeff the Girl" Ortega
+Luke McDaniel
+Mark Edwards|Darlene Destructo|Geoff Fontaine
+Nash the Slash|James Jeffrey Plewman|Jeff Plewman
+Nathan Winneke|General Beam|The General
+Roscoe Dash|Jeffery Lee Johnson, Jr.
+Shady Jeff|Jeffrey Matthew Phillips|Jeffrey Phillips
+Tchort|Jeff Elrod
+The Beater|Geoffrey Conning
+Toby Myers|Jeff Meyers|Jeffrey G. Myers
+Yukiyoshi Fujimoto|藤本幸義|Jeff Fujimoto
+Zakk Wylde|Zank Wylde|Zakk Wylde's Pride & Glory

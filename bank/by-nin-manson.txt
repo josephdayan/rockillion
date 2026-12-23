@@ -1,0 +1,981 @@
+prompt: Name a song by Nine Inch Nails or Marilyn Manson.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Hurt|Hurt (Quiet)|Hurt (album version) (clean)|Hurt (clean)|Hurt (quiet version) (clean)|Hurt (quiet version) (soiled)|Hurt (soiled)
+Closer|Closer (Deviation)|Closer (Further Away)|Closer (Internal)|Closer (Precursor)|Closer (Se7en)|Closer (Shay. bootleg)|Closer (The Only Time)|Closer (Unrecalled)|Closer (summer footage)
+Head Like a Hole|Head Like a Hole (Clay)|Head Like a Hole (Copper)|Head Like a Hole (Opal)|Head Like a Hole (Slate)|Head Like a Hole (Soil)|Head Like a Hole (cut)
+The Beautiful People|Beautiful People
+The Dope Show|Dope Show
+Sweet Dreams (Are Made of This)|Sweet Dreams|Sweet Dreams (Are Made of This) (cut)
+Tainted Love|Tainted Love (Re-Tainted interpretation)|Tainted Love (cut)
+Personal Jesus
+Coma White
+[2]
+March of the Pigs|March of Pigs|March of the Pig|March of the Pigs (Re Constructed)
+The Hand That Feeds|Hand That Feeds|The Hand That Feeds (music video)
+Survivalism|Survivalism (Revision #1)|Survivalism (mpHa rmx)
+Burn
+Only|Only (Richard X dub)|Only (SINthetik Messiah rmx)|Only (music video)|Only (summer footage)
+Terrible Lie|Terrible Lie (continued)|Terrible Lies
+Gave Up|Gave Up (Open My Eyes)|Gave Up (Coldcutter)|Gave Up (In Your Face)|Gave Up (more perc no bass)|Gave Up (more perc)
+Wish
+Happiness in Slavery|Happiness in Slavery (Adrian Sherwood)|Happiness in Slavery (Paul Kendall)
+Starfuckers, Inc.|Starsuckers, Inc.|Starfuckers, Inc. (Getting Past the Taste)
+Irresponsible Hate Anthem|Irresponsible Hate Anthem (fade in)
+Rock is Dead|Rock Is Dead (cut)
+Discipline|Discipline (I Won't Stop)
+Reptile
+Piggy|Piggy (Nothing Can Stop Me Now)
+Down in It|Down in It (Singe)|Down in It (Shred)|Down in It (Skin)
+Disposable Teens
+Into the Void|Into the Void (Filled Atmosphere)
+Sin|Sin (dub)|Sin (long)|Sin (short)
+Get Your Gunn|Get Your Gunn (High School Drop-Outs)|Get Your Gunn (censored for television)
+Great Big White World|Great Big White World (cut)
+The Fight Song|Fight Song
+Antichrist Superstar|Antichrist Superstar (cut)|Antichrist Superstar (orchestral)
+Something I Can Never Have
+[3]
+Suck
+Tourniquet|The Tourniquet
+My Monkey|My Monkey (cut)
+Cake and Sodomy|Cake and Sodomy (cut)
+The Reflecting God|Reflecting God
+Mobscene
+The Frail|The Fragile|The Fragile (Still)|The Fragile (Wounded)|The Fragile (continued)
+The Nobodies
+The Wretched|Wretched
+The Love Song|Love Song
+Every Day is Exactly the Same|Everyday Is Exactly the Same
+Dope Hat|Dope Hat (cut)
+Eraser|Eraser (Denial, Realization)|Eraser (Polite)|Eraser (Reduction)|Eraser (Incomplete)|Eraser (Re Constructed)
+Mr. Self Destruct|Mr. Self Destruct (Re Constructed)|Mr. Selfdestruct
+The Day the World Went Away|Day the World Went Away|The Day the World Went Away (Blue)|The Day the World Went Away (Green)|The Day the World Went Away (Quiet)|The Day the World Went Away (Red)|The Day the World Went Away (Still)|The Day the World Went Away (Synthetic Minister)
+Misery Machine
+La Mer|La Mer (Piano)
+Capital G
+Sanctified|Sanctfied
+We're in This Together
+Dogma
+Get Down Make Love|Get Down and Make Love
+Cyclops|Cyclops (continued)|Cyclopse
+The Only Time|Only Time
+Pinion
+Dead Souls|Dead Soul
+Snake Eyes and Sissies
+Astonishing Panorama of the Endtimes|Astonishing Panorama of the End Times
+Organ Grinder
+The Big Come Down|The Big Comedown|The Big Comedown (long)
+The Death Song|Death Song
+Cruci-Fiction in Space|Crucificxon in Space
+Somewhat Damaged|Somewhat Damaged (summer footage)
+Down in the Park
+Copy of A
+The Golden Age of Grotesque|The Golden Age of Grotesque (cut)
+Even Deeper
+Rock 'n' Roll Nigger|Rock'n'Roll Nigger|Rock'n Roll Nigger|Rock and Roll Nigger
+The Becoming
+Came Back Haunted
+Help Me I Am in Hell|Help Me I'm in Hell|Help Me I Am in Hell (summer footage)
+Letting You
+1,000,000
+This Is the New Shit|This Is the New Shit (Marilyn Manson vs. Goldfrapp)|This Is the New Shit (SYN flip)
+Echoplex|Echoplex (Hybrid bootleg)
+Ruiner|Ruiner (Re Constructed)
+Dried Up, Tied and Dead to the World
+Wrapped in Plastic|Wrapped in Plastic (cut)
+Angel With the Scabbed Wings
+Little Horn
+The Line Begins to Blur|Line Begins to Blur
+(s)AINT|AINT
+I Don't Like the Drugs (but the Drugs Like Me)|I Don't Like the Drugs|I Don't Like Drugs|I Don't Like the Drugs (but the Drugs Like Me) (Every Day)|I Don´t Like The Drugs But The Drugs Like Me
+Putting Holes in Happiness|Putting Holes Into Happiness
+Heresy|Heresy (Blind)
+Me, I'm Not|(Can't Stop) Me, I'm Not|Me, I'm Not (Withdrawal)
+No, You Don't
+Love Is Not Enough|Love in Not Enough
+In This Twilight|In This Twilight (Collapse)
+The Good Soldier
+[5]
+Lunchbox|Lunch Box|Lunch Box (High School Dropouts)
+[4]
+1°
+1 Ghosts I|1 Ghosts I (multitrack)
+10 Ghosts II|10 Ghosts II (multitrack)
+10 Miles High
+100% Expendable
+11 Ghosts II|11 Ghosts II (multitrack)
+12 Ghosts II|12 Ghosts II (multitrack)
+13 Ghosts II|13 Ghosts II (multitrack)
+14 Ghosts II|14 Ghosts II (multitrack)
+15 Ghosts II|15 Ghosts II (multitrack)
+16 Ghosts II|16 Ghosts II (multitrack)
+17 Ghosts II|17 Ghosts II (multitrack)
+18 Ghosts II|18 Ghosts II (multitrack)
+19 Ghosts III|19 Ghosts III (multitrack)
+1996 (spoken)|1996
+1N 7H15 7W1L1GH7
+2 Ghosts I|2 Ghosts I (multitrack)
+20 Ghosts III|20 Ghosts III (multitrack)
+21 Ghosts III|21 Ghosts III (multitrack)
+22 Ghosts III|22 Ghosts III (multitrack)
+23 Ghosts III|23 Ghosts III (multitrack)
+24 Ghosts III|24 Ghosts III (multitrack)
+25 Ghosts III|25 Ghosts III (multitrack)
+26 Ghosts III|26 Ghosts III (multitrack)
+27 Ghosts III|27 Ghosts III (multitrack)
+28 Ghosts III
+28 Ghosts IV|28 Ghosts IV (multitrack)
+29 Ghosts IV|29 Ghosts IV (multitrack)
+3 Ghosts I|3 Ghosts I (multitrack)
+30 Ghosts IV|30 Ghosts IV (multitrack)
+31 Ghosts IV|31 Ghosts IV (multitrack)
+32 Ghosts IV|32 Ghosts IV (multitrack)
+33 Ghosts IV|33 Ghosts IV (multitrack)
+34 Ghosts IV|34 Ghosts IV (multitrack)
+35 Ghosts IV|35 Ghosts IV (multitrack)
+36 Ghosts IV|36 Ghosts IV (multitrack)
+37 Ghosts (multitrack)|37 Ghosts
+38 Ghosts (multitrack)|38 Ghosts
+4 Ghosts I|4 Ghosts I (multitrack)
+4N07H3R V3R510N 0F 7H3 7RU7H
+5 Ghosts I|5 Ghosts I (multitrack)
+50 Inch Nails (clean)|50 Inch Nails|50 Inch Nails (dirty)
+51rvyval15m
+5URV1V4L15M
+6 Ghosts I|6 Ghosts I (multitrack)
+6 Hard Months
+7 Ghosts I|7 Ghosts I (multitrack)
+7H3 B3G1NN1NG 0F 7H3 3ND
+7H3 G00D 50LD31R
+7H3 GR347 D3S7R0Y3R
+7H3 GR3473R G00D
+7H3 W4RN1NG
+8 Ghosts I|8 Ghosts I (multitrack)
+9 Ghosts I|9 Ghosts I (multitrack)
+999,999
+A Bit on the Side
+A Drowning
+A Framework
+A Minute to Breathe
+A Place in the Dirt
+A Question of Trust
+A Really Bad Night
+A Rose and a Baby Ruth
+A Small Plot of Land
+A Violent Fluid
+A Violet Fluid
+A Warm Place
+Abuse, Part 1: There Is Pain Involved
+Abuse, Part 2: Confessions
+Adrift and at Peace|Adrift and at Peace (CD)
+African Student Movement
+Aftermath
+"Afternoon With NIN"
+Ahead of Ourselves
+Alabama Song
+All the Love in the World
+All the Pigs, All Lined Up
+All the Vilest Things
+All Time Low
+Almost Dawn
+Almost Home
+And All That Could Have Been|And All That Could Have Been (teaser)
+Andy Warhol
+Animal
+Another Crashed Car
+Another Version of the Truth
+Anthrax
+Apart
+Appendage|+Appendage (cassette)
+Apple of Sodom|Apple of Sodom (cut)
+Are You the Rabbit?
+Arma-Godd**N-Motherf**Kin-Geddon
+Arma-goddamn-motherfuckin-geddon
+Arma-goddamn-motherfuckin-geddon (Teddy Bears remix (clean))|Arma-goddamn-motherfuckin-geddon (Teddy Bears remix )
+Arma...geddon
+Around Every Corner
+As Alive As You Need Me to Be
+As Sick as the Secrets Of (Sleep)|As Sick as the Secrets Of
+As Sick as the Secrets Within
+At the Heart of It All
+Atmosphere
+Baboon Rape Party
+Bad Girl
+(Band Intros)
+Banged and Blown Through
+BBB
+Beat My Guest
+Bela Lugosi's Dead
+Beside You in Tim
+Beside You in Time|Beside You in Time (continued)
+Better of Two Evils
+Big Man With a Gun|A Big Man With a Gun
+Big Mother
+Birds of Hell Awaiting
+Black Noise
+Blank and White
+Bloc of Nails
+Blood Honey
+Blood, Shit and Cum
+Bloodvessel
+Body of Work
+Bone Job
+Bonus Outtake
+Born Again
+Born Villain
+Branches/Bones
+Break You Down
+Breaking Glass
+Breaking the Same Old Ground
+Brian's Blues
+Broken Contract
+Broken Needle
+Brown Bag
+Building Better Worlds
+Burning Bright (Field on Fire)|Burning Bright
+Burning Flag
+Buy Myself Remix
+C4P174L G
+Cages
+Can I Stay Here|Can I Stay Here? (Deviations 1)
+Capital Greed
+Cars
+Cat in the Hat
+Charles in Charge
+Children of Cain
+Choc Factory
+Chocklit Factory
+Chocolate Factory
+Choklit Factory
+Citronella (Dogma)|Citronella
+Claustrophobia Machine (Deviations 1)|Claustrophobia Machine|Claustrophobia Machine (raw)
+Cleansing
+Closer -Dreamspace mix- (Moody)|Closer -Dreamspace mix-
+Closer to God
+Closer to the Only Time
+Clouser Heresy
+Coke and Sodomy
+Coma White-Black
+Come Together
+Complication
+Complications of the Flesh
+Conclusion
+Converge
+Corona Radiata
+Count to Six and Die|Count to Six and Die (The Vacuum of Infinite Space Encompassing)|Count to Six and Die (Damian Star)
+Crazy Train
+Credits
+Cruci-Fiction
+Cry Little Sister
+Cryptorchid|Cryptorchid (aborted)
+Cupid Carries a Gun
+D Is for Dirty
+Daemonize
+Damnation
+Dance of the Dope Hats
+Dancing With the One-Legged...
+Day 3
+Dear World,
+Death Is Not a Costume
+Deep
+Deep Six
+Deformography
+Demon Seed
+Dennis 721-3383
+Devil in My Lunchbox
+Devour
+Diamonds & Pollen
+Diary of a Dope Fiend
+Digital
+Dirt
+Disappointed
+Disassociative
+Disc 1: Chapter Selection
+Disc 1: Extras
+Disc 1: Menu 1
+Disc 1: Menu 2|Disc 2: Menu 1
+Disc 1: Menu 3
+Disc 1: Menu 4
+Disc 1: Menu 5
+Disc 2: Chapter Selection
+Disc 2: Extras
+Disc 2: Menu 2
+Disc 2: Menu 3
+Disc 2: Menu 4
+Disc 2: Menu 5
+Disengaged
+Doll-Dagga Buzz-Buzz Ziggety-Zag|Doll-Dogga Buzz-Buzz Ziggety-Zag
+Don't Answer the Door
+Don't Chase the Dead
+Doppelherz
+Downwards and Upwards
+Driver Down
+Drugs
+Dune Buggy|Dune Buggy (video)
+EAT ME, DRINK ME
+Echoes
+Empathetic Response
+Enantiomorph
+Encore Cheer
+Erased, Over, Out
+Erasure
+Everlasting Cocksucker
+Everything
+Everything Is Zero
+Evidence
+Exit Wound
+Eye
+Fall of the House of Death
+Falling
+Family Trip
+Fashion
+Fated, Faithful, Fatal
+Fear Is the Key
+Fear No Evil
+Feeders|Feeders (Deviations 1)
+Fifteen
+Filth
+Final Solution
+Find My Way
+Fist Fuck
+Five to One
+Focus
+Food Pyramid
+Forest Head
+Forked Reality
+Four Rusted Horses
+Freakshow
+From Nothing to Woodstock
+Front Toward Enemy
+Fuck Frankie
+Fuck You Very Much
+FUCTFUCTRACK #6
+Fundamentally Loathsome
+G0D G1V3N
+Get My Rocks Off
+Getting Smaller
+Getting Smaller Every Day
+Ghost in the Machine
+Ghosts 17
+Ghosts 19
+Ghosts 21
+Ghosts 28
+Ghosts 31
+Ghosts 5
+Ghosts 8
+Ghosts I - I
+Ghosts Piggy|Piggy (Ghosts)
+God Bless America
+God Break Down the Door
+God Given
+God Is a Weapon
+Godeatgod
+Godmode
+God's Gonna Cut You Down
+God's Unwanted Children
+Golden Age
+Golden Years
+Gone, Still
+Good Son
+Greensleeves
+Gunning for Manson
+Gunshots by Computer
+Half-Way & One Step Forward
+Hallo Spaceboy
+halo_14_ger_css_promo
+Hand Covers Bruise
+Handle With Care
+Hate Anthem
+Head Down
+Head Games
+Heart-Shaped Glasses (When the Heart Guides the Hand)|Heart-Shaped Glasses|Heart-Shaped Glasses (When the Heart Guides the Hand) (Hamel dub)
+Heaven Upside Down
+Hello, Everything Is Not OK
+Help Me
+Helter Skelter
+Herpes
+Hersey
+Hey, Cruel World...
+Hey Man, Nice Shot (Filter)|Hey Man, Nice Shot
+Highway to Hell
+Home
+Hope We Can Again
+How Does It Feel
+Hurt Alt
+HYP3RP0W3R!
+Hyperpower!|HYPERPOWER! (Omnipotence)
+Hypothetical
+I Am Afraid of Americans
+I Can't Give Everything Away
+I Die: You Die
+I Do Not Want This
+I Got You
+I Have Not Been to Oxford Town
+I Have to Look Up Just to See Hell
+I Know You Can Feel It
+I Put a Spell on You
+I Want to Disappear
+I Want to Kill You Like They Do in the Movies
+I Wish EBM
+I Would for You
+Ice Age
+If I Was Your Vampire|If I Was Your Vampire (cut)|If I Was Your Vampire (continued)
+I'm Afraid of Americans|I'm Afraid of Americans (V2)
+I'm Deranged
+I'm Derranged
+I'm Looking Forward to Joining You, Finally
+I'm Not From This World
+In da Club/Closer
+In the Air Tonight
+In the Image Of
+In the Shadow of the Valley of Death
+In the Sink|In the Sink (Simple String)
+In Two
+Inauguration of the Mechanical Christ
+Inauguration of the Reflecting God
+Infiltrator
+Infinite Darkness
+Init
+Insect Pins
+Inside My Head
+Into the Fire
+Iron Man
+ISN'T EVERYONE
+It Is Raped
+It's a Small World (After All)|It's a Small World
+It's Only Rock and Roll
+IV-TV
+Janet 974-7153
+JE$U$ CRI$I$
+Jesus Is My Boyfriend
+Joe the Lion
+Junk the Magic Dragon
+Just a Car Crash Away
+Just Breathe
+Just Like You Imagined
+Justify
+Justify My Love
+Ka-Boom Ka-Boom
+Keep My Head Together
+Kick in the Eye
+Kick Out the Jams
+Kiddie Grinder
+Kill House
+KILL4ME
+Killing Strangers
+Kinda I Want To
+Kinderfeld
+King Kill 33°
+Know What You Are
+La Mar
+Lamb of God
+Last
+Last Heard From|Last Heard From (Deviations 1)
+Lay Down Your Goddamn Arms
+Learning to Swim
+Learning to Swin
+Leave a Scar
+Leaving Hope
+Less Than
+Let Your Ego Decide
+Let Your Ego Die
+Letting Go While Holding On
+Liar
+Life
+Lights in the Sky
+Like a Virgin
+List of Demands|List of Demands (Reparations)
+Little Black Spots
+Little Child
+Live Hate
+Live in Me
+Long Hard Road Out of Hell
+Look Back in Anger
+Love Game (Chew Fu Ghettohouse Fix)|Love Game
+LoveGame|LoveGame (Chew Fu Ghettohouse fix)
+Luci in the Sky with Demons
+Lucifer's Teardrop
+Lucy in the Sky With Demons
+Lunchbox Tease
+M3, 1'M N07
+M337 Y0UR M4K3R
+Magic 8 Ball
+Making of mOBSCENE
+Man That You Fear
+March of the Fuckheads
+Marilyn Manson
+Maskathon
+May Cause Discoloration of the Urine or Feces
+Maybe Just Once
+Maybe Once
+Maybe Right Theme
+Meat for a Queen|Meat for a Queen (video)
+Mechanical Animals
+Meet Me in Purgatory
+Meet Your Master
+Mellow Yellow
+Memorabilia
+Metal
+Midsection
+Mind of a Lunatic
+Mini Cassette Recordings
+Minute of Decay|The Minute of Decay|Minute of Decay (jam)
+Mirror People
+Misery Machine, Part 1
+Misery Machine, Part 2
+Missing Places
+Mister Superstar
+mOBSCENE Replet
+Moms Vinyl Coat
+Mother Inferior Got Her Gunn
+Motherfucker
+Mr. Superstar
+Murder Your Marilyn
+Murderers Are Getting Prettier Every Day
+Mutilation Is the Most Sincere Form of Flattery
+My Monday
+MY V10L3N7 H34R7
+My Violent Heart|My Violent Heart (I Am the Pestilence)|My Violent Heart (Let Me In)
+Narration and Thanks
+Negative 3
+Negative 3 and a Half
+Nemesis
+New Directive
+New Model No. 15
+New Shit|The New Shit
+New Shit Invective
+New Year's Countdown
+Next Mother Fucker
+Next Motherfucker
+NIN GhostsMD 1.1-9
+NIN GhostsMD 2.10-18
+NIN GhostsMD 3.19-27
+NIN GhostsMD 4.28-38
+NIN GhostsMD 4.38B
+NinetyNine
+Ninetynine Teaser (MTV)|Ninetynine Teaser
+Nite Flights
+No Going Back
+No Reflection
+No Son of Sam
+Nod If You Understand
+Noise
+Non-Entity|Non-Entity (summer footage)
+None Entity
+None of the Suns
+Not Anymore
+Not So Pretty Now
+Not What It Seems Like|Not What It Seems Like (Deviations 1)
+Nothing Matters
+Now I Am Nothing
+Now I'm Nothing
+Number Nine
+Obsequey (The Death of Art)|Obsequey
+Odds of Even
+On the Wing
+One
+One Assassination Under God
+One Way to Get There|One Way to Get There (Deviations 1)
+Only Everything
+Only My Violent Heart
+Only Screams
+Only Sometimes
+Only Way Through
+Operand
+Out in the Open
+Out in the World
+Outside
+Over and Out
+Overneath the Path of Misery
+P Is for Porno
+Pablo
+Paint You With My Love
+Para-Noir
+Parallel Dimensions
+Paranoiac
+Parasite
+Peculiar
+People Who Died
+Perculiar
+Perfume
+Permanence
+Physical|Physical (You're So)|You're So Physical
+Piggy, the Frail
+Pilgrimage
+Pinion + Somewhat Damaged
+Pinion/The New Flesh|The New Flesh/Pinion
+Pinion-Wish
+Piss in the Wound
+Pistol Whipped
+Play the Goddamned Part
+Please|Please (+Appendage)
+Posthuman
+Preaching
+Prelude (The Family Trip)|Prelude|Prelude (Family Trip)
+"President Dead"
+Pretty as A ($)|Pretty as A
+Pretty as a Swastika
+Pretty Debut
+Procardia
+Protesting Christians
+Psychical
+Purest Feeling
+Quake Theme
+Raise the Red Flag
+Red Black and Blue
+Red Head|Red (in My) Head
+Red Scab
+Redeemer
+Repent
+Reptilian
+Resident Evil
+Resident Evil Main Title Theme
+Resident Evil Theme
+Respected but Rejected
+Reunion
+Revelation #12
+Revelation #9
+Revelations #12
+Right Behind You
+Right Track Theme
+Right Where It Belongs
+Right Where It Belongs V.2
+Ringfinger|Ringfinger (Twist)|Twist (Ringfinger)
+Ripe
+Ripe With Decay
+Rock 'n' Roll
+Rock'n'Roll
+R.S.V.P.
+Run Like Hell
+Running
+Running to the Edge of the World
+Sacrifice of the Mass
+Sacrilegious
+Sam Son of Man|Man Son of Sam
+Satellite
+Saturnalia
+SAY10
+Scabs, Guns and Peanut Butter
+Scapegoat
+Scaredy Cat
+Scary Monsters (and Super Creeps)|Scary Monsters
+School's Out
+Screaming Slave
+Seizure of Power
+Self-Destruction
+Self Destruction, Final
+Self Destruction, Part Three
+Self Destruction, Part Two
+Shadow Over Me
+She Isn't My Girlfriend
+She's Gone Away
+She's Not My Girlfriend
+Shit Mirror
+Shitty Chicken Gang Bang
+Shop-Sha
+Sick City
+Slate
+Slave Only Dreams to Be King
+Sleppy Hollow
+Slipping Away
+Slo-Mo-Tion
+Slutgarden
+Small Town Life
+Smells Like Children
+Snuffy's VCR
+So Tired
+Soft Trees Break the Fall
+Solid
+Solve Coagula
+Something I Can
+Son of Man
+Sonne
+Spaceboy
+Spooky Gallery
+Standing in Line
+Star***kers, Inc.
+Starfuckers|Starfuckers (cut)
+Stigmata
+Still Remains
+Still Right Here
+Still (teaser)|Still
+Strange Kind of Love
+Strange Same Dogma|Same Strange Dogma
+Strawberry Fields
+String Quartet
+Subterraneans|Subterraneans (God Break Down The Door/The Frail Interpolation)
+Such
+Suck Version 1
+Suck Version 2
+Suffocation
+Suicide Is Painless
+Suicide Snowman
+Sunspots
+Supernaut
+Superstar Tantrums on the Road
+Surrender
+Survivalism_OpalHeartClinic_Niggy_Tardust!(Escaped...
+Survivalism_tardusted
+Sweet Tooth
+Sympathy for the Parents
+Taken|Taken (Deviations 1)
+Talking
+Target Audience (Narcissus Narcosis)|Target Audience
+Target Identified
+Tattooed in Reverse
+Teenage Wildlife
+Telephone|The Telephone
+Tell Me
+Temp Fix
+Terminal
+Thaeter
+That's What I Get
+The Arsonist
+The Art of Self Destruction, Part One
+The Background World
+The Beauty of Being Numb
+The Beauty of Being Numb Section B
+The Beginning of the End|Beginning of the End|The Beginning of the End (CTV)
+The Bright Young Things
+The Collector
+The Continuing Excesses of Brian Warner
+The Cursed Clock
+The Day the Whole World Went Away
+The Devil Beneath My Feet
+The Downward Spiral|Downward Spiral|The Downward Spiral (A Gilded Sickness)
+The Downward Spiral New Flesh
+The Downward Spural (Re Constructed)|The Downward Spural
+The Drugs Pech
+The Eater of Dreams
+The End
+The Fall of Adam
+The Fireman
+The First Betrayal
+The Flowers of Evil
+The Four of Us Are Dying
+The Frail & The Wretched
+The Gardener
+The Great Below
+The Great Collapse|The Great Collapse (Things Falling Apart)
+The Great Destroyer|The Great Destroyer (Rectified)|The Great Distroyer
+The Greater Good
+The Hall of Souls
+The Hand That Dubs
+The Hand That Feeds Ambience
+The Hand That Feeds Ambient Loop 1
+The Hand That Feeds Ambient Loop 2
+The Hand That Feeds Backing Vox
+The Hand That Feeds Bass
+The Hand That Feeds Bass Ch 1
+The Hand That Feeds Bass END Loop
+The Hand That Feeds Bass Verse Loop 1
+The Hand That Feeds Breath Lead Vox
+The Hand That Feeds BV 1
+The Hand That Feeds BV 2
+The Hand That Feeds BV 3
+The Hand That Feeds BV 4
+The Hand That Feeds Ch1 Vox
+The Hand That Feeds CH2 Lead Vox
+The Hand That Feeds Coco Loop 1
+The Hand That Feeds Coco Loop 2
+The Hand That Feeds Coco Loop 3
+The Hand That Feeds Coco Puff Loop 1
+The Hand That Feeds DDL Mid Perc 2
+The Hand That Feeds DDL Mid Perc 3
+The Hand That Feeds Drum Comp
+The Hand That Feeds Drum Fill 2
+The Hand That Feeds Drum Loop 1
+The Hand That Feeds Drum Loop 2
+The Hand That Feeds Drum Loop 4
+The Hand That Feeds Drum Loop 5
+The Hand That Feeds Drum Loop 6
+The Hand That Feeds Drum Loop 7
+The Hand That Feeds Drum Loop 8
+The Hand That Feeds Drum MID 1
+The Hand That Feeds Drum MID 2
+The Hand That Feeds Drum MID 3
+The Hand That Feeds End Drum Loop
+The Hand That Feeds End Synth Riff
+The Hand That Feeds End Synth Seq
+The Hand That Feeds End1 Lead Vox
+The Hand That Feeds End2 Lead Vox
+The Hand That Feeds End3 Lead Vox
+The Hand That Feeds End4 Lead Vox
+The Hand That Feeds End5 Lead Vox
+The Hand That Feeds End6 Lead Vox
+The Hand That Feeds Filtered
+The Hand That Feeds GTR Ch Riff 1
+The Hand That Feeds GTR CH Riff 2
+The Hand That Feeds Gtr Riff 1
+The Hand That Feeds Gtr Riff 2
+The Hand That Feeds GTR Riff 3
+The Hand That Feeds Hat Loop 1
+The Hand That Feeds Hat Loop 2
+The Hand That Feeds Hat Loop 4
+The Hand That Feeds Hat Loop End 1
+The Hand That Feeds Hat Loop End 2
+The Hand That Feeds Hat Loop Fill
+The Hand That Feeds Hat Loop Tail
+The Hand That Feeds Lead Vocals
+The Hand That Feeds Melodic Guitar
+The Hand That Feeds Mid DDL Perc 1
+The Hand That Feeds MID Lead Vox
+The Hand That Feeds Mod Synth Riff
+The Hand That Feeds Perc Loop 1
+The Hand That Feeds Percussion
+The Hand That Feeds (Reason(able) by Attilaacs)|The Hand That Feeds (Reason by Attilaacs)
+The Hand That Feeds Riff Guitar
+The Hand That Feeds Synth
+The Hand That Feeds Synth-Perc 1
+The Hand That Feeds Synth Riff 1
+The Hand That Feeds Synth Riff 2
+The Hand That Feeds Synth Riff 3
+The Hand That Feeds Synth Textures
+The Hand That Feeds Synthetic Perc
+The Hand That Feeds Tom Pattern 1
+The Hand That Feeds Tom Pattern 2
+The Hand That Feeds Toms
+The Hand That Feeds V1 Lead Vox
+The Hand That Feeds V2 Lead Vox
+The Hand That Feeds Virus Seq
+The Hand That Feeds You
+The Hands of Small Children
+The Heart's Filthy Lesson
+The Horrible People
+The Idea of You
+The KKK Took My Baby Away
+The La La Song
+The Last Day on Earth
+The Loop Closes
+The Lovers
+The Man Who Sold the World
+The March|The March (Deviations 1)
+The Marilyn Manson Star Profile
+The Mark Has Been Made|Mark Has Been Made
+The Mephistopheles of Los Angeles
+The New Flesh|New Flesh|The New Flesh (noisy)
+The Nine Inches of Nails
+The Not So Beautiful People
+The Omen|The Omen (Damien II) (Chopped Not Slopped)
+The People
+The Perfect Drug|The Perfect Drug (Aphrodite)|The Perfect Drug (Meat Beat Manifesto)
+The Persistence of Loss
+The Reaction
+The Red Carpet Grave|Red Carpet Grave
+The Reflecting God, Part 1
+The Reflecting God, Part 2
+The Rituals of Dissent
+The Speed of Pain|Speed of Pain
+The Spooky Kids
+The Suck for Your Solution
+The Tailor
+The Things You Own
+The Tourniquet Prosthetic
+The Tourniquet Prosthetic Dance Mix
+The Voyeur of Utter Destruction
+The Warning
+The Way I Am|Way I Am
+The Way Out Is Through
+The Worriment Waltz
+Theater
+Theatre
+Theme for Tetsuo the Bullet Man
+They Said That Hell's Not Hot
+Thingmaker
+Things Falling Apart Teaser
+Third Day of a Seven Day Binge
+This Changes Everything
+This Is Halloween
+This Isn't the Place
+Those Fuckin Bitches
+Threats of Romance
+Thrift
+Throw This Away
+Together
+Tough
+Tovars Vanilla Milkshake
+Trent
+Trent Reznor in Conversation With...
+Trent Speaks
+Trent Speaks About La Mer
+Trent Talks
+Trio No. 2 in E-flat major
+Trouble in the Van
+Trust Fades
+Turn This Off Please
+TV TV
+Twenty-Four Hours
+Twist
+Tyler's Self Destruction
+Unalive
+Uncensored Footage of the Dope Show
+Under Pressure
+Underneath It All
+Underneath the Skin
+Unkillable Monster
+Untitled|Untitled (Web)
+Untitled 01
+Untitled 02
+Untitled 03
+Untitled 05
+Untitled 06
+Untitled 07
+(untitled 2)
+Use Your Fist and Not Your Mouth
+Use Your Fists
+User Friendly
+V3553L
+Valentine's Day
+Various Methods of Escape
+Vessel|Vessel (Incomplete)
+Victory
+Vodevil
+Volcanic Eruptions
+Warsaw
+Warship My Wreck
+Was It Worth It?|Was It Worth It? (Deviations 1)
+We Are Chaos
+We Are the All Singing All Dancing Crap of the World
+WE KNOW WHERE YOU FUCKING LIVE
+We Prick You
+We Take Mystery to Bed
+Welcome Oblivion
+Welcome to Fight Club
+We're From America
+What Goes Around Comes Around
+What Have You Done?
+What If We Could?
+When It Happens (Don't Mind Me)|When It Happens
+Where Did Our Love Go
+Where Is Everybody?
+While I'm Still Here
+White Knuckles|White Knuckles (video)
+White Mask|White Mask (Deviations 1)
+White Trash
+Who Wants to Live Forever?
+Wight Spider
+Wise Up! Sucker
+With Faith
+With Teeth
+Working Class Hero
+Wormboy
+Wormboy Gets His Wings
+Wow|The Wow
+Wrong Radio Noise
+X.Y.U.
+You and Me and the Devil Makes 3
+You and the Devil Makes 3
+You Can't Die Young
+You Know What You Are?|You Know Who You Are
+Your New Normal
+Your Touch
+You're Going Deeper
+You're So Vain
+Z3R0 5UM
+Zero State
+Zero-Sum|Zero-Sum (Optimal)|Zero-Sum (z3r0'5 & 0n3'5)
+Zoo Station

@@ -1,0 +1,314 @@
+prompt: Name an album by Peter Gabriel, Phil Collins, Sting or the Police.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Reggatta de Blanc
+So
+Ten Summoner's Tales
+Zenyattà Mondatta
+...But Seriously
+Face Value|Face Value (Deluxe Editon)
+[2]
+Ghost in the Machine
+Outlandos d'Amour
+Peter Gabriel|Car|Scratch|Security|Deutsches Album|Peter Gabriel III|Melt
+Synchronicity
+Mercury Falling
+Hello, I Must Be Going!
+No Jacket Required
+The Dream of the Blue Turtles
+Brand New Day|Brand New Day: The Remixes
+The Soul Cages
+Both Sides
+Dance Into the Light
+[3]
+Up
+Scratch My Back|Scratch My Back / And I'll Scratch Yours
+Us
+New Blood|New Blood: Live in London
+Testify
+If on a Winter's Night...
+Birdy: Music From the Film|Birdy
+Live!|Vol.2 Atlanta 1983 Live|Live (Unapproved)
+Symphonicities
+i/o|io|o\\i
+Serious Hits... Live!|Hits Live 1990-1997|Serious Hits
+The Last Ship|The Last Ship: Original Broadway Cast Recording
+...Nada como el sol: Selecciones especiales en español y portugués|...Nada Como El Sol
+57th & 9th|57th & 9th: Live From Chicago
+And I'll Scratch Yours
+OVO
+Secret World Live
+Plays Live
+Shaking the Tree: Sixteen Golden Greats|Shaking The Tree: 16 Golden Greats|Shaking the Tree
+...All This Time
+Fields of Gold: The Best of Sting 1984-1994|The Best of Sting|Fields of Gold
+Greatest Hits|Their Greatest Hits|Every Breath You Take|Every Breath You Take: The Classics|Every Breath You Take: The DVD|Every Breath You Take: The Singles
+Demolition Man
+Message in a Box: The Complete Recordings|Message in a Box
+The Very Best of... Sting & The Police|The Very Best of
+Acoustic Live in Newcastle
+Duets|Duetos
+Hit|Hit (The Definitive Two CD Collection)|Peter Gabriel: The Definitive Two CD Collection
+Live Blood
+My Songs|My Songs (Live)
+[5]
+...Nothing Like the Sun
+[4]
+12″ers
+1979-9-29: Hotel Diplomat New York City|1979-9-29
+1987 World Tour
+2001 Diamond Collection
+25 Years
+3.0 Live
+44/876|44/876: The Remixes
+A Little Bit of Something for the Weekend
+A perfect night in Houston
+A Touch of Jazz
+A Walk in the Park
+A Whiter Shade of Pale
+Acoustic Tales Live
+Ain't No Sunshine
+All Live!
+All Thease Time/Unplugged Rehearsal + Live
+All Time Hits 1980-2002
+Another Day in Fukuoka
+Arigato
+Around the World
+Assorted Rare Treats|Assorted Rare Treats (B-Sides & Rare Tracks)
+At Fukuoka Dome: Live|At Fukuoka Dome
+At the Movies
+At the Tower: Philadelphia Broadcast 1982|At the Tower
+B-Sides and Rarities|Rarities, A' & B' Sides|Rarities, A' & B' Sides (1982-1996)
+Back to Front 2012: 09.16.12 Quebec City, QC|Back to Front 2012|Back to Front 2012: 09.18.12 Montreal, QC
+Back to Front 2013: 03.10.13 Vienna, Austria|Back to Front 2013|Back to Front 2013: 08.10.13 Geneva, Switzerland
+Back to Front 2014: 02.05.14 Cologne, Germany|Back to Front 2014|Back to Front 2014: 06.05.14 Budapest, Hungary
+Back to Front EP
+Back to Front: Live in London|Back to Front: Peter Gabriel - Live in London|Back to Front
+Back to Front Winter 2014: 04.12.14 Newcastle, UK|Back to Front Winter 2014|Back to Front Winter 2014: 08.12.14 Aberdeen, UK
+Before Us: A Brief History|Before Us
+Behind the Lines
+Best 2002-2003
+Best Ballads
+Best Of|The Best Of
+Best Songs
+Book of Memories
+Born in the 50's
+Bring On the Night
+Captured Live!
+Certifiable: Live in Buenos Aires|Certifiable
+Chicago '91
+Classic In Concert: Live at Hatfield Polytechnic|Classic In Concert
+Cochise
+Collection
+Collection 2000
+Come Talk to Me Live
+Compact Hits
+Complete Chicago Sessions
+Complete Timothy White Sessions, Volume 1|Complete Timothy White Sessions|Complete Timothy White Sessions, Volume 2
+CV
+Dance Lessons: The DITL Demos|Dance Lessons
+Darkness|Darkness (the Engelspost remixes)
+Diamond Hits 2011 Remastered
+Digitally Remastered
+Dolphins
+Don't Stand So Close to Me '86
+Every Move You Make: The Studio Recordings|Every Move You Make
+Evolution 1
+Evolution 2
+Fifteen Healing Bites
+Finally... The First Farewell Tour|Finally
+Five Live!
+Flexible Strategies
+Flotsam and Jetsam|Jetsam & Flotsam|Jetsam & Flotsam (·The Rest·)
+Flying Hits 6
+FM Broadcast August 1994
+For a Few Ones!
+Forever Gold
+From Genesis To...
+Full Stretch
+Games Without Words
+G.H. Live - Show in Germany|G.H. Live
+Ghosts of the Police...Exorcized
+Going Back|Going Back / Testify|Going Back: Live At Roseland Ballroom, NYC
+Gold
+Golden Collection 2000
+Greatest Ballads
+Growing Up Live|Growing Up U.S. Tour 2003
+Half Blood
+Hand in Hand
+Happy Birthday Sting
+...Hits
+...Hits²
+Human Rights Now 1988
+I Don't Remember
+I Know What I Like
+I\\O From Secret World
+I Shall Be Released
+In Concert|In Concert: Live American Broadcast '77
+In Concert 2008 - Live at Tokyo Dome|In Concert 2008
+In the Air Tonight
+In the Big Room
+It's Probably Me / Storie Per Sopravvivere|It's Probably Me
+King Biscuit Tower Theater 1982|King Biscuit Tower Theater 1982 (live)
+Lalo's Selection: Best of Phil Collins and Genesis|Lalo's Selection
+Laser Villians
+Last Session
+Lay Your Hands on Me
+Live 2009: 18·03·09 Caracas, Venezuela|Live 2009|Live 2009: 22·03·09 Buenos Aires, Argentina
+Live and Loose in Paris
+Live at Hatfield Polytechnic 1979
+Live at Montreux 2004
+Live at Paradiso 1979
+Live at Rosemont Horizon
+Live at TFI Friday
+Live at the Bataclan
+Live at the BBC
+Live at the Hollywood Bowl
+Live at the Olympia Paris
+Live at The Spectrum
+Live at WOMAD 1982
+Live From a Secret World
+Live From the Board: Official Bootleg|Live From the Board
+Live Ghost in the Machine
+Live in Athens 1987
+Live in Berlin
+Live in Boston 1979
+Live in Central Park
+Live in Cleveland 1977
+Live In Los Angeles 1991
+Live in San Francisco 1993
+Live in USA
+Live in Verona 1988
+Live - Quebec City 30
+Live USA|Live at the Roxy 1977|Live USA, Vol. 1
+Long Walk Home: Music From the Rabbit-Proof Fence|Long Walk Home
+Lost BBC Studio Tapes 1978-1979
+Lost Souls
+Love Songs: A Compilation... Old and New|Love Songs
+Many Miles Away
+Meadowlands of Gold
+Mega
+Mercy Street
+Message From New York
+"Message In A Bottle"|"Message In A Bottle" (Vol.1)
+Midnight At Noon|Midnight At Noon (An Acoustic Session)
+Missing in a Box
+Mont de Marsan Punk Festival August 1977
+Moon Walking
+More Than This|More Than This (live)
+My Funny Valentine: At the Movies|Sting at the Movies|My Funny Valentine
+My Senses
+New and Best
+New Blood at the London O2
+No Memories
+No Self Control
+No Song of Mine: The Best of Collins|No Song of Mine
+No Way Out
+Nothing but Live!
+...Nothing Like The Rarities
+Nothing Like the Rising Sun
+On Stage
+On the Air
+On the Air Tonight
+On The Air Tonight Radio Concerts
+One Day Happiness
+Other Sides
+Outlandos d'amour + Reggatta de blanc|Outlandos d'amour / Reggatta de Blanc
+Palladium New York 1979
+Park West, Chicago, Il. May 25th, 1979|Park West, Chicago, Il. May 25th, 1979 (remastered, live on Broadcasting)
+Passion - Early Reference|Passion|Passion: Music for The Last Temptation of Christ
+Pavillion of Memories
+Phil Collins: A Closer Look - Both Sides Tour '94|Phil Collins
+Play: The Videos|Play
+Plays Well With Others
+Post Script
+RARE: A Rare Tracks CD Collection|RARE
+Rare Masters
+Rated PG
+Real World Notes
+Remixed Sides
+Remixes, Rarities & 'B' Sides
+Reunion Concert 1986
+Revisited
+Rockpalast 1978
+Rockpalast Live at Grughalle Essen 1980-10-18
+Sacred Love
+Secret Santiago|Secret Santiago (Chile broadcast 1993)
+Send Your Love
+Send Your Love Remix Album
+Seriously Live in Berlin
+Shock the Rhythm
+Signal to Noise
+Slits on My Back
+So Alive
+Solid Gold Collection
+Son of Man
+Songs From the Labyrinth|Songs From The Labyrinth (Deluxe Version)
+Songs of Love|Songs of Love (Victoria's Secret exclusive)
+Sophia Gardens|Sophia Gardens (the Cardiff broadcast 1980)
+Sound Fruit
+Still Be Love in the World
+Still Growing Up Live 2004: 01.05.04 Ischgl|Still Growing Up Live 2004|Still Growing Up Live 2004: 05.05.04 Dortmund
+Still Growing Up: Live & Unwrapped|Still Growing Up
+Stonybrook
+Strange Fruit
+Studio Outtakes / Live Recordings|Studio Outtakes
+Summer 2003: 06.07.03 Mountain View, CA|Summer 2003|Summer 2003: 06.11.03 Dallas, TX
+Summoner's Travels Collector's Edition
+SW Live EP
+Synchronicity Concert
+Take a Look at Me Now...
+Taking the Pulse
+Tarzan|Tarzan (De Originele Nederlandse Soundtrack)|Tarzan: An Original Walt Disney Records Soundtrack
+"Tarzan" Greatest Hits '2000, Platinum Collection '2000
+The 22nd Birthday Celebration For Prince Hakeem Featuring Bryan Adams
+The 50 Greatest Songs
+The Album Collection
+The Art of the Heart
+The Best of 25 Years
+The Brand New Day Tour: Live From the Universal Amphitheatre|Sting - The Brand New Day Tour: Live From The Universal Amphitheatre|The Brand New Day Tour
+The Bridge
+The Essential Hit's
+The Greatest Hits 1977-1995
+The Journey and the Labyrinth
+The Late Show - New York Broadcast 1978|The Late Show
+The Living Sea: Soundtrack From the IMAX Film|The Living Sea
+The Lost Album & Demos
+The Moon and the Water
+The Night Watch|The Night Watch (Live at the Rijksmuseum)
+The Platinum Collection
+The Police
+The Rest Is Up to You
+The Seas of Silence
+The Singles|The Singles (Expanded)
+The Soul Cages Concert
+The Soul Cages Concert Extended
+The Story So Far...
+The Studio Collection
+The Truth Hits Everybody
+The Ultimate Collection
+The Very Best of Phil Collins
+The Warm Up Tour - Summer 2007|The Warm Up Tour|The Warm Up Tour - Summer 2007: 02/07/07 Brescia · Italy
+They Dance Alone
+Tokyo Seriously
+Trilogy: Rarities 1976-1987|Trilogy
+Ultra Rare Traxx 2
+Ultra Rare Traxx 3
+Ultra Rare Traxx, Volume 1|Ultra Rare Traxx
+Un Abrazo a La Esperanza
+Union
+Union Is Strength
+Unplugged
+Us - Remix
+Vina del Mar Festival - Chile 2/25/11|Vina del Mar Festival
+Voice of Sanity
+Warming Up
+Warms Up in Paris
+We'll Be Together
+We've Been Waiting ... All This Time|We've Been Waiting
+WOMAD Festival 2007
+XM Artist Confidential|XM Artist Confidential (live From the Labyrinth)
+You Ought to Know...

@@ -1,0 +1,6017 @@
+prompt: Name a rock act from Africa or Asia, Japan excluded.
+note: The Middle East and Turkey count.
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+rejects: The Beatles; Queen; The Doors; Elvis Presley; Bob Dylan; Freddie Mercury; The Rolling Stones; Avril Lavigne; Paramore; David Bowie; Lana Del Rey; Motörhead; Jimi Hendrix; John Lennon; Metallica; Pink Floyd; Lordi; Johnny Depp; Led Zeppelin; Linkin Park; Nirvana; U2; Iron Maiden; Elton John; Shakira; Red Hot Chili Peppers; Coldplay; Nightwish; AC/DC; Ozzy Osbourne; Paul McCartney; Ringo Starr; Bruce Springsteen; Frank Zappa; Black Sabbath; Green Day; Rammstein; The Who; Eric Clapton; Janis Joplin; Radiohead; Guns N' Roses; Deep Purple; Chuck Berry; Bon Jovi; KISS; George Harrison; MILEY; Aerosmith; Muse; Megadeth; Bryan Adams; Jim Morrison; Carpenters; Thirty Seconds to Mars; Chester Bennington; The Beach Boys; Sting; Pearl Jam; Oasis; Phil Collins; Dire Straits; Judas Priest; Michael Jackson; Brian May; Alanis Morissette; The Cure; Neil Young; Scorpions; Nine Inch Nails; Alice Cooper; Joe Cocker; Eagles; Yoko Ono; Arctic Monkeys; System of a Down; Marilyn Manson; Duran Duran; Bono; Patti Smith; The Velvet Underground; David Gilmour; Korn; Sex Pistols; Genesis; Kate Bush; Fleetwood Mac; Ramones; James Hetfield; Alice in Chains; Victor Tsoi; Keith Richards; My Chemical Romance; Evanescence; Peter Gabriel; R.E.M.; Madonna; Slipknot; Lou Reed; Roger Waters; The Killers; Limp Bizkit; The Cranberries; Slayer; Rod Stewart; blink-182; Lenny Kravitz; Soundgarden; Foo Fighters; Blur; Iggy Pop; Jimmy Page; Courtney Love; Burzum; Robert Plant; Creedence Clearwater Revival; Maroon 5; Carlos Santana; Olivia Rodrigo; Sigur Rós; Yes; The Smiths; Syd Barrett; Joy Division; Bonnie Tyler; Buddy Holly; Def Leppard; Tool; Rage Against the Machine; Tori Amos; Lacuna Coil; Dream Theater; Deftones; The White Stripes; The Police; The Smashing Pumpkins; Simon & Garfunkel; John Cale; Prince; Franz Ferdinand; Blondie; Billy Joel; Måneskin; Jack Black; ABBA; Serj Tankian; Robbie Williams; Roy Orbison; Nickelback; The Offspring; Jon Bon Jovi; Sum 41; Sid Vicious; Sonic Youth; Avenged Sevenfold; Pantera; Cher; Weezer; Imagine Dragons; Bruce Dickinson; Selena Gomez; Anggun; Uriah Heep; Rush; The Kinks; Sinéad O'Connor; Pussy Riot; Valery Yakovlevich Leontiev; Lynyrd Skynyrd; Kino; The Strokes; Talking Heads; Jefferson Airplane; Apocalyptica; Sepultura; Tina Turner; Sabaton; John Mayer; Opeth; King Crimson; Dave Grohl; Jethro Tull; Mayhem; Roger Taylor; Helloween; Children of Bodom; Beck; Morrissey; Meat Loaf; Fall Out Boy; Lorde; Bring Me the Horizon; Dimmu Borgir; Chris Cornell; Gary Moore; twenty one pilots; HIM; Van Halen; Nina Hagen; ZZ Top; Disturbed; Europe; James Blunt; Hayley Williams; Florence + the Machine; Lars Ulrich; Chris Martin; Depeche Mode; Mick Jagger; Ronnie James Dio; Demi Lovato; Chris Rea; Anthrax; Billie Joe Armstrong; Stevie Nicks; Arcade Fire; Within Temptation; Queens of the Stone Age; Amy Lee; Grateful Dead; Zemfira; Jeff Beck; Toto; Faith No More; Placebo; Little Richard; Venom; Death; Slash; Elvis Costello; Kurt Cobain; Garbage; Billy Idol; PJ Harvey; Johnny Hallyday; Mark Knopfler; Manowar; Siouxsie and the Banshees; The Mars Volta; Snow Patrol; Jerry Lee Lewis; Kings of Leon; The Moody Blues; Pixies; Amy Macdonald; No Doubt; Tarja; Keane; Tokio Hotel; Cream; Björk; Bathory; New Order; Steven Tyler; Joe Satriani; The Rasmus; Tom Petty; Eddie Vedder; Katy Perry; Kirk Hammett; In Flames; Pete Townshend; Boston; Dark Tranquillity; Tame Impala; The Animals; Elliott Smith; Brian Wilson; Mötley Crüe; Cannibal Corpse; Electric Light Orchestra; Whitesnake; Dave Mustaine; Axl Rose; Amon Amarth; Yusuf Islam; Arch Enemy; Epica; Bullet for My Valentine; Dead Can Dance; Tears for Fears; Ian Gillan; Deborah Harry; My Bloody Valentine; X JAPAN; Rob Zombie; Art Garfunkel; MGMT; OneRepublic; Journey; Fiona Apple; Johnny Cash; Liam Gallagher; Noel Gallagher; Cocteau Twins; Edward Van Halen; Leonard Cohen; Bad Religion; Incubus; The Allman Brothers Band; Ewa Farna; Steve Vai; Panic! at the Disco; Jack White; Gary Numan; INXS; Supertramp; Papa Roach; Blind Guardian; Bauhaus; Melanie Martinez; Emerson, Lake & Palmer; Santana; Gojira; P!nk; Bryan Ferry; The Byrds; Manic Street Preachers; Joan Jett; Cradle of Filth; Mogwai; Behemoth; Kreator; BABYMETAL; Chicago; Nick Cave; John Lydon; Rainbow; 3 Doors Down; Porcupine Tree; Céline Dion; Yngwie Malmsteen; Accept; Darkthrone; David Coverdale; Anthony Kiedis; John Deacon; James Taylor; 5 Seconds of Summer; Status Quo; Beastie Boys; The Black Keys; Stratovarius; Audioslave; Sonata Arctica; Carcass; The Cardigans; Pat Benatar; One Direction; Foreigner; Bloc Party; Roxette; Finn Wolfhard; John Frusciante; Bill Haley; The Stooges; Napalm Death; Ghost; Richard Wright; Van Morrison; Godspeed You! Black Emperor; Nick Mason; Tony Iommi; Suzi Quatro; Marianne Faithfull; Ritchie Blackmore; Korpiklaani; Crosby, Stills, Nash & Young; Neil Diamond; WILLOW; Mike Shinoda; Krist Novoselic; The Jimi Hendrix Experience; Travis; Cliff Burton; The Yardbirds; David Byrne; Laibach; Buckethead; Machine Head; The Corrs; NOFX; Dead Kennedys; Anathema; Hole; Bob Geldof; Bonnie Raitt; The Everly Brothers; Godsmack; Trent Reznor; Lemmy Kilmister; Glenn Frey; Flea; Pulp; Roxy Music; Blue Öyster Cult; Slowdive; Three Days Grace
+[1]
+Barış Manço|Baris Manco|Bairs Manco|Mehmet Barış Manço
+Orphaned Land|Resurrection
+The HU|Hu|Hu Band|The Hu Band|TheHu
+DAY6
+CNBLUE|Code Name Blue|C.N. Blue|Code Name Burning Lovely Untouchable Emotional
+Bloodywood
+[2]
+Miriam Makeba|Myriam Makeba|Makeba, Myriam|M. Makeba|Miriam Makebo|Zenzile Miriam Makeba|Miriam Zenat Makeba|Miriam Zenzi Makeba|Mirjam Makeba
+Farhan Akhtar
+Pueng|พุ่มพวง ดวงจันทร์|Pumpuang Duangjan|Phumphuang Duangchan|Poompoung Doungjan|Ramphueng Chithan|Poompuang Duangjan|Rampueng Chit-harn
+mor ve ötesi
+Ainšṭain, Arik|אריק איינשטיין|Arik Einstein|Aric Einstein|Arieh Lieb Einstein|Arieh Lieb "Arik" Einstein|Einstein, Ariq
+Trevor Rabin|Rabin|Trevor Charles|Charles Rabin|Trevon Rabin|Trevor Robin|Trevor Rubin|Trevor Rabinn|Trevor Rabyn|Trevor Raebin|Trevor Charles Rabin|Trevor C. Rabin
+Shreya Ghoshal|Schreya Ghosal|Shreya Ghosal|Indian singer
+Cem Karaca|Cem Baba|Muhtar Cem Karaca
+Erkin Koray
+Jejung|김재중|JaeJoong|J-JUN|Hero Jae Joong|YoungWoong JaeJoong|Kim Jae Joong|Gim Jae-jung|Han Jae-joon|Han Jae-jun|Hero Jaejoong|Kim Jae-jung|Kim Jejung
+DREAMCATCHER|Dream Catcher
+ChthoniC
+Myrath
+maNga
+Teoman|Fazlı Teoman Yakupoglu|Teoman Yakupoglu
+Asaf Avidan
+Aviv Geffen|אביב גפן
+Noah|peterpan|Ariel, Uki, Lukman, Reza, David
+FTISLAND|F.T. Island|Five Treasure Island
+Nike Ardilla|Raden Rara Nike Ratnadilla
+Luna Maya|Luna Maya Sugeng
+Puneeth Rajkumar
+Athena
+Teapacks|טיפקס|Tipex|Tea Packs|Teapaks|HaHotzaa La'Poal
+Kâzım Koyuncu|Kazim Koyuncu
+Yuenyong Opakul|แอ๊ด คาราบาว|Aed Carabao|Ad Carabao
+Izabo
+She Past Away
+Carabao|คาราบาว|Kharabao|Carabao Band
+Ella
+[3]
+Karen Zoid|Karen Louise Greeff
+Edip Akbayram|Ahmet Edip Akbayram
+ONEWE|M.A.S 0094|MAS|Make A Sound|Make a Sound 0094|MAS0094
+Xdinary Heroes
+Jian Cui|崔健|Cui Jian
+Al-Namrood
+Kourosh Yaghmaei|Kourosh Yaghmaie|Kurosh Yahgmaei|Kouroush|Kourosh|Iranian Rock Godfather|Kourosh Yaghmaee
+Leehom Wang|王力宏|Alexander Wang|Wang Lee-Hom|Lee-Hom Wang|Wang Leehom|Wang Li-Hong
+Himesh Reshammiya|Himesh Reshamiya|Himesh Vipin Reshammiya
+Beyond
+Kekal
+Shalom Hanoch|שלום חנוך|Shalom Chanoch|Shalom Hanuh|Ḥanokh, Shalom
+Salem
+Shlomo Artzi|שלמה ארצי|ùìîä àøöé
+NELL
+Mdou Moctar|Mahamadou Souleymane
+Ahmad Dhani|Dhani Ahmad Prasetyo|Dhani Ahmad|Dhani Ahmad Manaf|Dhani Manaf|Ahmad Dhani Prasetyo
+Oaeen|蘇打綠|sodagreen|魚丁糸
+Parannoul|파란노을
+Nafa Urbach|Nafa Indria Urbach
+Tengger Cavalry
+Sonu Nigam|Sonu Niigaam|Sonu Nigham|Sonoo Nigam|Lord of Chords
+Jaurim|자우림|Jaoorimm|Jawoorim|Ja Woo Rim
+Yüksek Sadakat
+Pentagram|Mezarkabul
+Arnel Pineda|Arnel Campaner Pineda
+Korin Allal|קורין אלאל|Corinne Allal|Korin Alal
+Rita|ריטה|Rita Yahan-Farouz|Rita Jahan Foruz|Rita Kleinstein|Rita Jahanforuz|Rita Jehan-Forouz
+Cho Yong Pil|조용필
+Chrisye|Chrismansyah Rahadi|Christian Rahadi
+Dewa 19|Dewa
+Ehud Manor|אהוד מנור
+Emre Aydın|Emre Aydin
+GEM|Tang Tsz-kei|Gloria Tang Sze-wing|GEMM|Get Everybody Moving|Dèng Shīyǐng|Gloria Tang|Gem Tang|Get Everyone Moving|Gloria Tang Shi-wing|Gloria Tang Tsz-Kei
+Mashrou' Leila|Mashrou3 Leila
+Duman
+Moğollar|The Mogol|Les Mogol
+Wu-Bai|伍佰
+Ismaël Lô|Isma l Lo|Iso
+Nine Treasures|The Nine Treasures
+Slank
+SUBMASQ|Subterranean Masquerade
+Mei Feingold|מיי פיינגולד|Meital Slominsky
+Ari Lasso|Ari Bernardus Lasso
+Orhan Gencebay
+MFÖ|Mazhar Fuat Ozkan|MFÖ (Mazhar Fuat Özkan)
+KK|K K|Kay Kay|KayKay|Krishna Kumar|Krishnakumar|Krishnakumar Kunnath
+GIGI
+Rudra
+Rossa|Rossa Roslaina Sri Handayani|Dato' Sri Rossa|Sri Rossa Roslaina Handiyani
+Mashina|משינה
+Grup Yorum
+Shaan|Shann|Shantanu|Shantanu Mukherjee|shan(india,singer)|Shaan (singer)
+Yehudit Ravitz|יהודית רביץ
+Fikret Kızılok|Fikret Kizilok
+Loso
+Yaşar Kurt
+Kıraç|Kirac
+Xu Wei|许巍|ÐíÎ¡
+Barış Akarsu|Baris Akarsu
+Eraserheads|Eheads
+JerryC|Jerry C|Jerry Chang
+Almôra
+Blondie Chaplin|Terence William Chaplin
+Chaba Fadela|شابة فظيلة|Fadela|Fadelah|Fadela Zalmat|Cheba Fadela
+Madmans Esprit|ME
+Chan|방찬|Bang Chan|CB97|Christopher Bang|Christopher Chahn Bahng
+Rami Kleinstein|רמי קלינשטיין|øîé ÷ìéðùèééï
+Selda Bağcan|Havva Selda Bağcan
+Nidji
+Voice of Baceprot|VOB
+V.I|승리|SEUNGRI|Victory|Lee Seung-hyun|v1xbliss|Vũ Hà Anh|Aprxel
+Altan Urag
+Useless ID
+Bombino|Omar Moctar|Goumar Almoctar|Omara Moctar
+Tang Chao|唐朝|Tang Dynasty
+Search
+Second Hand Rose|二手玫瑰|ershou meigui
+Ehud Banai|אהוד בנאי
+Jambinai|잠비나이
+Wormrot
+Gaye Su Akyol
+Rockfour
+Krisdayanti|KD|Kris Dayanti|Christ Dayanthy|Kris Dayanti Trenggono
+Dana Berger|דנה ברגר
+San Ul Lim|산울림|Sanulrim|San Ui Lim|Sanulim
+Civil Twilight
+Kailash Kher|Kailesh Kher
+Eviatar Banai|אביתר בנאי|Aviatar Banai|Evyatar Banai|Evitar Banai|Avitar Banay
+Sheila on 7|So7|ShielaON7
+Jung Yong Hwa|정용화
+XavlegbmaofffassssitimiwoamndutroabcwapwaeiippohfffX|Xavleg
+Sadistic Divine
+YUTA|Yuta Nakamoto|YUTA(NCT)|YUTA of NCT|Nakamoto Yuta|NCT YUTA
+Nicky Astria|Nicky Nastiti Karya Dewi
+Seventeen
+Koma Wong|黃家駒|Huang Jiaju|Wong Ka Kui|Koma Wong Ka Kui
+Big Ass|บิ๊กแอส
+Fokofpolisiekar
+Mosh Ben Ari|מוש בן ארי
+Hae Chul Shin|신해철|Shin Hae Chul|Crom
+Hurd|Хурд
+Boohwal|부활|Born Again
+Min Hyuk Kang|강민혁
+Shahin Najafi|Morteza Najafipoor Moghaddam
+Hayko Cepkin
+Rolling Quartz
+Black Panther|黑豹|Hei Bao|Black Leopard
+Lee Hongki|이홍기|Lee Hong Ki|Lee Hong Gi
+Saber Al Roubai|صابر الرباعي
+Berry Sakharof|ברי סחרוף
+Acrassicauda
+Kim Kyung Ho|김경호
+The Awakening
+Asaf Amdurski|אסף אמדורסקי
+Brain Failure
+Prime Circle
+Yoni Rechter|יוני רכטר
+Shaun Morgan|Shaun Morgan Welgemoed|Shaun Welgemoed
+Woohyun|남우현|NAM WOO HYUN
+Koes Plus
+Silly Fools
+Jun Zheng|郑钧|Zheng Jun
+Potato
+Minimal Compact
+Kargo
+Gidi Gov|גידי גוב
+No Party for Cao Dong|草東沒有派對
+Rabbi Shergill
+Biyouna
+YB|윤도현 밴드|YOONBAND
+Mỹ Tâm|Phan Thị Mỹ Tâm
+Once Mekel|Elfonda Mekel|Once
+Redd
+bodyslam|body slam
+Jung Shin Lee|이정신
+Rebop Kwaku Baah|Reebop Kwaku Baah|Anthony Kwaku Baah
+Superr|Assn|The Noisemaker|44 Baby|Xliv|Fourty Four the goat
+Chu Zhang|张楚|Zhang Chu
+Junoon
+Freshlyground|Freshly Ground
+Chuan Chao|趙傳|Chief|Chiu Chuen
+The Parlotones
+Sinn Sisamouth|ស៊ីន ស៊ីសាមុត|Sim Sisamouth|Sisamut|Sin Sisa Mouth|Sin Si Samouth|Sin Sisamouth
+Demonic Resurrection
+Harun Tekin|Sami Harun Tekin
+Wings
+Ogün Sanlısoy|Saim Ogün Sanlısoy
+Kim Kwang Seok|김광석|Kim Kwangseok
+Yoon|강승윤|Kang Seung Yoon|Seungyoon
+Hoppipolla
+Awie|King of Rock Malaysia
+Yoni Bloch|יוני בלוך
+Zuriaake|葬尸湖
+No Brain
+Padi Reborn|Padi
+Parokya ni Edgar
+Shin|信樂團|信
+Lee Jong Hyun|이종현|Jong-hyun Lee
+Dear Jane
+Omnipotent Youth Society|万能青年旅店|Wànnéng Qīngnián Lǚdiàn
+The Churchills|הצ׳רצ׳ילים|Jericho Jones|Jericho
+Bo Liang|梁博
+Rona Kenan|רונה קינן|Rona Keynan|Rona Keinan|øåðä ÷éðï
+Bulutsuzluk Özlemi
+Asian Glow|Doof
+Cenotaph
+F.I.R.|Fēiér Yuètuán
+Luba|Lubomyra Kowalchyk
+Pablo Rosenberg|פבלו רוזנברג
+[5]
+WITCH|The Witch
+[4]
+(((...)))|Three Black Dots in The Brackets
+0x9
+10-20 Project
+100 Derece
+100% Dongo
+1000 Funerals
+10cm|10 centimeters
+110
+1127
+127|١٢٧
+13AD|13 AD
+13Steps|13 steps
+13th Omen
+14120912519
+16Stitch|16 Stitch
+18fevers
+1974 AD
+1976
+1984
+1set|원셋
+206 & Thinkers|206和思想者|206 He Si Xiang Zhe
+21. Peron
+22cats
+24Hours|24 Hours|24 Hour Party People
+25 Hours
+2pillz|Phạm Phú Nguyên|Phạm Nguyên
+3 Hürel|3 Hur-el|3 Urel
+30年前，50年后
+<<<30s
+340ml
+369Universe The Artist
+3EYES GANG
+3rd Line Butterfly|3호선 버터플라이
+404|404seoul
+48V
+49 Morphines
+4getmyname
+4our
+5 Revolutions
+53A
+590s
+6號
+6.Cadde
+6Cyclemind|6 Cycle Mind|Six Cycle Mind
+6LA8
+7 Kurcaci
+72hrs
+75A
+7nightsatsea
+7Star Styaneo
+7UPPERCUTS
+8 Immortals Restaurant
+80 Kalibre
+831|八三夭|Bā Sān Yāo
+8mm Sky
+9 and The Numbers|9와 숫자들
+911 Pigs
+99Anger|ninety nine anger|99 Anger
+9xacly
+A Good Day For Killing
+A. Halim|Abdul Halim bin Mohammad Diah
+A Land of Sunshine|ארץ שמש|Sun Land Band
+A Moonlight Fairy's Comeback with a Grand Slam Home Run|달빛요정역전만루홈런|Moonlight Nymph
+A Music Theory
+A New World If You Can Take It|ANWIYCTI
+A. Rahman Hassan
+A. Ramlie|Ramli bin Ahmad
+A Strange Bear Makes Music
+A-Yue|張震嶽|Ayal Komod
+A11UREA
+...Aaaarrghh...
+Aag
+A'almareekh|عالمريخ
+Aamir Zaki
+Aarlon
+Aarwahtha
+Ababil
+Abanoch
+Abathur
+Abdee Negara|Abdi Negara Nurdin
+Abed
+Abhaya Hiranmayi|Hiranmayi
+Abhinav Khairnar
+Abhorer|Perfidious|Technophobia
+Abhorrence
+Abhorsick
+Abidetherein
+Abino's Fieldnotes
+Abolish
+Abominable Devourment
+Abonation
+Abosranie Bogom
+ABOUT
+About Us
+Abrakadabra
+Abranis|Les Abranis
+Abrasion
+Absence!
+Absence of the Sacred
+Abstract Truth
+ABTB
+Abu Lahab
+Abuser
+Abyssed
+Abyssius
+A.C.A.B.
+Accursed
+Accusefive|告五人
+Acedia
+Acel Bisa van Ommen|Acel Bisa
+Achah Saputra
+Achar
+Acherozu
+achime
+Achmad Albar|Ahmad Syech Albar
+Achtung
+Acid Magus
+Acid Moon and the Pregnant Sun
+Acid Rain
+Acollective
+Acrid Semblance
+AcrimonY
+Acropolis
+Acrosome
+Across Seconds
+Acrovaya
+acxesa
+Adam|אדם|Kris Life
+Adamlar
+Adar Alfandari
+Adbhutam
+Add 4|신중현|Shin Joong Hyun
+Adi Madanes|עדי מדנס
+Adi Shaham|עדי שחם
+Adil Omar
+Aditaya Balani
+Adithya J Nair
+Aditya Jagdhane
+Aditya Rikhari
+Adnan Abu Hassan
+Adnan Othman
+ADNL|Adenalyne
+Adorn Mahin|Tajbhir Ahmed Mahin|Singer Mahin
+ADOY
+Adultchild|어른아이
+Advent Call
+Adventnote
+Aefen Styrra
+Aegis
+Aek Gwi|厄鬼
+Aeon Patronist
+Aestees
+Afet Serenay
+Affliction
+Afous D'Afous
+Afra
+Afreet
+After Six
+AfterImage|After Image
+Aftermath
+Aftersundown|After Sundown
+Aftertaste
+Against Evil
+Against Humanity|亵渎人性
+Agaw Agimat
+Age of Indica
+Age of Water and Wood|水木年华|Shui Mu Nian Hua
+AGGI
+AggronympH
+Aglare Light
+Agnee
+Ağrı Dağı Efsanesi
+Agro
+Aharon Segal
+Ahl Nana
+Ahmad Zahir
+Ahoora
+Ahu Kelesoglu|Ahu
+Ahvak|Verdun
+Ai Yan 哀豔
+Aizat|Muhammad Aizat bin Amdan|Aizat Amdan
+Ajal
+Ajdath
+AKA|Group AKA
+Akalbangsat
+Akar
+Akbaba
+Akchay
+Akeldama
+Akher Zapheer
+aKING
+Akiva|עקיבא
+Akkedis
+Akrunant
+Aksan Sjuman
+Aktion
+Akvan|اكوان
+Al Badr Nasrat|نصرت البدر
+Al-Bara'em
+Al Basim|Basim Al-Hashimi
+Al James
+Alamid
+Alan! Let's Move On
+Alan Po|布志綸
+Alan Tam|譚詠麟|Tan Yong Lin
+Alarm the Captain
+Albatross
+Albert de Wet
+Albert Frost
+Albinobeach
+Alcoholocrust
+Alcor
+Alec Griffiths
+Alegro
+Alena Murang|Alena Ose' Murang
+Alergi
+Alex Keston
+Alexa
+Alexandra Brass Band
+AlFaris Saif|سيف الفارس
+Alfredo Chen Singers
+Algiers|אלג'יר
+Ali Alam
+Ali Azmat
+Ali Baghbani
+Ali Haider|HeyAlihaider
+Ali Sasha
+Alice Syndrome
+Alien Anomaly
+Alien Fucker
+Alienoid|异种
+Alik Tarraf|Alik Taraf|Ali Tarraf
+Alireza Jadidi
+Alkibar Jr.|Alkibar Gignor|Alkibar Junior
+All In One
+All These Wasted Nuts
+Allarys
+Allegro Fudge
+Allen Omoregie|Allen Omoregie Igbinomwanhia Benson
+Alleycats
+Allura
+Ally Khamai
+Almach
+Almana Shchora|אלמנה שחורה
+Alon Eder|אלון עדר
+Alon Oleartchik|אלון אולארצ׳יק|Alon Olarchik
+Alona Daniel|אלונה דניאל
+Alperen Ünal|Alperen Remzi Ünal
+Alpheratz*
+altan
+Altar
+Alterations
+Alvha
+AlwaysBeSmile|MD Abdul Ahad Shanto|AlwaysBeSmile2K
+Amabano
+Aman Bahuguna
+Amanaz
+Amaria Hamadalher
+Amaseffer
+Amateur Takes Control
+Amazing Show|美秀集團|Bisiugroup
+Amber
+Amber Light Choices
+AmbondronA
+Amen Graves
+Amen Viana
+Amersham
+Amerta
+Amigdala
+Amir Dadon|אמיר דדון
+Amir Douglas Seyfi
+Amir Lev|עמיר לב
+Amit Dagan|עמית דגן
+Amit Erez
+Amjad Hassan RJP
+AMK
+AMMARDZKK|Dzaky Ammar Caesaryan
+Ammouri M'barek
+AMNEZIA
+Amogh Symphony
+Amokkshan
+Amonra
+Amor Easton|阿莫東森|amoxitoxin.
+Amorphia
+Amorphous Dominion
+Amos Ben David|עמוס בן דוד
+Amos Zimmerman
+Amuk
+Amy Search|Amy|Suhaimi Bin Abdul Rahman
+An Kun
+Anak Bayan
+Analdicktion
+Analgesia
+Analog Summer
+Analtopsy
+Anand Bhaskar Collective
+Ananda Shankar|Amanda Shankar
+Anansy Cissé
+Anarchadia
+Anarchy Jerks|Anarchy Boys|A-Jerks
+Anarcute
+Anarth
+Anat Damon
+ANATTA|อนัตตา
+Ancestor
+& The Centurions
+Andal Sukabe
+Andi Liany|Andy Liany|July Hendri
+Andmore
+Andra and the BackBone
+Andrew Spence|Andrew James Spence
+Andy is Typing...
+Ang Bandang Shirley
+Angband
+Angel Heart
+Angel Vengeance
+Anger 奰
+Angie and the Affections
+Angie Peach|Evangelia Chazimarkou
+Angulimala
+Anil Nayak
+Anima
+Animanick
+Animato
+Animus
+Ankst
+Ankur Sarsiya
+Anlipnes
+Anna Judge April
+Annalynn
+Annemarie
+Annie Lin
+Annyeongbada|안녕바다|Bye Bye Sea
+Anodize|Anodized
+Anomalyst
+Another Idea
+Anoushbard
+Ansejerrix|Anse Jerrix|Anslem Jericho
+Anteinfierno
+Anthelion
+Anthems of Isolation
+Anthony Wong|黃耀明|Huang Yao Ming
+Anthropophagus Depravity
+Antim Grahan
+Antim Sanskar
+Antinomy|Adir Sahar
+Antiseptic
+Antisilence
+Antraks
+Anuryzm
+Anuv Jain
+Anxious Living
+Aortic Regurgitation
+AOUI
+Aparthiva Raktadhara
+Apartmanlar
+Apartment Khunpa|อพาร์ตเมนต์คุณป้า
+Apaşlar
+Aperco
+A.P.F.A.P.W.A.A
+Aphasia|阿飛西雅
+Aphasiac
+Apo & the Apostles
+APO Hiking Society
+Apocalypse|啟示錄
+Apollo 18
+Apost
+Appäratus
+Apparition
+April|April Mandil
+April 2nd
+Arafel
+Arallu
+Arash Abolfathi
+Arashk
+Arav Krishnan
+Aravt|Аравт
+Arba Esrey Oktavot|ארבע עשרה אוקטבות
+Arbovirus
+Arcana XXII|Arcana 22
+Archangel
+Arda Yıldırım
+Ardolf|Kwok Kenny
+ARE
+Areal Kollen|DJ Areal Kollen
+Ari Barokas
+Ari Gorali|ארי גורלי
+Ari Nurdiman|arri
+Ariel|Ariel Noah|Nazril Irham
+Ariel Horowitz|אריאל הורוביץ
+Ariel Zilber|אריאל זילבר
+Aries Tanto
+Ariesta Birawa Group
+Arif|Rotworks|Mohammad Arif Suhaimi
+Arik Rudich|אריק רודיך
+Arik Shahar|אריק שחר
+Arik Sinai|אריק סיני
+Aris|Harris Fadzillah bin Daud
+Ariwatan
+Ark
+Arkadi Duchin|ארקדי דוכין|Arcadi Duchin
+Arka'n Asrafokor
+Arkhaytulmayt
+Arkitekture
+Armageddon Holocaust
+Armaghumil
+Armament
+Armand Maulana
+Armin Azar
+Armond Sosna|ארמונד סוסנה
+Armor Force|圣殿骑士乐队
+Arno Carstens|Arno Cartens
+ARNXAV
+Arryam
+Arsames
+Arsenous
+Art Diktator
+Art Supawatt Purdy|Supawatt Aumprasit|Art Supawatt
+Artcell
+Arts Realm
+Arun Shenoy
+Arunaja
+Arunendu Das
+As Bright As The Stars
+Asım Can Gündüz|Awesome John
+As Sahar
+Asaf Avidan & the Mojos
+Asafated
+Asanee & Wasan|อัสนี - วสันต์ โชติกุล
+Asena Özçetin
+Asgaut
+Ashikur Jaman
+Ashira|אשירה
+Ashton Nyte
+Asi Meskin
+Asian Chairshot
+Asilent
+Asin
+Askals
+Askgatt
+Asking Alexandria
+Aslı|Aslı Gökyokuş|Asli Gokyokus
+Asperger
+Asphyxiate
+Assaf Averbuch|אסף אברבוך
+Assaf Erlich|אסף ארליך
+Assasｓin|刺客
+Assault
+Assi Al Hilani|عاصي الحلاني|Assi Al Hillani
+Astar Shamir|אסתר שמיר|Estar Shamir
+Asthenia
+Astoria
+Astreal
+Astrid|Astrid Sartiasari
+Astro Bunny|原子邦妮|Astrobunny
+Astrochemists
+Astrolatry
+Astroninja
+Astwihad
+Asurovishva
+Asuwa Band
+aswekeepsearching
+Asylum Kids
+Asylum Uniform
+Atameo
+Athak
+Atif Farooq
+Atmosphera
+Atomic Forest
+Atomic Saman
+AtomiCulture|Atomic Culture
+AtonalitA
+Atraf|אטרף
+ATSEA
+Atta Girl
+Attic
+August Wahh
+Aum
+Aung La|အောင်လ
+Aung Yin|အောင်ရင်
+Aura Abnormal
+Auratum
+Auriga
+Auriol Hays
+AurorA
+Aurthohin
+Auto
+Autotelic
+Autumn Ode
+Autumn Vacation|가을방학
+AV Okubo|AV大久保
+Avash
+Avdey
+Avi Agababa|אבי אגבבה
+Avi Belleli|אבי בללי
+Avi Rosenfeld
+Avial
+Aviv Guedj|אביב גדג׳
+Aviv Mark|אביב מארק
+Aviv Yaari
+Avnei Hakotel|אבני הכותל
+Avner Strauss|אבנר שטראוס
+AVNEYA
+Avodot Afar|עבודות עפר
+Avoid*Kromer
+Avolition
+Avolver
+Avrumi Weinberg|אברומי וינברג
+Avtipus|אבטיפוס
+Away The Ways
+Awaz
+Awesome Blossom|花漾年華
+Awoken
+Axis Mundi
+Axum
+Aya Korem|איה כורם
+Aya Zahavi Feiglin|איה זהבי פייגלין
+Ayat
+Ayaz Gorakhpuri
+Aydilge|Andac Aydilge Sarp|Aydilge Sarp
+Aye Chan May|အေးချမ်းမေ
+Ayham
+Aykan Ilkan
+Aylin Aslım|Aylin Aslım ve Tayfası|Aylin Aslim ve Tayfasi
+Ayna
+Ayşe Saran
+Ayub Bachchu|Ayub Bacchu|Ayub Bachhu
+Ayyuka
+Azaab
+Azael
+Azamoth
+Azazel
+Azna de L'Ader
+Azooma
+Azra-el
+B-band
+BØJEONG
+Baaba Maal|Baaba Mall|Baaba Mal
+Bab L' Bluz|Bab L'Bluz
+Baba Zula|Babazula
+BABO
+Baby Formula
+Babylon
+Backnee Horn
+Backspace
+Bad Math
+Bad Omen
+Bad Treatment
+Badak Militia
+Badem
+Badenya Les Frères Coulibaly
+Bader Azem
+Bader Nana
+Badluck
+BADMOUTH
+Bağzıları|Bagzilari
+Bahadır Genç
+Bajar
+Bajingan Tengik
+B.A.K.A|Band Aing Kumaha Aing
+Bakerm Kayz
+Baksey Cham Krong
+Bakteria
+Balagan|בלאגן
+Balau
+Balcony
+Balina
+Ballyhoo
+Balum|Adityawarman Balum
+Bam Bam Bam
+Bamboo|Bamboo (The Band)
+Bamseom Pirates
+BamShinSa|밤신사
+Bananach
+Banda Neira
+Banda Ni Kleggy
+Bandang Lapis
+Bandista
+Bandit 88
+Bangla
+Banglamotorr
+Bangsat
+Banned
+BANRAN
+Banteay Ampil Band
+Baowee
+B.A.P|Best. Absolute. Perfect.|BANG&JUNG&YOO&MOON
+Barad
+Baran İmamoğlu
+Barasuara
+BaRaTi
+Barbaros
+Barbie Almalbis
+Barbie Kills Chucky
+Barbie's Cradle
+Barefood
+Barlas|Barlas Eşber Erinç
+Barthafah|Barthafan
+Barzakh
+Basalt Shrine
+Bashingsay
+Basil Rai|Nasakney Maya
+Bāsim Ṣāyij|باسم صايج
+Bassbaba Sumon|Bassbaba|Saidus Salehin Khaled
+Bateleur
+Battery 9|Battery Nege|Batery 9
+Battle City
+Battlestorm
+Batuhan Mutlugil
+Baxtop
+Bay of Bengal
+Bay Platin|Cem Kurupatlıcan
+Bayaan
+Bayang Barrios
+Bayt Gadol
+Bazzah
+Be Persecuted
+BEACON
+BEAST
+Beast Jesus
+BeatBurger
+Beatenberg
+Bebi Romeo
+Bedchamber
+Beeskraal|Bees Kraal
+Beeswax
+Beheaded Nasrani
+Beit Habubot|בית הבובות
+Bek Hyunjin|백현진
+Belial
+Belinda Parker
+Belzebuth
+Ben&Ben|The Benjamins
+Ben Zabo
+Ben Zini|בן זיני
+BENAN BEYATA
+Bendi Boi
+Beneath the Encasing
+Bengal
+Benjamin Angeles
+Benjamin Jung Tuffnell|Ben Silly Fools|Benjamin Tuffnell
+Bennu is a Heron
+Benny Hadar|בני הדר
+Benny Soebardja
+Bent
+Benzin|בנזין
+Berandalan Jenius
+Berdosa
+Berg
+Bergegas Mati
+Berke Hatipoğlu
+Berke Özgümüş
+Berkely Ike Jones
+Bernard Brancard
+Bertuğ Cemil
+Berzek
+Beshenitar
+Beside
+Bethari
+Betrayer
+Betty Pablo|בטי פבלו
+BettyAss
+Betzefer
+Bevar Sea
+Bevin Ashly
+Beyond Cure
+Beyond Your Ritual
+BGYO
+Bhadz|Bernardo Evangelista Badilla Jr.|Skyē
+Bharat Karki & Party
+Bharat Nepali Party
+Bhayanak Maut
+Bhelliom
+Bhundu Boys|The Bhundu Boys|Bhundo Boys
+Bidirna Dhamani
+Bidroha
+Big Phony|Robert Choy|Bobby Choy
+Bihaeng-gi|비행기
+Bijan Norouz|Bijan Nowruz
+Bill Kimber & The Couriers
+Billy Carter
+Bilocate
+Binaash
+Binny Sharma
+Biomorphic Engulfment
+Biopsycunt
+BIP
+Biplob
+Bipolarity
+Biporit
+Birdstriking
+Birhatiihin
+Bish Bash
+Bishesh Silwal
+Bita and the Botflies
+Bitrei Zuzei|בתריי זוזיי
+Bittersweet
+Bitzmika
+Biung Wang|王宏恩
+Biuret
+Bizzare Contact|Bizarre Contact
+Bizzit
+Black
+Black 13 Angelz
+Black Bone Nation
+Black Butterfly
+Black Hole
+Black Hour
+Black Kirin
+Black Letters
+Black Light Counsel
+Black Omen
+Black Pistol
+Black Reaper
+Black Rose
+Black Savage|Savage
+Black Sun K-evil
+BLACK SYNDROME
+Black Teeth
+Black Tulip|צבעוני שחור
+Blackbell
+Blackbird|黑鳥
+BlackDeathX
+Blackfire
+Blackfoot
+Blacklist Studio|黑名單工作室|Black List Studio
+Blackstratblues|Blackstartblues
+blackyblackybird
+Blanktape
+Blasphemous
+Blasphmachine
+Blaster Silonga|BLASTER
+BLEACH TO DEATH|Bleach
+Bleeding Corpse
+Blessings Chisama
+BLINDEDBYPOLLEN
+Bliss-Illusion
+BLK JKS|Black Jacks
+BLO|Berkeley, Laolu & Odumosu
+Blood Serpent
+Blood Wine or Honey
+Bloodbeast Band
+Bloodicide
+Bloodkill
+Bloodshed
+Bloodshedd
+Bloody Gore
+Bloody Rage
+Bloody Sadism
+Bloody Tyrant|暴君
+Bloody Woods
+Blue Jeans
+Blue Star Sisters
+Bluedawn|푸른새벽|Blue Dawn
+Bluemoongirl
+Bluepaprika
+Blushing Satellite
+Bmike
+Bnoth Hoshekh
+Bob Atea
+Bob Ohiri & His Uhuru Sounds
+Bobbers
+Boboy
+BODY
+Bojo
+Bok van Blerk
+Bombardir
+Bomrani
+Bondan Prakoso
+Bones Garage
+Bongi Makeba
+Bonjour Machines
+Boo!
+Boom Pam
+Boomerang
+Booze Serpent
+Borkr
+Born of Freedom
+botem matok bakerkas|בוטן מתוק בקרקס
+Bottlesmoker
+Bouq
+BOXING
+Boyfriends
+BP Valenzuela
+Brace Yourselves
+Brad Gill
+Bradley Bath
+Brahmastrika
+Brain Burn
+Brain Corrosion
+Brain Damage
+Brain Dead
+Brainfailure
+Brainpile
+Brand New Hair Color
+Brand New Storm
+Braz Gonsalves
+Breeze of the Dying
+Brian|강영현|Young K
+Brian Finch & Jim Henson
+Bright Blue
+brittleglasscasket
+Broken Street
+BrokenTeeth
+Brood of Hatred
+Brosh|ברוש
+Brundarkh
+Brutal Assault
+Brymo|Olawale Ashimi|Olawale Ibrahim Ashimi
+bsvilstn
+Bubituzak
+Bức Tường|The Wall
+Buddy Zabala|Hector Avanceña Zabala
+Budi
+Bufcxter
+Bugs of Phonon|聲子蟲
+Bùi Lan Hương
+Buktu
+Bülent Ortaçgil
+BULGOGIDISCO
+Bulldog Mansion
+Bulssazo|불싸조
+Bunalım|Grup Bunalım
+Bunkface
+Burak Gürpınar
+Burak Güven
+Buratinox
+Burgerkill
+Burial Invocation
+B.U.R.I.E.D
+Burka Band|Blue Burka Band|Blue Burqa Band
+Bursters
+Busco
+Busi Mhlongo|Vicky Mhlongo|Victoria Busisiwe Mhlongo
+Busker Busker|버스커 버스커|BuskerBusker
+Busuk
+Butterfingers
+Buwi Meneses
+Büyük Ev Ablukada
+BUZ
+Buzz|버즈
+Byangshar Sanzhi
+Bye Bye Badman
+Byeong-Joo Yoon|윤병주
+Çığrışım
+C4
+Cá Hồi Hoang|The Wild Salmon
+Cabin
+Cactus
+Cadavoracity
+CaelumSun
+Caffeine
+Caged Bastard
+Caglar Hepterlikci
+Çağrı Dayı|Dayı
+Cahit Oben Dörtlüsü
+Cairokee|Cairo-Key
+Caitlyn Bailey
+Cakra Khan
+Calein
+Call
+Callalily|LILY
+calledcharli
+Calvaire
+Calvarium
+Cambio
+Cambodian Space Project
+Çamur
+Can Koç
+Canamii
+Candlegoat
+Candy
+Cannabies
+Cannons
+Cansel
+Cansu Koç
+can't be blue
+Captain Jack
+Capt'n Trips and The Kid
+Car Boot Vendors
+Car, the Garden|Mayson the Soul|Cha Jung-won
+Caravan|คาราวาน|Kharawan
+Carburetor Dung
+Cardiomyotomy
+Carmela Gross & Wagner|כרמלה גרוס ואגנר|Carmela Gross Wagner
+Carmelle|Carmelle Collado
+Carnavage
+Carnivora
+Carnivored
+Carnophage
+Carousel Casualties
+Carsick Cars|Car-Sick Cars
+Cartagena
+Carthagods
+Carusella
+Cascading
+Case 15
+Casino Demon
+Cassette
+Castle Full of Shit|CxFxOxS
+Catacomb
+Catafalque
+Catatonic Revulsion
+Catharina
+catpuke
+CBC|Ban nhạc CBC|CBC Band
+Cecily Renns
+Cecostomy
+Celestial Annihilator
+Celtic Rumours
+Cem Adrian
+Cem Bahtiyar
+Cemetery
+Cemil Özeren
+Cemiyette Pişiyorum
+Cenazede Erekteyim
+Cengiz Baysal
+Cenk Durmazel
+Cenk Ünnü
+Central Command Band|להקת פיקוד המרכז|Lehakat Pikud Merkaz
+Central Disposal
+Cerebral Depravity
+Cerebral Edema
+Cerkkyu
+CG & the Hammer
+Chahak Arora
+Chain ov Dogs
+Chainwind Ritual
+Chalice of Doom
+Chambalguy|Chambalguymusic|Chambal guy
+CHAN is Swimming
+Chandranshu Kumar|Deadnote
+Chang Kiha|장기하|Jang Kiha
+Chang-Sik Song|송창식|Song Chang Sik
+Chanhwi So|소찬휘|So Chan Whee
+Chani Dinur|חני דינור
+Chantal
+Chantalo Thai Band
+Chantel Van T
+Chaos Descent
+Chaos Logic
+Chaos Radical
+Chaotic Aeon
+Charisma
+Charles Tuinenberg
+Charlie Megira|צ'רלי מגירה
+CharmCharmChu|慘慘豬
+Charming Way
+Chase The Ace
+Chasing Noise
+Chathuranga Wijethunga
+Cheats
+Cheb Aziz|الشاب عزيز
+Cheb Mami|Ahmed Khelifati Mohamed
+Cheese|The Cheese|Queso
+Chen Li|陈粒
+Chen Xuening|陈雪凝
+Cheol-su Bae|배철수
+Cherry Boom
+Cherry Coloured
+Cherry Filter
+Chestnut Bakery
+Chhinnamasta
+Chi Zhong|钟茌
+Chicosci
+Children Of Gaza
+Chillaum
+Chin Chyi|齊秦|Chiy Chin
+Chinese Football
+Chito Miranda
+Chochukmo
+ChocoCream Rolls
+Chocolate Tiger|猛虎巧克力
+Choi Baek-ho|최백호
+Choi Sung Won|최성원|Choi Min-woo
+Choi Yu Ree|최유리
+Choir
+Choke Cocoi
+Choo-Ja Kim|김추자
+Chopstick Suicide
+Chovu
+Chrissy Zebby Tembo
+Christfuck
+ChRocktikal|CRTK
+Chronicles
+Chua
+Chui Wan|吹万
+Chun-lin Wu|吳俊霖|Wu Chun-lin
+Chute du Soleil
+Ciacia Her|何欣穗|Patricia Ho
+CIAM|Siam
+Cici Kızlar
+Cidesphere
+Çilekeş
+Cinderella
+Cinnamon Jam
+Citizens of Ice Cream
+Citybeat
+Ciudad
+Clapsodra
+Clara Benin
+Clash
+Class of Thirteen
+Claustrophobia
+C.L.A.W.
+Click On
+Climate Control
+Clique-C
+Closure|Masurai
+Cloud Behind
+Cloud of I
+Cloud Theory
+Clout
+Coat of Arms
+Cobra
+Cocktail
+Coconut's Band
+Coenie de Villiers
+Coffin of Blood
+Cog
+Cokelat
+Cold Dew
+Cold Fairyland|冷酷仙境
+Coldiac
+Collapsing Decay
+Collision
+Colomach
+Color It Red
+Coma
+Coma7
+Comatose
+Combative Post
+Comeback Kids
+Coming Up Roses
+Comma
+Commemorate
+Commit Arson
+Compass|指南针
+Compulsion to Kill
+con·fect
+Conclusion
+Confess
+Confetti
+Conformist
+Congo Cowboys
+Congulus
+Connie|ကော်နီ
+Constellatia
+Consume
+Consumed
+Contrapunk
+Copperfield
+Corax
+Core
+Coremagazine|코어매거진
+Coronation
+Coshish
+Cosmic Child
+Cosmic Obscurity
+Cosmos People|宇宙人|Yǔ Zhòu Rén
+Cosmoveillance
+Costive
+cotoba
+Coup de Grâce
+Couple
+Covered in Gore
+Cozy Syndrome
+Crackdust
+Cracked Capo
+CRACKER|크래커
+Crackshot
+Cragataska
+Craig Hinds|Craig Warren Hinds
+Cranfield|크랜필드
+Cranial Incisored
+Cranial Schism
+CRASH
+Crashcarburn
+Crashed Out
+Crater
+Crawler
+Crayola Eyes
+Crayon Case
+Cream Flower
+Creation of Darkness
+Creative Waste
+Cremated Souls
+Crepuscular Dawn
+Crescent
+Crescent Lament|恆月三途
+Crescent Moon
+Criminal Vagina
+Criminology
+Crimson Chrysalis
+Critical Mass
+Crocodile Harris
+Cromok
+Crossbones
+Crossfire
+Crow
+Crow Black Sky
+Crown|皇冠
+Crown ov Horns
+Crows in the Rain
+Crucial Response
+Crudez
+Crying Nut
+Cryogenic Defilement
+Crypted Hate
+Cryptic Carnage
+Cryptic Fate
+Cryptic Malediction
+Cryptid Spawn
+Crystal Axis
+Crystalaugur
+Cucos Ala Bangkos
+Cult|컬트
+Cùn Tiě|寸铁
+Cup of Joe
+Curlees
+Curse|詛咒
+Cut
+Cut At Waist
+Cút Lộn
+Cutting Jade
+Cynthia Alexander
+CYRILIA
+Cyrocist
+Cystgurgle
+D9
+Da Bang
+Da Endorphine|Thanida Tumvimol
+Daarchlea
+DABDA|다브다
+Dafna Armoni|דפנה ארמוני
+Dag Tenere
+Dagor Dagorath
+Dagtum
+Da'Hakan|Onat Yigit|Yiğit Onat
+Dahong Palay
+Daily Ritual
+Dajung
+Dakat Doomia
+Dale
+Dale Stewart|Dale William Stewart
+Dama|Dama Mahaleo|Rasolofondraosolo Zafimahaleo
+Damaar|دمار
+Damnation
+Damning Cloudiness|DC
+Damons year|데이먼스 이어
+Dan Ezra
+Dan Litovsky|דני ליטני|Danny Littany
+Dan Toren|דן תורן
+Dana Adini|דנה עדיני
+Dance, You're on Fire
+DANdadaDAN
+Dani Granot|דני גרנות
+Daniel Jakubovic|דניאל יעקובוביץ׳
+Daniel Salomon|דניאל סלומון
+Daniella Boss|דניאלה בוס
+Danni Bassan|דני בסן
+Danny Ben-Israel|דני בן ישראל|Bullshit 3¼
+Danny Diaz and the Checkmates
+Danny Diaz Trio|The Danny Diaz Trio
+Danny Gilboa|דני גלבוע
+Danny Kross
+Danny Robas|דני רובס|Dani Robas
+Danny Sanderson|דני סנדרסון|ãðé ñðãøñåï
+Danny Summer|夏韶聲
+Danpyunsun and the Sailors|단편선과 선원들
+Dantra
+Danushka Kumarathunga
+Dara Puspita
+Darius Semaña
+Dark Ambition
+Dark Fount
+Dark Haze|霾晦
+Dark Mirror ov Tragedy
+Dark Moon
+Dark Serpent
+Dark SS Prevails
+Dark Void
+Darkest Place
+Darklord
+Darkphase
+Darkrypt
+Darksovls
+Da'Rosa
+Dasu
+Data
+Datum X
+Datu's Tribe
+David Boring
+David Broza|דויד ברוזה|David Simon Berwick Broza
+David Gabriel Thorpe
+David Hewitt
+David Lavi|דוד לביא
+David Marks
+David Peretz|דויד פרץ
+David Tao|陶喆|³³¦N¦N
+DAY6 (Even of Day)
+dayDream
+Daylotus
+Dazed
+Dazzle
+D'banj|Oladapo Daniel Oyebanjo
+DDR
+De-Illumination
+D.E.A.D.
+Dead Beat
+Dead Bhuttos
+DEAD BRAINS
+Dead Chunks
+Dead Cry|Deadcry
+Dead Ends
+Dead Gakkahs
+Dead Gravity|Zaheer Flanders
+Dead Man Risen
+Dead Man's Dream
+Dead Soviet
+Dead Tears
+Dead Vertical
+Deadbuttons|Dead Buttons
+Deadline
+Deadly Cradle Death
+Deadly Weapon
+Deadspace Stoner
+DeadSquad|Dead Squad
+Deadtrees
+Deaf Chonky
+Deangersmith
+Dear Cloud
+Dear Eloise
+Death After Birth
+Death by Fungi
+Death by Stereo
+Death Is Painless
+Death Oath
+Death of Heather
+Death of President
+Death Project
+Death Squad|جوخه مرگ
+Death Threat
+Death to All Politician
+Death to Giants
+Death Vomit
+Deathevoker
+Deathguy
+Deathroned
+Deathsiege
+Debopom Ghosh Must Be Killed
+Decaying Purity
+Deceased
+December Avenue
+December Moon|Hangoth
+December Streets
+Decibel Riot
+Decimation
+Declaration
+Decomposed
+Deddy Stanzah
+Dede SP
+Deeformis
+Deep Mountains|深山
+Deera Lee
+Default|缺省
+Definitely Perhaps
+Defuctos
+Defy
+Defying Decay
+Deggial|Badragath
+Dehumanizing Encephalectomy
+Dehumanizing Itatrain Worship
+Dei Tetra
+Deiphago
+Deli Gömleği
+Deli Spice|DeilSpice|Delispice
+Delirium Tremens
+Della Zyr
+Delorians|Patrick Jolie
+Deluxe
+Dely Wisntead
+Demain
+DEMENT
+Demented Heart
+Demerit
+Demir Demirkan
+Demirayak
+Demisor
+Demiurge
+Democratoz
+Demogorgon
+Demogoroth Satanum
+Demokhratia
+Demon & Eleven Children
+Démonos
+Demons Damn
+Demons From the Dungeon Dimension
+Demonstealer
+Dendaomnivora
+Dengel
+denisa|Denisa Dhaniswara|Bernadette Victoria Denisa Dhaniswara
+Deniz Yılmaz
+Dennis East|Dennis Thomas Oosthuis
+Depraved Murder
+Depress
+Dere|Theresia Margaretha Gultom
+Dervişan
+Des Panik!
+Desecrate
+Desert
+Deserter
+Deserts Chang|張懸|Zhang Xuan
+Désespéré
+Desire
+Desktop Error
+Desmond and the Tutus
+Desonide
+Destroy Earth
+DETHOMEGA
+Deulgukhwa|들국화
+Deus ex Machina
+Devahall
+Devast
+Devastrosity
+Deviare
+DEVIL
+Devilhunters
+Devilica
+Devoured
+Devoured Elysium
+Devourer of Light
+Devouror
+Dez Za
+D'Gary|Ernest Randrianasolo
+Dhanushka Nayanajith
+DhanyanK
+Dharma
+Dhishti
+dhruv
+Dhruv Visvanath
+Dhurma
+Dhwesha
+Di Lin|林笛
+Diabolical
+Diabolical Raw
+Diabolizer
+Diah Iskandar
+Dialgo
+Diamond 6
+Diana Golbi|דיאנה גולבי
+Diarchy
+Diaspora Yeshiva Band
+Diatribe Devourer
+Diblo Dibala|Diblo Bibala
+Dick Cowboy|迪克牛仔
+Dickpunks|딕펑스
+Dicta License
+Dictatorshit
+Didi Erez|דידי ארז
+Die Entweihung
+Die From Sorrow|郁
+Die Heuwels Fantasties
+Die Makopper Orkes
+Die Tuindwergies
++Dies irae+
+Different Touch
+Digging Up
+Digital Dream
+Digothal
+DIH
+Diken
+Dilaw
+Dileep Mann
+Dimness Through Infinity
+Dinar Bandosu
+Dinçer
+Dindin Moreno
+Ding Wu|丁武
+Dionysus
+Diorama
+Dir Yassin
+Direc-t
+Dirgahayu
+DIRGE
+Dirtmusic|Dirt Music|Chris Eckman, Hugo Race, Chris Brokaw
+Dis-Boikot
+Disagree
+Disax
+Disbrain
+Discant X
+Discard
+Disco-Blaze
+Discord
+Discoshit
+Discus
+Disease
+Diseksa
+Disembodied
+Disembodiment
+Disembowled
+dishaRM
+Dishearten
+Disinfected
+Disko Bisquit
+Diskoporasi
+Dislaw
+DISMAL
+Dismorphia
+Disorder
+Dissanity
+Dissektist
+Dissevered
+Dissipate
+Distorted
+Distorted Harmony
+Distorted Minds
+District Unknown
+District105
+Distrust Is Abuse
+Divanity
+Divide
+Dividing the Element|Dividing The Elements
+DJ Fluke
+DJ Fresh
+DJ Parisa|C Groove Musique|Parisa Music Mixify
+DJ Roy
+DJ WERSY
+Djang San
+Djinn and Miskatonic
+Djiwo
+d'Masiv
+Do-gyun Kim|김도균|Kim Do-kyoon
+Doctor D
+Doda|דודה
+Doddy Rowdy
+Dodi
+Dodo Zakaria
+Dodong Cruz
+Doe Lone|ဒိုးလုံး
+Doel Sumbang|Wahyu Affandi
+Dog Detachment
+Dog Slayer|狗屠
+Doğaç Titiz
+Doğan Duru
+DOHANSE|도한세
+Dok Mohok|Dok Punk Rock
+Doldrey
+Dolu Kadehi Ters Tut
+Dong Abay|Westdon Abay
+Dong-hee Jo|조동희
+Dongker
+Dongyang Gozupa
+Doo Soo Kim|김두수|Kim Doo Soo
+Doodle
+Dookoom
+Dopamine
+Dope Purple
+Dopey Kayz
+Dor Fantasma
+Dorian
+Dorian Thoughts|Vipul Sharma
+Doris Yeh|葉湘怡
+Doron Eyal|דורון אייל
+Dorp
+Dört X Dört|4x4
+Double Sun
+Down From the Wound
+Downgrade
+Downhell
+Dozethrone
+DoZzz
+Dr. Footswitch|Teddy Khuluzwa|Teddy Jagger
+Dr. Haphazard's Magic Factory
+Dr. Kasper's Rabbit Show|מופע הארנבות של ד״ר קספר|Dr. Kasper's Bunny Rabbit Show
+Dr. Skull
+Draconis Infernum
+Dragon Lann
+Dragon Pony
+Dragon Red
+Dragonrider|Valderia
+Drain of Impurity
+Drakkar
+Draut
+Dread
+DreadfulSin555
+Dreadrott
+Dream Kittu
+Dream Society
+Dream Spirit|梦灵|Dreamspirit
+Dreams of Mad Children
+Dreams of Nightmares
+DreamTone
+Dreane
+Dressed to Kill|剃刀边缘
+Dried Cassava
+Drinking Boys and Girls Choir
+DrMz*|drmzwvrld|Asterisk Dreams
+Drosophila
+Drug Restaurant|JJY Band|Jung Joon Young Band
+Drunk Dreamer$
+Drunk High Jinks
+Ds Abhishek
+DSPS
+D'Topnotes
+DTSQ
+Duck and Cover
+Duck Fight Goose
+Ductape
+Dudu Tassa|דודו טסה|David Tassa
+Dudy Levy|דודי לוי
+Duette
+Dugu666|毒蠱
+Dukatalon
+Duke Jean Lee|이덕진
+Dummy Toys
+Duncan Mackay|Duncan Mckay|Duncan MacCallum Mackay
+Duncan Park
+Dunkelheit
+Duos Duet
+Durhaka
+Durul Gence
+Dusk
+Dusk In Silence
+Duskant Ombliksem
+Dust
+Dust Components
+Dwikky Marsall|Dwikky Aditya Marsall
+Dyfectus Amadeous
+Dying Embrace|Misanthrope
+Dying Out Flame
+dyingcreed
+Dylan Danielle
+Dyslexia
+eAeon|이이언
+Earl Generao
+EarlyRise
+Earthmover
+Eastern Sidekick
+Eating Suns
+Eatliz
+Ebola
+Ebstar
+Ebwa
+Eccentric Pendulum
+Ecchymosis
+Echo|回聲樂團
+Echo Bench
+Echolight
+Ecke Wu
+Eclipse
+Ecliptic Dawn
+Edane
+Eddie Ng|吳國敬|Eddie Ng Kwok King
+Eddy Hong|康聰
+Edellom
+Eden Adversary
+Edgend
+Edi Niederlander
+Ëdïëh
+Edis İlhan
+Ediz Hafızoğlu
+Edzayawa
+Eef Barzelay
+éF-éL
+Efek Rumah Kaca
+Efflore
+Eflatun
+Efraim Shamir|אפרים שמיר
+Efrat Ben Zur|אפרת בן צור
+Efrat Gosh|אפרת גוש
+EggPlantEgg|茄子蛋|Egg plant Egg
+Ego Fall|颠覆M
+Ego Function Error
+Egoist
+Eibon
+Eifo HaYeled|איפה הילד
+Eitan Masuri|איתן מסורי|Ettan Massuri
+Eje Eje
+Eka Rock
+Eka Sapta
+Ekamatra
+ekansh|Ekansh Sharma
+Ekin Topaloğlu
+Ekove Efrits
+El Morabba3
+Elad Keren|אלעד קרן
+ElbowDrop
+Elcrost
+Eleazar Galope|Eleazar James Galope
+Electra
+Electric Desert
+Electric Lady
+Electric Zoo
+Electrico
+Electrocute
+Elegant|אלגנט
+Element
+Elephant Gym|大象體操
+Elephant Kind
+Elephant Zero
+eleventwelfth
+Eli Abramov|אלי אברמוב
+Eli Lulai|אלי לולאי
+Eli Zulta|אלי זולטא
+Elisa Gabbai
+Elisha Banai|אלישע בנאי
+Elizabeth Tan|Elizabeth Swan
+Elka Cheng|鄭芷淇
+Ella Mental|EllaMental
+Elliott Wan
+Elly Kasim
+Ellya Khadam
+Ellyott|אליוט
+ELO
+Elpamas
+Elpis
+Elreef Husain|Peeranat Husain|Elreef Presley
+Els Warouw
+Ely Buendia
+Elyanna
+Emancipator
+Emasculated Vituperation
+Emaskülatör
+Embers Collective
+Emiko Tsui|徐嘉蔚
+Emily Karpel|אמילי קרפל
+Emir Can İğrek
+Emir Ersoy
+Emmanuel Adam
+Emmy Songz|Emmanuel Nde
+EmoGy Djr|EmoGy
+Empathize
+Emperium
+Empty Yard Experiment|EYE
+Emptybottles.
+Empylver
+Emrah Karaca
+Emre Altuğ
+Enambler
+Enamore
+End These Days
+Endank Soekamti
+Endorphine
+Endrøm
+Endtrocity|暴行終止
+Endy Chow|周國賢
+Engin Yörükoğlu
+Engulfed
+ensou
+Entity Paradigm|E.P.
+Ephemerality
+Epitaph
+Epure|Cruor Ignis
+Equilibrio
+Eradicated Desecration
+Eran Zur|ערן צור
+Erancnoir
+Erbatur Çavuşoğlu
+Ercan Yilmaz|canymany
+Erdem Yener
+Eren Sarı
+Erez Halevi|ארז הלוי
+Erez Lev Ari|ארז לב ארי
+Erhan Güleryüz
+Eric Berman|אריק ברמן
+Erkut Taçkın|Erkut Tackin
+Ernie Djohan
+Erragal
+Error
+Error Crew
+Ersen Dinleten|Ersen
+Ersen ve Dadaşlar
+Ervinna
+Erwick D'Souza
+Erwin Prasetya
+Esther & Abi Ofarim|Ester & Abi Ofarim
+Estranged
+Estrella
+Etc
+Eternal Candle
+Eternal Flame
+Eternal Gosh
+Eternal Gray
+Eternal Madness
+Eternal Returns
+Eternal Struggle
+Eternità
+Etheraldine
+Ethereal Credence
+Ethereal Travel
+Ethnic Faces
+Ethnix|אתניX
+Ethyl Ether
+Etienne Carstens
+Etienne Steyn|Ettiene Steyn
+Etran Finatawa|Etran Finatwa
+Etti Ankri|אתי אנקרי|Eti Ankari
+eundohee
+Eunix Lee|李卓庭
+Euphoria
+Euronymous
+Evan Yo|蔡旻佑|Tsai Min Yo
+EVE|이브
+Even Less
+Evert Snyman
+Evert Snyman & The Aviary
+Every Single Day|에브리 싱글 데이
+Evilbreed
+Evocation|招魂
+éVoid
+EX
+Ex 8
+Ex Lion Tamer
+Exalter
+Excremental Ingestment
+Excruciation
+Excused Duty
+EXGEN
+Exhumation
+Exile
+Exists|Exist
+ExoVibea
+Expect Nothing
+Expendiency
+Extreme Decay
+Extreme Hate
+Eyal Even Tzur|אייל אבן צור
+Eyal Kofman|אייל קופמן
+Eyal Maoz
+Eyedress|Idris Vicuña
+Eyes Filmed in Blood
+Eyes Like Mirrors
+Ezginin Günlüğü
+F-Dorks
+F E W
+Fabien Yu|楊奇煜
+Face to Face
+Face2Face
+Facelift Deformation
+Fadhili William|William Fedhile
+Fadil Gibson
+Fadl Shaker|فضل شاكر|Fadhi Shaker
+Fadoul|Faddoul
+Fady Andraos
+faed
+Fahrenheit|ฟาเรนไฮธ์
+Faical Badri
+Failure Trace
+Fairuz Derin Bulut
+Fairy Madness
+Faisal Kapadia
+Faizal Tahir|Ahmad Faizal bin Mohammad Tahir|Ahmad Faizal Bin Mohd Tahir
+Faizan Showkat
+Fake Meat
+Fakecivil
+Falak Shabir
+Fallen World
+Falling Leaves
+Falling Mirror
+False Horizon
+Falsus Evangelium
+Fan Hung A|粉紅A
+Fan Ka|饭卡|Frankly Speaking
+Fan Zui Xiang Fa|犯罪想法
+Farah Rud
+Faraz Anwar
+Farfetch'd
+Farhan Saeed
+Farid Sun
+Fariman|Fariman Jabbarzadeh Khoei
+Farman Fathalian
+Farshid Arabi
+Faruq Mahfuz Anam
+Farzad Golpayegani
+Fasıl-ı Jazz
+Fashion Statement
+Fatal Disguise
+Father of Peace
+Fatih Erdemci
+Fatma Turgut
+Fatum Aeternum
+Fatuous Rump
+Faunara
+Fayzz
+FAZI|法兹
+Fear The Tides
+Fearless
+.Feast
+Fecundation
+Feed Me!
+Feedback
+Felice
+Fengie Wang|汪佩蓉|Frankie
+Feridun Düzağaç
+Ferit Tunçer
+Ferman Akgül
+Fers
+Fet
+Fetal Bleeding
+Fetish
+FEUD|xFEUDx
+Feyyaz Yiğit
+FHMY
+Fiery Serpent
+Fifth Note
+Fight For Another Hero
+Figure Out|xFIGURE OUTx
+Fikri Karayel
+Filsufatia
+Filthy Hippies
+Final Attack
+Final Corners
+Final Surrender
+Finchex
+Find the Spot
+Finders Keepers
+Fine|피네
+Fire Country Attack
+Fire EX.|滅火器
+Fire Through the Window
+Fireballs
+Firebird|火鸟|Huo Niao
+Fireyjak
+Firoze Jong
+Firqat al-Ekhwa|فرقة الأخوة|Brothers Band
+Firstlast
+fitterkarma
+Five Minutes
+FiveSidedDice|FSD
+Flames of Conviction
+Flare|Harry John Nicholls
+Flawed Element
+Flesh Disgorged
+Flesh Juicer|血肉果汁機
+Fleur Rouge
+Floor 88|Floor88
+Flört|Kim Bunlar?
+Flower|플라워
+FLUSH!!
+Fly to the Sky|F2TS|FTTS
+Flying Attack
+Flying Circus
+FOG
+Fogbow
+follow me follow you
+Folly Tree
+Fools and Foes
+Footwear
+for Revenge
+Forbidden Ground|禁地
+Forbidden Tomb
+Foreign Affair
+Forelunar
+Forest of Breath|숨의숲
+Forestionist
+Forests
+FORESTT
+Forgotten
+Forlorn Hope
+Formless Oedon
+Fornication Excrement
+Forsaken Autumn
+Fortisakharof|פורטיסחרוף|Fortisacharoof
+Fossils
+Foto na Dans
+Founders 15|The Founders 15
+Four Jacks and a Jill|4 Jacks & a Jill
+FourPlay MNL
+Fourtwnty
+Foxlore
+Fragile
+Francis Vincent Montaner
+Franck Ancelin|Franck Roger Ancelin
+Franck Biyong|Franc Biyong
+Franck Camu
+Francois van Coke
+Frank Ely
+Frans Jansenn
+FREAK-P$
+Freckles|雀斑
+Freddie Aguilar|Ferdinand Pascual Aguilar
+Free Deserters|Deserters
+Freedom|Hourya
+Freedom Fighters
+Freedom's Children
+freev
+Frizzy Hair
+From The Airport
+FROMHELL|From Hell
+Frostagrath
+Frosty Eve
+Frozen Moon
+Frozen Scars
+FRVME INDO|FRVME|FRAME INDO
+F.T.G.
+Fu Xi|伏羲
+Fuat Güner
+Full Trunk
+Funda Arar
+Fundamental
+Funeral Inception
+Funeral Junkie
+Furniture
+Fuse
+Futon
+Fuzigish
+Fuzön
+Fwends
+FYP
+Gab Chee Kee
+Gabba
+Gabriel Belhassan|גבריאל בלחסן|Gabriel Balachsan
+Gabriel Daniel
+Gabriel Guy
+Gabriel Hason|גבריאל חסון
+Gadi Altman|גדי אלטמן
+Gadi Finegold|גדי פיינגולד
+Gaekhir Republik
+GAHYUN|Lee Ga-hyeon|Ga-hyeon
+Gaijin
+Gajpal S G
+Gal De Paz
+Gal Toren|גל תורן
+GALA
+Galaxy Express
+galdive
+Gali Atari|גלי עטרי|Gali Ateri
+Galia Gilady
+Gamma
+Gan hayot|גן חיות
+Ganar Fvzz
+Gangrene
+Gangs of Ballet
+Garden City Movement
+Garhelenth
+Garuda Force
+Gary Ekstein|גרי אקשטיין|Gary Eckstein
+Gary Granada
+Gate Flowers
+Gate to Otherside
+Gateway Drugs
+Gatt
+Gaung
+Gautam Chattopadhyay|Gautam Chatterjee
+Gautama Buddha|गौतम बुद्ध
+Gavin Coetzee
+GAWTHROP
+Gayamyan|假音人
+Gazekate
+Gazoz|גזוז|Soda
+GDJYB
+Gece
+Gece Yolcuları
+Gede Robi|Gede Robi Supriyanto|I Gede Robi Supriyanto
+Gedy Ronen|גדי רונן
+Geisha
+Gemini|简迷离
+General Luna
+Generation 69
+Genitalism
+Genocidal Sodomy
+Genocide
+Genocide Shrines
+George Lincoln D'Costa|Lincoln|George Lincoln De Costa
+Georges Safi
+Gerap Gurita
+Gergad
+Gerhana Skacinta|Gerhana Ska Cinta
+Gerogot
+Gersang
+Geshem
+Gesher Hamacabia Trio|שלישיית גשר המכביה
+Getachew Mekuria|ጌታቸው፡መኩሪያ|Getatchew Mekurya
+Getah
+getsunova
+Gevende
+Gevolt
+Ghaust
+Ghettostar 249
+Ghita|Ghita Marrakchi
+Ghost Rider|Vlad Krivoshein|Ghostrider
+Ghostmass|大鬼众
+Giant Step
+Gil Bar Hadas|גיל בר הדס
+Gilad Kahane|גלעד כהנא|Gilad Kahana
+Gilad Segev|גלעד שגב
+Gingiot|ג׳ינג׳יות
+Giniling Festival
+Gino|Georgino Cudsi|Gino Cudsi
+Giring Ganesha|Giring Ganesha Djumaryo|Giring Nidji
+Girish and The Chronicles|GATC
+Girish Pradhan
+Girl and Her Bad Mood
+Giuk|기욱
+Gizem Berk
+Glaiza De Castro
+Glamorous Pharmacy|美好药店
+Glaskaca
+glassh|glassh(our)|glasshour
+Glavio
+Glen Check
+Glittering Blackness, Fall
+Glow Curve
+Glue Sniffer
+GM JOON
+Go Gerila!
+Go! Save The Hostages!
+Goat Throne
+Goatsmoke
+Gobin Debbarma
+Goblin Daycare
+God Bless
+Godbud
+Godless
+Godslaying Hellblast
+Godzilla
+Goetia
+Gökalp Baykal
+Gökalp Ergen
+Gökçe|Gökçe Dinçer Gençer
+Gökçen Kaynatan
+Göksel
+Gokseong 곡성
+Gonedown
+goneMUNE|MUNE
+Gong Gong Gong
+Gonguri
+Good Family
+Goodnight Lillie|晚安莉莉
+Goodnight Wembley
+Googolplex
+Goonam|구남과여라이딩스텔라|Goonamguayeoridingstella
+GOONECTOMY
+Gordon Koang
+Gore Animal
+Gore Dimension
+Gore Impurity
+Gore Infamous
+Gorepot
+Gorified
+Görkem Karabudak
+Gostwind
+Gothik Serpent
+Goths on the Beach
+Gouride|狗日的
+Goya Menor
+Grace Latecomer
+Grand
+Graphic Latin
+Grass Rock
+GrassRoot
+Grave Dancers
+Grave Jones
+Grave Solace
+GraveHammer
+Graycode
+Greasy Cafe
+Greedy Black Hole
+Green|גרין
+Green Monster
+Gren
+Greyhoundz
+Grieving Age
+Grimoire
+Grin Department
+Grind Division
+Gripin
+Grizu
+Groinchurn
+Groove Riders|กรู๊ฟไรเดอร์ส
+Grossty
+Grotesque Ceremonium
+Grotta
+Group Bombino
+Group Doueh
+Group Inerane
+Groupie|骨肉皮
+Growl of Clown|G.O.C
+GRRAVEYARRD KIIDSS
+Grrrl Gang
+Grup Gündoğarken|Gündogarken
+Grup Karnaval
+Grup Munzur
+Grup Vitamin
+GTIsaac
+Guan
+Guckkasten
+Guelewar Band of Banjul|Guelewar Band|Guelawar
+Guest
+Guillaume Legras
+Guillotine
+GUJI
+Gukdo
+Gum Bleed|Gumbleed
+Gumiho
+Gumx
+Gunned Down Horses
+Gunshot Wounds
+GUROS
+Guruh Sukarno Putra
+Guten Birds
+Guterus
+Gutslit
+Guttural Corpora Cavernosa
+Gutward
+Guy and Yahel|גיא ויהל
+Guy Mazig|גיא מזיג
+Gvanim Kehim|גוונים כהים
+Gypsies|The Gypsies
+Gypsy Astronauts
+GYUBIN
+H. J. Freaks|HJFreaks
+H2O
+H2SO4
+Haachim Fortis|האחים פורטיס
+HaAnashim|האנשים|Ha'anachim
+Haarnav Halavan|הארנב הלבן
+Habalyanim|הבליינים
+HaBanot Nechama|הבנות נחמה
+Habib Mohebian|Habib
+Habiluim|הבילויים|Ha Biluim
+Hạc San
+Hacartel|הקרטל
+HaClique|הקליק|Ha Clique
+Hades|冥界
+Hadhramaut
+Haftasonu
+Hafyukal
+Hagibis
+HAGO
+Hahazer Haahorit|החצר האחורית
+Hahn Dae Soo|한대수
+Haiku-Like Imagination
+Hail
+Hail Fatum
+Haim Romano|חיים רומנו
+Haivrit|העברית|Blush
+Hakan Çağlar
+Hakan Kurşun
+Hakan Utangaç
+Hakochav Halavan|הכוכב הלבן
+Haktkuligida
+Hale
+Half Price
+Halfway Kings
+Halla
+Hallam Foe
+Hallway
+Haluk Levent|Haluk Acil
+Halvar
+Haman khani|Haman kh|Cultist H
+Hamed Sinno
+Hamid Sarami
+HamidReza Esteva
+Hammercult
+Hamsin|חמסין|çîñéï
+Hamu Mehamem Boom|חם ומחמם בום
+HAN|한|Han Ji-sung
+Han Hee Jung|한희정
+HAN YO HAN|한요한
+Hanan Ben Ari|חנן בן ארי
+Hands Upon Salvation
+Handy Black
+Hang on the Box
+Hani Nosha
+Hanjin|陳奐仁|Hanjin Tan
+Han's Band
+Hanumpa|한음파
+Haossaa
+Happy Ships
+happyco.
+Haramarah
+Haramiler
+Hardal
+Hardik Tongia
+Hariguem Zaboy
+Haris Naveed|hrsnvd
+Harry Roesli
+HarryBigButton
+Harsh Bhardwaj
+HARUKI
+Harul
+Harvest Misery
+Harvester
+Hasan Cihat Örter
+Hasan Shabbir
+Hasmachot|השמחות
+Haspanteir|הספנתעיר
+Hassan K|Keyvane Alinaghi
+Hatecrowned
+Hatefield
+Hatta
+Hattan
+Haul
+hauste
+Havinhell
+Havmand
+Havoorat Lool|חבורת לול|Lool
+Hawk|Jo'burg Hawk
+Häxxan
+HaYehudim|היהודים
+Hayvanlar Alemi|Hayvanat Bahcesi
+Haze'evot|הזאבות|The She-Wolves
+Hazy Hill
+He 5
+He 6|히식스
+He Yong|何勇
+HeadOn
+Headwind
+Heals
+Heartless
+Heathen Beast
+Heather Mac
+heavëner
+Heavside
+Heavy Sky
+Heavy Stone
+Hecate
+Hecatomb
+Hedgehog|刺猬
+Hedonistic Noise
+HEi-Z|Hei-Chun Wong
+Helak
+Hell City
+Hellcats
+Hellcore
+Hellcrust
+Hellens
+Hellionight
+Hello Nico
+Hellraizer
+Hellsing
+Hellsister
+Hellsodomy
+Hellward
+HELP
+Hemi Pesulima
+Hemi Rudner|חמי רודנר|çîé øåãðø
+Hendra Suhendra
+Heo Hoy Kyung
+Her Last Sight
+Her Suffering
+Here We Are
+Herhums
+Herling
+Herman van den Berg|Herman van der Berg|Abraham Hermanus van den Berg
+Heroes Fall Last
+Heroes Wear Red
+Heterochrome
+Hex69
+Hexotericka
+Hey! Douglas
+HEY JUNE!
+HezOrHezi
+Hide
+Highmoon
+Hightime Rebellion
+HIGHxVOLTAGE|High Voltage
+Hijau Daun
+Hila Ruach|הילה רוח
+himRAAG
+Hiperson|海朋森
+Hisham Farouq
+Hitherto
+HMGNC|Homogenic
+Hoba Hoba Spirit
+Hobbit
+Hochiu|何超儀|Josie Ho
+Hog Hoggidy Hog
+Hokum|Hokumband
+Hollow
+Hollow Jan|Hollow January
+Holocausts
+Hologram Film|홀로그램필름
+Holokastrial
+Holy Boy|Victor Oluchukwu Ignatius
+Holyarrow
+Holymarsh|Holy Marsh
+Hom Shenhao|洪申豪
+Homa
+Home Brewed Universe
+Homicide
+HONEYST
+HONG!
+Hooded
+Hope the flowers
+Hope to Find
+Horrocious
+Hostilian
+Hot Fur
+Hot Potato|뜨거운 감자
+Hotdog
+Hridoy Biswas
+Hsiao-ping Yang|楊小萍|Yang Xiaoping
+Htoo Eain Thin|ထူးအိမ်သင်|Htoo Ein Thin
+Hua Hua|华晨宇|Hua Chenyu
+Hualun|花伦
+Huan Huan|緩緩
+Huckleberry Finn
+Hugh Masekela|Hugh Masakela|Hugh Maskela
+Hugo
+Hujan
+Hukky Shibaseki|Seung Huk Lee
+hulica
+Human Autopsy
+Human Impurity
+Human Mastication
+Humbaba
+Humiliation
+Humpback Oak
+Hun Cha|차훈
+Hungry Ghosts
+Huremic
+Hurricane|Evil Blood
+Husein Alatas|Husein
+Hwang Chiyeul|황치열|Hwang Chi Yeul
+HWANZA
+HYANG
+Hypercan
+HYUKOH|혁오
+Hyun-Sang Yoo|유현상
+Hyun Sik Kim|김현식|Kim Hyun Sik
+HyunJin|현진|HYEON JIN
+I Belong to the Zoo
+I Got the Hotties|כל החתיכים אצלי
+I Mean Us
+I, Obsidian Malice
+Ian Antono|Jauw Hian Ling|Jusuf Antono Djojo
+Ian Quiruz
+Ibex Moon
+Ibliss
+Ica Frias
+Iconoclast
+Idan Amedi|עידן עמדי
+Idan Amsalem|עידן אמסלם
+Idan Rafael Haviv|עידן חביב
+Idan Raichel|עידן רייכל|The Idan Rachel Project
+Identity Crisis
+Idiotape
+Idiots|이디어츠
+idoyklik
+IEON
+Ify Jerry Krusade
+Iggy Waxman|איגי וקסמן
+IGMO
+Igor Krutogolov
+Igor Krutogolov's Toy Orchestra
+IGotU|那我懂你意思了
+İhtiyaç Molası|Ihtiyac Molasi
+II Mercury
+Ik SNM
+Ikang Fawzi
+Ike Moriz|Ikay Morris|Eike Moriz
+Iklim
+Iksan Skuter|Mohammad Iksan
+Ilai Boṭner|עילי בוטנר|Elai Botner
+Ilan Virtzberg|אילן וירצברג
+Ilana Rovina|אילנה רובינא|Ilana Robina
+Ilat Mahru
+Ileum
+İlhan İrem
+Illegal Action
+Illusions Play
+Ilsyah Ryan Reza
+Ilvy
+Ilya Havok
+Im Jae-bum|임재범|Yim Jae-beom
+I'm Not Hillbilly
+Imago
+IMANIKORR.|Lila Ewnetu|IMANIK0RR.
+Iman's League
+Imarhan|Imarham
+Imperatus
+Imperforata
+Imperial
+Imphal Talkies and the Howlers
+Impi
+Impiety
+Impish
+Imprecatory
+Impulse Deception
+Impulser
+Imtiaz Ahmed
+In Between
+In Each Hand a Cutlass
+In-Ho Eom|엄인호
+In Inertia
+In It
+In Spite
+inaekkum
+Inbal Perlmuter|ענבל פרלמוטר|Inbal Perlmutter
+Incarnate Deity
+INCHAOS
+Incinerated
+Incremation
+Indalo
+Indi Yeled|אינדי ילד
+Indian Ocean
+Indigo
+Indrachapa Liyanage
+Indus Creed|Rock Machine
+Indus Fleet
+Infamy
+Infected
+Infernal Carnage
+Infernal Chaos
+Infernal Diatribe
+Infernal Execrator
+Infernal Nature
+Infernal Wrath
+Inferno Requiem|黑冥煞
+Infested Crucifix
+Infy Snow|Adi Berman
+Ingrain
+Ingrown
+Inhuman Depravity
+Injected
+Injury Deepen
+Inka Christie
+Inlander
+Inner Sanctum
+Innocent Decomposure
+Innzmouth
+Insane Buddhas
+Inside 2 Stoopid Triangles
+Insomniacks
+Inspirative
+Instant Karma
+Instinct of Sight|IOS
+Instisya
+Insulïnde
+Intenna
+Intensive Care Unit
+Internal Wound
+Internet Girl
+Intoxicated
+Intracerebral Hemorrhage
+Intracranial Parasite
+Intricated
+Inuka
+Invaders|The Invaders
+Invalid Brain
+Invalid Format
+Inverted
+io|io Band
+iogi
+IOV|Intoxication of Violence
+ippo.tsk
+Iqbal M.
+Ira Cruz
+Ira Raviv|עירא רביב
+Iravu
+İrem
+İrem Candar
+Irene Zin Mar Myint|အိုင်းရင်းဇင်မာမြင့်
+Iron Claw
+Iron Cross
+Iron Kite|铁风筝
+Iron Moth
+IronHead|Iron Head
+Ironic Hue
+Ironic Reversal
+Isahi
+Ishay Berger|ישי ברגר
+Ishay Ribo|ישי ריבו|Yishai Ribo
+Ishu Music
+Ismail Zabeeh
+Isochronous
+Isolier Band|איזולירבנד|Isolirband
+Israel Bright|ישראל ברייט
+Istidraj
+Istukas Over Disneyland|IOD|The Istukas Over Disneyland
+iSurge Music
+It All Started In May
+It Dwells Within
+Itamar Ziegler|איתמר ציגלר
+Itay Lavi
+Itay Pearl|איתי פרל|Itai Pearl
+Itchyworms|Itchy Worms
+Itnos
+iT's
+Itti Balangura|อิทธิ พลางกูร|Itthi Phlangkun
+I.U.D.M.
+IV of Spades
+IV V I IV
+IVDEZILVA|Isuru Vishwa De Silva
+IVITs
+Ivri Lider|עברי לידר|Ivry Lider
+Iwan Fals|Virgiawan Listanto
+IZ
+Izhar Ashdot|יזהר אשדות
+Izzy The Colorful Kid
+J A V A
+J-Rocks
+Jabin Law
+Jack Apirak Harper
+Jack Hammer
+Jacko Eisenberg|ג'קו אייזנברג
+Jacky Danny
+Jacob Rotblit|יעקב רוטבליט
+Jadal
+Jade
+Jade B. Cyrus
+Jadeline|Jadeline Aliya
+JAEVEL
+Jaggfuzzbeats|JGFZBTS
+Jagostu
+Jahat
+Jaheem
+Jahidul Islam Ratul
+Jai Faak
+Jaigon Orchestra
+Jaimin
+JaJaTao|假假條
+Jake Sollo
+Jakir Aktar
+Jakuzi
+Jal|Jal Band|Jal - The Band
+Jalu Kaba X
+James
+James Phillips|Jamie Phillips
+JAMKARET
+Jamrud
+Jan Blohm|George Harry
+Jane Huang|黃美珍
+Jang-hee Lee|이장희|Lee Jang Hee
+Jang Jane|장재인|Jang Jae In
+Jangar
+Jannabi|잔나비
+Jano Band|Jano
+January
+Japanese Surplus
+JARADA / חרדה
+Jasad
+Jason De Ron
+Jason Kui
+Jatanpung|자전거 탄 풍경|Scenery Of Riding Bicycle
+Javad Nazari
+Jawless
+JAWS|BaishaJAWS
+Jawwad Qureshi
+Jawzael
+JAY AR RSA
+Jay Kim|제이|Typhoon
+J.DON|이승협|Lee Seung Hyub
+Jean Conflict
+Jean Jacques Goldberg|ז׳אן ז׳אק גולדברג
+Jean-Michel Byron|Byron
+Jean Paul Zimbris|ז׳אן פול זימבריס
+Jeff Maluleke|Jeffrey Makhokhela Maluleke|Papa Jeff
+Jejaview
+JENNIE|DŽENIJA|Dženija Kima
+Jeremy
+Jeremy Loops
+Jeritan X Sepi|JeritanXsepi
+Jerome Abalos
+Jeruji
+Jerusalem
+Jesper Siliya|Jesper Siliya Lungu|Jesper Lungu
+Jesse Clegg
+Jessica Jiang|姜昕|Jiang Xin
+Jesus Bless You
+Jewish Monkeys
+Jhyd
+Ji-Eun Oh|오지은
+Ji-In Cho
+Jianhong Li|李剑鸿|Li-Jianhong
+Jing Ai|艾敬|Ai Jing
+Jirapah
+jiwon
+Jo'burg City Stars|Noise Khanyile and the Jo'burg City Stars|Jo'burg City All-Stars
+Jockie Soerjoprajogo|Yockie Suryoprayogo
+Joe Jr. & the Side-Effects
+Joe Junior|Jose Maria Rodriguez Jr.|Joe Jr.
+Joe Lay|ဂျိူလေး
+Joel Pasee|Zul Afrizal
+JOEY PHUWASIT
+Joey Tang|鄧建明|Tang Kin Ming
+Johannes Kerkorrel|Ralph John Rabie
+John Hyde
+John Ireland|John Griffith
+John Kongos|John Theodore Kongos
+John Rai
+Johnny and The G-Men
+Johnny Goldstein|ג׳וני גולדשטיין|Yonatan Goldstein
+Johnny Webb|Mr Webb
+Join The Club
+Jokers
+Jon Shaban
+Jonathan Freige|יונתן פריג׳
+Jonathan Gefen|יהונתן גפן
+Jonnie Shualy|ג׳וני שועלי
+Jontrall
+Joowon
+Jordan River
+Jornada del Muerto
+Jose Phine
+Josie Katz|ג׳וזי כץ
+Jossi Bima
+Joy Rabit
+Joyside
+Juan de la Cruz Band|Juan Dela Cruz Band
+Juan Karlos Labajo
+Juck Juck Grunzie|적적해서 그런지
+Judas
+JUDE
+Judika|Judika Nalon Abadi Sihotang
+Jugra
+Jugulator
+Juho Lee|이주호
+Juice FLSH
+Juju Club|주주클럽|ÁÖÁÖÅ¬·´
+Julia Hart
+Julie Geller
+Jun In Kwon|전인권|Jeon In-Kwon
+Jun Mitsui
+Junction
+JUNE
+Jung Dong Ha|정동하
+Jung Hwa Lee|이정화
+Jung Hyun and the Men|Shin Joong Hyun and the Men|Shin Jung Hyun and the Men
+Jung Joon Young|정준영|Jeong Jun-yeong
+Jung-Sun Lee|이정선
+Jungle of Mischief
+Jungmo|정모
+Junkyard
+Junkyard + The Wings of Desire
+Junkyard Lipstick
+JUPI|Jupiter Bacuado
+Just Jinjer|Just Jinger
+Justin Simpsad
+Justina Lee Brown
+Jweezy|Jacob Mukwege Mweze
+K L A K
+Kırık Çizgi
+Kırkbinsinek
+Kırmızı
+K2
+Kaal Akuma
+Kaal Nagini
+Kaan Tangöze
+Kabaal klankbaan
+Kabasa
+Kabbalistic Village|Menachem Engel
+Kabul Dreams
+Kâbus
+K.A.D.A.L
+Kaf RouGe
+Kafabindünya
+Kafan
+Kai Scott
+Kaitlyn Lin
+Kala
+Kalahari Surfers
+Kalben
+Kaligta
+Kaligula
+Kalmi
+KAM
+Kamikazee
+Kamil Yaghmaei
+Kampon
+Kana Kana
+Kana Thiam
+Kang San Ae|강산에
+Kangen Band
+Kaoteon
+Kapala
+Kapilla|Kapila
+Kaptan Kadavra
+Karakedi
+kara'lamalar
+Karapaks
+Karavan
+Kardaşlar
+KARDI
+Kareem Soenharjo|Kareem Pradipto Soenharjo
+Karmacipher
+Karmax
+Karnatriix
+Karni Postel|קרני פוסטל
+Kartik Suba
+Kary Ng|吳雨霏
+Kasai Allstars|Kasai All Stars
+Kasedan
+Kaspyx
+KATARYA
+Kate of Kale
+Katzenmeister
+KAVE
+Kaveh Afagh|The Ways
+Kaveh Kanes
+Kaveh Yaghmaei
+Kaveret|כוורת|Kiveret B'Park
+Kaygısızlar|Barış Manço & Kaygısızlar|Kaygisizlar
+Keethan
+Keith Peter
+Kekko
+Kelelawar Malam
+Kellan Meyer
+Ken J. Larkin|Ken Larkin
+Kenny Bee|鍾鎮濤
+Kennyoung
+Kental
+Kerangkenk
+Kerem Kabadayı
+Kerem Özyeğen
+Keren Ann|Keren Ann Zeidel|K. Zeidel
+Kerim Çaplı
+Kerispatih
+Kery Astina
+Kesmeşeker
+Kever
+Key Pod|קיפוד
+keyvan beygi
+Kfir Epstein|כפיר אפשטיין
+Kfir Ochaion
+Khalas|Arabic Rock Orchestra
+Khalil Abou Obeid|خليل أبو عبيد
+Khana Bierbood|คณะ เบียร์บูด|Strange Brew in Thai
+Khana Rungthawi|คณะ รุ่งทวี
+Kharisma Alam
+Khavar
+Khayri R.R. Woulfe|KhayriRRW|Khayri Woulfe
+kheaa
+Kheamos
+Khebez Dawle
+Kheon
+Khepra
+Khodor Ellaik
+Khudeta
+Khun Narin
+Ki-Jung
+Ki-Wan Sung|성기완
+Kias
+Kid Foreal
+KID KING|孩子王
+KIDDY
+Kids Insane
+Kids on the Move
+Kiên Trịnh|Trịnh Trung Kiên|Tonibutter
+Kiha & The Faces|장기하와 얼굴들|Chang Ki-Ha and the Faces
+Kikai Udon
+Kikku Pro Uganda|Kikku Pro Ug
+Kill Athena
+Kill The Drive
+Killed On Juarez
+Killer Halohetet|קילר הלוהטת
+Killing Fields
+Killing Me Inside
+Kim Bada|김바다
+Kim C|김C
+Kim Heung Kook|김흥국|Kim Heung-gook
+Kim Hye Rim|Hyerim
+Kim Hyun-chul|김현철|Hyun-Chul Kim
+Kim Jong Seo|김종서
+Kim Jung Mi|김정미
+kim ki o
+Kim Sarang|김사랑|Kim Sa Rang
+Kim Sawol|김사월
+Kim Soo-chul|김수철
+Kim Tak Building|儉德大廈
+Kimaera|Chimera
+Kinder Bloomen
+Kinematik|Beacon Sound
+King Ly Chee
+King of Band
+King Wadada
+King's Brothers
+Kingsheharyarmirza
+KINH
+KINZ AGAINZ
+Kiosk
+Kiot|Khashayar Vakili Niri
+Kishan Kumar Jha
+Kishi
+Kiss Puppy
+KIV Orchestra
+Kiwihug
+Kjwan
+KLa Project
+Klangmutationen
+klav
+Klips ve Onlar
+Klopjag
+KLUAYTHAI
+Klumbsy Oxx
+Knave
+Knees Please
+Knight Errant
+Kobi Farhi|Ya'akov Farhi|Farhi
+Kobus!
+Koby Israelite
+Koil
+KOJO|Alexander Green
+Kök
+KOKOKO!
+Kolga
+Kolor
+Kolpa
+Kondratie
+Konflict
+Kong Ling|江玲
+Kontlar
+Kontra Tiempo
+Kontrasosial
+Kontroversi
+Koo Ja-wan|구자완|Gu Ja-wan
+Koos Kombuis
+Kopel
+Koray Candemir
+Korihor
+Korsan
+Kosta Kaplan|קוסטה קפלן
+Kotak
+Kou Chou Ching|拷秋勤
+Koudede
+Kozmik Yıkım
+Kramp
+Krass Kepala|Krasskepala
+Krematist
+Kremmeth
+Kreş
+Kris
+Kris Xenopoulos
+Kristel
+Kronik
+Krtkkkh.
+Krummholz
+Kruzenshtern & Parohod|Kruzenshtern i Parohod|Kruzneshtern & Parohod
+Kryptos
+KST|康士坦的變化球|Constant & Change
+Ktzat Acheret|קצת אחרת
+Kuğu
+Kuku Bloff ve Haietushim|קוקו בלוף והיתושים|Kuku Bloff & The Moskitos
+Kulp
+Kult ov Satanåchiîa|The Kult ov Satanåchiîa
+Kumdan Kaleler
+Kunbe
+Kurban
+Kurtalan Ekspres|Kurtalan Express
+Kurtuluş
+Kushagra Agrawal
+Kusmavati
+Kutiman|Ophir Kutiel
+Kvell
+Kyoto Protocol
+KyoungSeo|경서
+LØREN|cawlr
+L.A. Cobra
+La Nuit
+Laal
+Laang
+Labanoon
+Lachlann
+LadyAxe
+Ladybug
+Lagzın Urug
+Laine Chinensy
+Lakeside Banshees
+Lakkhichhara
+Lalalar
+L'Alphalpha
+Lamar K
+Lament
+Lamentations
+Lan Ting|藍婷
+Landscape Prayers
+Langsuir
+Langsuyr
+Language of Shapes
+Lara
+Lara Di Lara
+Larrong
+Lasher
+Last Child
+Last Minute|LastXMinute
+Last Miracle
+Last Year's Tragedy|LYT
+laststar|끝이별
+Latch
+LATENCY
+Lau Chi Yuen|劉志遠
+Lavapijar
+Lavatory
+Lay Phyu|လေးဖြူ
+Lea Shabat|לאה שבת
+Lean Savage|Dylan Simphiwe Ncube
+LeatherFrank
+leavealive
+Lebanon
+Led Apple
+Ledge Attack
+Lee Biran|לי בירן|Lee B.
+Lee Eun Mee|이은미|Lee Eun Mi
+Lee Han Chul|이한철
+Lee Pei-Ying|李佩穎
+Lee Seung Chul|이승철|Lee Seungcheol
+Lee Tzsche|이상은|Lee Sang-Eun
+Lee Yunseok
+LeeBay|Lee Bay
+Leek and the Bouncing Uptones
+LEENALCHI|이날치
+Leenzy|Lee Yoon-ji
+Lefthanded
+LeftyFish
+Legion
+Lehavoth
+Leila Negrau
+LeiLac
+Lelahell
+Lemozayd
+Lenatic Bubble Gum Hipsters
+Leon Zheng|郑兴|Zheng Xing
+Leonardo and His Impeccable Six
+Leong Lau
+Leper Temple
+Lerman
+Les Chrysanthèmes Des Adieux
+Les Frères Mégri
+Les Gromechkos
+Les Kafilas
+Les Surfs
+Les Têtes Brulées|Le Tetes Brulees
+Lesath
+Lesley Rae Dowling|Lesley Ray Dowling
+Leslie Low
+Lestari
+Letterbomb
+Le'Vampyric
+Leyla The Band
+Leyli|ליילי
+Li Jie|李杰
+Liang Bo
+Libation
+Liev Tuk
+Life and Time
+Life For Justice
+Life Lock
+Lifemare
+Lifesenseless
+Lig Weg
+lightcraft|Light Craft
+Lightspace
+Ligro
+Lihui Shen|沈黎晖
+Like A Secret Seen
+Lil Lalim|Lalim ach
+Lil Mboiz
+Lil RocKyy X
+Lila Blanca
+Lili Franko|לילי פרנקו
+Lilis Surjani|Lilis Suryani
+Lilith
+Limbs
+Limit Zero
+Lin Changzuo|林昶佐|Freddy Lim Tshiong-tso
+Lina Makoul|لينا مخول
+Lindsey Abudei
+Ling Dian|零点乐队
+Ling Yuan yousa|泠鸢yousa
+Linnith
+Linus' Blanket
+Lior Porat|ליאור פורת
+LIPS!!
+Liran Danino|לירן דנינו
+Liraz|Liraz Charhi|Liraz Charci
+Liron Amram|לירון עמרם
+Liron Flora Meshulam
+Litham
+Lithium
+Little Chaos
+Little Jr
+Little Puppy Princess|LxPxPx|LPP
+Little Sister
+Live Banned
+Livya|Livya Asifah Magfira Ngabito|Livi AMN
+Liz Brady|Liza Brady
+Liza Hanim|Haliza Hanim binti Abd Halim|Haliza Hanim Abd Halim
+LMF
+LO
+Lo! Peninsula
+Loads of Motherhood
+Loekman Hakim
+Loh Tsui Kweh Commune|濁水溪公社|Zhuoshuixi River People's Commune
+LohArano
+Lola Amour|Sinigang na Baboy|Decaf
+Lola Marsh
+Lolly Talk
+Lomba Sihir
+Lonely China Day|寂寞·夏·日
+Lonely Cookies|浪味仙贝
+Loner Lunar
+Loop
+Loozmathai
+Loro's
+Lose My Memory
+Lost Weekend
+Lotus of Darkness
+Louise Carver|Louise Ceri Carver
+Lousyd
+Love/Comes
+Love in Athens|Francis Maria Regalado
+Love Your Witch
+Lovegrenade
+Loveholic
+Lovescene|LV/SCN
+Loving|爱乐团|Love Band
+Low Fat|LowFat
+Low Fly
+Lowdown 30
+LRB|Love Runs Blind
+LUAMEL
+Lucid Express
+Lucite Tokki
+Lucky X Gama
+LUCY
+Luiza|לואיזה
+Lumi
+Lumpur
+Lunar Isles|David Skimming
+Lunarin|Fuzzbox
+Luncheon
+Lust of a Dying Breed
+lütfen beni öldürmeyin|Egehan
+Lưu Hương Giang
+Lux Noctis
+Lyastrack
+Lycanthropic
+Lycopolis
+LyHan
+Lyla
+Lyrical Joe|Joseph Gamor
+M. Kaan Menekşe
+M-LOVER MUBALI
+M Rman|Mehedi Arman Sabuj
+Ma'anish
+Mabi Thobejane|Gabriel Segwagwa Thobejane
+Macaroni
+Machine-Grind Erection
+Mack Porter|Mack Signis Porter|Mack Sigis Porter
+Macondø
+M.A.D.
+Mad God
+Mad Orange Fireworks
+Maddison Baek
+Madi|မဒီ|Madi MoeMyint
+Madu Dan Racun
+Maegi
+Maelé
+Mafar|مفر
+Magentic
+Maggot Colony
+Magilum
+Magindara
+Magma
+Magna
+Mahadewa
+Mahdeya
+Mahesh Kanodia|Mahesh Kumar|Mahesh Kandoia
+Mahmood Alghiath
+Mai Charoenpura|ใหม่ เจริญปุระ
+Maia Estianty
+Maia Lee
+Majek Fashek|Majekodumni Fasheke|Majekodunmi Fasheke
+Majhpoth
+Make Mama Proud
+Makhelat Kulam|מקהלת כולם
+Malak
+Malaöun
+Malazlar
+Malca Baya|מלכה באיה
+Malefic Order
+Malignant Saviour
+Malka Spigel|Malgorzata Szpigiel
+Malox
+Malt
+Man Alive
+Man Bai
+Man Under Zero Effort
+Manash Pratim Digboi
+Mandark
+Mandatory
+Maneating Orchid
+Manfilth
+Mang|Piyatida Lekklang
+Mango Jump|芒果醬
+MANGRAL
+Mangu Kumar Sahoo
+Manic Sheep
+Manixive
+Mankind
+Mannequin Goretuary
+Manny Walters
+Manoch Puttal|มาโนช พุฒตาล
+Mantahungal
+Mantak
+Manuş Baba
+Maor Cohen|מאור כהן
+Maqama
+Mara'a Borkan / مراة بركان
+Marc Lazare|מרק לזר
+Marcell
+March Bloom Cromosom
+Marcus Adoro|Marcus Antonius Adoro
+Marg Lotfabadi|Mearaj Tabasilotfabadi|mearaj tabasi
+Marginal Youth|נוער שוליים|Noar Shulayim
+Mariem Hassan
+Marijannah
+Marilyn Palmer
+Marina Tarraf
+Mario Boyer Diekuuroh
+Marion Talavera
+Marione Jake
+Marioneta So|מריונטה סול
+Mariontopsy
+Marizza|မာရဇ္ဇ
+Marjinal
+Mark Allnutt
+Mark Haze
+MarkCornel
+Marlowe
+Maroof Mirza
+Maroti Korwate
+Marsia Pugita
+Marsis
+Martik Kanian|Martik
+Martin Nievera
+MartyrdoM
+Mary Ann
+Masakre
+Masbro
+Mascara
+Masked Monday
+Maskott
+Massacre Conspiracy|MC16
+Massive Scar Era
+Master OF Persia
+Masterpiece
+MAT
+Matt Vend and The Tender Ten|Matt Vend|Matt "Beard" Wilson
+Matter Halo
+Maudie
+Maur
+Mauritz Lotz
+Maurixxin|Maurice A God|Soye
+Mausoleum
+Mávara
+Mavi Işıklar|Mavi Isiklar
+Mavi Sakal|Mavisakal|Echo '83
+Mavis Fan|范曉萱|­S¾å¸©
+May
+Maya Belzitzman|מאיה בלזיצמן|Maya Belsitzman
+Maya Isacowitz|מאיה איזקוביץ
+Maya Rotman|מאיה רוטמן
+Mayangsari|Mayang Sari
+Mayday|五月天|¤­¤ë¤Ñ
+Mayonnaise
+Maysa Daw
+Maysaloon
+Mazhar Alanson
+Mazhar ve Fuat
+Mazhott|ماظوط
+Mazi Cohen|מזי כהן
+Mazouni|Mohamed Mazouni
+Mbongeni Ngema|Mbogeni Ngema|Israel Mbongeni Ngema
+MC
+M.C the MAX|MC.The Max!
+McCully/Mackay
+McCully Workshop
+Md. Rezowan Ahmed
+MEA
+Mean Mr Mustard|Mean Mr.Mustard
+Meas Samon|មាស សាម៉ន
+Meas Samoun
+Mechanix|Mechanics
+Medddler
+Medicine Boy
+Meditasi
+Mee Haraka
+Meen
+Meet Uncle Hussain
+Mega
+Megadrone
+Megalodon
+Megumi Acorda
+MEHMET BULUN
+Mehmet Erdem
+Mehometh
+Meir Ariel|מאיר אריאל
+Meir Banai|מאיר בנאי
+Meir Ben Michael|מאיר בן מיכאל
+Mekaal Hasan Band|Mekaal Hassan Band
+Mel Shandy
+Melancholae
+Melata
+Melechet|מלאכת
+Melis Danişmend
+Mellodika
+Mellon Yellow|MellonYellow
+Melodius Deite
+Melody Maker
+MelSickScreamoAnnie
+Meluniblis
+Meluses
+MEMI|매미
+Memorial
+Menachem Zibziner|מנחם זיבצנר
+Meni Beger|מני בגר|Menny Begger
+Mental Fracture
+Menwhopause
+Mèow Lạc
+Mephistopheles
+Mercedes Band|מרסדס בנד
+Mercenary
+Meridies
+Merry's Funeral
+Meshum
+Mesin Diesel
+M.E.S.S
+Messgram
+Metal Orizon
+Metal Preyers
+Metal Scar Radio|铁痕电台-MSR
+Metal Scent
+Metallic Ass
+Metamorf
+Meteor Airlines
+Method
+Methods
+Methuselian
+Metin Türkcan
+Metro
+Metropolin|מטרופולין
+Metropolis
+Meyko|Meyko9daal
+Meytal Cohen
+Meza Virs
+MGKR
+Miasma
+Mich Dulce
+Micha Biton|מיכה ביטון
+Micha Shitrit|מיכה שטרית
+Michael Glencer
+Michael Remedios
+Michael Way
+Michal Neeman|מיכל נאמן
+Mickey Shaviv|מיקי שביב|Miki Shaviv
+Micro|ไมโคร
+Microwave|mw
+Mid-Air Thief|공중도둑|Gongjoong Doduk
+Mid Autumn Nights
+Midhaven
+Midian
+Midnight Agenda
+Midnight Peacocks
+Midnight Ping Pong|午夜乒乓
+Midwest Emo Mahjong|中西部情绪麻将
+Midwinter
+MIKA
+Mika Karni|מיקה קרני|îé÷ä ÷øðé
+Mike Lila
+Mike Westcott
+Miki Gavrielov|מיקי גבריאלוב|Micky Gavrielov
+Miles
+Miles Guo
+Milk Coffee|牛奶咖啡
+Milkmustache
+Millennium
+Min Kyung Hoon|민경훈
+Mindcars
+Minerva
+Ming
+Miri Milman
+Mirza
+Misandao
+Misericord
+Miskinler
+MiSLeD
+Misoni|미선이
+Miss Stocking|絲襪小姐
+Mistik
+Misty Blue
+Mithat Can Özer
+Mithras Crowned
+Mizmaar
+Mlex Songz|Alex Obeheremen Usiabulu
+MNL48
+Mocca
+Mochamad Riza Ayatullah|Morizay
+Mod East
+Modar
+Model|A due Carmen
+Modern Brothers|摩登兄弟
+Modern Folk Üçlüsü
+ModernDog|Modern Dog
+Modsdive
+Moha Jamin
+Mohamed Hegazi
+Mohammad Ghorbanpour
+Mohammad Kautsar Hikmat|Uki|Uki Noah
+Mohammed Uzzal Miah
+Moheener Ghoraguli|Mahīner Ghoḏaguli|Mohiner Ghoraguli
+Mohit Chauhan|Mohit Chautan
+Mojall
+Mojofly
+Molested Divinity
+Mona
+Monastery
+Monday Morning Justice
+Mondo Gecko
+Moneybag 1327
+Mongoose|The Mongoose
+Monica Sex|מוניקה סקס|Monika sex
+Monkey to Millionaire
+Monni
+Monocrom|Shin Hae Chul|Crom
+Monotonix
+Monsoon|מונסון
+Monstroid
+Mooikite
+Mooki|מוקי|Muki Di
+MooM
+Moonband
+MoonChild|문차일드|Moon Child
+Mooner
+MoonMoon|문문
+Moonshine
+Moonstar88
+Moonwave
+Moral Collapse
+Moral Putrefaction
+Moran Magal
+Morbific
+Morbius
+Mordecai Arnon|מרדכי ארנון|Poopik
+Morfem
+Morghelarisy
+Moria
+Moriaki Wakabayashi|若林盛亮
+Moribund Oblivion
+Morning Call|輕晨電
+Mortal Soul
+Mortuus Umbra
+Moses Bandwidth
+Moses Metro Man
+Moshav|Moshav Band|The Moshav Band
+Moshe Ben-Yohana|משה בן יוחנה
+Moshe Bonen|משה בונן
+Moskva|מוסקבה
+Moskva Surfing Club
+MOT
+Moth Eaten Dream
+Motherjane
+Mothern
+Mothflesh
+Moti Bikovsky|מוטי ביקובסקי
+MoTo
+MoTo & Pablo
+Mounir Polyart
+Mountains
+Mouthless
+Mouvman Alé
+Mpiima Music
+Mr.|Mister
+Mr. GnG
+MRCH|윤마치
+ms. isohp romatem
+mthw.
+Muchos Libre
+Mud Spencer
+Muggle
+Muhangwedo|무한궤도|Infinite Track
+Mukimukimanmansu|무키무키만만수
+Mulan Jameela|Mulan Jameela Alias R.Wulansari|Mulan Jameela, S.S.
+Multinational Corporations
+Multiwomb
+Muma|木马
+Mümin Sarıkaya
+Mummy
+Munkar
+Munma
+MUON
+Murat Göğebakan
+Murat İlkan
+Murat Kekilli|Murat Kekili
+Murat Yılmazyıldırım|Murat Yilmazyildirim
+Murder King
+Murderat
+MurderMartyr
+Murphy Radio
+Muscle Snog
+Musi O Tunya
+Musica Ficta
+Musidk
+Mustafa Kaya
+Mustafa Özkent
+Mustafa Özkent ve Orkestrası|Mustafa Ozkent ve Orkestrasi
+Mustang|מוסטאנג
+Mutaf
+Mutation
+Mute
+Mutesite
+Mutiny
+Mvltifission
+MxCxKx
+MXM
+my little airport
+My Precious
+My Violainé Morning
+Myo Gyi|မျိုးကြီး
+Myotis Treble
+Mysterain|小雨|MysterainCN
+Mystery Curtain|수상한 커튼|Mysterious Curtain
+Mystic Zealight
+Mythos
+NǽnøĉÿbbŒrğ VbëřřĦōlökäävsŦ|Nanocyborg Uberholocaust
+nabeel|نبيل
+Nabilah Ratna Ayu Azalia
+Naci Oğuz
+Nadav Lazar
+Naedr
+Nafrat
+Nag Hammadi|נאג׳ חמאדי
+Nail Within
+Naja Naja
+Nakash Aziz|Nakash|Nakkash Aziz
+Nam Tae Hyun|남태현
+Nam Yong Yoo|유영진|Yoo Young Jin
+Namara Surtikanti|Kikan
+Nana Benz du Togo
+Nancy Sit|薛家燕|Sit Kar Yin
+Nandu Bhende
+Nang Nang|ၼၢင်းၼၢင်း
+Nansarunai
+Napie|Mohd Hanafi bin Hamdan|Hanafie Hamdan
+Napiroot|Napi Root
+Naran|Surenjav Naran
+Narda
+Narjahanam|نار جهنم|The Fire of Hell
+Narsamhaar
+Narsil
+Nascent
+Naser Mestarihi
+Nastyona
+Nathan Cohen|נתן כהן
+Nathan Goshen|נתן גושן
+Nathyr
+National Pigeon Unity|전국비둘기연합
+National Wake
+Natural Q|自然捲
+Naty
+Nautilus
+Navalum
+Navicula
+Navy Effect
+Nawabs of Destruction
+Nawather
+Nazan Öncel|Nazan Oencel
+Nazis Shouldn't Drive
+Nebiras
+nebizengin
+Nebulosa Difusa
+Nechbeyth
+Neck Deep in Filth
+Necktarium
+Necroabbot
+Necrodeity
+Necrofist
+Necrophiliac Orgasm
+Necrosis
+Necrotic Chaos
+Neftaraka|Nazzathrone
+Negentropy
+Nejat Yavaşoğulları|Nejat Yavasogullari
+Nekhei Naatza|נכי נאצה
+Nekrohowl|Necrohowl
+Nekropsi
+Nemesis
+Nemrud
+Neonomora
+Neoplast
+Nepathya
+NEPTUNUS
+Nerd Connection
+Nero Hikari
+Nerve
+Nervecell
+Nervectomy
+Nervewreck
+Nessim Saroussi|נסים סרוסי|Nissim Saroussi
+Netanela|נתנאלה
+Netherion
+Nettlethrone
+Neurosesick
+Nev|Nevzat Doğansoy
+Nevain
+Never Before
+Neverland
+New Pants|新裤子
+New Youth Barbershop|新青年理髮廳
+newbie panic syndrome|nps
+Newtown Knife Gang
+Nex Carnis
+Nexeu
+N.EX.T|Shin Hae Chul & N.EX.T
+Nexxus
+Ney Dimaculangan
+Neyse
+N.Flying|N Flying
+Ngọt
+Ngozi Family
+Ngũ Cung|Pentatonic .|5C
+Những Đứa Trẻ|The Children
+Nicarus
+Nicatas Drumer
+nicestupidplayground|Nice Stupid Playground
+Nicholai Silva|Nicholai Albert Daniel D. Silva
+Nicholas Tse|謝霆鋒|ÁÂ¾^¾W
+Nick Alkin|Aby Womow|Hot Jupiter
+Niemand
+Nightchains
+Nightmare A.D.
+Nihil
+Nihility|虚空
+Nikhil Singh
+Niki Daly
+Nikmat HaTraktor|נקמת הטרקטור|Tractor's Revenge
+Nikola Music
+NiLiu|逆流
+Nimit Wimoonchart
+Nimrod Lev|נימרוד לב
+Nimrod Shikler|נימרוד שיקלר
+Ninesin
+Nini Music
+Nir Popliker|ניר פופליקר
+Nir Shlomo|ניר שלמה
+Nirranthea
+Nirriti
+Nisea
+Nishaiar
+Niskala
+Nisvanis
+Nita Tilana
+Nitin Koli
+Nitin Ramesh Raut
+Nitzan Chen Razel|ניצן חן רזאל
+Nivid
+nlp|Matt Loftin
+No. 43 Baojia Street|鲍家街43号
+No Friends of Harry
+No Land
+No Mady
+No One Wins
+No Reply
+No Requests
+No Respect for Beauty
+No Shelter
+N.O.A
+Noa Shemer|נועה שמר
+Noam Pinhaso|נועם פנחסוב
+Noam Rotem|נעם רותם
+Nocternity
+Nocturnal Damnation
+Nocturne Moonrise
+Noh Salleh|Mohammad Noh bin Salleh|Mohammad Noh bin Salleh Sadeli
+Noir Pale
+Noise Line
+Noise Nest
+Noizegarden
+Noksaekjidae|녹색지대
+Nokturnal
+Nomke|Noam Sadan
+Nonentities
+Noori
+Noori & His Dorpa Band
+Nor Zila binti Haji Aminuddin|Nor Zila binti Aminuddin|Norzila binti Haji Aminuddin
+Norbormide|NMD|Norbormide NMD
+Northern Darkness
+Northorn
+Not My Dog
+Not on Tour
+Noter Y Mulgoki|NY물고기
+Nothnegal
+Nova
+Nova Heart
+NOVAGLØW
+Novan Purnama|vandpurnama
+Novia Kolopaking
+Nowhere Boys
+Noxa
+Noxura
+nreAson
+NRTG
+Nuclear Annihilation
+Nuclear Warfare
+Nu.Clear.Dawn
+Nuctemeron
+Nude Terror
+Nugie
+Nükleer Başlıklı Kız
+Nullification
+Nunatak
+NŪR
+Nurit Galron|נורית גלרון
+Nurul Damar Ramadhan|Rama D'Masiv
+Nutr
+Nxdia|Nadia Ahmed
+NYISIK
+N.Y.P.D.
+O-Hum
+Ô Mê
+OAG
+Oath
+Oath to Vanquish
+Oathean
+Objektif
+Obscuredream
+Obscurial
+Obscurity
+Obsequial Joy
+Obsession
+Obsidian Tide
+Occult Dawn
+OCD Girl|強迫女孩
+Oceans on Orion
+October Cherries|The October Cherries
+Oculos
+OD Band
+Odd
+Oddblood
+Oded Perach|עודד פרח
+Odious
+Odunsi (The Engine)|Bowofoluwa Olufisayo Odunsi
+Odyssey
+Ofege
+Off Grid
+Ofo The Black Company
+Oh Chentaku
+Oh Chill|57
+Oh! Dirty Fingers|脏手指
+Oh, Flamingo!
+Ohgod
+OHHYUK|오혁|Oh Hyuk
+Oiii|Oi|Oii
+OK Karaoke
+Okay Temiz
+OKDAL|옥상달빛|Dalmoon
+Okmalumkoolkat
+OLD DOLL
+Oldskull
+Oldu O Zaman
+Ollie Danon|אולי דנון
+Oluboy|Awonusi Abiodun
+Omar and the Eastern Power
+Omar Khorshid|عمر خورشيد|Omar Mohamed Omar Khorshid
+Omar Rashid (OR) MRX|Omar MRX|Omar Rashid MRX
+Omb
+Omen
+Omen Filth
+Omenfilth
+Ömer Çavmak
+Omer Hershman|עומר הרשמן
+Omer Moskovich|עומר מושקוביץ
+omilgop|오미일곱
+Omination
+Omnivorous
+On the Tree|על העץ
+On Your Horizon
+Once N For All|OnceForthright
+Onceweek
+ONE BOY OFFICIEL
+One Buck Short
+One Click Straight
+One Girl Shy
+One More Page
+ONE PROMISE
+ONE WANT
+Onset|O n s e t
+Onset of Serious Problems
+Onurr
+Ophelia
+Opodebota
+Opposition Party
+Oracle
+Orange and Lemons
+Orange Ocean|橘子海
+//orangenoise
+Orator
+Oren Jorno|אורן ג׳ורנו
+Oren Lavie
+Oren Luttenberg|אורן לוטנברג
+Organ Busuck
+Orhan Atasoy
+Oriental Express|東方快車合唱團
+Origin of Plague
+Original Sin|原罪
+Original Swimming Party
+oRiotiful
+Orit Shachaf|אורית שחף
+Orongxorong
+Orphean Passage
+Orphée
+Orpheus Blade
+Örs
+Osama Alkohaly
+Osama Qureshi
+Oshiego
+Oshik Levi|אושיק לוי|Oshik Levy
+Oshrat Zoltak|אוזי זולטק
+Osiris
+Osmed
+Ostura
+Oswald Snap
+Otis Waygood
+Otwofive
+OU
+OurR
+Ourself Beside Me
+Outerhope
+Outsiders
+Ouzo Bazooka
+Oved|עובד
+Over Heaven
+Over October
+Over Power|Overpower
+OverDose
+Overload|超载乐队
+Overstay
+Overthrust
+Overtown
+Overzak
+OVNI
+Oxana Eliahu
+Oxen '80|옥슨 '80
+Oya & Bora
+Ozan Çam
+Ozan Kotra
+Ozan Tügen
+Özgür Can Öney
+Ozgy
+Özlem Tekin
+Öztürk İlmaz
+Ozzga
+P Saderd|พี สะเดิด
+P!SCO
+Padmé
+Pagan
+Pagan Ulver
+Paganfire
+Pailo Beillo
+Paint the Sky Red
+Pak Poeng
+PAKK
+palecistus
+Palmiyeler
+Pamela|Pamela Spence|Pamela Aslı Spence
+Pamungkas|Rizki Rahmahadian Pamungkas|Pamungkas Jr.
+Pan
+Panøpsis
+Pan Ron|Pen Ron|Pen Ran
+Panbers|Panjaitan Bersaudara
+Pandai Besi
+Pandelic
+Pandora
+Pandu Hutomo
+Panic|패닉
+Pantomine
+Papa Kouyaté
+Paper Box!
+Paradise|גן עדן|Gan Eden
+Paradox
+Paraluman
+Paranoia
+Paranoia X
+Parasitic Infection
+Parau
+Parham Gharavaisi
+Pariah
+Parikrama|Parikrama Band
+Park Hye Kyung|박혜경|Park Hye Kyoung
+Parti.
+Parvaaz
+Pas Band
+Pasha|Sigit Purnomo
+Pathetic Ordinary
+Pathogen
+Patients
+Patrick Lui|雷有輝|Lui Yau Fai
+Pattie
+Patty Monroe
+Paul Ngozi
+Paul Wong|黃貫中|Goon Chung Wong
+Pause
+Pavlov|파블로프
+Pay Lee
+Payung Teduh
+Peacemaker
+Peach
+Peanut SOS
+Pebbleman
+Pedicab
+Pee Wee Gaskins
+Peepal Tree
+Pe'er Tasi|פאר טסי
+Pelden Wangchuk
+Pelosok
+pembe
+Pembe Fil
+Pendulum
+Penguasa Anjing
+Penicillin|盘尼西林|PenicillinCN
+Penilane
+Penunggu
+People
+Peppertones
+Perception Delta
+Perdel|逃跑计划|Escape Plan
+Perpetium Mobile
+Perpetual
+Persecutory
+Persona
+Perveration
+Perversion
+Perverted Dexterity
+Peryodiko
+Pesawat
+Peter Cat Recording Co.
+Peter Hanmer
+Peter Roth|פיטר רוט
+Peter Wong|黃良昇|WONG LEUNG SING
+Petit Cheval
+Petite Noir|Yannick Ilunga
+Petri-D
+Peyk
+Phanatic
+Pharaons
+Phenom
+Phenomistik
+Phet
+Philip Schütte
+Philippine Violators
+Phirimerial
+Phlox
+Phonebooth
+Phongsit Khamphi|พงษ์สิทธิ์ คำภีร์|Pongsit "Pu" Kampee
+Phongthep Kradonchamnan|พงษ์เทพ กระโดนชำนาญ|Pongtep Kradonchamnan
+PHOON
+Phototaxis
+Phum Viphurit
+Pi Liu|刘㔻
+PIA
+Piamenta
+Pie Q
+Pierre Pienaar
+Piet Botha
+Piet Onthel
+PIG CAGE
+Pijar
+Pilli Bebek
+Pilots in the Sky and on the Sea
+Pineapple Express
+Ping Pung
+Pingos
+Pinhani
+Pink Elephant
+PinkFantasy|Pink Fantasy
+pinknoise
+pipiband|pipi band|pippi band
+Piri Reis
+Pissuk Rachav
+Pit Panther Project
+Pitahati
+Pitch Black Process
+Pitohui
+Piyu|Satriyo Yudi Wahono
+P.J. Powers
+P.K.14|PK 14
+Plague of Happiness
+Plague Throat
+Plastic Venus
+Pleasantry
+Pleazure and Pain
+Pleiades|昴宿
+plein de vie.
+Ploverstream
+Plush
+Pneumonoultramicroscopicsilicovolcanoconiosis
+Pocari Sweet|波卡利甜
+Point Mutation
+Poison the Vicar
+Poisoned Truth
+Polar Dust
+Polar Lows
+Polishit
+Polka Wars
+Polymerase
+Pone Yape|ပုံရိပ်
+Pong Nan|藍奕邦
+Poor Princes
+Pooyan Ahmadi
+Pop Art|Oshri Krispin
+Pop Guns
+Pop Shuvit|Pot Shuvit
+Popfilter|Pop Filter
+Poppy Mercury|Poppy Yusfidawaty
+Posero
+Posh Inverse
+PosT PANiC
+Postcards
+Poster-iti
+Posthume
+P.O.T.
+Powell Young|歇斯
+Power Metal
+Power of Mirantic
+Power Station|動力火車|°Ê¤O¤õ¨®
+Powerage
+Praewa Chirapravati Na Ayudhya
+Pragaash
+Prairie WWWW|落差草原 WWWW
+Prateek Kuhad
+Pratik Himal Rai
+Pratik Mishra
+Prayag
+Prema Yin
+Presh Milli
+Prettier Than Pink
+Prey for Nothing
+Primary Shapes
+Prisa|Prisa Adinda Arini Rianzi|Prisa Rianzi
+Pritz|Pretty Rangers In the Terrible Zone
+Private Government
+Private Stock
+Priya Debbarma
+Priyatham Bharadwaz
+Procreation Garden
+Profanation
+Profancer
+Profane Creation
+Project Indian Dust
+Project MishraM
+Project RnL
+Prokash Singha
+Proletar
+Promiscuity
+Protest
+Protest Against
+Protest Crush
+Protocol
+Protoculture|Proto-Culture
+Proudpilot
+Prozac Cyber
+Prune Deer|話梅鹿
+Psycho Reptiles|The Psycho Reptiles
+Psycho Zombies
+Psychotic Sufferance
+Psychotron
+Psywar
+PTYL
+Public Domain
+Public Scandal
+Pullo
+Punch|פונץ׳
+Punisher|The Punisher
+Punto
+Pupil
+Puppen
+Pure Wrath|Januaryo Hardy
+Purgatory
+Purnamwulan
+PURPEECH
+Purple Patch
+Pus Vomit
+Putrefied Remains
+Putrid Innards
+Putrid Vomit Christ
+Pyha|폐허|Ruined
+Pyjama Planet
+Q-Face
+Qafas|قفص|Cage
+Qayaas
+Qiang Zhang|张蔷|Sara Chang
+Qibe
+Qiu Hong|秋紅
+QRIAN
+Quantis
+Quarter Life
+Quarterback|四分衛
+Queen Sea Big Shark|后海大鲨鱼|Queen See Big Shark
+Queen Suitcase|皇后皮箱
+Question Mark
+Quốc Khanh
+Qutin
+QYO
+RAAF
+Ra'ash|רעש
+Raat
+Rabbitt
+Rabies
+Rachel Believes in Me
+Rachel Yaron|רחל ירון
+Radhi-O|Radhio OAG
+Radical Noise
+Radio Rats
+Raditori
+Radja
+Raed El Khazen|Raed Khazen
+Rafa|Raef al Hasan Rafa
+Rafa Yeasmin
+Raffi Ahmad|Raffi Farid Ahmad|Raffi Faridz Ahmad
+Rafi Perski|רפי פרסקי
+Ragum
+Rahim Maarof|Abdul Rahim bin Maaruf
+Rahm
+Rahmat Ekamatra|Engku Rahmat bin Engku Ismail
+Rai Dinata|Rai D'Masiv|Rayyi Kurniawan Iskandar Dinata
+Rai Ko Ris
+R.A.I.D
+Raimund Marasigan|Raymund Parcon Marasigan
+Rain in Time|及時雨
+Raïna Raï
+Rainbow Danger Club
+Rainburn
+Raj Dangal
+Raja Kirik
+Rajasinga
+Rakı
+Ram Orion|רם אוריון
+Ramayana Soul
+Ramblin' Bones & His Bloody Agents
+Rami Alqasem|رامي القاسم
+Rami Fortis|רמי פורטיס|øîé ôåøèéñ
+Rami Haikal|Rami Abdel-Hakeem Haikal
+Ramli Sarip|Ramli bin Sarip
+Ramlons
+Rammsier
+Ramon Jacinto
+Rampancy
+Ran Danker|רן דנקר|Khalil Yosef Danker
+Ran Shem-Tov|רן שם טוב
+Ran Yerushalmi
+Randy Batiquin
+Rangga Jones
+Ranji
+Raptorbaby
+Rashit
+Rat King
+Rator
+Rattles
+Rausyanfikir
+RAVAGE
+Ravam
+Raven Woods
+Ray Mondo|Raymond Taylor-Smith
+Rayan Boy
+Raz Ben Ari
+RAZE
+Razi Ben-Ezzer|רזי בן-עזר
+Razorback
+RDA
+re:NAN
+re:nier|nier
+Re-TROS|Rebuilding the Rights of Statues
+Rea Mochiach|רע מוכיח
+Reality Club
+Rebellion Rose
+Reborn
+Rectified Spirit
+Red Band|רד בנד|The Puppet Folk Revival
+Red Rose
+Réda Allali
+Redline
+RedTwo
+Redvi
+Redza.|Yung Danny Phantom|signedredza
+Reese Lansangan|Maria Therese Lansangan
+Reflector|反光镜
+Reflex
+Reggie Verghese|Reg Guitar
+Rei Goh
+Reign in Slumber
+Reincarnated
+Reject
+Rejected Kids
+Rejex
+Rekloose
+RelaxOne|輕鬆玩
+Relay
+Remi Kabaka
+Remnants
+Remo Singh
+Renaissance
+Renchei
+Rentenir
+Replikas
+Reptilians From Andromeda
+Reputdeath
+Reset to Zilch
+Resonvnce
+Restlessly
+Restu Ibu
+Restu Teguh|Restu Teguh Pangestu
+Retribution Denied
+Retrieval
+Retronomes
+Retrospect
+Return to Delicate Past
+Return to Worm Mountain
+Reuven Lavi|ראובן לביא
+Reva L'Sheva|רבע לשבע
+Rêvasseur
+Reverie Noire
+Rewat Buddhinan|เรวัต พุทธินันทน์
+Rex Mortifier
+Rex Vijayan
+Rexxar
+Reynold Panggabean
+Reza Yazdani
+Rezume
+Rhoma Irama
+Rhy Dongju
+Ria
+Rian Ekky Pradipta|Rian d'Masiv
+Rick Blaze Charrit
+Ricky Banda
+Ricky Ramadista
+Rico Blanco
+Rico J. Puno
+Ricuh
+Riddim
+Riddlebreak
+/rif
+Riff Cohen|ריף כהן
+Riff Raff
+Right Rabbit|השפן הנכון
+Riki Gal|ריקי גל
+Rikki Ililonga|Riketlo Makuyu Ililonga
+Rim Banna|ريم بنا
+Riot Kidz
+Riot Squad SA
+Riot Stones
+R.I.P
+Risa Saraswati|Sarasvati
+Risky Kurniawan
+Rita & Sakura
+Rita Chao|Ling Yun
+Ritmo
+Ritual Day
+Rivermaya
+Riverwood
+Rizal Underground
+Rizqi Agung Prabowo|Eki|Kasperizqi
+R.K.A.
+R.N.V.
+Roadnine
+Roar of Heroes
+Robbi Robb|Robbie Robb
+Robert Lee|李振輝|Lee Jun-fai
+Robi Andre|Robi Andre Zainaldi
+Robin Auld|Robin Morton Auld
+Rock Manuel
+Rock of Ages
+Rock Town Express
+RockA
+Rocket Rockers
+Rockit Girl
+RocKmer
+Rockstar
+Rocksteddy
+RockStrata|রক্‌স্টার্‌টা
+Roei Freilich|רועי פרייליך
+Roger Lucey
+Roger Yang|楊培安|Yang Pei-An
+Rohidul Reefaat
+Rohit Malhotra
+Role Out
+Roller Coaster
+Rollfast
+Roman & the Four Steps|Roman & Four Steps
+Romantic Punch|로맨틱펀치
+Ron Almog|רון אלמוג
+Roni Bar Hadas|רוני בר הדס
+Roni Dalumi|רוני דלומי|Roni Daloomi
+Roni Yadidya|רוני ידידיה
+Ronin
+Ronit Shahar|רונית שחר
+Room307
+Ros Serey Sothea|រស់ សេរីសុទ្ធា|Ros Serey Sothear
+Rose|노민우|No Min-woo
+Rose Iwanaga & The Avengers
+Rose Motel|장미여관
+Rosemallows
+Rosha Soul
+Rotem Or|רותם אור
+Rotgore
+Rotor
+Rotten Corpse
+Rotten to the Core
+Rottingrex|Rotting Rex
+Roughhausen
+Route 83
+ROVER
+Roxx
+Roy Jeconiah|Roy Boomerang|Roy Jecovox
+Roy Rabinovici
+RP|Fading From Dawn|Royal Pirates
+RubberBand
+Rubur
+Rudal
+RudalDexströyer
+Ruff Majik
+Ruins|废墟|Fei Xu
+Rumble Fish|최진이|Choi Jin Yi
+Rumi Haitami
+Rumkicks
+Run Dorothy
+Run!Novel|短跑小说
+Run Run Run
+Runway|활주로|Run Way
+Rupture
+Rusted Doors
+Rusty Blade
+Rùsùah
+Ruth Dolores Weiss|רות דולורס וייס|Ruth Dolores Waiss
+Ruthless Saints
+RUX
+Ryan T|陈佑人
+Ryth
+S. E. Rogie|S.E. Rogie|S.E. Rogers
+Saal Hardali
+Saalim Ismail
+Saar Badishi|סער בדישי
+Saatleri Ayarlama Enstitüsü
+Saba Alizâdeh
+Sabah Habas Mustapha & the Jugala All Stars
+Sabhankra
+Sabin Tumsing
+Sabke Morde
+Sad Legend
+SadiE|Silence of Sadie
+Sadiztik Impaler
+SADOG
+Sadraney Hadeshe'|סדרני הדשא
+Safak Serez
+Safeer-E Arsh
+Safety Zone
+Saga Véliz
+Sagrado
+Sagy Lahat|שגיא להט
+Sahara Band
+Sahon
+Sahra Halgan Trio
+Sai Htee Saing|စိုင်းထီးဆိုင်
+SAI Roots
+Saif Shuvo
+Sàigòn Soul Revival|SSR
+Saines habitudes
+Saint Emmy
+Saint Locco
+Sajama Cut
+Sajanka|Avishai Grinbaum
+Sajir Ahmed Snigdho
+Sajjad Zebardast
+Sakadoya
+Sakaratul Maut
+Sakareller
+Sakatat
+Sakawa Boys
+Sakib Rafsan
+Sakin
+Sakrin Punyrit|สักรินทร์ ปุญญฤทธิ์|Sakarin Boonpit
+Sakura|Sakura Teng
+Salamin
+Saleh Ahmed Samee|Saleh Samee
+Salim Ghazi Saeedi
+Salman Ahmad
+SalmonLunch
+Salot
+Salty Dog
+Salvation
+Sam Bunkface|Shamsul Annuar bin Mohd Baharom
+Samchung
+Samhan
+Sami Avzardel|סמי אבזרדל
+Samsung
+Samuel Hadikusuma
+Samui|사뮈
+Sanam|صنم
+Sanchita Bhattacharya|Sanchita|Bhattacharya
+Sandiwa
+Sands in Darkness
+Sandwash
+Sandwich
+Sandy|ساندي
+Sandy Petiz
+Sang Froid
+Sang Min Park|박상민|Park Sang Min
+Sangay Lhaden
+Sanhedrin
+Sanijaay
+Santamonica
+Santet
+Sanuka Wickramasinghe|Sanuka Wicky|Shanuka Wikramasinghe
+Sapık İnek
+Sapanakith
+Sapma Payı
+SaraCortez
+Sarah Haras
+Sarinvomit
+Sarjan Hassan
+Sarmad Ghafoor
+Sarmad Sheharyar
+Sasha Argov|סשה ארגוב|Alexander Argov
+Satanic Dagga Orgy
+Şatellites
+Satire
+Satura
+Saturn Bar
+Saurav Singh
+Sauts Alastor
+Savage Deity
+Savage Lucy
+Saving Molly|拯救茉莉
+Saw
+Say Sue Me
+Scaller
+Scarab
+Scardust
+Scare the Children
+Scarlet Dress
+Scarlet Horizon
+Scarvator
+Scathanna Wept
+Scattered Disease
+Sceptre
+Schizo
+Science Noodles
+Scott Paterson|Scott Kenneth Paterson
+Scrambled Eggs
+Scratch
+Scream The Silence
+Screaming Foetus
+Screaming Savior
+SCREENS
+Scribe
+SCUM|スカム
+SCUMRAID
+Scutt
+Se-bin Ha|하세빈
+Se Noghte Band|Senoghte Band
+SE SO NEON
+Sea-ders
+Sea of Tranquility
+Sean Koch
+Séance and the Kleptokids
+Seaside
+Şebnem Ferah|Şebo
+Second Combat
+Secret Friend
+Sedaa
+Sedat Gülcü
+Sederai Mutilation
+Seed
+Seeds of Iblis
+Seems Like Yesterday
+Sehzada Yuvraj
+Sek Loso|Seksan Sukpimai
+SEKRECY
+Seksendört|Hacettepe|Grup 84
+SEL
+Self Party
+Selfmadegod|SMG
+Selim Işık
+Selimhan Kalkan
+Semisane
+Sena Şener
+Sencezium
+Senseless|Senseless Death
+Sensorium
+Sentorian
+Seomoon Tak|서문탁
+Seoul Dolmangchi
+Seoul Electric Band|서울전자음악단
+Sepideh
+Seraphim
+Serdar Ateşer
+Sereignos
+Serengeti
+Serhat
+Seringai
+SERIOUS BACON
+Serkan Çağrı
+Serkan Çeliköz
+Serkan Özgen
+Serpent of Old
+Serpents Athirst
+sessiOnroad|Session Road
+Seth.Ect
+Sethos
+Settle
+Seung-Hee Lee|이승희
+Seung Hyuk Yang|양승혁
+SeungWoo Jeon|전승우
+Seurieus
+Seven Collar T-Shirt
+Several
+Severed
+Sex Militants
+Sfatayim|שפתיים|Lehakat Sfataim
+Shabak Samech|שב״ק ס׳|ùá÷ ñ
+Shacham Ohana|שחם אוחנה
+SHADE
+Shadow Of The Forester
+Shadows of Black Candlelight
+Shae Gill|Anushae Gill|Shae
+Shafin Ahmed
+Shafiul Mawla
+Shafqat Amanat Ali
+Shah Indrawan bin Ismail
+Shahab Mozaffari
+Shahjahan Shamim
+Shahram Bozorgmehr
+Shahram Shabpareh|Shahram
+Shahrukh Khan|Shahkrukh Khan|Shah Rukh khan
+Shai Tsabari|שי צברי
+Shakthisree Gopalan|Sakthi Sreegopalan|Sakthi Shree
+Shaleen Anand
+ShallowEnd|浅水|Qianshui
+Shalom Gad|שלום גד
+Shambles
+Shameless Band
+Shamrock
+Shandy Sarantos|Shandelle Daemmeye Sarantos
+Shani Peleg|שני פלג
+Sharesprings
+Sharhabil Ahmed|شرحبيل أحمد
+Sharihat Min Alfazayie|شريحة من الفظائع
+Sharik khan jr
+Shark Move
+Sharon Holzman|שרון הולצמן
+Sharon Lifshitz|שרון ליפשיץ
+Sharon Stoned
+Sharon Tandy|Sharon Finkelstein
+Shashank Chandel
+Shattered Dreams
+Shaul Gros|שאול גרוס|Shaul Gross
+Shaul Zirlin|שאול צירלין
+She Never Sings Our Songs
+Sheena Marie
+Shefita|Rotem Shefy
+Sheila Ferber|שילה פרבר
+SHELNZ|Mahmoud Hesham
+Shem-Tov Levi|שם טוב לוי|Shemi Levy
+Sheng-Xiang & Band|生祥樂隊
+Shepherd
+Sheshet|ששת
+Sheygets|שייגעצ
+Shfiyut Zmanit|שפיות זמנית|Temporary Sanity
+Shimon Adaf|שמעון אדף
+Shimshon Miel
+Shin In Ryu
+Shin Joong Hyun & Yup Juns
+Shin Seol Hee|신설희
+Shiran
+Shirati Jazz|Original Shirati Lou|Shirati 'L' Voice Jazz
+Shiraz Uppal
+Shirly Kones|שירלי קונס
+Shironamhin
+Shishir Ahmed|Mir Ashfaquddin Ahmed Shishir
+Shitnoise Bastards
+Shivered
+Shizuka Inō|伊能靜|Yi Neng Jing
+Shizumaru
+Shlomi Bracha|שלומי ברכה
+Shlomi Shaban|שלומי שבן
+Shlomo Gronich|שלמה גרוניך
+Shlomo Mizrahi|שלמה מזרחי
+Shmulik Aroch|שמוליק ארוך|Shmuel Aroch
+Shmulik Kraus|שמוליק קראוס|Shmuel Kraus
+Sho?
+Shock Therapy|Yosi Vanunu
+Shockpoint
+Shoo|恕|Solemn
+Shores of Orion
+Shorthand Phonetics
+Shorty Cat
+Shovelhead
+Shovevey Zion|שובבי ציון
+Shredhead
+Shreyas Skandan
+Shrine
+Shroom Eater
+𝘼𝙨𝙝𝙩𝙧𝙖𝙮𝙨 𝙏𝙤 𝙂𝙖𝙯𝙖
+Shuajo Blake|Joshua Ngure|Yeti Incarnate
+Shuja Haider
+Shuli Rand|שולי רנד
+Shunno
+Shuravi
+Shuttle Loop
+Shy Nobleman
+SHYEN|SHYNE
+Si Heyman|סי היימן|Si Hi-Man
+Siakol
+Sial
+Siberian Husky
+Sickchild
+Sickening Asphyxiation
+S.I.D-Sound
+Siddhartha
+Side Effect
+Sifar
+Sigils of Ruin
+Sigmun
+Sign of Cain
+Siinkwa Chonjang|시인과 촌장|Poet and Village Chief
+Sijjeel
+Siksakubur
+Sil Khannaz
+Silence and Agony
+SilenceKiller
+Silent Death
+Silent Elegy
+Silent Obsession
+Silent Path
+Silent Scenery
+Silent Shore
+Silica Gel
+Silûetler
+Silver Ash
+Silver Dreamer
+Silverbus
+simakDialog
+Simon van Gend Band
+Simon Winse
+Simpatiko PH
+Simpulmati
+Sinai Tor|סיני תור
+Sinan Erkoç
+Sinawe
+Sindosi|신도시
+Singkopado Sound System
+Sinnie Ng|吳倩怡
+Sinprophecy
+Sintala Rána
+Sintoxicate
+Sinusitis
+Sir Deer|鹿先森乐队
+Sirati Dharma
+Sirvan Khosravi
+Sisi Selatan
+Sister's Barbershop|언니네 이발관
+Sitar Metal
+Sivan Levy|סיון לוי
+Sivan Shavit|סיון שביט
+Sivva
+Six Part Invention
+Siyunge
+Skald
+Skeletal Augury
+Skinflint|Skintflint
+Skinstripper
+Skip Skip Ben Ben
+Skjønnhet
+SKO
+Skollie!
+Skytrip
+Slant
+Slapshock
+Slaughterion
+Slave to Sirens
+Sloppy Folk
+Slot Machine
+Slow Joe
+Slowrepeat
+Slowwves
+Slug Salt Lava
+Slum Scum
+Slumpark Correctional
+Slut Muncher
+SmackSoft
+Smallpox Aroma
+Smew|Tanis Kaewsuriwong|Team
+Smiqra
+Smouldering in Forgotten
+SMZB
+Snails
+Snapline
+Snapped
+Snotkop
+So Much Soul
+So Ra Lee|이소라|Lee So-ra
+Soapdish
+Sober|清醒
+Sobs
+Socially Altered
+SOCIALxOBSERVERS|Socialobservers|Social Observers
+Soeara Merdeka
+Sofea
+Sofiane Saidi|Sofiane
+Solarix
+Sold Ash
+Solemn Imagist
+Soler
+solis mist
+Solitary Depression
+Solitude
+Solstice Coil
+Solstice Pyre
+Somber Poetry for Dying Thee
+Somberry
+Somebody Fool
+Something's Wrong
+Sometimes Always
+Son Feci Bisiklet
+Son Soul Brothers
+Sonal Dahanayaka|Sonal|SNDmix
+Song Yuzhe|宋雨喆
+Songgolmae|송골매
+Sonic Panda
+Sonne Adam
+SonStar
+Soon in Here
+SORAN
+Sore|Sore Ze Band
+Sorry Youth|拍謝少年
+SOS
+Soska|Sawsn Adel Mahmoud Elsayed Ali
+Sothy
+Soul of Sin
+Soul Sacrifice
+Soulless
+Soulmate
+Souls
+Soumbalgwang|소음발광
+Sound Fragment|声音碎片
+Sound of Ruby
+Sounds Like an Infection
+Sourav Mahato
+South Club
+Southern Gypsey Queen
+Soyol Erdene|Соёл Эрдэнэ
+Sözer Sepetçi
+Space Cats
+Space is All we Have
+SpaceWhale
+Sparrow|文雀
+Speak Chinese or Die|SCOD
+Spectral Realm
+Spekta Band
+Spellforger
+Sphaeras
+Spider
+Spinners
+SPiTFiRE o7
+Splattered Orgasm
+Split Tongue
+Spoegwolf
+Sponge Cola|Spongecola
+SPRAY
+Spring Summer Autumn Winter|봄여름가을겨울|Spring Summer Fall Winter
+Springbok Nude Girls|Nudies|Nude Girls
+Squarepunk
+Srefa
+SrenHlinMrews|山神廟
+Ssighborggg|Sighborggggg|Sighborg
+Ssslothhh
+stab.
+Stand Still
+Standing Egg
+staraya derevnya
+Starburst
+Starmania
+starrducc
+Starring Vanya
+Starry-Eyed
+Stars and Rabbit
+Stars On Fire
+Static Movement
+Stefan Haasbroek|Apricult|ixcelsius1
+Stegosaurus?
+Stella Got|סטלה גוטשטיין|Stela Gotshein
+Stephen Daze
+Stephen Yummy|Kolawole Stephen Sinaayomi
+Stereo Sabaka
+Stereotype
+Steve Hofmeyr|Steve Hofmeyer|Stefanus Johannes Hofmeyr
+Steve Newman
+Steve Wong|黃家強|Wong Ka Keung
+Stigmata
+Stingray
+Stolen
+Stone Cult
+Stoned Jean
+Stoned Seahorse
+Storchi
+Storm
+Storm-Drunk Whale
+Straatligkinders
+Straight Line Connection
+Straightout
+Stranded Whale
+Strange Lives
+Strangeways
+Strawberry Lust
+Street Rat
+Strident
+Strider
+Strings
+StrongBow
+Structural
+Stuck in November
+Su Rui|蘇芮|Julie Su
+Su Su|ซูซู|Zu Zu
+SU0MIF0X!|LiminalAlmond
+Suat Armağan Koçak
+Suat Soyyiğit
+sub:shaman
+subMission
+Subrosa
+Subsonic Eye
+Substance for God
+Such
+Suck
+Suck Stuff
+Sucker
+Sucker Head
+SUD
+Suffer Remain
+Suffercation
+Suffocated|窒息
+Sufle
+Sugar Donut|Sugardonut
+Sugar Hiccup
+Sugar Plum Ferry|甜梅號
+Sugarfree
+Sugarsting
+Sugreev Roman|Sugreev
+Suicide
+Suicide Club
+SukaBuruh
+Sukatani
+Sülfür Ensemble
+Suming|舒米恩|Suming Rupi
+Sumit Debbarma
+Sumit Roman
+Summer Effect
+Summer Fades Away
+Summer Warz|夏日入侵企画
+Sun|Ho Yeow Sun|Sun Ho
+Sun Addicted Family
+Sun of Morning|晨曦光廊
+Sun Tailor|סאן טיילור
+Sunbath
+Sunburst
+Sundancer
+Sung-woo Shin|신성우|Sin Seong-u
+Sunkyeol|선결
+Sunna
+Sunset Rollercoaster|落日飛車
+Sunsunsun|Sanele Ngubane
+Super Bejo
+Super Diamono|Super Diamono de Dakar|Le Super Diamono New-Look
+Super Kidd|슈퍼키드|SuperKidd
+Super Napkin
+Super Sucker
+SuperBand|縱貫線|Zong Guan Xian
+SUPERCANCER
+Superkid
+Superman Is Dead
+Superstring
+Supper Moment
+Sûr Solo Project
+Suraz Sun|Suraz Karki
+Surf or Die
+Suriel
+Surrender of Divinity
+Surrogate Prey
+Surtur
+Susita|סוסיתא|Sussita
+Susmit Bose
+Sutej Singh
+Suzanna Owiyo|Suzzana Owiyo
+Svarte
+Svedhous
+Svengali
+Svpremacist
+Swallow
+Sweet Charity
+Sweet Revenge
+Sweet Sore
+Sweetpea
+Sweety Punk
+Swellow
+Swiimers
+Switchblade
+Syamsaein|Mai
+Syd Kitchen|Sydney Stanley Kitchen
+SYJ
+Symphobia
+Symphonic of Black Sculptures
+Sympozion
+Syndrome
+Synsnake
+Syphax
+Syphilectomy
+System Nipel
+SystemHouse33|SystemHouse 33
+TØF
+T. I. M. I
+Tını
+T-Slam|תיסלם
+TA-Copy|tacopy
+Taarma
+Taat Affandy|Taat Affandi|Taat Afandi
+Tabahi
+Tae Gon Kim|김태곤
+Tae-Won Kim|김태원
+TAEKWOO
+Tafaqum|تفاقُم
+Tagrest
+Tai Chi|太極
+Tai ji|서태지|seotaiji
+Tai Noom
+Tai Yi|太一|Guo Yue
+Taizy On da Track|Arumadura Theja Nethmina Silva
+Takatak
+Taken By Cars
+Tal Gordon|טל גורדון
+Tal Lamdan|טל למדן
+Tal National
+Tal Ramon|טל רמון
+Tal Segev|טל שגב
+Talha Kaya
+Talia Ishai|טליה ישי
+talia-kokoro
+Tam Spider|Rustam "Tam Spider" Mustafah
+Tamal Hadiul|Hadiul Islam Tamal
+Tamar Aphek
+Tamas Wells
+Tame the Tikbalang
+Tamir Muscat|תמיר מוסקט|Tamir Muskat
+Tamlin.
+Tamouz|תמוז|Tamuz
+Tampon
+Taner Öngür
+Tang Kee Chan|鄧寄塵
+Tangorodrim
+Tanim Sufyani
+Tank Girl
+Tannhäuser Gate
+Tantra
+Tantri|Tantri Syalindri Ichlasari|Tantri Kotak
+Tanu Singh
+Tanvir Nahid
+Tanya Markova
+Tanzir Tuhin
+Tapas Biswas
+Taqbir
+Tarana the band
+TarantisT
+Targun
+Tarkamt
+Tarkan Çakır
+Tassi
+Tat Ming Pair|達明一派
+Tata Janeeta
+Tation|天聲
+Tatran
+Tats Lau|劉以達|Lau Yee Tat
+Tattoo Colour
+Taxi Violence
+Tayar|تيار
+Tazi
+TCIYF
+Tearliner|Liner
+Teddy Chisi
+Teddy Corpuz
+Teddy Fan
+Teddy Robin & the Playboys
+Teenage Death Star
+Teenage Riot
+Teeth
+Tegui|Silke Teresa Guilamba
+Telegraph
+Tempered Mental
+Temple Smoke
+Ten Troubadours
+ten2five
+Tenebrous Shadow
+Tengkorak
+Tension Prophecy
+Terminal
+Terminal Lost|天幕落
+Terminator
+Terrormight
+Terry|Terryana Fatiah
+Terry Lin|林志炫
+Terry Poison
+Tersanjung13|Tersanjung XIII|Tersanjung 13
+Terserah
+Tetra
+Tetragrammacide
+Tetty Kadi
+tfvsjs
+Thaikkudam Bridge
+THAMA|Jungmin|Jo Jung-min
+Thành Luke
+The 9th Floor|הקומה התשיעית|The Ninth Floor
+The Adams
+The Ade Anugrah Abstraction|Anugrah Amin Telaumbanua|Anugrah the Petrichor
+The Anders Nelson Group
+The Apollo|太陽神樂隊
+The Apostles
+The Arian Band|Arian|The Aryan Band
+The Astroglides
+The Away Days
+The Ayılar
+The Barque of Dante
+The Bats|Bats
+The Beaters
+The Benjamin Gate
+The Bishop of Hexen|Bishop of Hexen
+The Black Skirts|검정치마
+The Blue Elephant Band|הפיל הכחול
+The Bois
+The Boldness
+The Bollocks
+The Boss
+The Broken Axe
+The Broken Heroes
+The Buckfever Underground
+The Bunny Tylers
+The Camerawalls
+The Cassette
+The Cat Police
+The Chairman|董事長樂團
+The Chairs|椅子樂團
+The Changcuters
+The Cherry Faced Lurchers
+The Climb
+The Corsairs
+The Cottons
+The Crescendos|Susan Lim and The Crescendos
+The Crescents
+The D/A Method
+THE DADA|达达乐队
+The Dark Prison Massacre
+The David Bowie Knives
+The Dawn
+The Dead Sea
+The Deep Green Sea|深绿海
+The Derelicts!
+The Dizzy Brains
+The Dollfins
+The Doves
+The Down Troddence
+The Downbeats
+The Dragons
+The Dwarfs of East Agouza
+The Earth Below
+The Eastigers
+The Elai Botner & Outside Kids|עילי בוטנר וילדי החוץ
+The Electric Eels|전기뱀장어
+The Electric Petals
+The Elite Five
+The End
+The Experience Brothers
+The Fabulous Echoes
+The Face|面孔乐队
+The Fading
+The Falcons
+The Fallen Prophets
+The Falling Leaves
+The Fandey Witchcult
+The Favourite Ones
+The Fiendish Ghouls
+THE FIX
+The Flames|The Flame
+The Flob
+The Flowers|花儿乐队
+The Flys|הזבובים|HaZvuvim
+The Four Brothers|Four Brothers|The Four Brothers (Marshall Munhumumwe)
+The Free Music
+The Fridays
+The Friends of Natasha|החברים של נטאשה|Natasha's Friends
+The Fur.
+The Future Primitives
+The Gar
+The Garrison
+The Geeks
+The Gentle Isolation
+The Genuines
+The Giraffe Told Me In My Dream|我夢見長頸鹿對我說
+The Girls
+The Golden Ring|گروه گلدن رینگ
+The Great Khan
+The Great Machine
+The Great Spy Experiment
+The Gumbo Ya-Ya's
+The Helicopters
+The Hertz
+The High Crook
+The High Windows|החלונות הגבוהים|HaHalonot HaGvohim
+The Hollow Dolly
+The Holy Mountain
+The Honeymoon Suites
+The Hoochie Coochies
+The Horror Cast
+The Hourglass
+The Hygrades
+The Hykkers
+The Hysterics
+The Idan Raichel Project|הפרויקט של עידן רייכל|Haproyekt Shel Idan Raichel
+The Illusion of Dawn
+The Impossibles|ดิอิมพอสซิเบิ้ล|Di-imphotsiboen
+The Innocent
+The Insektlife Cycle|Insektlife Cycle|The Insekt Life Cycle
+The Invisible Hands|الأيادى الخفية
+The Jadu
+The Jansen
+The Jerks
+The Jethroés
+The Jhai Alai
+The Juans
+The Kitsches
+The Kontinentals
+The Kool Kats
+The KOXX
+The Lantis
+The Latter Days|אחרית הימים
+The Leavers
+The Legendary Tigerman|The Legendary Tiger Man
+The Lemons
+The Life Journey|旅行团
+The Lions of Judah|האריות
+The Living Tombstone|TLT
+The Local Train
+The Lost Grave
+The Lotus|Lotus
+The Lynch
+The Madcap
+The Majolly Project
+The Mauroks|The Counts
+The Mebusas|Mebusas
+The Melting Minds
+The Menace
+The Mind Church|כנסיית השכל|Knesiat Hasechel
+The Misfit Ramones
+The Mistakes|התעויוט
+The Mochines
+The Mods
+The Mongols
+The Moonshiners
+THE 尺口MP
+The Muff
+The Mystics
+The Name's John
+the Naraka|奈落
+The Narrow
+The New Government
+The New Topnotes
+The Noname
+The Observatory
+The Olarn Project|ดิ โอฬาร โปรเจ็คท์
+The Oscillations
+The Out of Sorts
+The Overmind
+The Pancakes
+The Panturas
+The Paz Band
+The Peace
+The Peels
+The Penthemix
+The Perfect Blondies
+The Pilgrims
+The Pinholes
+The Plastics
+The Poles
+The Portnoy Brothers|PORTNOY
+The Pulse Theory
+The Quests
+The Rain
+The Rave Tapes
+The Raw
+The Rebel Riot
+The Reynettes
+The Ring
+The Ringo Jets
+The Rocket
+The RockTigers|The Rock Tigers
+The Rocky Fellers|The Rockyfellers
+The Rose
+The Royal Heartaches
+The Rudeboys
+The Rudimentals|Rudimentals
+The Sam Willows
+The Sangam Boys
+The Sarcophagus
+The Sensitive
+The Sextons
+The Shady Brothers
+The Shakes
+The Shangaans
+The Sick-Leaves
+The SIGIT|SIGIT|The Super Insurgent Group of Intemperance Talent
+The Siglap Five|The Siglap 5
+The Sino Hearts
+The Ska Vengers
+The Slave
+The Sleepyheads
+The Snake Charmer|Archy Jay
+The SoapGirls|The Soap Girls
+THE SOLUTIONS
+The Son of P.M.
+The Square Set
+The Staccatos
+The Strawberry Republic
+The Stray Adventure
+The Strikers
+The Stylers
+The Sun
+The Sunshines
+the supervc|果味VC
+The Surmount Nepal
+The Sweetest Touch
+The Sylvester Trio
+The Tazers
+The Three'ngers|השלושרים|Hashlosharim
+The Thunders
+The Times
+The Top-Hat Carriers|נושאי המגבעת|ðåùàé äîâáòú
+The Trees
+The Trees & the Wild|Trees & Wild
+The Triplet Code
+The Upsetters
+The Valley
+The Very Wicked
+The Vikings
+The Virgin
+The Volunteers
+the vowels they orbit
+The Wanton Bishops
+The Ways Band
+The Whisperer
+The White Eyes|White Eyes
+The White Tulips
+The WiLd EyeS
+The Witches|המכשפות|Hamechashefot
+The World Ends With You
+The Wynners|溫拿樂隊
+The Yellow Diary
+The Yours
+The Youth
+The Zoo
+The Zoundcrackers
+theAngelcy
+Thee Marloes|Thee Marloes Rhythm
+TheEastLight.
+TheJUNK 帆人
+Them Clones
+Theoria
+Thermal and a Quarter
+They Will Kill Us All
+Thin Lips
+Think Twice
+Third Sovereign
+Third World Chaos|Chaos
+Thirst Planet
+This Time
+Thony Shorby Nyenwi
+Thornapple
+Thoth|θoʊθ
+Thrashfire
+Thrashpit
+Thread of Omen
+Threnody Passage
+Throat Cutter
+Throw
+Thrown to the Sun
+Thrty Seven|Thirty Seven|ThrtySeven
+Thud
+Thy Dispraise
+Thys Nywerheid
+Tian Yuan|田原
+Tian Zhen|田震
+Tianshuo Zang|臧天朔
+Tianxiao Xie|谢天笑|Xie Tian Xiao
+Tic Band
+tide/edit
+Tien Yin Men
+Tierpark
+Tiger Pussy
+Tiger Wong|黃小琥|Huang Hsiao Hu
+Tiger Yau|Tiger|Yau Ngo Yin
+Tiket
+Tikus Kampung
+Tillian
+T.I.M.
+Tim Parr|Timothy James Parr
+Time Capsule|时光胶囊
+Time Keeper
+Tinkles
+Tinnitus Queen|Idada
+Tiny Fingers
+Tirogo
+Titiek Sandhora
+Tizzy Bac
+T.K. Ramamoorthy|T. K. Ramamurthy|T. K. Ramamurthi
+Tlepsh
+TN Montana
+TNK
+To Die|TOxDIE
+Toilet Surfers
+Tolga Kahraman
+Tom Dundee
+Tomahawk|战斧
+Tomb
+Tombcrusher|Rotten Flesh
+Tombstone
+Tomer Bar|תומר בר
+Tomer Yeshayahu|תומר ישעיהו
+TOMGIRL
+Tomok
+Tomorrow's Rain
+Tom's Story
+Tone Failed to Destruct
+Tongue|舌头|She Tou
+ToNick
+Tonny Koeswoyo
+Tono Prance
+Tony del
+Tools of the Trade
+TootArd|Toot Ard
+Top Floor Circus|顶楼的马戏团
+Tormented Brutality
+Torture Incident
+T.O.S.
+Total Damage
+Total Ruin
+Totemo
+TOUCHED
+Touched by Nausea
+Toumastine
+Touming Magazine|透明雜誌
+Touré Kunda|Tour Kunda
+Tova Gertner|טובה גרטנר
+Town Music Revolution
+Toygar Işıklı
+T.P. Orchestre Poly-Rythmo|Sunny Blacks Band|Orchestre Poly-Disco
+Tragedian
+Tragedy Kereta Jenazah
+Trainwreck
+Traitor
+Trần Lập
+Trần Thanh Phương
+Trance Bill
+Trans Fixion|Transfixion
+Transfix
+Trash Talk
+Trashbunk
+Trauma
+Trautopia
+TraxX|Typhoon of the Rose Attack on X-mas|The TRAX
+Tree63|The Answer to the Question|Tree 63
+Treehouse Burning
+Tres Empre
+Trespass
+T.R.I.A.D|The Rock
+Tribe After Tribe
+Trifecta
+Trigger Attack
+Trijit Roy
+Trillzsabiboi
+Tripoli|טריפולי
+Tripping Haze Ceremony
+Tris Wan
+Triss
+Tropical Depression
+TRPP
+Truck
+True Faith|Truefaith
+TsaiShing|齊成
+Tsoof Philosof|צוף פילוסוף
+Tsvet Reptilia|Serpent Dye
+TUANA
+TUIN
+Tully McCully
+Tumenggung
+Tumor Ganas
+Tumourboy
+Tuned Tone|צליל מכוון
+Tùng Dương|Nguyễn Tùng Dương
+Turbidity
+Turbulence
+Turkish Delight
+Turn For Our
+Turtle Giant
+Tvsk
+Tweak
+Twenty One Children
+TWiC
+Two Million Thanks
+Two Pills After Meal
+Tyo Nugros|Setyo Nugroho
+Typecast
+Typo
+Tyranny|帝辛|Di Xin
+U&Me Blue
+üçnoktabir|Üç Nokta Bir
+UdK
+Ugly Bastard
+Ugly Shadows
+Ugra Karma
+Ulaş Nikbay
+Ulcerium
+ULO
+Ultimate Blowup
+Ululate
+Uluru
+UmarJaum|UmerJom
+Umay Umay
+Umut Adan
+Umut Arabacı
+Umut Kaya
+Umut Turhan
+Una Valli
+UnAlfabet
+Unazzilat
+Unchained
+Unconscious
+Undead Generation
+Under Attack
+Under Pressure
+Under the Big Bright Yellow Sun
+UNDER18
+Underbelly
+Undergod
+Underground Peace Lovers
+Undermost
+Undertakers
+Underwears Band|우리는 속옷도 생겼고 여자도 늘었다네|We Got Underwear and More Girls
+Undoer
+Ungu
+UNI|banduni
+Unique Salonga
+Universe Cowards|우주겁쟁이
+UnknownArtists
+Ünlü|Grup Ünlü
+Unperishable Fall
+Unrest
+Unroot
+Up Dharma Down|UDD
+Upamsu
+Uprizal|Afrizal Kurniawan
+Ur Kasdim|אור כשדים
+Ura
+Urban Bandits
+Urban Vitamin
+Urbandub
+Uri Fineman|אורי פיינמן
+Uri Frost|אורי פרוסט
+Uriel Herman|אוריאל הרמן
+Urnscent
+Ursula
+Us Kids Know
+Utomo Haridwinanto
+Utopia
+Utopian Semantics
+Uuhai
+UZA
+Uzbeks
+Uzi Chitman|עוזי חיטמן|Uzi Hitman
+Uzi Fuchs|עוזי פוקס|Uzi Fux
+Vaadat Charigim
+Vacuum Road|Thomas Vaccum Road
+Vae Victis
+vaexir
+Vagabonds
+Vagetoz
+Vago Dabate|Miguel Rodrigues Dos Santos
+Vague
+Vale of Amonition
+Valefor
+Valiant Swart
+Vallendusk
+Valley of Death
+Van Coke Kartel|Van Coke Cartel
+Vanessa Fernandez
+Vanilla Unity|바닐라 유니티
+Varihnaz|瓦依那
+Varrynight
+VARTE
+Varun Mehra
+Varuna
+Vassline
+vAv
+VD Beats
+Vega
+Vehemon
+Veneration
+Vengeful Spectre|殞煞
+Venika Mittal
+Venomous Skeleton
+Vent d'Automne
+Venus Blackgun
+Venus in Fear
+Venus Zuri
+Venziers
+Verandah Project
+Vercelum
+Vered R. Klepter|ורד קלפטר
+Vergissmeinnicht
+Vermintide
+Vern Daysel
+Verrisca|硝子羊
+Versuz
+Vertiginous
+Vetis
+Vhumi
+Victim Mentality
+Victor Gama
+Vidulgi OoyoO
+Vielikan
+Vierratale|Vierra
+Vigen Derderian|Viguen|Vigen
+Vigon
+Vilen
+Villes
+Vincent Vega
+Viraz Ahalan
+Virgin Vacation
+Virtual Doom
+Virzha|Di Muhammad Devirzha
+Viscera Trail
+Visceral Explosion
+Viscral
+Vishal Dadlani|Vishal
+Vishal Mishra
+VitaPhobia
+Vitarti|ויתרתי
+Vitrectomy
+Vitriolic Sage
+Vivian Hsu|徐若瑄|Xu Ruo Xuan
+Vociferation Eternity
+Vodka Rain
+Voice of Destruction
+Voice of the Soul
+Voice of Tranquility
+Voidnaga
+Volkmag
+Volvox
+Von Citizen
+Vong
+Voodoo
+Voodoo Kungfu|零壹
+Vox Mortis
+Voyage in Solitude
+Vrykolakas
+VST & Co.|VST & Company
+Vulgar Savior|庸俗救星
+Vultures
+Vulvodynia
+vVv|V
+W|Where The Story Ends
+W A Sunshine|We Are Sunshine
+W&Whale
+W24|World 24 Hours
+wachi|蛙池
+Wafaq
+Wafat
+Wahyu Piaji|Wahyu D'Masiv
+Wai Yau|泰迪羅賓|Teddy Robin
+WAKASA VII
+Walker
+Walking After U
+Walkways
+Walla Lo Yodea|וואלה לא יודע
+WaltzWagon
+Wan Long Kok
+Wang Feng|汪峰
+Wang Wen|惘闻|Wangwen
+Wang Yiling|王忆灵
+Wann|Wann Rashidah binti Meor Abdul Rashid
+WANYI
+Wapddi|왑띠
+WarDimension|A. A. Putu Purandhinata
+Warfaze
+Warhound
+Warkvlt
+Warmarshal
+Wasted
+Wasted Land
+Watershed
+wave to earth
+WAVEBOMB
+Waves
+Waya Boy
+Wayne's So Sad|傷心欲絕
+WC
+We Are Dreamer Ocean
+We Are Ghosts
+We Are Imaginary
+We Are Neurotic|NEUROTIC
+WE SAVE STRAWBERRIES|草莓救星
+We Set Sail
+WEDNESDAY
+Wei Dou|窦唯|ñ¼Î¨
+Weirdoz Squad
+Wells Fargo
+Wen Jun Li|李汶骏|Li Wenjun
+Wency Cornejo
+West Loft|西楼
+Western Union Band
+wetter
+Whang Bo-Ryung|황보령
+What You Don't See
+Wheel of Time
+When Chai Met Toast
+Whisky
+Whispermind
+Whispers
+Whispers in Crimson
+WHITE
+White Chorus
+White Lemon Delirium
+WHITEHOVSE
+Whizz
+WHY 70
+WhyOceans
+Wickhead
+Wilabaliw
+Wild Youth
+Wildernessking|Heathens
+Willie Van Zyl
+Willim Welsyn|William Welfare
+Willwi|Tsung Yu Chen|Chen Tsung Yu
+Willy Iskandar|Willy Iskander
+Wimboe Dewantoro
+Windcatcher
+Windrunner
+Winds of Nowhere
+Wings of the Isang|이상의 날개|이상의날개
+Winning
+Winter Dynasty
+Winterburn
+Winterhorde
+Wiretap in My Ear|내귀에 도청장치
+Wise N Evil
+Wishing Well
+Wisqral
+Witches
+Witchseeker
+Witchtrap
+Witness
+Wittgenstein
+Woes
+Wolfgang
+Wolkberg
+Womb of Decay
+Won Fu|旺福|Wang Fu
+Wonderboom
+WONPIL|김원필
+Wood Pushing Melon|木推瓜
+Wooden Lucy
+WOODZ|Luizy
+Workshop
+World Void Web
+Worldhate
+Woven Noise
+Wrath of Fate
+Wrinkar Experience
+Wrust
+WTN
+Wu Bai & China Blue|伍佰 & China Blue|Wubai
+Wuds
+Wukir Suryadi|Wukir
+WUSA
+Wust El Balad|Wust ElBalad
+Wutiaoren|五条人
+Wừu
+Wyne Su Khine Thein|ဝိုင်းစုခိုင်သိန်း
+X is Y
+X-Mantra
+Xaphan's Bellow
+Xasthur
+Xathrites
+Xaverius Taek|Xaversta Forte
+xBADSYSTEMx|xBad Systemx|Bad System
+Xenolith
+Xenotropic Mutation
+XERIC
+xFurionx
+XGane
+xHellrazorx
+XieJia|卸甲|Dark Vampire
+Xlodeax
+xnoisegirlx
+XOI
+xp jang|Xuri Jang
+XPDC
+XrepeatX
+xRISALEx
+Xwîn
+XXX
+Yırtık Uçurtma
+Y Wine|ဝိုင်ဝိုင်း
+Yaakov Nave|יעקב נווה
+Yabancılar|Yabancilar
+Yael Deckelbaum|יעל דקלבאום
+Yael Eisenberg|יעל איזנברג
+Yael Kraus|יעל קראוס
+Yael Levy|יעל לוי|Orna Levy
+Yael Yuson
+Yael Yuzon
+Yağmur Sarıgül
+Yair Elitzur|יאיר אלייצור|Yair Elaytzur
+Yair Ziv|יאיר זיו
+Yaksa|夜叉
+Yann Kong|孔一蝉
+Yano
+Yardena Arazi|ירדנה ארזי|Yardena Shulamet Arazi
+Yaron Amitai|ירון אמיתי
+Yarona Caspi|ירונה כספי
+Yasemin Mori
+Yaşlı Amca
+Yaşru
+Yavuz Çetin
+Yavuzcan Çetin
+Yaya|夜夜|YAYA KIM
+Yazit Ahmad|Yazit bin Ahmad
+Yechiel Amsalem|יחיאל אמסלם
+Yehoram Gaon|יהורם גאון|Yehoram Gahon
+Yehu Yaron|יהוא ירון
+Yehuda Eder|יהודה עדר
+Yehuda Poliker|יהודה פוליקר|Leonidas Polikari
+YELLOW
+Yellow Fang
+Yellow Kitchen
+Yellow Monsters
+YENA|Choi Yena|Choi Ye-na
+Yeng Constantino
+Yeongene|연진|YeonGene Wang
+Yerçekimi
+Yermi Kaplan|ירמי קפלן|Jeremy David Kaplan
+Yeşildam
+ygzok
+YHWH
+Yi Sung Yol|이승열|Lee Seung Yul
+Yico Zeng|曾轶可
+Yifat Balassiano|יפעת בלסיאנו
+Yip Sai Wing|葉世榮
+Yishai Kiczales|ישי קיצ׳לס
+Yitzhak Klepter|יצחק קלפטר
+Ymyrgar
+Yn Gizarm|英吉沙
+Yoav|Yoav Sadan
+Yoel Lerner|יואל לרנר
+Yogev Glusman|יוגב גלוסמן
+Yohanan Kressel|יוחנן קרסל
+Yol Aularong|Yos Olarang
+Yolanta|יולנטה
+Yonatan Gat
+Yonatan Marcow|BLISS
+Yoni Embar|יוני אמבר
+Yood
+Yoolaarika|Shruti Saini
+Yoon Do-Hyun|윤도현
+Yoon Youn Sun|윤연선
+Yoram Yeruhami|יורם ירוחמי
+Yoshi Sadeh|יושי שדה
+Yossi Elephant|יוסי אלפנט
+Yossi Sassi|Yossi Saharon|Yossi Sassi & the Oriental Rock Orchestra
+Yosugi
+Yotam Ben Horin
+Yotsuba-Choco|四つ葉ココちゃん|Cacao Trèfle Phase 4
+Youjeen
+Youngboi OG|Geraldo Gershwin Saal|Geraldo Saal
+Younha|윤하|Go Younha
+YOUNITE
+yourboyfriendsucks!
+Yovie & Nuno
+YoYo Sitar|Yo Yo Sitar|Yoav Fekete
+Yozoh
+Yu Hua|羽化
+Yu Quan|羽·泉
+Yueh Hsueh|薛岳
+YuFeiMen|与非门
+Yugang Xie|谢玉岗
+Yuna Kim|김윤아|Yoonah Kim
+Yuppie Killer
+Yusuf Demirkol
+Yuval Banai|יובל בנאי
+Yuval Gurevich|יובל גורביץ'
+Yuval Mendelson|יובל מנדלסון
+Yuval Ron
+Yuzef|Yossi Elazar
+yüzkırkiki|142|yuzkirkiki
+Yüzyüzeyken Konuşuruz
+Zaar
+Zabrah
+Zack Tabudlo
+ZAD
+Zafer Dilek
+Zafer Şanlı
+Zaid Owies
+zaiigoh
+Zakhm
+Zalaam
+Zaleha Hamid|Siti Zaleha binti Abdul Hamid
+Zam Boney|Gianluca Tadiello
+Zanthicus
+Zappas
+Zarahn
+Zaw Win Htut|ဇော်ဝင်းထွဋ်
+Zayed Hassan
+Ze Hwang|黃小楨
+Zeal
+Zealous
+Zeb and Haniya
+Zebra & Giraffe
+Zed Destructive
+Zedbazi
+Zeev Tene|זאב טנא
+Zelle
+ZEN
+Zenith Maudlin
+Zeonpasa|전파사
+Zephyrianna
+Zero
+ZEVK.|Bragiler
+Zhang Ju|张炬
+Zhang Weiwei|张玮玮
+Zhaoze|沼泽
+Zhou Yunpeng|周云蓬
+Zi Yue|子曰
+Zia
+Zifir
+Zig|Saw Jordan Steele
+Ziggurat
+Ziggy Wang
+Zihard
+Zikney Tzfat|זקני צפת
+Zinkplaat
+Zip
+Zircon Lounge
+Ziryab
+Ziv Ravits
+Ziv Rubinstein|זיו רובינשטיין
+Zix
+Znous
+ZODD
+Zombies Ate My Girlfriend
+Zoo|동물원|Dongmulwon
+Zoo Gazer|动物园钉子户
+ZP Theart|ZP De Villiers Theart
+Zpecial
+Zuğaşi Berepe
+Zul Norizan
+Zuoxiao Zuzhou|左小祖咒|Zuo Xiao Zu Zhou
+Zvi Booms|צבי בומס
+Zvoovz
+Zygoatsis
+ZZONE|지원|Jee won
+ZzzAam
+Грузовик и Крузенштерн
+Дорога Джонго
+אחד חלקי אחד
+אטלנטיקה
+בין השמשות
+המושבה
+המסך הלבן
+המשאיות
+טברנק
+יציאת חירום
+כיף התקוה הטובה
+כשניקו תתחיל לדבר
+עש
+פראו בלאו
+קו לילה
+קרח תשע
+שליחי הבלוז
+سيف عامر
+فادي اندراوس
+نور الزين
+กาฬพราย
+ตุ้ย เกียรติกมล
+รัฐธีร์ สิริพิชญาศานต์
+๛
+신치림
+혈맹
+一次性交朋友
+圖騰樂團
+曹伊笛
+皇妃
+轮回乐队
+遺忘俱樂部
+雪舞

@@ -1,0 +1,5593 @@
+prompt: Name a rock act from Italy.
+note: Bands or solo artists.
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+rejects: The Beatles; Queen; The Doors; Elvis Presley; Bob Dylan; Freddie Mercury; The Rolling Stones; Avril Lavigne; Paramore; David Bowie; Lana Del Rey; Motörhead; Jimi Hendrix; John Lennon; Metallica; Pink Floyd; Lordi; Johnny Depp; Led Zeppelin; Linkin Park; Nirvana; U2; Iron Maiden; Elton John; Shakira; Red Hot Chili Peppers; Coldplay; Nightwish; AC/DC; Ozzy Osbourne; Paul McCartney; Ringo Starr; Bruce Springsteen; Frank Zappa; Black Sabbath; Green Day; Rammstein; The Who; Eric Clapton; Janis Joplin; Radiohead; Guns N' Roses; Deep Purple; Chuck Berry; Bon Jovi; KISS; George Harrison; MILEY; Aerosmith; Muse; Megadeth; Bryan Adams; Jim Morrison; Carpenters; Thirty Seconds to Mars; Chester Bennington; The Beach Boys; Sting; Pearl Jam; The Clash; Oasis; Phil Collins; Dire Straits; Judas Priest; Michael Jackson; Brian May; Alanis Morissette; The Cure; Neil Young; Scorpions; Nine Inch Nails; Alice Cooper; Joe Cocker; Eagles; Yoko Ono; Arctic Monkeys; System of a Down; Marilyn Manson; Duran Duran; Bono; Patti Smith; The Velvet Underground; David Gilmour; Korn; Sex Pistols; Genesis; Kate Bush; Fleetwood Mac; Ramones; James Hetfield; Alice in Chains; Victor Tsoi; Keith Richards; My Chemical Romance; Evanescence; Peter Gabriel; R.E.M.; Madonna; Slipknot; Lou Reed; Roger Waters; The Killers; Limp Bizkit; The Cranberries; Slayer; Rod Stewart; blink-182; Lenny Kravitz; Soundgarden; Foo Fighters; Blur; Iggy Pop; Jimmy Page; Courtney Love; Burzum; Robert Plant; Creedence Clearwater Revival; Maroon 5; Carlos Santana; Olivia Rodrigo; Sigur Rós; Yes; The Smiths; Syd Barrett; Joy Division; Bonnie Tyler; Buddy Holly; Def Leppard; Tool; Rage Against the Machine; Tori Amos; Dream Theater; Deftones; The White Stripes; The Police; The Smashing Pumpkins; Simon & Garfunkel; John Cale; Prince; Franz Ferdinand; Blondie; Billy Joel; Jack Black; ABBA; Serj Tankian; Robbie Williams; Roy Orbison; Nickelback; The Offspring; Jon Bon Jovi; Sum 41; Sid Vicious; Sonic Youth; Avenged Sevenfold; Pantera; Cher; Weezer; Imagine Dragons; Bruce Dickinson; Selena Gomez; Anggun; Uriah Heep; Rush; The Kinks; Sinéad O'Connor; Pussy Riot; Valery Yakovlevich Leontiev; Lynyrd Skynyrd; Kino; The Strokes; Talking Heads; Jefferson Airplane; Apocalyptica; Sepultura; Tina Turner; Sabaton; John Mayer; Opeth; King Crimson; Dave Grohl; Jethro Tull; Mayhem; Roger Taylor; Helloween; Children of Bodom; Beck; Morrissey; Meat Loaf; Fall Out Boy; Lorde; Bring Me the Horizon; Dimmu Borgir; Chris Cornell; Gary Moore; twenty one pilots; HIM; Van Halen; Nina Hagen; ZZ Top; Disturbed; Europe; James Blunt; Hayley Williams; Florence + the Machine; Lars Ulrich; Chris Martin; Depeche Mode; Mick Jagger; Ronnie James Dio; Demi Lovato; Chris Rea; Anthrax; Billie Joe Armstrong; Stevie Nicks; Arcade Fire; Within Temptation; Queens of the Stone Age; Amy Lee; Grateful Dead; Zemfira; Jeff Beck; Toto; Faith No More; Placebo; Little Richard; Venom; Death; Slash; Elvis Costello; Kurt Cobain; Garbage; Billy Idol; PJ Harvey; Johnny Hallyday; Mark Knopfler; Manowar; Siouxsie and the Banshees; The Mars Volta; Snow Patrol; Jerry Lee Lewis; Kings of Leon; The Moody Blues; Pixies; Amy Macdonald; No Doubt; Tarja; Keane; Tokio Hotel; Cream; Björk; Bathory; New Order; Steven Tyler; Joe Satriani; The Rasmus; Tom Petty; Eddie Vedder; Katy Perry; Kirk Hammett; In Flames; Pete Townshend; Boston; Dark Tranquillity; Tame Impala; The Animals; Elliott Smith; Brian Wilson; Mötley Crüe; Cannibal Corpse; Electric Light Orchestra; Whitesnake; Dave Mustaine; Axl Rose; Amon Amarth; Yusuf Islam; Arch Enemy; Epica; Bullet for My Valentine; Dead Can Dance; Tears for Fears; Ian Gillan; Deborah Harry; My Bloody Valentine; X JAPAN; Rob Zombie; Art Garfunkel; MGMT; OneRepublic; Journey; Fiona Apple; Johnny Cash; Liam Gallagher; Noel Gallagher; Cocteau Twins; Edward Van Halen; Leonard Cohen; Bad Religion; Incubus; The Allman Brothers Band; Ewa Farna; Steve Vai; Panic! at the Disco; Jack White; Gary Numan; INXS; Supertramp; Papa Roach; Blind Guardian; Bauhaus; Melanie Martinez; Emerson, Lake & Palmer; Santana; Gojira; P!nk; Bryan Ferry; The Byrds; Manic Street Preachers; Joan Jett; Cradle of Filth; Mogwai; Behemoth; Kreator; BABYMETAL; Chicago; Nick Cave; John Lydon; Rainbow; 3 Doors Down; Porcupine Tree; Céline Dion; Yngwie Malmsteen; Accept; Darkthrone; David Coverdale; Anthony Kiedis; John Deacon; James Taylor; 5 Seconds of Summer; Status Quo; Beastie Boys; The Black Keys; Stratovarius; Audioslave; Sonata Arctica; Carcass; The Cardigans; Pat Benatar; One Direction; Foreigner; Bloc Party; Roxette; Finn Wolfhard; John Frusciante; Bill Haley; The Stooges; Napalm Death; Ghost; Richard Wright; Van Morrison; Godspeed You! Black Emperor; Nick Mason; Tony Iommi; Suzi Quatro; Marianne Faithfull; Ritchie Blackmore; Korpiklaani; Crosby, Stills, Nash & Young; Neil Diamond; WILLOW; Mike Shinoda; Krist Novoselic; The Jimi Hendrix Experience; Travis; Cliff Burton; The Yardbirds; David Byrne; Laibach; Buckethead; Machine Head; The Corrs; NOFX; Dead Kennedys; Anathema; Hole; Bob Geldof; Bonnie Raitt; The Everly Brothers; Godsmack; Trent Reznor; Lemmy Kilmister; Glenn Frey; Pulp; Roxy Music; Blue Öyster Cult; Slowdive; Three Days Grace
+[1]
+Lacuna Coil|Lacuna Oil|Sleep of Right
+Måneskin
+Zucchero|Adelmo Fornaciari|Zucchero & Co.|Zucchero Fornaciari|Zucchero Sugar Fornaciari|Zuccero|Sugar Fornaciari|Aldo Fornaciari
+Rhapsody of Fire|Rhapsody|Thundercross
+Vasco Rossi|Vasco|Blasco
+Premiata Forneria Marconi|PFM
+Ligabue|Luciano Riccardo Ligabue|Liga|Luciano Ligabue
+[2]
+Noemi|Veronica Scopelliti
+Adriano Celentano|Andriano Celentano|Celentano
+Eros Ramazzotti|E. Ramazzotti|Eros Walter Luciano Ramazzotti|Eros Ramazotti|Eros Ramazzoti
+Gianna Nannini|Gianna Mannini
+Franco Battiato|Francesco Battiato
+Damiano David
+Enzo Jannacci|Vincenzo Jannacci|Enzo Iannacci
+Elvenking
+Lucio Dalla|Lucia Dalla
+Mango|Giuseppe Mango|Pino Mango|Pino Magno
+Enrico Ruggeri
+Ricchi e Poveri|I Ricchi e Poveri|Ricchi e Poverie|Ricci e Poveri|Richi E. Poveri|Ricco e Poveri|Ricchi & Poveri
+Francesco De Gregori|De Gregori|F. De Gregori|Franvesco De Gregori
+Fleshgod Apocalypse
+Theatres des Vampires|Theatre Des Vampires
+Nanowar of Steel|Nanowar
+Banco del Mutuo Soccorso|Banco
+Luca Turilli
+Mastercastle
+Nek|Filippo Neviani
+Lucio Battisti|Lucio Batisti|Battisti
+Edoardo Bennato|Bennato Edoardo
+Le Orme
+Litfiba|Littiba|Litfiba New
+Umberto Tozzi|U.Tozzi
+Los Fastidios|Fastidios
+Graveworm|grave worm
+Mina
+Negramaro|Negroamaro
+Emma|Emma Marrone|Emmanuela Marrone
+[3]
+Elio e le Storie Tese|Il complesso misterioso|EelST
+Malika Ayane
+Banda Bassotti
+Rino Gaetano|Kammamuri's|Salvatore Antonio Gaetano|Salvatore Gaetano
+Pier Gonella|Pierangelo Gonella
+Subsonica
+Modena City Ramblers|MCR
+Bobby Solo|Boby Solo
+Ivan Graziani
+Kirlian Camera|Kirlian Kamera
+Disarmonia Mundi
+Talco|Talco Maskerade
+White Skull
+Piqued Jacks
+Fabio Lione|Joe Terry|Fabio Tordiglione
+Necrodeath
+Bulldozer
+Dope Stars Inc.|Dopestars Inc.|Dope Stars|Dopestars
+Death SS|Steve Sylvester's Death|Sylvester's Death
+Sadist
+Stormlord
+Wind Rose
+Aborym
+Labÿrinth
+Goblin|Il reale impero britannico|Reale Impero Britannico|The Goblin Keys|The Goblin|Back to the Goblin|I Goblin|BackToTheGoblin
+Negrita
+Patty Pravo|Patty Bravo|Patti Pravo|Nicoletta Strambelli
+Cristina Scabbia|Cristina Adriana Chiara Scabbia
+Opera IX
+Roberto Vecchioni
+Linea 77|Linea77
+Vision Divine
+Fabrizio Moro|Fabrizio Mobrici
+Pinguini Tattici Nucleari|PTN
+Forgotten Tomb
+Baltimora|Baltimore|James McShane
+Nomadi|I Nomadi
+CCCP - Fedeli alla linea
+Exilia
+Ufomammut
+Frozen Crown
+Renato Carosone|Renato Carusone
+Jovanotti|Jovannotti|Jovanoti|Lorenzo Jovanotti Cherubini|Gino Latino
+Lucio Corsi
+Diodato|Antonio Diodato|Deodato
+Cadaveria
+Cesare Bonizzi
+Ancient Bards
+Matia Bazar|Matia Bazaar|Matia Bazzar
+Macbeth
+Massimo Bubola|M. Bubola
+Diaframma
+Marlene Kuntz
+Tre Allegri Ragazzi Morti|TARM
+The Frozen Autumn|Frozen Autumn
+Devil Doll
+Klasse Kriminale
+Cripple Bastards
+Raw Power
+The Sun|The Suneatshours|Suneatshours|The Sun Eats Hours|Sun Eats Hours
+Pooh|I Pooh
+Giusy Ferreri|Giuseppa Gaetana Ferreri|Gaetana (singer)
+Marco Masini|Marco Massini
+Formula 3|La Formula 3|La Formula Tre|Formula Tre
+Thy Majestie
+Secret Sphere
+Afterhours
+DGM
+DoomSword
+Gianni Bella|Giovanni Bella
+Novembre
+Dark Lunacy
+Hour of Penance
+Mandragora Scream
+Richard Benson|Richard Philip Henry John Benson
+Luca Turilli's Rhapsody
+Stormy Six|Stormy 6
+Ephel Duath
+Raein
+Flavour Sperimentale
+I Camaleonti|Camaleonti
+Slow Wave Sleep|SWS
+Miodio|Mi Odio
+Arthemis
+Il Balletto di Bronzo
+New Trolls
+Skiantos
+Piccola Orchestra Avion Travel|Avion Travel
+Eldritch
+Domine
+Messa
+The Foreshadowing
+Klimt 1918|Klimt1918
+Nosound
+Destrage
+Statuto
+Mortuary Drape
+Eliot Sumner|Eliot Paulina Sumner
+Ivano Fossati|Ivano Fossati Double Life|Fossati I.|Ivano Alberto Fossati
+Ivan Venerucci D.J.
+ZetaZeroAlfa
+MASTER BOOT RECORD
+Prozac+
+Negazione
+The Watch
+Aldo Romano|Aldo Angelo Romano
+Scialpi|Giovanni Scialpi
+Alex Britti|Alessandro Britti
+Alessandro Cortini
+Temperance
+Francesco Renga|Pierfrancesco Renga
+Alltheniko
+Highlord|Avatar
+Il giardino dei semplici
+Julie's Haircut
+Marta sui Tubi
+Kaledon
+Marco di Stasio|MDS
+Paul Chain|Paolo Catena
+Museo Rosenbach
+Furor Gallico
+Maxophone
+Ataraxia
+Pierangelo Bertoli
+Folkstone
+Alberto Fortis
+Riccardo Cocciante|Ricardo Cocciante|Cocciante|Richardo Cocciante|R. Cocciante|Richard Cocciante
+Eugenio in Via Di Gioia
+Extrema
+Derozer
+Luca Carboni|Luco Carboni
+883|Gli 883
+Canaan
+Le Luci della Centrale Elettrica
+Little Tony|Little Toni|Antonio Ciacci
+Renato Zero|Renato Fiacchini|Du Pinze|Orez
+Alphataurus
+Handful of Hate
+Uzeda
+Andrea Ferro
+Frei.Wild
+Atrax Morgue|Marco Corbelli
+Gianluca Becuzzi
+No Strange
+Kenze Neke
+Acqua Fragile
+Hideous Divinity
+I Ribelli
+Lorenzo Fragola
+Morgan|Marco Castoldi|Marco "Morgan" Castoldi
+Luca Turilli's Dreamquest
+Rein
+Chemical Waves
+Zu
+Dik Dik|I Dik Dik
+Luca Barbarossa
+Abysmal Grief
+Void Sinker
+Soviet Soviet
+Salmo|Maurizio Pisciottu
+Elisa|Elisa Toffoli
+Kingcrow
+Finley
+Vanilla Sky
+Zero assoluto
+Quella vecchia locanda|QVL
+Sacher-Pelz
+Ministri
+Hopes Die Last
+Trick or Treat
+[5]
+Area|Demetrio Stratos and the Area
+[4]
+01:00 a.m.
+17 Crash
+1782
+2+2=5
+2 Minuta Dreka
+23 and Beyond the Infinite
+24 Grana
+27 gioda
+270bis
+2Hurt
+2partiMOLLItremolanti
+30 Miles
+3rd Room
+3tons
+400Colpi
+4th Dimension
+4th 'N Goal
+5° Braccio
+5 Star Grave
+5MDR
+666
+'77 Spreads
+7grani
+7Years
+81db|81 db
+A Classic Education
+A Culture of Killing
+A Day in Venice
+A Flower Kollapsed
+A Forest
+A Forest Mighty Black
+A Good Man Goes To War
+A Lifelong Journey
+A/lpaca
+A Pale December
+A Perfect Day
+A piedi nudi
+À Répit
+A Short Apnea
+A Silent Noise
+...a toys orchestra
+A Violet Pine
+A World of Silence
+Aamon
+AASAR
+Abash
+Abaton
+Abduction
+Abel Is Dying
+Abgott
+Abhor
+Abiku
+Abiogenesi
+Abiogenesis
+Abissi Infiniti
+Abiura
+Abolition Ritual
+About Abortions
+About Wayne
+Above the tree
+Abrasion
+Absence
+Absenthia
+Absentia Lunae
+Absinthium
+Absum
+Abul Mogard
+Abyss
+Abyssian
+Acacia
+Acajou
+Acapulco Mould
+Accordo dei contrari
+Acheronte
+Acid Cocks
+Acid/Easy
+Acid Frog
+Acid UFO Death Cult
+Acqua libera
+Acriter
+Act of Departure
+Action Dead Mouse
+ActionMen
+Active Heed
+Ad Maiora
+Ad Nauseam
+Ad Omega
+Ad Vitam
+Adamas
+Adamennon
+Addamanera
+Addiction
+Addiction Crew
+Ade
+Adele H|Adele Pappalardo
+Adelmo e i suoi Sorapis
+Adharma
+Adimiron
+Adonais
+Adramelch
+Adriano Lanzi
+Adriano Modica
+Adriano Monteduro
+Adriano Pappalardo|Adriano Papalardo
+Adversam
+Adversor
+Aedi
+Aelian
+Aendlex
+Aerofagia
+Aerostation
+Aeternal Seprium
+Aevum
+Afasia
+Afflicta
+Affliction Vector
+Affluente
+Afobia
+Aforisma Band
+Afraid!
+Afraid of Destiny
+African People
+Afrodisia città libera
+After Apocalypse
+After Electronic War
+After Genesis
+Afterlife
+Afterlife Symphony
+Aganoor
+Agarthi
+Agarthic
+Agarttha
+Agatha
+Agonia
+Agonia Black Vomit
+Agony Face
+Agorà
+Ah, Wildness!
+AHIA
+Aidan
+Aidons la Norvege
+Aiello|Antonio Aiello
+Aimless
+Ainu
+Ainur
+Airborn
+Airbound
+Airway
+Aisling
+Aisna|Februus
+Akron
+Akt
+Aktopasa
+Aktuala
+Al Doum & The Faryds
+AL III
+Albatros
+Albatross.
+Albergo Intergalattico Spaziale
+Alberomotore|L'albero motore
+Alberto Camerini
+Alberto Contini|A.Contini|Alberto Emilio Contini
+Alberto Radius
+Alberto Rigoni
+Alberto Tafuri
+Albireon
+Alcàntara
+Alchemical Wake
+Alchemy
+Alchemy Room
+Aldi dallo Spazio
+Aldo Donati
+Aldo Tagliapietra
+Alessandra Amoroso
+Alessandro Arzilli
+Alessandro Bencivenga
+Alessandro Benvenuti
+Alessandro Casillo
+Alessandro Corvaglia
+Alessandro Farinella
+Alessandro Grazian
+Alessandro Lotta
+Alessandro Mannarino|Mannarino
+Alessandro Nunziati
+Alessandro Pace
+Alessandro Ravi
+Alessandro Stefana|Alessandro "Asso" Stefana
+Alessia Raisi
+Alessio Bondì
+Alessio Lega
+Alex Baroni
+Alex Carpani
+Alex De Rosso
+Alex Masi
+Alex Staropoli|Alessandro Staropoli
+Alex Vega
+Alexander Layer|Alexander De Fusco
+Alexander Rocciasana
+Alfa|Andrea De Filippi
+Alfasun
+Alfio Costa
+Alfonso Corace
+Algebra
+Algol
+Algophobia
+Algos
+Alhambra
+Ali Master
+Alias
+Alice|Alice Visconti|Carla Bissi
+Alice Caioli
+Alice in Darkland
+Alice Magon
+Alice Tambourine Lover
+Alice's Mirror
+Alieno di Vetro
+Alison Wait
+ALiX
+Alkemic Generator
+Alkoholizer
+Allegra Orchestrina Hellephant
+Allegri Leprotti
+Allhelluja
+Allison Run
+Allume
+Alma Mater
+Almamediterranea
+Almandino Quite Deluxe
+Almenoseimetridaterra
+Alnea
+AlphaWolves
+Altair
+Altar of Perversion
+Altare Thotemico
+AltaVia
+Alter-Azione
+Alter Ego
+Altered Vision
+Alterium
+Althea
+Altjira
+Altre di B
+Altro
+Alunni del sole|Gli Alunni del Sole
+Alusa Fallax|Blizzard
+Always Never Fun|ANF
+Amanita
+Amaze Knight
+Amber Town
+Ambermoon
+Ambigram
+Amélie
+AmethistA
+Amia Venera Landscape
+Amici del Vento
+Amigdala
+Amministrazione Caos Popolare
+Amor fou
+Amouth
+Amphist
+Amycanbe
+An Ocean Between Us
+Anabasi Road
+Anacondia
+Analogy
+Anamnesi
+Ananda Mida
+Anar
+Anathema Sonic Truz
+Anatomy
+Anatrofobia
+Ancestral
+Ancestral Kvltv
+Ancestral Vision
+Ancestry
+Ancien Régime
+Ancient Dome
+Ancient Knights
+Ancient Skin
+Ancient Supremacy
+Ancient Trail
+Ancillotti
+And Harmony Dies
+And So Your Life Is Ruined
+Andrea Agresti
+Andrea Boma Boccarusso
+Andrea Bonomo
+Andrea Braido Trio
+Andrea Chimenti
+Andrea Gioe
+Andrea Laszlo De Simone
+Andrea Martongelli
+Andrea Mingardi
+Andrea Mingardi Supercircus
+Andrea Mirò|Roberta Mogliotti
+Andrea Orlando
+Andrea Parodi Zabala|Andrea Parodi
+Andrea Perrotta
+Andy Martongelli
+Anèma
+Aneurysm
+Angel and the Brains
+Angel Death
+Angel Martyr
+Angela Baraldi
+Angeli
+Angelo Branduardi
+Angelo Iannelli
+Angi Schiliro
+Angitia
+Angrenost
+Anhima
+Anima Infernalis
+Animae Capronii
+AniMe
+Anna Falkss|Anna Falk SS
+Annabelle Bhathory Blackdahlia
+Annie Barbazza
+A.N.O.
+Anonima Sound|Anonima Sound Ltd.
+Another Day
+Ansia
+Antares
+Antarte
+Antartica
+Anthenora
+Anti-Tetanika
+Antikult
+Antilabé
+Antisexy
+Antistamina
+Antonello Venditti|Antonio Venditti
+Antonio di Francia
+Antonio Giorgio
+Antonius Rex
+Antropofagus
+Anuseye
+Anvil Therapy
+Anwech
+Anxtv
+Any Good Reason
+Any Other
+Apart
+Apathia
+Ape Skull
+Aphelion
+Aphotic
+API
+Apocalypse
+Apocryphal
+Apolokia
+Apostolica
+Apostolum
+Apoteosi
+Appaloosa
+Appino|Andrea Appino
+Aqua
+Aquarium Sounds
+Aquefrigide
+Aqvilea
+Arachnes
+Araphel
+Arbe Garbe
+Arca Hadian
+Arca Progjet
+Arcadelt
+Arcana 13
+Arcana Coelestia
+Arcana Opera
+Arcane Tales
+Arcano Pensiero
+Arcansiel
+Arcanum XII
+Archangel
+Architeuthis Rex
+Architrave Indipendente
+Arctic Plateau
+Ardecore
+Areknamés
+Argine
+Aria
+Aries
+Arirang
+Arjuna
+Arkana
+Arkhe
+Arkon
+Armalite
+Armando Piazza
+Armata di Carona
+Armonite
+Aronne Cereda
+Around The Deep
+Arpia
+Arrm
+Ars Antiqua
+Ars Goetia
+Ars Macabra
+Ars Nova
+Ars Onirica
+Arsenico
+Art
+Art and Illusion
+Art Boulevard
+Art Fleury
+Art Inferno
+Artaius
+Artemisia
+Artemoltobuffa
+Arthur Falcone' Stargazer
+Arti & mestieri|Arti E Mestieri|Arti+Mestieri
+Artica
+ArtRePaz
+Arturo
+Arturo Stàlteri
+Asa's Mezzanine
+Ascia
+Asgard
+Asghath
+Ash Code
+Ashent
+Ashes to Ashes
+Ashpipe
+Asino
+Askra
+Asofy
+Assaulter
+Assemblea Musicale Teatrale|L'Assemblea Musicale Teatrale
+Assolo di Bongo
+Assumption
+Astaroth
+Astarte Syriaca
+Astetal
+Astio
+Astra
+Astral Domine
+Astral Emptiness
+Astral Goat Dominion
+Astral Paralysis|Coexistence
+Astral Weeks
+Astralia
+Astraline
+Astralium
+Astray
+Astrolabio
+Asymmetric Universe
+At the Dawn
+At the Soundawn
+Atarassia Gröp|Atarassia
+Atari
+Atelier Du Mal
+Athøn
+Athena|Athena XIX
+Athene Noctua
+Athlantis
+Athon
+Atlantide
+Atlantis 1001
+Atlas Pain
+Atmo
+Atomic Mold
+Aton's
+ATP
+Atresia|Artesia
+Atropos
+Atrox
+Atrum Extemplo
+Attaccabrighe
+Attack
+Atti Pubblici in Luogo Osceno
+Atto IV
+Atwood
+Au Clair de Lune
+Aucan
+Auden
+Audio
+Aufklärung
+Augure
+Aura
+AurigA|AvrigA
+Aurora Lunare
+Aus Decline
+Austerity
+Australasia
+Aut Aut
+Automat
+Autunna et sa rose|Autumna Et Sa Rose
+Avalon Legend
+Avant Garde
+Avelion
+Aviolinee Utopia
+Avocado Moon Experiment
+Avoid the Light
+A.V.O.K.
+Avtotheism
+Awful
+AyahuascA
+Azrath-11
+Baba Yoga
+Babilonish
+Babylon's Wall
+Bachi da Pietra
+Baciamibartali
+Bacteria
+Bad As|Bad Ass
+Bad Bed
+Bad Bones
+Bad Jokers
+Baffodoro
+Bagarre
+Bahntier
+Ballettirosadimacchia
+Ballo delle Castagne
+Bambi Fossati|Pier Nicolò Fossati
+Bambibanda e Melodie|Bambi Melodies
+Bambole di Pezza
+Band Aid
+Banda Belzoni
+Banda Beni
+Banda Osiris|Osiris|Band Osiris
+Bandabardò
+Bandiera Rossa
+Bang Bangalow
+Bantoriak
+Baphomet's Blood
+Barabba
+Barale'Space Trip
+Baratro
+Barbara Rubin
+Barbara Zappamiglio
+Barbarian
+Barbarossa|Stinger
+Barbino il Menestrello Apocalittico|Barbino il Menestrello|Barbino Menestrello Apocalittico
+Barimar|Mario Barigazzi
+Barnum's Freak
+Barock Project
+Baroque
+Barricata Rossa
+Barrock
+Baryonyx
+Basaltic Plateau
+Baseball Gregg
+Basement's Glare
+Basta
+Bastard Saints
+Bathory Legion|Daniela Mercuri
+Batièn
+Batrakos
+Batraz
+Battle Ram
+Baustelle
+BC
+Be Forest
+Be The Wolf
+Beat Noir Deluxe
+Beata Beatrix
+Beatrice Antolini
+Beatrìk
+Beatrix Boulevard
+Beaumont Livingston
+Bebaloncar
+Because the Bean
+Becerus
+Becko|Marco Calanca
+Bedboys|Bed Boys
+Bedsore
+Bee Bee Sea
+BeerBong
+Beesus
+Beheat Gorum de Mentheurd
+Beholder
+Beia Come Aba
+Bekor Qilish
+Bella Band
+Belladonna
+Bellamorèa
+Bells of Ramon
+BeMyDelay
+Bengala
+Bennett
+Benthos
+Bentrees
+Bepi & The Prismas
+Beppe Cantarelli|Giuseppe Cantarelli
+Beppe Crovella
+Beppe Starnazza & I Vortici
+Bernardo Lanzetti
+Berserk!
+Berserker
+Bestial Devastation
+Betoken
+Beverly Killz
+Beyond Melancholy
+Beyond Redemption
+BeYond Soul
+Beyond the Dark
+Beyond the Fallen
+Bi Nostalgia
+Białogard
+Bias!
+Big Fat Mama
+Big Mimma
+Big Mountain County|BMC
+Biglietto per l'Inferno
+Biglietto per l'Inferno.Folk
+Bill In The Tea
+Billy Clubs
+Bingo
+Bioscrape
+Birch Crown
+Bird
+Birkenwald
+Bis in Idem
+Bisca
+Bisca99Posse
+Bitter Reflections
+Bitterfly
+BIZARRO WELT
+Black Bear
+Black Capricorn
+Black Dio
+Black Elephant
+Black Engine
+Black Eyed Dog
+Black Faith
+Black Flame
+Black Flowers
+Black Flowers Cafe
+Black Hole
+Black Hole of Hulejra
+Black Is? Just a Dark White
+Black Jester
+Black Joey
+Black Kalmar Skull
+Black Land
+Black Legion
+Black Mamba
+Black Noon
+Black Oath
+Black Painted Moon
+Black Prophecies
+Black Rainbows
+Black Reflex
+Black Rose
+Black Snake Moan|Marco Contestabile
+Black Spell
+Black Star Furies
+Black Sunrise
+Black Tail
+Black Temple Below
+Black Therapy
+Black Thunder
+Black Yet Full of Stars
+Blackbirch|Harvest
+BlackCore
+BlackNight Company
+Blacksmith Tales
+Blacktooth Caravan
+Blackwood
+Blade Cisco
+Blak Vomit
+Blake/e/e/e
+Blame Art
+Bland Vargar
+Blank Forest
+Blasphemer
+Blasphemophagher
+Blasphemous Noise Torment
+BLASTPHEMIAN
+Blax
+Blaxfema
+Blaze of Sorrow
+Blind Birds
+Blind Cave Salamander
+Blind Fool Love
+Blind Marmots
+Blindeath
+Blocco mentale
+Blondie Fox
+Blood '77
+Blood Artillery
+Blood of Seklusion
+Blood Offer
+Blood Stained Host
+Blood Thirsty Demons
+Blooding Mask
+Bloodshed
+Bloodshed Walhalla
+Bloodtruth
+Bloody Idol
+Bloody Mary
+Bloody Riot
+Bloody Unicorn
+Blown Paper Bags
+bluannika
+Blue Dawn|Bluedawn
+Blue Deers
+Blue Morning
+Blue Phantom
+Blue Vomit
+Blues & Soda
+Blues So Bad
+Blutbad
+Bluvertigo
+bnkr44|Bunker Quarantaquattro
+Bob Corn
+Bob Junior|Emanuel Bonetti
+Bobby Joe Long's Friendship Party
+Bobo Rondelli|Roberto Rondelli
+Bobsleigh Baby
+Bodoni
+Bodygrinder
+Bologna Violenta
+Bomberos
+Bondage
+Bonifica Emiliana Veneta|B.E.V.
+Boohoos
+Boosta|Boosta:Rockanarchy
+Bornidol
+Bosco Sacro
+Bottomless
+Bouganville
+Bound
+Bowel Stew
+Boycott Mankind
+Bozoo
+Bracco Di Graci|Domenico Di Graci
+Braen
+Brain Dead
+Brain Discipline
+Brain Heart Infusion
+Branches
+Brand New Heroes
+Brando
+Brave New Worlds
+Break Me Down
+Breathe One's Last
+Bretus
+Breznev Fun Club
+Bright Horizon
+Broken Art
+Broken Glazz
+Bron Y Aur
+Bronson
+Brothers in Law
+Browbeat
+Brunetta
+Brünndl
+Brunori Sas
+Brut Oss
+Brutal Murder|Brutal Market
+Brutopop|Brutopopo
+Bud Spencer Blues Explosion
+Buffalo Grillz
+Bugo|Cristian Bugatti
+Built-in Obsolescence
+Buioingola
+Bull Brigade
+Bulldog|I Bulldog
+Bullfrog
+Bullseye
+Bumbe Orchestra
+Bunker 66
+Buñuel
+Buon vecchio Charlie
+Burden Is Burning
+Burial
+Burial Place
+Burning Black
+Burning Gates
+Burning Gloom
+Burning Leather
+Buss
+Butcher Mind Collapse
+Buttered Bacon Biscuits
+Butterfly System
+By All Means
+Byproduct HC
+Bz Bz Ueu
+C+C=Maxigross
+C9
+Cabaret du Ciel
+Caboose
+Caboto
+Cactus?
+Cadaver Mutilator
+Cadaveric Crematorium
+Caesar Palace
+Càfewien
+Cage
+Caged
+Cain
+Cainites
+Calcutta|Edoardo D'Erme
+Calendula
+Calibro 35
+Califfo De Luxe
+Calista Divine
+Call the Cops
+Calle della morte
+Calliope
+Calmo
+Calomito
+Caluvia
+Calvana
+Calvarium
+Calvary
+Cambrian
+Camel
+Camelias Garden
+Camera Astralis
+Camera Chiara
+Camerata Mediolanense
+Campo di Marte
+Campos
+Cancrena
+Candle Wizard
+Cani
+Cannibal Movie
+Cannibe
+Canticum Diaboli
+Canzoniere del Lazio
+Caparezza|Capa Rezza
+Capillary
+Capitolo 6
+Capricorni Pneumatici
+Capsicum Red
+Caravanserai
+Carcaňo
+Carcharodon
+Carcharoth
+Cardinal Point
+Cardosanto
+Carillon
+Carillon del dolore
+Carl Brave|Carlo Luigi Coraggio
+Carlo Mezzanotte
+Carmelo Pipitone
+Carmen Consoli
+Carnality
+Carnascialia
+Carnenera
+CARNERO
+Caron Dimonio
+Caronte
+Carpineta
+Carry-All
+CARTONGETZ
+Casa del Vento|La Casa del vento
+Cascading Soundscapes
+Casino Royale|Casico Royale
+Caso
+Castle Fusion
+Cat Fud
+Catacomb
+Catafalchi del Cyber
+Catarrhal Noise
+Catarsi
+Caterina Caselli
+Cattivator of Death
+Cattive Abitudini
+Cattivi pensieri
+Cattleya
+Caucasoid
+Cavaverman
+Cayman the Animal
+C.B.A.
+CCLR|Cavalli Cocchi, Lanzetti, Roversi
+Cecco e Cipo
+Celeste
+Cellar Noise
+Celtic Hills
+Cemento
+Central Unit
+Centrica
+Centripetal Force
+Centvrion|Centurion
+Cerati & Di Angelo
+Cervelli Stanki
+Cervello
+Cervix
+Cesare Basile
+Cesare Chiodo
+C.F.F. e il Nomade Venerabile
+CFX_ GhosT
+Chain Reaction
+Chalice of Sin
+Chance:Risiko
+Change
+Chants of Maldoror|Chants of Maladoror
+Chaos Luciferi
+Chaos Theory
+Chaoswave
+Charlie Risso
+Charun
+Chasing Planets
+Cheap Wine
+Cheech Skaos
+Cheetah Chrome Motherfuckers|C.C.M.
+Chelmno
+Chemioterapy
+Cherry Five
+Chester Gorilla
+Chewingum
+chiamamifaro|Angelica Gori
+Chiello|Rocco Modello
+Children of Technology
+Chimera
+Chiral
+Chivàla
+Chocobo Band
+Choirs of Veritas
+Chop Chop Band
+Christadoro
+Christian Saccoccia
+Christine Plays Viola
+Chromagain
+Chronic Hate
+Chronos Zero
+Chronosfear
+Chronosynthesis
+Chry|Chry Cassella|Christian Cassella
+CHT (Cross Highest Trip)
+Church of Violence
+Ciaff
+Cico
+CIGNO
+Cimitero
+Cincinnato
+Cinotz
+Cioran
+Circle of Fairies
+Circus 2000
+Circus of Damnation
+Ciro Dammicco|Ciro Dammico|Zacar
+Cisco|Stefano Bellotti
+Citriniti
+Città frontale
+City
+Civico 23
+Clairvoyants
+Clan Alleluia
+Clara Moroni|Clara|Clara Elena Moroni
+Clarion
+Claudia Megrè
+Claudia Mori|Claudia Moroni
+Claudio Baglioni
+Claudio Bisio
+Claudio Donzelli
+Claudio Fucci
+Claudio Lolli
+Claudio Rocchi
+Claudio Simonetti
+Claudio Simonetti's Goblin|Simonetti
+Claustrum
+Clavicvla
+Claymore
+Clem Sacco|Clemente Sacco
+Clepsydra
+Clessidra
+Clone Culture
+Cloud Canyons
+Club Dogo
+CLUSTERSUN
+Cobol Pongide
+Coconut Fudge
+Codice C
+Coffee Shock
+Coffin Birth
+Coil Commemorate Enslave
+Colapesce|Lorenzo Urciullo
+Colapesce Dimartino
+Cold Moon
+Cold Phoenix
+Cold Raven
+Coldwave
+Collapse
+Colloquio
+Collywobbles
+Colombre|Giovanni Imparato|Giovannimparato
+Colonne Iperboliche
+Colonnelli
+Colossus Project
+Colster
+Colt38
+Coma Bernice
+Coma_Cose
+Common Grave
+Como Lake Rovers
+Compagnia dell'Anello
+Comrad
+Comrades
+Comunione|Alessandro Gentil
+Concept
+Concept Project
+Condor
+Confligo
+Confusional Quartet
+Conqueror
+Consorzio Acqua Potabile|CAP
+Consorzio Suonatori Indipendenti|CSI|C.S.I. Consorzio Suonatori Indipendenti
+Constraint
+Consumer
+Consummatum Est
+Container 47
+Continuum of Xul
+Contrappunto|Contrappunto Project
+Contrasto
+Contrazione|ControAzione|Contr★Azione
+Contropotere
+Controtempo
+Convergence
+Cooperativa del latte
+COORDINATE
+Coprophiliac
+Coral Kiwi
+Coram Lethe
+Corde Oblique
+Core Diz|Gabriele Di Sarli|c0re_diz
+Corleone
+Cormorano
+Cornea
+Cornoltis
+Corpo di Guardia
+Corporain
+Corporesano|Corpore Sano
+Corpsefucking Art
+Corrado Rustici
+Corte Aulica
+Corte dei miracoli
+Corte di Lunas
+CosaRara
+Cosmetic
+Cosmic Juice
+Cosmic Putrefaction
+Cosmic Room 99
+Cosmofonia Rudimentale
+Cosmos-XXXIX
+Court
+Coven of Impurity
+Crackdown
+Crampo Eighteen
+Cranial Putrefaction
+Cranial Torment
+Crapping Dogs
+Crash|I Crash
+Crash Box
+Craven Road
+Crawler
+Crazy Rain
+Creepin' Death
+Crepuscular Decadance
+Crifiu
+Crimson Dawn
+Crimson Stars Eyes
+Crimson Thunder
+Crimson Wind
+Cripta Blue
+Cristalpat|Patrizia Cristal Cane
+Cristiano De André
+Cristiano Filippini's Flames Of Heaven
+Cristiano Godano
+Cristiano Roversi
+Cristina
+Cristina Donà
+Cristio
+Crom Invasion
+Cromo
+Cronauta
+Crown of Autumn
+Cruel Life Inside|C.L.I.
+Cruentus
+Crummy Stuff
+Crunch
+Crushed Up|Crushedxup
+Crying Steel
+Cryptorium
+Cryptrip
+Crysalys
+Crystal Phoenix
+Crystals
+Cudù
+Culto Del Cargo
+CULTRO
+Cultus Sanguine
+CUT
+CxOxSx|C.O.S.
+Cyan|The Cyan
+Cyclone
+Cydonia
+Cyrax
+Da Captain Trips
+Daal
+Dadgad
+Daedalus
+Daemonia|Dæmonia
+Daemoniac
+Daemonium
+Daemonokrat
+Dafne
+Dagger Moth
+Daimon
+Dakrua
+Dale Rocka and The Volcanoes
+Dalton
+Dama
+Dame en noir
+DAMEFURK
+Damien McFly
+Dammercide
+Damn Freaks
+Damnagoras|Damna|Davide Moras
+Damnation Gallery
+Damnatus
+Dance! No Thanks
+Danger Zone
+Daniela Davoli|Annamaria Fiorillo
+Daniela Presta
+Daniele Abate
+Daniele Brusaschetto
+Daniele Cimitan
+Daniele Gottardo
+Daniele Groff
+Daniele Liverani
+Daniele Martore
+Daniele Silvestri|Daniele Silbestri
+Danny Trejo
+Danza Morta
+Daphne
+Dari
+Darian and Friends
+Dario Gisotti
+Dario Mollo
+Dario Mollo's Crossbones
+Dario Vergassola
+Dark Ages
+Dark Door
+Dark Horizon
+Dark Lord
+Dark Quarterer
+Dark Season
+Dark Shaman
+Dark Tales
+Darkend|Dark End
+Darkerer
+Darkhold
+Darking
+Darkkrad
+Darksky
+Darkvoid
+Darvaza
+Darvaza Wave
+Dasia
+Date at Midnight
+Daushasha
+Dave Shadow
+Dave Sixx
+David Green
+Davide Andreoni
+Davide Pepi
+Davide Rossi|David Rossi
+Davide Totaro
+Davide Van De Sfroos|David Van De Sfroos
+Dawn of a Dark Age
+Dawn on Sedna
+Dawn Under Eclipse
+Day After Rules
+Day Of Deliverance
+Dayslived
+DB Boulevard|DB Boulebard|BD Boulevard
+D.D.I.
+DDR
+De Crew|DeCrew
+De De Lind
+De Generatione Nostra
+Dead?
+Dead & Breakfast
+Dead Cat in a Bag
+Dead Channel
+Dead Chasm
+Dead Elephant
+Dead Horses
+Dead Like Juliet
+Dead Relatives|The Dead Relatives
+Dead Soul
+Dead Tongue
+Deadfloor Maniacs
+Deadly Carnage
+Deadly O.
+Deadlystrain
+Deadpeach|Dead Peach
+Deadsmoke
+Deaf
+Deafear
+Dear Jack
+Dear Lunacy
+Deasonika
+Death Dies
+Death in Venice
+Death Mechanism
+Death Squad
+Deathfucker
+Deathless Legacy
+Deathrage
+Deathrow
+Deathwood
+Deceptionist
+Decibel
+Declino
+DECO Music Club
+Dedalus|Bonansone Dedalus
+Deep
+Deep As Ocean
+Deep Throat
+Deep Valley Blues
+Deep Well of Horror
+Defamed
+Defunctis
+Degada Saf
+Degrees of Truth
+Deimos
+Delia Gualtiero|Delia|Adele Regina Gualtiero
+Delirio sonoro
+Delirium|Dellirium|I Delirium
+Delirium X Tremens|DXT
+Dementia Senex
+Demetra Sine Die
+Demetra's Scars
+Demetrio
+Demiurgon
+Demode
+Demon Bell
+Demon Spell
+Demonia
+Demonio
+Demonomancy
+Denial
+Denis The Night & The Panic Party
+Denise
+Denovo|I Denovo
+Dente|Giuseppe Peveri
+Deproducers
+Der Himmel über Berlin
+Der Noir
+Der Tod
+Derairaise
+Derdian
+Deriva
+Derrumbado Rojo
+Desdæmona
+Desdemona
+Desecration
+Desert
+Desert Collider
+Desert Twelve
+Desert Wave
+Deshody
+Design
+Despite Exile
+Destination 5-11
+Detestor
+Dethskullz
+Detonazione
+Deus ex machina
+Deva
+Devangelic
+Devastation Inc.
+Deviant Cult
+Devious Mine
+Devoid of Thought
+Devotion.
+Devotional
+Devya
+Dewarsteiner
+Dewfall
+D.F.A.
+DHAMM
+Dhvani
+Diane and the Shell
+Di'Aul
+Dick Hudson
+Dictatoreyes
+Dictatrista
+Die Abete
+Die Form
+Die Sonne Satan|Die Sonne Satans|The Sun of Satan
+Die Sünde
+Diego Banchero Trio
+Diespnea
+Dilaila
+Dimartino
+Dino|Eugenio Zambelli
+Dino Fiore
+Dionisyan
+Diorama
+Dioxina
+Diplomatics
+Dire Necro Cerberus
+DIRT
+Dirty Actions
+Dirty Artichokes
+Dirty Danzig
+Dirty Hands
+Disamara
+Disciplinatha
+Disco Drive
+Discomfort
+Discomostro
+Disease Illusion|This is illusion|The Reapers
+Disequazione
+Disguise
+Disgustibus
+Dish-is-nein
+Dismal
+Dismhal
+Disper-azione|Disperazione
+Dispersion
+Dispositivoperilanciobliquodiunasferetta|Dispo
+Disquieted By
+Dissciorda
+Dissolutio Humani Generis
+.Dissonanza.
+Distillerie di malto
+District Line
+Distruzione
+Divae
+Divine Codex
+Diviso2
+Djinn|Eugene Vintras
+[dK]
+DNA2
+Do Nascimiento
+Docteur Legume|Massimiliano Bocchio
+Doctor Cyclops
+Dodi Battaglia
+Dodskammer
+D.O.F.
+Dog a Dog
+dogflesh
+Dogon
+Dogs For Breakfast
+Dogs 'N' Bones
+Dohlmen
+Dolcenera|Dolce Nera
+Dolcinian
+DOLPO
+Dome la Muerte and the Diggers
+Domenico Bini
+Domina Noctis
+Dominance
+Dominhate
+Domino
+Don Backy
+Donatella Bardi
+Donatella Rettore|Rettore
+Donatello|Giuliano Illiani
+Doombo
+Doomraiser
+Dopemass
+Doppia personalità
+Doracor
+Dotzauer
+Double A
+Down The Line
+Downlouders
+Downright
+Draconicon
+Dragonhammer
+DragonHarp
+Drakkar
+Drastic
+Drastisch|Drastique
+Draugr
+Dreamcrawler
+Dreamgate
+DreamSteel|Dream Steel
+Dreariness
+Dresda
+Driftin'Line
+Drink to Me
+Dromside
+Drought
+Drown in Sulphur
+Druid of Rats
+Druidorama
+Drull
+Drunken Nuns
+Dryseas
+DSW
+Duality
+Duboom
+Duello madre
+Dufresne
+Duir
+Duke of Burlington
+D.U.N.E.
+Dune Aurora
+Dungeon Elite [**]|Dungeon Elite Z
+Dunk
+Dunkel Nacht
+Dunwich
+Duocane
+Duracel
+Dusius
+Dust & the Dukes
+Dustineyes
+Dustrider
+Dwell in Solitude
+Dying Diva
+DyNAbyte
+Dynamic Lights
+Dyskinesia
+Dysmorfic
+Dysthymia|Tears of Evil
+Dystopian Society
+E Zézi|Gruppo operaio 'e Zezi di Pomigliano d'Arco|Gruppo Operaio 'E Zézi
+E.A. Poe|Edgar Allan Poe
+Eard
+Earth and Pillars
+Easy Trigger
+Eaten by Crows
+Eating.Seats
+Ecatonia
+Ecfonetica
+(EchO)
+Echo Art
+Echotime
+Eclisse
+Eclittica
+Ecnephias
+Edda|Stefano Rampoldi
+Eddysss
+Edema
+Edenshade
+Edera
+Edge of Forever
+Edith
+Edoardo Vianello|Eduardo Vianello
+Effervescent Elephants
+Effetto Joule
+EFYD
+Egart
+Egasa
+Egida Aurea
+Ego
+Egoband
+Egon Swharz
+Egonon
+Ehfar
+Eildentroeilfuorieilbox84|eee84
+Eileen Sol
+Eimog
+Ekpyrosis
+El Capro
+El Cuento de la Chica y la Tequila
+El Muniria
+El Rojo
+El Terrific
+El Thule
+elaflein
+Elara
+Elastic Riot
+Electric Blue Experience
+Electric Frankenstein
+Electric Sarajevo
+Electric Swan
+Electrocution
+Elegia
+Elegy of Madness
+Elektradrive
+Elektrojezus
+Elektroshock
+Elephant Brain
+Elephant Groove
+Elephante
+Elepharmers
+Elettra Storm
+Elettrojoyce
+Elevators to the Grateful Sky
+Eleventh Hour
+Eliana Cargnelutti|Miss Eliana
+Eligor
+Elio|Stefano Belisari
+Elio Cocco
+Elisa Dixan
+Elisa Erin Bonomo
+Elisir d'Ambrosia
+Ellesmere
+Elli De Mon
+Elton Junk
+Elyne
+Emanuele Correani
+Emanuele Pintus
+Embrace My Ruin
+Embrace of Disharmony
+Emilio Locurcio
+Emortualis
+Emotu|E Motu
+Empatee du Weiss
+Emphasis
+Empire
+Empirical Time
+Empty Tremor
+Empyrios
+Emyn Muil
+En Plein Air
+End
+Endless Inertia
+Endless Season
+Endless Solitude
+Endlich Allein
+Endovein
+Eneide
+Enemynside
+Eneth
+Engel der Vernichtung
+Engram
+Engraver
+Enima
+Enisum
+Enna Cancry
+Enoch
+Enrico Capuano
+Enrico Ciacci
+Enrico Simonetti|E. Simonetti
+Ensemble Havadià
+Ensight
+Ensoph
+ENT
+Enter 'o Clisma
+Enthralment
+Enthroned Darkness
+Enthroning Silence
+Entity
+Enzo and the Glory Ensemble
+Enzo Avitabile
+Enzo Capuano
+Enzo Carella
+EpisThemE
+Epitaph
+Epochate
+Epsilon Indi
+Equipe 84|Nuova Equipe '84
+Eraser
+Erasermen
+Eremite
+Ergot
+Eriaminell
+ERIKGWK
+Eris
+Eris Pluvia
+ERISU
+Ermeneuma
+Erode
+Eroded
+Errata Corrige
+Erre Emme 1
+Erreanderre|Roberto Randazzo
+Esagono
+Escape From the Memories|EFTM Crew
+Eskimo Trio
+Eslege
+Esmegor
+ESPADA
+España Circo Este
+Esperia
+Essenza
+Esterina
+Estinzione
+Et Signvm Erat
+Eterea Post Bong Band|Eterea Postbong Band
+Eternal Doubt
+Eternal Idol
+Eternal Noire Doom
+Eternal Sex And War
+Eternal Silence
+Eternal Sleep
+Eternal Suffering
+Eternal White Trees
+Ethere
+Ethereal
+Ethereal Faun
+Etna
+Etrusgrave
+Etta Scollo
+Ettore Salati
+Eugenio Finardi
+Eugenoise
+European Ghost
+Eurynome
+EU's Arse
+Euthanasia
+Euthymia
+Eva Can't
+Eva Poles
+Eva Won|Alexandra Won Eva
+Eveline
+Eveline's Dust
+Evelyn Roger
+Even Flow
+Even Vast
+Evenfall
+Evenoire
+Event Horizon
+Eventide
+Evershine
+Eversin
+Eversor
+Evil Cosby
+Evil Devil
+Evil Wings
+Evilfrost
+Evilgroove
+Evilizers
+Evillive
+Evol
+Evolution So Far|ESF
+Ex
+Ex Girls
+Ex-Otago
+EX-P
+Exawatt
+Excidium
+Exence
+Exhaustion
+Exhumer
+Exit
+Exit Catacomb
+Exotheria
+E.X.P.
+Exploit
+Exterminas
+Extinzione
+Extraliscio
+Exu'
+Exultet
+Eye of the Golem
+Eyelessight
+Eyelids
+Eyelies
+Eyes of Ghost
+Ezra Winston
+F:A.R.
+Fabi Silvestri Gazzè
+Fabio Celi e gli Infermieri
+Fabio De Vincente
+Fabio Zuffanti
+Fabrizio De André|f. de andre|De Andr , Fabrizio
+Fabrizio Poggi
+Fading Rain
+Fahrenheit 104
+Failure
+Fairfield
+Fakir Thongs
+Falaise
+Falena
+Falesia
+Fall Of Minerva
+Fall Out|Fallout
+Fall Shock
+Fallin' Time
+Falling Giants
+False Memories
+Fanciullino
+Fancyfluid
+Fantocci
+Farida
+Farinei d'la Brigna|Farinei d' la brigna
+Farther Paint
+Fast Animals and Slow Kids
+Fasten Belt
+Fatal Clichè
+Father Murphy
+Fatur|Danilo Fatur
+Faust
+Faust'O
+Fausto Leali|Faustino Leali|Fausto Denis
+Fausto Leali e i suoi Novelty|Fausto Leali & I Novelty|Fausto Leali ed i suoi Novelty
+Fausto Rossi
+Favequaid
+F.A.V.L.
+Faz Waltz
+Fear of Eternity
+Fear of the Storm
+F.E.A.S.T.|Fabri Kiareli's F.E.A.S.T
+feat. Esserelà
+Federico Fiumani
+Federico Leidi
+Federico Zenoni
+Feelbacks
+Feline Melinda
+Felpa
+F.E.M.|Five Explicit Moments|Fottete E Moltiplicatevi
+Female Troubles
+Femina Ridens
+Fenice Nera|Fearbringer|Luca Grandinetti
+Fenisia
+Fenix Tales
+Feral Forms
+Feralia
+Feretri
+Fernando Bonini
+Fernando Fantini
+Fernando Proce
+Ferry, Franco, René, Danny e Gaby
+Ferum
+Festa del Perdono
+Festa Mobile
+Fetal Morbus
+FEVER
+FFD|Four Flying Dicks
+Fiaba
+Fiasko Leitmotiv
+Fiave
+Fides Inversa
+Fierce
+Fifth Town
+Fight For
+Figure of Six
+Fil di Ferro
+Filii Eliae
+Filippo Bellavia
+Filippo Graziani|Graziani|Fillippo Graziani
+Filippo Lui
+Filippo Malatesta
+Filoritmia
+Filth in my Garage
+Fine Before You Came
+Fingerbang
+Finisterre
+Fiordaliso|Marina Fiordaliso
+Fiori del Male
+Firelord
+Firmamentum
+Fist of Rage
+Fiume Nero
+Five O's
+Five Ways to Nowhere
+Fjieri
+Flagellator
+Flagellum Dei
+Flamen
+Flash Before My Eyes
+Flashback of Anger
+Flashmen
+Flatmates 205
+Flavio Boltro
+Flea on the Honey|Flea
+Flegias|Alberto Gaggiotti
+Fleurs du Mal
+FLK|Mitili FLK
+Floating State
+Flooting Grooves
+Flor de Mal|Flor
+Flora
+Flora & Fauna
+Flora Fauna & Cemento|Flora Fauna Cemento|Flora Fauna e Cemento
+Flower Flesh
+Flowers & Shelters
+Flux of Fluster
+Fluxus
+Flying Disk
+Fockewulf 190|Fokewulf 190
+Fogalord
+Foglie di vetro
+Foja
+Folder
+Folkabbestia
+Folwark
+Fomento
+Fonderia
+Fonetica
+Forces
+Fordomth
+Foreign Dubbers
+Forgery System
+Forgotten Dream
+Forgotten Kadath|Kadath
+Forgotten Land
+Forgotten Light
+Forgotten Tears
+Forklift Elevator
+Forlorn Seas
+Formalist
+Fornace
+Forsqueak
+Forty Winks
+Forza Elettromotrice|FEM Prog Band
+Forzanove
+Fosca
+Foschia
+Four Gardens in One
+Fourth Monarchy
+Fourth Sensation
+Fragmenta
+Frame
+Francesca Chiara
+Francesca Michielin
+Francesco Baccini
+Francesco Bianconi
+Francesco Buccheri
+Francesco Cabiati
+Francesco Currà
+Francesco Di Giacomo
+Francesco Gabbani
+Francesco Garolfi
+Francesco Giomi
+Francesco Magnelli
+Francesco Renna
+Francesco Salis
+Francesco Sarcina
+Francesco Siano
+Francesco Sighieri
+Francis' Scream
+Franco Cagnoli
+Franco Falsini|Franco Felsini
+Franco Maria Giannini|Aldo Parente|Folkaldo
+Franco Mussida
+Franco Piersanti
+Franco Tallarita
+Franco126|Federico Bertollini|Franco 126
+Frangar
+Frank Never Dies
+Frankenstein's Revenge
+Franti
+Free Wave System
+Freez
+French Teen Idol
+Frentrum
+Frigidaire Tango
+Frogg
+From Depths
+From the Depth
+From the Dust Returned
+Frontecielo
+Frostmoon Eclipse
+Frostmorner
+Frozen Sand
+Fru Aut
+Fru!t
+Fuck Off and Die!
+Fucktotum
+FUCKYOURCLIQUE
+Fuco
+Fufluns
+Fugit
+Fulci
+FullMetal Anime
+Fun
+Funera Edo
+Funeral Boogie
+Funeral Mantra
+Funeral Marmoori
+Funeral Oration
+Funeral Rape
+Funeral Veil
+Funereum
+Funest
+Fungus
+Fungus Family
+Fuoco Fatuo
+Fuori Controllo|Fuori Contollo
+furez
+Furious Barking
+Furious Jane
+Furlan Sebastiano
+Fury n Grace
+Furyu
+Futanari Lovers
+Futbolín
+Future is Tomorrow
+Futuritmi
+fuyumeku
+Fuzz Orchestra
+Fuzzriders
+Fvzz Popvli
+Gab De La Vega
+Gabriele Ragonesi
+Gabriels
+GAF|Alberto Mennini
+Gaiba
+Galhur
+Gallant Farm
+Game Over
+Game Zero
+Gan Eden - il Giardino delle Delizie|Angelo Santo Lombardi
+Gandalf's Project
+Gangrenectomy
+Gap Party
+Garamond
+Garbo|Renato Abata|Renato Abate
+Garçon fatal
+Garden Wall
+Gardenjia
+Gargoyle
+Garlic
+Garybaldi
+Gasnervino
+GASP!
+Gasparazzo
+Gates of Doom
+Gatto Ciliegia contro il Grande Freddo|Gatto Ciliegia
+Gatto Marte
+Gazebo
+Gazebo Penguins
+Gaznevada|Gaz Nevada
+Gazosa
+Gecko's Tear
+GEEAH
+Gegen
+Gelo
+Gem Boy|GemBOY
+Geminy
+Gen Rosso
+Gen Verde
+Genco Puro & Co.
+General Decay
+Generoso Gallina
+Genfuoco
+Gengis Khan
+Genius
+Gennaro Venditto
+Gens|I Gens
+GENTLE GHOST can provide ANY service
+Genus Ordinis Dei
+Geometric Vision
+Gerardina Trovato|Geraldina Trovato
+Gerardo Morrone
+Gerda
+Germanotta Youth
+Germinale
+GermoLover
+Gerson
+Get'em Out
+GF93
+Ghigo Agosti|Arrigo Riccardo Agosti|Ghigo
+Ghost City
+Ghost Mantra
+Ghost on Mars
+Ghostheart Nebula
+Ghostrider
+Ghouls
+G.I. Joe
+Giacomo Voli
+Giada
+Giada Robin|Giada Pancaccini
+GIALLORENZO
+Gialma 3
+Gian Franco Reverberi|Gianfranco Reverberi|Franz Reverberi
+Gian Pieretti|Dante Luca Pieretti
+Giancane|Giancarlo Barbati|Giancarlo Barbati Bonanni
+Gianfranco Manfredi
+Gianluca Di Bonito
+Gianluca Ferro
+Gianluca Grignani
+Gianluca Petrella TuboLibre
+Gianluigi Cavallo|DJ Cavallo
+gIANMARIA|Gianmaria Volpato
+Gianni Dall'Aglio
+Gianni D'Errico
+Gianni Farano
+Gianni Leone|Leo Nero
+Gianni Maroccolo
+Gianni Mocchetti|Gianfranco Mocchetti|Gian Franco Mochetti
+Gianni Morandi|Giani Morandi|Gian Luigi Morandi
+Gianni Pettenati
+Giant the Vine
+Giants
+Giardini di Mirò|GdM|Giardini de Miro
+Gigi D'Alessio|Gigi D' Alessio|Luigi D'Alessio
+Gigi Pascal e la pop compagnia meccanica
+Gigi Venegoni
+Gigolo' Look
+Gilberto Faggioli
+Gino D'Eliso
+Giöbia
+Gioeli-Castronovo
+Giona
+Giordana Angi
+Giorgieness
+Giorgio C. Neri
+Giorgio Canali
+Giorgio Canali & Rossofuoco
+Giorgio Faletti
+Giorgio Lo Cascio|Jimmy Lo Cascio|Giorgio Locascio
+Giorgio Lucrezia Vesper
+Giorgio Moroder|Giorgo Moroder|Giovanni Giorgio Moroder
+Giorgio Presti|Kuig
+Giorgio Solo|Giorgio Guarini
+Giorgio Zito|Giorgio Bennato
+Giosada|Giò Sada
+Giovanni Lindo Ferretti
+Giovanni Succi
+Giovanni Truppi
+Girless & The Orphan
+Giua|Maria Pierantoni Giua
+Giuda
+Giuliano e i Notturni
+Giuliano Giunti
+Giuliano Palma
+Giuliano Palma and the Bluebeaters|Blue Beaters
+Giulio The Bastard
+Giulio Vinci
+Giuliodorme
+Giuni Russo|Giusy Romeo|Giuseppa Romeo
+Giuntini Project
+Giuseppe Festa
+Giustino Di Gregorio
+Gizmodrome
+Gjallarhorn
+Glacial Fear
+Glands
+Glareshift
+Glass
+Glazyhaze
+Gleemen
+gli acidi tonanti
+Gli Alleluia
+Gli Alluminogeni
+Gli Altri
+Gli amici dello zio Pecos
+Gli amici di Roland
+Gli Apostholi
+Gli Atroci
+Gli Avvoltoi
+Gli ebrei
+Gli Epicurei 96
+Gli Ignoranti
+Gli Incesti
+Gli Stronzi
+Gli Ultimi
+Glimmer Void
+Gloria Piedimonte
+GnuQuartet|Gnu Quartet
+Go Go Ponies|Gogoponies
+Go!Zilla
+Goad
+Goatfire
+Goblin Rebirth
+Godiva
+Godzilla was too drunk to destroy Tokyo
+Godzillabong
+Gold Kids
+Golden Age
+Goldenseed
+G.O.L.E.M.
+Golem of Gore
+Golpe
+Gonzales
+Goodbye, Kings
+Goonies
+Goot
+Gôr Mörgûl
+Goran Kuzminac
+Gorenado
+Gorilla Pulp
+Gorrch
+Gory Blister
+Gosforth
+Got No Ego
+Gothic Lunch
+Gotland
+Gottesmorder
+GPL
+Graad
+Graal
+Gramigna
+Gran Torino
+Grandi Animali Marini
+Grandine
+Gravesite
+Gravestone
+Graziano Romani
+Green
+Green Arrows
+Green Installations On Earth
+Green Oracle
+Greenwall
+Grendel|Mount Doom
+Griefbringer
+GRIM
+Grim Monolith
+Grimalkin
+Grime
+Grimness
+Grimness 69
+Grimwald
+Grin in Fear
+Grind Zero
+Grinder-Mafia
+GroG
+Gronge
+Growing Concern
+Grumo
+Gruppo 2001
+Gruppo d'alternativa
+Gruppo Folk Internazionale
+Guacamaya
+Guano Padano
+Guercia Figura Goffa
+Gunash
+Gunfire
+Gunshy
+Guro Obsession
+H. Tical
+H2O
+Hadal
+Hadeon
+Haegen
+Haeka|Hæka
+Haemophagus
+Hakan
+Half Life
+Half My Time
+Halflives
+Hallelujah!
+Hammered
+Hamnesia
+Hana Bi
+Hand of Juno
+Hangarvain
+Hanged in the Crypt
+Hangstrom
+Hannah Rothschild
+Hanormale
+Hapax
+Harbinger
+Harbiter
+Hardcore Immortal Violence|H.I.V.|HxIxVx
+Harkane
+Harmaline
+Harmonia Ensemble|Trio Harmonia
+Harsh Death
+Hartal!
+Hartmann
+Hastur
+Hate & Merda
+Hate Profile
+Hateful
+Hatework
+Haunted
+Hautville
+HAVAH
+Headcrasher
+Headless
+Headrush
+Heart of Sun
+Heatwave
+Heaven Keys
+Heavenfall
+Heike Has the Giggles
+Heimdall|Heimdal
+Heisenberg
+Hekha
+Helalyn Flowers
+hélas,whale
+Helcaraxe
+Helia
+Helion
+Hell in the Club
+HellCircles
+Hellcrash
+Hellfire Society
+Hellgo
+Helligators
+Hellish God
+Hellraiders
+Hellraiser
+Hell's Guardian
+Hellsystem
+Helreidh|Helreið
+Helslave
+Helvete
+Her Pillow
+Herba Mate
+Herbert Pagani
+Heretical
+Hermitage
+Hero
+Heroes of Forgotten Kingdoms
+Heroin in Tahiti
+Hesperia
+Hevidence
+Hexperos|Hesperos
+Hic Sunt Sirenae
+Hidden Lapse
+Hiems
+Hierophant
+High Circle
+hijss
+Hinthial
+Hiroshima Mon Amour
+Hirpus
+His Electro Blue Voice
+Hiss
+Hiss from the Moat
+Hitler SS
+Hobbit
+Hobos
+Hobos in Dust|Hobo in Dust
+Hocculta
+Hodson
+Holèg
+Hollow Bone
+Hollow Haze
+Hollowblue
+Hollowscene|Banaau
+Hollywood Groupies
+Hollywood Killerz
+Hollywood Vampires
+Holocaust
+Holy Giant
+Holy Knights
+Holy Martyr
+Holy Shire
+Holy Tide
+Holylore
+Holyphant
+Home
+Homo Sapiens|Gli Homo Sapiens
+HomSelvareg
+Homunculus Res
+Honeybird & the Birdies|Honeybird & The Bees
+honeyboi|Davide Vittorio Cirillo
+Honos
+Hope and Glory
+Hopo
+Hora Prima
+Hornwood Fell
+Horoène
+Horrendous Rebirth
+Horrid
+Horror Vacui
+Horus
+Höstsonaten
+Hotel Paure
+Hounds
+!housebroken
+How Like a Winter
+How the World Became the Bomb
+Howling in the Fog
+Howth Castle
+Huge Molasses Tank Explodes
+Hugh Bullen
+Huginn
+Human Deception
+Human Degrade
+Human Disease
+Human Improvement Process
+Humana Prog
+Humanoidz From the Deep
+Humm
+Humulus
+Hungryheart
+Hunka Munka
+Huronian
+Husk
+Husky Loops
+Hutong
+Hyades
+Hyaena
+Hybrid Circle
+Hydra|Hydra i
+HYLE
+Hyling
+Hyperion
+Hyperkinetic
+Hypersexual Nymphomaniac
+Hypersonic
+Hypervenom
+Hyperwülff
+Hypnotheticall
+I Am Sonic Rain
+I Barrittas
+I Bertas|Bertas
+I Botanici
+I Califfi
+I Camillas
+I Cani
+I cavalieri del re|La mamma di Johnatan|Guiomar
+i Cavalli|Cavalli Rockabilly
+I Chewing Gum
+I Cocai
+I Contro
+I Corvi
+I Cugini di Campagna
+I Figli di Bubba
+I folli di Dio
+I Freddie's
+I Funamboli|Piter e i Funamboli|Funamboli
+I Gatti di Vicolo Miracoli
+I Giganti|Giganti
+I Grave
+I Hate My Village
+I Jaguars|The Jaguars|Jaguars
+I Krel
+I Leoni|Leoni
+I Love Degrado
+I Luf
+I Matti delle Giuncaie
+I Medusa
+I Melt
+I Meteors
+I Missili
+I Mitomani Beat
+I Modium
+I Mostri
+I Numi
+I Nuovi Angeli|I Nuovo Angeli
+I Nuraghi
+I Pennelli di Vermeer
+I Pixel
+I Profeti|Profeti|Renato e i Profeti
+I Ragazzi del sole
+I Ratti della Sabina
+I Refuse It!
+I Romans|Romans
+i Salici
+I Santo California|I Santo Calivornia|I Santos California
+I santoni
+I signori della galassia
+I teoremi
+I Treni all'Alba
+I Trolls
+I Viaggi di Madeleine
+I vicini di casa
+Iamnoone
+IANVA|Ianua
+IATU
+Iberico
+Ibis
+Iblis
+Ibridoma
+Icaro Big Young Band|Icaro BYB
+Ice and the Iced
+Ice Eyes
+Ice of Neptune
+Ice One
+Icefish
+Ich Niente
+Ico e i casi umani
+Ico Gattai
+Iconoclast
+Icycore
+IDLEGOD
+Idolatria
+Idraulici del suono
+If I Die Today
+ifsounds
+Ignition-Code
+III
+IKITAN
+Il Babau & i maledetti cretini
+Il bacio della Medusa
+Il baricentro|Baricentro
+Il Buco del Baco
+Il Castello di Atlante|Il Castello de Atlante
+Il cerchio d'oro
+Il Cile
+Il Cinghiale
+Il Coro degli Angeli
+Il Fauno di Marmo|Fauno di Marmo
+Il fedelissimo bracco branco
+Il gabinetto del dottor Caligari|Dr. Caligari|Il gabinetto del Dr. Caligari
+Il Genio
+Il Giardino degli Specchi
+Il giardino dei vizi continui
+Il Giardino Onirico
+Il giardino violetto
+Il Giocattolo
+Il Giro Strano
+Il labirinto di Alice
+Il lungo addio
+Il maniscalco maldestro
+Il mare di Ross
+Il mito New Trolls|I grandi New Trolls
+Il Mucchio
+Il Muro del Canto
+Il nucleo
+Il paese dei balocchi
+Il Pan del Diavolo
+Il Paradiso degli Orchi
+Il Parto delle Nuvole Pesanti
+Il Pozzo di San Patrizio
+Il rovescio della medaglia|RDM
+Il Rumore Bianco
+Il Rumore del Fiore di Carta
+Il Santo Bevitore
+Il segno del comando
+Il sentiero di Taus
+Il sistema
+Il Sogno del Marinaio
+Il Teatro degli Orrori
+Il Tempio delle Clessidre
+Il triangolo
+Il trono dei ricordi
+Il Volo
+Il volo di Icaro
+Ilienses
+Illàchime Quartet
+Illogicist
+Illusion of Gravity
+Imagin'Aria
+Imago Mortis
+Imbolc
+IMJudas
+Impact
+Implosion
+Imposer
+Impossibili
+Impulso
+In Aevum Agere
+In Deum Maledicus
+In Grief
+In lacrimaes et dolor
+In Loving Memory
+In Memory
+In My Shiver
+In Tormentata Quiete
+In Trip
+In Zaire
+Inarrestabili
+Inbred Knucklehead|IKH
+Incest
+Inchiuvatu
+Incinerator
+Incoming Cerebral Overdrive
+Incontrollabili serpenti
+Indaco
+Indecent Excision
+Indigesti
+Indigo|[i]ndigo
+Indigosaur
+Indivia
+Infall
+Infamia
+Infamous
+Infected
+Infection Code
+Inferi
+Infernal Angels
+Infernal Poetry
+Infernal Pyre
+Infernalizer
+INFERNO Sci-Fi Grind'n'Roll|Inferno
+Infinita Symphonia
+Infliction
+Influenza Prods.
+Ingranaggi Della Valle
+Inior
+Injury
+Injustice Side
+Inner
+Inner Prospekt|Alessandro Di Benedetti
+Inner Quest
+Inner Shrine
+Inner Vitriol
+Innero
+Inox
+Insane|Slaves
+Insane Assholes
+Insider
+IN.SI.DIA
+Insomnia
+InSonar
+Insonus
+Instant Curtain
+Instant Lake
+Instigate
+Instrumental Quarter
+Interlude of Clarity
+Interno17|Interno 17
+Into Darkness
+Intolerant
+INUDE
+Inventionis Mater
+Inverecund
+Inverno
+Invernoir
+Inverso
+Inverted Matter|Inverted|Cyanide Christ
+Invisible Force
+Invivo
+Inzirli
+Io?Drama
+Io e i Gomma Gommas
+Io monade stanca
+ioioi|Cristiana Fraticelli
+I.O.P.S.
+Iosonouncane|Io sono un cane
+Ipercussonici
+Iquattrocentocolpi|I Quattrocento Colpi
+Ireful
+Irene Fornaciari|Irene Fornacciari
+Irene Grandi
+Irene Siragusa
+Irha|Irah
+Iridio
+Irma
+Iron Flames
+Irreverence
+Isaak|Gandhi's Gunn
+Iskra|Iskra Menarini|Isckra
+Isolation
+Isproject
+Istentales
+Italian Surf Academy
+Italiani Medi
+Iter Charontis
+Iteration
+IT'sALIE
+IV Luna
+IV Sigillo
+Ivan Cattaneo
+Ivan King
+Ivories
+Ivory
+Ivory Moon
+IZŌ
+J'accuse..!
+Jack Daniel's Lovers
+Jack Frusciante è Rientrato Nel Gruppo
+Jack Jaselli|Giacomo Jaselli
+Jacopo Galli
+Jacopo Sarno
+Jacula
+Jahbulong
+Jalayan
+J.ALL|Piergiorgio Pizzoli
+Jana Draka
+Janara
+Janus
+JANVS
+Japan Suicide
+Jarman
+Jasminshock
+Jennifer Gentle
+Jenny Sorrenti|Jane Sorrenti|Gianna Sorrenti
+Jester Beast
+Jester's Joke
+J.E.T.|I J.E.T.
+Jet Set Roger
+JetLag
+Jimi Barbiani Band
+Øjne
+Jo Squillo Eletrix
+Joe Perrino & the Mellowtones
+Johann Sebastian Punk
+John Canoe
+John See a Day
+John, The Void
+John Wise|Nicolò Savio
+Johnny Bemolle's
+Jolaurlo
+Jonah Padella
+Jonny Morelli|Jonny
+Jovine
+JoyCut
+Judas|The Judas
+Judith
+Juggernaut
+Juglans Regia
+JuJu
+Jumbo
+June 1974
+Junkie Dildoz
+Junoblaster
+Juri Camisasca
+Jus Primae Noctis
+Justice Denied
+Kabal
+Kadavar
+Kafka
+Kahrmalia
+Kailash
+Kaiserjäger
+Kaiserreich
+Kalah
+Kalahari
+Kalamu
+Kalashnikov|Kalashnikov Collective
+Kaleidon
+Kalevala
+Kaliage
+Kalidia
+Kalisantrope
+Kalki Avatara
+KĀMA
+KamchatKa!
+Kandeggina Gang
+Kandma
+Kannonau
+Kanseil
+Kaos Rock
+Kaoslord
+Kaprogöat
+Karl Marx was a broker
+Karma
+Karma in Auge
+Karmablue
+Karmamoi
+Karnak
+Karnya
+Kash
+Katya Sanna
+Kawamura Gun
+Kay Galifi
+Kayleth
+Kazamate
+KeeN
+Kennel
+Kenòs
+Kernel Zero
+Kerosene
+Kerygmatic Project
+KEYGEN CHURCH
+Khali
+Khephra
+Khorakhané
+Khrabat
+Khymera
+Kill Your Boyfriend
+Killer Boogie
+Killers Lodge
+Killin Baudelaire
+Killing Touch
+Kim & the Cadillacs
+Kimono Lights|kimino lights
+Kina|Kina Punk
+King Bong
+King Howl|King Howl Quartet
+King Mastino
+King Potenaz
+King Suffy Generator
+King Wraith
+Kingfisher
+Kint
+Kintsukuroi
+KKD
+Klam
+Klaxon|New Klaxon
+Klippa Kloppa
+Klogr
+KNA|Kenzaskra|Kenze Neke - Askra
+Kobra
+Kollettivo
+Kolossus
+Komaday
+Komprex
+Konquest
+Kontatto
+Korigans
+Kormak
+Korobu
+KrØvi
+Kraken In The Maelström
+Krampus
+Kranivm|Marco Corbelli|Kranium
+Kreativ in den Boden
+Krigere Wolf
+Krisma|Chrisma
+Kröwnn
+Krowos
+Kryptonomicon
+KTS|Knowledge Through Suffering
+Kuadra
+Kuan
+Kubri
+Kult
+Kundalini Shakti Devi
+Kunsertu
+Kurgaall
+Kurs
+kuTso
+Kynesis
+Kyrie
+Løÿz
+La 1919|La 1919 Spontaneo
+La Batteria
+La Bestia Carenne
+La bocca della verità
+La Bottega del Tempo a Vapore
+La camera migliore
+La Casa al Mare
+La compagnia digitale
+La Confraternita Del Purgatorio
+La coscienza di Zeno
+La Crisi
+La Crus
+La curva di Lesmo
+La dottrina degli opposti
+La Drummeria
+La fabbrica dell'assoluto
+La Fame di Camilla
+La famiglia degli Ortega
+La Famiglia Rossi
+La figlia dell'incendiario
+La Fin
+La Janara
+La Leggenda New Trolls
+La macchina di von Neumann
+La Maison
+La Makina del Ritmo
+La Malta Bastarda
+La Maschera di Cera
+La Maschera di Ferro
+La morte viene dallo spazio
+La Municipàl
+La N.A.V.E.
+La nuova era
+La pentola di Papin
+La Piovra
+La Piramide di Sangue
+La Quiete
+La Quinta Faccia
+La Rappresentante di Lista
+La Rosa Tatuata
+LA SAD|Theø, Plant & Fiks
+La scimmia
+La Seconda Genesi
+La sorgente
+La Stanza delle Maschere
+La Statale 17
+La Strana Società
+La Teoria Delle Nuvole
+La torre dell'alchimista
+Labirinto di specchi
+LaCasta
+Lachaise
+Lacrime di Cera
+Ladri di biciclette
+Lady Krime
+Lady Ubuntu
+Lahmia
+Lai delle Nubi
+L'Albero del Veleno
+laMalareputazione
+Lamanaïf
+Lamantide
+L'Amara
+Lamasthu
+LaMED
+L'amico di Martucci
+Lamiera
+L'amo
+Landguard
+Lantern
+Lapera
+Lapis Niger
+Lara Martelli
+Larsen|LRSN|Larsen and Friends
+Larsen Lombriki
+Larvae
+Laser
+Laser Geyser
+LAShTAL
+Last Call
+Last Day Before Holiday
+Last Minute to Jaffna
+Last Union
+Lateral Blast
+Latexxx Teens
+Latte+
+Latte e miele
+LatteMiele 2.0
+Laura Bono|Laura Bonometti
+Laura Luca|Laura De Luca|Laura Luka
+Lava Lava Love
+Laviàntica
+Lay Llamas
+LaZona
+Lazybones Flame Kids
+LDV|LDV La Dolce Vida
+Le Bambine
+LE CANZONI GIUSTE|LCG
+Le forbici di Manitù
+Le Iene|Le Lene
+Le Man avec les lunettes
+Le Mani
+Le Mani Sporche
+Le Maschere di Clara
+Le Masque
+Le pecore nere
+Le porte non aperte
+Le stelle di Mario Schifano
+Le streghe dell'onirico
+Le Truc und die Maschine
+Le Vele di Oniride
+Le Vibrazioni
+Leaden
+Leaden Tears
+Leano Morelli|Ileano Morelli
+Leatherette
+Lebensborn
+Lectern
+Lee Van Cleef
+Leftovers
+Leg Leg
+Legion
+Legion of Darkness
+Legionem
+Legittimo brigantaggio
+Lehmann
+Leita
+Leitmotiv
+Leland did it
+Ælementi
+Lento|Lent0
+Leprechaun
+Les Anarchistes
+Les Enfants
+Les Fauves
+Les Longs Adieux
+Lesbian Wallet
+Less Than a Cube
+L'estate di San Martino
+Lethe
+Leva
+Levania
+Levante|Claudia Lagona
+Leviathan
+Li troubaires de Coumboscuro
+Liberation Life
+Libra
+Licantropy
+Lich
+Lida Lù|Dida Lu
+Life Unfair
+Lifeless
+Lifetime Disgust
+Lighea
+LIGHTINTHEDARK!
+Lightless Moor
+Liir Bu Fer
+Like a Paperplane
+Lili Refrain
+Lilies on Mars
+Lillo Morreale
+Limbo
+L'impero delle ombre
+Lindarion
+Lineateorica
+Lineaviola
+Lino Cimino
+Lino e i Mistoterital
+Linterno
+Lintver
+L'Invasione degli Omini Verdi
+Lione/Conti
+LionSoul
+Lionville
+Liquid Rainbow
+Liquido Di Morte
+L'Ira del Baccano
+Lisfrank
+Lit silver
+Litai
+Little Less Pain
+Little Pieces of Marmelade
+Little Tony & His Brothers
+Living Life
+Living Music
+Living Stilts
+Lizard Queen
+Lizhard
+Lleroy
+Lloyd Turner
+Lo-Fi Sucks!
+Lo Stato Sociale
+Locanda delle fate
+Loculo
+Locus Mortis
+Lodovico Ellena
+L'Officina della Camomilla
+Logan Dwight
+Logeion
+Logic of Denial
+Logical Terror
+Logos
+Loimann
+Loked
+Lomas
+L'Ombra della Sera
+London '77
+London Underground
+Loose Sutures
+LORØ
+L'Orage
+Lord Agheros
+Lord Elephant
+Lord of War
+Lord Vampyr|Alexander Lord Vampyr|Alex Lord Vampyr
+Lord Vampyr's Shadowsreign|Shadowsreign
+Lord Woland
+L'Ordre du Temple
+Loredana Bertè|Loredana Carmela Rosaria Bertè
+Loren
+Lorenzo Esposito Fornasari|LEF
+Lorenzo Feliciati
+Lorenzo Monni
+Lorenzo Pilat
+Lorenzo Riccardi
+LoreWeaveR
+Lorn
+L'Orso
+Los Angeles
+Los Fuocos
+Losers Come From Above
+Lost
+Lost In Emptiness
+Lost Reflection
+Lost Tales
+Lost Zone
+Lothlorien
+Lou Dalfin
+Lou seriol
+Loud Light
+Love Boat
+Love Forsaken
+Love the Ghost
+Love Trap
+Lovesick Duo
+Low-Fi
+Luca Bassanese
+Luca Crispino
+Luca Dirisio
+Luca Madonia
+Luca Mai|Luca Tommaso Mai
+Luca Sapio
+Luca Scherani
+Luca Stricagnoli
+Luca Zabbini
+Luce d'Inverno
+Lucia Miller|Erika Ardemagni
+Luciano Cilio
+Luciano Laurini
+Luciano Margorani
+Lucid Dream
+Lucifer Analog
+Luciferme
+Lucilla Galeazzi
+Lucio Fabbri
+Lucio Manca
+Lucky Bastardz
+Lucta
+Lucynine|Sergio Bertani
+Ludmila
+Luigi Grechi|Luigi De Gregori
+Luigi Scialdone
+Lule Kaine
+L.UL.U
+lumenmoritur
+Luminal
+Luna
+Lunaires
+Lunar Explosion
+Lunar Swamp
+Lunaris
+Lunarsea
+Lunocode
+Lunophone
+L'uovo di Colombo
+Lupi Gladius|Lvpi Gladivs
+Lush Rimbaud
+Lux Maesta
+LuZi
+LVTVM
+Lykaion
+Lys
+M!R!M
+Mæth Dæmon
+Maad
+Mab
+Macabro Genocidio
+Macchina pneumatica
+Machine Gun Kelly
+Macromarco
+Macroscream
+Mad Agony
+Mad Crayon
+Mad-Dog
+Mad Fellaz
+Mad Penguins
+Mad Puppet
+Madbones
+MadHour
+Madido Respiro
+MadMaze|Mad Maze
+Madrigali Magri
+Madrugada
+Madsword
+Madvice
+Maelstrom
+Maerormid
+Maetrika
+Magazine du Kakao
+Magellano
+Magia Nera
+Magilla Gorilla
+Magnetic Sound Machine
+Magnifiqat
+Magnitudo
+Magnolia
+Mahoney Warez Valley
+Mai Mai Mai|Toni Cutrone
+Maieutica
+Mainpain
+Maisie
+Maison Dieu
+Makhno
+Mal di Luna
+Malaavia
+Malamorte
+Malasangre
+Malauriu
+MalClango
+Malefic Mist
+Maleficarum
+Malesh
+Malfeitor
+Malfunk
+Maliant
+Malibran
+Malignance
+Malnàtt|The Malnàtt Collective
+Malombra
+Malvento
+Mambassa
+Mamma non piangere
+Mamuthones
+Management del dolore post-operatorio|Management
+Manam
+Mandillo
+Mangala Vallis
+MANI
+ManìnBlù
+Mannoia, Foresi & Co.
+Mano de Mono
+Manoloca & Massimo Vecchi
+Manovalanza
+Manthra Dei
+Mantra
+Manuel Agnelli|Manuel Angeli|Agnelli
+Manuel Tessarollo
+Manuscripts Don't Burn|Davide Tiso
+ManzOni
+Mao
+Mao e la Rivoluzione|Maoelarivoluzione
+Mappe nootiche
+Mara Redeghieri
+Marathon
+Marble House
+Marbre Noir
+Marcello Capra
+Marcello e il mio amico Tommaso
+Marcello Pieri
+Marcello Sirignano
+Marchesi Scamorza
+Marco Benevento|Dust
+Marco Bertoni
+Marco Bisi
+Marco Carena
+Marco Coti Zelati
+Marco De Angelis
+Marco Garau's Magic Opera|Magic Opera
+Marco Mattei
+Marco Mengoni
+Marco Parente
+Marco Ragni
+Marco Rovelli
+Marco Scrudato
+Marco Sfogli
+Marco Taggiasco
+Maria Antonietta|Letizia Cesarini
+Maria Devigili
+Maria Monti
+Marian Richero
+Mariangela|Mariangela Celeste Papaconstantinou|Mariangela Celeste
+Mariangela Demurtas
+Marie Byrd Land Band
+Marina Arcangeli
+Marino De Angeli
+Marino Marini ed il suo Quartetto|Marino Marini & His Quartet|Marino Marini e il suo Quartetto
+Mario Acquaviva
+Mario Barbaja
+Mario Cottarelli
+Mario Fasciano
+Mario Lavezzi|Bruno Mario Lavezzi
+Mario Migliardi
+Mario Monterosso
+Mario Panseri
+Mario Schilirò
+Mario Venuti
+Mariposa
+Markonee
+Marlugubre
+Marmaja
+Marnero
+Marsh Mallows
+Marshall
+Marsyas
+Marthe
+Martino De Cesare
+Martiria
+Martoriator
+Mary Mallon's
+Mary Newsletter
+Mary Was A Machine|MWAM
+Marygold
+Mary's Restless Dream
+MasCara
+Masche
+Maschere vuote
+Masnada
+Masoko
+Mass Media
+Massimo Altomare|m:A Fog
+Massimo Cotto
+Massimo Duronio
+Massimo Luca
+Massimo Mazzeo
+Massimo Morsello
+Massimo Priviero
+Massimo Riva
+Massimo Volume
+Massimo Zamboni|Massimiliano Zamboni
+Master Experience
+Mat 65
+MaterDea
+Materya
+Matra
+Matrioska|Matrioska la Buzz Band
+Matschedonia
+Matteo Bosi|Bosone
+Matteo Branciamore
+Matteo Costa
+Matteo De Angelis
+Matter
+Mattia Boone
+Mattia Coletti
+Mau Mau
+Maude
+Mauled
+Maurizio|Maurizio Arcieri
+Maurizio Bianchi|Maurizio Bianchi/M.B.|M.B.
+Maurizio Camardi|Camardi Maurizio
+Maurizio Di Tollo
+Maurizio Fabrizio
+Maurizio Guarini
+Maurizio Marsico
+Maurizio Opalio
+Maurizio Solieri
+Mauro Berchi
+Mauro Ermanno Giovanardi
+Mauro Lusini
+Mauro Pagani|Pagani|Maoro Pagani
+Mauro Repetto
+Maury e i Pronomi|Maury e i Promemoria|Aquael
+MAV
+Max|Massimiliano Dolcini|Max Dolcini
+Max Gazzè|Manx Gazzè|Massimiliano Gazzè
+Max Magagni
+Max Manfredi|Massimo Manfredi
+Max Marinaio
+Max Pezzali|Max Pezzali - 883|Massimo Pezzali
+Maya
+Maya Galattici
+Maya Mountains
+Maze of Sothoth
+McLaren
+Me for Rent
+Meathead
+Mechanical Butterfly
+Mechanical God Creation
+Medenera
+Median
+Mediera
+Mediterranea
+Medusa's Spite
+Medwegya
+Mefitic
+Meg|Maria Di Donna
+MEGA
+Megahera
+Meganoidi
+Megatherium
+Meifu
+Mek Na Ver
+Melancholia
+Mele Marce
+Melencolia Estatica
+Mellonta Tauta
+Melodicka Bros
+Melody Fall
+Melting Clock
+Memento Waltz
+Memoria Zero
+Memories of a Lost Soul
+Memory Lost
+Men of Lake
+Menestrelli Gonfi
+Menstruophagist
+Merciless Attack
+Merdonald's
+Merry Go Round|Storks
+Méséglise
+Mesmerico
+Mesmerising
+Mesmerize
+Messaggio 73
+Metadrive
+Metal Music Machine|Metal Music Machines
+Metalluminium
+Metalvox|Metal Vox
+Metamorfosi
+Metaphysics
+Metatrone
+Meteor Chasma
+Methedras
+Methodica
+Metide
+Metronhomme
+Mezz Gacano|Davide Mezzatesta
+MGZ|MGZ & Le Signore
+Mia Martini|Mimì Berté|Domenica Rita Adriana Bertè
+Miasmic Serum
+Michele Anelli
+Michele Bravi
+Michele Gazich
+Michele Guaitoli
+Michele Luppi
+Michele Tale Di Bella
+Microapocalypse
+Midgard
+Midian
+Midnight Lilacs
+Midnight Madness
+Midnight Sin
+Midwest
+Mike Francis|Michael Francis
+Mike Zaffa
+Milch
+Militia
+Militia Christi
+Mimmo Locasciulli|Mimmo Loscasciulli|Domenico Locasciulli
+Mincer
+Mind Drop
+Mind Key
+Mind/Knot
+Mind Snare|Mindsnare
+Mindfar
+Mindflower|Fabio Antonelli Ensemble
+Mindful of Pripyat
+Mindwarp
+Mine's Doom
+Minnie's|Minnie's Rape
+Minotauro
+Minstrel
+Minus Collettivo|Minus - Collettivo d'improvvisazione
+Minus Hero
+Mirage
+Mirageman
+Miranda Martino
+Miriam
+Mirko Pirozzi
+Mirrormaze
+Miscreance
+Misere Nobis
+Miss Violetta Beauregarde
+Missbit
+Missing Ink
+Mistheria
+Mistic Zippa
+Mistonocivo
+Misty Morning
+Mittageisen
+Miura
+Mivergogno
+Mixo|DJ Mixo Flash|DJ Mixo
+MkGuy
+M.N.S.
+Möbius Project
+Moby Dick
+Mocked Monkey
+M.O.D.
+Modà
+Modern Stars
+Mo.Do.
+Modus Delicti
+Moebius
+Mogador
+Mokadelic
+Moldig
+Moltheni
+Mombu
+Monaci del surf|I monaci del surf
+Mondaze
+Mondo BoBo
+Mondo Naif
+Mondocane
+Mondrian Oak
+Monjoie
+Monkey Business
+Monkey Punx
+Monolithic Elephant
+Monoscopes
+Montana
+Monte Kristo
+Montefeltro
+Monumentum
+Moogg
+Moonchild
+Moongarden
+Moonlight Circus
+Moonlight Comedy
+Moonlight Haze
+Moonlit
+Moonrise
+Moony|Monica Bragato
+Moorder
+Mope
+Moravagine
+Morbid Sacrifice
+Morbid Upheaval
+Morbo
+Morbus Grave
+Morcolac
+Morgan the Bard|Paolo Santolini
+Morgana
+Morgurth
+MoRkObOt
+Morlah
+Morning Spunk
+Moro & the Silent Revolution
+Morose
+Morreale
+Mörtaio
+M.O.R.T.H.
+Morticula Rex
+Mortifier
+Mortualia Nocturnum
+Mortuus Lunae
+Morwinyon
+Mosaico
+Mosche di Velluto Grigio
+Moseek
+Motel Connection
+Motel Transylvania|Motel Transilvania
+Motherstone
+Moto armonico
+Motor Angel
+Motorama
+Motozappa
+Motta|Francesco Motta
+Motus Tenebræ
+Mountain Hermit
+Mourn
+Mourn in Silence
+Mourning Mist
+Mourning Soul
+Move
+Movida
+Movie Star Junkies
+Movimento d'avanguardia ermetico
+Moving to Eliot
+Mr Bison
+Mr. Doctor
+Mr. Hygh
+Mr. Putiferio
+MU
+Muculords
+Muffasonic
+Muffx
+Mulu
+Munnizza
+MUON
+Murk
+Murple
+Mush
+Mushgoons
+Mushroom's Patience
+Musicanova|Musica Nova
+Muzak
+My Angel's Fist
+My Awesome Mixtape
+My Cat Is an Alien
+My Home on Trees
+My Home, Sinking
+My Own Prison
+My Quiet Place
+My Refuge
+My Sixth Shadow
+My Speaking Shoes
+My Will
+Myosotis
+Myriad Lights
+Mystic Majesty
+Mystical Fullmoon
+Mytho
+Nøemi Aurøra
+NAAT
+Nabat
+Nachzehrer
+Nâd
+Nada|Nada Malanima
+Nadiè
+Nadja
+Nadoieda
+Nadsat
+Naga
+Nahar
+Nairobi
+N.A.M.B.
+Nameless Crime
+Namter
+Napoli Centrale
+Narassa|Alessandro Brugnolini|Sandro Brugnolini
+Narcolexia
+Narrenschiff
+Nascita della sfera
+Naska|Diego Caterbecchi
+Nasty Tendency
+Nathalie|Nathalie Giannitrapani|Nathalie Beatrice Giannitrapani
+Nathan
+National Suicide
+Natrium
+Natron
+Naudiz
+Nautha
+Nave
+Nazgûl
+ND Law
+Near
+Nebrus
+Necro
+Necrolust
+Necromass
+Necromessiah
+Necromorbid
+Necromutilator
+Necropoli
+Necrosphere
+Nefarium
+Nefas
+Negacy
+Negro
+Neid
+Neil on Impression
+Neith
+Neko at Stella
+Nekromantik
+Nel Buio
+Nelcaso
+Neo
+Neon
+Neon Synthesis
+Neophobia
+Neoprimitivi
+Nepheles|Nattravn
+Neptune
+Neravendetta
+Nereis|Black Star
+Nero di Marte
+Nero Moderno
+Nero or the Fall of Rome
+NeroArgento|Alessio Nero Argento
+Nerocapra
+Nerorgasmo
+Nerve
+Neu Abdominaux Dangereux|Niù Abdominaux Dangereux|niù abdominaux dangereux - nad
+Neurasthenia
+NEVER
+Never Obey Again
+Neverdream
+New Candys
+New Dada|I New Dada|The New Dada
+New Goblin
+New Perigeo
+New Sūn|NewSūn
+Newdress
+News for Lulu
+N.Ex.U.S.
+NH3
+Nhorizon
+Niamh
+Nibiru
+Niccolò Bossini
+Niccolò Fabi
+NicE
+NichelOdeon
+Nicola Costa
+Nicola Pardini
+Nicolas Falcon
+Nicolò Carnesi
+Nicolò Fragile
+Nicosia & C "Industria Musicale"
+Nidi d'Arac
+Nigh/T\\mare|Giuseppe Sciretti
+Night Gaunt
+Night Moves|Nightmoves
+Nightland
+Nightmare Lodge
+Nightscape
+Nihili Locus|Nihil Locus
+Nikki
+Nimroad FC
+Nina Zilli|Maria Chiara Fraschetta
+Nineleven Jumpers
+Nivra
+N.N.
+N.N. All Stars
+No Choice
+No Forgiveness
+No More Fear
+No More Lies
+No Submission
+No Suicide
+No White Flag
+Noble Savage
+Nobody
+Nobraino
+Nocratai
+Noctifer
+Noctiflora
+Noctu
+Nocturna
+Nocturnal Convocation
+Nocturnal Degrade
+Node
+Nodo Gordiano
+NOFU
+Nofun
+NoGuRu
+NoHayBanda!
+Noircure
+Noise Trail Immersion
+NoiseNoiseNoise PN|Noise Noise Noise P.N.
+Non Newtonian Man
+Non voglio che Clara
+Nona Decima Morta
+Norhod
+Norma
+NORMAN
+Norsemen
+North by Northwest
+North East Ska Jazz Orchestra
+Northway
+Nostalgia
+Nostalgic Agony
+Not a Good Sign
+Not Me But Us
+Not Moving
+NotaBene
+Nothing Hill
+Nothing Important Happened Today
+Nott
+Notturna
+Notturno
+Notturno Concertante
+Noumenia
+Noumeno
+Nous
+Nova
+Nova Malá Strana
+Novaffair
+Novanta
+Novecento|Novocento
+Noveria
+Novgorod
+NoWhiteRag|No White Rag
+Nox Illunis
+N.T. Atomic System|New Trolls Atomic System|N.T.
+Nu NRG
+Nu-Shu
+Nubivagant
+Nuccia Bongiovanni
+Nuclear Aggressor
+Nuclear Simphony|Nuclear Symphony
+Nude
+Nudist
+Nuju
+null
+Nulla Iperreale|Orgasmo Negato
+Number H
+Number One Ensemble
+Number71|Massimino Number71|N71 Monobanda
+Numeri2|Numeri 2
+Numero6|Numero 6
+Nümph
+Nun
+Nuova Divisione
+Nuova era
+Nuova idea
+Nutimbre
+Nuvole di Paglia
+Nyx
+O
+Oaks
+Oakthrone
+Obake
+Oberon
+Obliterated
+Oblivio
+Obscene Revenge
+Obscura
+Obscura Monotonia Animae
+Obscura Qalma
+Obscure Devotion
+Obsidian Church
+Obsolete Theory
+Oceana
+OCELOT
+Octo Crura
+Odd Dimension
+Oddly Imploded
+Odessa
+Odissea
+ODR
+Odyssea
+Of New Trolls|UT Uno Tempore - L'anima prog dei New Trolls|UT New Trolls
+Ofeliadorme
+Officina F.lli Seravalle
+Offlaga Disco Pax|OfflagaDiscoPax
+Ogen
+OGM|Organismi Geneticamente Modificati
+Ogni Giorno
+Ogu Malu
+Ohuzaru
+OJM
+Okkultum Magnificentia|Occultum Magnificentia
+Olamot
+Old Rock City Orchestra
+Olden Geesla
+Olly|Olly Shandon|Olly Riva
+olneya
+Oloferne
+Ologram
+Oltretomba
+Omar Pedrini|Omar Edoardo Pedrini
+Ombraluce
+Omega Flare
+Omega Zero
+Omelet|Gli Omelet
+Omnia Malis Est
+Omnivore
+On a Bridge of Dust
+On Air
+ON-OFF
+ONDA
+One Day in Fukushima
+One Dimensional Man
+One dying wish
+One Eyed Cyclops
+One Fine Day
+One Starving Day
+Onferno
+Onicectomy
+Onioroshi
+Oniric
+Oniric project|Walter Bosello
+Oniromantic
+Onryō
+Ontborg
+Onyria
+Open Fire
+Opening Scenery
+Opez
+Ophicina
+Ophiocordyceps
+Opra Mediterranea
+Opus Avantra
+Opus Malefici
+Ora Nombro
+Orange 8
+Orange Blossom Jam
+ORBITA
+Orchestra Cantelli|Orchestra Guido Cantelli of Milan|Orchestra Guido Cantelli
+Orchestre Celesti
+Orcrist
+Ordalia
+Ordeal
+Order 1968
+Order ov Riven Cathedrals
+Ordo Equitum Solis|Ordo Eqvitvm Solis
+Oreyeon
+Orfanado
+Orfeo
+Organ
+Organic
+Orgg
+Orgiastic Pleasures
+Orgrel
+Orifice
+Ormai
+Ornaments
+Orrenda acciaieria
+Orthanc
+Ortro
+Osage Tribe
+Osaka Flu
+Osanna
+Oscar Prudente|Oscar
+Oscillazioni Alchemico Kreative|OAK|O.A.K. (Oscillazioni Alchemico Kreative)
+Oslo Tapes
+Ossario
+Ossi Duri
+Ossian|Ossian D'Ambrosio
+Ossimoro
+Osso
+Otakusuite
+Otehi
+Oteme|Osservatorio delle Terre Emerse
+Other Voices
+Ottavo Padiglione
+Otto 'P' Notri
+Ottobrenero
+Ottone Pesante
+OTUS
+Out of Coltrane
+Outerburst
+Outopsya
+Overcharge
+Overdrive
+Overload
+Overlord
+Oversight
+Overtures
+Overunit Machine
+OvO
+Ovskum
+Owls Over Oaks
+Oxhuitza
+Ozone Park
+(P)itch|Pitch
+P38
+Pachiderma
+Padre Alfonso Maria Parente
+Pain Before Dying
+Pain Injection
+Pale TV
+Paletti
+Palkosceniko al neon
+Panda Fight Club
+Pandaemonium
+Pandemonium Carnival
+Pandora
+Pane
+Pangea
+Panico
+Pankow
+Panna fredda
+Panoramics
+Panta
+Pantalassa
+Panther & C.
+Paolino Paperino Band
+Paolo "Apollo" Negri
+Paolo Baltaro
+Paolo Benvegnù|Paolo Benevegnù
+Paolo Cantù
+Paolo Ferrara
+Paolo Gerbella
+Paolo Martella
+Paolo Ricca
+Paolo Rustichelli
+Paolo Spaccamonti
+Paolo Spoladore
+Paolo Tofani
+Paradiso a basso prezzo
+Parafulmini
+Paràshar
+Parco Lambro
+Parhelion
+Partinico Rose
+Parts
+Pashmak
+Passiflora
+Passover
+Pastis
+Pater Nembrot
+Path of Sorrow
+Pathosray
+Patrick Samson|Sulaimi Khoury
+Patristic
+Patrizia Bulgari
+Paul Chain Experimental Information
+Paul Chain - The Improvisor
+Paul Chain Violet Theatre
+Pavic
+PAY
+PEEP
+Peggio Punx|Peggio Punk
+Pennies
+Pensiero Nomade
+Pentasia
+Pentesilea Road
+Penthagon
+Pepe Maina|Pepe
+Pepp1
+Peppe Voltarelli
+Peppino De Luca|Giuseppe De Luca|Nino de Luca
+Peppino di Capri & i suoi Rockers|Peppino di Capri e i suoi "Rockers"|Peppino di Capri ed i suoi Rockers
+Peppino Gagliardi
+Per Grazia Ricevuta|PGR
+Perdio
+Perfect View
+Perfidious
+Perfidy Biblical
+Periferia del mondo
+Perigeo
+Perigeo Special
+Periplo
+Permixtio
+Persiana Jones|Persiana Jones e le Tapparelle Maledette
+Perspectives of a Circle
+Perturbazione
+Peter Punk
+Peter Sellers & The Hollywood Party
+Petralana
+Petrina|Debora Petrina
+Petrol
+Petrolio
+Phaedra
+Phaenomena
+Phobonoid
+Phoenix Again
+Pholas Dactylus
+PHP Psycholiday Project|PHP|Psycholiday Project
+Piatcions
+Picchio dal Pozzo
+Pieralberto Valli
+Piergiorgio Corallo
+Pierluigi Castellano
+Piermaurizio
+Piero & I Cottonfields
+Piero Chianura
+Piero Ezio e Tino
+Piero Marras|Pietro Salis|Pieromarras
+Piero Pelù|Pietro Pelù
+Pierpaolo Bibbò
+Pierrot Lunaire
+Pietra Tonale
+Pietro Ballestrero
+Ping Pong|I Ping Pong
+Pink Sonic
+Pinktronix
+Pino Daniele|Giuseppe Daniele
+Pino Forastiere
+Piscia Korsakov
+Pit of Toxic Slime
+Pivio & Aldo De Scalzi|PADS|Piveo
+Plague Monks
+Plakkaggio|Plakkaggio HC
+Planet Funk|Planetfunk
+Planetarium
+Plasma Expander
+Plastic Palms
+Plasticdrop
+Plateau Sigma
+Platens
+Platonick Dive
+Playing the History
+Pleasure and Pain
+Plenilunio
+Plugs of Apocalypse
+Plurima Mundi
+Poison Garden
+Poisonfog
+Polaroid
+Politburo
+Polvere
+Ponte del Diavolo
+Poppy's Portrait
+Porcelain Raft
+Pornorebus
+Pornoriviste|Porno Riviste
+port-royal
+Porta d'Oro|Giacomo Stefanini
+PoST|Proud of Serving Tuna
+Posthuman Abomination
+Posto Blocco 19
+POSTVORTA
+Power Skins|Power Skin
+Power Symphony
+Powerdrive
+Powerillusi
+Prague
+Prehistoric Pigs
+Premarone
+Presence
+Presi per Caso
+Prima Linea|Primalinea SH
+Primitivum
+Primo Vespere
+Primordial Woods
+Prison of Mirrors
+Procession
+Prodigal Sons
+Product
+Profanal
+Pröfane Oath
+Profusion
+Progenesi
+Progenie Terrestre Pura
+Proiettili buoni
+Proloud
+Promenade
+Prometheo
+Propaganda
+Prophecy of Sound
+PropheXy
+Prophilax
+Prospective
+Protean Circus
+Proteo
+Proteus 911
+Protocollo C
+Proton Packs
+prototypeLAB
+Prowlers
+P.S.A.|Punk Sound Against
+Psico Galera
+Psicologi
+Psicosuono
+Psychedelic Witchcraft
+Psycho Praxis
+Psychocean
+Psychofagist
+PsycHolies
+Psychostasy
+Psychotomy
+Puffin On My Side
+Pulcino Pio|Poussin Piou
+Pulmanx
+Punk al Muro
+Punkreas
+Punx Crew
+Pure and White as Snow
+Purification
+Pursuing the End
+Put Pùrana
+Putrid Fever
+Putridity
+Pyra
+Qirsh
+Quanah Parker
+Quarto Vuoto
+Quartz
+Quasar Lux Symphoniæ
+Qube
+Quel che disse il tuono
+Quel giorno di uve rosse
+Quelli
+Quercia
+Quiet Flower
+Quintessenza
+Qvintessence
+R-11
+Røsenkreütz|Rosenkreutz
+Rabid
+Raccomandata con Ricevuta di Ritorno|La nuova Raccomandata con Ricevuta di Ritorno|R.R.R.
+Racket
+Radiance
+Radio Days
+Radiofiera
+Radura
+RAF Punk
+Raffaele Zagaria
+Ragdolls
+Raikinas
+Railroad
+Railway Humanoids
+Raimondo Violi
+Rain
+Rainbow Bridge
+Raintime
+RAJ
+Raminghi
+RAN
+Rancho Bizzarro|Rancho Bizarro
+Rancid X
+Randone
+Randy De Lucia|Giampietro De Lucia
+RanestRane
+Rangzen
+Rappresaglia
+Rapsodia
+Raptus
+Ras Algethi
+Rastroni
+Rats
+Raude
+Raven Legacy|Lord of Terror
+Raven Sad
+Ravenscry
+Ravenstorm
+Ravenword
+Ravine
+Raving Season
+Rawfoil
+Ray Daytona & Googoobombos|Ray Daytona and Googobombos|Ray Daytona and the Googoobombos
+Raza de Odio
+Razgate
+Razzapparte
+Re Dinamite
+Ready, Set, Fall!
+Real Miracolo
+Reale Accademia di Musica
+Reapers
+Reasons Behind
+Reazione
+Reazione Violenta
+Reborn|Rest in Pain
+Reckless
+Red Canzian
+Red Masquerade
+Red Mishima
+Red Moon Shaman
+Red Morris
+Red Sky|Leonardo Mozzato
+Red Stan
+Red Summer Tape
+Red Sun
+Red Sunset
+Red Worms' Farm
+Redesya
+Redox
+RedSka
+Redwest
+Reflex
+Regardless of Me
+REIG
+Rejekts
+Release the Blackness
+Remains in a View
+Renàra
+Renato Ornaghi
+Repulsione
+REQUIEM
+Requiem's Embrace
+ReRu
+Resilience
+Restless
+Resumed
+Resurrecturis
+Retarded
+Rev Rev Rev
+Rêverie
+Reversal Symmetry
+Reversed Chakra
+Revoltons
+Reza Rozim
+Rezophonic
+RFC
+Rhino
+Riccardo Romano|Maredelnord
+Riccardo Romano Land
+Riccardo Zappa
+Ricky Gianco|Ricky Sanna|Riki Sanna
+Ricochet
+Ricordi d'infanzia
+Riki Maiocchi
+Rinf
+Ringwraith
+Rinunci a Satana?
+Rio|I Rio
+Riot
+Rip Off
+Ripping Death
+Rise Above Dead
+Risen Atlantis
+Riserva Moac
+Riti occulti
+Ritmo Tribale
+River of Change
+Riviera
+Rivo Tano Vezzanico
+Rivolta dell'Odio|Rivolta Dell' Odio
+Robert Genco
+Robert of the Square
+Roberta Magnetti
+Roberto Ciotti
+Roberto Colombo
+Roberto Opalio
+Roberto Satti
+Roberto Tiranti
+Robi Zonca
+Roby Facchinetti|Camillo Ferdinando Facchinetti
+Rocco Minichiello
+Rocco Rosignoli
+Rockin'1000
+Rocky Roberts|Charles Roberts
+Rocky's Filj
+Rodolfo Maltese
+Rogo
+Rohmer
+Roma Amor
+Romano Musumarra|Romus
+Romantic Warriors
+Rome in Monochrome
+Ron|Rosalino Cellamare|Rosalino Giuseppe Paolo Cellamare
+Ronald and the Scarolas
+Ronin
+Rope
+Ropes Inside A Hole
+ROS
+Rosa Rubea
+Rosae Crucis|Rosae Crusis
+Rose Rovine e Amanti|Rose Rovine et Amanti|Rose Rovine & Amanti
+Roseluxx
+Rosemary's Baby
+Rosolina Mar
+Rostau
+R.O.T.
+Rotten Boi!s|Rotten Boils
+Rough
+rovere
+Rovina
+Royal Air Force|RAF
+RSU
+Rublood
+Rudi Mentali|Rudi Mentalli
+Rudy Rotta
+Ruggero de I Timidi|Andrea Sambucco
+Ruinthrone
+Ruja Karrera
+Rumatera
+Rumi
+Rumore Bianco
+Rumori di scena
+Run After To
+Runaway Totem
+Runes Order
+R.U.N.I.
+Running Stream
+RUPE
+Russian Dolls
+Ruxt
+S A R R A M|Valo|Sarram
+S&L
+S-Contro
+S91
+Sabotage
+Sabotaggio
+Sabrina Napoleone
+Sacka
+Sacradis
+Sacri Suoni
+Sacrilege
+Sad Minstrel
+Sailing to Nowhere
+Sailor Free
+Saint Just
+Saint Luka
+Saints Trade
+Sakahiter
+Salis|I Salis|Salis & Salis
+Salò
+Salomè Lego Playset
+Salvo Lazzara
+Samadhi
+Samsara
+Samuel|Samuel Umberto Romano
+Samuel Katarro
+Sanctis Gorham
+Sandro Giacobbe|Sandro Giacobe
+SantøSpirito|Santospirito
+Santarita Sakkascia|Santa Rita s'accascia|Santa Rita Sakkascia
+SANTI FRANCESI
+Santo Niente|Umberto Palazzo e il Santo niente
+Sara Squadrani
+Sarah Stride|Sarah Demagistri
+Sarastro Blake
+Saro Cosentino|Rosario Cosentino
+Sartana
+Sartori
+Satan 81
+Satan' Slaughter|Satan's Slaughter
+Satanika
+Satantango
+Sator
+Satori Junk
+SaturninE
+Saturno
+Satvrnia Tellvs
+Satyrus
+Savage
+Savage Circle
+Sawthis
+Sayst
+SBCR|Sir Bob Cornelius Rifo|Bob Rifo
+Scacciapensieri
+Scala Mercalli
+Scarlet and the Spooky Spiders
+Scarlet My Lady
+Scent Merci
+Scent of Darkness
+Sceptre
+Scheletro
+Schizo
+Scholars
+Schonwald
+Schwarzwald
+Sciacalli
+Scisma
+Scolopendra
+Scortilla
+Scosse Elettriche
+Scream 3 Days|Paulzeder
+Screaming Shadows
+Scum of Society
+Scuorn
+Sdang!
+Secchezza delle fauci
+Secret Rule
+Secret Sight
+Secret Tales
+Sect Mark
+Sedia
+Seditius
+Sedna
+Seed'n'Feed|Seed 'n' Feed
+Seizon
+Selaxon Lutberg
+Seldon
+Selena Moor
+Self Disgrace
+Selfishadows|Selfi shadows|Selfish Shadows
+['selvə]|selva
+Selvans
+Semiramis
+Sensations' Fix
+Sensitiva Immagine
+Sentence
+Senza Frontiere
+Senza sicura
+Senzabenza
+Sepiatone
+Sepolcro
+Septem
+Septycal Gorge
+Serenade
+Serenades
+Sergio Altamura
+SERPICO
+Sesso Violento
+Sesta Marconi
+Set Me Free
+Setak|Nicola Pomponi
+Setanera
+Sethlans
+Sethu|Marco De Lauri
+SETTIMANA MISTICA
+Settlefish
+Seven Dark Eyes
+Seven Gates
+Seven Horizons
+Seven Steps To Die
+Seventh Seal
+Severance
+Severed Garden
+Sex Willer
+Sexy Angels
+Sezione Frenante
+Sfaratthons
+Sfregio
+Sgorgo
+Shade of Echoes
+Shadows of Steel
+ShadowThrone
+Shamael
+Shame On Youth!
+Shampoo
+Shandon
+Shardana
+Shardens
+Sharks
+Sharks in Your Mouth
+She Said Destroy!
+She Spread Sorrow
+Sherpa
+Shine in Ash
+Shining Fury
+Shiny Black Anthem
+Shit Fucking Shit|ShitFuckingShit
+Shitty Life
+Shizune
+Shock Troopers
+Shockin' TV
+Shockproof|Shock Proof
+Shoki
+Shores of Null
+Shotgun Solution
+Showmen 2
+Shrieking Demons|Shrieking Corpses
+Si Non Sedes Is
+S.I.B.
+Sick N' Beautiful
+Sick Tamburo
+Sickening
+Sick's Agony
+Sideless
+Sidus Tenebrarum
+Siegfried
+Sigma
+Sigma Draconis
+Sign of the Jackal
+Signal to Noise
+Signum Draconis
+Silence Oath
+Silence Thereafter
+Silent Carnival|Marco Giambrone
+Silentium Noctis
+Silenzio
+Silvano Chimenti
+Silver Bullets
+Silver Horses
+Silver Key
+Silver Lake
+Silver Rocket
+Silverbones
+Silvered
+Silvio Dalla Valle
+Simon Desecrator
+Simon Dreams in Violet
+Simon Luca|Simonluca
+Simone Cogo
+Simone Di Maggio
+Simone Fiorletta
+Simone Sessa
+Simone Tomassini|Simone
+Simulacro
+Simus
+Sin of Redemption
+Sine frontera
+Sinfonico Honolulu
+Sinheresy
+Sinoath
+Sintesi del viaggio di Es
+Sipario Power Metal Act
+Sister Cristina
+Sistra
+Sithonia
+Six Minute War Madness
+Sixcircles
+Sixthclone
+Skalp
+Skanners
+Skaramanzia
+Skavesà
+Ske|Paolo Botta
+Skeletoon
+Skelters
+Skialykon
+Skizo
+Skoll|Federico Goglio
+Skruigners
+Skuld
+Skull Daze
+Skulld
+Skylark
+Sleap-e
+Sleeping Romance
+Sleeping Village
+slettorew
+Slivovitz
+Slogans
+Sloks
+Slow Order
+Slowmantra
+Slowmotion Apocalypse|Slow Motion Apocalypse
+Slowtorch
+Sludder
+Slug Gore
+SLUGG
+Slugs
+Slumberwood
+Small Jackets|The Smalljackets|The Small Jackets
+Small Thing
+Smart Cops
+Smash Hits
+Smash Stereo
+Smodati
+Smokey Fingers
+Snakeoil
+SNC
+Snovonne
+So Does Your Mother
+Sofia Brunetta
+Sofisticator
+Soft Scent
+Sokrovenno
+Solar Mantra
+Solarys
+Solautumn
+Solid Vision
+Solisia
+Solitude Project
+Solitvdo
+Solo4
+Solrize
+Sonic Demon
+Sonic Jesus
+Sonic Transistor
+Sonic Wolves
+Sonicatomic
+Sonohra
+Sonum
+Soon
+Sophya Baccini
+Sorry, Heels
+SOS Save Our Souls
+Sottocultura
+Sottopressione
+sottovoce
+Soul Doubt
+Soul Grind
+Soul of Salem
+Soul of Steel
+Soul of the Cave
+Soul Rape
+Soul S Chains
+Soul Secret
+Soul Seller
+Soul Takers
+SoulenginE
+Souls of Diotima
+Soulstorm
+Sound of Soul
+Sound Storm
+SoundKiller
+South Sardinian Scum
+Southell
+S.P.A.|Stars Poked Away
+Spaccastronzi
+Space Cadets
+Space Paranoids
+Sparkle in Grey
+Spasticus
+Speed Stroke
+SpellBlast
+Spellcraft
+Spells of Misery
+Spettri
+Spidkilz
+Spiller|Cristiano Spiller|DJ Spiller
+Spineflesh
+SpinRockets
+Spiral69|Spiral 69
+Spirale
+Spire
+Spiritual Bats
+Spiritual Deception
+Spiritual Front|[Italy] - Spiritual Front
+Spirogi Circus
+Spirosfera
+Spite Extreme Wing
+Spiteful
+Spitfire MkIII|Spitfire
+Splattergoat
+Splatterpink
+Spleen
+Sposa in Alto Mare
+Squadra Omega
+Squallor
+Squartet
+SS-20
+St. Tropez
+Stadio|Gli Stadio
+Stag
+Stain the Canvas
+Stalag 17
+Stamina
+Standarte
+Standing Still
+Starbynary
+Stardom
+Starfuckers
+Stargate
+Starspawn of Cthulhu
+Starvation
+Starving Pets
+Static Movement
+Stato Dassedio
+Stato di polizia|S.D.P.
+Staurophagia
+Stave the Grave
+Stazione Suicida
+Stearica
+Steel Raiser
+Steel Seal
+Steeo
+Stefano Agnini
+Stefano Panunzi
+Stefano Rosso
+Stefano Testa
+Stefano Torossi
+Stegosauro
+Stella Diana|Stelladiana
+Stench of Profit
+Steno|Stefano Cimato
+Sterbenzeit
+Steve Piccolo's Domestic Exile
+Steve Rogers Band
+Steve Saluto
+Steve Sylvester
+Steve Vawamas
+Stevie Anders
+Stigma
+Stigmathe
+Stigmhate
+Stiliti
+Still-Life
+Still Not Monday
+Stillnes
+Stillness
+Stolen Mirror
+Stoned Monkey
+Stöner Kebab
+Stonewood
+Storm Cry
+Storm Seeker
+Stormcrow
+Stormfrost
+Stormo|Storm{O}
+StormWolf
+Story Of Jade
+STR8
+Stradaperta
+Stramonio
+Strana Officina
+Stranafonia
+Strange Corner|Strangecorner
+Strange Kind of Women|SKOW
+Stranger in My Town
+Stranger Vision
+Stratwarming
+Strebla
+STRECH|Emanuele Cuccagna
+Street Clerks
+Strega
+Strength Approach|Strenght Approach
+Stribog
+Strider
+Strigiform
+Strike
+String Theory
+stroszek|strozek
+Stunde Null
+Stupor Mundi
+Sturmkaiser
+Subhuman
+Subhuman Hordes
+Subliminal Crusher
+Subliminal Fear
+Submarine Silence
+Subsonic Lab
+Subtilior
+Succo Marcio
+Sudden Death
+Sugarfree|Sugar Free
+Suicidal Causticity
+Suicide Emotions
+Sulphuria
+Sultan Bathery
+Suma
+Sumera
+SUMMIT
+Summoner
+Sun of the Suns
+Sunpocrisy
+Sunscape
+SupaSonic Fuzz
+Super B
+Super Fat Ginger Cat
+Super Trutux
+Supercanifradiciadespiaredosi
+Superhorror|Super Horror Fuck
+Superior Rage
+Superjack|Super Jack
+Supernaughty
+Supervulkan
+Surfer Joe|Lorenzo Valdambrini
+Surge Assault
+Surgical Beat Bros
+Surprize
+Sushi River
+Sutuana
+SuuM
+Svertexx
+Svlfvr
+Svnth|Seventh Genocide
+Svordom
+Sweet Oblivion
+Swörn
+Sycamore Age
+Syderal Overdrive
+SYK
+Symbiosi
+Symmetry
+Syndéresi
+Syndone
+Syne
+Synful Ira
+Synthphonia Suprema
+Sytry
+T-Error Machinez
+T3CHN0PH0B1A|Technophobia
+Tab_ularasa
+Take for Run
+Tal neunder
+Talaqat
+Tale Cue
+Tales and Legends
+Talk to Her
+Tal'set
+Talv
+Tam Quam Tabula Rasa
+Tampax
+Tamtando
+Tan Zero
+Tananai|Alberto Cotta Ramusino
+Tangerine Stoned
+Tanks and Tears
+Tanz
+Tanz Akademie
+Taproban
+Taras Bul'ba
+Tarchon Fist
+Tarot
+Tasaday|Die Form & Nulla Iperreale
+Tasters|Taster's Choice
+Taur-im-Duinath
+Taured
+Taxi
+Tazebao
+Tazenda
+Tear Me Down
+Tears of a Forgotten Life
+Tears of Fury|Ivan Moser
+Tears of Othila
+Tecnosospiri
+Teenage Bubblegums
+Tellaro
+tellKujira
+Tempi Duri
+Temple of Deimos
+Temple of Dust
+Tempo Zero
+Temptress
+Tendachënt
+Tenebra
+Tenebra Arcana
+Tenebrae
+Tenebrae in Perpetuum
+Tenebro
+TenMidnight
+Teodasia
+TeoGratias
+Terebra
+Teresa De Sio
+Terminal Serious
+Terrorfront
+Tesla Shamans
+Teste Sciroppate
+Tethra
+Tetramorphe Impure
+Tetro Pugnale
+TETSUO
+Teuta
+Teverts
+Tex Band
+Textbook of Modern Karate|Maldoror|Thee Maldoror Kollective
+Tezza F
+Thæia|Theia
+Thaclthi
+Thanatos
+That Was Yesterday
+That's All Folks
+The 7th Guild
+The Academy|TACDMY
+The Afterglow
+The Ajax
+The Ancient Veil
+The Ancient War
+The Ancients|The Anciens
+The Art of Seppuku
+The Atomic Bees
+The Autumn Leaves Fall In
+The Avalanche Diaries
+The Badge
+The Balmung
+The Banditi
+The Bastard Sons of Dioniso
+The Bel Am|Bel Am
+The Bigoz Quartet|Bigots
+The Birdmen of Alkatraz
+The Black
+The Black Enigma
+The Black Flamingo
+The Black Legacy
+The Black Veils
+The Blackmen
+The Bloodline
+The Bloody Beetroots|Bloody Beetroots|Bob Rifo
+The Blues Against Youth
+The Blues Right Off
+The Bluesmen
+The Bone Machine
+The Boppin' Kids
+The Brokendolls
+The Brothers
+The Bumpers
+The Burning Dogma
+The Candies
+The Carnival of Fools
+The Chasing Monster
+The Chronics
+The Chronomaster Project
+The Cinema Show
+The Clamps
+The Class War
+The Clearing Path
+The Cleopatras
+The Connie Capri Organ Chamber Orchestra
+The Crimson Ghost
+The Critical Failure
+The Crooks
+The Cyon Project
+The Dead Flowers Graves
+The Deadwalk!
+The Death of Anna Karina
+The Designs
+The Devils
+The Dogma|Dogma
+The Drunk Butchers
+The Edge of Water
+The Electric Diorama
+The End at the Beginning
+The Enthused
+The Far Side
+The Farters
+The Fellowship
+The Fifth Season
+The Fiftyniners
+The Fire
+The Five Faces
+The Flippers|I Flippers|I Flipper
+The Former Life
+The Forty Days
+The Gang|Gang
+The Gentlemen's Agreement
+The Ghibertins
+The Glad Husbands
+The Gliding Clerks
+The Gluts
+The Great Escape
+The Greatfire|Greatifire|The Greatfire of Rome
+The Green Bengala
+The Green Children
+The Green Man
+The Green Sound
+The Groovers
+The Guestz
+The Gulp|thegulp
+The Haters
+The Haunting Green
+The Head Stops
+The Headless Ghost
+The Hormonauts
+The Hutchinson
+The Ikan Method
+The Incredulous Eyes
+The Jains
+The Juliet Massacre
+The June
+The Ladders
+The Lancasters
+The Last Confidence
+The Last Hour
+The Leeches
+The LoveCrave|The Love Crave
+The Lu Silver String Band
+The Magik Way
+The Manges
+The Mantra ATSMM
+The Midnight Kings
+The Miles Apart
+The Miracle
+The Mojomatics|Mojomatics
+The Moonquakes
+The Moor
+The Mothman Curse
+The Mugshots
+The National Orchestra of the United Kingdom of Goats
+The Natural Mystic
+The New Story
+The Night Watch
+The Nightly Disease
+The Niro
+The Nomad
+The Nothing
+The Odeja
+The Offenders
+The Old Mill Free Ensemble
+The Oneira
+The Ophelia's Revenge
+The Orange Man Theory
+The Ossuary
+The Others
+The Outrage
+The Outsider
+The Peawees
+The Phoenix
+The Pilgrim
+The Pleasure Machine|Macchina del piacere|Pleasure Machine
+The Popsters
+The Pornography
+The Providence
+The Prowlers
+The Psycheground Group
+The Quincey
+The Rambo
+The Real Swinger
+The Record's
+The RedZen
+The Rippers
+The Rocker
+The Rock'n'roll Kamikazes
+The Rogers|I Rogers|Rogers
+The Rokes|I Rokes
+The Rome Pro(G)ject|The Rome Progject|The Rome Project
+The Rumpled
+The Sade
+The Same Old Shoes
+The Scrabbles
+The Second Coming
+The Secret
+The Seeker
+The Selfish Cales
+The Shadow of a Doubt
+The Shipwreck Bag Show
+The Shiver
+The Showmen
+The Sick Rose
+The Silverblack
+The Singer Is Dead
+The Six Lions
+The Skulls
+The Slowmovies
+The Snakes
+The Snipers
+The Snouters
+The Spiritual Bat
+The Spoiled
+The Starliters|Howlin' Lou & The Starliters
+The Stilt House Civilization
+The Stompcrash
+The Stone Garden
+The Stone Seeds
+The Stranded
+The Strange Flowers
+The Stryd
+The Styles
+The Sun of Weakness
+The Sundering
+The Tapes
+The Transisters
+The True Endless|Endless
+The Tunas
+The Twinkles
+The Unborn
+The Unchaining
+The Undergrave Experience
+The Underground Set
+The Vanished People
+The Vendetta
+The Vickers
+The Wavers
+The Whirlings
+The Winstons
+The Wisdoom
+The Woody Peakers
+The Wops
+The Wreck Up
+The Wrestlers
+The X
+The Yleclipse
+The Zen Circus|Zen Circus
+The Zint Group
+Theatre
+Thecodontion
+Thedus
+Thee Asstemians
+Thee Oops
+Thee S.T.P.|The STP
+Thegiornalisti
+theicon
+Thëm
+Therabaqud Leic
+There Will Be Blood
+Theta
+They Die
+They Play Led Zeppelin
+Thin Ice
+This Age
+This Eternal Decay
+This Makes Us Human
+This Side Up
+This Void Inside
+thisGrey hates the sun
+Thomas Doc
+Thomas Greenwood
+Thousand Oaks
+Thrangh
+Thrash Bombz
+Three Eyes Left
+Three in One Gentleman Suit
+Three Monks
+ThreeLakes
+threestepstotheocean|Three Steps to the Ocean
+Throne
+Throne of Flesh
+Throne of Molok
+Throned
+Through Your Silence
+Thuban
+Thulsa Doom
+Thunderstorm
+Thuscia
+Thy Nature
+Thy Winter Kingdom
+Tiger! Shit! Tiger! Tiger!
+Tiki Hangover
+Tilion
+Time Machine
+Timebomb
+Timeout
+Timesword
+Timoria
+Tinder Youth
+TIR
+Tiratura Limitata
+Tiresia Raptus
+Tiromancino|Tiro Mancino|Tiromancyno
+titane
+Tito Schipa, Jr.
+Tiziana Felle
+TNR
+TNT
+To Die on Ice
+To Kill
+TOD
+Todo Modo
+Tol Morwen
+Tolo Marton
+Tom Maintain's Trip
+Tombal
+Tombstone Highway
+Tommy Talamanca
+Tommy Vitaly
+Tomografia Assiale Computerizzata|TAC
+Tomorr
+Tomydeepestego
+Tonight We Stand
+Tonio Scatigna e la Gatta da Pelare
+Tons
+Tonto
+Tony Binarelli|Antonio Binarelli
+Tony Carnevale
+Tony Currenti|Anthony Currenti
+Tony Pagliuca
+Tony Tears
+Tony Verde
+Too Distant Moans
+Tool Silence
+Top Left Corner
+Torment
+Tormental
+Torpedo
+Tossic
+Tot Licht
+Total Death
+Totalitarian
+Totenwagen
+Tothem
+Tough
+TourdeForce
+Towards Atlantis Lights
+Tower
+Trabant
+Trade Unions
+Tragodia|Tragødia
+Trama
+Trans Europa Express
+Transgender
+Transgenico Caos Punx
+Traum Cherry
+Traumatic
+Treehorn
+Trees
+Trenincorsa
+Treves Blues Band
+Trewa
+Triade
+Tribraco
+Trifixion
+Trimad
+Trip Hill|Fabrizio Cecchi
+Tritons
+Tritop
+Trombe di Falloppio
+Tropic Santos
+Truzzi Broders
+TSO
+Tsubo
+Tubi Lungimiranti
+Tugs
+Tulpa
+Tumulus Anmatus
+Tuna de Tierra
+Tundra
+Turbo Rexx
+TURBOBOBCAT
+Turbomatt
+Turilli / Lione Rhapsody
+Turn
+Tusken Raiders
+TV Lumière
+Twenty Four Hours
+Twinspirits
+Twoas4
+Tying Tiffany|Tiff Lion
+Tymbro
+Tyrannizer Örder
+Tystnaden
+Tytus
+Tzoku
+Uart Punk
+Ubi Maior
+U.D.S.
+Udus
+Ufo piemontesi
+Ugo Busoni
+Ul Mik Longobardeath|Longobardeth
+Ulcera
+Ultima Frontiera
+Ultima spiaggia
+Ultimo Attuale Corpo Sonoro
+Ultra-Violence
+Ultracombo
+ultrasaturated
+Ultraviolet Makes Me Sick|Ultraviolet make me sick
+Ultravixen
+Umberto Maria Giardini
+Umberto Marzotto
+Umberto Napolitano|Umberto
+Umbra Noctis
+Umigliazione
+Una stagione all'Inferno
+Unalei
+Unantastbar
+Unbirth
+Uncle Bard & The Dirty Bastards
+Uncle Faust
+Uncode Duello
+Uncreation
+Unctoris
+Undead Creep
+Under
+Under Siege
+Underage
+Underdogs
+Underground Life
+Undertakers
+Unicorn
+Uniko Neurone
+Unimother 27
+Uniplux
+Unison Theory
+Unit
+Universal Totem Orchestra
+UNNAMEDS
+Uno
+Unreal City
+Unreal Terror
+UNS
+Unusual Architecture
+Unwise
+Uomoman
+Upper Jaw Mask
+Upset Noise
+Upside
+Upupayāma|Alessio Ferrari
+Upward
+Uragano
+Urania
+Uranium USSR 1972
+Urban Sprawl
+Urbanfunk
+Urluk
+Urna
+Urnaa
+Ursus' Escape
+Useless Boys
+Üstmamò
+Utopia
+Valar Morghulis
+Valas|Skyward
+Valentina Dorme
+Valeria Mongardini|Loredana Mongardini
+Valeria Visconti
+Valerian Swing
+Valerio Di Maggio
+Valerio Lundini
+Valerio Scanu
+Valgrind
+Valkiria
+Vallanzaska
+VallorcH
+Valvola
+Vampyriia
+Vanadium
+Vanderlust
+Vanessa Van Basten
+Vanexa
+Vanni Scopa|Vanni Landi
+Vantage
+Vardan
+Varego
+Vasa Kumora
+Vashna
+Vast
+Vatican-City Syndrome
+(V.E.G.A.)
+Vegetable Men
+Veiled Moon
+Veins|Vein
+Velvet
+Velvet Vega
+VEMM
+Venegoni & Co
+Veneror
+Ventura Petrosino
+Venus Tebla
+Veracrash
+Verano's Dogs
+Verde Bianco Rosso|VBR
+Verdena
+Verganti
+Verlaine
+Verme
+Vernice
+Verse, Chorus, Inferno.|VCI
+Vertebra Atlantis
+VeryShortShorts
+Vescera
+VESPRO
+VESTA
+Veuve
+Vexed
+Vexevoid
+Vexillum
+Vexovoid
+Via del Blues
+Via Dolorosa
+Viale Carlo Perso
+Viboras
+Vic Vergeat|Vittorio Vergeat|Vic Vea
+Vicolo Margana
+Victrola
+Vida Muerta
+Vidharr
+Vidi Aquam
+Vidocq
+Vieux Carré
+VII Arcano
+VIII Strada
+Вий (Vij)
+Vik|Vik 20
+Vilemass
+Vince Tempera|Vincenzo Tempera
+Vincenzo Silvano
+Vintage Violence
+Vinterblot
+Viola
+Violence Of The Sun
+Violenti Lune Elettriche
+Violet Blend
+Violet Eves
+Violet Tears
+Violet Temple
+VIRDEM|Julian Adam Burdzyński|26/38
+Virginiana Miller
+Virial
+Viridanse
+Viscera///
+Vision Deprived
+Vision of God
+Vision of Lisetta Walkers
+Visionoir
+Visthia
+Vitrectomy
+Vittorio De Scalzi
+Vittorio Nistri
+Vivere Merda
+Vivisexzione
+Vladimir
+Voices
+Voices of Decay
+V.O.I.D.
+Void Generator
+Void of Silence
+Void of Sleep
+Voina|Voina Hen
+Voland
+Vollmond
+Volturian
+Vomit the Soul
+vonneumann
+Voodoo Child
+Voodoo Highway
+Voodoo Hill
+Voolgarizm
+Votto
+Vox Populi
+Vu Meters
+Vultur
+Vultures Vengeance
+Vulvectomy
+Vuoti a Rendere
+Vurtula
+VVITCH
+Waines
+Wake up in the cosmos
+Wakinyan
+Waldläufer
+Walhalla
+Walk in Darkness
+Walkyrya
+Walter Foini
+Walter Martino
+Walter Rizzati
+Wandering Vagrant
+Warchild
+Warcoe
+Wardogs
+Warhead
+Warmblood
+Warmonger
+Warnungstraum
+Warpath
+Wasei|Wasei! Hey! Go!
+Wasteland
+Watcher Of The Trees|Dario Marconcini
+Water Circle
+WaterCrisis
+Watershape
+Waves In Autumn
+Waxwolf
+W.A.Y.P.
+We are Waves
+We As A Company
+We Melt Chocolate
+We Promise to Betray
+Weimar Gesang
+Weird.
+Weird Bloom
+Well Planned Attack
+Wellow
+Weltschmerz
+Whales and Aurora
+Wheels of Fire
+When the Clouds
+Whiskey Ritual|Whisky Ritual
+Whispers of Fate
+White Pulp
+White Room
+White Thunder
+Why Everyone Left|WEL
+Why Not Loser
+Wicked Minds|Wicked Mind
+Wiking1940
+Wild Roses
+Wild Steel
+Will 'o' Wisp
+Willy Wonkas
+Wilson Project
+W.I.N.D.
+Winds of Funeral
+Wine Guardian
+Winter Dust
+Winter Light
+Winter Severity Index
+Winterage
+Winterbreed
+Winternius
+Wintryfrost
+Wish
+Witche's Brew
+Witches' Rune
+Witchsnake
+Witchwood
+With Love
+Wizard Master
+Wojtek
+Wolfango
+Wolfsinger
+Wonderland
+Woodwall
+Woptime|Wop Time
+Wotan
+Wounded Knee
+WOW
+WOWS|The WOWS
+Wretched
+Wrong Boys
+Wu Ming Contingent
+Wuuthrad
+Wyatt Earp
+Wyvern
+X-Marillas
+X-Mary
+X Rated
+X-State Ride
+xDestroy Babylonx|Destroy Babylon
+XelaM
+Xenomorphic Contamination
+Xenos A.D.|Xenos
+Xeper
+xinstinctivex
+XNO
+Xpus
+Xternals
+Xtoy
+Æxylium
+Yass-Waddah
+Ymallah
+Ymir
+Yo Yo Mundi
+YOGYETY
+You, Nothing.
+YOUAREHERE|YAH
+Youngang
+Your Hero
+Youth
+Yrsillar
+Yu Kung
+Yūgen
+Yukai Jack
+Yuppie Flu
+Yves Tumor
+Zørn|Zorn
+Zaal
+zagara
+ZAQ
+Zauber
+Zebra
+zeedfilippo
+Zeit
+Zeitmaschine
+Zen
+Zerothehero|Carlo Barreca|Zero the hero
+Zess
+Zeus!
+Zibba e Almalibre
+Zio Crocifisso
+Zippo
+Zita Ensemble
+Zoe Delle Stelle
+Zolfo
+Zolle
+Zora
+Zuffanti and ZBand

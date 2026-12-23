@@ -1,0 +1,140 @@
+prompt: Name a song by the Smiths.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+This Charming Man|This Charming Man (Manchester)|This Charming Man (London)|This Charming Man (New York)|The Charming Man|This Charming Man (Instr.)|This Charming Man (John Peel)|This Charming Man (Luis Leon Bootleg)
+There Is a Light That Never Goes Out|There's a Light That Never Goes Out
+Bigmouth Strikes Again|Bigmouth Strikes Again (The Old Grey Whistle Test 20.05.86)|Big Mouth Strikes Again|Bigmouth Strikes Again (The Old Grey Whistle Test 20.05.86, source 2)
+Heaven Knows I'm Miserable Now|Heaven Knows I'm a Miserable Now|Heavn Knows I'm Miserable Now
+How Soon Is Now?|How Soon Is Now? (The Smiths)
+[2]
+Hand in Glove|Hand in Glove (encore)
+Panic|Panic (The Smiths)
+The Boy With the Thorn in His Side|The Boy With a Thorn in His Side|Boy With the Thorn in His Side|The Box With the Thorn in His Side|The Boy With the Thorn on His Side
+Shakespeare's Sister|Shakespear's Sister|Shakespeare Sister|Sheakespeare's Sister
+Miserable Lie
+That Joke Isn't Funny Anymore|That Joke Isn't Funny Any More|The Joke Isn't Funny Anymore
+Still Ill
+Handsome Devil|Hansome Devil
+The Queen Is Dead|The Queen Is Dead (Instr.)
+Reel Around the Fountain
+Ask
+You've Got Everything Now|You're Got Everything Now|You've Got Everything Now (cuts into)|You've Got Eveything Now
+What Difference Does it Make?|What Different Does It Make?|What a Difference Does It Make
+I Don't Owe You Anything
+Shoplifters of the World Unite|Shoplifters of the World Unite (Instr.)
+These Things Take Time|These Thing Take Time|The Things Take Time
+Barbarism Begins at Home
+Meat Is Murder|Meat Is Muder
+[3]
+Pretty Girls Make Graves|Pretty Girl Make Graves|Pretty Girls Make Graves (Troy Tate)|Pretty Girls Make Graves (false start)|Pretty Girls Makes Graves
+Stretch Out and Wait|Strech Out and Wait
+This Night Has Opened My Eyes|The Night Has Opened My Eyes|This Night Has Opend My Eyes
+Nowhere Fast|Nowhere East
+Wonderful Woman|Wonderfull Woman|Wonderful Woman (Jensen session 4.7.83) (Source 2)
+I Want The One I Can't Have
+Accept Yourself|Accept Yourself (Troy Tate)
+William, It Was Really Nothing
+Sheila Take a Bow
+Cemetry Gates|Cemetery Gates|Cemetary Gates
+I Know It's Over
+Rusholme Ruffians|Rushmole Ruffians
+What She Said
+Girlfriend In a Coma|Girlfriend in a Coma (The Smiths)
+Some Girls Are Bigger Than Others|Some Girls Are Bigger Than Others (Instr.)
+Is It Really So Strange?|Is It Really So Strainge|Is It Really Strange
+Sweet and Tender Hooligan
+Frankly, Mr. Shankly|Frankly Mr Shankley|Frankly Mr Shantly
+London
+The Hand That Rocks the Cradle|Hand That Rocks the Cradle (Decibel Studios)|Hand That Rocks the Cradle|The Hand That Rocks the Cradle (Troy Tate)
+Girl Afraid
+Vicar in a Tutu|Vicar in a Tu-Tu|Vicar in a Tutu (The Old Grey Whistle Test 20.05.86)
+Never Had No One Ever|Never Had No Over Ever
+The Headmaster Ritual|Headmaster Ritual
+Money Changes Everything
+Suffer Little Children|Suffer Little Children (Decibel Studios)|Suffer Little Children (laughter)|Suffer Little Children (names)
+Back to the Old House
+The Draize Train
+Half a Person
+Stop Me If You Think You've Heard This One Before
+Asleep
+What's the World
+Please, Please, Please Let Me Get What I Want
+Rubber Ring
+I Keep Mine Hidden
+Paint a Vulgar Picture
+Unloveable
+Last Night I Dreamt That Somebody Loved Me
+What Do You See in Him?
+Death of a Disco Dancer|Death of a Disco Dance
+Heavy Track
+Work Is a Four Letter Word|Work Is a Four
+I Misses You
+I Started Something I Couldn't Finish
+Purple Haze|Purlple Haze
+[5]
+Jeane|Jeanne|Jeanie
+[4]
+18th May 1985 Paseo de Camoens Madrid, Spain
+4th May 1984 Rockpalast Markthalle Hamburg Germany
+7th Dec 1983 Assembly Rooms Derby UK
+A Rush and a Push and the Land Is Ours
+Accept Yourself #1
+Accept Yourself #2
+Alternative Classics
+Beautiful Creature|Beautiful Creatures
+Classic for You
+Death at One's Elbow
+Diner For Sale
+Every Day
+Frankly Mister Shankly
+Frankly Mr Shankly #1
+Frankly Mr Shankly #2
+Girl Don't Come
+Golden Lights
+Groovy Kind of Love
+Headmasters Ritual|The Headmaster's Ritual
+I Want a Boy for My Birthday
+I Won't Share You
+I'll Never Make That Mistake Again
+Instrumental
+It It Really So Strange?
+March of the Capulets
+Misses You
+Montagues and Capulets
+Oscillate Wildly
+Reel Around the Fountain #1
+Reel Around the Fountain #2
+Rock and Roll, Part 2
+Rock 'n' Roll, Part Two|Rock n'Roll, Part Two
+Rosholme Warriors
+Rubber Ring-Asleep
+Rubber Ring. What She Said - Rubber Ring
+Shoplifters of the World
+Still III
+Stop Me
+Stop Me If You've Heard This One Before
+The Cowbell-Click Track
+The Crack on the Head (Barbarism Begins at Home)|The Crack on the Head
+The Gold Smith Mix
+The Hand That Rocks
+The Smiths
+There Is a Light
+These Things
+Unhappy Birthday
+Unknown
+Unloveable #1
+Unloveable #2
+Untitled One
+Untitled Two
+Well I Wonder
+What Difference Does It Make #1
+What Difference Does It Make #2
+What She Said Rubber Ring
+William It Was Nothing
+Winderfull Woman
+Wire
+You Just Haven't Earned It Yet, Baby|You Just Haven't Earned It Yet Baby (re-pitched)
+You've Got Everything

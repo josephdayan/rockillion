@@ -1,0 +1,764 @@
+prompt: Name a song by Thin Lizzy, Rainbow or Whitesnake.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+The Boys Are Back in Town|Boys Are Back in Town|The Boys Are Back in Town (cuts out)|The Boys Are Back in Town (to kill you)
+Here I Go Again
+Is This Love
+Jailbreak|Jail Break
+Whiskey in the Jar|Whisky in the Jar|Whiskey in a Jar|Whiskey in the Jar (TOTP 1.2.73)
+Man on the Silver Mountain
+Stargazer
+Since You Been Gone|Since You've Been Gone
+[2]
+Fool for Your Loving|Fool for Your Lovin'|Foll for Your Loving
+Ain't No Love in the Heart of the City
+Still of the Night|Still of the Night (Music video)
+Love Ain't No Stranger|Love Ainʼt No Stranger|Love Ain't No Stranger (starkers in Tokyo)
+Still in Love With You
+Cowboy Song|The Cowboy Song|Cowboy Song (Derby Blues)
+Give Me All Your Love|Gimme All Your Love
+Slow an' Easy|Slow & Easy
+Rosalie|Rosalie (Cowgirl's Song)|Rosalie (Incl. Whiskey In The Jar & Dancing In The Moonlight)
+The Rocker|Rocker|The Rocker (different lyrics)|The Rocket
+Guilty of Love
+Don't Believe a Word
+Suicide|Suicide (gtr Needles And Pins Jam)
+Kill the King
+Waiting for an Alibi|Waiting for Alibi|Waiting for an Alibi (Extra Verse)|Waitin for an Alibi|Waiting for a Alibi|Waiting on an Alibi
+Slide It In
+Sarah
+Cold Sweat|Cold Sweet
+Catch the Rainbow
+Baby Drives Me Crazy|Baby Drive Me Crazy
+All Night Long
+It's Only Money
+The Deeper the Love|Deeper the Love
+Killer on the Loose
+[3]
+Crying in the Rain|Crying In The Rain (Inc. Soldier Of Fortune)|Crying in the Rain (Inc. Drum Solo)|Crying in the Rain (music video)
+Now You're Gone|Now You're Gone (revisited)
+Walking in the Shadow of the Blues
+Long Live Rock 'n' Roll|Long Live Rock'n Roll|Long Live Rock and Roll|Long Live Rock and Roll (including Black Night)|Long Live Rock'n'Roll
+The Sun Goes Down|Sun Goes Down
+Don't Break My Heart Again
+Are You Ready
+Gambler|The Gambler
+Massacre
+Soldier of Fortune
+Still I'm Sad
+Warriors|Warrior|The Warrior
+Bad Reputation
+Ready an' Willing|Ready & Willing|Ready an' Willing (Sweet Satisfaction)
+Do Anything You Want To|Do Anything You Want to Do
+Dublin|Dublin (Dolby Atmos)|Dublin (spoken word)
+Mistreated|Mistreaded
+I Surrender
+Sha La La
+Wild One
+Showdown
+Slow Blues|Slow Blues G.M.|Slow Blues - E.B.|Slow Blues (5.1 mix) - E.B.|Slow Blues (instrumental mix) - E.B.
+Angel of Death|Angel of Death (Disaster)
+Gonna Creep Up on You
+Johnny the Fox Meets Jimmy the Weed
+Spotlight Kid|Spotlight Kids
+Little Darling|Little Darlin'
+Bad Boys
+Eire|Eire (Dolby Atmos)
+Johnny
+Little Girl in Bloom
+Take Me With You
+Chinatown
+Come On
+Honesty Is No Excuse|Honesty Is No Excuse (Dolby Atmos)
+Judgement Day|Judgment Day|Judgment Day (For Rockers Only)
+Love Hunter|Lovehunter|Love Hunter (Return)
+Give Me More Time|Give Me More Time (Top of the Pops)
+Clifton Grange Hotel|Clifton Grange Hotel (Dolby Atmos)
+Dancing in the Moonlight|Dancing in the Moonlight (It's Caught Me in It's Spotlight)|Dancing in the Moonlight (It's Caught Me in a Spotlight)|Dancing in the Moonlight (It's Caught in Me in It's Spotlight)
+Got to Give It Up
+Spit It Out
+Things Ain't Working Out Down at the Farm|Things Ain't Working Out Down on the Farm|Things Ain't Workin' Out Down at the Farm|Things Ain't Working Out Down at the Farm (Dolby Atmos)
+Too Many Tears|Too Many Tears (Dancing On The Titanic)|Too Many Tears (Evolutions)
+Stone Cold
+Ain't Gonna Cry No More|Ain't Gonna Cry Anymore
+All or Nothing
+Look What the Wind Blew In|Look What the Wind Blew In (Dolby Atmos)
+Philomena
+Randolph's Tango
+Sixteenth Century Greensleeves
+Need Your Love So Bad
+Ray-Gun|Ray-Gun (Dolby Atmos)
+She Knows
+Slip of the Tongue
+Me and the Boys
+Sailing Ships
+Black Boys on the Corner|Black Boys in the Corner
+Black Rose
+Diddy Levine|Diddy Levine (Dolby Atmos)
+[5]
+Emerald
+[4]
+16th Century Greensleeves
+1969 Rock
+A Fool in Love
+A Light in the Black|Light in the Black
+A Look Back: Whitesnake Chronicles With DC & Adrian Vandenberg
+A Merry Jingle
+A Night in the Life of a Blues Singer
+A Ride in the Lizzy Mobile
+A-Riff
+A Song for While I'm Away
+A Tribute to Sandy
+Adagio for Strato
+Adje's Blues
+After All
+Age Is Commensurate
+Ain't a Lot of Love in the Heart of Me
+Ain't gonna cry no more today
+Ain't No Doubt About My Girl
+Ain't No Love
+Ain't No Love in the Heart of the City (live in Britain, 2011) - 2025|Ain't No Love in the Heart of the City - 2025|Ain't No Love in the Heart of the City (live, 2006) - 2025
+All for Love|All for Love (Hook City Harlots)
+All I Want All I Need
+All I Want Is You
+All in the Name of Love|All in The Name Of Love (Evolutions)|All in the Name of Love (Dancing on the Titanic)
+All Out of Luck|All Out of Luck (evolution)
+All the Time in the World
+Always & Forever
+Always the Same
+Angel From the Coast
+Announcement
+Announcement in Japanese
+Another Lick While the Missus Is Busy in the Kitchen
+Anybody There
+Anything You Want|Anything You Want (Dancing On The Titanic)
+Ariel
+As Long as I Have You
+Baby Face
+Baby Please Don't Go
+Baby's Been Messin'
+Back on the Streets
+Bad Boys (live, 2006) - 2025|Bad Boys - 2025|Bad Boys (live, 2011) - 2025
+Bad Girl
+Bad Habits
+Ballad of a Hard Man|Ballad of the Hard Man
+Band Intros
+Banshee
+Beat the Drum
+Beethoven: Ode to Joy
+Beethoven Sinfonie Nr. 9 D-Moll Op. 125
+Beethoven's Ninth: Ode to Joy
+Before I Forget
+Beggar's Song|Beggar's Song (Dolby Atmos)|Beggar's Song (unreleased)
+Behind the Scenes of Flesh & Blood
+Behind the Scenes: The Making of Slip of the Tongue
+Belgian Tom
+Belgian Tom's Hat Trick
+Best Years
+Best Years (live in Britain, 2011) - 2025|Best Years - 2025
+Bigger Than the Band
+Biriani Tango
+Black and Blue
+Black Masquerade
+Black Night
+Black Sheep of the Family
+Black Sheep of the Family 2019
+Blackmail
+Blackmore Blues
+Blindman|Blindman (a cappella)
+Bloody Luxury
+Bloody Mary
+Blues|Blues (interlude)
+Blues Boy
+Blues for Mylene
+Blues for Mylene '06
+Blues for Mylene (live, 2006) - 2025|Blues for Mylene - 2025
+Blues Harp Session
+Blues Jam Riff
+Blues Thing
+Body Heat
+Bonus Clip
+Boogie Woogie Dance
+Borderline
+Break
+Breakdown
+Breakdown Whitesnake Boogie
+Brian's Number
+Bring on the Night (Dream Chaser)|Bring on the Night
+Broken Dreams
+Broken Dreams - RTE Radio Eireann Session
+Brought Down
+Buffalo Gal
+Burn|Burn (music video)
+Burn (live, 2015) - 2025|Burn - 2025
+"Burn - Stormbringer"
+Burning Heart
+Cadillac
+Call on Me
+Call the Police
+Calle de sueños
+Canʼt Make a Deal with the Devil (Unfinished Symphonies)|Canʼt Make a Deal with the Devil
+Can You Ever Forgive Me
+Can You Hear the Wind Blow
+Can You Hear the Wind Blow (live, 2011) - 2025|Can You Hear the Wind Blow - 2025
+Can't Do Right for Doing Wrong
+Can't Get Away
+Can't Go On|Can't Go On (Unzipped)|Can't Go On (Dancing On The Titanic)
+Can't Happen Here
+Can't Happen Here (live at The Nassau Coliseum, Uniondale, NY, 1981
+Can't Let You Go
+Can't Stop Now|Can't Stop Now (Evolutions)
+Captain Cornflakes
+Carry on Jon
+Carry Your Load
+Celtic Riff
+Chatting Today
+Cheap an' Nasty|Cheap & Nasty
+Child in Time
+Child of Babylon
+Children of the Night
+Cindy's Asleep
+Clifton Grange Hotel - Extended
+Clifton Grange Hotel - Instrumental
+Cold Black Night
+Cold Hearted Woman
+Come an' Get It
+Comin' Home|Coming Home
+Cozy Powell Drums Solo feat. 633 Squadron & 1812 Overture
+Crawlin'
+Crazy Short
+Credits
+Crime Rate
+Cruising in the Lizzymobile
+Cryin' in the Rain, Part 1
+Cryin' in the Rain, Part 2
+Crying|Crying (Dancing On The Titanic)|Crying (Evolutions)
+Crying in the Rain (live, 2006) - 2025|Crying in the Rain - 2025
+Cuban Heel Blues
+D-Stomp
+Dancing Girls
+Dancing in the Street
+Danger Zone
+David Comment #1
+David Comment #2
+David Comment #3
+David Comment #4
+David Coverdale Discusses the US vs. UK Versions of "Slide It In"
+Day Tripper
+Dear Heart
+Dear Lord
+Dear Miss Lonely Hearts
+Death Alley Driver
+Death Disco
+Dedication
+Dementia Polka
+Derby Blues
+Desperate Heart
+Didn'T I
+Difficult to Cure|Difficult to Cure (Beethoven's Ninth)
+Difficult to Cure Prelude
+Diner After Tokyo Show
+Do You Close Your Eyes
+Documentary
+Dog
+Dogs in the Street|Dogs in the Street (evolution)
+Don't Break My Heart Again (live, 2006) - 2025|Don't Break My Heart Again - 2025
+Don't Fade Away|Don't Fade Away (Dancing On The Titanic)|Don't Fade Away (Evolutions)
+Don't Leave Me This Way
+Don't Let Him Slip Away
+Don't Mess With Me
+Don't Play Around
+Don't Turn Away
+Don't Wanna Change the World
+Don't You Cry
+Doodles
+Down to the River
+Downtown Sundown
+Drinking with the Devil
+Drone Thing
+Dublin - New Day EP
+Dublin - New Richard Whittaker Stereo Mix
+Dvd Bonus Gallery "Slide It in Slide Show"
+Easier Said Than Done|Easier Said Than Done (Unzipped)|Easier Said Than Done (evolution)
+Eire - Instrumental Take 1 Outtake
+Eire - Outtake
+Emotional Crime
+Everybody's Talkin'
+Evil Ways
+Eyes of Fire
+Eyes of the World
+Fanatical Fascists
+Fare Thee Well|Fare Thee Well (Starkers in Wolverhampton/Westbury)|Fare Thee Well (evolution)
+Fare Thee Well (live in Britain, 2011) - 2025|Fare Thee Well - 2025
+Fats
+Feel Your Love Grow Stronger
+Fight for All
+Fight or Fall
+Fighting
+Fighting My Way Back
+Fire
+Fire Dance
+Fireball
+Flesh & Blood
+Flying Dutchman Boogie
+Fool for the Night
+Fool for Your Loving (live in Britain, 2011) - 2025|Fool for Your Loving - 2025|Fool for Your Loving (live, 2006) - 2025
+Fool's Gold|Fools Gold (inst. Run Through)
+For the Love of God
+For Those Who Love to Live
+Forevermore|Forevermore (Unzipped)|Forevermore (evolution)
+Forevermore (live in Britain, 2011) - 2025|Forevermore - 2025
+Forevermore Track-by-Track
+Fox on the Run
+Frankie Carroll
+Free Flight
+Freedom Fighter
+Freedom Song
+Fun Lick Blues
+Funky Job
+G-Riff
+Gary's Jig
+Gates of Babylon
+Genocide|Genocide (Killing of the Buffalo)
+Get Out of Here
+Get Ready
+Get Up
+Getaway (Kill the King)|Getaway
+Ghetto Woman
+Gingle Hollywood 1985 (Coverdale & Rádio Táxi)|Gingle Hollywood 1985
+Girl
+Give Me All Your Love Tonight
+Give Me All Your Love Tonight (live in Britain, 2011) - 2025|Give Me All Your Love Tonight - 2025|Give Me All Your Love Tonight (live, 2006) - 2025
+God Save the Queen
+Going Down
+Gonna Be Alright
+Good to Be Bad
+Good to See You Again
+Got What You Need
+Great Riff in the Morning (Unfinished Symphonies)|Great Riff in the Morning
+Greensleeves
+Guitar and Drums Duel
+Guitar Solo (Adrian & Vivian)|Guitar Solo
+Half Caste|Half Caste (7" B-Side)
+Halfcaste
+Hall of the Mountain King
+Hard Driving Man
+Harlem
+Hate
+Having A Good Time
+Heart Attack
+Heart of Stone
+Heavy Groove
+Help Me Thro' the Day
+Here I Come Again '87
+Here I Go Again '87
+Here I Go Again (live in Britain, 2011) - 2025|Here I Go Again - 2025|Here I Go Again (live, 2006) - 2025
+Hey Joe
+Hey You|Hey You (You Make Me Rock)
+Highway Star
+Hit an' Run|Hit and Run
+Hole in the Sky
+Hollywood (Down on Your Luck)|Hollywood
+Holy Man|Holy Man (Unzipped)
+Holy War|The Holy War
+Honesty Is No Excuse - Extended
+Honesty Is No Excuse - Instrumental Outtake
+Hot Stuff
+Hungry for Love
+Hunting Humans (Insatiable)|Hunting Humans
+I Don't Want to Forget How to Jive
+I Love Everything About You
+I Need You|I Need You (Shine a Light)|I Need You (Shine a Light) (evolution)
+I Surrender 2017 Backstage Clip
+I Will Love You
+If I Can't Have You
+If You Don't Like Rock 'n' Roll
+If You Want Me|If You Want Me (I'll Come Running)
+I'll Be Your Lover
+I'm Gonna Leave This Town
+I'm still in love with you
+Improvisations
+In the Delta
+Into the Light
+Is This Love (live at Hammersmith Apollo, London, 10/20/2004) - 2025|Is This Love - 2025|Is This Love (live in Britain, 2011) - 2025
+It Can't Happen Here
+It Would Be Nice
+It's Getting Dangerous
+It's Going Wrong
+It's So Hard
+Jam AKA Give It Up
+Jealous Lover
+Jesse's Song
+Jesu, Joy of Man's Desiring
+Johnny the Fox
+Judgement Day (live at Hammersmith Apollo, London, 10/20/2004) - 2025|Judgement Day - 2025|Judgement Day (live, 2006) - 2025
+Just the Two of Us|Just the Two of Us (Together You and I)
+-keyboard solo-
+Kill
+Kill for the Cut|Kill for the Cut (In Desperate Search of a Melody)
+Kill for the Cut Blues
+Killer Without a Cause
+King's Call
+King's Vengeance
+Kirbeyyy 64 the Crystal Styles - Psyro Two
+Kittens Got Claws
+L.A. Connection
+Lady Double Dealer
+Lady Luck
+Lady of the Lake
+L'Amour est bleu
+Land of Hope and Glory
+Lay Down Stay Down
+Lay Down Your Love
+Lay Down Your Love (live, 2011) - 2025|Lay Down Your Love - 2025
+Lazy
+Leave This Town
+Leaving Town
+Legends
+Let's Have a Drink Before I Go
+Let's Talk It Over
+Lie Down|Lie Down (A Modern Love Song)
+Lie Down... I Think I Love You (A Modern Love Song)|Lie Down... I Think I Love You
+Liquor and Poker
+Little Big Horn
+Little Girl In Bloom - Bob Harris Session
+Lonely Days, Lonely Nights
+Lonely Town, Lonely Street
+Long Live Rock 'n' Roll, Part 1
+Long Live Rock 'n' Roll, Part 2
+Long Way From Home
+Look What the Wind Just Blew In
+Looking for Love
+Lost in Hollywood
+Lotsanotes
+Lounge Lizards (Unfinished Symphonies)|Lounge Lizards
+Love Ain't No Stranger (live in Britain, 2011) - 2025|Love Ain't No Stranger - 2025|Love Ain't No Stranger (live, 2006) - 2025
+Love an' Affection
+Love & Treat Me Right|Love & Treat Me Right (evolution)|Love , Treat Me Right
+Love Child
+Love for Sale
+Love Is Blind
+"Love Is Blind" Music Video
+Love Man
+Love Songs
+Love to Keep You Warm
+Love Will Set You Free|Love Will Set You Free (evolution)
+Love Will Set You Free (live in Britain, 2011) - 2025|Love Will Set You Free - 2025
+Love's a Crazy Game
+Love's No Friend
+Made in Japan (teaser)|Made in Japan
+Magic
+Make Your Move
+Makin' Love
+Making of Forevermore|The Making of Forevermore
+Mama Nature Said
+Mama Nature Said - Acoustic Version
+Maybe Next Time
+MC
+Mean Business
+Medicine Man
+Memory Pain
+Menu Music: Slip of the Tongue
+Mexican Blood
+Midnight Blue
+Midtown Tunnel Vision
+Might Just Take Your Life
+Mike Clink's Shoes Blues
+Military Man
+MISS Mistreated
+Mistreated (live, 2015) - 2025|Mistreated - 2025
+Mistreated - Soldier of fortune
+My Evil Ways|My Evil Ways (evolution)
+My Evil Ways (live in Britain, 2011) - 2025|My Evil Ways - 2025
+My Evil Ways Long
+My Sarah
+New Faces, Old Places
+New Richard Whittaker Stereo Mix
+Night Hawk (Vampire Blues)|Night Hawk
+Night Life
+Nighthawk/Belgian Tom's Hat Trick
+Nighthawk (reprise) -drum solo-|Nighthawk -drum solo-
+Nighthawk (Vampire Blues)|Nighthawk
+Nightlife
+Nineteen
+No One Told Him
+No Release
+No Time to Lose
+Northwinds (a cappella)|Northwinds
+Ode to a Black Man
+Ode to Joy
+Oh Baby You're the One
+Oh S___ Blues
+Oi
+Oi (Denny Carmassi drum solo)
+Oi (Theme For An Imaginary Drum Solo)
+Oil
+Old Flame
+Old Moon Madness|Old Moon Madness (Dolby Atmos)
+Old Moon Madness - New Day EP
+Old Moon Madness - New Richard Whittaker Stereo Mix
+Old Town
+One of These Days|One of These Days (Starkers in Wolverhampton/Westbury)|One of These Days (evolution)
+One on One With David and Adrian
+One Wish
+Only My Soul|Only My Soul (a capella)|Only My Soul (a cappella)
+Opening
+Opening Theme
+Opium Trail|Opium Trail (L & D outake)
+Out in the Fields
+Outlaw
+Over the Rainbow
+Overture: Over the Rainbow
+Parisienne Walkways
+Parking Ticket
+Perfect Strangers
+Photogallery
+Pistols at Dawn
+Pistols at Dawn (live, 2011) - 2025|Pistols at Dawn - 2025
+Pomp and Circumstance (Opening)|Pomp and Circumstance
+Poor Albert's Last: Photographic Slideshow
+Power
+Prayer for the Dying (Unfinished Symphonies)|Prayer for the Dying
+Pride and Joy
+Purplesnake's "Forevermore" Video
+Rainbow Eyes
+Rainbow Light Show
+Rainbow Monitor Check
+Ray-Gun - Alt Vocal
+Ray-Gun - Instrumental Take 2 Outtake
+Reading an' Willing (Sweet Satisfaction)|Reading an' Willing
+Ready an' Willing (live, 2006) - 2025|Ready an' Willing - 2025
+Ready to Rock|"Ready to Rock" (Enhanced video)|Ready to Rock (video)
+Receiving a Renegade
+Remembering|Remembering (Dolby Atmos)
+Remembering Part 1
+Remembering, Part 2 (New Day)|Remembering, Part 2
+Remembering, Part One
+Remembering (Part Two): New Day|Remembering : New Day|Remembering (Part Two): New Day (Dolby Atmos)
+Remembering (Part Two): New Day - New Day EP|Remembering : New Day - New Day EP
+Remembering (Part Two): New Day - New Richard Whittaker Stereo Mix|Remembering : New Day - New Richard Whittaker Stereo Mix
+Remembering Pt. 2
+Remembering, Pt. 2: New Day
+Reminiscing
+Reminiscing - Take 1 Outtake
+Renegade
+Requiem for a Puffer
+Restless Heart|Restless Heart (Dancing On The Titanic)|Restless Heart (Evolutions)
+Return of the Farmer's Son|Return of the Farmer's Son (Dolby Atmos)
+Richard Whittaker 5.1 Mix
+Richard Whittaker Atmos Instrumental Mix
+Richard Whittaker Atmos Mix
+Riff Raff Blues (Unfinished Symphonies)|Riff Raff Blues
+Ritchie Blackmore Guitar Crush
+Ritchie's Blues
+River Song|The River Song|The River Song (Unfinished Symphonies)
+Rock an' Roll Angels
+Rock and Roll With You|Rock 'N' Roll With You
+Rock Fever
+Rock Me Baby
+Rock 'n' Roll Women
+Rock´n`roll With You
+Rock Your Love
+Rockey
+Rockin' on the Stage
+Rock'n'Roll Angels
+Rock'n'Roll With You
+Rockula a.k.a. Rock Your Love (unreleased)|Rockula a.k.a. Rock Your Love
+Rocky|Rocky (inst. Run Through)
+Róisín Dubh (Black Rose): A Rock Legend|Róisín Dubh : A Rock Legend
+Roisin Dublin
+Romeo and the Lonely Girl
+Rough an' Ready|Rough & Ready
+Rule Britannia
+Run With the Wolf
+Running Back
+S & M
+Saga of the Ageing Orphan|Saga of the Ageing Orphan (Dolby Atmos)
+Sail Away
+Saints an' Sinners|Saints and Sinners
+Sands of Time
+Say You Love Me
+Scat Man Blues
+Scott's Tune (unreleased Scott Gorham composition)|Scott's Tune
+SE
+Seasons
+Self Portrait
+Sensitive to Light
+Sha La La La
+Shades of a Blue Orphanage
+Shake My Tree
+She Give Me
+She's a Woman
+Shut Up & Kiss Me
+Silence
+Silence Prayer
+Silver Dollar
+Sisters of Mercy
+Sitamoia
+Six String Showdown
+Slide It In (live, 2006) - 2025|Slide It In - 2025|Slide It In (live, 2011) - 2025
+Slide Thingy Blues
+Slideshow
+Slow an' Easy (live, 2006) - 2025|Slow an' Easy - 2025
+Slow Blues - Acoustic Version
+Slow Blues - Radio One In Concert
+Slow Poke Music
+Smoke on the Water
+Snake Charmer
+Snake Dance|Snake Dance (Doug Aldrich Solo)
+Snake Dance '06
+Snake Dance (live, 2006) - 2025|Snake Dance - 2025|Snake Dance (live, 2011) - 2025
+Snake Shuffle
+Snowman
+So Long|So Long (a cappella)
+So Much to Live For|So Much to Live For (Unfinished Symphonies)
+Soldier of Fortune (live, 2011) - 2025|Soldier of Fortune - 2025|Soldier of Fortune (live, 2015) - 2025
+Solo in Soho
+Somebody Else's Dream
+Someday She Is Going to Hit Back
+Somewhere Over the Rainbow
+Son Of Warrior
+Song for Jesse
+Song for Jimi
+Soul Survivor (Unfinished, Unreleased Song)|Soul Survivor
+Southbound
+Spanish Guitar
+Spark Don't Mean a Fire
+Spend the Night with Me (Unfinished Symphonies)|Spend the Night with Me
+Spirit Slips Away
+Spotlight Greetings
+Stand and Fight
+Standing in the Shadow|Standing in the Shadows
+Starstruck
+Start
+Stay With Me|Stay With Me (Dancing on the Titanic)|Stay With Me (Evolutions)
+Steal Away
+Steal Your Heart Away|Steal Your Heart Away (evolution)
+Steal Your Heart Away (live in Britain, 2011) - 2025|Steal Your Heart Away - 2025
+Still Alive
+Still Got the Blues
+Still of the Night (live in Britain, 2011) - 2025|Still of the Night - 2025|Still of the Night (live, 2006) - 2025
+Stormbringer
+Straight for the Heart
+Stranded|Stranded (inc. Hey Joe)
+Street of Dreams
+Sugar Blues
+Summer Rain
+Surrender
+Sweet Lady Luck
+Sweet Lady Luck: Purplesnake Video
+Sweet Marie
+Sweet Talker
+Sweetheart
+Take a Look at Yourself
+Take Me Back Again|Take Me Back Again (Dancing On The Titanic)|Take Me Back Again (Evolutions)
+Take Me for a Little While
+Take Me With You (live, 2006) - 2025|Take Me With You - 2025
+Tarot Woman
+Tearin' Out My Heart
+Tell Me How|Tell Me How (evolution)
+Tennessee Stud
+Thank You Audience & Wine, Women An' Song
+Thank You Blues (Unfinished Symphonies)|Thank You Blues
+That Woman
+That Woman's Gonna Break Your Heart
+The Audience Is Listening
+The Badger
+The Badger (live, 2011) - 2025|The Badger - 2025
+The Blues Album
+The Deeper the Love (live, 2006) - 2025|The Deeper the Love - 2025|The Deeper the Love (live, 2011) - 2025
+The Farmer
+The Friendly Ranger at Clontarf Castle|The Friendly Ranger at Clontarf Castle (Dolby Atmos)
+The Gypsy
+The Gypsy in You (Unfinished Symphonies)|The Gypsy in You
+The Gypsy (live, 2015) - 2025|The Gypsy - 2025
+The Hero and the Madman
+The Kid Is Back
+The Last Note of Free
+The Last Note of Freedom|The Last Note of Freedom (Days of Thunder Soundtrack)
+The Making of Love Will Set You Free
+The Making of Slip of the Tongue
+The Pressure Will Blow
+The Purple Album "Behind the Scenes"
+The Purple Album EPK
+The Rise and Dear Demise of the Funky Nomadic Tribes|Rise and Dear Demise of The Funky Nomadic Tribes
+The Rock Album
+The Shed (Subtle)|The Shed
+The Spirit of Man
+The Storm
+The Temple of the King|Temple of the King
+The Time Is Right for Love
+The Year 1812, Festival Overture in E Flat Major
+Thin Lizzy: Bad Reputation
+Things Ain't Working Down at the Farm
+Things Ain't Working Out Down on The Farm - Alt Vocal
+Things Ain't Working Out Down on the Farm - New Day EP
+Third Stone From the Sun
+This Is the One
+Thunder and Lightning
+'til the End of Time
+Till the Day I Die
+'Till the End of Time
+Tite Squeeze
+Tits
+Too Late for Tears
+Too Many Tears 95
+Too Many Tears - Part I
+Too Many Tears - Part II
+Toughest Steet in Town
+Toughest Street in Town
+Trouble
+Trouble Boys
+Trouble Is Your Middle Name
+Try a Little Harder
+Tush
+Unknown Tune
+Unzipped
+Vagabond of the Western World
+Vagabonds of the Western World
+Victim of Love
+Vielleicht das nächste Mal (Maybe Next Time)|Vielleicht das nächste Mal
+Wait On
+Waiting for a Sign
+Waiting on You
+Walking in the Shadow of the Blues (live, 2006) - 2025|Walking in the Shadow of the Blues - 2025
+Walking in the Shadows of Blues|Walking in the Shadows of the Blues
+We Will Be Strong
+We Wish You Well
+Weasel Rhapsody
+Weiss Heim
+Well I Never
+Wheezy & Sometimes Very Naughty Interludes (Be Warned!)|Wheezy & Sometimes Very Naughty Interludes
+Wheezy Interludes
+When I Think of You (Color Me Blue)|When I Think of You
+Wherever You May Go
+Whipping Boy Blues|Whipping Boy Blues (Doug solo)|Whipping Boy Blues (evolution)
+Whitesnake Boogie
+Who's Fooling Who
+Will You Love Me Tomorrow
+Will You Still Love Me Tomorrow
+Wine, Women an' Song|Wine Women and Song
+Wings of the Storm
+With All of My Heart
+With Love
+Wolf to the Moon
+Woman From Tokyo
+Woman Trouble Blues|Woman Trouble Blues (Dancing On The Titanic)|Woman Trouble Blues (Evolutions)
+Would I Lie to You
+Yellow Pear
+Yellow Pearl
+Yoninbayashi Ending
+You Fool No One|You Fool No One (including drum solo)|You Fool No One (interpolating "Itchy Fingers")
+You Fool No One (live, 2015) - 2025|You Fool No One - 2025
+You Keep On Moving
+You 'n' Me
+You Precious Love
+Young Blood
+Youngblood
+Your Precious Love|Your Precious Love (Dancing On The Titanic)|Your Precious Love (Evolutions)
+You're Gonna Break My Heart Again
+You're So Fine|You're So Fine (Dancing On The Titanic)|You're So Fine (Evolutions)
+Yours for the Asking

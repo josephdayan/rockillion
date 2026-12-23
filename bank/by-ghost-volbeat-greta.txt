@@ -1,0 +1,317 @@
+prompt: Name a song by Ghost, Volbeat or Greta Van Fleet.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Cirice
+Highway Tune
+Dance Macabre
+Square Hammer
+Safari Song
+Lola Montez
+Black Smoke Rising
+Mary on a Cross|Mary on a Cross (slowed + reverb)
+Still Counting
+[2]
+Year Zero
+He Is
+Heaven nor Hell|Heaven nor Hell (video)
+Sad Man's Tongue
+Fallen
+The Garden's Tale|The Garden´s Tale
+Secular Haze
+A Warrior's Call
+The Devil's Bleeding Crown
+Maybellene I Hofteholder
+When the Curtain Falls
+Ritual
+Faith
+Mary Ann's Place
+Heat Above
+Age of Machine
+My Way, Soon
+7 Shots|7shots
+From the Pinnacle to the Pit
+16 Dollars|16 Dollars (video)
+Con clavi con Dio
+Evelyn
+Lonesome Rider
+Monstrance Clock
+[3]
+Mummy Dust
+Rats|Rats (BLOO-D Bootleg)
+Seven Inches of Satanic Panic
+You're the One
+Absolution
+Death Knell
+I Only Wanna Be with You
+Prime Mover
+Spillways
+The Human Instrument
+Doc Holliday|Doc Holiday
+For evigt
+Lachryma
+Satanized
+Dead but Rising
+Majesty
+Black Rose
+Call Me Little Sunshine
+Hunter's Moon
+Kaisarion|Kaiserion
+Kiss the Go-Goat
+Light My Love
+Per aspera ad inferi
+Pool of Booze, Booze, Booza|Pool of Booze Booze Booze
+Soulweeper|Soulweeper II
+Spöksonat
+The Weight of Dreams
+Becoming
+Cape of our Hero
+The Hangman's Body Count
+Wait a Minute My Girl
+A Moment Forever
+Angelfuck
+Caravel
+Dagen før
+Devil Church
+Die to Live
+Guitar Gangsters & Cadillac Blood
+Imperium
+Miasma
+Peacefield
+Radio Girl
+Respite on the Spitalfields
+Seal the Deal
+Shotgun Blues|Shotgun Blues (Official Music Video)
+Spirit
+Thanks
+The Mirror and the Ripper
+Umbra
+Watcher in the Sky
+Watching Over
+Broken Bells
+Age of Man
+Another Day, Another Way
+Body and Blood
+Built by Nations
+Caroline Leaving
+Edge of Darkness
+Flower Power
+Hallelujah Goat
+[5]
+Elizabeth
+[4]
+7:24
+A Better Believer
+A Broken Man and the Dawn
+A Change Is Gonna Come
+A New Day|The New Day
+Acid Rain
+Album Des Jahres 2007
+Alienized
+Always
+Always There
+Always With You
+Always. Wu
+Another Day
+Anthem
+Ashes
+At the End of the Sirens
+Avalanche
+Back to Prom
+Battleship Chains
+Being 1
+Better Be Fueled Than Tamed
+Beyond The Scenes
+Bible
+Bite of Passage
+Black Bart
+Black Flag Exposition
+Boa|Boa (JDM)
+Born Into This
+Boughten Bliss
+Brave New World|Brave New World (snippet)
+By a Monster's Hand
+Call My Own
+Caroline
+Caroline #1
+Caroline No1
+Cenotaph
+Chapter 1: The Saga Until Now
+Cheapside Sloggers
+Cloud 9
+Credits
+Crucified
+Danny & Lucy|Danny & Lucy (11 pm)
+Darkness at the Heart of My Love
+De Profundis Borealis
+Demonic Depression
+Depth of Satan's Eyes
+Deus culpa
+Deus in Absentia
+Devil and the Bluecats Song
+Devil or the Blue Cat's Song
+Devils Are Awake
+Dominion
+Domino
+Don't Tread on Me
+Dreams You Hold
+Ecotone
+Enlighten the Disorder
+Enter Sandman
+Everything Is Fine
+Everything's Still Fine
+Evil
+Excelsis
+Farewell for Now
+Fate of the Faithful
+Field of Stars
+Find That Soul
+Fire Song
+Flower Power/Watch Me
+Frozen Light
+Future Is a Foreign Land|The Future Is a Foreign Land
+Genesis
+Ghosts at War
+Goodbye Forever
+Griftwood
+Guiding Lights
+Hanging Around
+Healing Subconsciously
+Heart and the Beat
+Heaven's Descent
+Helvetesfönster
+Here Comes the Sun
+Heya
+Howlin' for You (Prins Thomas Diskomiks)|Howlin' for You
+I Believe
+Idolatrine
+If You Have Ghosts|If You Have Ghost
+I'm a Marionette
+I'm So Lonesome I Could Cry
+Immigrant Song
+Immortal but Destructible
+Infestissumam
+Intermission
+Into the Beginning
+It's a Sin
+Jesus He Knows Me
+Jigalo har Megiddo
+Jigolo Har Megiddo
+La Mantra Mori
+Lasse's Birgitta
+Last Day Under the Sun
+Let It Burn
+Let's Shake Some Dust
+Leviathan
+Life Eternal
+Light a Way
+Lonely Fields
+Lost in the Golden
+Lover, Leaver (Taker, Believer)|Lover, Leaver
+Magic Zone
+Making Believe
+Marie Laveau
+Marks of the Evil One
+Mary Jane Kelly
+Masked Ball
+Maybe I Believe
+Meet on the Ledge
+Meeting the Master
+Mindlock
+Misery - Company
+Missilia Amori
+Missionary Man
+Mountain of the Sun
+Mr. & Mrs. Ness
+My Body
+Nocturnal Me
+Opening (My Whole World Ended)|Opening
+Orez Raey
+Our Loved Ones
+Parasite
+Pearl Hart
+Pelvis on Fire
+Phantom of the Opera
+Play Your Games
+Pool of Booze
+Pool of Booze, Booze, Booza/BOA
+Pro Memoria
+Quando a cortina cair
+Rebel Angel
+Rebel Monster
+Rebound
+Return to None
+Rewind the Exit
+Ring of Fire
+River Queen
+Rolling in the Deep
+Room 24
+Runway Blues
+Sacred the Thread
+Sad Man's Tongue - Live
+Satan Prayer
+Saw You Stand
+Say No More
+Say Your Number
+See No Evil
+See the Light
+Slaytan
+Something Else
+Something Else Or...
+Sorrow in the Wind
+Sorry Sack of Bones
+Soulweeper #2
+Stairway to Heaven
+Stand by Him
+Stardust Chords
+Stay
+Step Into Light
+Talk on the Street
+Tear It Down
+Tears of Rain
+Temple of Ekur
+That's All Right
+That's Alright
+The Archer
+The Awakening of Bonnie Parker
+The Barbarians
+The Bliss
+The Cold Wind
+The Devil Rages On
+The Everlasting
+The Falling Sky
+The Gates of Babylon
+The Guest
+The Indigo Streak
+The Jean Genie
+The Loa's Crossroad
+The Music Is You
+The Nameless One
+The Ocean
+The Passenger
+The Sacred Stones
+The Sinner Is You
+Time Will Heal
+Touch Again
+Trip the Light Fantastic
+Twenties
+Under the Influence
+Until the Light Came
+Waited All Your Life
+Waiting for the Night
+Walk on Stage
+We
+We Don't Need Another Hero
+When We Were Kids
+When Words Taste of Lies
+Where To
+Who They Are
+Whole Lotta Love
+Wild Rover of Hell
+Witch Image
+'Wurzel-Kunde' mit Thomas Bredahl & Anders Kjøholm
+You or Them
+You Will Know
+Zenith

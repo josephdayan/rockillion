@@ -1,0 +1,16 @@
+prompt: Name a song on Ride the Lightning, Master of Puppets or the Black Album.
+note: Metallica, 1984, 1986 and 1991.
+kind: title
+group: songs
+source: original track listings
+rejects: One; Seek & Destroy; Whiplash; Fuel; The Memory Remains; Until It Sleeps; Whiskey in the Jar; Turn the Page; Blackened; St. Anger; The Four Horsemen; Hero of the Day; King Nothing
+[1]
+Enter Sandman; Nothing Else Matters; Master of Puppets; For Whom the Bell Tolls
+[2]
+The Unforgiven; Sad but True; Fade to Black; Wherever I May Roam; Battery; Welcome Home (Sanitarium)|Sanitarium; Creeping Death; Ride the Lightning
+[3]
+Orion; Disposable Heroes; Leper Messiah; Damage, Inc.; The Thing That Should Not Be; Fight Fire With Fire; The Call of Ktulu|Call of Ktulu; Trapped Under Ice; Of Wolf and Man; Holier Than Thou; Through the Never; The God That Failed
+[4]
+Don't Tread on Me; My Friend of Misery; The Struggle Within
+[5]
+Escape

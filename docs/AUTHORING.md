@@ -66,7 +66,10 @@ because the next run overwrites them. Use `bank/added/` or the scripts' own list
 
 - `words.py`: which words count for each twist (animals, colours, women's names…)
 - `picks.py`: level 1 answers, the Rockillion answer, and names to leave out
-- `questions.py`: the prompts and which names go in
+- `picks_more.py`: the same two lists for the later questions
+- `twists.py`, `themes.py`: the words behind later twists (weather, money, weapons…); `cities.txt`: city names
+- `one_act.py`: questions about the songs, albums or members of particular acts
+- `questions.py`: the prompts and which names go in. A last argument, a regular expression, limits which files it writes.
 
 Needs Python 3.10+, about 25 GB of disk and 8 GB of memory:
 
@@ -78,7 +81,8 @@ python3 -I scripts/catalogue/wikidata.py <wd>
 # 3. Rock acts, people and albums, then songs (about 3 minutes)
 python3 -I scripts/catalogue/prepare.py <mb>/mbdump <wd> <work>
 python3 scripts/catalogue/songs.py <mb>/mbdump <work>
-# 4. The question files (about 1 minute), then check them
+python3 scripts/catalogue/acts.py <mb>/mbdump <wd> <work>
+# 4. The question files (about 8 minutes), then check them
 python3 scripts/catalogue/questions.py <wd> <work> bank
 npm run pack
 ```

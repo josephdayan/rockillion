@@ -1,0 +1,502 @@
+prompt: Name a song by Faith No More, Jane's Addiction or Primus.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Epic|Epic (beginning cut)
+We Care a Lot
+Easy
+Jerry Was a Race Car Driver|Jerry Was a Racecar Driver
+Jane Says
+Been Caught Stealing|Been Caught Steeling
+My Name Is Mud
+[2]
+Ashes to Ashes|Ashes to Ashes (Automatic 5 dub)|Ashes to Ashes (cuts in)
+Last Cup of Sorrow
+Mountain Song|Montain Song
+Introduce Yourself
+Land of Sunshine
+Falling to Pieces|Falling to Peaces
+Surprise! You're Dead!|Surprice ! You're Dead !|Surprise Your Dead
+The Gentle Art of Making Enemies
+Evidence|Evidence (Spanish)|Evidence (in Portuguese)|Evidence (only first half broadcast)|Evidence (versão em português)
+Caffeine
+King for a Day
+Just a Man
+Three Days
+From Out of Nowhere|From out of Nowere
+John the Fisherman
+Tommy the Cat|Tommy (Butters) the Cat
+As the Worm Turns
+Be Aggressive|Be Agressive
+Ain't No Right
+The Real Thing
+Stop!
+Whores
+Up the Beach
+Had A Dad
+[3]
+RV|R V
+Digging the Grave
+Ocean Size|Oceansize
+Too Many Puppies|Too Many Puppies (abridged)
+A Small Victory
+War Pigs
+Stripsearch
+Here Come the Bastards
+Naked in Front of the Computer
+Edge of the World|Edge of the World (end)|Edge of the World (start)
+The Crab Song
+Woodpecker From Mars
+Chinese Arithmetic|Chinese Arithmettic
+Summertime Rolls
+Ricochet
+Collision|Collision (end only)
+Harold of the Rocks
+1%
+I Started a Joke
+Just Because
+Death March
+Pristina
+Underwater Love
+American Life
+Jizzlobber|Jizzlobber (end only)
+Frizzle Fry|Frizzel Fry
+Groundhog's Day|Ground Hog's Day
+Pudding Time
+Get Out
+Trip Away|Tripaway|Trip Away (Encore)
+Zombie Eaters
+Classic Girl
+Idiots Rule
+Seas of Cheese|Sea of Cheese
+Spegetti Western
+Ted, Just Admit It...
+To Defy the Laws of Tradition
+Southbound Pachyderm
+Bob
+Eleven|The Eleven
+No One's Leaving
+Pigs In Zen
+Those Damned Blue-Collar Tweekers|Those Damned Blue-Collar Tweakers|Those Damn Blue-Collar Tweekers
+Mark Bowen
+Midnight Cowboy
+Sgt. Baker|Sgt. Baker (abridged)
+This Guy's in Love With You
+Everything's Ruined
+Chip Away
+Home Sick Home
+Mr. Krinkle|Mr.Krinkle
+The Toys Go Winding Down|The Toys Go Winding Down (abridged)
+Sweet Dreams
+What a Day
+Highway Star
+Mr. Knowitall|Mr. Know It All
+Thank You Boys
+Grandad's Little Ditty
+Los Bastardos
+Obvious
+[5]
+Midlife Crisis|Mid Life Crisis|Midlive Crisis
+[4]
+14th Floor (Psi Com Demos)|14th Floor
+3 Days
+A Farewell to Kings
+A Small Victory (R-Evolution 23 (Full Moon) mix)|A Small Victory (R-Evolution 23 mix)
+A Small Victory (R-Evolution 23 (Full Moon) mix edit)|A Small Victory (R-Evolution 23 mix edit)
+Absolute Zero
+Ajde Jano
+Amos Moses
+Anne's Song
+Another Body Murdered
+Arabian Disco
+Are you affected by what the critics say?
+Arnie
+Ballad of Bodacious
+Bastardizing Jellikit
+Because
+Behind My Camel
+Ben
+Big Battle
+Big in Japan
+Black Friday
+Blame Canada
+Blood
+Bobhaus|Bob-Haus
+Bobhaus + Pigs in Zen
+Bob's Party Time Lounge
+Boogers & Cum
+Broken People
+Camelback Cinema
+Candy Man
+Captain Shiner
+Caralho voador
+Carnaval in Rio
+Cat (Psi Com Demos)|Cat
+Chariots of Fire
+Chattering Song
+Cheer Up Charlie
+Cinderella Man
+City|City (Soul Kiss 88)
+Closer to the Heart
+Coattails of a Dead Man
+Coddingtown
+Colorado Farm
+Coming Round Again
+Cone of Shame
+Conspiranoia
+Crack Hitler
+Creating A Landmark
+Creating, Example 1
+Credits
+Cuckoo for Caca
+Curiosity Kills
+Cygnus X-1
+Da Da Da
+Dammed Blue Collared Tweekers
+Das Schutzenfest
+Data Track
+Dave Tunes Up
+Dawn of a New Sound
+De Anza Jig
+Death Disco
+Del Davis Tree Farm
+Did it all end with a bang or a whimper?
+Did you record much material for the album?
+Dirty Drowning Man
+DMV
+Do you all usually agree on the songs?
+Do you deliberately set out to provoke with your songs?
+Do you feel sad about the break-up?
+Do you get nervous playing stadium gigs in front of thousands of fans?
+Do you have favourite songs on this album?
+Do you still get on with each other?
+Documentary
+Does the band have a sense of humour?
+Don't Call Me Nigger, Whitey
+Don't Call Me Whitey
+Drum
+Drums-Whamola
+Duchess and the Proverbial Mind Spread|Duchess
+Easy Part One
+Easy Part Two
+Eclectic Electric
+Electric Uncle Sam
+Encore
+End to the Lies
+Engove (Caffeine)|Engove
+Erin on the Side of Caution
+Eternal Consumption Engine
+Everybody's Friend
+Everything Falls
+Explain the significance of the album title?
+Extinction Burst
+Eyes of the Squirrel
+Faith No More Q & A
+Farewell Wonkites
+Faster Disco
+Fever
+Fish On|Fish On (Fisherman Chronicles, Chapter II)
+Fisticuffs
+Follow the Fool
+Foreplay
+From the Dead
+FST
+Genius Return
+Get Smart Theme
+Glass Sandwich
+Glory Box
+Go Home You Bums
+Golden Boy
+Golden Ticket
+Got That Feeling
+Grand Canyon
+Greed
+Green Ranger|The Green Ranger
+Greenfields
+Greet the Sacred Cow
+Hail Santa
+Hamburger Train
+Hamster Style
+Hats Off
+Have a Cigar
+Hellbound 17½
+Hello Wonkites
+Helpless
+Hennepin Crawler
+Hi, this is Jim from Faith No More. Listen to this!
+Hippie Jam Song
+HOINFODAMAN
+Holy Diver
+How did the tracks get selected for this 'Best Of' Album?
+How do you feel about fame?
+How do you feel about releasing 'Angel Dust'?
+How do you write your songs?
+Hypersonic
+Hypersonic, Just Because
+I Feel Love
+I Wanna Fuck Myself
+I Want It Now
+I Won't Forget You
+I Would For You
+Ice Ice Baby
+Idiots
+I'll Hit You Back
+I'm Easy
+Imminent Redemption
+In the Flesh
+Innovations And Infamy
+Instrumental
+Internal Affairs
+Intruder
+Iowan Gal
+Irresistable Force
+Irresistible Force|Irresistible Force (Met the Immovable Object)
+Is It Luck?
+Is there anything you weren't happy about?
+It's Easy Mmkay
+Jackin' It in San Diego
+Jane Says, Mountain Song
+Jellikit
+Jilly's on Smack
+Jim
+Kalamazoo
+Karuna (Psi Com Demos)|Karuna
+Kashmir
+Kettle Whistle
+Kindergarten
+Kiss and Say Goodbye
+La Villa Strangiato
+La Woman
+Lacquer Head
+Last Salmon Man|The Last Salmon Man
+Lee Van Cleef
+Lermaninoff
+Let's Fighting Love
+Let's Lynch the Landlord
+Letters To Xiola (Holy Word)|Letters To Xiola
+Light Up & Let Go
+Like a Rolling Stone
+Little Lord Fentanyl
+Maceo
+MacIo
+Madrigal
+Making of the Video "Just Because"
+Making Plans for Nigel
+Malpractice
+Mama Didn't Raise No Fool
+Mary the Ice Cube
+Master of Puppets
+Matador
+Me llamo Mud
+Mephisto and Kevin
+Midlife Crisis Chill
+Montage
+Moron TV
+Motherfucker
+Mouth to Mouth
+Mr. Song
+Mrs. Blaileen
+Mt. Song
+My Cat's Name Is Maceo
+My Friend Fats|My Friend Fat
+My God
+My Time
+Natural Joe
+Nature
+Nature Boy
+Nestle
+New Beginnings
+New Improved Song
+New Love, Same Neuroses, New Hairstyles, Same Minds
+New York Telephone (Psi Com Demos)|New York Telephone
+N.I.B.
+NME Featurette
+No One's Leaving - Live
+Nothing's Shocking
+Of Course
+On Set for Just Because Video
+On the Road
+On the Tweek Again
+One Percent
+Oompa Augustus
+Oompa TV
+Oompa Veruca
+Oompa Violet
+Over the Electric Grapevine
+Over the Falls
+Pablo's Hippos
+Paradise
+Paths of Glory
+Perry Rambling
+Perry rambling some more
+Perry Speaks
+Photo Gallery
+Pigs
+Pilcher's Squad
+Pills for Breakfast
+Poetry and Prose
+Pork Chop's Little Ditty
+Pork Soda
+Power Mad
+Prelude to a Crawl
+Prelude to Fear
+Price I Pay|The Price I Pay
+Professor Nutbutter's House of Treats
+Puddin' Taine
+Pure Imagination
+R n' R
+Red Wedding
+Redefining Rock'n'Roll
+Restin' Bones
+Reunited
+Ripple
+Rise of the Fall
+Rock 'n' Roll
+Sailing the Seas of Cheese
+Salmon Men
+Sathington Waltz
+Sathington Willoby
+Sathington Willoughby
+Scissor Man
+Scissorman
+Semi-Wondrous Boat Ride
+Separation Anxiety
+Shake Hands With Beef
+She Loves Me Not|She Loves Me Not (Spinna Crazy dub)
+Silly Putty
+Sinister Exaggerator
+Slow Diver
+Slow Divers
+Smaller and Smaller
+So What!|So What! (Deep Red's Downbeat Addiction)|So What! (Jane's House) (Deep Red's Dancefloor dub)
+Sol Invictus
+Something for the Girl With Everything
+Something Strirring
+Sound Check 1
+Sound Check 2
+Sound Check 3
+Sound Check 4
+Sound Check 5
+Sound Check 6
+Sound Check 7
+Sound Check 8
+South Park Theme
+South Park Themes
+Space Farm
+Spanish Eyes
+Spirit
+Splash a Little Water on It
+Standing in the Shower
+Standing in the Shower... Thinking|Standing in the Shower...Thinking
+Star A.D.
+Stop (live in-studio), Price I Pay, The Riches, True Nature|Stop , Price I Pay, The Riches, True Nature
+Strays
+Strays, Been Caught Stealing
+Suffer Some
+Sunny Side Up
+Superhero|Superhero (Entourage)
+Surprise
+Sweet Emotion
+Sympathy
+Sympathy for the Devil
+Take This Bottle
+Talk
+Ted
+Temporary Phase
+The Air Is Getting Slippery
+The Antipop
+The Ballad of Lemmiwinks
+The Big Kahuna
+The Carpenter and the Dainty Bride
+The Chastising of Renegade
+The Cowboy Song
+The Devil Went Down to Georgia
+The Dream
+The Ends?
+The Family and the Fishing Net
+The Final Countdown
+The Final Voyage of the Liquid Sky
+The Genuine Article
+The Grade
+The Heckler
+The Jungle
+The Last Superpower aka Rapscallion|The Last Superpower
+The Last to Know
+The Making of the Strays Album
+The Mod Squad Theme
+The Morning After
+The Ol' Diamondback Sturgeon
+The Ol' Grizz
+The Old Diamondback Sturgeon
+The Perfect Crime
+The Pressman|Pressman
+The Return of Sathington Willoughby
+The Riches
+The Scheme
+The Seven
+The Storm
+The Thing That Should Not Be
+The Trek
+The Valley
+The World Is Yours
+Theme From Midnight Cowboy
+Theme From Shaft
+Theme From South Park
+Then She
+Then She Did...
+They
+Thieves
+This Town Ain't Big Enough for Both of Us
+Those Damn Blue Collar Tweakers
+Three Days, Part 1
+Three Days, Part 2
+Tippi Toes
+To Defy
+To Match the Sun
+Track Five
+Tragedy's a' comin
+Tragedy's A'Comin'
+True Love
+True Nature|True Nature (Video)
+Twisted Tales
+Ugly in the Morning
+Ultimate Reason
+Uncle Fucker
+Underground
+Was it an enjoyable experience recording 'Angel Dust'?
+We
+We Will Rock You
+Welcome to This World|Welcome to This World (abridged)
+What are you all doing now?
+What changes have taken place between the two albums?
+What difference has success made to you?
+What do you think the press will have to say about 'Angel Dust'?
+What frame of mind were you in when you recorded 'Angel Dust'?
+What inspired 'Angel Dust'?
+What is 'Crack Hitler' about?
+What made you choose the title of the album?
+What Makes Baby Cry?
+What was your major concern when you came to record the album?
+What was your worst ever gig?
+What Would Brian Boitano Do?
+What would you like to be Faith No More's epitaph?
+What's 'Small Victory' about?
+When did you start recording 'Angel Dust'?
+Where does the inspiration come for your songs?
+Whole Lotta Love
+Why are you releasing a Bee Gees cover as your latest single?
+Why did you choose to do a cover of 'Midnight Cowboy'?
+Why did you choose to work with producer Matt Wallace again?
+Why Do You Bother
+Wonkmobile
+Words Right Out of My Mouth
+Would for You
+Wounded Knee
+Wrong Girl
+Wynona's Big Brown Beaver
+Xanadu
+Year of the Parrot
+You Can't Kill Michael Malloy
+YYZ

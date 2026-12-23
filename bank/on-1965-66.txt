@@ -1,0 +1,16 @@
+prompt: Name a song on Rubber Soul, Revolver or Pet Sounds.
+note: The Beatles 1965 and 1966 (UK albums), the Beach Boys 1966.
+kind: title
+group: songs
+source: original track listings
+rejects: Yesterday; Good Vibrations; Paperback Writer; Day Tripper; We Can Work It Out; Help!; Ticket to Ride; Surfin' U.S.A.; California Girls; Penny Lane; I've Just Seen a Face; It's Only Love; Barbara Ann; Rain
+[1]
+Eleanor Rigby; Yellow Submarine; In My Life; God Only Knows; Wouldn't It Be Nice; Norwegian Wood (This Bird Has Flown)|Norwegian Wood
+[2]
+Michelle; Drive My Car; Nowhere Man; Here, There and Everywhere; Good Day Sunshine; Tomorrow Never Knows; Taxman; Sloop John B; Got to Get You Into My Life; Girl
+[3]
+I'm Only Sleeping; She Said She Said; And Your Bird Can Sing; For No One; Think for Yourself; The Word; You Won't See Me; I'm Looking Through You; If I Needed Someone; Run for Your Life; Caroline, No; I Just Wasn't Made for These Times; Pet Sounds; You Still Believe in Me; Don't Talk (Put Your Head on My Shoulder)|Don't Talk; Love You To; Doctor Robert
+[4]
+That's Not Me; I'm Waiting for the Day; Let's Go Away for Awhile; I Know There's an Answer|Hang On to Your Ego; Here Today; Wait; I Want to Tell You
+[5]
+What Goes On

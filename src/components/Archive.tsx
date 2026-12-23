@@ -1,5 +1,5 @@
-import { ARCHIVE_DAYS, ARCHIVE_PRICE } from '../game/config';
-import { dateOfDay, formatShortDate } from '../game/dates';
+import { ARCHIVE_PRICE } from '../game/config';
+import { dateOfDay, formatShortDate, pastDays } from '../game/dates';
 import { formatPoints, score } from '../game/scoring';
 import type { Save } from '../game/storage';
 import { hrefFor } from '../hooks';
@@ -14,21 +14,21 @@ interface Props {
 }
 
 export function Archive({ today, save, unlocked, onLocked }: Props) {
-  const days = Array.from({ length: Math.min(today, ARCHIVE_DAYS) }, (_, i) => today - 1 - i);
+  const days = Array.from({ length: pastDays(today) }, (_, i) => today - 1 - i);
 
   return (
     <main className="archive">
       <p className="eyebrow eyebrow--left">
         <span>The archive</span>
       </p>
-      <h1 className="archive__title">The last {ARCHIVE_DAYS} days.</h1>
+      <h1 className="archive__title">The last {pastDays(today)} days.</h1>
 
       {!unlocked && (
         <div className="card upsell">
           <div>
             <strong>Unlock the full archive</strong>
             <span>
-              Replay any of the last {ARCHIVE_DAYS} days, every day. {ARCHIVE_PRICE}, once. Archive games never touch
+              Replay any of the last {pastDays(today)} days, every day. {ARCHIVE_PRICE}, once. Archive games never touch
               your daily streak.
             </span>
           </div>

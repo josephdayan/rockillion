@@ -1,0 +1,44 @@
+prompt: Name a past or present member of Arctic Monkeys, the Strokes, the Killers or Franz Ferdinand.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Alex Turner|Alexander David Turner
+Julian Casablancas|J Casablancas
+Brandon Flowers|Brandon Richard Flowers
+Matt Helders|Matthew Helders
+Albert Hammond, Jr.
+Alex Kapranos|Alex Kopranos|Alexander Paul Kapranos Huntley|Kapranos
+Fabrizio Moretti
+[2]
+Nick O'Malley
+Nick Valensi
+Jamie Cook|Jamie Robert Cook
+Nikolai Fraiture
+Ronnie Vannucci Jr.
+Dave Keuning|Keuning
+Mark Stoermer
+Nick McCarthy|Nicholas John McCarthy|McCarthy
+Bob Hardy
+Paul Thomson|Paul Robert Thomson
+Miaoux Miaoux|Julian Corrie
+[3]
+Andy Knowles
+Audrey Tait
+Brian Havens
+Dell Neal
+Dino Bardot
+Matt Norcross
+Tommy Marth
+Ted Sablay|Theodore Sablay
+Ray Suen|Raymond Liang Suen
+Brian Karscig|Brian Joseph Karscig|Brian Karzcig
+Jake Blanton
+Nicky Egan
+Rob Whited
+Tom Rowley|Thomas Lee Rowley|Thomas Rowley
+Tyler Parkford
+[5]
+Andy Nicholson
+[4]

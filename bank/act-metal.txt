@@ -1,0 +1,1407 @@
+prompt: Name a rock act with a metal, a gem or a mineral in its name.
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Metallica|Metalica
+Iron Maiden|Ironmaiden|Maiden
+Pearl Jam|Mookie Blaylock|PJ
+Steely Dan
+Silverchair|Sliverchair|Silver Chair
+Iron Butterfly
+Goldfinger
+Tin Machine
+[2]
+Freddie Mercury|Freddy Mercury|Frederick Mercury
+Neil Diamond|Neil Daimond|Neil Leslie Diamond|N. Diamond
+Golden Earring|The Golden Earring|The Golden Earing|Golden Earing|Golden Earrings|Golden Ear Ring|The Golden Earrings
+Diamond Head
+Silverstein
+Metal Church
+Eagles of Death Metal|Eagels of Death Metal|Eagles Of Deathmetal|EoDM
+Mercury Rev
+King Diamond
+Quicksilver Messenger Service
+A Silver Mt. Zion|ASMZ|Thee Silver Mountain Reveries|The Silver Mount Zion Memorial Orchestra And Tra-La-La Band|Thee Silver Mt. Zion Memorial Orchestra|Silver Mt Zion|Thee Silver Mt. Zion Memorial Orchestra & Tra-La-La Band|A Silver Mount Zion|The Silver Mt. Zion Orchestra & Tra-la-la Band with Choir|The Silver Mt. Zion Memorial Orchestra & Tra-La-La Band|Rebecca Foon|Beckie Foon|David Payant
+Gem Archer|Gem Arthur|Colin Murray Archer
+Steel Panther|Metal Skool|Danger Kitty|Metal Shop|National Lampoon's Metal Skool|Metal Sludge All-Stars
+Iron Savior
+Nanowar of Steel|Nanowar
+Andrew Gold|A. Gold|Andrew M. Gold|Andrew Maurice Gold
+Silversun Pickups|SSPU
+Steeleye Span|Steele Eye Span|Steel Eye Span
+Chrome
+Agent Steel|AgentSteel
+Steelheart|Steel Heart
+Five Iron Frenzy|FIF|5 Iron Frenzy
+Crystal Bowersox|Crystal Lynn Bowersox
+GEM|Tang Tsz-kei|Gloria Tang Sze-wing|GEMM|Get Everybody Moving|Dèng Shīyǐng|Gloria Tang|Gem Tang|Get Everyone Moving|Gloria Tang Shi-wing|Gloria Tang Tsz-Kei
+Crystal Lake
+Dué le quartz
+Silver Jews|Silver Jews and Nico|The Silver Joos
+Chrome Division
+Iron Fire
+Crystal Castles
+[3]
+Iron Reagan
+The Iron Maidens
+Amber Pacific|Follow Through
+Marian Gold|Hartwig Schierbaum
+Franz Stahl|Franz Kenneth Stahl
+Quartz
+Jade Warrior
+Pearls Before Swine
+My Brightest Diamond
+Brothers of Metal
+Steel Prophet
+Metalium
+Iron Monkey
+Iron & Wine
+Crystal Viper
+Iron Mask
+Rolling Quartz
+Metalucifer
+Heavy Metal Kids|HMKids
+SU-METAL|SUMETAL
+Omega Lithium
+Sacred Steel
+Iron Angel
+Jade Puget|Jade Errol Puget
+Drake Tungsten
+Bob Seger & the Silver Bullet Band|Seger, Bob and the Silver Bullet Band|Bob Segar & the Silver Bullet Band
+Diamond Dogs
+John Steel
+Crystal Eyes
+Crystal Ball
+Amber Asylum
+Pearl Aday
+Hiss Golden Messenger
+Goldfrapp|ColdFrapp|Goldfrap
+Steel Attack
+Andrea Ferro
+Amber Run
+Poppy Mercury|Poppy Yusfidawaty
+Spinetta Jade
+Les Gold
+Opera Multi Steel
+CRYSTAL KING|クリスタルキング|CRYSTALKING|THE CRYSTAL KING
+Ruby the Hatchet
+Steelwing
+The Golden Cups|ザ・ゴールデン・カップス
+Metal Allegiance
+Jonathan Silver|John Silver
+Tripp Eisen|Tod Rex Salvador
+Cobalt
+The Silver Shine
+American Steel
+Silver Mountain
+Golden Smog
+Amber Coffman|Amber Down Coffman|Amber Coff|Amber Dawn Coffman
+Bronze Radio Return
+The Blue Diamonds|Blue Diamonds
+Josh Silver
+Crystal Fighters|Chrystal Fighters
+Golden Apes
+GARNET CROW
+Kunt Metal Colombia
+Iron Lung
+Emerald
+Gold
+Golden Bomber|ゴールデンボンバー
+Patrick R. Golden
+Metal Inquisitor
+Iron Claw|Ironclaw
+Gabo Ferro
+Golden Life
+Cheetah Chrome|Cheetah Chrome And The Knobs
+Such Gold
+Platinum Blonde|Platinum Blond|The Blondes
+Ruby Haunt
+Black Diamond Heavies
+Power Metal
+Emerald Sun
+Diamond Yukai|ダイアモンド✡ユカイ
+The Golden Palominos|Golden Palominos
+Sound of Ruby
+The Gems
+Vegan Black Metal Chef
+The Mercury Program
+Iron City Houserockers
+Crystal Gayle|Cristal Gayle|Crystal Gale|Crystal Galye
+Iron Mike Norton|Michael Shaun Norton
+Gregg Diamond|Gregory Oliver Diamond
+Cheetah Chrome Motherfuckers|C.C.M.
+Crystal Palace
+Dave Bronze|David Bronze|David Eric Bronze
+Frantic Amber
+IRON ATTACK!
+Indian Jewelry
+Black Jade
+Crying Steel
+Blut + Eisen|Blut und Eisen
+Pearl Handled Revolver
+The Mercury Tree
+Two Tons of Steel
+Brass Against
+Steel Hook Prostheses
+Blood Ruby
+Crystal Stilts
+Heart of Gold Band|The Ghosts
+Iron Cross
+Lapis Lazuli
+Shadows of Steel
+Legs Diamond
+Nite Jewel
+Golden Resurrection
+Golden Shoulders
+Iron Man
+Opal
+Emerald Rose
+Dr. Steel
+Guarda de Ferro
+Golden Core
+Lit silver
+Steel Aggressor
+Chrome Hoof
+Jemina Pearl
+Platinum Weird
+Guadalupe Plata
+Iron Void
+Silver Machine
+All for Metal
+The Emerald Dawn
+The Silver Bars
+Diamond Construct
+Diamante Eléctrico
+Young Gun Silver Fox
+Tin Star Orphans
+Chicken Diamond
+Mother Iron Horse
+Absolute Steel
+Goldrush
+Silver Ash
+Steel Dawn
+Tungsten
+Crystal Tears
+Crystals
+Emerald Dream
+John Garcia and the Band of Gold
+Moonstone
+Detroit Emeralds|Detroid Emeralds|The Detroit Emeralds|The Detriot Emeralds
+Crystal Coffin
+Iron Curtain
+Iron Wave|Железный Поток|Iron Stream|Zhelezny Potok
+Trillion Ton Beryllium Ships
+Amber Smith
+Steel Pole Bath Tub|Steelpolebathtub|Steelpole Bathtub|Steel Pole Bathtub
+Silver Fist
+Steel Mill
+Opal Ocean
+Amber Broos|DJ 13 amps
+Steel Mammoth
+Flavor Crystals
+Throne of Iron
+Diamond Skull
+Golden Silvers
+Spring Silver|K Nkanza
+PINK SAPPHIRE
+Jizzy Pearl|James Wilkinson
+PEARL
+Ruby Mars
+Chrome Ghost
+Crystal Throne
+Liquid Steel
+Our Man in the Bronze Age
+Pearl Charles|Pearl Lucia Wengrod|CHARLES PEARL LUCIA
+[5]
+Silver Apples
+[4]
+0%Mercury
+12 Golden Years
+18 Karat Gold|Achtzehn Karat Gold
+21 Eyes of Ruby
+5 Billion in Diamonds
+Ac Sapphire
+Acapulco Gold
+Acier
+Acoustic Steel
+Acres of Diamonds
+Age of Steel
+Alaska Gold Rush
+Alex Stahl
+Alexandra Brass Band
+Alice Ruby
+Alien Stash Tin
+Alive - A Tribute to Pearl Jam|Pearl Jam UK
+All in the Golden Afternoon
+Alligator Crystal Moth
+Alloy
+Alloy Mental
+Aluminium Folie Band
+Aluminum
+Aluminum Babe
+Aluminum Falcon
+Amber|Amber DK|Amber M.C. Cremers
+Amber Arcades|Annelotte de Graaf
+Amber Bullet
+Amber Daybreak
+Amber Dogs
+amber gris
+Amber Inn
+Amber Light Choices
+Amber Mark
+Amber Platypus
+Amber Rae Slade
+Amber Route
+Amber Spyglass
+Amber Town
+Amber Wild
+Amber Witches
+Amber's
+American Pearl
+AMETHYST
+Amethyst Falls
+An Emerald City
+And the Golden Choir
+Anita O'Night & The Mercury Trio
+Ann Steel
+Anton Jarl's Kind of Metal
+Arielle Silver
+Artifacts & Uranium
+Ashes in Sapphire
+Ashes of Iron
+Astral Amethyst
+Astro Alloy
+Audrey Pearl
+Austin Gold
+Aztec Jade
+Band of Gold
+Bandang Lapis
+Baron Thomas & the Blue Crystals
+Bars of Gold
+Beryllium
+Bethlehem Steel
+Big Iron
+Big Johnny Jewel
+Big Wy's Brass Band
+Black Chrome
+Black Diamond
+Black Diamond Bay
+Black Diamond Brigade
+Black Diamonds
+Black Gold
+Black Iron Prison
+Black Metal
+Black Metal Raccoons
+Black Metallica
+Black Pearl
+Black Steel
+Blaise Guld
+Blisted Pearl
+Blonde Diamond
+Blood & Iron
+Blood of Gold
+Blue Steel
+Bob Fleming and the Cambria Iron Company
+Bog Iron
+Boom in the Diamond Industry
+Born Gold
+Boy Golden
+Brass
+Brass Bed
+Brass Box
+Brass Camel
+Brass Castle|Brasscastle
+Brass Hearse
+Brass Kitten
+Brass Knuckle Boogie
+Brass Monkey
+Brass Owl
+Brass Riot
+Brass Tacks
+Brass Tongue
+Brett Eugene Ralph's Kentucky Chrome Revue
+Broken Gold
+Bronze
+Bronze Age Fox
+Bronze Eagle
+Bronze Fawn
+Bronze Hall
+Bronze Medals
+Bubamara Brass Band
+Bugs In Amber
+Bull of Apis Bull of Bronze
+By Blood And Iron
+Camp Crystal Lake
+Captain Swamp & The Miracle Crystal Ball
+Casino Steel|Stein Groven
+Cast Iron
+Cast Iron Arms
+Cast Iron Hike
+Cathedral Pearls
+Catholic Metal Rising
+Chaos Emeralds
+Chris Evans-Ironside|Chris Evans|Christopher John Evans-Ironside
+Chrome Castle
+Chrome Cranks|The Chrome Cranks
+Chrome Daddies
+Chrome Locust
+Chrome Molly
+Chrome Moses
+Chrome Over Brass
+Chrome Reverse
+Chrome Rt
+Chrome Shelled
+Chrome Shift
+Chrome Skulls
+Chrome Waves
+chrome.fm
+City of Gold
+Cobalt-60
+Cobalt & the Hired Guns
+Cobalt Chapel
+Cobalt Cranes
+Cold Blue Steel
+Cold Steel
+Conquest of Steel
+Copper
+Copper Age
+Copper & Congress
+Copper Bones
+Copper Crown
+Copper Dinosaur
+Copper Nickel
+Copper Thieves
+CRAZY DIAMOND
+Crimson Steel
+Crown Jewels
+Cruz de Ferro
+Crystal
+Crystal Abyss
+Crystal Age
+Crystal and Runnin' Wild
+Crystal Antlers
+Crystal Axis
+Crystal Balloon
+Crystal Balls
+Crystal Blaze
+Crystal Blue
+Crystal Breed
+Crystal Bridge
+Crystal Bright & the Silver Hands
+Crystal Canyon|Crystal Cannon
+Crystal Castle
+Crystal Cavern
+Crystal Chandelier|The Crystal Chandelier
+Crystal Circus
+Crystal City
+Crystal Cloisters
+Crystal Crow
+Crystal Darkness
+Crystal de Seda
+Crystal Desert
+Crystal Dream
+Crystal Fairy
+Crystal Fire
+Crystal Garden
+Crystal Gates
+Crystal Haze
+Crystal Head
+Crystal Image|Crystals Image
+Crystal Jacqueline|Jacqueline Bourne
+Crystal Joilena
+Crystal Knight|Gusty|Rough
+Crystal Mansion
+Crystal Maze
+Crystal Methodist
+Crystal Ocean
+Crystal Phoenix
+Crystal Pistol
+Crystal Pride
+Crystal Radio
+Crystal Rain
+Crystal Roxx
+Crystal Sect
+Crystal Skies
+Crystal Skulls
+Crystal Soda Cream
+Crystal Spiders
+Crystal Syphon
+Crystal Thoughts
+Crystal Tusk
+Crystal Warlock
+Crystal Winds
+Crystal World
+Crystalline Darkness
+Crystalline Thunderbolts Pierce the Sacred Mountain
+Curlys Jewels
+Cutting Jade
+Cyanna Mercury
+D-Metal Stars
+Daantje & The Golden Handwerk
+Dan Ruby
+Daniel James' Brass Camel
+Danny Diamond and The Rubies|Danny Diamond
+Dark Diamonds
+Dave Steel
+Dawn Golden|Dexter Tortoriello
+Dawn Golden and Rosy Cross
+Deadlines and Diamonds
+Death Metal Rabbits
+Depleted Uranium
+Detroit Metal City|デトロイト・メタル・シティ|DMC
+DIAMANTE|Diamante Bovelli|Diamante Azzura Bovelli
+Diamond
+Diamond 6
+Diamond Black
+Diamond Chazer
+Diamond Daddio's
+Diamond Dawn
+Diamond Dog
+Diamond Dust
+Diamond Eyed Princess
+Diamond Falcon
+Diamond Fist Werny
+Diamond Hands
+Diamond Lane
+Diamond Nights
+Diamond Plate
+Diamond Reo
+Diamond Rexx|Diamond Rex
+Diamond Rugs
+Diamond Sea
+Diamond Watch Wrists
+Diamond Youth
+Diamonds Guns Gold
+Diamonds Hadder
+Diente de Oro
+Dirty Gold
+Diving for Pearls
+Dodd Ferrelle & The Tinfoil Stars
+Dogs and Diamonds
+Double Diamond
+Doug Deming & The Jewel Tones
+Douglas Diamond
+Dracma Metal|Dracma
+Dungeon Steel
+Ebba Gold
+Eisen
+Electrik GEM
+Emerald City
+Emerald City Council
+Emerald Hymns
+Emerald Lord
+Emerald Mind|Diadema
+Emerald Night
+Emerald Park
+Emerald Portal
+Emerald Rain
+Emerald Rising
+Emerald Sabbath|Emerald Sabath|Emeral Sabbath
+Empire Strikes Brass
+English Steel
+Eric Steel
+Every Silver Lining Has a Cloud
+Extra Golden
+Eyes Like Diamonds
+Eyes of Emerald Green
+Fabulous Diamonds
+Faine Jade
+Fallow Gold
+False Metal
+Ferri-Chrome
+Ferrum Dei
+Fil di Ferro
+Filigree Silver God
+Fist of Steel
+Fly Golden Eagle
+Fool's Gold|Fool's Good
+For Opal
+Forever Amber
+Forever Emerald
+Fortress of the Pearl
+Frank & The Gold Searchers
+French Folk Metal
+Full Metal Jacketz
+Funkrust Brass Band
+Garnet
+Gary Busey Amber Alert
+Gary Gold
+Gary Holton and Casino Steel
+Gate of the Silver Star
+Gem & the Deadheads
+Gem Boy|GemBOY
+Gem City
+Gem Club
+GEMS
+Germanic Iron
+Gianluca Ferro
+Glam Metal Detectives
+Go For Gold
+Gob Iron
+Gold and Silver
+Gold & Youth
+Gold Bars
+Gold-Bears|The Gold Bears
+Gold Cage
+Gold Celeste
+Gold Chains & Sue Cie
+Gold Class
+Gold Connections
+Gold Digger
+Gold Dime
+Gold Dust
+Gold Five
+Gold, Frankincense & Disk Drive|G.F.D.D.
+Gold, Frankincense, & Myrrh
+Gold Key
+Gold Kids
+Gold Lake
+Gold Leaves
+Gold Light
+Gold Motel
+Gold Necklace
+GOLD ROCKS
+Gold Route
+Gold Spectacles
+Gold Spire
+Gold Star
+Gold Vine
+Golden
+Golden Age
+Golden Age of Ballooning
+Golden Age of Porn
+Golden Animals
+Golden Ashes
+Golden Avant-Garde
+Golden Avatar
+Golden Axe|Goldenaxe
+Golden Bats
+Golden Bear
+Golden Blood
+Golden Bloom
+Golden Bug|Antoine Harispuru
+Golden Bullet
+Golden Cats
+Golden Caves
+Golden Cities
+Golden City
+Golden Cup
+Golden Curls
+Golden Dawn
+Golden Dawn Arkestra
+Golden Daze
+Golden Drag
+Golden Edge
+Golden Fang
+Golden Gardens
+Golden Gasoline
+Golden Girls
+Golden Glow
+Golden Goose
+Golden Gram|Graham Lebron|Gram Lebron
+Golden Grapes
+Golden Grrrls
+Golden Half|ゴールデン・ハーフ
+Golden Halos
+Golden Hours
+Golden Hymns Sing 'Hurrah'
+Golden Lake Diner
+Golden Lifestyle Band
+Golden Light
+Golden Nugget
+Golden Pelicans
+Golden Pig Electric Blues Band
+Golden Record
+Golden Retrieval
+Golden Rough
+Golden Rules
+Golden Seams
+Golden Shower
+Golden Starlet|The Golden Starlets
+Golden State
+Golden Sunbird
+Golden Syrup Lovers
+Golden Tanks
+Golden Tombs
+Golden Torso
+Golden Triangle
+Golden Turtle
+Golden Violence
+Golden Void
+Golden Wave
+Golden Youth
+Good Night Gold Dust
+Grasshopper & The Golden Crickets
+Greg Golden Band
+Grief of Emerald
+GROW JEWEL
+Guld-Lars
+Günther Gold|Günther J. Gold|G. J. Gold
+Gypsys of the Golden Sun
+Hanz Bronze
+Harlequin Gold
+Heart Of Gold
+Heart to Gold
+Heavy Metal
+Heavy Metal Army
+Heavy Metal Horns
+Heavy Metal Jazz Concepts
+Heavy Metal Ninjas
+Heavy Metal Perse
+Heavy Metal Shrapnel|Andrew Lee's Heavy Metal Shrapnel
+Her Golden Whip
+Hi Ho Silver, Away!
+Hi Ho Silver Oh
+Holy+Gold
+Holy Golden
+Hot Tin Roof
+House of Amber
+Human Steel
+Hyborian Steel
+Ice on Mercury
+Icy Steel
+Igni Et Ferro
+Ignis Uranium
+II Mercury
+Imperial Crystalline Entombment
+Imperial Jade
+In Golden Tears
+IRON
+Iron Age
+Iron Age Pig
+Iron Allies
+Iron Altar
+Iron & Rope
+Iron & Stone
+Iron Assault
+Iron Banner
+Iron Bastards
+Iron Belly
+Iron Blade
+Iron Blanket
+Iron Buddha
+Iron Butter
+Iron Cathedral
+Iron Chic
+IRON-CHINO
+Iron Christ
+Iron City Hooligans
+Iron Clad|Irod Clad
+Iron Covenant
+Iron Crow
+Iron Crown
+Iron Darkness|Eiserne Dunkelheyt
+Iron Dogs
+Iron Driver
+Iron Duke
+Iron Eagle
+Iron Eater
+Iron Firmament
+Iron Fist
+Iron Flames
+Iron Flesh
+Iron Force
+Iron Front
+Iron Gag
+Iron Gate
+Iron Gauntlet
+Iron Ghost
+Iron Giant
+Iron Grave
+Iron Griffin
+Iron Heart
+Iron Heel
+Iron Horse|Ron Keel's Iron Horse
+Iron Horses
+Iron Hunter
+Iron Jinn
+Iron Kindl Pest
+Iron Kingdom
+Iron Kite|铁风筝
+Iron Kobra
+Iron Lamb
+Iron Linings
+Iron Lizards
+Iron Lung Corp
+Iron Lungs
+Iron Maidnem
+Iron Mind
+Iron Moth
+Iron Mountain
+Iron On
+Iron Pike
+Iron Price
+Iron Rainbow
+Iron Ram
+Iron Rider
+Iron Scepter
+Iron SeaWolf
+Iron Sharpens Iron
+Iron Slaught
+Iron Sliver
+Iron Spell
+Iron Stab
+Iron Steel
+Iron Thrones
+Iron Tongue
+Iron Trap
+iron Tusk
+Iron Virgin
+Iron Witch
+Iron Youth
+Ironed Out
+Itay Pearl|איתי פרל|Itai Pearl
+Ivy Gold
+Jack of Diamonds
+Jack Ruby
+Jacob Golden
+Jade
+Jade Arcade
+Jade B. Cyrus
+Jade Bird
+Jade Emperor
+JADE FOREST COMPANY
+Jade Hairpins
+Jade Jackson
+Jade LeMac
+Jade Like The Stone|Jade Danielle Williams
+Jade McNelis
+Jade not Jane
+Jade The Moon
+Jade The Nightmare
+Jade TV
+Jade Weapon
+Jake and the Family Jewels
+James Rivera's Metal Wave
+Japanese Folk Metal
+Jason Mercury
+Jason Steel
+Jet Black Diamonds
+Jewel
+Jewel Akens|Jewel Atkins|Jewel Eugene Akins
+JeWeL li Ght
+jewel ring
+Jewel Stone Prophets
+Jewel Throne
+jewelry
+Jim Diamond|James Aaron Diamond
+Jim Gold
+Jim Scaparotti and TINMAN Project
+John Gold
+John Moreland & The Black Gold Band
+Johnny Lithium
+Jorge Luis Del Hierro
+Joya Landis|Wanda Jeanne Vann Homes-Syed
+Juliette Jade
+Junco y Diamante
+Juno Pearl
+Jurassic Jade
+Karl Golden
+Kawasemiki Sougakudan 【JADE】
+Kid Chrome
+Kings of High Iron
+La Bronze
+La Maschera di Ferro
+La Perla Irregular
+La Plata
+Lady Dottie and the Diamonds
+Lapis Exilis
+Lapis Láser
+Lapis Lazly
+Lapis Niger
+Lapis:Ray
+Lavender Diamond
+Leadbelly Legacy Band
+Lethal Steel
+Lil' Band o' Gold
+Lil' Esther and Her Tin Stars
+Liquid Amber
+Liquid Diamonds
+Lithium
+Lithium 694
+Lithium Dawn|Ondrej Tvarozek
+Little Silver
+Living Metal
+London Metal Coalition
+Loose Diamonds
+Los Golden Zombies
+Lotti Golden
+Love Like Ruby
+Low vs. Diamond
+Lucifer in the Sky With Diamonds
+Luther Bonds & Emeralds
+Magic Jake And The Power Crystals
+Man of Steel
+Manic in Lithium
+Mão De Ferro
+Masquera di Ferro
+Masters of Metal
+Media Jeweler
+Medieval Steel
+Melting Point of Bronze
+Men o' Steel
+mercury
+Mercury Circle
+Mercury City
+Mercury Falling
+Mercury Heart
+Mercury Hill
+Mercury Killed Newton
+Mercury Lights
+Mercury Motors
+Mercury Radio Theater
+Mercury Rain
+Mercury Rising
+Mercury Rust
+Mercury Tide
+Mercury Tilt Switch
+Mercury X
+Mercury's Antennae
+Messengers of Metal
+Metal Alvin
+Metal Anger
+Metal Boys
+METAL CaSTLe
+Metal Clone X
+Metal Core Pony|Metalcorepony
+Metal Destroyer
+Metal Doughnut Band|Doughnut Metal Band
+Metal Genocide
+Metal Ghost
+Metal Hearts
+Metal Lady|Bíró Ica
+Metal Law
+Metal Marty Chandler
+Metal Mean Machine
+Metal Mercy
+Metal Mike
+Metal Mike, Alison & Julia
+Metal Militia
+Metal Mirror
+Metal Molly
+Metal Monkey Machine
+Metal Mountains
+Metal Music Machine|Metal Music Machines
+Metal Nobre
+Metal Onslaught
+Metal Orizon
+Metal Pitcher
+Metal Praise
+Metal Preyers
+Metal Safari
+Metal Scar Radio|铁痕电台-MSR
+Metal Scent
+Metal Service
+Metal Soldier
+Metal Sword
+Metal y Ca.
+Metallic Ass
+Metallic Falcons
+Metallica 2
+Metroid Metal
+Mia Pearl
+Mick Pearl|Michael William Pearl
+Ministry Üf Metal
+Mirror Gold
+Mo Solid Gold
+Moon of Steel
+Moonstone Continuum
+Moonstone Project
+Mother of Pearl
+Mothership Mercury
+Mt. Amber
+My Gold Mask
+My Iron Lung
+Native Alloys
+Nato Coles & The Blue Diamond Band
+Neon Pearl
+nervous steel
+Nick Diamonds|Nick T.|Nicholas Diamonds
+Nickel
+Nickel Arcade
+Nickel Eye
+Nickels & Dimes
+Nightfall Doom Metal
+Nirosta Steel|Steven Hall
+No Gold
+No Mercury
+no metal in this battle
+No Silver Bullet
+Nola Brass Band
+Norrbottens Järn
+Northern Gold
+Not Enough Gold
+Nothing Stays Gold
+Nuha Ruby Ra
+Nylands Järn
+Old Iron
+Old Iron King
+Old Silver Key
+On Diamond
+Onyx|Όνυξ
+Onyx Eyes
+Opal In Sky
+Opal Insight
+Opal Mag
+Opal Onyx
+Orange Gold Red
+Orchestra Gold
+ORO|Organic Revolution Orchestra
+Oro Cassini
+Oromocto Diamond
+Our Mercury
+Pacha Metal|Victor José Valdiviezo
+Pamela Golden
+Pearl and the Beard
+PEARL BOMB
+Pearl Brothers|パール兄弟|Pearl Kyoudai
+Pearl E. Gates
+Pearl Earl
+Pearl Handle
+Pearl Harbor
+Pearl Harbor & the Explosions
+Pearl Harbour
+Pearl In Wine
+Pearl Mallê
+Pearls
+Pearls and Brass
+Pearls of Swines
+Pearly*
+Pearly Drops
+Pearly Gate Music
+Pearly Goats
+Pedal Steel Transmission
+Penetration The Lords of Porn Metal
+Perla Bjurenstedt
+Perla Intveen
+Perlas Tus Ojos
+Perle
+Perlen Vor Die Säue
+Petri & Pettersson Brass
+Pirates Of Metal
+Piss Crystals
+PLANET GOLD
+Plata o Plomo
+Platinum
+Platinum Cat
+Platinum Overdose
+Platinum Peppers Family
+Platinum Trophy
+Plutonium
+Plutonium 74
+Plutonium Orange
+Polish Metal Alliance
+Possessed Steel
+Precious Metal
+Precious Metals
+Pretty Boy Floyd & The Gems
+Pure Country Gold
+Pure Gold
+Purple Rhinestone Eagle
+Que Metal
+Quicksilver
+Quicksilver Daydream
+Radar Mercury
+Raging Steel
+Rare Amber
+Ravenna Golden
+Rebecca Jade
+Red & Gold
+Red Eye Ruby
+Red Iron Crow
+Red Iron Orchestra
+Ricky Diamond
+Riddle of Steel
+Rin Tin Tiger
+Rin Tin Tin
+Rising Steel
+Ritual Steel
+Rodeo Ruby Love
+Ronnie Rocket & The Burning Chrome
+Rosy Tin Teacaddy
+Rough Diamond
+Roy Golden|Dorado Myself
+Ruby
+Ruby Amanfu|Rudy Amanfu|Eyram Ruby Amanfu Ashworth
+Ruby Ann
+Ruby Ann & The Boppin' Boozers
+Ruby Blue
+Ruby Bones
+Ruby Claire's Dead Flowers
+Ruby Cruiser
+Ruby Day
+Ruby Falls
+Ruby Fields|Ruby Phillips
+Ruby Force
+Ruby Fray
+Ruby Friedman|Melanie Friedman-McCarthy|Melanie Friedman
+Ruby Fruit Jungle
+Ruby Gill
+RUBY GOON
+Ruby Hill
+Ruby Hunter
+Ruby Isle
+Ruby Joe
+Ruby Jones
+Ruby Muse
+Ruby Palomino
+Ruby Pins
+Ruby Riot
+Ruby Rockatansky
+Ruby Throat
+Ruby Tuesdays
+Run Golden Boys
+Run Jewelry
+Runaway Diamonds
+Rusti Steel
+Rusti Steel and The Tin Tax
+Sad Iron
+Salt & Steel
+Sam & Ruby
+Sam Coffey and The Iron Lungs
+Sand Rubies
+Sandália de Prata
+Sapphire Solace
+Sapphire Thinkers
+Satin Nickel
+Savage Steel
+Savanna Silver Band
+Scandinavian Metal Praise
+Scrap Metal
+Seeker Pearl
+Sergeant Steel
+Seventh Crystal
+Sex Metal Death Cult
+Silber
+Silver|シルバー
+Silver Acid
+Silver Arm
+SILVER BEAST|ŚĨŁѴĔŘ БĚĂŠŦ
+Silver Bullet|Silvah Bullet
+Silver Bullets
+Silver Car Crash
+Silver Chalice
+Silver Chapter
+Silver Cities
+Silver Condor
+Silver Cord
+Silver Dagger
+Silver Daggers
+Silver Devil
+Silver Dirt
+Silver Dreamer
+Silver Dust
+Silver End
+Silver Fang
+Silver Fins
+Silver Fleet
+Silver Fox
+Silver Foxes
+Silver Ginger 5
+Silver Godling
+Silver Horses
+Silver In Cold Sorrow
+Silver Key
+Silver Knife
+Silver Lake
+Silver Leaf
+Silver Lining
+Silver Loves Mercury
+Silver Lynx
+Silver Material
+Silver Matter
+Silver Metre
+Silver Monochrome
+Silver Moth
+Silver Needle
+Silver Onion
+Silver/Paint
+Silver Ray
+Silver Rocket
+Silver~Rose
+Silver Salt
+Silver Salute
+Silver Samurai
+Silver Scooter
+Silver Screen|Cris Miller
+Silver Scrolls
+Silver Seraph
+Silver Shadows
+Silver Shampoo
+Silver Silhouette
+Silver Snakes
+Silver-Stevens
+Silver Story
+Silver Street
+Silver Studs
+Silver Summit
+Silver Sun|Silversun
+Silver Swans
+Silver Synthetic
+Silver Talon
+Silver Temple
+Silver Tongues
+Silver Torches
+Silver Touch
+Silver Travis
+Silver Walks
+Silver Wings
+Silverlake
+SILVERWARE
+Silvery
+Simnock on Steel
+Singles Plays Pearl Jam
+Sipario Power Metal Act
+Sir Walter Raleigh and the Tampa Jewels
+Sister Crystals
+Sitar Metal
+Skin Like Iron
+Slave Steel
+Society of the Silver Cross
+Solid Gold
+Solid Gold Cadillac
+Some Kind of Metallica|Some Kind of Metallica - UK Metallica Tribute Band
+Sons of Silver
+Sorry Golden State
+Soul of Steel
+Southern Steel
+Spanish Gold
+St. Metal
+Stainless Steel
+Stains of Amber
+Steel
+Steel Anchor
+Steel Angel
+Steel Arctus
+Steel Assassin
+Steel Bearing Hand
+Steel Breeze
+Steel Caps
+Steel City
+Steel Dragon
+Steel Dragster
+STEEL EMBLEM
+Steel Engraved
+Steel Fox
+Steel Horse
+Steel Inferno
+Steel Island
+Steel Mill Retro
+Steel Night
+Steel Raiser
+Steel Rangers
+Steel ReigN|SteelReigN
+Steel Rhino
+Steel River
+Steel Road
+Steel Rules Die
+Steel Saddle
+Steel Samurai
+Steel Seal
+Steel Tigers of Death!
+Steel Train
+Steel Trap
+Steel Vengeance
+Steel Warrior
+Steel Whip
+Steel Witch
+Steel Wolf
+Sterling Silver
+Steve Amber
+St.Lapis
+Stolen Silver
+Story Of Jade
+Super Sonic Silver Haze
+Surgical Steel
+Swedish Metal Aid
+Swift Silver
+Tabby Diamond
+Tall Tales and the Silver Lining
+Taste the Steel
+Tau Emerald
+Teddi Gold
+The Abominable Iron Sloth
+The Aluminum Group|Aluminum Group, The|Aluminum Group
+The Amber Electric
+The Amber Light
+The Amber Squad
+The Black Diamond Express
+The Black Diamonds|The Black Diamonds Band
+The Blood Mountain Black Metal Choir
+The Brass
+The Brass Action
+The Brass Buttons
+The Bronze Medal
+The Chromium Heart
+The Crystal Caravan
+The Crystal Casino Band
+The Crystal Furs
+The Crystal Set
+The Crystal Teardrop
+The Crystals|The Chrystals|Crystals, The
+The Damn Crystals|Tim Christensen and The Damn Crystals
+The Diamond Center
+The Diamond Light
+The Diamonds|Diamonds
+The Dreaded Diamond
+The Emerald Express
+The Emerald Isle
+THE EMERALDS
+The Fabulous Rhinestones|The Rhinestones
+The Fuzzy Crystals
+The Gold
+The Gold Needles
+The Gold Supply
+The Gold Tips
+The Golden Age of Nothing
+The Golden Awesome
+The Golden Boys
+The Golden Bubbles
+The Golden Catalinas
+The Golden Circles
+The Golden Dawn
+The Golden Dogs
+The Golden Dregs
+The Golden Fleece
+The Golden Grass
+The Golden Horde
+The Golden Horizon
+The Golden Motors
+The Golden Oaks
+The Golden Pastime|The Golden Pastime (Andrew A. Peterson)|Golden Pastime
+The Golden Republic
+The Golden Ring|گروه گلدن رینگ
+The Golden Seals
+The Golden Virgins|Golden Virgins
+The Groovy Metal Babies
+The Iron Cross
+The Iron Eye
+The Iron Heart
+The Iron Roses
+The Iron Sheiks
+The Jack Rubies
+The Jackpot Golden Boys
+The Jade Shader|Jade Shader
+The Jewels
+The John Steel Singers
+The Jumping Jewels|Jumping Jewels
+The Lapis-Christ Parallel
+The Lu Silver String Band
+The Mercury Arc
+The Mercury Four
+The Mercury Impulse
+The Mercury Seed
+The Metal Byrds
+The Metal Gurus
+The Metal Instrumental Music Project
+The Minneapolis Uranium Club|The Minneapolis Uranium Club Band|Uranium Club
+The Mystic Astrologic Crystal Band|Mystic Astrologic Crystal Band|The Mystic Astrological Crystal Band
+The New Quicksilver
+The Nickel Slots
+The Northern Ontario Black Metal Preservation Society
+The Nutley Brass|Nutley Brass
+The Onyx
+The Pearl Harts
+The Pearly Gatecrashers
+The Quicksilver Kings
+The Real ABBA Gold|The ABBA Tribute Band Janus
+The Rowan Amber Mill
+The Royal Tinfoil
+The Ruby Doe
+The Ruby Suns|Ryan McPhun and the Ruby Suns
+The Silver
+The Silver Beatles|The Silver Beetles|The Beatals
+The Silver Bells
+THE SILVER DOGS|ザ・シルヴァー・ドッグス
+The Silver Doors
+The Silver Hawks
+The Silver Hearts
+The Silver Lines
+The Silver Linings|TSL
+The Silver Seas|The Bees
+The Silver Starlings
+The Silver Tears
+The Silver Thread
+The Silver Tongues
+The Silver Wilburys
+The Silver Wizard Project
+The Silvery Boys
+The Sonic Jewels
+The Steel Leg vs. The Electric Dread
+The Steel Woods
+The Stella Brass
+The Tin Cans
+The Tin Man
+The Tin Syndrome
+Thee Gold Blooms
+THE.GOLDEN SPIDER
+Thomas Hunter and White China Gold
+Thong John Silver
+Three for Silver
+Tigerblood Jewel
+Tin Alley
+Tin Can Army|TCA
+Tin Can Bandits
+Tin Circus
+Tin-ear
+Tin Foil
+Tin Foil Phoenix
+Tin Foil Star
+Tin House
+Tin Huey
+Tin Idols
+TIN PALACE
+Tin Pan Alley|ティン・パン・アレー
+Tin Pot Society
+Tin Roof Cats
+Tin Soldiers
+Tin Tin
+Tin Tin Can
+Tin Twist
+Tinfoil
+Titanium
+Toledo Steel
+Tony Harnell & The Mercury Train
+Topaz
+True Iron Will
+Tungt Järn
+Turbowarrior of Steel|TWOS
+Turquoise
+Turquoise Feeling
+Turquoise Sun
+Twin Crystals
+Unclaimed Diamonds
+Uranium
+Uranium 235
+Uranium 9-Volt
+Uranium Cranium
+Uranium Orchard
+Uranium Scrap
+Uranium USSR 1972
+Velvet Steel
+VENDETTA FUCKING METAL
+Villiers and Gold
+Vinegar Into Pearl
+Vivaldi Metal Project
+War Iron
+Weed Diamond
+Wheelz of Steel
+White Diamond
+White Gold
+White Onyx Elephants
+Wild Steel
+Willie Pearl
+Wings of Steel
+Wisteria & Steel
+Wolf Crystal
+Wolfram
+Wondeur Brass
+Worn-Tin
+Wrought Iron
+Wrought Iron Hex
+Youngblood Brass Band|The Young Blood Brass Band|The Youngblood Brass Band
+Zinc
+Zircon Lounge
+Zircon Tribe
+Zulu Pearls

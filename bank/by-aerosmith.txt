@@ -1,0 +1,348 @@
+prompt: Name a song by Aerosmith.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Dream On|Dream On (Counterpart Studios, Ohio)|Dream On (False Start)|Dream On (MTV Anniversary)|Dream On (Philadelphia '90)|Dream On (Wbcn Massachusettes)
+I Don't Want to Miss a Thing
+Cryin'|Cryin' (fade)
+Sweet Emotion|Sweet Emotion (Music Hall, Boston)|Sweet Emotion (Wbcn Massachusettes)|Sweet Emotions
+Crazy
+Janie's Got a Gun
+Walk This Way|Walk This Way (Music Hall, Boston)|Walk This Way (Wbcn Massachusettes)
+[2]
+Love in an Elevator|Love in a Elevator|Love in elevator
+Livin' on the Edge|Living on the edge|Livin'on the Edge
+Rag Doll|Rag Doll (Rockappella)|Ragdoll
+Toys in the Attic|Toys in the Attic (Music Hall, Boston)|Toys in the Attic (Wbcn Massachusettes)|Toys in the Attie
+Mama Kin|Mam Kin|Mama Kin (Counterpart Studios, Ohio)
+Same Old Song and Dance|Same Old Song and Dance (Music Hall, Boston)|Same Old Song and Dance (Wbcn Massachusettes)
+Amazing|Amazin'|Amazing (orchestral)
+Last Child|Last Child (Wbcn Massachusettes)
+Draw the Line|Draw the Line (Music Hall, Boston)
+Back in the Saddle|Back in the Saddle (Wbcn Massachusettes)
+Eat the Rich
+What It Takes
+Jaded
+Train Kept a Rollin'|The Train Kept a Rollin'|Train Kept A Rollin' (Slow)|Train Kept A Rollin' (Fast)|Train Kept A Rolllin'|Train Kept A-Rolling|Train Kept a Rollin (credits)|Train Kept a Rollin' (Counterpart Studios, Ohio)|Train Kept a Rollin' (Music Hall, Boston)|Train Kept a Rollin' (Wbcn Massachusettes)
+The Other Side
+Pink
+Dude (Looks Like a Lady)|Dude|Dude (Dude This Way)|Dude (Look Like A Lady)|Dude (Looks Like A Lady) (Dude This Way) (A Cappela)|Dude (Looks Like a Lady) (Dude This Way) (a cappella)|Dude (Looks Like a Lady) (final pre-production)|Dude (look Likes A Lady)
+Angel
+[3]
+Rats In the Cellar|Rats in the Cellar (Music Hall, Boston)
+Lord of the Thighs|Lord Of The Things|Lord of the Thighs (Music Hall, Boston)|Lord of the Thights|Lords of the Thighs
+Big Ten Inch Record|Big Ten Inch Record (Music Hall, Boston)|Big Ten Inch Record (Wbcn Massachusettes)
+Hangman Jury
+Kings and Queens|Kings and Queens (Music Hall, Boston)
+Chip Away the Stone|Chip Away the Stone (Music Hall, Boston)
+Shut Up and Dance
+Seasons of Wither|Season of Wither
+Fever
+Monkey on my back|Money on My Back
+Hole in My Soul|A Hole in My Soul|Hole in My Sole
+Walkin' the Dog|Walking the Dog|Walkin' the Dog (Counterpart Studios, Ohio)|Walking the Dog (Cuts in)
+Milk Cow Blues|Milk Cow Blues (Music Hall, Boston)|Milkcow Blues
+Lick and a Promise
+Lightning Strikes
+One Way Street|One Way Street (Counterpart Studios, Ohio)
+Fly Away From Here
+Write Me a Letter
+No More No More
+S.O.S. (Too Bad)|S.O.S.|S.O.S.Too Bad
+Let the Music Do the Talking|Let the Music Do the Talkin'|Let the Music Do the Talking (Wbcn Massachusettes)
+Come Together
+Somebody|Somebody (Counterpart Studios, Ohio)
+Permanent Vacation|Permanent Vacation (final pre-production)
+Stop Messin' Around|Stop Messing Around|Stop Messin Round
+My Fist Your Face|My Fist Your Face (Wbcn Massachusettes)
+Deuces Are Wild
+F.I.N.E.|(F. I.N.E.)
+Girls of Summer
+Red House
+Home Tonight
+Pandora's Box|Pandora's Box (Counterpart Studios, Ohio)
+Walk on Water
+Blind Man
+I Wanna Know Why|I Wanna Know Why (Music Hall, Boston)
+Walk On Down
+Young Lust
+Get the Lead Out|Get the Lead Out (Music Hall, Boston)
+Falling in Love (Is Hard on the Knees)|Falling in Love
+Sick as a Dog
+Voodoo Medicine Man|Voodoo Medecine Man
+Make It|Make It (Counterpart Studios, Ohio)
+Get It Up|Get It Up (Music Hall, Boston)
+Boogie Man
+Darkness
+[5]
+Nobody's Fault
+[4]
+2nd Guitar Solo Daze
+A Thousand Days
+Adam's Apple
+Ain't Enough
+Ain't That a Bitch
+All Your Love
+Angel's Eye
+Announcement
+Announcements
+Announcer Talk
+Another Last Goodbye
+Attitude Adjustment
+Avant Garden
+Baby, Please Don't Go
+Back Back Train
+Back in the Saddle Again
+Bacon Biscuit Blues
+Bass & Drums Intermezzo
+Beautiful
+Beavis & Butthead (Blurb About Them)|Beavis & Butthead
+Beyond Beautiful
+Big 10 Inch
+Big 10 Inch Record
+Big Ten Inch
+Bitches Brew
+Bitch's Brew
+Bite the Hand That Feeds
+Bolivian Ragamuffin
+Bone to Bone (Coney Island White Fish Boy)|Bone to Bone|Bone to Bone (Coney Island Whitefish Boy)
+Bonus Nevins Vs. Marc Anthony Dub
+Boogie Man-Shut Up And Dance
+Brad's Studio Photographs
+Bright Light Fright
+Can't Stop Lovin' You
+Can't Stop Messin'
+Cheese Cake
+Chiquita
+Circle Jerk
+Closer
+Closing Credits
+Combination
+Conversation With Steven Tyler and Joe Perry
+Countdown to Midnight - Steven's Prayer
+Crash
+Crash and Burn
+Credits
+Critical Mass
+Cry Me a River
+Danger Street
+David Morton
+Dazed and Confused
+Devil's Got a New Disguise
+Don't Get Mad, Get Even
+Don't Stop
+Downtown Charlie
+Dream On - Live, 1974
+Dream On - Live, 1978
+Dream On - Live, 1980
+Dream On - Live, 1990
+Dream On - Live, 1994
+Drop Dead Gorgeous
+Druces Are Wild
+Dude Looks a Lady
+Dude (Looks Like A L
+Dulcimer Stomp
+End of the Line
+Eyesight to the Blind
+Face
+Fall Together
+Fallen Angel
+Fallen Angels
+Falling Off
+Fans
+Feel the Pain
+Flesh
+Flight of the Phoenix
+Freedom Fighter
+Friends
+Friends and Lovers
+Full Circle|Full Circle ( Full Size )
+Funky Thing
+Get A Grip
+Get The Lead Out/Movin Out/Peter Gunn
+Getting It Back Together
+Girl Keeps Coming Apart|Girl Keeps Coming Apart (final pre-production)
+Give Peace a Chance
+Going Down
+Good Evening Las Vegas
+Got to Find a Way|Gotta Find a Way
+Gotta Love It
+Guitar Improvisation
+Gut Bucket Blues
+Gypsy Boots
+Happy Birthday Tom Hamilton
+Harmonica Bass Jam Jelly
+Head First
+Heart's Done Time
+Helter Skelter
+Hollywood
+Hoodoo
+Hoodoo/Voodoo Medicine Man
+I Ain't Got You
+I Don't Wanna Miss a Thing
+I Don't Want to Miss a Thing / Taste of India / Animal Crackers
+I Live in Connecticut
+I'm Down|I'm Down (final pre-production)
+I'm Not Talkin'|I'm Not Talking
+I'm Ready|I'm Ready (Willie Dixon)
+Immigrant Song
+Intervention
+Is Anybody Out There?
+Jailbait
+Jesus Is on the Main Line
+Jig Is Up|The Jig Is Up
+Jim Survis
+Joanie's Butterfly
+Joe's Funky
+John Bionelli
+Joined at the Hip (Aerojam)|Joined at the Hip
+Just Push Play
+Kiss Your Past Good-Bye
+Kramer Solo (Wbcn Massachusettes)|Kramer Solo
+Krawhitham
+Lay It Down
+Lead in Music
+Lead-Out Music
+Legendary Child
+Legendary Child - Patriots Anthem
+Let It Slide
+Light Inside
+Line Up
+Listen to the Thunder
+Lizard Love
+Looking Like a Lady
+Love Comes Tumbling
+Love Comes Tumbling Down
+Love Lives - Home Tonight - Dream On
+Love Me Like a Bird Bog
+Love Me Like A Bird Dog
+Love Me Two Times|Love Two Times
+Lover Alot
+Luv Lies
+LUV XXX
+Magic Touch
+Major Barbara
+Making of 'Honkin' on Bobo'
+Mia
+Miami Madness
+Mother Popcorn
+Movin' Out
+My Adidas
+My Baby
+My Girl
+My Only Angel
+Never Loved a Girl
+Nine Lives|Nine Livis
+No Surprize|No Suprize|No Surprise
+Oasis in the Night
+Oh Well
+Oh Yeah
+On the Bus
+On the Road Again
+Once Is Enough
+Once Is Never Enough
+One Time
+One Time Too Many
+Opening S.E.
+Out Go the Lights
+Outta Your Head
+Pandora's Box (Night in a Rut) Rattlesnake|Pandora's Box Rattlesnake
+Peter Gun Catastrophe
+Peter Gunn
+Peter Gunn Theme|Peter Gunn Theme (Henry Mancini)
+Pre Show
+Prelude to Joanie
+Problems
+Push Comes to Shove
+Radio Ad For Gig
+Radio Apparences
+Rattlesnake Shake
+Rattlesnake Snake (Counterpart Studios, Ohio)|Rattlesnake Snake
+Reefer Head Woman|Reefer Headed Woman|Reefer Head Women
+Remember (Walking in the Sand)|Remember
+Riff and Roll
+Right Key, Wrong Key Hole
+Road Runner|Roadrunner
+Rock Against Prejudice
+Rock in a Hard Place (Cheshire Cat)|Rock in a Hard Place
+Rocking Pneumonia and the Boogie Woogie Flu|Rockin' Pneumonia and the Boogie Woogie Flu
+Round and Round
+Running Into Nowhere - The Cables
+Samurai
+Seasons of Whither (Music Hall, Boston)|Seasons of Whither
+Sedona Sunrise
+Shakedown City
+Shakey Ground
+Shame on You
+Shame, Shame, Shame
+Shela|Shela (Wbcn Massachusettes)
+She's on Fire|She's on Fire (Wbcn Massachusettes)
+Shit House Shuffle
+Sight for Sore Eyes|Sight for Sore Eyes (Music Hall, Boston)
+Simoriah|Simoriah (final pre-production)
+Sleeping Sickness
+Sleepy Sickness
+Smokestack Lightning|Smokestack Lightning (cuts in)
+Something
+Something's Gotta Give
+Soul Saver
+Spaced
+St. John|St. John (final pre-production)
+Stop Messin'
+Street Jesus
+Studio, Part 1
+Studio, Part 2
+Subway
+Sunny Side of Love
+Sunshine
+Take It Easy
+Take It Or Leave It
+Take It or Leave It #13
+Talk This Way
+Taste of India
+Tell Me
+Temperature
+The Album
+The Farm
+The Grind
+The Hand That Feeds
+The Hop|The Hop (Wbcn Massachusettes)
+The Lean, Clean Rocking Machine
+The Movie
+The Reason
+The Reason a Dog
+The Story of Aerosmith
+Theme From Spider Man
+Theme From 'Wayne's World'
+Think About It
+Three Mile Smile
+Three Mile Smile/Reefer Head Woman
+Time Has Come Today (B.G.M.)|Time Has Come Today
+Too Bad
+Train Kept A Rollin' (Fast) Incl. Get The Lead Out|Train Kept A Rollin' Incl. Get The Lead Out
+Train Kept A Rollin' Part 1
+Train Kept A Rollin' Part 2
+Trip Hoppin'
+Tyler's Gang
+Uncle Salty
+Under My Skin
+Under My Skin Reprise
+Up on the Mountain
+Voodoo Hoodoo
+Walk This Way Version 2
+Walking on Danger Street
+Water Song
+Water Song/Janie's Got a Gun
+We All Fall Down
+What Could Have Been Love
+What Kind of Love Are You On
+When The Lightning Strikes
+Wild Woman
+Wings Over Detroit
+Woman of the World|Women of the World
+Won't Let You Down
+Write Me|Write Me (Counterpart Studios, Ohio)
+You Gotta Move
+You See Me Crying

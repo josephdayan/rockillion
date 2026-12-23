@@ -1,4 +1,5 @@
-import { ARCHIVE_DAYS, ARCHIVE_PRICE, PAYMENT_LINK, QUESTIONS_PER_DAY, SECONDS_PER_QUESTION } from '../game/config';
+import { ARCHIVE_PRICE, PAYMENT_LINK, QUESTIONS_PER_DAY, SECONDS_PER_QUESTION } from '../game/config';
+import { pastDays } from '../game/dates';
 import type { Grade } from '../game/scoring';
 import { DEPTHS, TIER_ORDER, formatPoints } from '../game/scoring';
 import type { Stats } from '../game/storage';
@@ -117,9 +118,11 @@ export function StatsModal({ stats, onClose }: { stats: Stats; onClose: () => vo
 }
 
 export function Paywall({
+  today,
   onClose,
   onDevUnlock,
 }: {
+  today: number;
   onClose: () => void;
   onDevUnlock?: () => void;
 }) {
@@ -129,7 +132,7 @@ export function Paywall({
         {ARCHIVE_PRICE} <span>one-time</span>
       </p>
       <ul className="ticks">
-        <li>Replay any of the last {ARCHIVE_DAYS} days</li>
+        <li>Replay any of the last {pastDays(today)} days</li>
         <li>Every new challenge joins your archive the day after it runs</li>
         <li>No subscription. Archive games never affect your daily streak</li>
         {adsEnabled && <li>No more ads on this device</li>}

@@ -1,0 +1,1993 @@
+prompt: Name a song by Jerry Lee Lewis, the Everly Brothers, Eddie Cochran or Gene Vincent.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Great Balls of Fire|Great Ball of Fire|Great Balls Of Fire (Great Balls Of Fire)|Great Balls of Fire (2.4)|Great Balls of Fire (Brian Matthew's Saturday Club)|Great Balls of Fire (Patti Page's Big Record)|Great Balls of Fire (Steve Allen Show, 3nd Appearance)|Great Balls of Fire (Top Gun)|Great Balls of Fire (fast)|Great Balls of Fire (slow)|Greats Balls of Fire|Grest Balls of Fire|The Great Balls of Fire
+All I Have to Do Is Dream|Dream|All I Have to Do I Dream
+Bye Bye Love|By-Bye Love|Bye, Bye Love (Tk 1)
+Summertime Blues|Sumertime Blues|Summertime Blue
+Whole Lotta Shakin' Goin' On|Whole Lotta Shakin' Going On|Whole Lotta Shaking Going On|Whole Lotta Shaking Goin' On|Lotta Shakin' Goin' On|A Whole Lotta Shakin' Going On|Whol Lotta Shakin' Goin' On|Whola Lotta Shakin' Goin' On|Whola Lotta Shaking Goin On|Whola Lotta Shaking Going On|Whole Lot-Ta Shakin' Goin' On|Whole Lotta Sakin' Goin'On|Whole Lotta Shaken Going On
+C'mon Everybody|C' Mon Everybody
+Wake Up Little Susie|Wake Up Little Suzie|Wake Up Little Susy|Wake Up Little Susi|Wake Up, Little Susie (Tk 1)|Wake Up, Little Susie (Tk 13)|Wake Up, Little Susie (Tk 6)
+Cathy's Clown|Cathy's Clow
+Be Bop a Lula|Be Bob a Lula|Bebopalula|Be Bop A Lula (tema de Caniço)|Be Bop A Luna|Be Bop a Lula (The Girl Can't Help It)|Be Bop a Lula (Tk 4)|Be Bop a Lula (long False Start)|Be Bopalula|Be Bopp a Lula|Be Bup a Lula|Be bop a jula|Be-Bop-a-Lula (Gene Vincent vs. 13 Cats)
+[2]
+High School Confidential|High School Confidental|High School Confidencial|High School Confindential|High School Confinidential|High Schoon Confidential|High Scool Confidential|Highschool Confidential|Hight School Confidential
+Breathless|Breathless (3)|Breathless (D)|Breathless (Phillip Morris Show)
+Bird Dog|Birddog
+Walk Right Back|Walk Tight Back
+What'd I Say|What I Say|What 'd I Say|What did I say?|What'd I Say (4 channels)|What'd I Say (Cavern Club)|What'di Say
+Claudette|Cladette|Claudete
+Devoted to You
+Problems|Problems (Alt)
+Sweet Little Sixteen
+Crying in the Rain|Cryin' in the Rain
+When Will I Be Loved
+Poor Jenny
+Let It Be Me|Let It Be Me (Je t'appartiens)|Let It Be Me (Color)|Let It Be Me (Je t'apartiens)
+Crazy Arms
+Break Up|Breakup
+Lovin' Up a Storm|Lovin' Up the Storm|Lovin'up a Storm|Loving Up a Storm
+I Wonder If I Care as Much|I Wonder If I Care as Much (Tk 1)|I Wonder If I Care as Much (Tk 3)
+You Win Again|Your Win Again|You Win Again (Brian Matthew's Saturday Club)|You Win Again (master)|You Win Again (overdubbed master)|You Win Again (undubbed master)
+Twenty Flight Rock|Twenty Fight Rock|Tweety Flight Rock
+Say Mama|Say Mam
+Little Queenie|Little Queen|Little Quennie
+It'll Be Me|It will be Me
+Down the Line|Down the Line (Go Go Go)|Down the Line (Merv Griffin the Today Show)|Down the Line (Star Club Hamburg)|Down the Line (aka Movin On Down the Line)
+Weekend|Week End|Weedkend
+[3]
+Temptation|Temptation (#1)|Temptation (#2)|Temptation (#3)
+Three Steps to Heaven
+This Little Girl of Mine|This Little Girl Is Mine|This Little Girl of Mine (Tk 2)
+Lotta Lovin'
+Skinny Jim|Skinny Jim (piano overdub)
+I'll Make It All Up to You|I'll Make It All Up to You (3)|I'll Make It All Up to You (A)|I'll Make It All to You
+Lewis Boogie|Lewis Boogie (Brian Matthew's Saturday Club)
+Love of My Life|Love Is My Life|Love of My Life (take1)|Love of My Live|Love of My Love
+Maybe Tomorrow|Maybe Tommorrow|Maybe Tomorrow (Alt Tk)|Maybe Tomorrow (Tk 3)
+Jambalaya|Jambalaya (On the Bayou)|Jambalya
+Good Golly Miss Molly|Good Golly Miss Molley|Good Golly Miss Moly
+The Price of Love|Price of Love|The Price of Love (#1)|The Price of Love (#2)
+Teenage Heaven|Teenage Heaven (standard)
+Like Strangers
+Roll Over Beethoven
+Somethin' Else|Somethin'Else|Somethin' Else (Diner)|Something Else|Sometin' Else|Somthin' Else
+Should We Tell Him
+Love Is Strange
+Lucille|Lucille (repeat)
+Rocky Road Blues|Rock Road Blues
+Ebony Eyes
+Pretty Girl|Pretty Girls
+Baby Blue|Baby Blues
+Chantilly Lace
+End of the Road
+Fools Like Me|Fools Like Me (overdubbed master)
+Johnny B. Goode|Johnny B. Good|Johnney B. Good|Johnny B. Goode (4 channels)|Johny B. Goode|Jonny B. Goode
+Race With the Devil|Race With Thó Devil
+Take a Message to Mary|Message to Mary
+Waiting for a Train|Waitin' for a Train|Waiting for a Train (All Around the Watertank)|Waitin' for a Train (All Around the Watertank)
+I'll Sail My Ship Alone
+Down in the Willow Garden|Down In The Window Garden
+Milk Cow Blues|Milkcow Blues|Milk Cow Blues (25-08-59)
+Pistol Packin' Mama|Pistol Packing Mama|Pistol Packin' Mamma|Pistol Packin`Mama
+Save the Last Dance for Me
+Bluejean Bop|Blue Jean Bop|Blujean Bop|Blue Jeans Bop|Blue Lean Bop
+Long Time Gone
+Milkshake Mademoiselle|Milk Shake Mademoiselle|Milkshake Madamoiselle|Milkshake Mademoiselle (aka Milk Shake Mademoiselle)|Milkshakes Mademoiselle
+So Sad (to Watch Good Love Go Bad)|So Sad|So Sad (To Watch Good Love Gone Bad)|So Sad (to Watch Love Go Bad)|So Sad (to Watch a Good Love Go Bad)
+Mean Woman Blues
+Put Me Down
+Good Rockin' Tonight|Godd Rockin' Tonight|Good Rocking Tonight
+Invitation to Your Party
+Little Angel|Little Angel (fs - unissued)|Little Angel (no overdubs)
+Completely Sweet
+Matchbox|Matchbox (master)|Matchbox (overdubbed master)
+Your Cheatin' Heart|Your Cheating Heart
+My Love to Remember|My Love to Remember (incomplete)
+Muskrat
+Dark Lonely Street
+Half Loved|Half Loved (piano overdub)
+Put My Little Shoes Away|Put My Little Shoes Way
+Barbara Allen
+Cold Cold Heart
+Hound Dog
+Leave My Woman Alone|Leave My Woman Alone (Tk 5)|Leave My Women Alone
+Hello Josephine|Hello Josephine (My Girl Josephine)|Hello Josefine
+Kentucky
+Rockin' My Life Away
+It Hurt Me So|It Hurts Me So|It Hurt Me So (master)
+[5]
+Nervous Breakdown|Nervoes Breakdown|Nervous Break Down
+[4]
+20 Flight Rock
+24 Hours a Day
+3 Steps to Heaven
+39 And Holding
+40 Miles Of Bad Road
+500 Miles
+500 Miles Away From Home
+8 X 10
+A Brand New Tennessee
+A Change of Heart
+A Damn Good Country Song
+A Holy Night
+A Little Bit of Crazy
+A Little Peace and Harmony
+A Love 'em and Leave 'em Kinda Guy
+A Love'em and Leave'em Kinda Guy
+A Million Shades of Blue
+A Nickel for the Fiddler
+A Picture From Life's Other Side|Picture From Life's Other Side
+A Voice Within
+A Whiter Shade of Pale
+Abandoned Love
+Ac-Cent-Tchu-Ate the Positive
+Accentuate the Positive
+Adeste Fideles (O Come All Ye Faithful)|Adeste Fideles
+After So Many Years
+After the Fool You've Made of Me
+Ah, Pretty Girl|Ah, Pretty Girl (take 19) (previously unreleased)
+Ain't She Sweet
+Ain't That Lovin' You Baby
+Ain't That Too Much
+Ain't the Sweet
+Alabama Jubilee
+All Around the Watertank
+All I Ask of Life
+All I Do Is Dream
+All I Have Is to Dream
+All I Have to Do
+All I Have to Do Is...
+All I Have to Dream
+All My Dreams Come True
+All Night Long
+All Over Hell and Half of Georgia
+All the Good Is Gone
+All We Really Want to Do
+Alvin
+Always Drive a Cadillac
+Always It's You
+Am Abend auf der Heide
+Am I Blue|Am I Blue (standard)
+Am I That Easy to Forget
+Am I to Be the One
+Amanda Ruth
+Amazing Grace
+And for the First Time
+And I'll Go
+Angel of the Darkness
+Angels, From the Realms of Glory
+Anna Annabell
+Anna Annabelle
+Annie Had a Party
+Annie Has A Party
+Another Hand Shakin' Goodbye
+Another Place Another Time|Another Time, Another Place
+Another Saturday Night
+Any Single Solitary Heart
+Anyway You Want
+Aquarius
+Arkansas
+Arkansas Seesaw
+Arms of Mary
+As Long as I Live|As Long as We Live
+Asleep
+Autumn Leaves|Autumn Leaves (Les Feuilles mortes)
+Ave Maria
+Away in a Manger
+B-I-Bickey-Bi, Bo-Bo-Bo
+B-I-Bickey-Bi, Bo-Bo-Boo
+B-I-Bickey-Bi Bo Bo Go
+B-I-Bickley-Bo-Bo-Go
+Baby
+Baby Baby Bye Bye
+Baby Bye-Oh
+Baby Don't Believe Him
+Baby, Hold Me Close
+Baby Please Don't Go
+Baby What You Want Me to Do
+Baby, You've Got What It Takes
+Bad, Bad Leroy Brown
+Bad Moon Rising
+Ballad of a Teenage Queen
+Ballad of Forty Dollars|The Ballad of Forty Dollars
+Be Bob a Loo La
+Be-Bop
+Be Bop a Lula 1969
+Be Bop a Lula '59
+Be-Bop-A-Lula '62
+Be Bop a Lula '69
+Be Bop Boogie Boy
+Be Honest With Me
+Be My Love Again
+Beautiful Brown Eyes
+Beautiful Dreamer
+Because They're Young
+Before I Met You
+Before the Next Teardrop Falls
+Before the Night Is Over
+Before the Snow Falls
+Better Not Look Down
+B.I.Bickey-Bi Bo-Bo-Go|Bi-Bickey-Bi-Bo-Bo-Go
+Big Blon' Baby
+Big Blond Baby
+Big Blue Diamonds|Big Blue Diamonds (master)
+Big Boss Man
+Big Fat Saturday Night|A Big Fat Saturday Night
+Big Jambalaya
+Big Leg Woman
+Big Legged Woman
+Big Red Apple
+Big Train
+Billy Boy|Billy Boy (Charming Billy)|Billy Boy (aka Charming Billy)
+Biography
+Bird Doggin'
+Bird Song
+Birds and Bees (Boy Meets Girls)|Birds and Bees
+Birth of Rock and Roll
+Birth of the Blues
+Black Letter
+Black Mama
+Blanket on the Ground
+Blessed Jesus Hold My Hand
+Blessed Saviour Thou Wilt Guide Us (Life's Railway to Heaven)|Blessed Saviour Thou Wilt Guide Us
+Blue Eyes Crying in the Rain
+Blue Gypsy
+Blue Steel Blues
+Blue Suede Shoes|Blue Suede Shoes (undubbed)
+Blueberry Hill
+Bluer Words
+Blues
+Blues Like Midnight
+Blues Stay Away Frm Me
+Blues Stay Away From Me
+Blues suede shoes
+Bo Weevil
+Bo Weevil Song
+Boll Weevil
+Boll Weevil Song|The Boll Weevil Song|Boll Weevil Song (correct speed)
+Boll Weewil Song
+Bonnie B|Bonnie B (master)
+Bonnie Bee
+Bonsoir Madame
+Bonus Material: Three Stars
+Boogie Woogie Breakdown
+Boogie Woogie Country Boy
+Boogie Woogie Country Man
+Boogie Woogie Man
+Boogie Woogie Man From Tennessee
+Bop Street
+Boppin' the Blues
+Born to Be a Loser|Born to Be a Loser (master)
+Born to Be a Rolling Stone|Born to Be a Rollin' Stone
+Born to Lose
+Born Yesterday
+Bottles and Bar Stools
+Bottles and Barstools
+Bottom Dollar
+Bowling Green|Bowing Green
+Brand New...
+Brand New Beat
+Brand New Headache
+Brand New Heartache|A Brand New Heartache
+Brand New Heartche (Tk 2)|Brand New Heartche
+Bread and Butter
+Bread and Butter Man
+Bread Fred
+Break My Mind
+Break My Wind
+Breakdown
+Bright Lights, Big City
+Bring a Torch, Jeannette, Isabella
+Bring It on Home
+Bring It on Home to Me
+Brown Eyed Girl
+Brown Eyed Handsome Man|Browneyed Handsome Man
+Brown Eyes
+Bully of the Town
+Bumming Around
+Buono fortuna amore mio (Italian) (orig. So Sad)|Buono fortuna amore mio
+Burma Shave
+Burning Memories
+By the Light of the Silver Moon
+By the Light of the Silvery Moon
+Bye Bye Blackbird
+Bye Bye Blues
+Can the Circle Be Unbroken
+Candy Kisses
+Cannonball Rag
+Can't Believe You Want to Leave
+Can't Get Over It
+Can't Seem to Say Goodbye
+Captain, Captain
+Careless Hands
+Carol Jane
+Carolina in My Mind
+Carolina on My Mind
+Carry Me Back to Old Virginia|Carry Me Back to Old Virginia (master)
+Carry On
+Carryin' On (Sexy Ways)|Carryin' On|Carrying On
+Casey's Last Ride (#1)|Casey's Last Ride|Casey's Last Ride (#2)
+Cat Man
+Catch Me a Rat
+C.C. Rider|C. C. Rider|C.C. River
+Chain Gang
+Chains
+Change Places With Me
+Changing Mountains
+Charming Billy
+Chatter
+Chatter: Jerry Lee, Huey P. Meaux, Tony Joe White
+Cheater Pretend
+Cherished Memories
+Chicken Feathers
+Chicken Shot Blues|Chicken Shot Blues (false start)|Chicken Shot Blues (long false start)
+Chlo-e|Chloe
+Christmas Eve Can Kill You
+Chuck & Eddie's Boogie
+Circle Never Broken
+Circumstantial Evidence
+City Lights
+Class of '55
+Closing Announcement
+Closing Theme
+C'mon Everyone
+Coke Commercial #1
+Coke Commercial #2
+Coke Commercial #3
+Cold
+Cold Cold Heart (take 5
+Cold, Cold Morning Light
+Come as You Were
+Come On In
+Come What May
+Comin' Back for More|Coming Back for More
+Coming Home
+Coming Home 1989
+Cool Cool Ways (Sexy Ways)|Cool Cool Ways|Sexy Ways (Cool Cool Ways)
+Corina, Corina
+Corine, Corina
+Corinne Corrina
+Corrine Corrina
+Cotton Picker
+Country Hoedown: Am I Losing You
+Country Hoedown: Chatting With Jim Reeves
+Country Hoedown: Joking With Jim Reeves
+Country Hoedown: Maybe Tomorrow
+Country Hoedown: Wake Up, Little Susie
+Country Memories
+Country Music Is Here to Stay
+Couple More Years
+Craddle Baby
+Cradle Baby
+Crawdad Song|The Crawdad Song
+Crazy Beat
+Crazy Heart|Crazy Heart (D)
+Crazy Legs
+Crazy Times
+Credits
+Crown Victoria Custom '51
+Cruisin'|Cruising
+Cruisin' the Drive-In
+Crusin'
+Cry|Cry (4)|Cry (master)
+Cryin' Time|Crying Time
+Cuckoo Bird
+Cut Across Shorty
+Dance in the Street
+Dance the Bap
+Dance to the Bop|Dance the Bop|Dance To The Hop
+Dancing in the Street
+Dancing on My Feet
+Dancing Party
+Danger Danger
+Danny Boy
+Danse Colinda
+Darlene
+Daughters of Dixie
+Dead Flowers
+Deck the Halls
+Deck the Halls With Boughs of Holly
+Deep Elem Blues
+Deep Elm Blues
+Deep Water
+Del Rio Dan
+Deliver Me
+Detroit City
+Devils's Child
+Devoted
+Dick D' Agostin Welcomes Eddie Back to the Show
+Dick D' Agostin Welcomes Eddy to the Show
+Discography
+Distant Drums
+Dixie
+Do You
+Do You Love Me
+Dobro Breaks
+Doin' the Best He Can
+Donna, Donna
+Don't Ask Me to Be Friends
+Don't Be Ashamed of Your Age
+Don't Be Cruel
+Don't Blame It on Me
+Don't Blame Me
+Don't Boogie Woogie (When You Say Your Prayers Tonight)|Don't Boogie Woogie
+Don't by Bye Baby Me
+Don't Bye, Bye Baby Me|Don't Bye, Bye Baby Me (take2, false start)
+Don't Call Me, I'll Call You
+Don't Drop It
+Don't Ever Let Me Go
+Don't Forget to Cry
+Don't Let Go
+Don't Let Me Cross Over
+Don't Let Our Love Die
+Don't Let the Stars Get in Your Eyes
+Don't Let the Whole World Know
+Don't Look Down
+Don't Put No Headstone on My Grave
+Don't Run and Hide
+Don't Say Goodnight
+Don't Stay Away|Don't Stay Away ('til Love Grows Cold)
+Don't Take It Out on Me
+Don't Touch Me
+Don't Wake Up the Kids
+Don't Want to Be Lonely
+Don't Worry Baby
+Don't Ya Even Try
+Double Talkin' Baby|Double Talking Baby
+Down in the Bottom
+Down in the Bottom aka Meet Me in the Bottom
+Down the Road Apiece
+Down the Sawdust Trail
+Downtown
+Dream Baby|Dream Baby (How Long Must I Dream)
+Drinkin' Champagne
+Drinkin' Wine|Drinking Wine
+Drinkin' Wine Spo-Dee-O-Dee|Drinking Wine Spo-Dee-O-Dee
+Drinkin' Wine Spo-Dee-O-Dee Drinkin' Wine
+Drinking Hadacol (Hadacol Boogie)|Drinking Hadacol|Drinkin' Hadacol (Hadacol Boogie)
+Drinking Wine Spo-Dee O'Dee|Drinking Wine Spo-Dee O'Dee (4 channels)
+Drinking Wine Spoo-Dee-O-Dee
+Drive in Show
+Drive-In Slow
+Drop Out|The Drop Out
+Drown in My Own Tears (fragment)|Drown in My Own Tears
+Drownin' All My Sorrows|Drowning All My Sorrows
+Drum City
+Du bist nicht so wie die Andern
+Dungaree Doll
+Early Morning Rain
+Earth Up Above|Earth Up Above (Grand Ole Moon Up Above)
+Easter Parade
+Echoes
+Eddie Cochran Radio Jingle
+Eddie's Blues|Eddie's Blues (standard)
+Elmer's Tune
+Empty Boxes|Empty Boxes (45)
+Even If I Hold It in My Hand|Even If I Hold It in My Hand (Hard Luck Story)
+Even If I Hold It in My Hand (Hard Luck Story) - Take 2|Even If I Hold It in My Hand - Take 2
+Evening Gown
+Everly Duet Contest
+Everybody's Darlin'
+Everybody's Got a Date but Me
+Everyday I Have to Cry
+Falling to the Bottom
+Family Life
+Farewell, My Bluebell
+Fast Jivin'
+Feelin' Good (I've Been Twistin')|Feelin' Good
+Fever
+Fifi the Flea
+Five Days, Five Days
+Five Feet of Lovin'|Five Feet of Lovin' ('56)|Five Feet of Lovin' ('58)
+Flea Brain
+Flip, Flop and Fly
+Follow Me
+Following the Sun
+Folsom Prison Blues
+Foolaid
+Foolish Doubts
+Foolish Kind of Man
+Fool's Paradise
+For the Good Times
+For the Love of Barbara Allen
+For the Love of Barbara Ellen
+For Your Precious Love
+Forever Forgiving
+Four Walls
+Fourth Man Theme
+Frankie and Johnnie
+Frankie and Johnny
+Franky & Johnny
+Fraulein
+Freeman Introduces Eddie's KCSR Radio
+French Kiss
+Friday Night
+Friday Nights
+From a Jack to a King
+From Eden to Canaan
+Funk City
+Funny How Time Slips Away
+Funny How Times Slips Away
+Gambler's Guitar
+Games People Play|Games People Play (with Petula Clark) (Color)
+Gary's Tune
+Gather 'Round Children
+Geen Grass
+Geese
+Gene Vincent's message to his U.K. fans
+Georgia on My Mind
+Get Ourselves Together
+Get Out Your Big Roll Daddy
+Gettin' Funky
+Gettin' in the Mood
+Girls, Girls, Girls (What a Headache)|Girls, Girls, Girls
+Git It
+Give Me a Future
+Give Me a Sweetheart
+Glitter and Gold
+Glory Road
+God Rest Ye Merry Gentlemen
+Goldmine in the Sky
+Gone, Gone, Gone
+Gonna Back Up Baby
+Good Hearted Woman
+Good Lovin'|Good Lovin' (Tags 1-2-3-4)|Good Loving
+Good News Travels Fast
+Good Night
+Good Night Irene
+Good Rockin' Tonite
+Good Time Charlie's Got the Blues
+Goodnight Irene
+Goosebumps
+Got My Eyes on You
+Got You on My Mind
+Got You on My Mind Again
+Gotta Travel On
+Gran Mamou
+Grandfather's Clock
+Great Balls of Fire - Whole Lotta Shakin' Goin' On
+Great Speckled Bird|The Great Speckled Bird
+Green Back Dollar
+Green Grass|(Looking for the) Green Grass
+Green Green Grass of Home
+Green River
+Greenback Dollar
+Ground Hawg
+Guilty Conscience
+Guitar Blues
+Guybo
+Guybo - aka (Drum City)|Guybo - aka
+Hadacohl Boogie
+Hadacol Boogie
+Hallelujah, I Love Her So|Halleluja I Love Her So|Hallelujah
+Hallelujah Side
+Halleujah, I Love Her So (without strings)|Halleujah, I Love Her So
+Hammy Blues
+Hand Me Down My Walking Cane|Hand Me Down My Walkin' Cane
+Hand Writing on the Wall
+Handwriting on the Wall
+Hang Up My Rock and Roll Shoes|Hang Up My Rock 'n' Roll Shoes
+Hang Up My Rock'n'Roll Shoes
+Hang Up Your Rock 'n' Roll Shoes|Hang Up Your Rock and Roll Shoes
+Hank Up My Rock 'n' Roll Shoes
+Harbor Lights
+Harbour Lights
+Hard Hard Year
+Hark! The Herald Angels Sing
+Haunted House|Haunted House (master)
+Have an Apple Dearie
+Have I Got a Song for You
+Have I Told You Lately I Love You
+Have I Told You Lately That I Love You|Have I Told You Lately|Have I ToldYou Lately That I Love You
+Have You Ever Loved Somebody
+Hay Doll Baby
+He Can't Fill My Shoes
+He Looked Beyond My Fault
+He Set Me Free
+He Took It Like a Man
+He Walks With Me
+Hear of a Fool
+Heart Breakin' Mama
+Heart of a Fool|Heart of Fool
+Heartaches by the Number
+Heartaches by the Numbers
+Hearts of Stone
+Hearts Were Made for Beating
+Held for Questioning
+He'll Have to Go
+Hello Amy
+Hello, Hello Baby
+Help Me Make It Through the Night
+Her Love Was Meant for Me
+Here Comes That Rainbow Again
+Here Lies the Man That Loves You So
+Herman the Hermit
+Hernando's Hideaway
+Hernando's Highway
+He's Got My Sympathy|He's Got My Sympathy (#2)|He's Got My Sympathy (#1)
+Hey Baby
+Hey Doll Baby|Hey Baby Doll|Hey, Doll Baby (Tk 1)
+Hey Good Lookin'|Hey Good Looking
+Hey, Hey, Hey
+Hey Hey Hey Hey
+Hey Mama (Say Mama)|Hey Mama|Say Mama (Hey Mama)
+Hi-Heel Sneakers
+Hi-Hell Sneakers
+Hi Lili Hi Lo|Hi Li Li Hi Lo|Hi-Lili, Hi-Lo (#1)
+Hi Lili Hilo
+Hi Lilli Hi Lo
+Hi Lily Hi Lo
+Hi-O Silver (Honey Hush)|Hi-O Silver
+High Blood Pressure
+High Blood Pressure (takes 7-9), Pt. 1|High Blood Pressure , Pt. 1
+High Blood Pressure (takes 7-9), Pt. 2|High Blood Pressure , Pt. 2
+High Heel Sneakers
+High Heeled Sneakers
+High Hopes (fragment)|High Hopes
+High on Life
+High Powered Woman
+High Rocking Swing
+High School
+High School Confidential Trailer
+Hillbilly Fever
+Hillbilly Music|Hillbilly Music (Hillbilly Fever)
+Hit the Road Jack
+Hobo Lullaby
+Hold Me, Hug Me, Rock Me
+Hold on I'm Coming|Hold On I'm Coming (fast)|Hold On I'm Coming (fast master)
+Hold You in My Heart
+Holdin' On
+Home
+Home Away From Home
+Homecoming
+Honey Hush|Honeyhush
+Hong Kong Blues|Hong Kong Blues (Down in Old Hong Kong)
+Honk Kong Blues
+Honkey Tonk Angels
+Honky Tonk Angels
+Honky Tonk Feeling
+Honky Tonk Heart
+Honky Tonk Heaven
+Honky Tonk Rock 'n' Roll Piano Man|Honky Tonk Rock and Roll Piano Man
+Honky Tonk Rock'n'Roll Piano Man
+Honky Tonk Song
+Honky Tonk Stuff
+Honky Tonk Wine
+Honky Tonk Woman
+Honky Tonkin' Rock 'n Roll Piano Man
+Honolulu
+Hooray for Week-End
+Hot Dollar
+House of Blue Lights|The House of Blue Lights|The House of the Blue Lights
+How Can I Meet Her?
+How Did We Stay Together
+How I Love Them Old Songs
+How is my Ex Treating You
+How's My Ex Treating You
+How's My X Treating You
+Human Race|Human Race (#1)|Human Race (#2)
+Humourous conversation
+Humpity Dumpity
+Hurtin' for You Baby|Hurting for You Baby
+Hurtin' for Your Baby
+Husbands and Wives
+I Ain't Loved You
+I Almost Lost My Mind
+I Am Alone Because I Love You
+I Am Gonna Catch Me a Rat
+I Am on My Way Home Again
+I Am What I Am
+I Believe in You
+I Bet You're Gonna Like It
+I Can Believe You Want to Leave
+I Can Help
+I Can Still Hear the Music in the Restroom
+I Can't Be Myself
+I Can't Believe You Wanna Leave
+I Can't Believe You Want to Leave
+(I Can't Get No) Satisfaction|Satisfaction
+I Can't Get Over You
+I Can't Give You Anything but Love
+I Can't Have a Merry Christmas Mary (Without You)|I Can't Have a Merry Christmas Mary|I Can't Have Merry Christmas, Mary (Without You)
+I Can't Help It|I Can't Help It (You Can't Help It)|You Can't Help It (I Can't Help It)
+I Can't Help It If I'm Still in Love with You
+I Can't Keep My Hands Off of You
+I Can't Keep My Hands Off You
+I Can't Recall
+I Can't Say Goodbye to You
+I Can't Seem To Say Goodbye
+I Can't Stop Loving You
+I Can't Trust Me (In Your Arms Anymore)|I Can't Trust Me
+I Could Never Be...
+I Could Never Be Ashamed of You|I Could Never Ne Ashamed of You
+(I Didn't Know) God Made Honky Tonk Angels|God Made Honky Tonk Angels
+I Didn't Mean to Go This Far
+I Don't Hurt Anymore
+I Don't Know Why, I Just Do
+I Don't Like You No More
+I Don't Love Nobody
+I Don't Want to Be Lonely
+I Don't Want to Be Lonely Tonight
+I Don't Want to Love You
+I Flipped
+I Forget to Remember I Forgot
+I Forgot More Than You'll Ever Know
+I Forgot to Remember to Forget
+I Get the Blues When It Rains
+I Got a Baby
+I Got a Feeling
+I Got a New Heartache
+I Got a Woman|I Got a Woman (Mean Woman Blues)
+I Got a Woman Mean as She Can Be
+I Got It
+I Got the Blues
+I Got to Get to See You Yet
+I Got to Get to You Yet
+I Got to Get You
+I Got to Get You Yet
+I Hate Goodbyes
+I Hate You
+I Hates Rabbits
+I Heard That Lonesome Whistle
+I Know Love
+I Know That Jesus Will Be There
+I Know What It Means
+I Like It Like That
+I Love Because
+I Love You
+I Love You Because
+I Love You So Much It Hurts
+I Might Have Known
+I Need Woman's Love|I Need a Woman's Love
+I Need You Now
+I Only Want a Buddy Not a Sweetheart
+I Really Dont Want to Know
+I Remember|I Remember (standard)
+I Saw Her Standing There
+I Saw the Light
+I Sure Miss Those Good Old Times|I Sure Miss Those Good Old Times (duet)|I Sure Miss Those Good Old Times (master)
+I Sure Miss You
+I Think I Need to Pray
+I Think of Me
+I Used to Love You
+I Walk the Line
+I Want Elvis for Christmas
+I Want You to Know
+I Want You to Now
+I Was Raised on Rock
+I Was Sorta Wonderin'
+I Will Rock and Roll With You
+I will Sail my Ship Alone
+I Wish I Had Met You
+I Wish I Was 18 Again
+I Wish I Was Eighteen Again
+I Wish I Were Eighteen Again
+I Wish You Love
+I Wished I Was 18 Again
+I Wonder If I Care
+I Wonder If You Care as Much
+I Wonder Where You Are Tonight
+I Won't Have to Cross Jordan Alone
+(I'd Be) A Legend in My Time|A Legend in My Time|Legend in My Time
+I'd Be Talkin' All the Time
+I'd Do It All Again
+If Her Love Isn't True
+If I Had It All to Do Over
+If I Were a Carpenter
+If I Were Dying
+If If We Never Meet Again
+If Only You Could See Me Today
+If The World Keeps On Turning
+If We Never Meet Again/I'll Meet You in the Morning
+If You Want My Lovin'|If You Want My Loving
+I'll Be Gone
+I'll Be Me
+I'll Bide My Time
+I'll Find It Where I Can
+I'll Fly Away
+I'll Keep On Loving You (If the World Keeps On Turning)|I'll Keep On Loving You|I'll Keep on Loving You (aka If the World Keeps on Turning)
+I'll Make It
+I'll Make It Up To You
+I'll Meet You in the Morning
+I'll Never Get Out of This World Alive
+I'll Never Get Over You
+I'll See You in My Dreams
+I'll See Your Light
+I'll Throw Myself at You
+Illinois
+I'm a Lonesome Fugitive
+I'm a Lonesome Fugutive
+I'm a One Woman Man|(Hot Damn) I'm a One Woman Man
+I'm Afraid
+I'm Alone Because I Love You
+I'm Feelin' Sorry|I'm Feeling Sorry
+I'm Finding It Rough
+I'm Going Home|I'm Goin' Home|I'm Going Home (To See My Baby)
+I'm Gonna Catch Me a Rat
+I'm Gonna Make Real Sure
+I'm Gonna Meet You in the Morning
+I'm Gonna Move to the Outskirts of Town
+I'm Here to Get My Baby Back out of Jail
+I'm Here to Get My Baby Out of Ja
+I'm Here to Get My Baby Out of Jail
+I'm in the Gloryland Way
+I'm Knee Deep in Loving You|I'm Knee Deep in Lovin' You
+I'm Kneep Deep in Loving You
+I'm Left, You're Right, She's Gone
+I'm Longing for Home
+I'm Looking Over a Four Leaf Clover
+I'm Looking Under A Skirt (I'm Looking Over a Four Leaf Clover)|I'm Looking Under A Skirt
+I'm Movin' On
+I'm Not Angry
+I'm on Fire|I'm on Fire (Brian Matthew's Saturday Club)
+I'm on My Way Home
+I'm on My Way Home Again
+I'm Ready
+I'm So Lonesome I Could Cry
+I'm Sorry I'm Not Sorry|I'm Sorry
+I'm Still Jealous of You
+I'm Takin' My Time|I'm Taking My Time
+I'm the Guilty One
+I'm Throwing Rice|I'm Throwing Rice (At the Girl I Love)
+I'm Tired of Singing
+I'm Tired of Singing My Song in Las Vegas
+I'm Walkin'|I'm Walking
+I'm Walking Proud
+Important Words|Important Words ('56)
+In Love Again
+In Loving Memories
+In My Dreams
+In the Garden
+In the Good Old Days (When Times Were Bad)|In the Good Old Days
+In the Mood|In the Mood (The Hawk)
+In the Pines
+Instrumental
+Instrumental Blues
+Instrumental Finale
+It All Depends|It All Depends (On Who Will Buy the Wine)|It All Depends (Who Will Buy the Wine)
+It All Depends on You
+It Don't Hurt Anymore
+It Makes No Difference Now
+It Only Costs a Dime
+It Pleases Me to Please You
+It Was the Whiskey Talkin' (Not Me)|It Was the Whiskey Talkin'
+It Was the Whisky Talkin' (Not Me)|It Was the Whisky Talkin'
+It Will Be Worth It All|It Will Be Worth It All (When We See Jesus)
+It Won't Happen to Me
+It Won't Happen With Me
+It's a Hang Up Baby|It's Hang Up Baby
+It's All in the Game
+It's All Over|It's All Over (#1)
+It's Been a Long Dry Spell
+It's Been Nice (Goodnight)|It's Been Nice
+It's Been So Long
+It's My Time|It's My Time (45)
+It's My Way
+It's No Lie
+It's One of Those Things We All Go Through
+It's the Real Thing
+It's Too Late to Say Goodbye
+I've Been Rwistin' Feelin' Good
+I've Been Twistin'|I've Been Twistin' (Feel So Good) (Feelin' Good)|I've Been Twisting
+I've Been Wrong Before
+I've Forgot More About You (Than He'll Ever Know)|I've Forgot More About You
+I've Forgotten More Than You'll Ever Know
+I've Got My Eyes on You
+I've Got to Get to You Yet
+I've Got to Get You Yet
+I've Waited So Long
+Ivory Tears
+Jack Daniels Old No.7
+Jack Daniels (Old Number Seven)|Jack Daniels
+Jackson
+Jail House Rock
+Jailhouse Rock
+Jam Sand-Witch
+Jam Sandwich
+Jambala (on the Bayou)|Jambala
+Jammin' With Jimmy
+Jazz Me Blues
+Jealous Heart
+Jeanie, Jeanie, Jeanie
+Jeanne, Jeanne, Jeanne
+Jeannie, Jeannie
+Jeannie, Jeannie, Jeannie
+Jelly Bean
+Jellybean
+Jenny Jenny
+Jericho Road
+Jerry Lee & Sam Phillips in The Studio
+Jerry Lee Lewis
+Jerry Lee Lewis and Same Phillips: Religious Discussion
+Jerry Lee Lewis- Great Balls Of Fire
+Jerry Lee Lewis Rock Revival Show
+Jerry Lee's Boogie
+Jerry Lee's Rock 'n' Roll Revival
+Jerry Lee's Rock 'n' Roll Revival Show|Jerry Lee's Rock and Roll Revival Show
+Jerry Lee's Rock Revival Show
+Jerry Lee's Rock'n'Roll Revival Show
+Jerry's Got the Blues
+Jerry's Place
+Jersey Bounce
+Jesus Hold My Hand
+Jesus Is on the Main Line|Jesus Is on the Main Line (Call Him Sometime)
+Jesus Is on the Mainline (Call Him Sometime)|Jesus Is on the Mainline
+Jezebel
+Jimmy, Mickey and Me
+John Henry
+Johnny, Roy & Jerry Lee
+Juke Box
+Jukebox|Jukebox (4 channels)
+Jukebox Junky
+Julianne
+Jump Back Honey
+Jump Back, Honey, Jump
+Jump Back, Honey, Jump Back
+Jumps, Giggles and Shouts
+Jumps, Gigles and Shouts
+Jumps, Jiggles and Shouts
+June Is as Cold as December
+Jungle Jingle
+Jungle Jungle
+Just A Bummin' Around
+Just a Closer Walk With Thee
+Just a Little Bit
+Just a Little Talk With Jesus
+(Just a Shanty in Old) Shanty Town|Shanty Town|in Old Shanty Town
+Just Another Woman
+Just Because
+Just Dropped In
+Just in Case
+Just in Time
+Just One Time
+Just Who Is to Blame
+Kansas City
+Keep a Knockin'|Keep a-Knocking|Keep-a-Knockin' (Tk 5)
+Keep a' Lovin' Me|Keep a-Loving Me
+Keep a Secret
+Keep a'Lovin' Me
+Keep It a Secret
+Keep Me From Blowing Away
+Keep Me In Mind
+Keep My Motor Running|Keep My Motor Runnin'
+Keep On Knockin'
+Keep On the Firing Line
+Keep Your Hands Off It (Birthday Cake)|Keep Your Hands Off It
+Keep Your Hands Off of It (Birthday Cake)|Keep Your Hands Off of It
+Keep Your Motor Running
+Kentucky Rovin'
+King of Fools|The King of Fools
+King of the Road
+Kiss Me Once
+Kiss Your Man Good Bye
+Kiss Your Man Goodbye|Kiss Your Man Goodbye (#1)|Kiss Your Man Goodbye (#2)
+La-Den-Da-Den-Da-Da
+La Den da Den Do Da
+La luna e un pallido sole
+Ladies Love Outlaws
+Lady Anne|Lady Anne (Vsn 2)
+Lady Bug
+Lady of Spain
+Last Word in Lonesome|The Last Word in Lonesome
+Latch On
+Latch On #2
+Late Night Lovin' Man
+Lavender Blue
+Lay It Down
+Lay Lady Lay
+Lazy River
+Leatherneck Jamboree: Bye, Bye Love
+Leatherneck Jamboree: I Wonder If I Care as Much
+Leatherneck Jamboree: June Chats About Elvis
+Leatherneck Jamboree: Sweet Temptation
+Leatherneck Jamboree: The World Is Waiting for the Sunrise
+Leave My Girl Alone
+Less of Me
+Let a Soldier Drink
+Let It Be
+Let Me On
+Let the Good Times Roll
+Let's Coast a While
+Let's Get It Over Right Now (acetate)|Let's Get It Over Right Now
+Let's Get Together
+Let's Go Get Stoned
+Let's Have a Party
+Let's Live a Little
+Let's Put It All Back Together Again
+Let's Put It Back Together Again
+Let's Say Goodbye Like We Said Hello
+Let's Talk About Us
+Lewis Workout
+Life Ain't Worth Living
+Life Is Like a Mountain Railroad
+Life Is Like a Railroad
+Life's Little Ups and Downs
+Life's Railway to Heaven
+Lightening Express
+Lighting Express
+Lightning Express|Lightnin' Express
+Lightning Express Kincaid
+Like Every Time Before
+Lincoln Limousine
+Linda Gail Lewis - Johnny B. Goode
+Line in Between
+Listen, They're Playing My Song
+Listen to the Music
+Little Green Valley
+Little Hollywood Girl|Little Hollywood Girl (#1)|Little Hollywood Girl (#2)
+Little Lou
+Little Lover
+Little Old Lady
+Little Town of Bethlehem
+Little You
+Live and Let Live
+Live Fast, Love Hard, Die Young
+Livin' Lovin' Wreck
+Living on the Halleluja Side
+Living Too Close to the Ground
+Lonely
+Lonely Avenue
+Lonely Island
+Lonely Loretta
+Lonely Street
+Lonely Weekends
+Lonesome Blues
+Lonesome Boy
+Lonesome Fiddle Man
+Lonesome Whistle
+Long Gone Lonesome Blues
+Long Long Gone
+Long Lost John
+Long Tall Sally|Long Tall Sally (undubbed)
+Long Tall Saly
+Look What You Gone and Done to Me|Look What You Gone Done to Me
+Look What You've Gone and Done to Me
+Looking Back|Lookin' Back
+Looking for a City
+Looking for a Friend
+Lord, I've Tried Everything But You
+Lord of the Manor|Lord of the Manor (45)
+Lord What's Left for Me to Do
+Lost Highway
+Louisiana Man
+Love Again|Love Again (standard)
+Love for All Seasons
+Love Game
+Love Her
+Love Hurts
+Love Inflation
+Love Is a Bird
+Love Is All I Need
+Love Is Where You Find It
+Love Letters in the Sand
+Love Love Love
+Love Made a Fool of Me
+Love Makes the World Go 'Round
+Love of a Man
+Love of the Common People|Love of the Common People (45)|Love of the Common People (Composite)
+Love on Broadway
+Love With Your Heart|Love With Your Heart (#1)|Love With Your Heart (#2)
+Lovely Loretta
+Lovers Honeymoon
+Love's Made a Fool of Me
+Lovesick Blues
+Lovey Kravezit
+Lovin' Cajun Style
+Lovin' Time
+Lucky Old Sun
+Lucky Star
+Lust of the Blood
+Mabellene
+Made to Love
+Maiden's Prayer
+Mama, This One's for You
+Mama, This Song's for You
+Mama Tried
+Mama's Hands
+Man With Money
+Mandolin Wind
+Margie|Margie (master)
+Market Place
+Mary Jane
+Mathilda
+Maybe
+Maybeline
+Maybellene
+Maybellene (takes 1-8), Pt. 1|Maybellene , Pt. 1
+Maybellene (takes 1-8), Pt. 2|Maybellene , Pt. 2
+Maybellene (takes 1-8), Pt. 3|Maybellene , Pt. 3
+Maybellene (takes 1-8), Pt. 4|Maybellene , Pt. 4
+Maybellene (takes 1-8), Pt. 5|Maybellene , Pt. 5
+Maybelline
+Me An'bobby McGhee
+Me and Bobby MC Gee
+Me and Bobby McGee|Me 'n' Bobby McGee|Me Bobby McGee
+Me and Bobby McGhee
+Me and Jesus
+Mean Old Man
+Mean When I'm Mad|Mean When I'm Mad (standard 57)
+Meat Man|Meat Man (master)
+Meet Mr. Tweedy|Meet Mr.Tweedy
+Meeting in the Air
+Memories
+Memories Are Made of This
+Memory Number One
+Memory of You
+Memphis|Memphis (4 channels)
+Memphis Beat
+Memphis Blues
+Memphis Tennessee
+Mention My Name in Sheboygan
+Mercy, Mercy, Mercy
+Merry-Go-Round World
+Mexicale Rose
+Mexicali Rose|Mexicali Rose (Gene Autry style)|Mexicali Rose (Jerry Lee Lewis style)
+Mexicali Rose, Part 2
+Mexicalli Rose
+Middle Age Crazy
+Middle Aged Crazy
+Mighty Mean
+Milk Train|Milk Train (45)
+Milwaukee Here I Come
+Miss the Mississippi and You
+Mississipi Kid
+Mississippi Kid
+Mister Loneliness
+Mister Love
+Mitchiko From Tokyo
+Mom and Dad's Waltz
+Mona Lisa
+Money|Money (That's What I Want)|Money (That's What I Need)
+Money Honey
+More and More
+More Than I Can Handle
+More to Life Than This
+More to Love Than This
+Mother Left Me Her Bible
+Mother, the Queen of My Heart
+Motor Runnin'|Motor Running
+Move on Down the Line
+Movin' Down the Line
+Movin' on Down the Line|Movin' On Down the Line (4 channels)
+Mr Fiddel
+Mr Fiddle
+Mr. Loneliness
+Mr. Love
+Mr. Soul
+Mt Pretty Quadroon
+Music to the Man|Music to the Man (4 channels)
+My Babe
+My Baby Don't Love
+My Baby Don't Love No One but Me|My Baby Don't Love No One But Me (movie 'Be My Guest')
+My Baby Don't 'Low
+My Baby Don't 'now
+(My Baby Loves) No One but Me|No One but Me
+My Baby (My Babe)|My Baby
+My Blue Heaven
+My Bonnie
+My Carolina Sunshine Girl
+My Cricket and Me
+My Elusive Dreams
+My Fingers Do the Talkin'|My Fingers Do the Talking
+My Friend Jesus|My Friend Jesus (Lily of the Valley)
+My Gal Sal
+My Girl Josephine
+My God Is Real
+My God's Not Dead
+My Grandfather's Clock
+My Heart
+My Life Would Make a Damn Good Country Song
+My Little Yellow Bird
+My Love (In Love Again)|My Love
+My Lovely Fraulein
+My Mammy
+My Memory Remembers
+My Old Pal of Yesterday
+My Only Claim to Fame
+My Pretty Quadroon
+My Quadroon
+My Tattle Tale
+My Way
+Mystery Train
+Nancy's Minuet|Nancy's Minuet (#1)|Nancy's Minuet (#3)
+Nashville Blues
+Near You
+Never|Never (standard)|Never (titre inédite en France)
+Never Be Ashamed of You
+Never Too Old to Rock and Roll
+New Orleans Boogie
+New Shoes
+Nice Guy
+Nice 'n' Easy
+Night Time Girl
+Night Train to Memphis
+Night Walk
+No Headstone in My Grave
+No Headstone on My Grave
+No Honky Tonks in Heaven
+No Love Have I
+No More Hanging On
+No More Than I Get
+No One Can Make My Sunshine Smile|No One Can Make My Sunshine Smile (#1)|No One Can Make My Sunshine Smile (#2)
+No One Knows Me
+No One Will Ever Know
+No Particular Place to Go
+No Traffic Out of Abilene
+Nobody Knows Me
+Non mandarmi piu fiorio (orig. How Can I Meet Her)|Non mandarmi piu fiorio
+Non mi resti che tu
+North Carolina Line
+North to Alaska
+Not Fade Away
+Nothin' Shakin'
+Nothing but the Best
+Nothing Matters but You
+Now Is the Hour|Now Is the Hour (Maori Farewell Song)
+Number One Lovin' Man
+O Little Town of Bethlehem
+O Little Town of Bethlelhem
+O' My Heart
+Oh, Boy!
+Oh, Lonesome Me
+Oh Lord, What's Left for Me to Do
+Oh! My Papa (O Mein Papa)|Oh! My Papa|Oh! My Pa-Pa (O Mein Papa)
+Oh So Many Years
+Oh True Love
+Oh What a Feeling
+Oh What a Felling
+Ol' Glory
+Ol Pal of Yesterday
+Old Black Joe|Old Black Jo|Old Black Joe (master)
+Old Kentucky River
+Old Pal of Yesterday
+Old Sweet Music (Sweet Jesus)|Old Sweet Music
+Old Time Christian
+Old Time Religion
+Old Time Rock 'n' Roll
+Ole Pal of Yesterday
+Omaggio a Jerry Lee Lewis
+Omaha
+On Lonesome Me
+On My Way Home Again
+On the Back Row
+On the Jericho Road
+On the Sawdust Trail
+On the Wings of a Nightingale
+Once More With Feeling
+One Has My Heart and One Has My Name
+One Has My Name (The Other Has My Heart)|One Has My Name
+One Kiss
+One Love
+One Minute Past Eternity|One Minute Past Eternety
+One Minute to One
+One More Time
+One of Them Old Things
+One of These Things We All Go Through
+One of Those Things We All Go Through
+Only Love Can Get You in My Door
+Only Me
+Only You (and You Alone)|Only You
+Ooby Doby
+Ooby Dooby
+Open the Door
+Opportunity
+Our Song
+Our Soul
+Our Souls
+Out of My Mind
+Over the Rainbow
+Panhandle Rag
+Paradise
+Parting Is Such Sweet Sorrow|Parting Is Such a Sweet Sorrow
+Party Doll
+Party Time
+Pass Me Not, O Gentle Saviour
+Peace of Mind
+Pee Wee's Place
+Peg O' My Heart
+Peg O'My Heart
+Pen and Paper
+People Get Ready
+Peter Gunn
+Photo Gallery
+Piano Doodle
+Pick Me Up on My Way Down
+Pick Me Up on Your Way Down
+Pick Me Up on Your Way Home
+Pickin' Poppies
+Pickpin' Poppies
+Pilot Baby
+Pink Cadillac
+Pink Pedal Pushers
+Pink Peg Slacks
+Pink Peg Stacks
+Pink Pegged
+Pink Pegged Slacks
+Pink Thunderbird
+Pistol Packin
+Play Me a Song I Can Cry To
+Please Help Me, I'm Falling
+Please Release Me
+Pledging My Love
+Pocketful of Hearts
+Poems, Prayers and Promises
+Poison Love
+Poisonberry Pie
+Poor Man's Prison
+Precious Memories
+Présentation JB Pellerin
+Pretty Flamingo
+Pretty Girls Everywhere
+Pretty Little Devil
+Pretty Pearly
+Pretty Pretty Baby
+Pride Don't Mean a Thing
+Private Dectective
+Private Detective
+Promised Land
+Proud Of You
+Pumpin' Piano Rock|Pumping Piano Rock
+Pushin'
+Put Me On
+Put My Shoes Away
+Quick Like
+Race the Devil
+Radio and TV
+Radio Jingle
+Radio Special (1973), Part 1|Radio Special , Part 1
+Radio Special (1973), Part 2|Radio Special , Part 2
+Radio Station Ident by Gene Vincent
+Ragged But Right
+Ragtime Doodle
+Railroad to Heaven
+Railroad Worksong
+Rain
+Rainbow at Midnight
+Raindrops Keep Falling
+Raining in My Heart|Raining in My Heart (master)
+Rainy Day Sunshine
+Rainyday Sunshine
+Ramble
+Ramblin' Rose
+Raunchy
+Raving Gambler
+Ready Teady
+Ready Teddy
+Rebel Rouser
+Red Blue Jeans and a Ponytail|Red Bluejeans & a Ponytail
+Red Bluejean and a Pony Tail
+Red Bluejeans and a Pony Tail|Red Blue Jeans and a Pony Tail
+Red Hot Memories (Ice Cold Beer)|Red Hot Memories
+Reddy Teddy
+Release Me
+Religious discussion|Religious discussion (spoken)|Spoken (religious discussion)
+(Remember Me) I'm the One Who Loves You|I'm the One Who Loves You
+Remington Ride
+Restless Heart
+Reuben James
+Rhythm Pleasure
+Ride Me Down Easy
+Ride the Wind
+Ridin' High
+Right Here on Earth
+Right Now
+Ring Around My Rosie
+Ring of Fire
+Rip It Up|Rip It Up (Tk 4)
+Rip It Up (takes 1-7), Pt. 1|Rip It Up , Pt. 1
+Rip It Up (takes 1-7), Pt. 2|Rip It Up , Pt. 2
+Rip It Up (takes 1-7), Pt. 3|Rip It Up , Pt. 3
+Rip It Up (takes 1-7), Pt. 4|Rip It Up , Pt. 4
+Rip It Up (takes 1-7), Pt. 5|Rip It Up , Pt. 5
+Rit It Up
+Rita Mae
+Rita May
+Rock a Bye Boogie
+Rock and Roll (Fais-Do-Do)|Rock and Roll
+Rock & Roll Is Something Special|Rock 'n' Roll Is Something Special|Rock and Roll Is Something Special (Jerry Lee Reality)
+Rock and Roll Music|Rock and Roll Music (#1)|Rock and Roll Music (#2)
+Rock & Roll Over (Teenage Queen)|Rock & Roll Over
+Rock & Roll Time
+Rock Around the Clock
+Rock 'n' Roll Blues|Rock and Roll Blues
+Rock 'n' Roll Funeral
+Rock 'n Roll Money
+Rock 'n' Roll Ruby|Rock and Roll Ruby
+Rock 'n' Ruby
+Rocke
+Rockin' Alone (in an Old Rockin' Chair)|Rockin' Alone|Rockin' Alone (in an Old Rocking Chair)
+Rockin' and Flyin'
+Rockin' It
+Rockin' Jerry Lee
+Rockin' Little Angel
+Rockin' Pneumonia and the Boogie Woogie Flu|Rockin Pneumonia and Boogie-Woogie Flu
+Rockin' Robin
+Rockin' the Boat of Love|Rocking the Boat of Love
+Rockin' With Red|Rockin' With Red (She Knows How to Rock Me)
+Rock'n'roll Blues|Rock'n Roll Blues
+Rock'n'Roll Money
+Rocky Top
+Roll in My Sweet Baby's Arms
+Rollin'
+Rollin' Danny
+Room Full of Roses|A Room Full of Roses
+Rose Connolly|Rose Connolly (Down in the Willow Garden)
+Rough Stuff
+Roving Gambler|Rovin' Gambler
+Ruby Baby
+Sag' auf Wiedersehen
+Sag' auf Wiedersehn
+Sail Away
+Sally Sunshine
+San Antonio Rose
+Sawdust Trail
+Say Mama '71
+Scarlet Ribbons|Scarlet Ribbons (for Her Hair)
+Scarlett Ribbons (For Her Hair)|Scarlett Ribbons
+School Day
+School Days
+Scratchin'
+Sea Cruise
+Sea of Heartbreak
+Season of My Heart
+Seasons of My Heart
+Secret Places
+See See Rider
+Send Me Some Lovin'
+Send Me the Pillow
+Send Me the Pillow That You Dream On
+Send Me the Pillow You Dream On|Send Me the Pillow You Dream On (#2)
+Send Me the Pillow You Dreamed On
+Session Chatter # 8
+Set It Up and Go
+Set My Mind at Ease
+Settin' The Woods On Fire|Setting the Woods on Fire|Settin' the Woods on Fire (false start)
+Seventeen
+Sexy Ways|Sexy Ways (false start)
+Shady Grove
+Shake, Rattle & Roll
+Shakin' (Whole Lotta Shakin' Goin' On)|Shakin'
+Shame on You
+Shanty in Old Shanty Town
+Shazam
+She Done Give Her Heart to Me
+She Even Woke Me Up to Say Goodbye
+She Means Nothing to Me
+She Never Said Good Bye
+She Never Said Goodbye
+She Never Smiles Anymore
+She Sang Amazing Grace
+She She Little Sheila
+She She Little Shelia
+She Sings Amazing Grace
+She Still Comes Around (To Love What's Left of Me)|She Still Comes Around|She Still Comes Around (To Love What's of Me)
+She Sure Makes Leaving Look Easy|She Sure Makes Leavin' Look Easy
+She Thinks I Still Care
+She Was My Baby (He Was My Friend)|She Was My Baby
+She's Reaching for My Mind
+Shimmy Shammy Shingle
+Shine On Harvest Moon
+Shoeshine Man
+Shop Girl
+Shot Gun Weddin' Theme
+Shotgun Man
+Shotgun Wedding Theme
+Should I Ever Love Again
+Shs She Little Shiela
+Shutgun Man
+Sick and Tired
+Sigh, Cry, Almost Die
+Signs That Will Never Change
+Silent Night
+Silent Treatment|The Silent Treatment
+Silver Threads
+Silver Threads Among the Gold|Silver Threads Among the Gold (master)
+Silver Threads and Golden Needles
+Since I Met You Baby
+Since You Broke My...
+Since You Broke My Heart
+Sing Me Back Home
+Singing the Blues
+Sittin' and Thinkin'
+Sittin' in the Balcony
+Sixteen Candles
+Sixty Minute Man
+Skid Row
+Skip A Rope
+Sleepless Night
+Sleepless Nights
+Slippin' and Slidin'
+Slippin' Around|Slipping Around
+Slippin' Arround
+Slow Down
+Slow Times Comin'
+Slowly but Surely
+Smoke Gets in Your Eyes
+So Fine
+So Fine, Be Mine
+So How Come (No One Loves Me)|So How Come|No One Loves Me
+(So It Was ...So It Is) So It Always Will Be|So It Always Will Be|(So It Was ...So It Is) So It Always Will Be (Comp)
+So Lonely
+So Long I Am Gone
+So Long I'm Gone
+Softly and Tenderly
+Some Hearts
+Some Sweet Day
+Somebody Help Me
+Somebody Nobody Knows
+Somebody Touched Me
+Someday (You'll Want Me to Want You)|Someday
+Someone Who Cares for You
+Someone Will Care for You (Someone Who Cares for You)|Someone Will Care for You
+Something On Your Mind
+Sometimes a Memory Ain't Enough
+Somewhere Over the Rainbow
+Song of New Orleans
+Souvenir Sampler
+Space Ship to Mars - Takes 31 & 34
+Spaceship to Mars|Spaceship to Mars (Film Soundtrack)
+Speak a Little Louder to Us Jesus
+Speal a Little Louder to Us, Jesus
+Spoken Message
+St. Louis Blues
+Stagger Lee
+Stained Glass Morning
+Stand by Me
+Stardust
+Stealin' the Blues
+Steel Guitar Rag
+Steelin' The Blues
+Step It Up and Go
+Stepchild
+Stick With Me
+Stick With Me Baby|Stick With Me Baby (#2)
+Sticks and Stones
+Stockings And Shoes|Stocking's 'n' Shoes|Stockings and Shoes (Barefoot Rock)
+Stockin's 'n' Shoes|Stockin's and Shoes
+Stories We Can Tell
+Stories We Could Tell
+Story of the Rockers
+Story of Tthe Rockers
+String Fever
+Strollin' Guitar|Strolling Guitar
+Studio chatter|Studio chatter (I Love to Eat)|Studio chatter (fragment, slate #3)
+Studio Chatter #1
+Studio chatter #1 & slate #1-channel B
+Studio chatter #1 & slate #8-track B
+Studio Chatter #2
+Studio chatter #2 & slate #2-channel B
+Studio chatter #2 & slate #9-track B-take 2
+Studio Chatter #3
+Studio chatter #3 & slate #10
+Studio Chatter #4
+Studio chatter #4 & slate #11
+Studio Chatter #5
+Studio Chatter #6 - Creedence & Cajuns
+Studio Chatter #8 - Polk Salad Annie
+Studio chatter & slate #4
+Summertime
+Sunday Morning Coming Down
+Sunshine
+Survival of the Fittest
+Susie
+Susie Q|Susie Q (Italian) (orig. Susie Q)
+Suzie Q
+Swanee River Rock
+Sweet Dreams
+Sweet Georgia Brown
+Sweet Little 16
+Sweet Memories
+Sweet Pie
+Sweet Thang
+Sweet Virginia
+Sweetie Pie|Sweetie Pie (standard)
+Sweety Pie
+Swinging Doors
+T for Texas|T for Texas (Blue Yodel No. 1)|T for Texas (Blue Yodel No.1)
+Take My Hand (I'm Lonely)|Take My Hand
+Take One More Chance on Me
+Take These Chains From My Heart
+Take Your Time
+Taking My Music to the Man
+Talk
+T.D's Boogie
+Tea for Two
+Tear Drops
+Teardrops
+Teen-Age Letter
+Teen Age Partner
+Teenage Cutie|Teenage Cutie (standard)
+Teenage Letter
+Teenage Partner|Teenage Partner ('56)|Teenage Partner ('58)
+Teenage Party
+Teenage Queen
+Tell Me Why
+Tell Tale Signs
+Temptation Baby|Temptation Baby (Film Soundtrack)
+Tenderly
+Tennessee Saturday Night
+Tennessee Waltz
+Teresa|Teresa (standard)
+Thanks for Nothing
+That Certain Party
+That Kind of Fool
+That Lucky Old Sun|That Lucky Old Sun (Just Rolls Around Heaven All Day)
+That Lucky Ole Sun
+That Old Bourbon Street Church|That Old Bourbon Street Church (master)
+That Old Gang of Mine
+That Silver Haired Daddy of Mine
+That Uncertain Feeling
+That Was the Way It Was Then
+That'll Be the Day
+That's Just Too Much
+That's My Desire
+That's Old Fashioned (That's the Way Love Should Be)|That's Old Fashioned|That's Old Fashioned (The Way Love Should Be)
+That's the Life I Have to Live
+That's the Trouble With Love|That's Trouble With Love
+That's Too Good to Be True
+That's What You Call Love (Lust of the Blood)|That's What You Call Love
+That's What You Do to Me
+That's When Your Heartaches Begin
+The Air That I Breathe
+The Alcohol of Fame
+The Archie Bleyer Show
+The Ballad of Billie Joe
+The Ballad of Billy Joe|Ballad of Billy Joe
+The Beginning of the End|The Beginning of the End (take 4) (binaural)|The Beginning of the End (take 5) (binaural)
+The Brand New Tennessee Waltz
+The Cannikin Clink (Let a Soldier Drink)|The Cannikin Clink
+The Closest Thing to You
+The Collector
+The Day of the World Turned Blue
+The Day the Whole World Turned Blue
+The Day the World Changed Blue
+The Day the World Turned Blue
+The Devil's Child|Devil's Child
+The Doll House Is Empty
+The End
+The Everly Family
+The Facts of Life|Facts of Life
+The Ferris Wheel|Ferris Wheel
+The Fifties
+The First in Line
+The First Noel
+The Girl Can't Help It
+The Girl Sang the Blues
+The Girl Who Sang the Blues
+The God's Were Angry With Me
+The Good Lord Giveth and Uncle Sam Taketh Away
+The Goodbye of the Year
+The Hole He Said He'd Dig For Me
+The Holly and the Ivy
+The House of the Rising Sun
+The Hurtin' Part
+The Killer
+The Last Cheater's Waltz
+The Last Letter
+The Last Word in Lonesome Is Me
+The Lily of the Valley|Lily of the Valley
+The Marines' Hymn|Marine's Hymn
+The Meatman
+The Mercy of a Letter
+The Morning After Baby Let Me Down
+The Night Is So Lonely
+The Old Country Church
+The Old Rugged Cross|Old Rugged Cross
+The One Rose Left in My Heart
+The One Rose That's Left in My Heart
+The Party's Over
+The Pilgrim
+The Poor People of Paris
+The Return of Jerry Lee|Return of Jerry Lee
+The Revolutionary Man
+The Rose of Love
+The Scream
+The Sheik of Araby|The Sheik of Araby (Don & Phil)|The Sheik of Araby (Don)
+The Story of Me
+The Sun Keeps Shining|Sun Keeps Shining
+The Thrill Is Gone|Thrill Is Gone
+The Urge
+The Wayward Wind
+The Weight
+The Wild Side of Life|Wild Side of Life
+The Wild Side of Love
+The Woman in Black|Woman in Black
+Theme From 'Carnival' (Love Makes the World Go 'Round)|Theme From 'Carnival'
+Theme Tyme
+There I Go Again (Whoops I'm Dreaming)|There I Go Again
+There Is Something on Your Mind
+There Must Be More to Love Than This
+There Stands the Glass
+There Will Be Peace in the Valley for Me
+(There'll Be) Peace in the Valley|Peace in the Valley
+There's Something on Your Mind
+These Shoes
+They Smile for You
+Things
+Things Go Better With Coke
+Things Songs Are Made Of
+Things That Matter Most to Me
+Think About It Darlin'
+Think Of Me
+Thinkin' About You
+Thinkin' 'Bout You
+Thirteen at the Table
+Thirty Nine and Holding
+This Girl of Mine
+This Is the Last Song I'm Ever Going to Sing
+This Must Be the Place
+This World Is Not My Home
+Three Armed, Poker Playin' River Rat
+Three Bands of Steel
+Three Stars
+Three Thirty Blues
+('Til) I Kissed Her|I Kissed Her
+('Til) I Kissed You|I Kissed You|Till I Kissed You
+'Til I Waltz Again With You
+Till I Kissed Her
+'Till I Kissed Ya'
+Time Changes Everything
+Time Will Bring You Everything
+Tired and Sleepy
+Tired Any Sleepy
+To Make Love Sweeter for You
+To Show I Love You
+To Show You I Love You
+Today I Started Loving You Again|Today I Started Lovin' You Again
+Todo lo que hago es soñar
+Todo lo que tengo que hacer soñar
+Together Again
+Tomorrow May Mean Goodbye
+Tomorrow Night
+Tomorrow's Taking Baby Away
+Tomorrow's Taking My Baby Away
+Tonkin'
+Too Many Rivers
+Too Many Rivers to Cross
+Too Much to Gain to Lose
+Too Weak to Fight
+Too Young
+Toot, Toot, Tootsie! (Good-Bye)|Toot, Toot, Tootsie!
+Toot Toot Tootsie Goodbye
+Torture
+Tossin' and Turnin'
+Touching Home
+Trains and Boats and Planes
+Travelin' Band
+Treat Her Right
+Trouble
+Trouble in Mind|Trouble in Mind (4 channels)
+True Love
+True Love From High Society
+True to You
+Tupelo County Jail
+Turn Around
+Turn On Your Love Light
+Turn Your Radio On
+Turnaround
+Turned Down
+Tush Hog
+Tutti Frutti
+Twenty Flite Rock
+Twenty Four Hours a Day
+Twilight
+Two Blue Singin' Stars
+Two of a Kind
+Two unidentified snippets of unknown 'lost' tracks
+Two Young Lovers
+Ubangi Stomp
+Unchained Melody
+Undecided
+Undying Love
+Unknown Instrumental
+Until the Day Forever Ends
+Up a Lazy River
+Up in Mabel's Room
+Various Attempts
+Ventura Boulevard
+Vincent's Blues
+Wabash Blues
+Wait
+Wake Up Little Suzy
+Walk a Mile in My Shoes
+Walk Right In
+Walk That Lonesome Valley|Lonesome Valley
+Walkin' Home From School|Walking Home From School
+Walkin' Stick Boogie
+Walking the Dog|Walkin' the Dog
+Walking the Floor Over You
+Wall Around Heaven
+Waltz of the Mind
+Waltz of the Wind
+Warum
+Watch Your Mouth
+Watchin' It Go|Watching It Go
+Water Baby Blues (short riff)|Water Baby Blues
+Waymore's Blues
+We Both Know Which One of Us Was Wrong
+We Live in Two Different Worlds
+We Remember the King
+We Three
+We Wish You a Merry Christmas
+Wear My Ring
+Wedding Bells (Are Breaking Up That Old Gang of Mine)|Wedding Bells|Wedding Bells (Are Breaking Up)
+Weeping Allow
+Weeping Willow
+Well I Knocked and I Knocked
+Well, I Knocked Bim Bam
+Wenn du mich küsst
+Whan The Saint's Go Marchin' In
+What a Friend We Have in Jesus
+What a Heck of a Mess
+What About Me
+What Am I Living For
+What Am I Livng For
+What Child Is This
+What I'd Say
+What Kind of Girl Are You
+What Made Milwaukee Famous|What Made Milwaukee Famous (Has Made a Loser Out of Me)
+What Made Milwaukee Famous Made a Loser Out of Me
+What Makes the Irish Heart Beat
+What My Woman Can't Do
+What Up Little Suzie
+What'd I Say Charles
+What'd I Say, Part 1
+What'd I Say, Part 2
+What'd I Say, Part II
+Whatever Happened to Judy
+What's Made Milwakee Famous
+What's Made Milwaukee Famous|What's Made Milwaukee Famous (Has Made a Loser Out of Me)
+What's So Good About Goodbye
+When a Man Loves a Woman|When a Man Loves a Woman (master)
+When Baby Gets the Blues
+When Eddie Comes Home
+When Eddy Comes Home
+When He Leads Me, I Will Follow
+When He Walks on You (Like You Have Walked on Me)|When He Walks on You
+When I Get My Wings
+When I Get Paid
+When I Grow to Old to Dream
+When I Grow Too Old to Dream
+When I Knocked Bim Bam
+When I Take My Vacation in Heaven
+When I'm Gone You'll Soon Forget Me
+When It's Night Time in Italy It's Wednesday Over Here
+When Jesus Beckons Me Home
+When My Blue Moon Turn Gold Again
+When My Blue Moon Turns to Gold
+When My Blue Moon Turns to Gold Again
+When Snowflakes Fall in the Summer|When Snowflakes Fall in Summer
+When the Grass Grows Over Me
+When the Saints|When the Saints (Brian Matthew's Saturday Club)
+When the Saints Go
+When The Saints Go Marching In|When the Saints Go Marchin' In|When the Saints Go Marchin' in (overdubbed master)
+When They Ring Those Golden Bells
+When Two Worlds Collide
+When You Wore a Tulip
+When You Wore a Tulip and I Wore a Big Red Rose
+Whenever You're Ready
+Where Have You Been
+Where Have You Been All My Life
+Where He Leads Me
+Where I Want to Be
+Where Would I Be
+Whiskey River
+Whiskey Talkin'|Whiskey Talkin' (A Good Damn Country Song)|Whiskey Talkin' (master 1)
+White Christmas
+White Lightning|White Lightnin'
+Who Can I Count On
+Who Is Going to Play This Ole Piano
+Who Is Pushing Your Swing
+Who Slapped John
+Who Slepped John
+Who Will Buy the Wine
+Who Will the Next Fool Be
+Whole Lot of Shakin'
+Whole Lot of Shakin' Going On|Whole Lot of Shakin' Goin' On|Whole Lot Of Shakin Going On (aka Whole Lotta Shakin Goin On)
+Whole Lot Of Twistin'
+Whole Lot of Twistin' Going On
+Whole Lotta Love
+Whole Lotta Shakin'|Whole Lotta Shaking
+Whole Lotta Shakin Goin Home
+Whole Lotta Twistin
+Whole Lotta Twistin' Goin' On|Whole Lotta Twistin' Going On
+Who's Gonna Play This Ol' Piano
+Who's Gonna Play This Old Piano
+Who's Gonna Play This Ole Piano
+Who's Gonna Shoe Your Pretty Little Feet
+Who's Gonna Show Your Pretty Little Feet?
+Who's Pushin' Your Swing|Who's Pushing Your Swing
+Who's Pushing Your Swing (takes 1-9), Pt. 1|Who's Pushing Your Swing , Pt. 1
+Who's Pushing Your Swing (takes 1-9), Pt. 2|Who's Pushing Your Swing , Pt. 2
+Who's Pushing Your Swing (takes 1-9), Pt. 3|Who's Pushing Your Swing , Pt. 3
+Who's Pushing Your Swing (takes 1-9), Pt. 4|Who's Pushing Your Swing , Pt. 4
+Who's Sorry Now
+Who's to Be the One
+(Why Am I) Chained to a Memory|Chained to a Memory
+Why Don't You Love Me|Why Don't You Love Me (Like You Used To)|Why Don't You Love Me (Like You Used to Do)
+Why Don't You People Learn How to Drive
+Why Don't You People Learn to Drive
+Why Have You Been Gone So Long
+Why Me Lord
+Why Not
+Why Should I Cry
+Why Should I Cry Over You
+Why Worry
+Why You Been Gone So Long
+Wild and Wooly Ways
+Wild Cat
+Wild Child
+Wild One|Wild One (Real Wild Child)|Real Wild Child (Wild One)
+Wildcat
+Will I Ever Have a Chance Again
+Will I Ever Have a Change Again?
+Will The Circle Be Unbroken
+Wine Me Up
+Wine, Spo-Dee-O-Dee, Drinkin' Wine
+Wishing Won't Make It So
+WKBH Radio Jingle
+Wo sind die schönen Tage
+Wole Lotta Shakin' Going On
+Wolverton Mountain
+Woman Don't Try to Tie Me Down
+Woman Don't You Try to Tie Me Down
+Woman in Love
+Woman Love
+Woman, Woman (Get Out of Our Way)|Woman, Woman
+Women Love
+Words and Music
+Workin' Man Blues
+Workin' Man's Blues
+Working on the Railroad
+Would You Take Another Chance on Me
+Yes I Love You Baby
+Yesterday's Heartbrake
+Yesterday's Heartbreak
+You Are My Sunshine
+You Are Still in My Heart
+You Are the One
+You Are the One for Me
+You Are the Only Star in My Blue Heaven
+You Belong to Me
+You Better Believe
+You Call Everybody Darling
+You Can Bet
+You Can Fly
+You Can Have Her
+You Can Make It If You Try
+You Done Me Wrong
+You Don't Have to Go
+You Don't Miss Your Water
+(You Got) The Power of Love|The Power of Love
+You Helped Me Up (When the World Let Me Down)|You Helped Me Up
+You Make It Seem So Easy
+You Ought to See My Mind
+You Send Me
+You Thrill Me (Through and Through)|You Thrill Me
+You Told a Fib
+You Went Back on Your Word
+You Went Out of Your Way (to Walk on Me)|You Went Out of Your Way|You Went Out of Your Way (To Walk Over Me)
+You Will Never Walk Alone
+(You'd Think by Now) I'd Be Over You|I'd Be Over You
+You'll Never Walk Alone
+Young Blood
+Your Lovin' Ways|Your Loving Ways
+Your Tomorrow Never Come
+Your Tomorrows Never Came
+Your Tomorrows Never Come
+You're All Too Ugly Tonight
+You're Just What I Was Looking for Today|You're Just What I Was Looking for Today (45)
+You're My Girl
+You're Still in My Heart
+You're Still to Blame
+You're the One
+You're the One I Love
+You're the Only Star (in My Blue Heaven)|You're the Only Star
+(You've Got) Personality|Personality
+You've Still Got a Place in My Heart
+Yves
+Zwei Gitarren am Meer

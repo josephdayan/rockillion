@@ -1,0 +1,73 @@
+prompt: Name a past or present member of Yes, Genesis or King Crimson.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Phil Collins|Phillip Charles Collins|Phill Collins|Collins, Phil|Phil Colins|P. Collins|Philip David Charles Collins
+Peter Gabriel|Peter Brian Gabriel|Peter Gabriel / Me|Peter Grabriel|Gabriel, Peter
+Robert Fripp|Bobby Wilcox|Robert Fripp on behalf of King Crimson
+Greg Lake|Gregory Stuart Lake
+Tony Levin|The Tony Levin Band|Tony Levin Band|Tony Levine|Anthony Frederick Levin
+Rick Wakeman|Richard Christopher Wakeman|Richard Wakeman
+Jon Anderson|John Anderson|John Roy Anderson
+[2]
+Steve Hackett|Hackett, Steve|Stephen Richard Hackett|Stephen Hackett
+Adrian Belew|Andrian Belew|Robert Steven Belew
+Bill Bruford|William Scott Bruford|Bill Brudford
+Mike Rutherford|Michael Rutherford|Michael John Cleote Crawford Rutherford
+Steve Howe|Stephen James Howe
+Trevor Horn|Trever Horn|T.C. Horn|T.C.Horn|T. Horn|Trevor Charles Horn
+Tony Banks|Anthony Banks|Anthony George Banks
+Chris Squire|Christopher Russell Edward Squire
+John Wetton|John K. Wetton|John Kenneth Wetton|John Wotton
+Trevor Rabin|Rabin|Trevor Charles|Charles Rabin|Trevon Rabin|Trevor Robin|Trevor Rubin|Trevor Rabinn|Trevor Rabyn|Trevor Raebin|Trevor Charles Rabin
+Alan White
+[3]
+Gavin Harrison
+Geoff Downes|Geoffrey Downes|G. Downes
+Peter Sinfield|Peter Stinfield|Pete Sinfield|Peter John Sinfield
+Mel Collins
+Peter Banks|Peter Banks Band|Peter William Brockbanks
+Ian McDonald|Ian Richard McDonald
+Ray Wilson|Ray Wilson & Stiltskin|Ray Wilson and Stilskin
+Tony Kaye|Anthony John Selvidge
+Michael Giles
+Anthony Phillips|Anthony Edwin Phillips|Antony Phillips|Vic Stench
+Billy Sherwood|William Wyman Sherwood
+Eddie Jobson
+Gordon Haskell|Gordon Haskell Hionides
+Patrick Moraz
+David Cross
+Ian Wallace
+Benoît David
+Pat Mastelotto|Lee Patrick Mastelotto
+Jon Davison|Juano Davison
+Trey Gunn
+Igor Khoroshev|Igor Petrovich Khoroshev
+Jamie Muir
+[5]
+Boz Burrell|Raymond Burrell|Boz
+[4]
+Andy McCulloch|Andy McCullough|Andrew McCulloch
+Anthony Drennan|Anto Drennan
+Bill Rieflin|William Fredrick Rieflin|William Rieflin
+Casey Young
+Chester Thompson|Chester C. Thompson|Chester Cortez Thompson
+Chris Gibson
+Chris Stewart
+Daryl Stuermer|Daryl Mark Stuermer
+Dylan Howe
+Jakko Jakszyk|Jakko M. Jakszyk|Michael Lee Curran
+Jay Schellen
+Jeremy Stacey
+John Mayhew
+Jonathan Silver|John Silver
+Mick Barnard
+Nicholas Collins|Nic Collins
+Nick D'Virgilio|NDV|Nicholas Adam D'Virgilio
+Nir Zidkyahu|Nir Z|Nir Z Zidkyahu
+Oliver Wakeman
+Peter Giles
+Tom Brislin
+Tony O'Reilly

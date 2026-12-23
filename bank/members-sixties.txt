@@ -1,0 +1,78 @@
+prompt: Name a past or present member of the Beach Boys, the Byrds, the Monkees or the Doors.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Jim Morrison|James Douglas Morrison|J. Morrison
+Brian Wilson|Brian Douglas Wilson|Wilson
+Ray Manzarek|Raymond Manzarek|Raymond D. Manzarek|Raymond Daniel Manczarek Jr.
+David Crosby|David Van Cortlandt Crosby
+Glen Campbell|Gelen Campbell|Glen Travis Campbell|Glenn Campbell|Glen Gampbell|Glen Cambell|Glen Campell
+John Densmore|John Paul Densmore
+Robby Krieger|Robert Krieger|Robert A. Krieger|Robbie Krieger|Bobbie Krieger|Robert Alan Krieger
+[2]
+Dennis Wilson|Dennis Carl Wilson
+Michael Nesmith|Michael Nesbith|Robert Michael Nesmith
+Gram Parsons|Ingram Cecil Connor|Parsons, Gram|Gram Parson
+Al Jardine|Al Jardine Family & Friends|Alan Jardine|Alan Charles Jardine
+Carl Wilson|Carl Dean Wilson
+Roger McGuinn|Jim McGuinn|Jim McQuinn|James Roger Mc Guinn|James Roger McGuinn
+Micky Dolenz|George Michael Dolenz, Jr.
+Peter Tork|Peter Halsten Thorkelson
+Gene Clark|Harold Eugene Clark
+Bruce Johnston|Bruce Johnson|Bruce Arthur Johnston
+Chris Hillman|Christopher Hillman
+[3]
+David Marks
+Michael Clarke
+Gene Parsons|Eugene Victor Parsons
+John Stamos|John Phillip Stamos
+Blondie Chaplin|Terence William Chaplin
+Skip Battin|Clyde Raybould Battin
+John York|John Foley York
+John Guerin|John Gueren|Johnny Guerin|John Payne Guerin
+Ricky Fataar
+Kevin Kelley
+Charles Lloyd
+Toni Tennille|Cathryn Antoinette Tennille
+Gerry Beckley|Gerald L. Beckley|Gerald Linford Beckley
+Daryl Dragon|Daryl Frank Dragon
+Billy Hinsche|William Ernest Hinsche
+Jeffrey Foskett|Jeff Foskett|Jeffrey Warren Foskett
+Davy Jones|Davey Jones
+Mike Love|Mike E. Love|Michael Edward Love
+James William Guercio|James William Guerico
+Mike Kowalski
+John Cowsill
+Carli Muñoz|Carly Munoz|Carlos Muñoz Y Su Orquesta|Carlos Muñoz
+[5]
+Clarence White
+[4]
+Adrian Baker|Adrian Keith Baker
+Bobby Figueroa
+Bobby Torres
+Brian Sutherland
+Chris Farmer
+Christian Love
+Dennis Dragon
+Ed Carter|Edward Carter
+Elmo Peeler
+Ernie Knapp
+Gary Griffin
+Joe Chemay|Joseph Albert Chemay
+Joel Peskin
+John Philip Shenale|John Phillip Shaenale|John Phillip Shenale
+Matt Jardine
+Mike Meros|Mike Merros|Michael Francis Meros
+Phillip Bardowell
+Putter Smith
+Randell Kirsch|Randall Kirsch|Randell Evan Kirsch
+Richie Cannata
+Robert Kenyatta
+Ron Altbach|Ronnie Altbach|Ronny Altbach
+Ron Brown
+Scott Totten
+Sterling Smith|Sterling
+Tim Bonhomme
+Tony Leo

@@ -1,0 +1,677 @@
+prompt: Name a song by Linkin Park.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+In the End|In the End (Random But Raw Bootleg)
+One Step Closer|One Step Closer (100 gecs reanimation)|One Step Closer (Ext. Bridge w/ Reanimation Lyrics Tease)|One Step Closer (Reanimated)
+Crawling
+Numb|Numb (Crystal Mad Bootleg)|Numb (Heatbeat Bootleg)
+Faint|Faint (2TD flip)
+What I've Done|What I've Don't
+Breaking the Habit|Breaking the Habit (5.28.04 3:37 P.M.)
+[2]
+Papercut|Paper Cut|Papercut (BLOO-D Bootleg)
+Somewhere I Belong|Somewhere I Belong (FELMAX KAIOKEN FLIP)|Somewhere I Belong (Synergy bootleg)|Somwehere I Belong
+Bleed It Out|Bleed It Out (includes Happy Birthday)
+Burn It Down|Burn It Down (Call-Out Hook)|Burn It Down (Paul Van Dyk radio edit) (No rap)|Burn It Down (Paul Van Dyk remix) (No rap)|Burn It Down (acappella)
+Leave Out All the Rest
+The Catalyst|Catalyst|The Catalyst (Cally & Juice Bootleg)
+From the Inside
+Lying From You
+Waiting for the End
+Shadow of the Day|Shadow of the Day (Making of the Video)
+New Divide|New Divide (Zetandel Chill rmx)|New Divide (a cappella)
+Given Up|Given Up (Azurux Bootleg)
+Numb/Encore
+Points of Authority|Point of Authority|Points Of Autorit
+Lost in the Echo|Lost in the Echo (acappella)
+Castle of Glass|Castle of Glass (acappella)
+Iridescent
+Runaway
+[3]
+Guilty All the Same|Guilty All the Same (acapella)
+Until It's Gone|Until It's Gone (acapella)
+No More Sorrow
+The Emptiness Machine|Emptiness Machine|The Emptiness Machine (a cappella)
+Final Masquerade|Final Masquerade (acapella)
+Lost
+A Place for My Head|A Place for My Head (Esaul)
+Pts.of.Athrty|Pts. of. Athrty
+Burning in the Skies
+Powerless|Powerless (acappella)
+Wastelands|Wastelands (Score)|Wastelands (acapella)
+Rebellion|Rebellion (acapella)
+With You
+By Myself|By_Myslf|By My Self|By Myself (Super Xero)
+Over Each Other|Over Each Other (a cappella)
+Pushing Me Away
+QWERTY
+Forgotten
+Don't Stay
+Heavy Is the Crown|Heavy Is the Crown (a cappella)
+She Couldn't
+Two Faced|Two Faced (a cappella)
+Lies Greed Misery|Lies Greed Misery (acappella)
+High Voltage
+In My Remains|In My Remains (acappella)
+All for Nothing|All for Nothing (acapella)
+Keys to the Kingdom|Keys to the Kingdom (acapella)
+Wretches and Kings
+A Light That Never Comes|A Light That Never Comes (Rick Rubin reboot)
+And One|And One (Alter-Native Mastering)
+Figure.09|Figure 09
+Heavy|Heavy (acapella)|Heavy (clean acapella)
+Not Alone
+Battle Symphony
+In Pieces
+Nobody's Listening
+Blackout
+Hit the Floor
+The Little Things Give You Away|Little Things Give You Away
+When They Come for Me
+Easier to Run
+Carousel|Carousel (Alter-Native Mastering)
+Cure for the Itch
+Hands Held High
+One More Light
+[5]
+My December|My December (Alter-Native Mastering)|My December (Unreleased)
+[4]
+1Stp Klosr
+26 Lettaz in da Alphabet
+4 GT 10
+8 Bit 80s Rock
+80 90s Drums
+80 90s Drums2
+808er
+A 06 (skit)|A 06
+A Line in the Sand|A Line in the Sand (acapella)
+A New Type of Fusion (interlude)|A New Type of Fusion
+A Place For My Flame
+A-Six
+A Techno Remix of Numb by Linkin Park Recorded Off YouTube
+A Thousand Suns: The Full Experience
+A.06
+A6
+Across the Line
+Aerial
+After Canada
+Air Force One
+Airborne
+Al_Intro
+Album4SNDS
+Amethyst
+Andes
+Androids
+Animals
+Animals Beat
+Announcement Service Public|Announcement Service Public (skit)
+Any Man & In the End (Fucking Crazy) (Paul)|Any Man & In the End
+Apaches
+Apartment Theme
+Ape
+Apes
+Apes Bounce
+Asbestos
+Asteroids
+Atari Hip Hop Tracks
+Atari Rock
+Atari Standard
+Atari Techno
+Attached
+Attendant
+Attendant 2
+Aub
+Aubrey One
+Aubrey707
+Auckland2013
+Axis Arp
+Axis Pulse
+Bang Three
+Basil
+Basket
+Basquiat
+Behind the Scenes
+Believe In My December
+Berlin One, Version C
+Bitty Loop
+Blackbirds
+Blacklight
+Blanka
+Blinky 5.3 Drums Only
+Blue
+Bonus Beat
+Boss Theme
+Bottles
+Bowser Meat
+Brand New Sequel to Frat Party at the Pankake Festival
+Brazil
+Break Collapse/Interlude
+Broken Foot
+Broken Table in London
+Bruiser
+Bubbles
+Bunker
+Burberry
+Burberry 3
+Burberry-Space Station
+Burning Skies
+Buy Myself Remix
+By My Sweet Passion
+Can't Hurt Me
+Canyon
+Casino
+Castle of Glass Hook Ideas
+Castle of Glass Remix
+Castle of Glass Remix2
+Casualty|Casualty (a cappella)|Casualty (official audio visualizer)
+Chair
+Chance of Rain
+Chapter 1
+Chapter 2
+Chapter 3
+Chapter 4
+Charge
+Chester - Coming Monday ID
+Chester - Mention of Single with Release Date
+Chester - New Single ID
+Chester - On the New Single
+Chester - World Premiere This Monday Tune In
+Chester's Tattoos
+Chocolate
+Chorizo
+Clarity
+Clock
+Closing
+Coal
+Coffee
+Collision Course
+Complimentary
+Compton
+Confetti
+Consequence A
+Consequence B
+Control
+Cookie Monster
+Cool EFX
+Could Have Been
+Creation/Interlude
+Credits
+Croissant
+Cuidado
+Cumulus
+Cup Bendy
+Cut the Bridge|Cut the Bridge (a cappella)|Cut the Bridge (official audio visualizer)
+Da Bloos
+Dance Rock
+Dark Crystal
+Darker Than Blood
+Darker Than the Light That Never Bleeds
+Dave Sbeat feat. Joe
+Dawn
+DBY
+Dead Space
+Debris
+Dedicated
+Deftest
+Denver
+Dialate
+Digi Folk
+Dirt of Your Shoulder
+Distance
+Divided
+Doodie
+Drawbar
+Drawing
+Drones
+Drop
+Drum Song
+Dubby
+Dust Brothers
+Earthquake
+Emo
+Empire
+Emptiness Maschine (Jason Little remix) Free Track|Emptiness Maschine Free Track
+Empty Spaces
+End Credits
+Enth E Nd
+Esaul
+Exclusive Access to web-based media
+Face Inside
+Fallout
+False Flag
+Fear
+Fiends
+Fight Music & Lying From You
+Fighting Myself
+Florida
+FMA
+Fois Gras
+Fois Gras 2
+Foot Patrol
+Foreword
+Forfeit
+Forgot About Dre & Place for My Head
+Forgotten From M.E.
+Forgotten～Sweet Child 'O Mine
+Forward
+Frat Party at rhe Pankake Festival
+Frat Party at the Pankake Festival
+Frgt/10
+Friendly Fire|Friendly Fire (a capella)
+FRIENDLY FIRE - Inspire Arena, Incheon, South Korea 09/28/24
+Froctagon
+From Bottom to Top
+From Zero
+Fuel
+Fugitive
+Fuse
+Future
+Gadd9 Drums
+Gamma Ray
+GATS
+GBSong1
+Give It All Away
+Glisten
+Glitchy
+GMajor
+GMajor1
+Gnarly Tribal
+Go Away
+Good Goodbye
+Good Things Go|Good Things Go (a cappella)|Good Things Go (official audio visualizer)
+Goop
+Grave
+Gravity
+Greysky
+Ground
+GRR
+Grudge
+Grudgematch
+Gyoza
+H! Vltg3|H! Vltg3 (a cappella)
+Halfway Right
+Halo
+Hamburger Hill
+Headbutt
+Healing Foot
+Heartburn
+Hearts Of Authority
+Hemispheres
+Heretic
+Heroes
+Holding Co
+Holding Company
+Homecoming
+Hope
+Horizons
+Human
+Humanoid 
+Hurry
+Hurry2
+Hurt Locker
+Husky
+Hustlers Ambition & One Step Closer
+Hyper
+I Can't Hold On
+I Have Begun
+I Have Not Begun
+I Just Want Your Company
+I Miss You
+IGYEIH|IGYEIH (a cappella)|IGYEIH (official audio visualizer)
+I'll Be Gone|I'll Be Gone (acappella)
+In Between
+In His End
+In The End (Markus Schulz tribute remix) Live @ Tomorrowland 2017|In The End Live @ Tomorrowland 2017
+In The End That Light Never Came
+In the Memory
+In the Studio
+In Your Eyes
+Infinite
+Infinite Papercuts
+Insect
+Inside Living Things
+Interrogation
+Intervention
+Introduce
+Invader
+Invisible
+Iri
+Issho Ni
+It's Going Down (MTV Ultimate Mash-Ups)|It's Going Down
+Jackboot
+Jackboot Stone Cyn
+Jay-Z Arrives
+Jeff Porn
+Jigga What/Faint
+Jimmy Kimmel: Don't Stay
+Jimmy Kimmel: Faint
+JoBurg
+Joe - Coming Monday ID
+Joe - Here Is the Single
+Joe - New Single ID
+Joe - The Idea Behind the Video
+Jornada
+Jornada Del Muerto
+Jungle Gym
+Just Like Heaven
+Karma Killer
+Kerosena
+Keyz
+Killing Fields
+Kingdom
+Knuckleduster For The WhACKASS Itch
+Krak
+Krwlng
+Kyur4 th Ich|Kyu4 The Ich
+LA 001 Sequence15
+LA 002 Sequence15
+LA 004 Sequence04
+LA 005 Sequence05
+Left in My Conscience
+LeftRight
+Leopard
+Let You Fade
+Letter to My Unborn
+Lifejacket
+Lil Swing
+Lille
+Linkin Park TV
+Little Boxes
+Live & Crawl
+Live in Texas
+L.O.A.T.R.
+Lockjaw
+Looking for an Answer
+Loop Jam 1
+Loop Jam 2
+Lorax
+LP Jam 01
+LP Jam 02
+LP Underground
+LPU Referal Program
+LPU Worldwide
+Luna
+Luna FOR PRINT
+Luna2
+Main Theme
+Make the Difference (interlude)|Make the Difference
+Making of Breaking the Habit
+Making of Minutes to Midnight
+Making of "Pts.of.Athrty" Animated Video
+Making of the "In the End" Video
+Making of "What I've Done" Video
+Malathion+Tritonus
+Mall Theme
+Mark the Graves|Mark the Graves (acapella)
+Maschine MS Test 1
+Maschine MS Test 2
+Massive
+Meeting Of A Thousand Suns
+Megatron
+Menu Theme
+Mic
+Midnighs
+Mike
+Mike & Joe's Art Piece
+Mike - Coming Monday ID
+Mike - Mention of Single with Release Date
+Mike - New Single ID
+Mike - On Joe and the Video
+Mike - On Making the First Single
+Mike - On Recording the Album on the Road
+Mike - On "Somewhere I Belong" and Meteora
+Mike - On the Fan Club Tour and LP Underground
+Mike - On the Shows
+Mike - World Premiere This Monday Tune In
+Milk
+Mirrors
+MJ
+Monday
+More the Victim
+Morelllo 1
+Morelllo 2
+Move On (Fort Minor)|Move On
+My_Dsmbr
+My Name Is & Hit the Floor
+My Own Summer|My Own Summer (Shove It)
+My Reason
+Myself
+Naut
+NEST
+No Apologies & Frgt 10
+No Laundry
+No Roads Left
+Nobody Can Save Me
+Nothing
+Now I See
+Ntr\\mssion
+Numb (Jason Little remix) Free Track|Numb Free Track
+Numbers
+Ody
+Oh No
+Old Days
+Ominous
+One Sonic Boom Closer
+One Step Closer × Roraima (Avbvrn Simple Blend)|One Step Closer × Roraima
+One Thing
+Open My Mind
+Opening
+Overflow|Overflow (a cappella)|Overflow (official audio visualizer)
+P5hng Me A*wy
+Pablo
+Packmanny
+PacmannyNew
+Pale
+Panko
+Papercut.Mp3
+Papershark
+PaperWeight
+Park Esaul
+Part of Me|Part of Me (Alter-Native Mastering)|Part of Me (Unmastered)
+PB n' Jellyfish
+Pepper
+Personal (interlude)|Personal
+Photo Gallery
+Pictureboard
+Piledriver
+PizzaBeatz
+Pizzaria
+Pl.4 Mie Hæd
+Place 4 My Head
+Plague
+Plaster
+Plaster 2
+Plastic
+Plc.4 Mie Hæd
+Pods 1 of 3
+Pods 2 of 3|Pods 2 of 3 (Interlude)
+Pods 3 of 3
+Points and Authority
+Ppr:Kut
+Pre-Boss Theme
+Pretend to Be
+Pretty Birdy
+Pretty Waiting & Lying From You
+Pretty Waiting (skit)|Pretty Waiting
+Primo
+Program
+Pushing My Hero Away
+Qua
+Quazar
+Queen Of The Damned
+Quense
+Quick
+Raindrops
+Reading My Eyes
+Reb
+Recharge Theme 1
+Recharged
+Regalia
+Rendezvous
+Resolution
+Rest
+Rest Of Me
+Return
+Rhinestone
+Rhinocerous
+Rick 808
+Ride or Die
+River
+Rnw@y
+Roads Untraveled|Roads Untraveled (acappella)
+Rob - Coming Monday ID
+Rob - Mention of Single with Release Date
+Rob - New Single ID
+Rob - On the Album and their Goals
+Rob - On the Process of Making Meteora
+Rob - On the Somewhere I Belong Video Shoot
+Rob - World Premiere This Monday Tune In
+Robot Boy
+Robotech
+Rollers
+Rolling in the Deep
+Rolling in the Deep Cover
+Ronwinter
+Rooster
+Runaway Number One
+Ryu 1 Turtles3
+Ryu 2
+Ryu 3
+Sad
+Sad Song1
+Sad Song2
+Sakura
+Sandmine
+Saturation
+Scratch Like This
+Scrifice
+Seahorse
+Search
+Sendai
+Session
+Session/Foreword
+Sharp Edges
+She Shines
+Shifter
+Shinoda
+Shit on You & Crazy in Love & Point of Authority
+Shoeboxer
+Shortcut
+Siamo
+Siamo2
+Skin to Bone|Skin to Bone (acappella)
+Sky2
+Slip
+So Far Away
+Somewhere I Belong - Instrumental Snippet
+Somewhere I Belong - Snippet
+Sono
+Sorry for Now|Sorry for Now (acapella)
+Sound Check
+Soundtrack
+Space Station
+Speed Voltage
+Spiral
+Spot
+Spotify
+Stained|Stained (a cappella)|Stained (official audio visualizer)
+Stay Away
+Step Up
+Stick N Move|Stick and Move
+Stick2
+Stone
+Stonewood
+Summ
+Summoning midi 1
+Summoning midi 2
+Summoning midi 3
+Summoning midi 4
+Summoning midi 5.1
+Summoning midi 5.2
+Summoning midi 5.3
+Summoning midi 6
+Summoning midi 7
+Superflat
+Superman
+Superxero
+Sushi
+Susp. (Battle Theme)|Susp.
+Sweet Child o' Mine
+Swish
+Symphonies of Light Reprise
+System
+Talking to Myself
+Technique|Technique (short)
+The Art of Meteora
+The Cure|Cure
+The Cure for Mr. Hahn's Itch
+The Dub
+The Making of Meteora
+The Messenger
+The Morning After
+The Radiance
+The Real Slim Shady & Enth E Nd
+The Requiem
+The Requiem + The Radiance
+The Sequel to the DVD With the Worst Name We've Ever Come Up With
+The Summoning
+The Walking Dead
+The Wizard Song
+Things in My Jeep
+Threat
+Three Band Terror
+Tinfoil
+Tom Noises
+Tomorrow
+TooLeGit
+Tribal Ink
+Tribute Wishes (interlude)|Tribute Wishes
+Trinity
+True Chainz Drums Only
+Two Faced (Jason Little remix) Free Track|Two Faced Free Track
+Ugh
+UIG
+Under Attack (Crawling)|Under Attack
+Unfortunate
+Unicorns and Lollipops (interlude)|Unicorns and Lollipops
+Universe
+Unreleased Full Concert
+Unreleased Full Concerts
+Unshatter
+Until It Breaks|Until It Breaks (acappella)
+Until It's Gone {ELSEIF 2024 Remix}
+Untitled|The Untitled|The Untitled (In the End)
+Up From the Bottom
+Valentine's Day
+Vertical Limit
+Victimized|Victimized (acappella)
+Violent Rhythm
+Wake
+Wake 2.0
+Waking Up With You
+War|War (acapella)
+Wastelands Virus Sample
+We Made It|We Made It (Video)
+Website Toolkit
+Weight
+Welcome to Detroit & High Voltage
+Wesside
+West
+West Reverse
+What We Don't Know
+What You Have
+White Noise
+WHT-U
+Wide Fields
+Wisdom, Justice, and Love
+Wish
+Wish (Nine Inch Nails Cover) @ Rock am Ring 2004|Wish @ Rock am Ring 2004
+Work in Progress
+X-Ecutioner Style
+X-Ecutioners Style
+YO
+You Ain't Gotsta Gotsta
+Young

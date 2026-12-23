@@ -1,0 +1,53 @@
+prompt: Name a past or present member of Green Day, blink-182, the Offspring or Sum 41.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Billie Joe Armstrong|Billy Joe Armstrong|Fink
+Mike Dirnt|Michael Ryan Pritchard|Van Gough
+Travis Barker|Travis "F*** Boy" Barker|Travis Landon Barker|Travis Baker|Travis L. Barker
+Tré Cool|Frank Edwin Wright III|The Snoo
+Tom DeLonge|DeLonge|Tom "Hot Pants" DeLonge|Thomas Matthew DeLonge
+Deryck Whibley
+Mark Hoppus|Hoppus|Mark "Fish Guts" Hoppus|Mark Allan Hoppus
+[2]
+Dexter Holland|Bryan Keith Holland|Dexter
+Jason White|Balducci
+Jason McCaslin|Cone|Jay McCaslin
+John Kiffmeyer|Al Sobrante
+Dave Baksh
+Greg Kriesel|Greg K.|Gregory David Kriesel
+Steve Jocz|Stephen Jocz|Steveo|Stevo32
+Matt Skiba|Matthew Thomas Skiba
+Pete Parada
+Kevin Wasserman
+Atom|Adam David Willard|Adam "Atom" Willard|Atom Willard|Adam Willard
+[3]
+Tom Thacker|Thomas William Thacker
+Ron Welty
+Frank Zummo|Frank Charles Zummo|Frank Cynthia Zummo
+Todd Morse|Todd Michael Morse
+James Lilja|James Frederick Lilja
+Mark Spicoluk
+Josh Freese
+Brandon Pertzborn
+Jason Freese|Jason Jeremy Freese
+Chris Higgins|Higgins (X-13)
+John Nicosia
+Jonah Perry Nimoy
+Andrew Freeman
+Aaron Cometbus|Aaron Elliott
+Bobby Schneck
+Gabrial McNair|Gabriel Mc Nair|Gabrial Mc Nair|Gabe McNair|Gabriel McNair
+Garth Schultz
+Jeanne Geiger
+Jeff Matika
+Kevin Preston|Kevin Tyler Preston
+Kurt Lohmiller
+Mike Pelino
+[5]
+Scott Raynor
+[4]
+Ron Francis Blake|Ronnie Blake|Ron Blake
+Tim Chunks|Timmy Chunks

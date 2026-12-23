@@ -1,0 +1,515 @@
+prompt: Name an album by Queen or Led Zeppelin.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+A Night at the Opera|A Night at the Opera / A Day at the Races|A Night at the Opera / The Works
+Queen|Queen / The Great Pretender|Queen: Greatest Video Hits
+Innuendo|Innuendo / Five Live
+Sheer Heart Attack|Sheer Heart Attack [2011 Remaster]
+News of the World|News of the World / The Miracle
+Queen II|Queen II / Sheer Heart Attack
+[2]
+A Day at the Races|A Day At The Races (2011 Remaster)|A Day at the Races / Single Hits I
+Led Zeppelin|Boxed Set|DVD|Led Zeppelin, Vol. 2°
+The Game|The Game / Hot Space
+Jazz|Jazz / Flash Gordon
+Led Zeppelin IV|Untitled|ZoSo|Four Symbols|The Fourth Album|Runes
+Led Zeppelin II|Led Zeppelin II [1994 Remaster]|Led Zeppelin II (Deluxe CD Edition)
+The Works
+A Kind of Magic|A Kind of Magic / Single Hits II
+Hot Space
+Led Zeppelin III|Led Zeppelin III 5.1 DTS
+Made in Heaven
+Physical Graffiti
+[3]
+The Miracle|The Miracle (Collector's Edition (Minus Blu-Ray, DVD)
+Flash Gordon|Flash Gordon (Original Soundtrack Music)
+Houses of the Holy|Houses of the Holy: The Revised Versions
+Presence
+In Through the Out Door
+Greatest Hits|Greatest Hits I|Greatest Hits II|Queen: Greatest Hits I|Greatest Hits IV|The Greatest Hits
+Live Killers
+Greatest Hits III|Greatest Hits I & II|Greatest Hits I|Queen: Greatest Hits I & II
+Live Magic
+Live at Wembley '86|Live at Wembley Stadium
+Queen on Fire: Live at the Bowl|Queen on Fire|Queen on Fire: Live at the Bowl, Vol. 2
+Queen Rocks
+Rock Montreal
+At the Beeb
+The Song Remains the Same|The Soundtrack From the Film The Song Remains the Same|The Song Remains the Same - Reconstructed
+Absolute Greatest
+Classic Queen
+Queen Forever|Forever
+BBC Sessions|The Complete BBC Sessions|The Rare Interviews|BBC Sessions, Vol. 1|BBC Sessions, Vol. 2
+How the West Was Won|How the West Was Won (sampler)|How the West Was Won (JRK remix)
+Live at the Rainbow '74
+Mothership
+Remasters
+Deep Cuts, Volume 1|Deep Cuts|Deep Cuts, Volume 1 (1973-1976)|Deep Cuts, Volume 2|Deep Cuts, Volume 2 (1977-1982)|Deep Cuts, Volume 3|Deep Cuts, Volume 3 (1984-1995)
+Boxed Set 2
+Stone Cold Classics
+The 12″ Collection
+The Complete Studio Recordings|The Complete Studio Albums
+Bohemian Rhapsody: The Original Soundtrack|Bohemian Rhapsody
+Greatest Hits I, II & III: The Platinum Collection|The Platinum Collection: Greatest Hits I, II & III|Greatest Hits I, II & III
+[5]
+Coda
+[4]
+18 Greatest Hits Live From Queen
+1972 Charlotte|1972-06-09: Charlotte Coliseum, Charlotte, NC, USA
+1980 Rehearsal|1980-05-01: Victoria Theatre, London, England, UK
+20 Years Train Kept A Rollin', Volume Two|1969-04-27, 2nd show: Fillmore West, San Francisco, CA, USA|1969-03-14: Konserthuset: Stora salen, Stockholm, Sweden
+'69 in Flames|1969-11: '69 in Flames: London, England|1969-04-27: '69 in Flames: Fillmore West, San Francisco, CA, USA
+A Day at the Stadium
+A Night at Boston
+A Night at the Odeon
+A Night at The Summit
+A Night Up the Chimney
+A Secret History of Led Zeppelin
+A Stroke in Stoke|1973-07-13: Cobo Arena, Detroit, MI, USA|1973-01-15: Trentham Ballroom, Trentham, Stoke-on-Trent, England, UK
+A Sudden Attack, Boston|Killing Floor|1969-01-26: Boston Tea Party, Boston, MA, USA
+A Tribute to Johnny Kidd and the Pirates|1970: Bron-Yr-Aur Cottage, Wales, UK|1975-01-17: Metropolitan Sports Center, Minneapolis, MN, USA, rehearsals
+Absolutely Rare
+Acoustic
+Acoustically
+After the Crash: Archives, 1981-1985|After the Crash
+Ahead & After|1972-06-18: Seattle Center Coliseum, Seattle, WA, USA|1971-08-23: Tarrant County Convention Center, Fort Worth, TX, USA
+Alive 1973
+All That Glitters Is Gold
+Ally Pally Hard Rock Daze|1972-12-22/23: Alexandra Palace, London, England, UK|1972-12-23: Alexandra Palace, London, England, UK
+Alternative Coda
+Alternative Graffiti
+An Introduction to Led Zeppelin
+Another IV Symbols: Headley Grange, Hampshire, UK|Another IV Symbols|Another IV Symbols: Headley Grange, Hampshire, UK (1970-12/1971-01)
+Another Way to Wales
+Another White Summer|1969-06-27: Playhouse Theatre, London, England, UK|1970-04-23: Julie Felix Show, BBC Lime Grove, London, England, UK
+Anthems
+Anthology of Led Zeppelin IV
+Anybody Got a Les Paul?
+Anyway You Want|Olympic Gold
+Ao Vivo no Rock in Rio 1985
+Arabesque & Baroque|1975-05-17: Earls Court Arena, London, England, UK|Welcome to Home: Earls Court Arena 1975 1st Night
+Argentina 1981
+Artist Karaoke Series: Queen|Artist Karaoke Series
+As It Began
+Ascension in the Wane: The January 1973 Soundboards|1973-01-14: Empire Theatre, Liverpool, England, UK|1973-01-21: Gaumont Theatre, Southampton, England, UK
+At Bournemouth 1971|Starkers|1971-12-02: Starkers Royal Ballroom, Bournemouth, England, UK
+Atlanta International Pop Festival 1969|1969-07-05: Atlanta International Raceway, Hampton, GA, USA
+Australian Tour 1972, Part 2|1972-02-29: Brisbane Festival Hall, Brisbane, Australia|Stompin' in Surfer's Paradise
+Avocado Club|1969-04-26, first set: Winterland Arena, San Francisco, CA, USA|1969-04-26, second set: Winterland Arena, San Francisco, CA, USA
+B-Sides
+Back to Queen
+Ballads
+Barrage of Riffs: Buffalo 1973|Slowing Down in Buffalo|1973-07-15: Buffalo Memorial Auditorium, Buffalo, NY, USA
+Bath Festival 1970|Bath Stop!
+Berdu: San Bernardino 1972|1972-06-22: Swing Auditorium, San Bernardino, CA, USA|Swinging in San Bernardino
+Bertha Blues|St. Louis Blues|Got the St. Louis Blues
+Best
+Best for Hard 'n' Heavy|1971-11-25: University of Leicester, Leicester, England, UK
+Best Of
+Best of Led Zeppelin
+Best of Queen
+Best of Tour 1973
+Best Selection
+Big in Japan
+Black Beauty: Carnegie Hall 1969 Early Show|1969-10-17, early show: Carnegie Hall, Midtown Manhattan, NY, USA|Black Beauty
+Black Country Woman|Destroyer|1977-04-27: Richfield Coliseum, Richfield Township, OH, USA
+"Black Dog"|1971-04-01: Paris Theatre, London, England, UK|1971-09-04: Maple Leaf Gardens, Toronto, ON, Canada
+Black Velvet|1971-03-05: Ulster Hall, Belfast, Northern Ireland, UK|1971-03-06: National Stadium, Dublin, Ireland
+Bloomington 1975|1975-01-18: Metropolitan Sports Center, Bloomington, MN, USA
+Blueberry Hill|Blueberry Hill (Slumpy Matrix)|Live on Blueberry Hill
+Bonzo at Last|1980-06-23: Stadthalle Bremen, Bremen, Germany|1980-07-07: Eissporthalle Berlin, Berlin, Germany
+Bonzo's Birthday Party|Bonzo's Birthday Presents|1973-05-31: The Forum, Inglewood, CA, USA
+Bonzo's Last Stand
+Boston After Dark|1969-01-23: Boston Tea Party, Boston, MA, USA
+Boston Cream Pie|1973-07-20: Boston Garden, Boston, MA, USA
+Bourbon Street Renegades|1973-05-14: Municipal Auditorium, New Orleans, LA, USA|1973-05-14 New Orleans "Freezer's Revenge"
+Box of Tricks
+Bringing Down the Playhouse
+Broadcast Archives
+Brutal Artistry
+Brutal Artistry 2
+Budapest
+Budokan Live 1972
+Burn Like a Candle|1972-06-25: The Forum, Inglewood, CA, USA|1972-06-27: Long Beach Arena, Long Beach, CA, USA
+Cabala
+California 1975|The American Return|Long Beach Californication
+Cardiff 1972 2nd Night|1972-12-12: Capitol Theatre, Cardiff, Wales, UK|1972-06-13: Spectrum, Philadelphia, PA, USA
+Casino Royale|Montreux Casino 1971|1971-08-07: Montreux Casino, Montreux, Switzerland
+Celebration
+Celebration Day|Live at London's O2 Arena 2007|2007-12-05: Shepperton Studios, Surrey, England, UK
+Chasing the Dragon|1975-03-04: Dallas Memorial Auditorium, Dallas, TX, USA
+Cincinnati Kids: Two Days in Cincinnati|1977-04-19/20: Riverfront Coliseum, Cincinnati, OH, USA|1977-04-19: Riverfront Coliseum, Cincinnati, OH, USA
+Classic Ballads
+Classic Mixes: I Love Queen, Volume 1|Classic Mixes
+Classic Queen Remixes
+Classics Off the Air, Volume 2|Classics Off the Air
+Collection, Vol. III|Collection|Collection, Vol. IV
+Complete Boston Garden 1970|1970-09-09: Boston Garden, Boston, MA, USA
+Complete Kampuchea Concert
+Complete Live in Japan|1972-10-09: Festival Hall, Osaka, Japan|1972-10-10: Kyoto Kaikan, Kyoto, Japan
+Complete Performance in Minnesota
+Complete Rare Singles
+Complete Seattle|V½|V½ Revive
+Conspiracy Theory|1975-03-14: Sports Arena, San Diego, CA|1975-03-14: San Diego Sports Arena, San Diego, CA, USA
+Copenhagen 1971|1971-05-03: K.B. Hallen, Frederiksberg, Denmark|In Concert in Copenhagen
+Copenhagen Warm-Ups: The Complete Double Nights|Great Return of Zoso|1979-07-23: Falkoner Teatret, Frederiksberg, Denmark
+Cosmic Crazy|1975-03-25: The Forum, Inglewood, CA, USA|Cosmic Crazy: Second Night in The Forum 1975
+Coverin'
+Crowning Glory
+Cryin' Won't Help You|1975-01-20: Chicago Stadium, Chicago, IL, USA
+Dancing Again|The Evergreen|1972-06-19: Seattle Center Coliseum, Seattle, WA, USA
+Days Confused|1975-03-05: Dallas Memorial Auditorium, Dallas, TX, USA|Statistical Analyzing Shot
+Dazed and Confused in Salt Lake City|A Memento of Salt Lake City|1973-05-26: Salt Palace, Salt Lake City, UT, USA
+De Lane Lea Demos
+Deep Downunder|1972-02-19: Memorial Drive Park, Adelaide, Australia|Oooh My Ears, Man!
+Definitive Buenos Aires 1981 1st Night
+Definitive Chicago 1978
+Definitive Chicago 1980
+Definitive Collection
+Definitive Final Concert In Tokyo
+Definitive Mannheim
+Definitive Nishinomiya 1982
+Definitive Osaka 1976
+Definitive Osaka 1985
+Definitive Sun City 1984
+Deluxe Collection
+Detroit Rock City 1973|1973-07-12/13: Coby Hall, Detroit, MI, USA|1973-07-12: Coby Hall, Detroit, MI, USA
+Die Bremer Stadtmusikanten|1980-06-23: Stadthalle, Bremen, Germany
+Dortmund 1980|1980-06-17: Westfalenhallen, Dortmund, Germany
+Double Shot|1977-05-25: Capital Centre, Landover, MD, USA|1977-05-30: Capital Centre, Landover, MD, USA
+Dusseldorf 1970|1970-03-12: Rheinhalle, Düsseldorf, Germany
+Earls Court 75|1975-03-17/25: Earls Court Arena, London, England, UK|1977-03-17/25: Earls Court Arena, London, England, UK
+Early Days: The Best of Led Zeppelin, Volume One|Early Days
+Electric Magic|1973-07-29: Madison Square Garden, Midtown Manhattan, NY, USA|The Goat Garden Tapes, Tres
+Electric Magic Over Dallas
+Epic
+Essential Led|1973-03-22: Grugahalle, Essen, Germany|Gracias!
+Everybody Feel Alright?|1970-03-27: The Forum, Inglewood, CA, USA|Enjoy Zep
+Feelin' Groovy|Gallow's Pool|1971-11-16: St Matthew's Baths Hall, Ipswich, England, UK
+Fillmore East, N.Y. '69|1969-01-31: Fillmore East, New York, NY, USA
+Final Cut: Knebworth 1979|Dinosaurs Rock!!!|The Icarus Has Landed
+Final Night at The Fabulous Forum|Mystic Flight: Night Four at The Forum 1977|Deep Striker
+Firecrackers Explosions|1971-08-21: The Forum, Inglewood, CA, USA
+For Badgeholders Only|1977-07-23: The Forum, Inglewood, CA, USA
+For Your Love|1969-01-10, 1st show: Fillmore West, San Francisco, CA, USA|1969-01-11: Fillmore West, San Francisco, CA, USA
+Forever Gold
+Forever Gold II
+Fractured Ribs|Thunder Rock|1973-05-18: Dallas Memorial Auditorium, Dallas, TX, USA
+Freddie's Boys at the Beeb
+Free Trade Agreements|1971-11-24: Free Trade Hall, Manchester, England, UK
+From the Beeb to Tokyo
+Fuck the Sodas Man, Light Up a Joint|1975-02-03: Madison Square Garden, Midtown Manhattan, NY, USA
+Funk
+Glasgow 1972 First Night|1972-12-03: Green's Playhouse, Glasgow, UK
+Goin' Mobile|Speed Freaks|1973-05-13: Municipal Auditorium Theater, Mobile, AL, USA
+Going to California|1971-09-14: Berkeley Community Theatre, Berkeley, CA, USA|Going to California: Berkeley Two Daze
+Golden Ballads
+Golden Collection, Vol. 1|Golden Collection|Golden Collection, Vol. 2
+Golden Rock Classics
+Gonzaga '68|1968-12-30: John F. Kennedy Memorial Pavilion, Spokane, WA, USA|Lifetime Guarantee
+Good Evening Zürich
+Grand Collection
+Great Chicago Fire|1977-04-06: Chicago Stadium, Chicago, IL, USA|1977-04-07: Chicago Stadium, Chicago, IL, USA
+Great Dance Remixes
+Greatest Hits 1969-1971
+Greatest Hits 1969-1982
+Greatest Hits 1973-1982
+Greatest Hits in Japan
+Greatest Hits Live Broadcast Collection
+Greatest Hits: We Will Rock You
+Greatest Karaoke Hits
+Greatest Songs
+Greatest Video Hits 1
+Greatest Video Hits 2
+Groovin' You|1970-04-05: Baltimore Civic Center, Baltimore, MD, USA|Some Things Must Pass
+Hairway to Steven
+Hammer of Gods
+Hampton '71|Head Over Heels|1971-09-09: Hampton Roads Coliseum, Hampton, VA, USA
+Hangmania
+Hard-as-Knuckles: Tucson 1972|Hard-as-Knuckles|1972-06-10: Buffalo Memorial Auditorium, Buffalo, NY, USA
+Hard Zepp
+Haven't We Met Somewhere Before?|1975-03-17: Seattle Center Coliseum, Seattle, WA, USA
+Heavy
+Hiawatha Express
+Hollywood Remixes
+Hollywood Sportatorium 1971|1971-09-01: Hollywood Sportatorium, Pembroke Pines, FL, USA
+Hotter Than the Hindenburg|Lost Flight|Frankfurt Special
+Hungarian Rhapsody: Live in Budapest|Hungarian Rhapsody
+(I Can't Get No) Satisfaction: Stockholm 1973|1973-03-06: Kungliga Tennishallen, Stockholm, Sweden|Stockholm Syndrome
+I / Coda
+I Got a Feeling: Boston 1971|Listen! Listen! Listen to Me!|1971-09-07: Boston Garden, Boston, MA, USA
+I Got to Find My Baby
+Icon
+In Celebration for a King: Second Night in the Garden|1977-06-08: Madison Square Garden, Midtown Manhattan, NY, USA|In Celebration for a King
+In Exotic Honolulu|Bastard Son of Blueberry Hill|1970-09-06: Honolulu International Center, Honolulu, HI, USA
+In Hama
+In Nuce|Queen in Nuce
+In the Beginning
+In the Lap of the Gods
+In the Lap of the Queen
+In the Mirror|In the Mirror (The Lost BBC Sessions)
+In the Mirror Again|In the Mirror Again (More Lost BBC Sessions)
+In the Windy City II|1973-07-07: Chicago Stadium, Chicago, IL, USA
+In Vision
+It's Been a Long Time -MSG 1971-|1971-09-03: Madison Square Garden, Midtown Manhattan, NY, USA
+Jamming With Simon Kirke!|1980-07-05: Olympiahalle München, München, Germany
+Jennings Farm Blues|Maple Leaf Gold|Farmhouse Blues
+Jewels
+Jewels I & II
+Jimmy Page Birthday at Royal Albert Hall 9 January 1970|1970-01-09: Royal Albert Hall, London, England, UK|Jimmy's Birthday Bash
+July 69: Summer of Love|1969-07-21: Schaefer Music Festival, Wollman Rink, New York, NY, USA|July 69
+Just the Crowd And...|1970-04-14: Ottowa Civic Centre, Ottawa, ON, Canada|1970-08-31: Milwaukee Arena, Milwaukee, WI, USA
+Kansas City 1969|1969-11-05: Memorial Hall, Kansas City, KS, USA|Soars On: Buffalo 1969
+Kentucky Bourbon|1977-04-25: Freedom Hall, Louisville, KY, USA
+Killers
+Kingdom Come: Seattle 1977|1977-07-17: Kingdome, Seattle, WA, USA|Year of the Dragon
+Last Tour: Live in Hannover 1980|Spitfire|1980-06-24: Messehalle, Hannover, Germany
+Latter Days: The Best of Led Zeppelin, Volume Two|Latter Days
+Lazing on a Sunday Evening
+Le fleur du mal
+Led Faces Over Coliseum|Jamming With a Woody|No Audio Fatigue
+Led Poisoning|1973-03-16: Wiener Stadthalle, Halle D, Wien, Austria|Danke! Vienna
+Led Zeppelin Explodes at Nassau Coliseum
+Led Zeppelin II Multi Track Mixdowns
+Led Zeppelin II Sessions Fragment
+Led Zeppelin Is a Gas|1969-03-15, evening show: Brøndby Pop-Club, Brøndbyøster, Denmark|Two Danish Pop Clubs
+Led Zeppelin Was Good and Loud|1970-04-12: Metropolitan Sports Center, Bloomington, MN, USA
+Led Zeppelin x Led Zeppelin
+Led Zeppelin's Flying Circus|1975-02-12: Madison Square Garden, Midtown Manhattan, NY, USA|Four Blocks in the Snow
+Led Zeppelin's Swan Songs
+Let Sao Paulo Entertain You
+Lighter Than Air
+Lili Marleen|1970-03-10: Musikhalle, Hamburg, Germany|1970-03-11: Musikhalle, Hamburg, Germany
+Listen to My Bluebird|1969-11-02: O'Keefe Centre, Toronto, ON, Canada|Draw Like Heavy Magnet
+Live
+Live at Central Park
+Live at Phoenix 1970|1970-04-18: Arizona Veterans Memorial Coliseum, Phoenix, AZ, USA|Desert Storm
+Live at the Lyceum in London|1969-10-12: Lyceum Ballroom, London, England, UK|Triumphant UK Return: Live at the Lyceum in London
+Live at the Newport Jazz Festival|1969-07-06: Newport Jazz Festival, Festival Field, Newport, RI, USA|Newport Jazz Festival 1969
+Live at Wembley / Back to the Light|Live at Wembley
+Live at Whisky a Go-Go!!|1969-01-05: Whiskey a Go Go, West Hollywood, CA, USA
+Live EP
+Live From Vancouver '71|Wild West Side|1971-08-19: Pacific Coliseum, Vancouver, BC, Canada
+Live in Cologne
+Live in Dallas 1975|1975-03: Memorial Auditorium, Dallas, TX, USA
+Live in Inglewood 1977
+Live in Japan
+Live in Milwaukee 73 Tour|1973-07-10: Milwaukee Arena, Milwaukee, WI, USA
+Live in Montreal
+Live in Odense 1971|1971-05-04: Fyens Forum, Odense, Denmark
+Live Omega|1980-06-18: Live Omega, Cologne, Germany|1980-06-18: Sporthalle Köln, Köln, Germany
+Live USA|1975-03-04/05: Dallas Memorial Auditorium, Dallas, TX, USA|Over the Hills and Far Away
+L'Olympia|Paris Par Excellence|1969-10-10: Musicorama, L'Olympia, Paris, France
+London 1975
+Long Beach 1975 2nd Night|1975-03-12: Long Beach Arena, Long Beach, CA, USA
+LZ au gala de l'Ecole|Les Rendez-vous de Paris|1969-12-06: L'École Centrale, Châtenay-Malabry, France
+Mad Dogs Box
+Made in Japan: Live in Japan 1985|Made in Japan
+Magic in Paris '86
+Magic Vision
+Magical Sound Boogie|1977-06-07/10: Madison Square Garden, Midtown Manhattan, NY, USA|1977-06-07: Madison Square Garden, Midtown Manhattan, NY, USA
+Makundju: Tampa 1970|1970-04-09: Curtis Hixon Hall, Tampa, FL, USA|Makundju
+Mannheim 1986
+Memphis Tennessee 1970|1970-04-17: Mid-South Coliseum, Memphis, TN, USA
+Mess of Blues
+Miniatures: Volume 1|Miniatures|Miniatures: Volume 2
+Minnesota Blues, Volume 1|Minnesota Blues|Minnesota Blues, Volume 2
+Montreaux 1970|Intimidator|1970-03-07: Montreux Casino, Montreux, Switzerland
+Morumbi Stadium 1981
+Morumbi Stadium, Brazil 1981: Live Radio Broadcast|Morumbi Stadium, Brazil 1981
+MTV History 2000: The Greatest Hits I-II|MTV History 2000 (The Greatest Hits 1)|MTV History 2000
+MTV Music History: The Greatest Hits III-IV|The Greatest Hits (MTV History) 4|MTV Music History
+Musicarnival|1969-07-20: Musicarnival, Warrensville Heights, OH, USA|The Destroyer 1969
+Nassau 1975|Throwing the Wild Seeds|1975-02-14: Nassau Veterans Memorial Coliseum, Uniondale, NY, USA
+New York in the Wind: The Legendary Fillmore Series—East, Vol. 2|1969-02-01: Fillmore East, New York, NY, USA|New York in the Wind
+Newcastle 1969|1969-06-20: Newcastle City Hall, Newcastle upon Tyne, England, UK
+Newcastle Brown Ale|1971-11-11: Newcastle City Hall, Newcastle upon Tyne, England, UK|Teddy Bear's Picnic
+Nihon
+No Longer Down Under: Live in Auckland 1972|1972-02-25: Western Springs Stadium, Auckland, New Zealand|Live in New Zealand 1972
+No Page Unturned
+No Quarter|1975-03-21: Seattle Center Coliseum, Seattle, WA, USA|Deus Ex Machina
+No Restrictions '69
+On Air
+On the Rhode Again|1973-06-21: Providence Civic Center, Providence, RI, USA
+On Tour Live in Vienna, Austria '70|1970-03-09: Konzerthaus, Vienna, Austria
+Opera Omnia
+Orlando Magic|Florida Sunshine: Orlando Magic|1971-08-31: Orlando Sports Stadium, Orlando, FL, USA
+Ottawa 1970
+Ottawa Sunshine|1969-03-19: Maida Vale Studios: Studio 4, London, England, UK|1970-04-14: Ottawa Civic Center, Ottawa, ON, Canada
+Out of the Way!|1977-05-18: Jefferson Coliseum, Birmingham, AL, USA
+Over the Garden|1977-06-13: Madison Square Garden, Midtown Manhattan, NY, USA
+Over the Hill and Far Away
+Pb: Pure Blues|1970-03-21: Pacific Coliseum, Vancouver, BC, Canada|Pure Blues
+Pearly Queen
+Philadelphia Special|1975-02-08: Philadelphia Special: The Spectrum, Philadelphia, PA, USA|1975-02-08: The Spectrum, Philadelphia, PA, USA
+Physical and Alternate
+Physical Presence
+Physical Rarities
+Physical Vancouver Farewell|1975-03-19/20: Pacific Coliseum, Vancouver, BC, Canada|1975-03-19: Pacific Coliseum, Vancouver, BC, Canada
+Physically Present
+Piece de resistance
+Pittsburgh Steelers|1973-07-24: Three Rivers Stadium, Pittsburgh, PA, USA
+Plant's Influenza|1973-01-30: Preston Guild Hall, Preston, England, UK
+Pleeease Lord! Fourth Night in the Garden|1977-06-11: Madison Square Garden, Midtown Manhattan, NY, USA
+Pontiac 1977|1977-04-30: Pontiac Silverdome, Pontiac, MI, USA
+Pop
+Pre-Flight
+Pre Ordained
+Precious Rarities
+Profiled / Selections From Remasters|Profiled
+Put Led in Your Pencil|1969-03-03: Playhouse Theatre, London, England, UK|1969-06-24: Maida Vale Studios: Studio 4, London, England, UK
+Queen 40|Queen 40 Limited Edition Collector's Box Set Vol. 3|Queen 40 Limited Edition Collector's Box Set
+Queen Collection|Queen Collection: 15 of the Best|The Queen Collection
+Queen Collection 2
+Queen Gold
+Queen in Vision 2008
+Queen Jewels, Volume 2|Queen Jewels
+Queen Will Be Crowned
+Queen's First E.P.
+Queentessence
+Quick Diet|1973-05-28: San Diego Sports Arena, San Diego, CA, USA|1973-05-16: Sam Houston Coliseum, Houston, TX, USA
+Rare Cuts, Vol. 1|Rare Cuts|Rare Cuts, Vol. 2
+Rare Live|Rare Live (A Concert Through Time and Space)
+Return of the Champions
+Return to Blueberry Hill|1970-09-02: Oakland-Alameda County Coliseum, Oakland, CA, USA
+Return to San Francisco|1969-11-07: Winterland Ballroom, San Francisco, CA, USA
+Rhapsody in Red
+Riffs
+Rock and Roll Hall of Fame
+Rock in Japan
+Rock You
+Rock You From Rio - Live|Rock You From Rio
+Roots: The Early Years|Roots
+Rotterdam 1980|1980-06-21: Ahoy Arena, Rotterdam, Netherlands
+Round and Round|Sweet Dreams, Chicago|1973-07-06: Chicago Stadium, Chicago, IL, USA
+Royal Rarities
+San Diego Mystery Train|1977-06-19: San Diego Sports Arena, San Diego, CA, USA|California Mystery Train
+Scat
+Shakin' All Over|1973-07-06: Chicago Auditorium, Chicago, IL, USA (rehearsals)|1975-02-12: Madison Square Garden, New York, NY
+Shenandoah
+Slightly Mad
+Smiles From Under the Crown
+Smokestack Lightning|Live at Winterland Ballroom: Blues Explosion|1969-04-26: Winterland Ballroom, San Francisco, CA, USA
+Snowblind|1975-03-20: Pacific Coliseum, Vancouver, BC, Canada|Physical Vancouver Farewell, Part 2
+Spaced Out|Spaced Out (Demos and Outtakes)
+Special Edition
+Special Of
+Stairway Sessions
+"Stairway to Heaven"|"Stairway to Heaven" (Vol. 3)|Stairway to Heaven, Volume 4
+Stairway to Heaven Sessions 1970-1971
+Stealin
+Stone Roses
+Storming the Big Apple|Requiem|Praying Silently for Jimi
+Stormwatch!!|1977-06-03: Tampa Stadium, Tampa, FL, USA
+Studio Collection
+Studio Daze
+Studio Demo's 1970-1972
+Studio Gems, Volume 1|Studio Gems|Studio Gems, Volume 2
+Studio Haze, Volume 1|Studio Haze
+Studio Magik: Sessions 1968-1980|Studio Magik
+Studio Sessions Ultimate
+Summer of '69
+Sun City 1984
+Sweet at Night|1973-03-24: Ortenauhalle, Offenburg, Germany
+Sweet Brummy Roll|1972-12-16: Birmingham Odeon, Birmingham, England, UK|1972-12-20: Brighton Dome, Brighton, England, UK
+Tales From the Other Side
+Tales From the Riverside
+Tampa Stadium|1973-05-05: Tampa Stadium, Tampa, FL, USA|Pigeon Blood
+Texas Hurricane: Fort Worth 1977|1977-05-22: Tarrant County Convention Center, Fort Worth, TX, USA|It'll Be Me: Fort Worth 1977
+Texas Two Steps|1970-03-28: Dallas Memorial Auditorium, Dallas, TX, USA|1970-03-29: Hofheinz Pavilion, Houston, TX, USA
+Thank God It's Christmas... Again!|Thank God It's Christmas
+Thank You. Archives 1970/1971
+That's the Way Through the Out Door
+That's the Way to Heaven|That's the Way to Heaven (live USA)
+The 1975 World Tour|1975-02-06: Montreal Forum, Montréal, QC, Canada
+The A-Z of Queen, Volume 1|The A-Z of Queen
+The Battle of Baton Rouge|Rampaging Cajun|1975-02-28: LSU Assembly Center, Baton Rouge, LA, USA
+The Best I
+The Best II
+The Bonham Sessions
+The Complete 1972 Bombay Sessions
+The Complete '69 BBC Classics
+The Complete BBC Radio Sessions|1969-03-03: Playhouse Theatre, Westminster, UK|1969-03-19: Maida Vale Studio 4, Westminster, UK
+The Complete Geisha Tape|1971-09-21: Festival Hall, Osaka, Japan
+The Complete Works
+The Concert for Kampuchea
+The Crown Jewels: A 25th Anniversary Celebration|The Crown Jewels
+The Definitive Kingdom|1971-08-22: The Forum, Inglewood, CA, USA|Firecrackers Explosions II
+The Dragon Snake|1977-05-21: The Summit, Houston, TX, USA|The Drum n Bass Show!
+The Easy Rider Generation in Concert
+The Grateful Lead|1973-06-02: Kezar Stadium, San Francisco, CA, USA|Vibes Are Real
+The Hall of Fame Reunion '95|1995-01-12: Grand Ballroom, Waldorf-Astoria Hotel, New York, NY, USA
+The Hit Collection
+The Hit Music of Queen
+The Last Concert in America|1977-07-24: Oakland-Alameda County Coliseum, Oakland, CA, USA|Push! Push!
+The Last Performance in the U.S.A.
+The Last Rehearsal
+The Legendary Boston Tea Party Tapes, Vol.1
+The Legendary Fillmore Tapes, Volume 2|1969-05-30: Fillmore East, New York, NY, USA|The Legendary Fillmore Tapes
+The Lights Go Down|1970-08-21: Tulsa Assembly Center, Tulsa, OK, USA|Bottle It Up and Go!
+The Lost Album
+The Lost Mixes EP, Vol. 1|The Lost Mixes EP|The Lost Mixes EP, Vol. 3
+The Lost Sessions, Vol. 10: All Roads Lead to Headley Grange II|1974-01/02: Headley Grange Studios, Hampshire, England, UK|The Lost Sessions
+The Making of Led Zeppelin II
+The Mercury Is Rising
+The Mighty Zeppelin Roars: Denver 1972|1972-06-21: Denver Coliseum, Denver, CO, USA|The Mighty Zeppelin Roars
+The Orb
+The Platinum Collection of Led Zeppelin
+The Prequel
+The Prophet's Queen
+The Rockpile Canada 2/2/69
+The Rockpile February 1969|1969-02-02: The Rock Pile, Toronto, Toronto, ON, Canada|1969-02-02: Rockpile, Toronto, ON, Canada
+The Rovers Return|1972-12-08: Hardrock Concert Theatre, Stretford, England, UK
+The Shepperton Rehearsals
+The Singles Collection, Volume 1|The Singles Collection|The Singles Collection, Volume 2
+The Song of Detroit|1973-07-13: Cobo Hall, Detroit, MI, USA|Detroit Rock City 1973, Volume 2
+The Ultimate Best Of Queen
+The Ultimate Collection|The Ultimate Collection, Volume 3|The Ultimate Collection: Rarities, Oddities, and Cover Versions
+The Ultimate Queen Back Catalogue, Volume I|The Ultimate Queen Back Catalogue|The Ultimate Queen Back Catalogue, Volume II
+The Ultimate Rarities Collection
+The UltraTraxx Mixes
+The Unobtainable Royal Chronicles
+The Vaults
+The Very Best of Led Zeppelin
+There's So Much More Sound to Hear|1973-07-21: Providence Civic Center, Providence, RI, USA|LZ Rhoder: Providence 1973
+This Is Led Zeppelin
+Three Days After|1973-06-03: The Forum, Inglewood, CA, USA
+Threefold Identity
+Through the Years
+Thulemann Box
+Tokyo - You've Got a Beautiful Smile... but Tonight We Rock|Tokyo
+Totally Tangible|Tangible Vandalism
+Tour Over Vienna|1980-06-26: Wiener Stadthalle, Halle D, Wien, Austria|Bedtime for Bonzo
+Trampled Under Gallows|1975: The Forum, Inglewood, CA, USA
+Transmission Impossible|1969-01-11: Fillmore West, San Francisco, CA, USA|1969-04-27: Fillmore West, San Francisco, CA, USA
+Triumph-Zug|1973-03-14: Messehalle, Nürnberg, Germany
+Ultimate Houston 1977
+Ultra Rare Tracks Vol. #1|Ultra Rare Tracks|Ultra Rare Tracks, Volume III
+Ultra Violent Killer Droog|1975-02-10: Capital Centre, Landover, MD, USA|Hellfire Club
+Uncensored|Uncensored, Volume 1|Uncensored, Volume 2
+Under the Covers & Over the Moon
+Viva la Revolution|live, 1975: USA
+Vive Le Zeppelin|1973-04-02: Palais des sports de Paris, Paris, France
+Voodoo Time: Volume 2. Archives 1980|Voodoo Time
+Waiting on a Death Trip
+We Are the Champions: Final Live in Japan|Final Live In Japan|We Are the Champions
+We Will Rock Rio: The Legendary Broadcasts|We Will Rock Rio
+We Will Rock You|We Will Rock You [Original London Cast Recording]|We Will Rock You (Deutsche Originalaufnahme)
+When the Levee Breaks: Brussels 1975|1975-01-12: Vorst Nationaal, Forest / Vorst, Brussels, Belgium|When the Levee Breaks
+Who Wants to Live Forever
+Whola Lotta Love
+Whole Lotta Live
+Whole Lotta Love
+Whole Lotta Rock!
+Windy City Tapes, Vol III|1975-01-22: Windy City Tapes, Vol III: Chicago Stadium, Chicago, IL, USA|1975-01-22: Chicago Stadium, Chicago, IL, USA
+World Champion Drummer!|Up Beat|1970-04-08: J.S. Dorton Arena, Raleigh, NC, USA
+Yellow Zeppelin|Thee Image Club|1969-02-14, 1st/2nd set: Thee Image Club, Miami Beach, FL, USA
+You Shock Me
+You Shook Me
+Young Nobles of Rock
+You're My Best Friend
+Zoom 1979
+絆|絆(Kizuna)

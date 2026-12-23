@@ -1,0 +1,755 @@
+prompt: Name an album by the Beatles or the Beach Boys.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Sgt. Pepper's Lonely Hearts Club Band|The Beatles - Sgt. Pepper's Lonely Hearts Club Band (Deluxe Edition)|The Beatles Collection, Volume 5: Sgt. Pepper's Lonely Hearts Club Band|Sgt. Peppers Lonely Heart Club Band|Sgt. Pepper's Lonely Hearts Club Band (2009 Stereo Remaster)|Sgt. Pepper's Lonely Hearts Club Band (Remastered 2009)|Sgt. Pepper's Lonely Hearts Club Band / A Collection of Beatles Oldies
+Abbey Road|Abbey Road: Deluxe Edition|Abbey Road (twenty20)|Abbey Road (Super Deluxe Edition)|Abbey Road / Hey Jude
+Please Please Me|Please Please Me [2009 Stereo Remaster]|Please Please Me / Twist and Shout / Walking the Dog / Leave It to Me|Please Please Me / With The Beatles
+The Beatles|L'Album Blanc|The Beatles Vol. II|Le Double Blanc|The Beatles Part One|White Album|The White Album|The Beatles (White Album)|The Beatles (3)|The Beatles (4)|The Beatles (Limited Edition)|The Beatles - 20 Enregistrements Originaux|The Beatles - Favourite Hits 1963-1970
+Let It Be|Let It Be (2009 Stereo Remaster)|Let It Be (deluxe 2CD edition)|Let It Be... Naked|Let It Be (Deluxe Edition)|Let It Be / Rarities
+Revolver|Revolver (2009 Stereo Remaster)|Revolver / Magical Mystery Tour|Revolver / Sgt. Pepper's Lonely Hearts Club Band
+[2]
+With The Beatles|With The Beatles (2009 Stereo Remaster)|With The Beatles - Studio Sessions Back To Basics
+A Hard Day's Night|A Hard Day's Night (2009 Stereo Remaster)|A Hard Day's Night / A Hard Day's Night|A Hard Day's Night / Beatles for Sale
+Rubber Soul|Rubber Soul (Remastered)|Rubber Soul (US)|Rubber Soul (Super Deluxe 4CD Edition)|Rubber Soul / "Yesterday"... and Today
+Help!|Help! Original Motion Picture Soundtrack
+Beatles for Sale|Beatles for Sale (remastered)|Beatles for Sale / Rubber Soul
+Yellow Submarine|Yellow Submarine (2009 Stereo Remaster)|Yellow Submarine (Remastered 2009)|Yellow Submarine / Get Back
+Pet Sounds|Pet Sounds 40th Anniversary
+Magical Mystery Tour|Magical Mystery Tour (2009 Stereo Remaster)|Magical Mystery Tour - The Alternate Album Collection|Magical Mystery Tour (Mono and Stereo)|Magical Mystery Tour / Hey Jude|The Magical Mystery Tour|The Magical Mystery Tour (Ultimate Mix)
+Meet The Beatles!|Meet The Beatles / The Beatles' Second Album
+1
+Introducing... The Beatles|Introducing|Introducing... The Beatles / Meet The Beatles!
+Smiley Smile|Smiley Smile / Wild Honey
+[3]
+Yesterday and Today|Yesterday And Today / Revolver|Yesterday and Today / Revolver + Bonus Tracks
+All Summer Long
+Beach Boys' Party!|Beach Boys' Party! / Stack-o-Tracks
+Beatles '65|Beatles '65 / Beatles VI
+The Beach Boys Today!
+15 Big Ones|15 Big Ones / Love You
+20/20
+Anthology 1
+Little Deuce Coupe|Little Deuce Coupe / All Summer Long
+Something New|Something New / The Early Beatles
+Summer Days|Summer Days (and Summer Nights!!)|Summer Days (and Summer Nights!!) / The Beach Boys Today!
+Surfin' USA|Surfin' USA / Surfer Girl
+The Beach Boys' Christmas Album|Christmas With the Beach Boys|Ultimate Christmas
+The Beatles' Second Album|The Beatles' Second Album / Something New
+Beatles VI
+Hey Jude|The Beatles Again
+Long Tall Sally
+Shut Down, Volume 2|Shut Down
+Sunflower|Sunflower / Surf's Up
+Surfer Girl|Surfer Girl / Shut Down, Volume 2
+Surfin' Safari|Surfin' Safari - Live|Surfin' Safari / Surfin' USA
+Wild Honey
+Anthology 3
+Carl and the Passions: "So Tough"|Carl and the Passions|Carl and the Passions: "So Tough" / Holland
+Holland|Holland / Mount Vernon and Fairway|Holland / Mt Vernon and Fairway (A Fairy Tale)
+Keepin' the Summer Alive|Keepin' the Summer Alive / The Beach Boys
+Love
+Love You
+Still Cruisin'
+Summer in Paradise
+[5]
+Surf's Up
+[4]
+09.09.09 Sampler
+10 Great Songs
+16 Superhits|16 Superhits, Volume 1|16 Superhits, Volume 2
+18 Super Hits
+1962 Complete at the Star Club
+1962 Live at Star Club in Hamburg
+1962 Live Recordings
+1967: Live Sunshine|1967|1967: Sunshine Tomorrow
+1972 Release
+1973 Release|1973 Release (Live at the Hollywood Palladium, April 20, 1973)
+1974 Release
+1st Live Recordings|1st Live Recordings (Volume One)|1st Live Recordings (Volume Two)
+20 Golden Greats
+20 Golden Hits|20 Golden Hits: Original Recordings
+20 Great Love Songs
+20 Greatest Hits|The 20 Greatest Hits
+20 Grössten Hits
+20 X 4 Remastered Edition
+21
+23: The Number Ones
+24 Original Hits
+25 Years of Good Vibrations
+300,000 Beatle Fans Can't Be Wrong
+32 Great Songs
+36 All-Time Greatest Hits
+4-By the Beatles
+62/65
+64 Great Hits
+66/69
+A/B Road - January 31st, 1969 (3/4 (Bonus Disc))|A/B Road
+A Collection of Beatles Oldies
+A Day In The Life
+A Day In The Life = Un Día En La Vida
+A Doll's House
+A Hard Day's Night Deluxe Edition, Vol. One|A Hard Day's Night Deluxe Edition|A Hard Day's Night Deluxe Edition, Vol. Two
+A Taste of Honey
+Abbey Road And Beyond|Abbey Road And Beyond (Greatest Hits And Lost Sessions 1962 - 1966)
+Abbey Road Recording Sessions
+Abbey Road Remix
+Abbey Road Sessions Back To Basics
+Abbey Road Show 1983
+Abbey Road Working Version
+Adult Child
+Adult Child & Rarities Vol. 4 1976 - 1977|Adult Child & Rarities
+Ain't She Sweet
+Alf Together Now
+All About the Girl
+All My Loving
+All This is That
+All Time Greatest Beach Party Hits
+All-Time Greatest Hits
+All Too Much
+All You Need Is Love
+All You Need Is This!
+Alternate Masters
+Alternative Takes
+American Music Legends
+An Exclusive Collection from Pendleton Woolen Mills
+And Now: The Beatles|And Now
+Another The Beatles Story
+Anotherside Yellow Submarine Song Track
+Anthology|Anthology Volume 02|Anthology Volume 07
+Anthology 2
+Anthology 2000
+Anthology 4|Anthology 4: Advanced Test
+Anthology 5: Advanced Test|Anthology 5
+Anthology 6: Advanced Test|Anthology 6
+Anthology Collection
+Anthology Extra
+Anthology Highlights
+Anthology Outtakes Vol. 3|Anthology Outtakes|Anthology Outtakes, Vol. 1
+Anthology Plus
+Anthology Sessions
+Anthropology|Anthropology (Special Collection 1963)
+Apple Tracks Volume 1|Apple Tracks
+Archaeology
+Artifacts|Artifacts: The Definitive Collection of Beatles Rarities 1958-70
+Artifacts II
+Artifacts III
+As Nature Intended
+At Home With The Beatles
+Attack of the Filler Beebs!
+Attack Of The Filler Beebs! Episode One
+Attack Of The Filler Beebs! Episode Three
+Attack of the Filler Beebs! Episode Two
+Australia 1964
+Baby It's You
+Back Track Part Three|Back Track|Back Track Part Two
+BackBeat
+Bad Boy
+Band on the Run
+Bare It All Vol. 5|Bare It All
+Bare It All Vol.1 & 2
+Bare It All Volumes 3 & 4
+Beach Boys '69: Live in London|Beach Boys '69
+Beach Boys & Friends
+Beach Boys Christmas
+Beach Boys Greatest Hits
+Beach Boys' Oldies
+Beach Boys' Party! Uncovered and Unplugged
+Beach Boys Rarities
+Beach Party
+Beachago Tour 1975 LIVE AT CHICAGO STADIUM
+Beatlemania
+Beatles '64: Music from the Disney+ Documentary|Beatles '64
+Beatles Bop - Hamburg Days|Beatles Bop
+Beatles For Sale Deluxe Edition Vol. One|Beatles For Sale Deluxe Edition|Beatles for Sale Deluxe Edition Vol. Two
+Beatles for Sale, No. 2
+Beatles Forever
+Beatles in Tokyo
+Beatles Live 03 - Conquering America: February-June 1964|Beatles Live 03
+Beatles Live 04 - Adelaide Reaction: June 1964|Beatles Live 04
+Beatles Live 05 - Seattle Down Now: July-August 1964|Beatles Live 05
+Beatles Live 06 - Convention Hall Wisdom|Beatles Live 06
+Beatles Live 07 - Les Beatles en Europe: June-August 1965|Beatles Live 07
+Beatles Live 08 - Sheaken, Not Stirred: August 1965|Beatles Live 08
+Beatles Live 09 - Bowled Over: August 1965-January 1966|Beatles Live 09
+Beatles Live 10 - Far East Men: June-July 1966|Beatles Live 10
+Beatles Live 11 - The Last Tour aka The Final Tour: August 1966|Beatles Live 11
+Beatles No. 5
+Beatles On TV
+Beatles Remastered Album
+Beatles Sessions Stuff
+Becoming The Beach Boys: The Complete Hite & Dorinda Morgan Sessions|Becoming The Beach Boys
+Before America: May 1963-January 1964|Before America
+Best I|The Best I|The Best I (1962 ~ 1964)
+Best Of 2 Super Acts On 1 Great Compact Disc
+Best of the Beatles|The Best of Beatles|The Best of the Beatles
+Best Select 60
+Best Selection
+Best Selection 1962-1968 Part 1-2-3|Best Selection 1962-1968|Best Selection 1962-1968, Part 3
+Best Unsurpassed Masters|Best Unsurpassed Masters (1962-1969)
+Best, Volume 4: 1964|Best|Best, Volume 9: 1966
+Between the Lines
+Big Beat Box
+Birth of the Beatles|Birth of the Beatles (La grande storia del rock)|Birth of the Beatles, Vol. 2
+Black Collection: The Beatles|Black Collection
+Blackpool Night Out 1964
+Break Away
+Brian Wilson Demos & Rarities, Vol. 3 1972 - 1976|Brian Wilson Demos & Rarities
+Brian Wilson Rarities
+Brian's Back|Brian's Back (He Loves You)
+Brother Re-Issues Proposed Bonus Tracks
+Bug-In
+Calico Skies
+"California Dreamin'"
+California Feeling
+California Girls
+California Gold: The Very Best of the Beach Boys|California Gold
+Californian Days
+Capitol Punishment
+Carnival of Light - Fakes, Frauds, and Phonies|Carnival of Light
+Casualties
+Celluloid Rock
+Challenger One...
+Chansons du film "Help!"
+Christmas Albums 1963-1969
+Christmas Harmonies
+Christmas Sessions: The Alternative "Beach Boys Christmas" Album|Christmas Sessions
+Christmas Songs
+Chronology, Volume 1: From Me to You|Chronology|Chronology, Volume 1: From Me to You (1962-1963)
+Collection
+Collector's Edition
+Collectors Items
+Come Together|Come Together: Beatles in the '90s
+Complete Christmas Collection: 1963-1969|Complete Christmas Collection
+Complete Control Room Monitor Mixes
+Complete Home Recordings 1958-1962
+Complete Home Recordings 1963
+Complete Home Recordings 1964-1966
+Complete Home Recordings 1967-1968
+Complete Home Recordings 1968
+Complete Home Recordings 1968-1969
+Concert|Concert / Live in London|Beach Boys Concert / Live in London
+Concierto en Madrid 2 de julio de 1965
+Conquer America
+Conquer The World|Conquer The World (Vol. 4)
+Conquering America
+Cruisin' & Surfin'
+Day by Day Vol. 8: The Complete Get Back Sessions|Day by Day
+Deluxe Vol. 2|Deluxe
+Do It Again
+Documents, Volume 1|Documents|Documents, Volume 2
+Down in Havana
+Drive My Car
+Dry Baby Dry
+Dumb Angel, Volume 2|Dumb Angel
+Ed Sullivan Sep 16 1965
+Eight Arms to Hold You
+Eleanor Rigby
+EMI House & More: 1963 Live Mono & Special Stereo Demix|EMI House & More
+Endless Bummer: The Very Worst of The Beach Boys|Endless Bummer
+Endless Harmony
+Endless Summer
+English Summer
+E.P. Collection|EP Collection, Volume 2
+Essen 1966 Soundboard
+Essential White LP Vol. 1|Essential White LP|Essential White LP Vol. 2
+Every Little Thing, Volume 1|Every Little Thing|Every Little Thing, Volume 2
+Everyday Chemistry
+Extracts From the Album 'A Hard Day's Night'
+Extracts From the Film 'A Hard Day's Night'
+"Feel Flows" The Sunflower & Surf's Up Sessions 1969-1971
+Fifty Big Ones: Greatest Hits|Fifty Big Ones
+Final River Rhine Tapes
+Finest Collectors
+First
+First Recordings: 50th Anniversary Edition|First Recordings|The First Recordings
+Five Nights in a Judo Arena
+For Collectors Only|For Collectors Only (Historic Early Recordings)
+For Kids - Animals|For Kids|For Kids - Colours
+For No One: The Best of the Beatles' Private Recordings 1960-69|For No One
+Forever Gold
+Four by The Beach Boys
+Four by the Beatles
+Free As A Bird
+Friends|Friends / 20/20
+From Get Back To Abbey Road
+From Liverpool - The Beatles Box|From Liverpool
+From Liverpool to Hamburg
+From Me to You
+From the Basement to the Boardroom
+From the Vaults
+From Then To You|From Then To You (Deluxe Edition)
+From Us to You
+From Yesterday Forever
+Fun Fun Fun: Beach Boys Best|Fun Fun Fun|Fun, Fun, Fun: The Very Best of The Beach Boys
+Get Back|Get Back (take 8)|Get Back - A Collection Of Unreleased Albums
+Getting Better All the Time
+Gold - 30 Greatest Hits|Gold|Gold: Selección de éxitos, vol.1
+Gold Collection
+Golden|Golden (MTV History 2000)
+Golden Age Vol. 2|Golden Age
+Golden Beatles
+Golden Best 20, Volume 1|Golden Best 20
+Golden Collection 2000
+Golden Greatest Hits
+Golden Hits
+Golden Selections
+Golden Stars
+Golden Surf
+Gone Tomorrow Here Today
+Good Night Vienna
+Good Timin': Live at Knebworth, England 1980|Good Timin'
+Good Vibrations: Thirty Years of the Beach Boys|Good Vibrations|Good Vibrations - Smile
+Goodbye Surfing, Hello God!
+Got to Get You Into My Life
+Graduation Day 1966: Live at the University of Michigan|Graduation Day 1966
+Great Artist Series
+Greatest Car Songs
+Greatest Hits 1 1962-1965
+Greatest Hits 2 1966-1969
+Greatest Hits: 20 All Time Greats
+Greatest Hits: The Swedish Collection|Greatest Hits: The Danish Collection
+Greatest Hits, Volume 1
+Greatest Hits Volume: 8|Greatest Hits Volume|Greatest Hits Volume: 8 (1965)
+Greatest Hits, Volume Three: The Best of the Brother Years 1970-1986|1970-1986: The Brother Years
+Greatest Songs
+Greatest Surfing Songs
+Grow Old With Us
+Hamburg 1961
+Hamburg Twist
+Have You Heard the Word?
+Hawthorne, CA: Birthplace of a Musical Legacy|Hawthorne, CA
+Help! Back To Basics
+Help! Deluxe Edition Vol. One|Help! Deluxe Edition|Help! Deluxe Edition Vol. Two
+Help Special
+Here We Go
+Heroes and Vibrations
+High Voltage
+High Water
+Historia de la musica rock
+Historical Star Club Tapes
+History of Music - 3 Greatest Bands of All Time!!|History of Music
+Hit by Hit, Year by Year
+Hits of the Beach Boys
+Hodge-Podge Volume 3|Hodge-Podge
+Hollywood Bowl Complete
+Honey Don't
+Hot as Sun
+Hours of Darkness
+I Can Hear Music|I Can Hear Music: The 20/20 Sessions
+I Get Around|I Get Around / Fun, Fun, Fun
+I Hope We Passed the Audition
+I Saw Her Standing There
+I Want to Hold Your Hand
+Icon|Icon: The Beach Boys
+Icon 2
+Imagine Clouds Dripping
+In Concert Addendum 1: 1957-1964|In Concert Addendum 1
+In Concert Addendum 2: 1965-1966|In Concert Addendum 2
+In Italy
+In the Beginning|In the Beginning / The Garage Tapes|The Decca Tapes
+In The Studio 1966 - Revolving Turntables|In The Studio 1966
+Indian Rope Trick: The Echoes of a Dream|Indian Rope Trick
+Inside Sgt. Pepper|Inside Sgt. Pepper (Part Three)
+Inspirations
+Instant Karma!
+It's Not too Bad
+Japanese E.P. Collection - Original Analog Masters|Japanese E.P. Collection
+John Barrett's Cassette Dubs, Volume 7: Get Back|John Barrett's Cassette Dubs|John Barrett's Cassette Dubs, Volume 7: Get Back (version 2)
+Keep an Eye on Summer: The Beach Boys Sessions 1964|Keep an Eye on Summer
+KICKS, KUDOS AND CASH
+Kinfauns
+Kinfauns Demos
+Kum Back
+L.A.|L.A. (Light Album)
+Lady Madonna Recording Sessions Reconstructed
+Landlocked|Landlocked / Adult Child
+Last Lacquers|Last Lacquers Volume 2
+Last Licks Live: The Rooftop Concert|Last Licks Live
+Last Night in Hamburg
+Last Year
+Lei'd in Hawaii
+Les Beatles
+Les Beatles A Paris
+Les Beatles en Europe, plus: June-August 1965|Les Beatles en Europe, plus
+Let It Be Sessions Anthology
+Let's Go Surfin'
+Lil' Bit of Gold|Lil' Bit of Gold, Volume 2
+Limited Edition 50th Anniversary Collection 'ZinePak
+Little Deuce Coupe and Other Classic Songs of Drivin' and Draggin'
+Live|Live (Signature Series)
+Live & Alternative Songs
+Live at Knebworth 1980|Sunday Express - The Beach Boys Live At Knebworth 1980 Volume One
+Live at Shea Stadium
+Live at Syracuse, New York, 1971
+Live at the BBC|Live at the BBC: The Collection
+Live At The Filmore East
+Live at the Hollywood Bowl...Again!
+Live! At The Star-Club In Hamburg, Germany 1962|Live! at The Star-Club in Hamburg, Germany, 1962 (Vol. 2)|Live at Star Club 1962, Volume 1
+Live Hits Collection
+Live im Star-Club Hamburg, 1962
+Live in Adelaide and Houston, Texas
+Live in Chicago 1965
+Live in Europe 1965 and 1966
+Live in Hamburg '62
+Live In Japan|Live in Japan 1964
+Live in Japan 1966
+Live in Palais de Sports - Paris|Live in Palais de Sports
+Live in Paris 1965
+Live in Philadelphia
+Live in Sacramento 1964
+Live in Stockholm 1963, Live in USA 1964-65
+Live In Stockholm, October 1963
+Live in Stockholm, Sweden 24/10/1963
+Live in the UK & Australia|Live in the UK & Australia (Live)
+Live in the USA, France & Germany|Live in the USA, France & Germany (Live)
+Live in Tokyo 1966
+Live in Tokyo & Manchester|Live in Tokyo & Manchester (Live)
+Live in Washington 1964
+Live On British Television 1964/1965
+Live Performances With The Beatles, The Rolling Stones, The Doors
+Live: The 50th Anniversary Tour|The Beach Boys Live: The 50th Anniversary Tour
+Live USA|Live USA, Vol. 1
+Living in the Material World
+London Town
+Long Lost Surf Songs Vol. 1|Long Lost Surf Songs|Long Lost Surf Songs Vol. 2
+Lost & Found: 1961-1962|Lost & Found
+LOVE INTERVIEW CD
+Love Me Do
+Love Songs
+Made in California
+Made in U.S.A.|The Beach Boys Made in the U.S.A.
+Magical Mystery Mixes|Magical Mystery Mixes Vol. 1-5|Magical Mystery Mixes Vol. 11-15
+Magical Mystery Mixes 4
+Magical Mystery Mixes 9
+Magical Mystery Tour Recording Sessions Reconstructed
+Magical Mystery Year (Magical Mystery Tour) Deluxe Edition Vol. One|Magical Mystery Year (Magical Mystery Tour) Deluxe Edition|Magical Mystery Year (Magical Mystery Tour) Deluxe Edition Vol. Two
+March 5, 1963 Plus the Decca Tape
+Meditation Mix
+Meet The Threetles!
+Men & Horses, Hoops & Garters
+Merry Christmas from the Beach Boys|Merry Christmas
+Michelle
+M.I.U. Album|M.I.U. Album / L.A.|M.I.U. Album / L.A. (Light Album)
+Mixomatosis
+Mona / Rock And Roll Music / Sail On Sailor / Marcella|Mona
+Mono Masters
+More Beatles
+More Masters
+More Requests
+More River Rhine Tapes
+Mount Vernon and Fairway
+Music Ages, Volume 7: The Beach Boys|Music Ages
+Music Heritage
+Music World
+Mythology, Vol. 3|Mythology|Mythology, Vol. 2
+Never mind The Tremeloes ... Here's The Beatles|Never mind The Tremeloes
+New Year's Workout
+No. 1
+No Surfing Today
+Norwegian Wood
+Not Guilty
+Nothing Is Real
+Now And Then - Expanded|Now And Then
+Nowhere Man
+Off White
+On Air - Live at the BBC, Volume 2|On Air|On Air - Live At The BBC Volume 2 - Promo
+On Tour: 1968|On Tour
+Only The Beatles ...
+Original Best Selection
+Original Gold
+Original Legends Versions
+Original Surfin' Hits
+Paris Left Breathless
+Past Masters · Volumes One & Two|Past Masters|Past Masters · Volume One
+Pawn Shop Hits
+Perfect Collection, Volume 1: 1962-1963|Perfect Collection|Perfect Collection, Volume 2: 1963
+Perfect Harmony
+Philadelphia 1964 Off Reel
+Plastic Soul The Rubber Soul Recording Sessions
+Platine Collection
+Platinum, Volume 1|Platinum|Platinum, Volume 2
+Please Please Me Deluxe Edition Vol. Two|Please Please Me Deluxe Edition|Please Please Me Deluxe Edition, Vol. One
+Pop Go the Beatles
+Pop History Box Set
+Prince of Wales Theatre, London UK, November 10, 1963
+Private Psychedelic Reel 1966-1968
+Private Tapes, Volume 1|Private Tapes|Private Tapes, Volume 2
+Psychedelic Years Vol. 1|Psychedelic Years|Psychedelic Years Vol. 2
+Pure Gold - Garantert det beste av de beste|Pure Gold
+Rabbi Saul
+Radio-Active, Volume 4|Radio-Active
+Rare Beatles
+Rare Tracks
+Rarer Than Rare
+Rarities|Rarities, Vol. 1 1962 - 1968|Rarities, Vol. 5 1978
+Rarities 3: The Final Mixes|Rarities 3
+Rarities & Beach Boys Medley = レアリティーズ&ビーチ・ボーイズ・メドレー
+Rarities On Compact Disc, Volume Two|Rarities On Compact Disc
+Reel Music
+Reeperbahn - The Early Beatles|Reeperbahn
+Rehearsal 1967
+Requests
+Reunion Tour 2012
+Reunions 74 & 92
+Revolution|Revolution: Take... Your Knickers Off!
+Revolver Alternate Recording
+Revolver Deluxe Edition Vol. One|Revolver Deluxe Edition|Revolver Deluxe Edition Vol. Two
+Road Runner
+Rock Band, The Mixes, Volume One|Rock Band, The Mixes|Rock Band, The Mixes, Volume Two
+Rock in Japan / 日本武道館|Rock in Japan / 日本武道館 (The Beatles live at Nippon Budokan Hall - 1966)
+Rock 'n' Roll Music|Rock 'n' Roll Music - Volume 2|Rock 'n' Roll Music, Volume 1
+Rockband 2009 Remixes
+Rockin' at the Star-Club
+Roll Over Beethoven
+Rubber Soul Deluxe Edition Vol. One|Rubber Soul Deluxe Edition|Rubber Soul Deluxe Edition Vol. Two
+Rubber Soul Studio Sessions
+Sail On Sailor - 1972|Sail On Sailor
+Sam Houston Coliseum|Sam Houston Coliseum (Aug 19, 1965)
+Savage Young Beatles|The Savage Young Beatles with Tony Sheridan
+Sea of Green
+Sessionography One: Outtakes and Outmixes: January 1962 to March 1963|Sessionography One
+Sessionography Two: Outtakes and Outmixes: July 1963 to October 1964|Sessionography Two
+Sessions|Sessions: A Collection of Unreleased Album
+Sgt. Pepper Naked
+Sgt. Pepper's Lonely Hearts Club Band Deluxe Edition Vol. One|Sgt. Pepper's Lonely Hearts Club Band Deluxe Edition|Sgt. Pepper's Lonely Hearts Club Band Deluxe Edition Vol. Three
+Sgt: Peppers Lonely Hearts Club Band Rockband Mixes 2009
+She Loves You
+Shea! / Candlestick Park|Shea!
+Shockwaves, Volume 7 - Everest|Shockwaves
+SIVACON-Collection The Beatles Vol. 1|SIVACON-Collection The Beatles
+Skywriting by Word of Mouth
+SMiLE|Smile: A STEREO Reconstruction|Smile: Unsurpassed Masters, Vol. 16
+Something to Hide
+Songs for Eleanor
+Songs From Here & Back
+Songs From the Past, Vol. 2|Songs From the Past|Songs From the Past, Vol. 3
+Soul Sessions
+Sounds of Summer: The Very Best of the Beach Boys|Sounds of Summer
+Souvenir of Their Visit to America
+Special 14 Track CD Sampler
+Spirit of America
+Spirit of Hawaii
+Spooky Songs
+Stack-o-Tracks
+Standard Presents: Cruisin' With The Beach Boys|Standard Presents
+Star Club
+Stars And Stripes 1964 & 1965 US Tours
+Stars & Stripes, Volume 1|Stars & Stripes
+Stars of '63
+Strawberry Fields Forever
+Strong Before Our Birth
+Studio 2 Sessions at Abbey Road, Vol. 2|Studio 2 Sessions at Abbey Road|Studio 2 Sessions at Abbey Road, Vol. 3
+Studio Sessions
+Study Songs, Vol. 1|Study Songs|Study Songs, Vol. 2
+Summer Crush: Songs We Love to Love|Summer Crush
+Summer Dreams
+Summer Love Songs
+Sunshine Dream
+Super Hits
+Super Selection 1962-1967
+Super Star Hit Collection, Vol. 2: The Beatles Best II|Super Star Hit Collection
+Surf Dance Fun
+Surf Music
+Surfer's Moon
+Surfin'
+Surfin' Kings
+Surfin' U.S.A. and Greatest Hits
+Take 1
+Taking Off: Roughs and Rarities|Taking Off
+Ten Years of Harmony
+That's Why God Made the Radio
+The 15 Greatest Hits
+The 1968 Demos
+The Absolute Best, Volume 1|The Absolute Best|The Absolute Best, Volume 2
+The Acoustic Submarine
+The Album
+The Alternate A Hard Day's Night
+The Alternate Abbey Road
+The Alternate Beatles For Sale
+The Alternate Help!
+The Alternate Let It Be|The Alternate Let It Be (2001)
+The Alternate Magical Mystery Tour
+The Alternate ''Magical Mystery Tour'' Album
+The Alternate Revolver
+The Alternate Rubber Soul
+The Alternate White Album
+The Alternate Yellow Submarine
+The Alternative A Hard Day´s night
+The Alternative Please Please Me
+The Alternative Revolver - Solo|The Alternative Revolver
+The Alternative With The Beatles
+The Beach Boys|Beach Boys|The Beach Boys / Jan & Dean / The Ventures
+The Beach Boys 1969: I'm Going Your Way|The Beach Boys 1969
+The Beach Boys 20 Good Vibrations
+The Beach Boys & Jan and Dean
+The Beach Boys at Live Aid
+The Beach Boys Best
+The Beach Boys Best 40 Greatest Hits
+The Beach Boys Christmas Instrumentals EP
+The Beach Boys Classics... Selected by Brian Wilson|The Beach Boys Classics
+The Beach Boys Collection
+The Beach Boys, Collection "Volumen II"
+The Beach Boys Golden Hits
+The Beach Boys in Concert|The Beach Boys in Concert (live)
+The Beach Boys' Instrumental Hits|Instrumental Hits (Remastered)
+The Beach Boys Summer Hits
+The Beach Boys With the Royal Philharmonic Orchestra
+The Beatles 1962-1970, Part 2|The Beatles 1962-1970|The Beatles 1962-1970, Part 3
+The Beatles 1967-70
+The Beatles and the Great Concert at Shea!
+The Beatles & The Rolling Stones
+The Beatles Anthology
+The Beatles Anthology 3 Promo
+The Beatles at the Hollywood Bowl|Live at the Hollywood Bowl
+The Beatles Ballads
+The Beatles Beat
+The Beatles Behind Closed Doors: Let It Be Sessions Outtakes|The Beatles Behind Closed Doors
+The Beatles Best: Super Star Hit Collection, Volume 3|The Beatles Best
+The Beatles Bootleg Recordings 1963
+The Beatles Christmas Album
+The Beatles Classic Hits
+The Beatles Collection|The Beatles Collection, Volume 1|The Beatles Collection, Volume 4: Revolver / Let It Be
+The Beatles Deluxe Edition Vol. Five - Go Too Far|The Beatles Deluxe Edition|The Beatles Deluxe Edition Vol. Four
+The Beatles Deluxe, Volume 1|The Beatles Deluxe Edition Vol. One|The Beatles Deluxe
+The Beatles' First!
+The Beatles' First U.S. Concert
+The Beatles Golden Edition
+The Beatles' Greatest
+The Beatles Help!|The Beatles Help! (7 Song Radio Sampler)
+The Beatles' Hits
+The Beatles in Concert - Liverpool 63.12.07 Washington 64.02.11|The Beatles in Concert
+The Beatles in Italy 1965
+The Beatles in Mono
+The Beatles Live|The Beatles Live: Holland /Australia
+The Beatles Live At The BBC Volume 2 Sampler|The Beatles Live At The BBC
+The Beatles' Long Tall Sally
+The Beatles Lost Album
+The Beatles' Million Sellers
+The Beatles Story|The Beatles Story (1962-1967)
+The Beatles Unpublished-披头士珍藏版
+The Beatles vs. The Four Seasons
+The Beatles With Tony Sheridan and Guests
+The BeatleStones
+The Best II|The Best II (1964~1966)
+The Best III|The Best III (1967~1968)
+The Best IV|The Best IV (1968~1970)
+The Best Of|The Best Of (26 Unforgettable Hit Songs)|The Best of The Beach Boys: 20 titres de légende
+The Best of the Beach Boys, Volume 1|The Best of the Beach Boys|Best of the Beach Boys, Volume 2
+The Black Album
+The Capitol Albums, Vol. 1|The Capitol Albums|The Capitol Albums, Vol. 2
+The Capitol Years
+The Christmas Records
+The Cocaine Sessions
+The Complete 2 CD Rooftop Concert
+The Complete BBC Sessions: Upgraded|The Complete BBC Sessions|The Complete BBC Sessions: Upgraded for 2004
+The Complete Beach Boys: 50 Greatest Hits|50 Greatest Hits: The Complete Beach Boys|The Complete Beach Boys
+The Complete Ed Sullivan Shows
+The Complete John Barrett Tapes
+The Complete Rock Band Remixes 2009
+The Complete Rooftop Concert
+The Days in Their Life, Vol. 1|The Days in Their Life
+The Dutch Singles Collection
+The Early Beatles
+The Early Tapes of The Beatles
+The Early Years|Heroes and Villains|Let's Go Trippin'
+The Ed Sullivan Shows
+The Empire Strikes Back
+The Essential Beatles
+The Fillmore East 1971
+The Finnish Collection
+The Great Beach Boys
+The Greatest 3
+The Greatest Hits, Volume 2: 20 More Good Vibrations|The Greatest Hits|The Greatest Hits: 20 Good Vibrations
+The History of Rock, Volume Twenty Six|The History of Rock
+The Journey
+The Last Lost Album
+The "Let It Be" Rehearsals, Volume 1: The Complete Rooftop Concert|The "Let It Be" Rehearsals|The "Let It Be" Rehearsals, Volume 4: Rock and Roll
+The Live Box|The Live Box (1965-1968)
+The Look Behind Collection
+The Lost Album|The Lost Album (Two and a Half)|The Lost Album Vol. 8 Now And Then
+The Lost Album II
+The Lost Album Sixth
+The Lost Beebs
+The Lost Concert
+The Lost Paris Tapes|The Lost Paris Tapes (Live at the Olympia Theatre January 1964)
+The Magic Collection
+The Most of The Beach Boys
+The Orange Album
+The Pet Sounds Sessions
+The Pet Sounds Sessions Highlights
+The Platinum Collection|Platinum: The Ultimate Collection
+The Quiet Album
+The Real Ultimate Christmas Album
+The Recording Sessions, Volume 4|The Recording Sessions
+The Remastered John Barrett Tapes
+The Revolver Sessions
+The River Rhine Tapes
+The Road to Fame 1961-1962
+The Rock 'n' Roll Era: The Beach Boys: 1962-1967|The Rock 'n' Roll Era
+The Seven Years of Christmas
+The Smile Sessions
+The Sound of Summer
+The Spirit of the 60s: The Beach Boys|The Spirit of the 60s
+The Twickenham Sessions
+The Ultimate BBC Sessions 1962-1966
+The Ultimate Beatles Christmas Collection
+The Ultimate Sing for Shell
+The Unreleased Tracks, Volume 2|The Unreleased Tracks|The Unreleased Tracks, Volume 1
+The U.S. Albums
+The US Singles Collection|U.S. Singles Collection: The Capitol Years 1962-1965|U.S. Singles Collection
+The Very Best Of|The Very Best Of (Volume 2)
+The Very Best of the Beach Boys|The Very Best of Beach Boys|The Very Best of the Beach Boys: Anthology 1963-69
+The Warmth of the Sun
+The White Album Recording Sessions Chronology
+The Wonderful World of the Beach Boys: 26 Greatest Hits|The Wonderful World of the Beach Boys
+The World's Best: A Collection of Beatles Rarities|The World's Best|The World's Best: A Collection of Beatles Rarities (New Master Edition)
+Ticket to Ride - Live!|Ticket to Ride
+Time to Get Alone
+Today! / Summer Days|Today!|Today! / Summer Days (and Summer Nights!!)
+Tokyo Highway 66
+Tomorrow Never Knows
+Top of the Klas
+Transcending Time
+True Masters
+Twin Best Now
+Twist and Shout
+UK EP Collection, Volume 1|UK EP Collection|UK EP Collection, Volume 2
+UK Singles Collection
+Ultra Rare Trax, Vol. 1|Ultra Rare Trax|Ultra Rare Trax, Vol. 2
+Unbootlegged Volume 6|Unbootlegged
+Uncovered! 45 Tracks
+Unplugged
+Unreleased Beatles
+Unreleased Gems
+Unsurpassed Demos
+Unsurpassed Masters Vol. 1|Unsurpassed Masters|Unsurpassed Masters Vol. 1 (1962)
+Upgraded Collection
+Upgrades and Additions, Volume 2|Upgrades and Additions
+US Single Collection
+Vega-Tables
+Vintage Songs
+Vinyl To The Core
+Vol. 5: Twist & Shout|Vol. 5
+Wake the World: The Friends Sessions|Wake the World
+We Can Work It Out
+We Gotta Groove: The Brother Studio Years|We Gotta Groove|We Gotta Groove: The Brother Studio Years (Super Deluxe Edition)
+What a Shame Mary Jane Had a Pain at the Party
+White Album Alternates, Outtakes & Jams
+White Album Sessions, Volume 1|White Album Sessions|White Album Sessions, Volume 2
+White Out
+Whitology
+With Love From Me to You
+With The Beatles Deluxe Edition Vol. One|With The Beatles Deluxe Edition|With the Beatles Deluxe Edition Vol. Two
+Words of Love
+Wow! Great Concert!
+Yellow Matter Custard
+Yellow Submarine Songtrack
+Yesterday
+You Become Naked - A Collection of Demos & Private Recordings|You Become Naked
+Young Years
+Zu Laut! Live At The Star-Club Hamburg
+Легенды Зарубежного Рока
+バッド・ボーイ

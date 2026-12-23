@@ -1,0 +1,52 @@
+prompt: Name a past or present member of Faith No More, Primus, Limp Bizkit or Deftones.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Courtney Love|Courtney Michelle Harrison|Courtney Love Cobain|Courtney Michelle Love
+Fred Durst|William Frederick Durst
+Mike Patton|General Patton|Michael Allen Patton
+Wes Borland|Wesley Louden Borland
+Chino Moreno|Chino|Camillo Wong Moreno
+Sam Rivers|Samuel Robert Rivers
+Head|Brian Welch|Brian Philip Welch|Brian "Head" Welch
+[2]
+Terry Balsamo|Terry Philip Balsamo II
+John Otto|Jon Otto|John Everett Otto
+Les Claypool|Leslie Edward Claypool|Claypool
+Stephen Carpenter|Stef
+Chi Cheng|Chi|Chi Ling Dai Cheng
+Mike Bordin|Mike "Puffy" Bordin
+Billy Gould|Bill David Gould|Bill Gould|William David Gould
+Tim Alexander|Tim "Herb" Alexander
+Bryan "Brain" Mantia|Brain|Bryan Mantia|Brian "Brain" Mantia|Mantia, Brian "Brain"|Bryan Kei Mantia
+Abe Cunningham|Abe|Abraham Benjamin Cunningham
+Frank Delgado|Frank Mirelez Delgado
+[3]
+Jim Martin|James Martin|James Blanco Martin|Big Sick Ugly Jim|Big Sick Ugly|Big Jim Martin
+Sergio Vega
+Larry LaLonde|Ler LaLonde|Ler|Reid Laurence LaLonde
+Roddy Bottum|Roddy Christopher Bottum
+Trey Spruance|Preston Lea Spruance III|Scummy|Uncooked Meat Prior To State Vector Collapse|Neck Head|Mr Ko|#2
+Mike Smith
+Jon Hudson|John Hudson|Jon David Hudson
+Paula Frazer
+Dean Menta
+Sammy Siegler|Sam Siegler
+Craig Shell
+DJ Disk
+DJ Lethal|Leor Dimant
+DJ Skeletor|Franko Carino
+Desmond Shea
+Jake Smith
+Joe Callahan|Joe Pop-O-Pie
+Mark Bowen
+Rob Waters|Robert Eugene Waters, Jr.
+Samuel G. Mpungu
+Stew|Mark Stewart
+Tsuzumi Okai
+[5]
+Chuck Mosley|Charles Henry Mosley III|Chuck Mosely
+[4]
+Walter O'Brien

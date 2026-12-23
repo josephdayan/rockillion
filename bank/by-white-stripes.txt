@@ -1,0 +1,316 @@
+prompt: Name a song by the White Stripes.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Seven Nation Army
+Fell in Love With a Girl|Fell in Love With a Girl (incomplete)
+The Hardest Button to Button|Hardest Button to Button
+Blue Orchid|Blue Orchid (Buenos Aires 5-28-05)|Blue Orchid (Dirty Funkers Black dub)
+Icky Thump
+[2]
+Dead Leaves and the Dirty Ground|Dead Leaves on the Dirty Ground|Dead Leaves and the Dirty Ground (early show)
+Hello Operator|Hello Operator (continued)
+Let's Shake Hands|Let's Shake Hands (cuts in)
+We're Going to Be Friends|We Are Going to Be Friends|We Are Going to Be Friends (Outside)
+The Big Three Killed My Baby
+Hotel Yorba|Hotel Yorta
+Jolene|Joelene
+Lafayette Blues
+Screwdriver|Screwdriver (Tease)|Screw Driver|Screwdriver (cuts in)
+When I Hear My Name|When I Here My Name
+Apple Blossom
+I Think I Smell a Rat|I Think I Smell a Rat (tease)|I Think I Smell a Rot
+Ball and Biscuit|Ball and Buscuit|Ball and a Biscuit
+Death Letter
+Cannon|Cannon (tease)
+My Doorbell|My Doorbell (Glasgow 11-15-05)|My Doorbell (Jack on Bass)
+Astro|Astro (incomplete)|Astro (partial)
+The Denial Twist|The Denial Twist (Tallinn 6-29-05)
+[3]
+Wasting My Time|Wasting My Time (tease)
+I Just Don't Know What to Do With Myself
+You're Pretty Good Looking (for a Girl)|You're Pretty Good Looking|You're Pretty Good Looing (for a Girl)|You're Pretty Good Looing|You're Pretty Good Looking (incomplete)
+The Same Boy You've Always Known|Same Boy You've Always Known|The Same Boy You've Always Known (electric)
+Boll Weevil|Bol Weevil|Bollweevil
+Black Math
+In the Cold, Cold Night
+Do
+Let's Build a Home
+The Union Forever|Union Forever|The Union Forever (Aborted)|The Union Forever (Cont.)|The Union Forever (Tease)|The Union Forever II
+Jimmy the Exploder
+Sugar Never Tasted So Good
+Jack the Ripper
+Lord, Send Me an Angel
+Broken Bricks
+I Want to Be the Boy to Warm Your Mother's Heart
+Look Me Over Closely|Look Over Me Closely
+Rated X|X-Rated
+I'm Bored
+I'm Finding It Harder to Be a Gentleman|I'm Finding It Harder to Be a Gentlemen
+Suzy Lee
+Stop Breaking Down|Stop Breakin' Down
+Little Bird
+Expecting
+I Fought Piranhas|I Fought Pirahnas
+Truth Doesn't Make a Noise
+Offend in Every Way|Offend in Every Way (Aborted)
+St. James Infirmary Blues
+You Don't Know What Love Is (You Just Do as You're Told)|You Don't Know What Love Is|You Don't Know What Love Is (You Just Do as Your Told)
+Your Southern Can Is Mine
+A Martyr for My Love for You
+I'm Slowly Turning Into You
+Passive Manipulation|Passive Manipulation (Rio de Janeiro 6-3-05)
+The Nurse|The Nurse (Guatemala City 5-18-05)
+You've Got Her in Your Pocket
+Little Ghost|Little Ghost (Louisville 9-13-05)
+Love Sick|Lovesick
+St. James Infirmary|St. James Infirmary (traditional)
+Candy Cane Children
+Rag and Bone
+John the Revelator
+One More Cup of Coffee
+Red Rain|Red Rain (Barcelona 10-19-05)|Red Rain (Cont.)
+As Ugly as I Seem|As Ugly as I Seem (Amsterdam 10-31-05)
+Isis
+[5]
+Little Room
+[4]
+300 M.P.H. Torrential Outpour Blues
+300 Pounds of Heavenly Joy
+6 7
+7 Nation Army
+7 Rebel Army
+A Bigger Room
+A Boy's Best Friend
+After Hours
+Ain't No Sweeter Than Rita Blues
+Aluminum
+Announcer for BBC
+Apple Blossom, Part 1
+Apple Blossom, Part 2
+Apple of My Eye
+Ashtray Heart
+Astro & Jack the Ripper|Astro/ Jack the Ripper
+Baby Blue
+Baby Brother
+Bagpipe
+Bang on a Drum
+Be Good to Me
+Best Friend
+Big Girl (Little People)|Big Girl
+Black Jack Davey
+Bo Weevil
+Bone Broke
+Boogie Chillen
+Build a Home Memphis
+Building Up
+Canadee 1-0
+Cannon/John the Revelator
+Cannon/Party of Special Things to Do
+Cannon/Wasting My Time
+Caravan
+Cash Grab Complications on the Matter
+Catch Hell Blues
+Chat
+Cheese Danish Dream
+Childish Thoughts
+China Pig
+City Lights
+Cold Brains
+Cold Cold Night
+Conquest
+Conquista
+Cool Drink of Water Blues
+Crosseyed
+De Ballit of de Boll Weevil
+Dead Leaves
+Dead Leaves and the Dirty Ground/As Ugly as I Seem
+Death Letter Incl. Grinning in Your Face
+Devil's Haircut
+Diddy Wah Diddy
+Dirt
+Disappear
+Dog Eat Dog
+Don't Blame Me
+Effect and Cause
+Everywhere I Go
+Everywhere I Go, I'm Always There
+Farmer John
+Feel Like I'm Three Feet Tall
+Feeling Going
+Feeling Good Now
+Five String Serenade
+Fixin' to Die Blues
+Folk Singer
+Forever for Her (Is Over for Me)|Forever for Her|Forever for Her (Is Over for Me) (Boston 9-20-05)
+From the Basement (official performance)|From the Basement
+Get Rhythm
+Getting Noticed
+Girl, You Have No Faith in Medicine
+Go
+Goin' Back to Memphis|Going Back to Memphis
+Good to Me
+Great White Northern Lights
+Grinnin' in Your Face
+Hand Springs
+Harrigan
+Hey Mary
+Hollaback Girl
+Honey, We Can't Afford to Look This Cheap
+House of the Rising Sun
+Hypnotize
+I Ain't Superstitious
+I Can Learn
+I Can't Wait
+I Don't Care If the Sun Don't Shine
+I Just Don't Know
+I Just Don't Know What to Do...
+I Never Thought That I Could Love You
+I Walk Like Jayne Mansfield
+I Wanna Be Your Dog
+I Want to Be the Boy Who Warms Your Mother's Heart
+I Work at a Record Label
+If I Had Possession Over Judgement Day
+(I'll Be with You in) Apple Blossom Time|Apple Blossom Time
+I'm Bound to Pack It Up
+I'm Finding It Harder... (1st Attempt)|I'm Finding It Harder...
+I'm Finding It Harder to Be a Gentleman Every Day
+I'm Finding It Harder to Be a Gentleman Everyday
+I'm Lonely (but I Ain't That Lonely Yet)|I'm Lonely|I'm Lonely (but I Ain't That Lonely Yet) (Gdynia 7-9-05)
+I'm Sick
+I'm Sick of Love
+I'm Sorry
+Improvisational Accent
+Improvised Riff
+Instinct Blues|Instinct Blues (Vancouver 8-8-05)
+It's My Fault for Being Famous
+It's True That It's Intergalactic (Telmini Bootleg)|It's True That It's Intergalactic
+"It's True That We Love One Another" Toe Rag Studios Recording Footage
+I've Been Loving You Too Long
+Jack: "I was flippin' channels, uh, through the television today..."
+Jack on Fire
+Jambalaya
+John the Revealer
+Jumble Jumble
+Just Don't Know What to Do With Myself
+Keep Your Lamps Trimmed and Burning
+Last Night A Seven Nation Army Saved My Life
+Let There Be Rock
+Let You Down
+Let's Build a Home, Part 2
+Lily White Mama & Jet Black Daddy
+Little Acorns
+Little Cream Soda
+Little People
+Little Red Book
+Little Room and the Union for Ever
+Little Room - the Union Forever
+Live at Guatemala City, Guatemala
+Live Shibuya AX 10/21/03
+Live Shibuya AX 10/22/03
+Looking at You
+Lord I Just Can't Keep From Crying
+Louie Louie
+Love Is the Truth
+Love Me
+Love Potion #9
+Man
+Maps
+Marantette Blues (Lafayette Blues)|Marantette Blues
+Mary Had a Little Lamb
+Matchbox
+Monkeys Have It Easy
+Moonage Daydream
+Motherless Children Have a Hard Time
+Mr. Cellophane
+Music Man
+My Little Red Book
+Never Thought That I Could Love You
+Not Fade Away
+Now Mary
+Number Three
+One & Two
+One Night
+One, Two, Three
+Ooh-Aah
+Ooh, My Soul
+Our Noise
+Outlaw Blues
+Over and Over and Over
+Pablo Picasso
+Pain (Gimme Sympathy)|Pain
+Party of Special Things to Do|The Party of Special Things to Do
+Phonograph Blues
+Pretty Good Looking
+Prickly Thorn, but Sweetly Worn
+Psycho Daisies
+Ramblin' Man
+Rat's Nest
+Reading of the Story of the Magi|The Reading of the Story of the Magi
+Reality TV
+Red Bird
+Red Bowling Ball Ruth|Red Rolling Ball Ruth
+Red Death at 6:14
+Ring It
+Same Boy You Always Known
+Satisfarmy Guy (ANGEMI x Rudeejay & Da Brozz Remash)|Satisfarmy Guy
+Seminole Blues
+Send Me an Angel
+Shelter of Your Arms
+Shine on Harvest Moon
+Sick of Love
+Signed D.C.
+Singing of Silent Night|The Singing of Silent Night
+Sister, Do You Know My Name?
+Slicker Drips
+Small Faces
+Some Other Guy
+Spitting Tacks
+St. Andrew (This Battle Is in the Air)|St. Andrew
+St. Ides of March
+Still Looking for a Home
+Stones in My Passway
+Stop Breakin' Down Blues
+Superstition
+Take a Whiff on Me
+Take, Take, Take|Take, Take, Take (St. Louis 8-24-05)
+Tennessee Border
+That's Where It's At
+The Air Near My Fingers
+The Hardest Button
+"The Hardest Button to Button" 8mm Film Reel
+The London Sessions
+The Making of White Blood Cells
+The Wheels on the Bus
+There's No Home for You Here
+They Both Reached for the Gun
+This Protector
+Though I Hear You Calling, I Will Not Answer
+Threw It All Away
+Top Special
+Trick Bag
+TV Eye
+Ugly as I Seem
+Under The Great White Northern Lights
+Vanilla Fields
+Voodoo Stripes
+Walking With a Ghost
+Well It's True That We Love One Another
+Were Going to Be Good Friends
+We're Gonna Be Friends
+When I Hear Her Name
+Whispering Sea
+White Enemy: Bring the 7 Nation Army
+White Moon|White Moon (Chicago 8-29-05)
+White Stripes One Note Show - St Johns Newfoundland
+Who's a Big Baby?
+Who's to Say
+Why Can't You Be Nicer?
+Why Can't You Be Nicer to Me?
+You Belong to Me
+You Can't Get That Stuff No More
+You Look Pretty (For a Girl)|You Look Pretty
+You're Right, I'm Wrong
+Zuordnungsaufgabe: Soundreferenzen: Seven Nation Army (Ausschnitt)|Zuordnungsaufgabe: Soundreferenzen: Seven Nation Army

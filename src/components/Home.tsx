@@ -1,5 +1,5 @@
-import { ARCHIVE_DAYS, ARCHIVE_PRICE, QUESTIONS_PER_DAY, SECONDS_PER_QUESTION } from '../game/config';
-import { dateOfDay, formatCountdown, formatLongDate, msUntilNextDay } from '../game/dates';
+import { ARCHIVE_PRICE, QUESTIONS_PER_DAY, SECONDS_PER_QUESTION } from '../game/config';
+import { dateOfDay, formatCountdown, formatLongDate, msUntilNextDay, pastDays } from '../game/dates';
 import { feedbackEnabled } from '../game/misslog';
 import { formatPoints, score } from '../game/scoring';
 import type { Play, Stats } from '../game/storage';
@@ -111,8 +111,8 @@ export function Home({ today, play, stats, ready, unlocked, onStart, onHowTo, on
             <span>
               <b>The archive</b>
               {unlocked
-                ? `The last ${Math.min(today, ARCHIVE_DAYS)} days, yours to play`
-                : `Play the last ${Math.min(today, ARCHIVE_DAYS)} days · ${ARCHIVE_PRICE}`}
+                ? `The last ${pastDays(today)} days, yours to play`
+                : `Play the last ${pastDays(today)} days · ${ARCHIVE_PRICE}`}
             </span>
             <Icon name="arrow" />
           </a>

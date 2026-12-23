@@ -1,0 +1,811 @@
+prompt: Name a song by Duran Duran, Tears for Fears or Simple Minds.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Ordinary World|Ortdinary world
+Shout|Shout (a cappella)|Shout (Fergie's Excentric Double dub)|Shout (TOTP 03-01-85)|Shout (acapella)|Shout (video)
+Save a Prayer|Save a Prayer ('Till the Morning After)|Save a Prayer ('Til the Morning After)|Save a Prayer (As the Lights Go Down)|Save a Prayer (DMC)
+Mad World
+Rio|Rio (As the Lights Go Down)
+Hungry Like the Wolf|Hungry Like A Wolf|Hungry Like the Wolf (As the Lights Go Down)
+Everybody Wants to Rule the World|Everybody Wants to Run the World|Everybody Wants to Rule the World (12″ RMX)|Everybody Wants to Rule the World (TOTP 03-85)|Everybody Wants to Rule the World (TOTP 04-85)|Everybody Wants to Rule the World (Wogan 13-03-85)|Eveyrbody Wants to Rule the World
+Don't You (Forget About Me)|Don't You|Forget About Me|Don't You Forget About Me (12″ RMX)|Don't YouForget About Me
+[2]
+Come Undone|Come Undone (FGI Phumpin' 12″)|Come Un Done|Come Undone (Come Undub)|Come Undone (FGI Thumpin' 12″)|Come Undone (La Fin De Siecle)
+Woman in Chains|Woman and Chains|Woman in Chains (Townhouse jam)|Women in Chains
+The Reflex|Reflex|The Reflex (The Videos)|The Reflex (Top of the Pops Performances)
+Promised You a Miracle|Promised You a Miracle (US dub)
+Sowing the Seeds of Love|Sowing the Seeds of Love (video)
+Head Over Heels|Head Over Heals|Head Over Heels (Talamanca System's Trip to Es Vedra)
+Girls On Film|Girls on Film (As the Lights Go Down)|Girls on Film (Get Set For Summer - Previously Unreleased)|Girls on Film (Multi -Coloured Swap Shop - Previously Unreleased)|Girls on Film (Top of the Pops - Previously Unreleased)|Girls on Film (long uncensored version) (The Videos)|Girls on Film (playback)|Girls on Film (short censored version) (The Videos)
+Sanctify Yourself|Sancitfy Yourself|Sanctify Yourself (dub)
+Skin Trade|Skintrade|Skintrade (S.O.S. dub)|Skin Trade (S.O.S dub)
+Pale Shelter|Pale Shelter (You Don't Give Me Love)|Pale Shelter (partial-fades out)
+Is There Something I Should Know?|Is There Something I Should Know? (As the Lights Go Down)|Is There Something I Should Know? (The Videos)|Is There Something I Should Know? (Top of the Pops Performances)
+Glittering Prize|Glittering Prize (theme)
+Planet Earth|Planet Earth (As the Lights Go Down)|Planet Earth (The Videos)|Planet Earth (Top of the Pops - Previously Unreleased)|Planet Earth (club version) (The Videos)
+Belfast Child
+Someone Somewhere in Summertime|Someone Somewhere|Someone Somewhere in Summertime (full duration)
+I Don't Want Your Love|I Don't Want Your Love (Prime Cuts)
+Notorious|Notorius|Notorious ("We Are Family" tease in the middle)|Notorious (Disconet)
+Too Much Information|Too Much Information (Deptford dub)
+Love Song
+Alive and Kicking
+Mothers Talk|Mothers Talk (TOTP 16-08-84)|Mothers Talk (TOTP 30-08-84)|Mothers Talk (USA)
+Waterfront|Waterfront (Top of the Pops - 24.11.83)
+New Religion|New Religion (As the Lights Go Down)
+(Reach Up for the) Sunrise|Sunrise|(Reach Up for the) Sunrise (video)|Reach Up for the Sunrise (Almighty)
+[3]
+See the Lights|See the Light
+Out of My Mind|Out of My Mind (Perfecto dub 1)|Out of My Mind (Perfecto dub 2)|Out of My Mind (Perfecto dub 3)|Out of My Mind (call out research hook)
+A View to a Kill|A View to Kill|View to a Kill|A View to a Kill (Duranies Studying)|A View to a Kill (That Fatal Kiss)|A View to a Kill (end titles)
+Falling Down|Falling Down (Sebastian Leger Dub)
+Careless Memories|Careless Memorie|Careless Memories (As the Lights Go Down)|Careless Memories (The Videos)|Careless Memories (Top of the Pops - Previously Unreleased)
+My Own Way
+Suffer the Children|Suffer the Children (includes: We Are the World)
+Electric Barbarella|Electric Barbarella (Tee's Capella)|Electric Barbarella (Tee's Speed dub)
+Change|Change (Joey Negro a cappella)
+All She Wants Is|All She Wants Is (Eurohouse dub)|All She Wants|All She Wants Is (Euro House Dub I)|All She Wants Is (Euro House Dub II)|All She Wants Is (US master dub)
+Union of the Snake|The Union of the Snake|Union of the Snake (As the Lights Go Down)|Union of the Snake (The Videos)
+What Happens Tomorrow
+Ghost Dancing|Ghostdancing|Ghostdancing (12″)
+Let There Be Love
+Violence of Summer|Violence of Summer (Love's Taking Over)|Violence of Summer (Love's Taking Over) (The Power Cut Down)|Violence of Summer (Power Cutdown)
+Advice for the Young at Heart
+Up on the Catwalk|Up on the Catwalk (Oxford Road Show - 30.01.84)
+Wild Boys|The Wild Boys|The Wild Boys (Wilder Than Wild Boys)|Wild Boys (Wilder Than Wild Boys)
+Once Upon a Time
+Speed Your Love to Me|Speed Your Love to Me (Electro)|Speed Your Love to Me (Oxford Road Show - 30.01.84)
+All the Things She Said
+Serious
+She's a River
+Big Sleep
+Theme for Great Cities
+White Lines|White Lines (Don't Do It)|White Lines (Backing Vox a cappella)|White Lines (Funkmaster Flex Straight Pass)|White Lines (Lead Vox a cappella)|White Lines (Radioactiva)|White Lines (Sound Factory dub 2)|White Lines (Sound Factory dub)
+Mandela Day
+Book of Brilliant Things
+I Travel
+The American
+Famous Last Words
+Somebody Up There Likes You
+Hold Back the Rain
+New Moon on Monday|New Moon on Monday (EP version) (The Videos)|New Moon on Monday (Movie version) (The Videos)
+Friends of Mine|Friend of Mine|Friends of Mine (Multi-Coloured Swap Shop - Previously Unreleased)
+Meet El Presidente|Meet el Presidente (Meet el Beat)|Meet El Presidiente
+I Believe
+New Gold Dream|New Gold Dream (81-82-83-84)|New Gold Dream (81-82-83-84) (full duration)|New Gold Dream (82-82-83-84)|New Gold Dream (Razormaid!)
+Sons and Fascination
+Stand by Love
+The Way You Are|The Way You Are (TOTP 22-12-83)
+Let It All Come Down
+Break It Down Again
+Nice
+Do You Believe in Shame?
+In Trance as Mission
+Memories Fade
+Stars Will Lead the Way
+The Working Hour|The Working Hour (Wogan 11-12-85)
+All You Need Is Now
+One Step Closer
+Rockets
+The Hurting
+East at Easter
+Free to Love
+Moscow Underground
+Badman's Song|Bad Man's Song|Badman's Song (Townhouse jam)
+Closest Thing to Heaven|Closest Thing to Heaven (Brothers in Rhythm Group Therapy dub)|Closest Thing to Heaven (Solasso dub)|The Closest Thing to Heaven
+Hunter and the Hunted
+Ideas as Opiates
+[5]
+The Chauffeur|The Chauffeur (Blue Silver)|The Chauffer
+[4]
+18-18
+20th Century Promised Land
+#4
+7 Deadly Sins
+70 Cities as Love Brings the Fall
+911 Is a Joke
+A Brass Band in Africa
+A Brass Band in African Chimes
+A Life Shot in Black and White|Life Shot in Black and White
+A Matter of Feeling
+A Song From Under the Floorboards
+Across the Galaxy
+Act of Love
+African Skies
+Alguien que no soy yo (Someone Else Not Me en español)|Alguien que no soy yo
+Alive
+Alive in This Moment
+All Along the Water
+All for You
+All of the Angels
+All of You
+All Tomorrow's Parties
+All You Need Is
+All You Need Is Love
+All You Need Is... Mark Ronson
+All You Need Is Now - Official Music Video
+Alternative 80s
+Alternative Classics
+Always in the Past
+American Science|American Science (Meltdown dub)
+And I Was a Boy From School
+And Now He's Working for the Government
+And the Band Played On
+Androgyny
+Andy Warhol
+Angel Underneath My Skin
+Anniversary
+Anyone Out There|Anyone Out There (Old Grey Whistle Test - Previously Unreleased)
+As Seen From a Distance
+Ashes to Ashes
+Astronaut
+Ball and Chain|Ball and Chain (Japanese)
+Ball of Confusion
+Bang a Gong (Get It on)|Bang a Gong|Get It On (Bang a Gong)
+Banging on the Door|Bangin' on the Door
+Barrowland Star
+Bass Line
+Be My Icon
+Beautiful Colours
+Beautiful Lies
+Bedroom Toys
+Before the Rain
+Beginner Boys
+Behind The Scenes At The Videoshoot
+Being Boiled
+Being Followed
+Belfast Trance
+Big Bang Generation
+Big Music
+Big Music: Behind the Scenes
+Big Thing|Big Thing (Nocymb)
+Biko
+Bird on a Wire
+Bits and Pieces: Live Aid
+Bittersweet
+Black and White 050505 EPK
+Black Moonlight|Black Moonlight (music video)
+Blame the Machines
+Blindfolded
+Blood Diamonds
+Blood Type O
+Bloodletting Go
+Bomb
+Bottleneck
+Box Full O' Honey
+Box Full O'Honey
+Boys From Brazil
+Boys Keep Swinging
+Break the Man
+Breath After Breath
+Breath Under Breath
+Brian Wilson Said
+Bring On the Dancing Horses
+Broken|Broken (Townhouse jam)
+Broken Glass Park
+Broken, Head Over Heels, Broken
+Broken Revisited
+Brothers in Arms
+Buried in the Sand
+Burning the Ground
+Bury a Friend
+Butt Naked
+Butterfly Girl
+"C" Moon Cry Like a Baby
+Cacophony
+Call Me Mellow|Call Me Mellow (Mauve dub)|Call Me Mellow (Tin Tin Out Coney Island dub)
+Calling Out
+Calling Your Name
+Can You Deal With It
+Capital City
+Careful in Career
+Carnival (Shelter in a Suitcase)|Carnival
+Catwalk
+Celebrate
+Celtic Strings
+Chaffeur
+Chains
+Change the Skyline
+Changeling
+Changling
+Chelsea Girl
+Children of the Revolution
+Christine
+Cinderella Ride
+Citizen (Dance of Youth)|Citizen
+Cocteau Twins
+Cold
+Colours Fly
+Colours Fly and Catherine Wheel
+Come a Long Way
+Come Undone 2001
+Concrete and Cherry Blossom
+Confession in the Afterlife
+Constantinople Line
+Cracks in the Pavement|(I'm Looking for) Cracks in the Pavement
+Credits
+Creep
+Criminal World
+Cry|Cry (Tazz dub)
+Cry Again
+Cry Baby Cry
+Crystal Ship|The Crystal Ship
+Danceophobia
+Dancing Barefoot
+Danse Macabre|Danse Macabre (official music video)
+Dark Isle
+Death by Chocolate
+Decadance
+Deja-Vu and the Sins of Science
+Destiny
+Diamond Dogs
+Diamond in the Mind
+Did You Ever?
+Different World|Different World (Taormina.Me)|Different World (Benny & P. Ursin DJs vs Phunk Investigation rmx)
+Direction of the Heart
+Dirty Great Monster
+Dirty Old Town
+Disconnected
+Do They Know It's Xmas
+Do You Believe in Faith
+Dog's a Best Friend's Dog
+Dolphins
+Don't Drink the Water
+Don't Give Up
+Downtown
+Dream Nation
+Dreaming of Your Cars
+Drive By
+Drowing Man (D:REAM 12")|Drowing Man
+Drowning Man|Drowning Man (12 A)|Drowning Man (D:ream Ambient Dub)
+Drug (It's Just a State of Mind)|Drug
+Duran
+Duran Sabbath
+Duration: 94 minutes approx.
+E55
+Early Summer Nerves
+Election Day
+Elemental
+Elysium
+Emily Said
+Empire Building
+End of Night
+End of the World
+European Son
+Everybody Loves a Happy Ending
+Everybody Loves a Happy Ending/Call Me Mellow
+Evil Woman|Evil Woman (lyric video)
+Face for Today
+Face in the Sun
+Factory
+Faith in This Color
+Faith in This Colour
+Fallen Angel
+Falling
+Falling Angel|Falling Angel (long)|Falling Angel (short)
+Fame
+Faster Than Light
+Femme Fatale
+Film Theme
+Film Theme Dub
+Finest Hour
+First Impression
+First You Jump
+Fish Out of Water
+Five Years
+Floating Down the River|Floating Down the River (Once Again)
+Flute Interlude
+...for All You Peace Makers Everyhere...
+For One Night Only
+For What It's Worth
+For Your Pleasure
+Fragment
+Future Past
+Gaelic Melody
+Garden of Hate
+Gas Giant
+Gas Giants
+(Get a) Grip (on Yourself)|Grip
+Get It On
+Ghost Papa
+Ghost Town
+Ghostrider|Ghost Rider
+Giant Mad World
+Gimme Some Truth
+Girl Panic!
+Give It All Up|Give It All Up (Erol Alkan's Stripped rework)
+Glitterball
+Gloria
+God (London)|God
+God Save the Queen
+God's Mistake
+Good Night|Goodnight
+Goodnight Song
+Graffiti Soul
+Graffiti Soul EPK
+Great Leap Forward
+Hallucinating Elvis
+Hammerhead
+Happy Christmas From the Stars
+Happy Is the Man
+Head Over Heels/Broken
+Head Over Heels - Sketches From an Island Sunrise Meditation
+Hello
+Hello, I Love You
+Here Comes Success
+Here Comes the Fool
+Hold Back the Rain - Carnival Remix, 2009 Remaster
+Hold Back the Rain - Remix
+Hold Back the Rain - Single Remix
+Hold Me
+Home|Home (video)
+Homosapien
+Honest Town
+Hothead
+Human|Human (clip)
+Human Traffic
+Humdrum and Humble
+Hypnotise
+Hypnotised
+Hypnotized
+I am the Medicine|I am the Medicine (Alt Chorus)
+I Believe/All I Need to Know
+I Choose You
+I Love You but I'm Lost
+I Take the Dice
+I Travel 2012
+I Wanna Take You Higher
+I Wanna Take You Higher Again
+I Wish You Were Here
+I Won't Turn My Back For You
+If I Had Wings
+If She Knew What She Wants
+...if You Could...
+If You Could Read My Mind Love
+Imagination
+In Between Women
+In Dreams
+In Every Heaven|In Every Heaven (full duration)
+Instant Karma
+Interlude One
+Invisible
+Invocation
+Is There Anyone Out There
+I've Got to Sing My Song
+James Bond (A View to a Kill)|James Bond
+Jerusalem (State of Mind)|Jerusalem
+Jeweler to the Stars
+Jeweller to the Stars
+Johnny Panic and the Bible of Dreams
+Kaleidoscope
+Kant Kino
+Khanada
+Kick It In
+Kill or Cure
+Killing Andy Warhol
+Killing With Kindness
+King Is White
+King of the Underworld
+Kiss and Fly
+Kiss Goodbay
+Kiss Goodbye
+Kiss the Ground
+Know It All
+Lady Xanax
+Ladybird
+Laid So Low (Tears Roll Down)|Laid So Low|Laid So Low (Tears Rolling Down)
+Lake Shore Driving
+Land
+Landlocked
+Last Chance on the Stairway|Last Chance of the Stairway
+Last Day on Earth
+Last Days on Earth
+Last Man Standing
+Last Night in the City
+Late Bar
+Laughing Boy
+Lava Lamp
+Lay Lady Lay
+Lazy Lately
+Lead the Blind
+League of Nations
+Leave a Light On
+Let It All Evolve
+Let the Children Speak
+Let the Day Begin|Let the Day Begin (clip)
+Liaison
+Liberty
+Lies
+Life in a Day|Life in a Day (Setting Up the Show)
+Life in Oils
+Light Travels
+Lightning
+Like an Angel
+Listen
+Little Bitch
+Live In Lover
+Lonely Business
+Lonely in Your Nightmare
+Long Black Train
+Long, Long, Long Time
+Lord of Karma
+Los reyes Católicos
+Love Overture
+Love Story
+Love Voodoo
+Love Voudou
+Love Will Tear Us Apart
+Lyrical Readings
+Mad Life
+Magic
+Make Me Smile (Come Up and See Me)|Make Me Smile|Come Up and See Me (Make Me Smile)
+Making of Danse Macabre
+Mars Meets Venus
+Masque of the Pink Death
+Master Mix
+Master Plan
+Maximum Big Surprise
+Me and My Big Ideas
+Medazzaland
+Mediterranea
+Meet El Beat
+Megamix
+Michael You've Got a Lot to Answer For
+Midnight Sun
+Midnight Walking|Midnight Walking (clip)
+Mighty Joe Moon
+Modern Romantix
+Money On Your Side
+Monster
+More Joy!
+Mr. Big
+Mr. Pessimist
+Murder Story
+Music for Tables
+My Antarctica
+My Demons
+My Family
+My Girls
+My Life
+My Life in the Suicide Ranks
+My Own Way (Night Version) - Remix|My Own Way - Remix
+Mylo Promised U a Remix
+Naked Eye
+Natural
+Needle and the Damage Done|The Needle and the Damage Done
+Neon Cowboys
+Neon Lights
+Neon Lights EPK
+Networker Nation
+New Moon (Dark Phase)|New Moon
+New Star
+New Sunrise
+New Sunshine Morning
+New Warm Skin
+Nick/Simon
+Night Boat|Nightboat|(Waiting of the) Night Boat
+Night Music
+Nite Runner
+No Cure
+No Small Thing
+None of the Above
+Northern Lights
+Nothing Less
+Notoriousaurus Rex
+Nuclear War
+Of Crime and Passion
+Oh Jungleland
+On Evil Beach
+On Set of the Photoshoot
+...once Upon a Time There Was a Band...
+One of Those Days
+Only in Dreams
+Opening
+Other People's Lives
+Our Secrets Are the Same
+Out of Control
+Pablo Picasso
+Paint It Black
+Pale Shelter Bath
+Palomino
+Paper Gods
+Peace, Love and Understanding
+People Like You
+People's Joking
+Perfect Day
+Personal Roadhouse Shout
+Pharaohs
+Pharoahs
+Picasso
+P.L. You|P.L.You
+Planet Roaring
+Planet Zero
+Playing With Uranium
+Pleasantly Disturbed
+Please Be Happy
+Point of No Return
+Poker Face vs Girls on Film
+Pop Trash Movie
+Power
+Premonition
+Pressure Off
+Pressure (Piano)|Pressure
+Pretty Ones
+Promised Me A Miracle
+Proposition
+PSYCHO KILLER|Psycho Killer (lyric video)
+Pullin' a Cloud
+Queen of Compromise
+Quiet Ones
+Radio 2 in Concert at BBC Radio Theatre
+Radio Announcer: Closing Comments
+Raoul and the Kings of Spain|Rauol and the Kings of Spain
+Rave Is the Future vs Shout
+Read My Lips
+Ready to Start
+Real Life
+Real to Real
+Rebel Rebel
+Red Carpet Massacre
+Reel to Real
+Regret No More, John!
+Reincarnation
+Return to Now
+Rhythm of Life|Rhythm of Life (Townhouse jam)
+Richard Skinner
+Riders on the Storm
+Rio, Part 2
+Rio, Part II
+Rio, Part One
+Rio, Part Two
+Rio, Pt. II
+Rivers of Ice
+Rivers of Mercy
+Rockin' in the Free World
+Room
+Rule the World (Everybody)|Rule the World
+Runway Runaway
+Sad Affair
+Safe|Safe (In The Heat Of The Moment)
+Salt in the Rainbow
+Saturday Girl
+Saxophones as Opiates
+Say Goodbye to Mum and Dad
+Scar
+"Scenes From the Big Chair" Documentary
+Schrodinger's Cat
+Sea Song
+Second Alibi
+Secret Location
+Secret October
+Secret Oktober
+Secret Oktober 31st
+Secret World
+Secrets
+See Me Repeat Me
+Seeing Out the Angel
+Sense of Discovery
+Seven
+Seven and the Ragged Tiger
+Shadows and Light
+Shadows on Your Side
+Shake Off the Ghosts
+Shame (Cry Heaven)|Shame
+She Knows
+Shelter
+She's Too Much
+Shoot
+Shotgun
+Shout vs Eric B. Is President
+Shout vs Pjanoo
+Shout vs Six Days
+Showroom Dummies
+Sign o' the Times
+Silent Icy River
+Silent Kiss
+Silva Halo
+Sin of the City
+Sinner or Saint
+Size of Sorrow
+Sketches of Pain
+Skin Dive
+Skin Divers
+Slave Nation
+Sleeping
+Sleeping Girl
+Sloop John B
+So Long Suicide
+So Misled
+Soft Under Foot
+Solstice Kiss
+Some Like It Hot
+Someone
+Someone Else Not Me|Someone Else Not Me (En Español)|Someone Else Not Me (en Francais)
+Someting I Should Know
+Song for the Tribes
+Songs
+Sorry
+Soul Crying Out
+Sound in 70 Cities
+Sound of Thunder
+Soundburst Test
+Soundtrack for Every Heaven
+Space
+Spaceface
+Special View
+Spellbound
+Spirited Away
+Stage Fright
+Stagefright
+Stand by Me
+Standing on the Corner of the Third World|Standing on the Corner of the Third World (Townhouse jam)
+Start of the Breakdown|Start of Breakdown|Start of the Breakdwon
+Starting to Remember
+Stay
+Stay Visible
+Still Breathing
+Stop Dead
+Stranger
+Street Fighting Years|Streetfighting Years
+Street Hassle
+Subway Sex
+Success
+Sugar
+Summer
+Summertime Blues
+Sun City
+Sunset Garage
+Super Lonely Freak
+Superman v Supersoul
+Supernature
+Sweat in Bullet
+Swimming Towards the Sun
+Swords and Knives
+Take a Step Back
+Talk 1
+Talk 2
+Talk 3
+Talk 4
+Taste the Summer
+Teardrop
+Tears For Fears
+Tears of a Guy
+Tears Roll Down
+Tel Aviv
+Tempted
+...thank God It's Not Called Octopussy...
+Thank You
+The Art of Clunie Reid
+The Best of 2004: Pop Dance
+The Big Chair
+The Body Wah
+The Conflict
+The Cross
+The Devil
+The Edge of America
+The Edge of America/Lake Shore Driving
+The Floating World
+The Garden
+The Girl That I Call Home
+The Jeweller, Part 2
+The Kick Inside of Me
+The Knock-Out Mix
+The Krush Brothers LSD
+The Madness of Roland
+The Making of All You Need Is Now
+The Making Of Duran Duran's Red Carpet Massacre
+The Man Who Sold the World
+The Man Who Stole a Leopard
+The Marauders|Marauders
+The Message
+The Next Right Thing
+The Prisoner
+The Seventh Stranger|The Seventh Stranger (As the Lights Go Down)
+The Signal and the Noise
+The Sun Doesn't Shine Forever
+The Tipping Point
+...the Unbearable Lightness of Being-famous...
+The Universe Alone
+The Valley
+The Walls Came Down
+The World Is Yours to Take
+Theme for Great Cities '90
+Theme for Great Cities '91
+Theme for Great Cities '98
+Thirty Frames a Second
+This Earth That You Walk Upon
+This Fear of Gods
+This Funk Stuff Is Kinda Simple
+...this Funkstuff...
+This Is How a Road Gets Made
+This Is It|This Is It (clip)
+This Is Your Land
+This Lost Weekend
+This Time
+Throb
+Tiger Tiger
+Tiger Tiger/Is There Something I Should Know?
+Time for Temptation
+To the Shore
+To Whom It May Concern
+Today I Died Again
+Tomorrow Never Dies
+Tonight
+Tonight United
+Too Bad You're So Beautiful
+Too Close to the Sun
+Too Late for Marlene (Alt Lyrics 1)|Too Late for Marlene|Too Late for Marlene (Alt Lyrics 2)
+Too Late Marlene
+Too Much Television
+Track by Track
+Traffic
+Travel
+Travelling Man
+Tricked Out
+TV vs. Radio
+Twist/Run/Repulsion
+UMF
+Un autre que moi (Someone Else Not Me en français)|Un autre que moi
+Undergoing Treatment
+Underneath the Ice
+Until I Drown
+Utopia
+Valentine Stones
+Veldt
+Velvet Newton
+Venice Drowning
+Vertigo (Do the Demolition)|Vertigo
+Violence of Summer (The Dub (Sounds Of A Powerful Mix))|Violence of Summer (The Dub )
+Virus
+Vision Thing
+Waiting at the End of the World
+Waiting for the Night Boat
+Waiting for the Nightboat
+Walk Between Worlds
+Wall of Love
+Want You More!
+War Babies|War Babies (video)
+War of Attrition
+Warm Leatherette
+Wasteland
+Watch Me Bleed
+Watching the Detectives
+Water Babies
+Waterbabies
+We Are Broken
+We Need You
+Welcome to the Edge (Accustic Rehersal)|Welcome to the Edge|Welcome to the Edge (Electric Rehersal)
+What Are the Chances?
+What Are We Fighting For
+...what You Doing Up There...
+When in Love With a Blind Man
+When Spirits Rise
+When the Saints Go Marching In
+When Two Worlds Collide
+Where Is the Max
+Whiskey in the Jar
+White Hot Day
+Who Do You Think You Are?
+Who Killed Tangerine?
+Who Killed Truth?
+Who You Are
+Wing
+Wino
+Winter Marches On
+Woman
+Women & Ghosts
+Wonderful in Young Life
+Wondertimes
+Working the Steel
+Worth Waiting For
+...would You Like It Like This...?
+X Disco
+Year of the Dragon
+Year of the Knife|Year of the Knife (Overture)
+Yo Bad Azizi
+You Kill Me With Silence
+Your Name in Lights
+Zoom In

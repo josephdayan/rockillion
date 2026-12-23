@@ -1,0 +1,513 @@
+prompt: Name an album by Pixies, Sonic Youth, the Smashing Pumpkins or Weezer.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Weezer|Blue Album|Weezer (Red Album)|Weezer (Green Album)|The Green Album|Weezer (TealAlbum)|Weezer (Black Album)|Weezer (White Album)|Weezer (Gold Album)|Weezer (Coloring Book)
+Daydream Nation
+Gish|Gish Remastered
+Mellon Collie and the Infinite Sadness|Mellon Collie & the Infinite Sadness (Remastered)|Live Infinite Sadness Tour
+Pinkerton
+Surfer Rosa|Surfer Rosa - 2007 Remaster|Surfer Rosa / Come On Pilgrim|Come On Pilgrim... It's Surfer Rosa
+[2]
+Doolittle|Doolittle 25: B-Sides, Peel Sessions And Demos|Doolittle 25|Doolittle - Live at the Hordern Pavilion 16/3/2010
+Siamese Dream|Smashing Pumpkins × Lola James Harper|Siamese Dream Cassette
+Adore|Adore: Demos II
+Zeitgeist
+MACHINA/the machines of God
+Bossanova|Bossanova / Trompe Le Monde|Bossanova / Trompe Le Monde (live)
+Confusion Is Sex
+Goo
+Machina II/the friends and enemies of modern music
+Make Believe
+Maladroit
+Oceania|Oceania: Live in NYC
+[3]
+Raditude
+Sister
+EVOL
+Trompe le Monde|Tromope Le Monde
+A Thousand Leaves
+Monuments to an Elegy
+Washing Machine
+Bad Moon Rising
+Everything Will Be Alright in the End
+Hurley
+Murray Street
+NYC Ghosts & Flowers
+Come On Pilgrim
+Dirty
+Experimental Jet Set, Trash and No Star
+Indie Cindy
+Rather Ripped
+Sonic Nurse
+The Eternal
+Pacific Daydream
+Sonic Youth
+Death to False Metal
+Greatest Hits|Rotten Apples: Greatest Hits
+SHINY AND OH SO BRIGHT, VOL. 1 / LP: NO PAST. NO FUTURE. NO SUN.|SHINY AND OH SO BRIGHT, VOL. 1
+The Aeroplane Flies High|The Aeroplane Flies High Sampler|Aeroplane Flies High
+Head Carrier
+OK Human
+Aghori Mhori Mei
+Beneath the Eyrie
+Death to the Pixies|Death To The Pixies (Live CD Two Of Two)|Death to the Pixies: Live!
+[5]
+Pisces Iscariot|Pisces Iscariot - Remastered
+[4]
+05 30 August: Manchester, England|05 30 August
+07 July: Milwaukee, WI|07 July
+09-10 July: Toronto & Montreal|09-10 July
+100% Rebel
+100% Sonic Youth
+1192
+12/13/88 CBGB, New York, NY|Live At CBGB's 1988
+14 Tracks: The Other Side of Sonic Youth|14 Tracks
+1997
+23 August: Dublin, Ireland|23 August
+27 August: Leeds, England|27 August
+3 Songs O' Rarities
+4 Tunna Brix
+5 Album Set
+A Kiss of This
+A la Mode, Volume 1|A la Mode
+Absolute Zeros
+Accoustic Series
+Acoustic Daze
+Acoustic live on DC101
+Acousticollie & The Infinite Outtakes
+Adoration
+Adore Demos
+Adore Live|Adore Live (Soniclovenoize Compilation)
+Album 5 Demos
+Aliens
+All Hallows Remixes
+All Over the World
+American Gothic
+American Holiday
+Another 17 Seconds
+Arcane Night Music
+Atomic Energy
+ATUM: A Rock Opera in Three Acts|ATUM - Act I & II|ATUM: Act I
+Automatic
+Ava Adore
+B-Sides
+B-Sides And Demos
+B-Sides Collection
+B-Sides From Siamese Dream
+B-Sides Tape
+Battery Park, NYC: July 4th 2008|Battery Park, NYC
+BBC In Concert: Live at Manchester Academy|BBC In Concert
+BBC Recordings / Undone - The Sweater Song|BBC Recordings|BBC Recordings / Undone - The Sweater Song (Third Practice)
+BBC Sessions
+Be My Sister in Death
+Be My Whore
+Beautiful as the Sun
+Beautiful People
+Beneath the Eyrie Demos, Pt. 1|Beneath the Eyrie Demos|Beneath the Eyrie Demos, Pt. 2
+Benefit With Beautiful People
+Billy Corgan Interview (February 2000): Machina / The Machines of God|Billy Corgan Interview (February 2000)
+Billy's Gravity Demos I
+Black Hunter|Mr. Grieves' Bone Machine|Cabaret Metro Chicago '89
+Black Sessions|The Black Sessions
+Black Sunshine + White Crosses Bonus EP
+Blissed EP
+Blue / Green / Red|Blue
+Boys at Play
+Broadcast Collection 1989-1995
+Bruised Angel Wings
+Bullet With Butterfly Wings|Bullet With Butterfly Wings (live)
+Buried Alive|Buried Alive (live)
+Butterfly Wings
+California Nightmare
+Candle|Candle (edit)
+Celebrating *20* Years of Sadness
+Cessations of Grandeur
+Cherub Rock|Cherub Rock (live)
+Chicago Tapes and Unreleased Demos
+Children of Gotham
+Christmas With Weezer
+Cinnamon Girl|Cinnamon Girl (live)
+Classic Rock Songwriter Spotlight Series
+Coachella '04 EP
+Come On Pilgrim...It's Surfer Rosa Live in London
+Complete 'B' Sides
+Covers
+CYR
+CYR 7″ Singles Box Set
+David Mead Compilation
+Dawn
+Day for Night 2014 Demos
+Daydream Kisses
+Daydream Sessions 1989
+Daydream Transmission '89
+Death to Our Friends
+Death Valley '69
+Deliverance at Hand!
+Despite All Our Rage, We're Just Like Rats in a Cage
+Diamond Seas
+Diptych
+Dirty Boots
+Disarm|Disarm (live)
+Disarm the Pumpkins
+Disconnect
+Do the Riot Thing
+Doggerel
+Doolittle Demos
+Double Door
+Dream
+Drown
+Dusk
+Dusty Gems and Raw Nuggets
+Early 1989 Demos
+Earphoria
+Earphoria 2
+Easter
+Ecce Homo
+Eighty Nine
+EJST&NS Early Rough Mixes
+Electronic Overload
+En concierto en México
+Enter Adore
+EP1
+EP2
+EP3
+Europe 1992
+Europe 1994
+Everything Is Fine|Boston Bound 1987 (live)
+Exit Under Burning Skies
+Fallin' Out Of Sleep
+Festive
+Fishing Blue
+Five Night Stand
+Flip Sides & Acoustic Cuts
+FM Broadcasts
+Forgotten Songs
+Freedom
+From the Mixing Desk
+From the Vault
+Geek|Geek (live)
+Geek U.S.A.: Smashing Pumpkins Recordings|Geek U.S.A.
+Gigantic
+Gish Basement Tape
+Gish Rough Mix
+Glass and the Machines of God|Glass and the Machines of God (Matt Walker remixes)
+God of Innocence
+Goo Demos
+Greatest Hits 2000
+Halloween Party
+Halloween Tools
+Happiness Is a Warm Gun...
+Happy Hour|Happy Hour (The Remixes)
+"Hey" - Live Pixies 2004-2005|"Hey"
+Hikari Express
+Hits Are for Squares
+Hold That Tiger
+Hot Lolla!
+If All Goes Wrong
+In Concert - 581|In Concert
+In/Out/In
+In the Belly of the Beast
+In the Fishtank
+In the Zone
+Inside the Dream Machine
+Intimate & Interactive
+iTunes Live from SoHo
+Jaap Edenhall
+John Peel Sessions 1988-1991
+Judas Ø
+Just Like Old Friends|Just Like Old Friends (The Acoustic Album)
+Kali Yug Express EP
+Kick Start 96
+Kill Yr. Idols
+Knock on Wood
+Late 1988: Schwa Productions, Chicago|Late 1988
+Leaked Netphoria Demos
+Listen!
+Live
+Live at All Tomorrows Parties 2000
+Live at Brixton Academy 1992
+Live at Budokan
+Live At Fuji-Rock '04 - 07.30.04|Live At Fuji-Rock '04
+Live at Kawasaki 2.24.92
+Live at Reading '95
+Live at the Commodore Ballroom
+Live at the Continental Club
+Live at the Paradise in Boston
+Live at the Viper Room 1.15.98
+Live at the Wireless
+Live at WZRD-FM Studios 16 Mar 89
+Live Bercy
+Live Divine
+Live From Disco Rodeo, Raleigh, NC. June 12th, 2005
+Live From Music Midtown, Atlanta, GA. June 11th, 2005
+Live from Red Rocks Amphitheatre, Denver, CO. June 5th, 2005
+Live From Roseland Theater, Portland, OR. May 26th, 2005
+Live From the Fallout Shelter|The Fallout Shelter
+Live From the Gorge Amphitheatre, George, WA. May 28th, 2005|2005-05-28: George, WA, USA
+Live From Wiltern LG Theatre, Los Angeles, CA. June 2nd, 2005
+Live in Akron, OH: 11.21.04|Live in Akron, OH
+Live in Atlanta 1998
+Live In Atlantic City, New Jersey
+Live in Austin 1995
+Live in Boise, ID - 04.25.2004|Live in Boise, ID
+Live in Bremen 1991
+Live in Brixton
+Live in Brooklyn 2011
+Live in Camden, New Jersey
+Live in Chicago 23.10.95
+Live in Chile 1998
+Live in Copenhagen 2000
+Live in Council Bluffs, Iowa
+Live in Dallas 2006
+Live in D.C., December 7th 2004
+Live in D.C., December 8th 2004
+Live in Del Mar, California
+Live in Denver 1986
+Live in Detroit, MI: 11.22.04|Live in Detroit, MI
+Live in Europe 1992
+Live in Germany
+Live in Hamburg
+Live in Heaven 1989
+Live in Hull, PQ - 11.28.04|Live in Hull, PQ
+Live in Irvine, California 9/17/09
+Live in Kansas City, Missouri
+Live in Kyiv, Ukraine 1989
+Live in Las Vegas, Nevada
+Live in Los Angeles, California
+Live in Milwaukee, Wisconsin
+Live in Montreal, PQ: 11.26.04|Live in Montreal, PQ
+Live in Moscow
+Live in New York, New York
+Live in Philadelphia 2001
+Live in Roseland Theatre
+Live in Saint Paul, MN: 11.11.04|Live in Saint Paul, MN 11 Nov 2004 Disc 2|Live in Saint Paul, MN
+Live in Seattle, Washington
+Live in Torino 1987
+Live in Toronto, ON: 11.25.04|Live in Toronto, ON
+Live in Yugoslavia 1985/1987
+Live on the Weezer Cruise
+Live Radio Broadcast
+Live - Unlicensed
+Live Venlo, Holland 12.27.83
+London by Day
+Lost Tracks: Single B-Sides and Non-Album Tracks|Lost Tracks
+Lull
+Machina Acoustic Demos
+Machina: Aranea Alba Editio|Machina
+Machina II: The Final Album / Friends and Enemies of Modern Music|Machina II
+Made in USA
+Maladroit & B Sides
+Maladroit Demos & Mixes
+Man of Light
+Mashed Potatoes
+Master=Dik
+May We Have a Record Contract, Please
+Mayonaise Dream
+MCIS Demos I|The Mellon Collie Demos
+MCIS Demos II
+MCIS Demos III: Demos for D'arcy|MCIS Demos III
+MCIS Rough Mix
+Mellon Collie at the Max
+Mellon Collie Disc Three
+Mellow, Jolly and the Infinite Madness
+Melodies
+Melon-Collie and the Infinite Ga Ga Goo Goo
+Millennium Hits
+Minotaur
+Mix Tape #1
+Mix Tape #2
+Mix Tape #3
+Mix Tape #4
+Mix Tape #5
+Mix Tape #6
+Mix Tape #7
+Mix Tape #8
+Mix Tape #9
+Moo
+Moon
+Moon & Smashing Pumpkins Demo Upgrades, DAT Tape #2
+My Name Is Weezer
+Next Of 'Kins
+Non Album Tracks
+Not Plugged In
+Nothing Ever Changes
+NPA
+Off Their Rawkers
+Off Their Rawkers II|Off Their Rawkers II (The Covers)
+Once In A Lifetime|Once In A Lifetime (Today And Never Again)
+Opposite Sides of the Same Good Ol' Fence
+Past and Present
+Peel Sessions
+Perfect in Houston
+Perspectives Musicales: Live at Cat's Cradle 2000|Perspectives Musicales
+Pixies|Live at The Town & Country Club 1988
+Pixies 05: 08 June: Cleveland OH: Special Performance|Live From Rock & Roll Hall of Fame, Cleveland, OH. June 8th, 2005|Pixies 05
+Pixies at the BBC
+Pixies Live
+Pixies Live EP
+Plænen Tivoli
+Planet of Sound
+Pluggelectric
+Plume
+Previeu 1
+Prime Cuts
+Pumpkin Seeds
+Quick Quantum
+Quiet and Other Songs
+Radio Love Transmission
+Radio Sessions 1986-1992
+Raditude ...Happy Record Store Day!
+Rafaelselection
+Rare Pixies
+Rarities 1
+Rarities 2
+Rarities 3
+Rarities and B-Sides|B-Sides and Rarities, Volume 1|B-Sides and Rarities
+Rarities & Live Sessions
+Rarities, Volume 1|Rarities
+Rawk
+Ready To Rock !
+Redrum
+Reel Time Sessions
+Reel Time Studios Sessions|Reel Time Studios Sessions (Fall '89)|Reel Time Studios Sessions (Summer '89)
+Retrospective
+Return of the Fat Man
+Rhinoceros Daydreams
+Rhinocerous
+Riot In Melbourne
+Rock the Riviera
+Rocket|Rocket (live)
+ROCKNIGHT
+Rough Diamonds: Studio Sessions 1987-1991|Rough Diamonds
+Sacred & Profane Tour|Sacred & Profane Tour (Soundboard Sampler)
+Screaming Fields of Sonic Love
+Secret Destroyers
+Sell Out 2004 Reunion Tour
+Sell Out 2004 Reunion Tour Radio Sampler
+Sequence IV
+Setpember 23, 1991 - Axis Nightclub|Setpember 23, 1991|Setpember 23, 1991 - Axis Nightclub (WFNX Birthday Bash)
+Shhhh!
+Shine
+Shiva
+Short Back and B Sides
+Siamese Sampler
+Silver Session: For Jason Knuth|Silver Session
+Six Hits
+Slaphead's Revenge
+Smart Bar • Chicago 1985
+Smashing Covers
+Smashing Pumpkins|The Smashing Pumpkins|Early 1989: Schwa Productions
+Smashing Pumpkins Live at Ice Palace on 1996-11-15
+Smashing the Puppets
+Sonic Death: Sonic Youth Live|Sonic Death
+Sonic Friday
+Sonic Life
+Sonic Youth Essentials
+Sounds of Turnips
+SP on the Radio 1988-89 / Starchildren Live 8.18.90|SP on the Radio 1988-89
+Space Boys: Live 1993 U.S.A.|Space Boys
+Spaceboy
+Spinhead Sessions • 1986
+Splitting the Atom
+Spotify Sessions
+SPRC Downloads
+Starlight
+Still Becoming Apart
+Sugar Baby
+Summer Songs of 2000
+Sunset Daydream
+Sunshine of Your Love
+Super Pumpkins
+SYR 1: Anagrama|SYR 1
+SYR 2: Slaapkamers met slagroom|SYR 2
+SYR 3: Invito al ĉielo|SYR 3
+SYR 4: Goodbye 20th Century|SYR 4
+SYR 6: Koncertas Stan Brakhage Prisiminimui|SYR 6
+SYR 7: J'accuse Ted Hughes|SYR 7
+SYR 8: Andre sider af Sonic Youth|SYR 8
+SYR 9: Simon Werner a disparu|SYR 9
+SZNZ: Spring|SZNZ|SZNZ: Autumn
+Take My hand|Take My hand (Live 1988)
+Take Out the Trash
+Teargarden by Kaleidyscope, Vol. I: Songs for a Sailor|Teargarden by Kaleidyscope|Teargarden by Kaleidyscope, Vol. II: The Solstice Bare
+The 1998 European Premiere
+The 30th Anniversary of Weezer / Spotify Anniversaries LIVE|The 30th Anniversary of Weezer
+The Age of Innocence
+The B-Side File|The B-Side File 2nd Edition|The B-Side File 3rd Edition
+The Berlin Bullet|Berlin Bullet
+The Boston Broadcast 1987: Live at Emerson College January '87|The Boston Broadcast 1987
+The City of Hate
+The Covers & Rare Stuff, Vol. 1|The Covers & Rare Stuff
+The Cutting Edge
+The Destroyed Room: B-Sides and Rarities|The Destroyed Room
+The Everlasting Gaze - Waiting|The Everlasting Gaze
+The Flexi E.P.
+The Friends and Enemies of Modern Music
+The Good Life
+The Greatest Day
+The Ignoffo Tape
+The Kitchen Tapes
+The Lion and the Witch
+The Mother of All Unplugged Collections
+The Night the Zombies Came
+The Original Demo Tapes
+The Original F.E.M.M Tape
+The Rare Stuff, Vol. 2|The Rare Stuff
+The Rubano Tapes, Vol. 1|The Rubano Tapes|The Rubano Tapes, Vol. 2
+The Sad Punk
+The Smashing Pumpkins 1991-1998
+The Smashing Pumpkins Live
+The Smashing Pumpkins Radio
+The "SP" & "Moon" Demo Tapes
+The World Is a Vampire
+There Is No God
+There It Goes|There It Goes (live)
+Thru the Eyes of Ruby|Thru the Eyes of Ruby (live)
+Thru the Eyes of the Moon
+Timeless Stars
+Transatlantic
+Transmission
+Transmissions
+Tribute to BÖC
+Tribute to Nirvana and Rare
+Troubadour Superstars!
+True Power. True Faith.
+Tune In, Turn On, Rawk Out
+Turn It Up! Turn It Up!
+Turpentine Kisses
+TV Appearances 1993-2005
+TV Shit
+Twilight
+Ultimate Rarities Box Set
+Ultra Hits
+Ultra Rare Trax|Ultra Rare Trax Vol. 2
+Unbereable
+Under the Covers
+Unite & Slam Against The System
+Unplugged|Unplugged: 100% Pure Acoustic Performances
+Untitled
+Untitled 5th Album
+Vamos
+Van Weezer
+Vast Oceans
+Velouria Live
+Versions
+Video Capture Device: Treasures From the Vault 1991-2002|Video Capture Device
+Vieuphoria
+Virgins
+Waiting for the Past
+Walls Have Ears
+Wanna Go for a Ride?
+Wave of Mutilation: Best of Pixies|Wave of Mutilation|Wave of Mutilation: Best of Pixies (audio extracts)
+We Are From Another Planet
+We Can Work It Out
+Whatever
+Who Ate All the Cracklin' Oat Bran!?!
+Whores Moaning: Oz '93 Tour Edition|Whores Moaning
+Winter Weezerland
+World Trade Center Benefit 2001
+Zero Gravity
+Zero Vol. 1|Zero|Zero Vol. 1 (live)

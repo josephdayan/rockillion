@@ -1,0 +1,55 @@
+prompt: Name a past or present member of My Chemical Romance, Fall Out Boy, Paramore or Panic! at the Disco.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Hayley Williams|Hayley Nichole Williams|Haley Williams|Hayley Williams of Paramore
+Gerard Way|Gerard Arthur Way
+Brendon Urie|Brendon Boyd Urie
+Frank Iero|Frnkiero and the Cellabration|frnkiero andthe cellabration.|Frank Anthony Iero Jr.|Frank Iero and the Cellabration
+Pete Wentz|Peter Wentz|Peter Lewis Kingston Wentz III
+Patrick Stump|Patrick Stumph|Patrick Martin Stumph|Patrick Vaughn Stump
+Ray Toro|Raymond Toro
+[2]
+Mikey Way|Michael James Way
+Ryan Ross|George Ryan Ross III
+Bob Bryar|Robert Nathaniel Cory Bryar
+Andy Hurley|Andrew John Hurley
+Joe Trohman|Joseph Mark Trohman
+Dallon Weekes
+Jon Walker
+Spencer Smith|Spencer James Smith
+Jeremy Davis|Jeremiah Clayton Davis
+Taylor York|Taylor Benjamin York
+Zac Farro|Zachary Wayne Farro
+[3]
+Josh Farro|Joshua Neil Farro
+James Dewees|James Matthew Dewees|Common Denominator|Fluxuation
+Brent Wilson|Brent Matthew Wilson II
+Ian Crawford
+Josh Freese
+Pete Parada
+Aaron Gillespie|Aaron Roderick Gillespie
+Jon Howard
+Clarice Jensen
+Hunter Lamb
+Jason Bynum
+John Hembree
+Mike Pareskuwicz
+T.J. Kunasch
+Justin York|Justin Michael York
+Nicole Row
+Jamie Muhoberac|Jamie Muhuberac|Jamie Muhohberac|Jamie Muhaberac|Benjamin Edward Muhoberac
+Jarrod Alexander
+Brian Robert Jones
+Hayden Scott
+Jason Pierce
+Joey Howard|Joseph "Joey" Howard|Joseph Quinn Howard
+[5]
+Matt Pelissier
+[4]
+Kenneth Harris
+Mike Pedicone|Michael Pedicone
+Miles McPherson
+Tucker Rule|Thomas Tucker Rule

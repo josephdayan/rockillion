@@ -1,0 +1,363 @@
+prompt: Name an album by Lou Reed, Iggy Pop, the Velvet Underground or the Stooges.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+The Velvet Underground & Nico|Femme Fatale
+White Light/White Heat
+Lulu
+Transformer
+The Velvet Underground|The Velvet Underground: A Documentary Film by Todd Haynes|Velvet Underground
+Loaded
+[2]
+Lust for Life|Lust for Live|Lust for Life / The Idiot
+The Stooges|The Stooges / Fun House
+Fun House
+The Idiot
+Berlin|Berlin: Live at St Ann's Warehouse
+Lou Reed|Lou Reed / Transformer
+Songs for Drella
+New Values
+The Weirdness
+New York
+Party
+Soldier
+[3]
+Kill City|Kill City / I'm Sick Of You|I'm Sick of You! / Kill City
+Magic and Loss
+Naughty Little Doggie
+New Sensations
+Post Pop Depression|Post Pop Depression: Live at the Royal Albert Hall
+Skull Ring|Skull Ring EP
+Zombie Birdhouse
+American Caesar
+Avenue B
+Blah-Blah-Blah
+Growing Up in Public
+Instinct
+Legendary Hearts
+Sally Can't Dance
+Street Hassle
+The Bells
+The Raven
+Brick by Brick
+Coney Island Baby
+Ecstasy
+Rock and Roll Heart
+The Blue Mask
+Beat 'Em Up
+Mistrial
+Live at Max's Kansas City
+Set the Twilight Reeling
+Rock n Roll Animal
+Every Loser
+VU
+1969: Velvet Underground Live With Lou Reed|1969: Velvet Underground Live With Lou Reed, Volume 1|1969|1969: Velvet Underground Live With Lou Reed, Volume 2
+[5]
+Squeeze
+[4]
+1970 Fall and Winter: Acoustic Demos|1970 Fall and Winter
+1970: The Complete Funhouse Sessions|1970
+1985: Street Shuffle on 84th Street but No Sensations|1985
+1988: Live at the Ritz, NY, USA|1988
+1992: New York Stories|1992
+1994: A True Rock 'n Roller|1994
+A day in the Garden
+A Fire of Life
+A Life in Music
+A Million in Prizes: The Anthology|A Million in Prizes
+A Retrospective
+A Thousand Lights
+A Vicious Man in Philadelphia Music Centre 1986
+A Walk With the Velvet Underground
+A Young Person's Guide to Velvet Underground
+A Zombie on Stage|A Zombie on Stage (Live 1982)
+Acoustics KO
+All Time Best
+All Tomorrow's Dance Parties
+All Tomorrow's Parties|All Tomorrow's Parties (Remembering The Velvet Underground)
+All Too Much|All Too Much (Cleveland '84 WMMS broadcast)
+American Poet
+Andy Warhol
+Andy Warhol's Velvet Underground featuring Nico
+Animal Serenade
+Another View
+Anthology Box - The Stooges & Beyond|Anthology Box
+Après
+ARTE Concert Festival 2019
+Artist Collection
+At the Andy Warhol Museum
+Audio Violence '89: The Legendary Boston Broadcast|Audio Violence '89
+Back Again
+Banging on My Drums
+Beat My Brain
+Beauty and Rust
+Berlin Acetate: Morgan Studios|Berlin Acetate|Berlin Acetate: Morgan Studios (June 22th - July 17th 1973)
+Between Thought and Expression: The Lou Reed Anthology|Between Thought and Expression
+Bookies Club 870
+Bootleg Series, Volume 1: The Quine Tapes|Bootleg Series
+Boston Tea Party
+Boston Tea Party 1969
+Boston Tea Party, Jan. 10, 1969
+Bottom Line 1977
+Buona Fuckin' Sera - Live in Sardinia, July 31 2002|Buona Fuckin' Sera
+California Hitch-Hike
+Caught Between the Twisted Stars
+Century Sessions: Best Of|Century Sessions
+Chelsea Girls
+Chronicles
+City Lights|City Lights (Classic Performances by Lou Reed)
+Claim to Fame: Lou Reed|Claim to Fame
+Classic Iggy Pop
+Classic Rock Masters
+Classic Velvet Underground
+Coffeebreak Concert, Agora 1984
+Cold Metal
+Collected
+Collection|Collection (Australian Tour Edition)|The Collection
+Collections
+Collector's Dream
+Compact Hits
+Cry for Me|Cry for Me (live)
+Dealing on the Boulevard
+Deep Cuts
+Different Times: Lou Reed in the 70s|Different Times
+Dispatches From the Dream Factory
+Down for You Is Up
+Dust to Dust|Dust to Dust (live 1992)
+Elisabethsaal
+Essential
+Essential Lou Reed
+Etc.
+Etiqueta Negra de Lugo
+Even More Vengeance
+Evil Mothers|Evil Mothers (Rare Velvets)
+Extended Play
+Festival Hall, Melbourne, Australia 4/21/2019
+Final V.U.: 1971-1973|Final V.U.
+Foggy Notion
+Free
+From the Front Row... Live!|From the Front Row
+Frustrate and Antagonize
+Gee Whiz, 1958-1964
+Ghetto Ghosts|Ghetto Ghosts (the 1978 Cleveland Music Hall broadcast)
+Gimme Danger|Gimme Danger (music from the motion picture)
+Gimme Some Skin|Gimme Some Skin - The 7″ Collection
+Gold
+Greatest Hits
+Greatest Hits Live
+Greatest Hits: NYC Man
+Greatest Hits: Steel Box Collection
+Have Some Fun: Live at Ungano's|Have Some Fun
+Heavy Liquid
+Heroin Hates You
+Hidden Thoughts & Expression
+High on You
+Highlights From the Fun House Sessions
+Hippodrome Paris 77
+Historia de la Música rock - 38|Historia de la Música rock|Historia de la música rock - 27
+Hits
+Hudson River Wind Meditations
+I Got a Right
+I Never Said It Was Nice, Orpheum Theater, Boston MA '76
+I Used to Be a Stooge, but Now I'm a Real Wild Child
+I Wanna Be Your Dog
+Icon
+Iggy 1977
+Iggy Pop Live: Search & Destroy|Iggy Pop Live
+Iggy Pop : Titres rares, Live, Démos|Iggy Pop
+I'm Set Free: The Velvet Underground Recordings|I'm Set Free
+I'm So Free: The 1971 RCA Demos|I'm So Free
+IV
+Jesus Loves The Stooges
+Keswick Theater
+King Biscuit Flower Hour: Iggy Pop|King Biscuit Flower Hour
+Kiss My Blood|Kiss My Blood: Live at the Olympia - Paris France - 1991
+La Cave 1968|La Cave 1968 (Problems in Urban Living)
+Le Bataclan '72|Live @ Bataclan 1972
+Leave Me Alone
+Leaves of Grass
+Legendary
+Les génies du Rock: Live|Les génies du Rock
+Live|Live (The Paramount Theatre, Denver Colorado 1989)
+Live 1971 & Early Live Rarities
+Live 1989
+Live at Alice Tully Hall|Live at Alice Tully Hall (January 27, 1973 - 2nd show)
+Live at End Cole Ave
+Live at End of Cole Avenue in Dallas, TX, 28th October 1969
+Live at Goose Lake: August 8th, 1970|Live at Goose Lake
+Live at Second Fret, Philadelphia, May 9, 1970
+Live at the Boston Tea Party, December 12th 1968
+Live at the Channel, Boston M.A. 1988
+Live at the Crowbar
+Live at the End of Cole Ave. - The First Night|Live at the End of Cole Ave.|Live at the End of Cole Ave. - The Second Night
+Live at the Gymnasium
+Live at the Knitting Factory
+Live at the Mann Music Center
+Live at the Old Waldorf
+Live at the Roxy Theatre in Los Angeles - December 1st, 1976|Live at the Roxy Theatre in Los Angeles
+Live at the Whiskey-A-Go-Go
+Live in Cleveland 1984
+Live in Italy
+Live in Los Angeles 1976
+Live in NYC
+Live in Paris
+Live MCMXCIII
+Live on Air Tonight
+Live Performances: 1972 & 1974|Live Performances
+Live Stockholm 1974
+Live: Take No Prisoners
+Live USA
+Livin' on the Edge of the Night
+Lollapalooza Live
+London Session 1972
+Look Out The Window|Look Out The Window (Live Denver '89)
+Lou Reed FM Broadcast Germany April 2000
+Lou Reed Live
+Lou Reed Velvet Underground Live 1969/1972
+Lou Reed's Berlin: A Film By Julian Schnabel|Lou Reed's Berlin
+March 13th 1969 The Boston Tea Party
+Max's Kansas City July 30th
+Méér dan het beste van 1972-1986
+Metal Machine Music
+Metalhead
+Milestones
+Millennium Edition
+Montreux Jazz Festival 2023
+Morgan Sound Studios: Ypsilanti Michigan March 1973|Morgan Sound Studios
+New York in LA 1989
+Night of Destruction
+Night of the Iguana
+Nightclubbing in Paris
+Nightclubbing: San Diego 1978|Nightclubbing
+Nights of the Iguana
+No Fun
+Nude & Rude: The Best of Iggy Pop|Nude & Rude
+Nuggets
+NYC Man: The Collection|NYC Man
+Older Than Yesterday
+Original Album Classics
+Original Album Series
+Out of the Underground
+Out on the Edge
+Out on the Streets Again
+Peel Slowly and See
+Perfect Day|Perfect Day: The Best of Lou Reed
+Perfect Night: Live in London|Perfect Night
+Platinum & Gold Collection
+Playlist Plus
+Playlist: The Best of the Stooges|Playlist|Playlist: The Very Best of Lou Reed
+Pop Classics
+Pop Goes Bowie|Pop Goes Bowie (The Dave Cash Collection)
+Pop Music|The Best of Iggy Pop|The Best Of
+Pop Songs
+Pop Story
+Power and Freedom
+Praise Ye the Lord
+Préliminaires
+Psychophonic Medicine|Psychophonic Medicine (The Unreleased Tracks)
+Rare Trax
+Raw Mixes, Vol. 2|Raw Mixes|Raw Mixes, Vol. 2 (1970)
+Raw Power '91
+Real Good Time
+Real Wild Child|Real Wild Child (Wild One)
+Real Wild Old Man
+Retro: Best of Lou Reed|Retro
+Reunion At Coachella 2003-04-27
+Rhino Hi-Five: The Stooges|Rhino Hi-Five
+Roadkill Rising... The Bootleg Collection: 1977-2009|Roadkill Rising
+Rock and Roll: An Introduction to The Velvet Underground|An Introduction to the Velvet Underground|Rock and Roll
+Rock and Roll Diary 1967-1980
+Rock Hard
+Rock Legends
+Scepter Studios Sessions|Unripened
+Search and Destroy - Raw Mixes, Vol. 3|Search and Destroy
+Searchin' for My Mainline
+Selections from The Velvet Underground: Peel Slowly and See|Selections from The Velvet Underground
+Sessions at West 54th Street
+Shootin' You Up: Stockholm '74|Shootin' You Up
+Shot Myself Up
+Singles 1966-69
+Small Club in N.Y.C.
+Something Different
+Stand Up Straight: Cleveland '84|Stand Up Straight
+Still Alright
+Streets of Berlin
+Super Stars Best Collection
+Sweet Jane
+Sweet Sister Ray
+Take a Trip
+That's the Story of My Life
+The A&M Recordings
+...The Beat of the Living Dead... Live in Europe 1993|...The Beat of the Living Dead
+The Bedroom Tape
+The Best of Lou Reed
+The Best of Lou Reed & The Velvet Underground
+The Best of Velvet Underground|The Best of The Velvet Underground: Words and Music of Lou Reed
+The Best of Yesteryear
+The Boston Strangler|The Boston Strangler (New England broadcast 1976)
+The Boston Tea Party 1968
+The Bowie Years|The Bowie Years: Edits + Out-Takes|The Bowie Years: Live in '77
+The Brave
+The Complete Matrix Tapes
+The Definitive Collection
+The Great Banana
+The Heritage Collection
+The Inevitable World of The Velvet Underground
+The Legendary Guitar Amp Tapes
+The Lost Live Tapes 1969
+The Magnificent Two, Live Radio Broadcast 1977
+The Many Faces of Iggy Pop
+The Masters
+The Phantom of Rock & Roll
+The Pickwick Years
+The Playhouse 1993 SBD
+The Psychopath's Rolling Stones: Rarities 66-93|The Psychopath's Rolling Stones
+The Raw Trax
+The RCA & Arista Album Collection
+The Sire Years: The Complete Albums Box|The Sire Years|The Sire Years: The Solo Collection
+The Story of Iggy Pop
+The Studio Album Collection: 1989-2000|The Studio Album Collection
+The Verve/MGM Albums
+The Very Best of Iggy Pop
+The Very Best of Lou Reed
+The Very Best of The Velvet Underground
+The Wild Side
+The Wild Side of the Street
+Theatre of Cruelty
+Thinking of Another Place
+Till the End of the Night
+Tough Guys Do Dance
+Transmission Impossible
+Tuff Baby
+Turning Time Around: Lou Reed Recordings|Turning Time Around
+TV Eye 1977 Live
+Ultimate Mono & Acetates
+Ultimate Stereo Album
+Ultra Rare Trax, Volume 1|Ultra Rare Trax|Ultra Rare Trax, Volume 2
+Ultrasonic Recording Studio, New York 1972
+Velvet 1993
+Velvet Redux: Live MCMXCIII|Velvet Redux
+Vulgar Absurdity
+Waiting for Lou
+Waiting for the Man
+Wake Up Suckers!!!
+Walk on the Wild Side & Other Hits
+Walk on the Wild Side: The Best of Lou Reed|Walk on the Wild Side|Walk on the Wild Side: Live in New York 1972
+Waltzing Matilda|Waltzing Matilda (Love Has Gone Away)
+Waves Club, Chicago, October 1st, 1980|Waves Club, Chicago, October 1st, 1980 (Remastered, Live On Broadcasting)
+We Are Not Talking About Commercial Shit
+What Ever Happened to Dick & Steve?
+What Goes On
+When Midnight Comes Around
+When Your Heart Is Made Out of Ice
+Where the Faces Shine - Volume 2|Where the Faces Shine|Where the Faces Shine, Volume 1
+White Light/White Heat + The Velvet Underground & Nico
+Why Can't I Be Good / Faraway, So Close! / Chaos|Why Can't I Be Good
+Wild America
+Wild Animal|Jesus, This Is Iggy|Sister Midnight
+Wild Child
+Wild Side Radio Broadcasts|Wild Side Radio Broadcasts (live)
+Words & Music, May 1965
+You Don't Want My Name... You Want My Action|You Don't Want My Name

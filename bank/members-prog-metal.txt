@@ -1,0 +1,33 @@
+prompt: Name a past or present member of Dream Theater, Rush or Tool.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+John Petrucci|John Peter Petrucci
+Mike Portnoy|Michael Stephen Portnoy
+Maynard James Keenan|Maynard Keenan
+James LaBrie|Kevin James LaBrie
+Neil Peart|Cornelius Ellwood Peart|Neal Pert|Neil Elwood Peart
+John Myung
+Geddy Lee|Gary Lee Weinrib|WEINRIB GEDDY LEE
+[2]
+Jordan Rudess|Jordan Charles Rudes|Jordan Rudes
+Mike Mangini
+Alex Lifeson|Aleksandar Živojinović|Lerxst|Alex Zivojinovich|Victor
+Danny Carey|Daniel Edwin Carey
+Derek Sherinian|Derek Sherinan|Derek G. Sherinian|Derrick Sherinian
+Justin Chancellor
+Adam Jones|Adam Thomas Jones
+Kevin Moore|Kevin F. Moore
+Charlie Dominici|Charles Dominici
+Paul D'Amour
+Chris Collins
+[3]
+Jeff Jones|Jeffrey Robin Jones
+Steve Stone|Stephan Erickson|Stephen Michael Stone
+Anika Nilles
+Loren Gold
+[5]
+John Rutsey
+[4]

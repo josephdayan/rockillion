@@ -1,0 +1,370 @@
+prompt: Name a song by Kings of Leon or the Black Keys.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Sex on Fire
+Lonely Boy
+Molly's Chambers|Molly's Chamber
+Howlin' for You|Howlin' for You (Prins Thomas Diskomiks)
+Tighten Up
+Use Somebody|Use Somebody (Chew Fu fest fix)
+Gold on the Ceiling
+Pyro
+[2]
+The Bucket|Bucket
+On Call
+Radioactive
+Fans
+Four Kicks|Four Kicks (Uncensored Director's Cut)
+Set You Free|Set You Free (partial)
+Your Touch
+Thickfreakness|Thick Freakness|Thickfreekness
+Hard Row
+I Got Mine
+No Trust
+Notion
+Next Girl
+Busted
+Crawl
+The Breaks|Breaks
+Have Love Will Travel
+Strange Times
+Charmer
+Everlasting Light
+10 A.M. Automatic|10AM Automatic
+Black Thumbnail
+Everywhere I Go
+I'll Be Your Man
+[3]
+Little Black Submarines
+Stack Shot Billy
+The Moan|The Moon
+Girl Is on My Mind|Girl in on My Mind|The Girl Is on My Mind
+Back Down South
+King of the Rodeo|Kings of the Rodeo
+Dead and Gone
+Knocked Up
+Money Maker
+No Fun
+Closer
+Heavy Soul
+She's Long Gone
+Them Eyes
+Just Got to Be
+Grown So Ugly
+My Party
+Revelry
+Same Old Thing
+Supersoaker
+Taper Jean Girl
+The Immortals
+California Waiting
+Milk
+Run Right Back
+Till I Get My Way|Til I Get My Way
+Trani
+You're the One
+Be Somebody
+Sister
+Slow Night, So Long
+Yearnin'
+Wait For Me
+Arizona
+Do the Rump|Do the Romp
+Manhattan
+Nova Baby
+Psychotic Girl
+She Said, She Said
+Wasted Time
+Weight of Love
+Chop and Change
+Cold Desert
+McFearless
+Pistol of Fire
+Sinister Kid|Sinister Kids
+Soft
+Spiral Staircase|Spiral Staircase (lifi)|Sprial Staircase
+Ten Cent Pistol
+Too Afraid to Love You
+Don't Matter
+Family Tree
+Waste a Moment
+All Hands Against His Own
+Crawling Kingsnake
+Fever
+Go
+Holy Roller Novocaine
+I Cry Alone
+Joe's Head
+[5]
+Red Morning Light
+[4]
+10 Cent Pistol
+10 Lovers
+100,000 People
+240 Years Before Your Time
+A Little Too High
+A Wave
+Abow vs. Sex Is on Fire (Avicii bootleg)|Abow vs. Sex Is on Fire|Abow vs. Sex Is on Fire (a cappella)
+Abow vs. Sex On Fire (Avicii Bootleg)|Abow vs. Sex On Fire
+Act Nice and Gentle
+Actual Daydream
+Aeroplane Blues
+Ain't Nothing Like You
+All My Life
+All the Little Sheep
+All You Ever Wanted
+Around the World
+Atlantic City
+Baby I'm Coming Home
+Babygirl
+Ballerina Radio
+Beach Side
+Beautiful People (Stay High)|Beautiful People
+Beautiful War
+Behind the Scenes Footage
+Beneath the Surface
+Birthday
+Black Door
+Black Mud
+Black Mud Part II
+Blue Jeans and Diamonds
+Bowery
+Breaking Down
+Brooklyn Bound
+Bullet in the Brain
+Burn the Damn Thing Down
+Camaro
+Candy and Her Friends
+Can't Find My Mind
+Celebration
+Claire & Eddie
+Coal Black Mattie
+Cold Blue Dawn
+Come On and Go With Me
+Comeback Story
+Coming Back Again
+Conversation Piece
+Countdown
+Dancing on My Own
+Day Old Blues
+Dearest
+Didn't I Love You
+Don't Let Me Go
+Don't Stop the Bleeding
+Down to Nothing
+Dusty
+Eagle Birds
+Ease Me On
+Echoing
+Elevator
+Every Little Thing
+Everytime You Leave
+Evil
+Eyes on You
+Fairytale
+Feel the Love
+Fever Tree
+Find Me
+Fire Walk With Me
+Fireman Ring the Bell
+Flash of Silver
+For the Love of Money
+Forever Endeavor
+Four Kids
+Frontier City
+Genius
+Get You Down
+Get Yourself Together
+Give Your Heart Away
+Glastonbury 2014: Pyramid Stage (Sunday)|Glastonbury 2014: Pyramid Stage
+Glastonbury Festival 2008, Day 1: Pyramid Stage (Headline)|Glastonbury Festival 2008, Day 1: Pyramid Stage
+Going Down South
+Gold on The
+Golden Restless Age
+Good Love
+Goodbye Babylon
+Gotta Get Away
+Hands to Myself
+Happiness
+Happy Alone
+Have Love Will Travel + Heavy Soul
+Have Mercy on Me
+Head to Toe
+Hell of a Season
+Her Eyes Are a Blue Million Miles
+Here I Am I Always Am
+Hesitation Gen
+Hold Me in Your Arms
+Hoochie Coo
+How Long
+Hurt Like Mine
+I Forgot to Be Your Lover
+I Love You All the Time
+I Want You
+If You Ever Slip
+If You See Me
+I'm For You
+I'm Glad
+I'm Not the One
+I'm With the Band
+In Our Prime
+In Time
+Introducing the Band
+It Ain't Over
+It's a Dream
+It's Up to You Now
+Junior's Instrumental
+Junior's Wife
+Just a Little Heat
+Just Couldn't Tie Me Down
+Keep Me
+Keep My Name Outta Your Mouth
+Keep Your Hands Off Her
+Kings of Leon chat to Jools Holland
+Kiss It
+KOYSAR
+Last Mile Home
+Leavin' Trunk
+Leavin' Trunk/She Said, She Said
+Lies
+Live Till I Die
+Lo/Hi
+Louise
+M Television
+Make It Count
+Make You Mine
+Man on a Mission
+Mary
+Meet Me in the City
+Mellow Peaches
+Mi amigo
+Mi Tormenta
+Middle of the Road
+Midnight in Her Eyes
+Mind Eraser
+Modern Times
+Molly's Hangover
+Muchacho
+Mustang
+My Mind Is Ramblin'
+My Third House
+My Whole World
+Neon Moon
+Never Gonna Give You Up
+No Lovin'
+No Money
+No Rain, No Flowers
+Nobody But You
+Nobody but You Baby
+Nothing to Do
+Nowhere to Run
+Oceans and Streams
+Ohio
+On Repeat
+On the Chin
+On the Game
+Only Love Matters
+Over
+Paper Crown
+Pickup Truck
+Pit to the Rind
+Please Me (Till I'm Satisfied)|Please Me
+Pony Up
+Poor Boy a Long Way From Home
+Presentation
+Pretty Thing
+Ragoo
+Rainbow Ball
+Razz
+Read Em and Weep
+Remember When (Side B)|Remember When|Remember When (Side A)
+Rememo
+Reverend
+Rock City
+Rose
+Run Me Down
+Sad Days, Lonely Nights
+Seen
+Sessions for the 'Attack and Release' Album
+She Does It Right
+She Said
+Shine a Little Light
+Sin City
+Sit Around and Miss You
+So He Won't Break
+Something on Your Mind
+Sound of the Underground
+Split Screen
+Stay All Night
+Stay in Your Grave
+Stop Arguing Over Me
+Stop Stop
+Stormy Weather
+Strange Desire
+Summertime Blues
+Supermarket
+Talihina Sky|Talahina Sky
+Teenage Kicks
+Tell Me Lies
+Tell Me You Love Me
+Temple
+The Baddest Man Alive
+The Bandit
+The Desperate Man
+The End
+The Face
+The Flame
+The Go Getter
+The Hand
+The Lengths
+The Making of the 'Your Touch' Video
+The Night Before
+The Only One
+The Runner
+The Way I Feel When I'm With You
+The Wicked Messenger
+The Wolf
+These Days
+Things Ain't Like They Used to Be
+This Is Nowhere
+'Till I Get My Way/Girl Is on My Mind
+Time in Disguise
+To Space
+Tomorrow Night
+Tonight
+Too Afraid to Love
+True Love Way
+Trunk
+Turn Blue
+Under the Gun
+Unknown Brother
+Up the Neck
+Velvet Snow
+Waiting on Words
+Walk Across the Water
+Walk With Me
+WALLS
+Warm Company
+We're Onto Something
+What You Do to Me
+When the Lights Go Out
+When You See Yourself, Are You Far Away
+Where Is My Mind?
+Where Nobody Knows
+Where There's Smoke, There's Fire
+Who Do You Love?
+Who's Been Foolin' You
+Wicker Chair
+Wild
+Wild Child
+Woo Hoo
+Work Me
+Work on Me
+Ya Heard
+Year in Review
+You Got to Lose
+You'll Pay
+Your Team Is Looking Good

@@ -1,0 +1,382 @@
+prompt: Name a song by Green Day.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Basket Case|Baske Case|Basket Case (Big Mouth Billie Bass)
+American Idiot|American Idiot - (Montreal, QUE)
+When I Come Around|When I Come Around (Radioactiva)|When I Come Around (Wax Cylinder)|When I Come Around - (Berl¨ªn, Alemania)
+Boulevard of Broken Dreams|Boulevard of Broken Dreams (video)|boulevard of broken dreams (li
+Wake Me Up When September Ends|Wake Me When September Ends|Wake Me Up When September Ends - (Nickelsdorf, Austria)
+Holiday|Holiday (Ultimate Earrape Experience)|Holiday (video)|Holiday - (Dubl¨ªn, Irlanda)
+Good Riddance (Time of Your Life)|Good Riddance|Time of Your Life (Good Riddance)|Time of Your Life|Good Riddance (Time of Your Life) - (Nickelsdorf, Austria)
+[2]
+Longview|Long View|Longview (Doorbell)
+Welcome to Paradise|Welcome to Paradise (Game Boy Cartridge)|Welcometo Paradise
+She|She (HitClips)|She - (Brisbane, Australia)
+21 Guns|21 Guns (live at the Grammy's) (music video)|21 Guns - (Mountain View, CA)
+Jesus of Suburbia
+Geek Stink Breath|Geek Stink Breath - (Saitama-Shi, Jap¨®n)
+Minority
+Know Your Enemy|Know Your Enemy - (Manchester, Inglaterra)
+Working Class Hero
+Waiting
+Hitchin' a Ride|Hitching a Ride
+Nice Guys Finish Last
+Warning
+Burnout|Burn Out|Burnout (Player Piano Roll)|Burnout - (Irvine, CA)
+East Jesus Nowhere|East Jesus Nowhere - (Glasgow, Escocia)
+Redundant
+Knowledge
+21st Century Breakdown|21st Century Breakdown - (Londres, Inglaterra)
+[3]
+Oh Love
+Stuck With Me
+Walking Contradiction
+Paper Lanterns|Paper Laterns
+Chump|Chump (Teddy Ruxpin)
+Going to Pasalacqua|Going To Pasalaqcua|Going to Pasalacaqua|Going to Pasalaqua|Going to Pasalaqua - (Chula Vista, CA)|Going to Passalacqua
+F.O.D.|(F. O.D.)|F.O.D. (Fisher-Price Record)
+One of My Lies
+Only of You
+Dominated Love Slave
+2000 Light Years Away|2,000 Light Years Away
+Brain Stew|Brainstew
+J.A.R.|J.A.R. (Jason Andrew Relva)|J.A.R. (Jason Andrew Relva) - (Detroit, MI)
+Jaded
+Kill the DJ
+Last of the American Girls
+Let Yourself Go
+Macy's Day Parade
+All by Myself|All by Myself (Music Box)
+St. Jimmy
+King for a Day
+Road to Acceptance
+When It's Time
+Don't Leave Me
+At the Library
+Coming Clean|Coming Clean (X-Ray Record)
+Are We the Waiting|Are We Waiting|We Are the Waiting
+Homecoming|Homecoming (Nobody Likes You)
+The Judge's Daughter|The Hudge's Daughter
+Bang Bang
+Words I Might Have Ate|The Words I Might Have Ate
+409 in Your Coffeemaker|409 your Coffeemaker|409 in Your Coffee Maker
+Poprocks & Coke
+Castaway
+Haushinka
+Prosthetic Head
+Scattered
+Who Wrote Holden Caulfield?|Who Wrote Holden Caulfield? - (New York, NY)
+Stray Heart
+Blood, Sex and Booze
+Having a Blast|Having a Blast (Floppy Disk)
+She's a Rebel
+Letterbomb|Letterbpmb
+Maria
+The Grouch
+[5]
+Christie Road|Christie Rd.|Christy Road
+[4]
+1,000 Hours
+1000 Light Years Away
+19th Nervous Breakdown
+200 Light Years Away
+2000 Light Years
+8th Avenue Serenade
+99 Revolutions
+A Little Boy Named Train
+A Quick One While He's Away
+Alison
+All the Time
+Amanda
+American Eulogy|American Eulogy (Mass Hysteria/Modern World)
+Amy
+Android
+Angel Blue
+Another State of Mind
+Are We We Are/St. Jimmy Opera
+Armatage Shanks|Armatage Shanks (listed as "Locked Inside Myself")|Armitage Shanks
+Ashley
+Auld Lang Syne
+Bab's Uvula Who?
+Baby Eyes
+Back in the USA
+Ballyhoo
+Before the Lobotomy
+Before the Lobotomy - Reprise
+Best Thing in Town
+Big Yellow Taxi
+Black Eyeliner
+Blitzkrieg Bop
+Bobby Sox
+Boulevard of Final Countdown
+Bouncing Off the Wall
+Boys
+Brain Stew/Jaded|Brain Stew & Jaded
+Brat
+Break a Leg
+Broadway
+Brutal Love
+C#(tion)
+C Yo Yus
+Carpe Diem
+Changing a Winning Formula
+Christian's Inferno
+Chump + Longview
+Church on Sunday
+Cigarettes and Valentines|Cigarettes and Valentines - (Phoenix, AZ)
+City Of The Damned
+Cluster Bomb
+Clusterbomb
+Coma City
+Corvette Summer
+Country Hoedown a.k.a. Dominated Love Slave
+Credits
+Criminologie
+Deadbeat Holiday|Dead Beat Holiday
+Dearly Beloved
+Desensitized
+Dilemma
+Dirty Rotten Bastards
+Disappearing Boy|Disappeaering Boy|Dissappearing Boy
+Do Da Da
+Doing It for the Kids
+Dominated Love Songs
+Don't Ever Leave Me
+Don't Wanna Fall in Love
+Don't Want to Know If You Are Lonely
+Drama Queen
+Dream Catcher
+Dreaming
+Dropout
+Dry Ice
+D.U.I
+East 12th St.
+Emenius Sleepus|Emenius Sleepus (Answering Machine)
+End of the World
+Espionage
+Everyone's Breaking Down
+Extraordinary Girl
+Eye of the Tiger
+Fan Phone-In
+Fancy Sauce
+Fashion Victim
+Father of All...
+Father to a Son
+Favorite Son
+Fell for You
+Fever
+Fighting the System
+Fire, Ready, Aim
+Flipside
+For Real
+Forever Now
+Fuck Off
+Fuck Time
+Give Me Novacaine|Give Me Novocaine
+Give Me the Ghost of You
+Goodnight Adeline
+Governator
+Graffitia
+Green Day
+Green Day - Minimix
+Ha Ha You're Dead
+Hearts Collide
+Here Comes the Shock
+Here We Go Again
+Highway 1
+Hold On
+Holiday/Blvd. of Broken Dreams
+Holy Toledo!
+Horseshoes and Handgrenades
+Hybrid Moments
+I Don't Care
+I Don't Wanna Know If You Are Lonely
+I Don't Want to Know If You're Lonely
+I Fought the Law
+I Love the Way You Hurt Me
+I Shall Be Released
+I Want to Be Alone
+I Want to Be on T.V.
+I Was a Teenage Teenager
+I Was There
+I'm Never Gonna R.I.P.
+In The End|In the End (MiniDisc)
+Intermission
+Jackass
+Jinx
+Johnny B Goode
+Junkies on a High
+Just Another Year
+Kids in America
+KZSU Announcements
+Lady Cobra
+Last Night on Earth
+Last Ride In
+Lately (One More Year)|Lately|Lately (Just Another Year)
+Lazy Bones
+Life During Wartime
+Lights Out
+Like a Rolling Stone
+Living in the '20s
+Locked Inside Myself
+Look Ma, No Brains!
+Loss of Control
+Lowlife
+Makeout Party
+Making Nimrod
+Manic Monday
+Master of Puppets tease
+Meet Me on the Roof
+Mickey Mouse Club Theme
+Misery
+Missing You
+Monk's Keys (Rox Yer Ass)|Monk's Keys
+Murder City
+My Generation
+New Year's Resolution
+Nightlife
+No One Knows
+No Pride
+Nobody Likes You
+Not-So-Sweet Childhood
+Novacaine
+Nuclear Family
+Oh Yeah!
+Olivia
+On the Spot
+On the Wagon
+One Eyed Bastard
+One for the Razorbacks|One of the Razorbacks
+One of Lies
+Only You
+Ordinary World
+Outlaws
+Outsider
+Panic Song
+Peacemaker
+Place Inside My Head
+Platypus (I Hate You)|Platypus
+Playing Out
+Pollyanna
+Private Ale
+Private Hell
+Pulling Teeth|Pulling Teeth (Toothbrush)
+Punk Rock Rules the Airwaves
+Pushing Hard
+Radio Baghdad
+Rawest Form of Rock & Roll
+Reject
+Rest
+Restless Heart Syndrome
+Revolution Radio
+Road
+Rock and Roll All Nite
+Rock And Roll Girlfriend
+Rock You Like a Hurricane
+Rockaway Beach
+Rolling
+Roots
+Rotting
+Rusty James
+Sassafras Roots
+Saviors
+Say Goodbye
+Scumbag
+See the Light
+See You Tonight
+Sex, Drugs & Violence
+She Screams in Silence
+Shit Show
+Shoplifter
+Shout
+Sick
+Sick of Me
+Sixteen
+Sleepyhead
+Smash It Like Belushi
+Something's on My Mind
+Sometimes I Don't Mind
+Somewhere Now
+Song of the Century
+Stab You in the Heart
+State of Shock
+Static Age|The Static Age
+Stay
+Stay the Night
+Stay Young
+Still Breathing
+Still Shouting Out Loud
+Still Think About You
+Stop When the Red Lights Flash
+Strange Days Are Here to Stay
+Strangeland
+Stuart and the Ave.
+Suffocate
+Sugar Youth
+Supermarket
+Suzie Chapstick
+Sweet 16
+Sweet Children
+Sweet Home Alabama
+Take Back
+Take the Money and Crawl
+Tales Of Another Broken Home
+Teenage Lobotomy
+Texas Chain Saw Massacre
+That's All Right
+That's All Right Mama
+That's Alright Mama
+The American Dream Is Killing Me
+The Ballad of Wilhelm Fink
+The Death Of St. Jimmy
+The Forgotten
+The Making of American Idiot
+The Making of Boulevard of Broken Dreams & Holiday
+The Making of Uno! Dos! Tre!
+The One I Want
+The Pedestrian|Pedestrian
+The Saints Are Coming
+The Simpsons Theme
+Thoughts Of Smog And Slums
+Tight Wad Hill
+Time Apart
+Tired of Waiting for You
+Too Dumb to Die
+Too Much Too Soon
+Too Young
+Top of the World
+Touring in Europe
+Tre Polka
+Troubled Times
+Troublemaker
+Tu es l'ouest
+Ultimate Green Day Earrape Experience
+Underdog
+Uptight
+Viva La Brightside!
+¡Viva La Gloria!|¿Viva la Gloria? (Little Girl)
+Waiting Promotional Video
+Walk Away
+Walking Alone
+Walking the Dog|Walkin' The Dog
+War Stories
+Warmup/Rest (Tease)|Warmup/Rest
+Waste Away
+We are the Champions
+We're Coming Home Again
+Westbound Sign
+Whatsername|What's Her Name|Whatshername?
+Why Do You Want Him?
+Wild One
+Working for the Man
+Worry Rock
+Wow! That's Loud
+Writing Dookie
+X-Kid
+Xmas Time of the Year
+You Irritate Me
+You Lied
+Youngblood

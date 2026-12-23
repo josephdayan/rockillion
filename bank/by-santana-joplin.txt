@@ -1,0 +1,871 @@
+prompt: Name a song by Santana or Janis Joplin.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Smooth|Smooth (Play Along)
+Maria Maria|Maria Maria (Call Out Hook #1)|Maria Maria (Call Out Hook #2)
+Black Magic Woman|Black Magic Women
+Piece of My Heart
+Oye como va|Oye Com Va|Oye Come Va|Oyo como va
+Summertime
+Me and Bobby McGee|Me and Bobbie McGee|Me and Bobby Mc Gee|Me and Bobby McGee (2. Strophe)|Me and Bobby McGhee|Me and Bobby Mgee|Me and My Bobby McGee
+Mercedes Benz|Mercedez Benz
+[2]
+Jingo
+Samba pa ti|Sampa pa ti|Samba Para Ti|Samba Pati
+Europa|Europa (Earth's Cry Heaven's Smile)|Europe|Europe (Earth's Cry, Heaven's Smile)
+Persuasion|Persuation|Percussion|Persuasions|Persuassion|Peruasion
+She's Not There|She Is Not There
+Evil Ways|Evil Wars|Evil Way
+As the Years Go By|As the Years Goes By|As Years Go By
+Ball and Chain
+La puesta del sol|La puerta del sol|La puesta de sol
+Latin Tropical|Latin Tropicana
+Try (Just a Little bit Harder)|Try|Try (Just a Little Harder)
+Let's Get Ourselves Together|(Lets Get Ourseves) Together|Together|Let's Get Ourselves Togrther
+Kozmic Blues|Kosmic Blues
+Hold On
+Down on Me
+No One to Depend On|No One to Depend
+Maybe
+Incident at Neshabur|Incident at Neshbar|Incident at Neshabar|Incident at Neshubur
+Move Over
+With a Little Help From My Friends|With a Liitle Help From My Friends|With a Little Help From My Friend
+Everyday I Have the Blues|Every Day I Have The Blues|Everyday
+I'll Be Waiting
+El Corazon Manda|El Corazon Mando|El Corozon Manda|El carazón manda
+Jin-go-lo-ba|Jin-go-lo-ba (Jingo)|Jingo (Jin-Go-Lo-Ba)|Jingo Lo Ba|Jin-Go-La-Ba|Jin-Go-Lo-Ba (including band intros, aud)|Jingoloba
+[3]
+Let the Children Play
+Raise Your Hand|Raise Your Hands
+Toussaint L'Overture|Toussaint L'Ouverture|Toussant L'Overture
+Aqua Marine
+Savor|Savour
+Combination of the Two|Combination of Two
+Get It While You Can
+Jam in G Minor
+Coconut Grove
+Cry Baby
+Say It Again
+Travelin' Blues|Travellin' Blues|Traveling' Blues
+Se a cabo|Se acabó
+To Love Somebody|To Love Someboy
+Jammin' Home|Jammin' Home (You Just Don't Care)
+Half Moon
+Well All Right|Well Alright
+Guajira|Guajiara
+Acapulco Sunrise|Acapulco Surprise
+Hot Tamales
+Little Girl Blue|Little Girl Blues|Little Girl Bleu
+Hope You're Feeling Better
+Waiting
+The Game of Love|Game of Love
+Batuka
+I Love You Much Too Much|I Love You Much to Much
+My Baby
+Open Invitation
+Para los rumberos
+Song of the Wind
+You Know That I Love You
+Jam in E
+Dance Sister Dance (Baila mi hermana)|Dance Sister Dance|Dance Sister Dance (Balia mi hermana)
+Everybody's Everything
+Jungle Strut|Jungle Strut (Singing Winds, Crying Beasts)
+Carnaval|Carnival
+Coo Coo
+Blues for Salvador
+Call on Me
+Fried Neckbones and Home Fries|Fried Neckbones & Homefries|Fried Neckbones and Some Fries|Fried Neckbones at Home Fries|Friend Neckbones and Home Fries
+Full Moon
+One Chain (Don't Make No Prison)|One Chain
+One Night Stand
+Samba de Sausalito
+Stormy
+Tell Mama
+Catch Me Daddy|Catch Me Daddy (2)|Catch Me Daddy (Brownsville)
+Love is You|Love Its You
+Revelations|Revelation
+The Way You Do to Me|The Way You Do Me|The Way You Do to Me (Treat)
+Treat
+Veracruz|Vera Cruz
+Flower in the Sun
+Corazón espinado|Corazón espinado (A Thorn In My Heart)
+Fried Neckbones|Friend Neckbones|Friend Neckbones (and Some Home Friend)
+Fried Neckbones and Some Home Fries|Fried Neck Bones and Some Home Fries|Fried Neck Bones and Some Homefries|Fried Neckbones and Some Homefries|Friend Neck Bones and Some Home Fries
+Gitano
+Havana Moon
+Trouble in Mind|Trouble in My Mind
+Winning
+[5]
+Soul Sacrifice|Soul Sacrifies
+[4]
+219 Train
+45 Days
+A-1 Funk
+A Dios
+(A Happening)
+A Love Supreme|Love Supreme
+A todos los rumberos
+A Woman Left Lonely
+Abi Cama
+Ad
+Adouma|Adouma (snippet)
+Africa Bamba|Africa Bamba (Samba, 50mpm)
+Africa Speaks
+Afro Blue
+Agua Marine
+Agua Qua Va Caer
+Agua que va caer
+Ah, Sweet Dancer
+Ain't No More Cane
+All Aboard
+All Along the Watchtower
+All I Ever Wanted
+All Is Loneliness
+All the Love in the Universe
+All the Love of the Universe
+Amazing Grace
+America|America (snippet)
+America for Sale
+American Gypsy
+Amor correspondido
+Amoré (Sexo)|Amoré
+Angel
+Angel Choir/All Together
+Angel Love (Come for Me)|Angel Love
+Ángel negro
+Angel of Air/Angel of Water
+Angelica Faith
+Angels All Around Us
+Announcements
+Another Piece of My Heart
+Ansage
+Ansage - Michael Frank, Part 2
+Anywhere You Want to Go
+Apache
+Apple of My Eye
+Aqua que va
+Aranjuez
+"Are We Taping Now?"
+Are You Ready
+Are You Ready People
+As Good as You Can Be to Somebody
+As Good As You've Been
+As Good as You've Been to This World|As Good as You Been to This World|As Good as You've Been in This World
+As Tears Go By|As the Tears Go By
+As the Years Go Passing By
+Aspirations
+Audience Comments
+Aye Aye Aye
+Baby
+Bacalao con pan
+Back Door Jamb
+Back in Black
+Bahía
+Bailando
+Ballin'
+Bambara
+Bambele
+Banana Boat Song
+Banbeye
+Bang a Gong
+Batonga
+Batucada
+Batukada
+Be a Brother
+Beat of My Drum
+Before We Go
+Behind the Scenes
+Beijo de longe
+Bella
+Bembele
+Besos de lejos
+Black Machine Woman
+Black Magic Woman/Gypsy Queen|Black Magic Woman & Gypsy Queen
+Black Mountain
+Black Mountain Blues
+Black Pearl
+Black Widow Spider
+Blindman
+Blow My Mind
+Blue Skies
+Blues Latino
+Blues Magic
+Blues Prelude
+Bo Diddley
+Bobby McGee
+Body Surfing
+Body Talk
+BonusTrack
+Borboletta
+Bo's Bio
+Bourgeois Blues
+Bourgeoise Blues
+Break
+Breaking Down the Door
+Breaking Out
+Brightest Star
+Brotherhood
+Brown Skin Girl
+Brownsville
+Burgeoise Blues
+Buried Alive in the Blues
+By the Pool
+Bye, Bye Baby
+Caminando
+Candombe cumbele
+Canela
+Can't Turn You Loose
+Can't You Hear Me Knocking
+Canto de los flores
+Caracas (Jam in G minor)|Caracas
+Careless Love
+Carlos Introduces Larry Graham
+Carlos Thanks Third World
+Castillos de arena, Part 1 (Sand Castle)|Castillos de arena, Part 1
+Castillos de arena, Part 2 (Sand Castle)|Castillos de arena, Part 2
+Castillos de arena (Sand Castle)|Castillos de arena
+Caterpillar
+Caught in the Middle
+Cavatina
+C.C. Rider
+Changes
+Chat
+Chill Out (Things Gonna Change)|Chill Out
+Choo Choo
+Choose
+Chunk a Funk
+Cloud Nine
+Coconut Groove, Hawaii
+Coconut Grove Hawaii
+Cocount Grove, Hawaii
+Codine
+Coherence
+Columbus Stockade
+Combination of the 2 (cuts in)|Combination of the 2
+Come as You Are
+Come Back
+Come on Baby Let the Good Times Roll
+Come to My World
+Comin' Home
+Con Santana
+Concert Lobby
+Concerto Aranjuez
+Conquistadore Rides Again
+Contigo
+Conversation With Dick Cavett
+Conversation With Dick Cavett Continued
+Conversation With Don Adams
+Coo Coo Bird
+Cozmic Blues
+Credits
+Cry Baby Cry
+Curación (Sunlight on Water)|Curación
+Cycle's Woman
+(Da Le) Yaleo|Yaleo
+Da tu amor
+Daddy, Daddy, Daddy
+Dame tu amor
+Dance Party
+Dance the Night Away
+Dar um Jeito (We Will Find a Way)|Dar um Jeito
+Daughter of the Night
+Day of Celebration
+Dead Air
+Dear Landlord
+Deeper, Dig Deeper
+Deliver My Love
+(Did I Tell You About My Reviews?)
+Dios bendiga tu interior
+Dirty Dancing
+Do What You Love|What Do You Love
+Do You Like the Way
+Do You Remember Me
+Documentary "Woodstock, 3 Days of Peace & Music (the directors cut)|Documentary "Woodstock, 3 Days of Peace & Music
+Dom
+Don't Quit Daddy
+Don't Try This at Home
+Don't You Call Me Cryin'
+Down & Out
+Down on Me - Abertura
+Dr. Honoris Causa
+Drivin' Stupid
+Drown in My Own Tears
+Drums and Percussion
+E Papa Re
+Easy Once You Know How
+Easy Rider
+Echizo
+Ego Rock
+El Aranjuez con Tu Amor
+El Farol
+El fuego
+El Morocco
+El Nicoya
+Empty Pillow
+En Aranjues Con To Amor
+En Aranjues con tu amor
+En Aranjuez con tu amor
+Encore
+End Credits
+Energia
+Eres la luz
+Esperando
+Eternal Caravan of Reincarnation
+Euphoria
+Every Day of My Life
+Every Now and Then
+Every Step of the Way
+Everybody's Dancin'
+Everything's Coming Our Way
+Everything's Coming Your Way
+Evil Away
+Evil Ways Santana
+Exodus
+Farewell
+Farewell Song|Farewel Song
+Faster Pussycat, Kill! Kill!
+Feed the Flame
+Feel It Coming Back
+Feel It in Your Soul
+Feels Like Fire|Feels Like Fire (snippet)
+Fiesta
+Fillmore East
+Flame-Sky
+Flor de canela
+Flor de Luna
+Flor D'Luna (Moonflower)|Flor D'Luna|Flor D' Luna (Moonflower)
+Flora de canela
+Folsom Street - One
+Foo Foo
+For Those Who Chant
+Forgiveness
+Fortunate Son
+Free All the People|Free All the People (South Africa)
+Free Angela
+Free as the Morning Sun
+Freedom
+Freedom in Your Mind
+Freeway
+Full Tilt
+Fun Party Splash
+Funkie Jim
+Funky Piano|Funky
+Future Primitive
+Get It in Your Soul
+Get It White
+Get On
+Get Up Stand Up
+Ghost of Future Pull II
+Ghost of Future Pull/New Light
+Ghost Riders
+Ghost Riders in the Sky
+Giganto
+Gipsy Queen
+Gipsy Woman
+Give and Take
+Give Me Love
+Give Peace a Chance
+God Bless the Child
+Goin' to Brownsville
+Going Home
+Goodness and Mercy
+Gospel Ship
+Great White Guru
+Gumbo
+Guru's Song
+Gutra's Garden
+Gypsy Queen
+Gypsy Woman
+Had to Get Out of Texas
+Hall of the Mountain King
+Hannibal
+Happy Birthday, John (Happy Trails)|Happy Birthday, John
+Happy Trails
+Hard Times
+Harry
+Havana Ghila
+Havana Serenade
+Heartache
+Heartache People
+Heartstrings
+Help Me Baby
+Here and Now
+Hermano
+Hermes
+(He's a Beatle, Mother)
+Hesitation Blues
+Hey Baby
+Hi Heel Sneakers
+High Heel Sneakers
+Higher Ground
+Holiday
+Home on the Strange
+Honky Tonk Angel
+House on Fire
+"How 'Bout This?"
+How Hard It Is
+How Long
+Hoy es adiós
+I Ain't Got a Worry
+I Ain't Superstitious
+I Am Somebody
+I Believe It's Time
+(I Bring the News)
+I Can't Go Home Again
+I Can't Stand the Rain
+I Can't Turn You Loose
+I Don't Wanna Lose Your Love
+I Drown in My Own Tears
+I Get by With a Little Help From My Friends
+'i Got Dem Ol' Cosmic Blues Again' LP Ad
+I Got Dem 'Ol Kozmic Blues Again Mama
+I Just Got Back From Texas
+I Just Want to Make Love to You
+I Know
+I Know You Rider
+(I May Be a Star Someday)
+I Need a Man
+I Need a Man to Love
+I Remember
+I See Your Face
+I Want to Take You Higher (sbd/aud)|I Want to Take You Higher
+I'll Change Your Flat Tire, Merle
+I'll Drown in My Own Tears
+I'll Drown in My Tears
+Illegal
+Illuminating
+Illuminations
+I'm Feeling You
+(I'm Somebody Important)
+(I'm Sorry, Sorry)
+I'm the One Who Loves You
+Imagine|Imagine (SongAid)
+Impose
+In a Silent Way
+In Search of Mona Lisa
+In The Hall Of The Mountain King
+In the Light of a New Day
+Indy
+Instrumental
+Interplanetary Party
+Into the Music
+Into the Night
+Intruder
+Iron Lion Zion
+It's a Deal
+It's a Jungle Out Here
+It's a Jungle Out There
+It's Cool
+It's Just History
+Jam - I'm Mad (Mad Man Blues)|Jam - I'm Mad
+Japan
+Jin-Go-Loba (Jingo)|Jin-Go-Loba
+Jingo Rock
+J.J. and Grateful Dead
+J.J. Live in Frankfurt 1969
+Johnny B. Goode
+Jon-Go-Lo-Ba
+Joseph's Coat
+Joy
+Jugando
+Just Ain't Big Enough
+Just Ain't Good Enough
+Just Don't Care
+Just Feel Better
+Just in Time to See the Sun
+Just Let the Music Speak
+Just Like a Woman
+Kansas City Blues|Kansas City Blues (false start)
+Keep On
+Kyoto|Kyoto (drum solo)
+La Danza
+La flaca
+La fuente del ritmo
+La grange
+La Puesta Del Sol a.k.a. Fried Neckbones and Some Home Fries
+Last Band on Side One
+Leave Me Alone
+Leavin' This Mornin'|Leaving This Morning|Leaving' This Morning (Kansas City Blues)
+Let It Shine
+Let Me
+Let Me Inside
+Let Me Love You Tonight
+Let the Guitar Play
+Let the Music Set You Free
+Let the Rain Fall on Me
+Let There Be Light
+Let There Be Peace on Earth
+Let Us Go Into the House of the Lord
+Let's Dance Riddim: Mercedes Benz
+Let's Walk and Talk
+Life Is a Lady
+Life Is A Lady /Holiday
+Life Is Anew
+Life Is for Living
+Life Is New
+Light at the Edge of the World
+Light Is Faster Than Sound
+Light of Life
+Lightnin'
+Lightning in the Sky
+Little Wing
+Live It to Believe It Documentary
+Live up Right
+Long Black Train
+Long Black Train Blues
+Look Up (to See What's Coming Down)|Look Up
+Looking Back
+Los Breos
+Los invisibles
+Lotus Blues
+Love
+Love, Devotion & Surrender
+Love Is Like a Ball and Chain
+Love Makes the World Go Round
+Love of My Life|Love of My Life (call out research hook #1)|Love of My Life (call out research hook #2)
+Love, Peace, Happiness
+Love Theme From "Spartacus"
+Lovers From Another Time
+Luna hechicera
+Luz amor y vida
+Machine Song
+Macumba in Budapest
+Magic of Love
+Make Somebody Happy
+Mal bicho
+MAMACITA
+Mañana
+Mandela
+Mantra
+Maple Leaf Rag (arr: Albright)|Maple Leaf Rag
+Marathon
+Margarita
+Maria (Anamorph & Dragutesku's interpretation)|Maria
+Maria Calacoles
+Maria Caracoles
+Maria Caraoles
+Mary Jane
+Maui
+Me
+Me Alt.
+Meditation
+Mercedes Benz: The American Dream
+Mercy Mercy Me (The Ecology)|Mercy Mercy Me
+Metatron
+Mi Amor
+Mi Gran Amor
+Mientras tanto
+Migra
+Milagro
+Mirage
+Misery 'n
+Misery'N
+Mississippi River
+Moanin' at Midnight
+Moonflower
+Mother Africa
+Mother Earth
+Mother Yes
+Mother's Daughter
+Move
+Move On|Move On (Ausschnitt)
+Mr. Natural|Mr. Natural (cuts out)
+Mr. Szabo
+Mr. Udo
+Mudbone
+Mumbo Jumbo
+"Music's for Grooving, Man"
+"Music's Not for Putting Yourself Through Bad Changes"
+My Man
+My Own Tears
+nama jef
+Natural Mystic
+Never the Same Again
+Night Hunting Time
+No One
+No Reason for Livin'|No Reason for Living
+Nobody Knows When You're Down And Out
+Nobody Knows You When You Are Down and Out
+Nobody Knows You When You're Down and Out
+Nomad
+Nothing at All
+Novus
+Nowhere to Run
+Nueva York
+Nueva Your
+Ode to Joy
+Oh My Soul
+Oh, Sweet Mary
+Olympic Festival
+Once It's Gotcha
+One Fine Morning
+One Good Man
+One in a Million You
+One Love
+One of These Days
+One With the Sun
+One With You
+Oneness
+Opening
+(Our First Record Is Finally Out)
+Our Prayer
+Over and Over
+Overheard in the Studio...
+Oxun (Oshūn)|Oxun
+Oye
+Oye 2014
+Oye este mi canto
+Paraísos quemados
+Paris Finale
+Peace of My Heart
+Peace on My Heart - Woodstock 69
+Peace Power
+Pearl
+People Get Ready
+Peraza I
+Peraza II
+Photograph
+Piece of Your Heart
+Please Don't Take Your Love
+Porgy and Bess: Summertime
+Port Arthur High School Reunion
+Posada (Pilgrimage to Bethlehem)|Posada|Posada (Pilgramage to Bethlehem)
+Practice What You Preach
+Praise
+Primavera
+Primera Invasion
+Promise Her Anything but Give Her Arpeggio
+Promise of a Fisherman
+Psychedelic Preacher
+Puro sentimiento
+Put Your Lights On
+Rain Down on Me
+Rap on "Try"
+Rastafario
+Reach Up
+Red Mountain Burgundy
+Red Prophet
+Redemption Song
+Reflections
+Riders on the Storm
+Right Now
+Right On
+River Jordan
+Road Block|Road Block (incomplete)
+Roadblock
+Rock Me
+Ronald Isley
+Runnin
+Safiatou
+Saideira
+San Francisco Bay Blues
+San Francisco Blues
+Santana-BandLink
+Santana Celebration
+Santana Jam Live
+Santana Jam (Savor)|Santana Jam|Santana Jam (Treat)
+Satellite
+Satta Amasa Gana
+Save Your Love
+Savor/Jingo
+Se Eni a Fe L'Amo-Kere Kere
+Searchin'
+See See Rider
+Serpents and Doves
+Shades of Time
+Shake It
+Shake Your Money Maker
+Shake Your Moneymaker
+Shango
+Shape Shifter
+She Can't Let Go
+Shine On
+Sideways
+Silver Dreams Golden Smiles
+Silver Threads & Golden Needles
+Since Supernatural
+Singing Winds, Crying Beasts
+Singing Winds/Crying Beasts/Black Magic Woman/Gipsy Queen
+Singing Wings, Crying Beasts
+Smoke on the Water
+Smooth Criminal
+Smooth dame tu amor
+So Sad to Be Alone
+SOCC
+Social Justice
+Somba pa ti
+Someday
+Somewhere in Heaven
+Son of a Preacher Man
+Song for Cindy
+Song of Freedom
+Songs of Freedom
+Soweto (Africa Libre)|Soweto
+Spanish Castle Magic
+Spark of the Devine
+Spark of the Divine
+Spill the Wine
+Spirit
+Spirits
+Spirits Dancing in the Flash
+Spirits Dancing in the Flesh
+Spring Manifestations
+Stage Announcement by Wavy Gravy
+Stage Problems
+Stage Talk 1
+Stage Talk 2
+Stand Up
+Stay (Beside Me)|Stay
+Stay With Me
+Stealin'|Stealing
+Stone Flower
+Stranger in Moscow
+Strike
+Strumming
+Suenos
+Summer Lady
+Sunday Mornin' Comin' Down
+Sunshine Baby
+Sunshine of Your Love
+Super Boogie
+Sweet Black Cherry Pie
+Taboo
+Take Another Piece of My Heart
+Take Me With You
+Take Off
+Tales of Kilimanjaro
+talk
+Talk 1
+Talk 2
+Talk, Pt.1
+Talking, Part 2
+Talking, Part 3
+Talking, Part 4
+Talking, Part 5
+Te Quiero Mucho, Demasiado
+Te'Kill'Ya
+Tell Daddy
+Tell Me Are You Tired
+That's Rock 'n' Roll
+The All Went to Mexico
+The Calling
+The Creator Has a Master Plan
+The Facts of Love|The Facts of Love (Ausschnitt)
+The Healer|Healer
+The Last Letter (Really Rushin' Through)|The Last Letter
+The Last Time
+The Making of Corazón
+The Making of Guitar Heaven
+The Making of Supernatural
+The More I Love My Life
+The Nile
+The OK Chorale
+The River
+The Sensitive Kind
+The World Could Be as One
+Them Changes
+They All Went to Mexico
+This Boy's Fire|This Boy's Fire (Call Out Hook)
+"This Is Snooky Flowers"
+Thoughts
+Three Times Last Week
+Time
+Time Waits for No One
+Tired of It All
+Tissaint
+To Zion
+Total Destruction to Your Mind
+Touchdown Raiders
+Transcendance
+Transcendence
+Transformation Day
+Travellin' Home
+Trinity
+Trust Me
+Truth Don Die
+Try a Little Harder
+Try It
+Turn On Your Love Life
+Turn On Your Love Light
+Turn on Your Love Live
+Turn On Your Lovelight
+Turtle Blues
+(Twenty-Five)
+(Twenty-Seven)
+Twilight Mask
+Twisted
+Two Points of View
+Um Um Um
+Una noche en Nápoles
+Under the Bridge
+Vallarta Nayarit Live It to Believe It
+Velas
+Verao vermelho
+Verao Vernelho
+Vers Le Soleil
+Veterans Memorial Auditorium Concert
+Victim of Circumstance
+Victory Is Won
+Victory Is Won Move On
+Vilato
+Viva la vida (Life Is for Living)|Viva la vida
+Vive la vida
+Walfredo Reyes
+Walk Right
+Walk Right In
+Warrior
+Watch Your Step
+Watina
+Waves Within
+We Don't Have to Wait
+Welcome
+We've Got to Get It Together
+We've Got to Get Ourselves Together
+We've Got to Get Together
+Wham!
+What Does It Take (to Win Your Love)|What Does It Take
+What Good Can Drinkin' Do|What Good Can Drinking Do
+What the World Needs Now Is Love Sweet Love
+Whatever Happens
+What's Going On
+When I Look Into Your Eyes
+While My Guitar Gently Weeps
+Whinin' Boy Blues|Whining Boy Blues
+Whisperman
+Whiter Shade of Pale
+Who Loves You
+Whole Lotta Love
+Who's That Lady
+Why Can't We Live Together
+Why Don't You & I|Why Dont U & I
+Wings
+Wings of Grace
+Winin' Boy
+Winin' Boy Blues
+Wishing It Was
+Woman Is Losers
+Women Is Losers
+Work Me Lord
+Work Me Lord to Love Somebody
+Written in Sand
+X Factor
+Xibaba (She-Ba-Ba)|Xibaba
+Ya yo me curé
+Yambu
+Yo estare
+Yo me lo merezco
+Yo soy la luz
+You and I
+You Are Love
+You Are My Kind|You Are My Kind (snippet)
+You Don't Wanna Breaka My Heart
+You Just Don't Care
+Your Touch
+You're the Only One Who Really Knows
+Yours Is the Light
+You've Been Talkin' Bout Me, Baby
+Zulu
+ホールド･オン

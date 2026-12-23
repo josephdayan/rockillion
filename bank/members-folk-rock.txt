@@ -1,0 +1,32 @@
+prompt: Name a past or present member of Jefferson Airplane, Creedence Clearwater Revival or Crosby, Stills & Nash.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+David Crosby|David Van Cortlandt Crosby
+Grace Slick|Grace Barnett Wing|Grace Slick Johnson
+John Fogerty|John Cameron Fogerty|J. C. Fogerty|John Fogarty|The Blue Ridge Rangers
+Paul Kantner|Paul Lorin Kantner
+Graham Nash|Graham William Nash
+Stephen Stills|Stephen Still|Steve Stills|Stephen Arthur Stills|Steve A. Stills|Steven Stills
+Marty Balin|Martyn Jerel Buchwald
+[2]
+Jorma Kaukonen|Jorma Koukenen|Jorma Koukonen|Jorma Ludwik Kaukonen, Jr.
+Signe Toly Anderson
+Tom Fogerty|Thomas Richard Fogerty
+Spencer Dryden
+Alexander "Skip" Spence|Spence, Alexander "Skip"
+Doug Clifford|Douglas Ray Clifford|Douglas Raymond "Cosmo" Clifford
+Jack Casady
+Stu Cook|Stuart Alden Cook|Stuart A Cook
+David Freiberg
+John Barbata
+Bob Harvey
+[3]
+Jerry Peloquin
+Papa John Creach|John Henry Creach
+David Santos|Dave Santos
+[5]
+Joey Covington
+[4]

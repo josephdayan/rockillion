@@ -1,0 +1,39 @@
+prompt: Name a past or present member of U2, R.E.M., the Police or the Cure.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Sting|Gordon Matthew Thomas Sumner|Gordon Matthew Summer|Gordon Matthew Sumner|G.M. Sumner|Gordon Sumner
+Bono|Paul David Hewson
+Robert Smith|Robert James Smith|RS|Smith
+The Edge|David Evans|Dave Evans|David Howell Evans
+Michael Stipe|John Michael Stipe|Stipe|J.M. Stipe
+Adam Clayton|Adam Charles Clayton
+Larry Mullen, Jr.|Larry Mullen|Laurence Joseph Mullen Jr.|Mullen Laurence|Lawrence Joseph Mullen, Jr.
+[2]
+Stewart Copeland|Stewart Armstrong Copeland|Stuart Coppland|Copeland, Stewart|Klark Kent|Steward Copeland|Copeland
+Andy Summers|Andy Somers|A Somers|Andrew James Somers
+Peter Buck|Peter Lawrence Buck|Peter Lauwrence Buck|Buck
+Bill Berry|William Thomas Berry
+Mike Mills|Michael E. Mills|Mills
+Perry Bamonte|Perry Archangelo Bamonte|Bamonte|Perry A. Bamonte
+Simon Gallup|Simon Johnathon Gallup|Gallup
+Lol Tolhurst|Laurence Andrew Tolhurst|Tolhurst
+Jason Cooper|Jason Toop Cooper|Cooper
+Henry Padovani
+Roger O'Donnell|O'Donnell
+[3]
+Boris Williams|Williams|Boris Bransby-Williams|Boris P. Bransby Williams|Boris Peter Bransby-Williams
+Andy Anderson|Clifford Leon Anderson|Anderson
+Michael Dempsey|Dempsey
+Phil Thornalley|Philip Carden Thornalley|Phil Thornally|Phil Thomalley|Phil Tornally|Thornalley
+Matthieu Hartley|Matthieu Aiden Hartley|Hartley
+Bill Rieflin|William Fredrick Rieflin|William Rieflin
+Barrett Martin|Barret Martin
+Terry Lawless
+Joey Waronker|Joseph Waronker|Joey Waronka
+Scott McCaughey|Scott McCaughy|Scott Lewis McCaughey
+[5]
+Porl Thompson|Paul Stephen Thompson|Thompson
+[4]

@@ -1,0 +1,370 @@
+prompt: Name a song by Panic! at the Disco or twenty one pilots.
+note: Covers they played count too.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Heathens|Heathens (Sub Sonik bootleg)|Heathens (Acapella)|Heathens (Magnetude bootleg)
+Stressed Out|Stressed Out (Acapella)|Stressed Out (Artem Night Mash Up)|Stressed Out (Artem Spy Mash Up)
+I Write Sins Not Tragedies
+House of Gold|House of Gold (Acapella)|House of Gold (Vessel 10th Anniversary)
+High Hopes|High Hopes (Gozzi rmx)
+Car Radio|Car Radio (Vessel 10th Anniversary)|Car Radio (acapella)
+Ride
+Say Amen (Saturday Night)|Say Amen
+[2]
+Jumpsuit
+Nico and the Niners
+Ode to Sleep|Ode to Sleep (Acapella)|Ode to Sleep (Vessel 10th Anniversary)|Ode to Sleep (a cappella)
+Trees|Trees (Vessel 10th Anniversary)
+But It's Better If You Do
+Guns for Hands|Guns For Hands (Vessel 10th Anniversary)|Guns for Hands (Acapella)
+We Don't Believe What's on TV
+Lane Boy
+The Hype|The Hype (Berlin)
+Migraine|Migraine (Acapella)|Migraine (Vessel 10th Anniversary)
+Tear in My Heart
+Chlorine
+My Blood
+Heavydirtysoul
+Mad as Rabbits
+Goner|Goner (Acapella)
+The Only Difference Between Martyrdom and Suicide Is Press Coverage
+This Is Gospel
+Nine in the Afternoon
+Shy Away
+Miss Jackson
+Overcompensate
+The Craving
+Northern Downpour|Northern Downpour (snippet)
+[3]
+Next Semester
+Don't Threaten Me With a Good Time
+Build God, Then We'll Talk|Build God, The We'll Talk
+Lying Is the Most Fun a Girl Can Have Without Taking Her Clothes Off
+The Judge
+The Run and Go|The Run and Go (Vessel 10th Anniversary)
+Backslide
+Forest
+Level of Concern
+Midwest Indigo
+Nails for Breakfast, Tacks for Snacks
+Navigating
+Oldies Station
+Paladin Strait|Paladin Strait (official placeholder)
+Routines in the Night
+The Outside
+House of Memories
+Can't Help Falling In Love
+Cut My Lip
+Doubt
+Fairly Local|Fairly Local (Acapella)
+Lavish
+Levitate
+Morph
+Mulberry Street
+Polarize
+Emperor's New Clothes
+Camisado
+Fake You Out|Fake You Out (Vessel 10th Anniversary)
+Message Man
+RAWFEAR
+Screen|Screen (Vessel 10th Anniversary)|Screens
+Semi-Automatic|Semi-Automatic (Vessel 10th Anniversary)
+Time to Dance
+Vignette
+Hallelujah
+That Green Gentleman|That Green Gentleman (Things Have Changed)
+Addict With a Pen
+Fall Away|Fall Away (Battle Of The Bands)
+I Constantly Thank God for Esteban
+Kitchen Sink
+Lovely
+Neon Gravestones
+Saturday
+Slowtown
+Taxi Cab
+Time to Say Goodbye
+Viva las Vengeance
+Girls / Girls / Boys
+Nicotine
+Air Catcher
+Behind the Sea
+Car Radio Live
+Death of a Bachelor
+Downstairs
+Drag Path
+Holding On to You Live
+Hometown
+Leave the City
+London Beckoned Songs About Money Written by Machines
+[5]
+Holding On to You|Holding On to You (Vessel 10th Anniversary)|Holding Onto You
+[4]
+9 Crimes
+A Car, a Torch, a Death
+A Few Older Ones
+Addict With a Pen/Migraine/Forest/Fall Away
+All by Yourself
+All I Do Is Win ft. Tyler's Dad
+All the Boys
+All the Small Things/ Lane Boy/ Redecorate
+Always
+Anathema
+At the Risk of Feeling Dumb
+Bandito
+Be Concerned
+Before You Start Your Day
+Bellkit
+Bennie and the Jets
+Bittersweet
+Blue Score 002
+Bohemian Rhapsody
+Bounce Man
+Boys Will Be Boys
+Campfire Set
+Cancer
+Can't Fight Against the Youth
+Can't Help Falling in Love Cover - Live @ Ohio Stadium
+Can't Help Falling in Love Live
+Casual Affair
+Center Mass
+Center Mass - Live @ Ohio Stadium
+Chlorine - Live @ Ohio Stadium
+Chlorine/Mulberry Street
+Choker
+Christmas Saves the Year
+City Walls
+Classic
+Clear
+C'mon
+Collar Full
+Cottonwood
+Crazy=Genius
+Creepy
+Dancing's Not a Crime
+DATA TRACK
+Days Lie Dormant
+Decaydance Lullaby
+Disco
+Do It to Death
+Do You Know What I'm Seeing?
+Don't Let the Light Go Out
+Don't Look Back In Anger
+Doubt - Live @ Ohio Stadium
+Downstairs - Live @ Ohio Stadium
+Drag Path - Live @ Ohio Stadium
+Drum Show
+Drum Show - Live @ Ohio Stadium
+Dying in LA
+Encore
+Fairly Local - Live @ Ohio Stadium
+Fake You Out/Guns For Hands
+Fake You Out Live
+Far Too Young to Die
+Feels Like Christmas
+Folkin' Around
+Forest - Bonus Track
+Formidable
+Friend, Please|Friend, Please (Battle Of The Bands)
+From a Mountain in the Middle of the Cabins
+(Fuck a) Silver Lining|Silver Lining
+Garbage
+Girl That You Love
+Glowing Eyes
+Glowing Eyes - Bonus Track
+God Killed Rock and Roll
+Golden Days
+Goner - Live @ Ohio Stadium
+Good Day
+good life
+Guns For Hands Live
+Guns for Hands - Live @ Ohio Stadium
+Guns for Hands/Morph/Holding On to You
+Halo Theme/Jumpsuit/Heavy Dirty Soul
+Hate My Car Radio
+Heathen Thieves Love Lamborghini's
+Heathens Live
+Heathens - Live @ Ohio Stadium
+Heavydirtysoul Live
+Heavydirtysoul - Live @ Ohio Stadium
+Hey Jude
+Hey Look Ma, I Made It
+Hey Ya!
+Holding on to You - Live @ Ohio Stadium
+Holding On to You/Vingette
+Hometown - Live @ Ohio Stadium
+House of Gold/Brown Eyed Girl
+House of Gold Live
+Hurricane
+I Have Friends in Holy Spaces
+I Wanna Be Free
+IDGAF
+Implicit Demand for Proof
+Implicit Demand For Proof/Guns For Hands
+Impossible Year
+Intentions
+Interlude
+Intermission
+Into the Unknown
+Into the Unknown - From "Frozen 2"
+Iris
+Isle of Flightless Birds
+Isle of Flightless Birds Live
+Isle Of Flightless Birds - Live @ Ohio Stadium
+It's Almost Halloween
+Japan Bonus Tracks: I Write Sins Not Tragedies
+Japan Bonus Tracks: Nine in the Afternoon
+Japan Bonus Tracks: Victorious
+Jar of Hearts
+Johnny Boy|Johnny Boy (Battle Of The Bands)
+Josh Drum Battle
+Josh Dun Drum Battle
+Josh Surf - Live @ Ohio Stadium
+Jump Around
+Jump Around Live
+Jumpsuit/Heavydirtysoul
+Jumpsuit - Live @ Ohio Stadium
+Jumpsuit / Nico and the Niners
+(Just a) Simple Sponge|Simple Sponge
+Kaleidoscope Eyes
+Karma Police
+King of the Clouds
+Kitchen Sink - Bonus Track
+LA Devotee
+Lane Boy/Redecorate
+Lane Boy (TOPxMM) Live|Lane Boy Live
+Lavish/Ride
+Legend
+Let's Kill Tonight
+Live @ The Underground 8/27/2011
+Local God
+Lovely - Bonus Track
+Mad World
+Making of the Track: That Green Gentleman (Things Have Changed)|Making of the Track: That Green Gentleman
+March To The Sea (Battle Of The Bands)|March To The Sea
+Memories
+Mercenary
+Message Man - Live @ Ohio Stadium
+Message Man/Polarize
+Message Man/Polarize Live
+Middle of a Breakup
+Midwest Indigo/Stressed Out
+Migraine Live
+Migraine/Morph/Holding On to You
+Morph/The Hype - Live @ Ohio Stadium
+Movin' Out (Anthony's Song)|Movin' Out
+Mulberry Street - Live @ Ohio Stadium
+Navigating/At The Risk Of Feeling Dumb - Live @ Ohio Stadium
+Nearly Witches (Ever Since We Met...)|Nearly Witches
+Ned's Cozy Fireplace
+Never Take It
+New Perspective
+Next Semester - Live @ Ohio Stadium
+Nico and the Niners/Heavydirtysoul
+Nico and the Niners - Live @ Ohio Stadium
+Nico/Heavydirtysoul
+No Chances
+No Woman No Cry/Ride
+Not Today
+Ode to Sleep Live
+Ode to Sleep - Live @ Ohio Stadium
+Oh Glory
+Oh, Ms. Believer
+Old Fashioned
+Oldies Station - Live @ Ohio Stadium
+One (Milky) Way|One Way
+One of the Drunks
+Overcompensate - Live @ Ohio Stadium
+Paladin Strait/Bandito
+Pas de Cheval
+Pet Cheetah
+Pet Cheetah - Live @ Ohio Stadium
+Pianobeat
+Polarize - Live @ Ohio Stadium
+RAWFEAR - Live @ Ohio Stadium
+Ready to Go (Get Me Out of My Mind)|Ready to Go
+Redecorate
+Regg
+Relax, Relapse
+Ride Live
+Ride - Live @ Ohio Stadium
+Roaring 20s
+Robot Voices
+Robot Voices - Live @ Ohio Stadium
+Routines In The Night - Live @ Ohio Stadium
+Ruby
+Sad Clown
+Sarah Smiles
+Save
+Say It Louder
+Screen Live
+Screen - Live @ Ohio Stadium
+Screen/The Judge
+Screen/The Judge Live
+Semi-Automatic Live
+Seven Nation Army
+Seven Nation Army Cover - Live @ Ohio Stadium
+She Had the World
+She's a Handsome Woman
+Shy Away/Heathens/Next Semester
+Shy Away - Live @ Ohio Stadium
+Smithereens
+Snap Back
+Something About Maggie
+Sports Desk/FPESPN - Part Four - Live @ Ohio Stadium
+Sports Desk/FPESPN - Part One - Live @ Ohio Stadium
+Sports Desk/FPESPN - Part Three - Live @ Ohio Stadium
+Sports Desk/FPESPN - Part Two - Live @ Ohio Stadium
+Stall Me
+Star Spangled Banger
+Starboy
+Stressed Out Live
+Stressed Out - Live @ Ohio Stadium
+Sugar Soaker
+Tally
+Tally - Live @ Ohio Stadium
+Tear in My Heart - Live @ Ohio Stadium
+Tear in My Heart (TOPxMM) Live|Tear in My Heart Live
+Techno2
+The Ballad of Mona Lisa
+The Calendar
+The Contract
+The Contract - Live @ Ohio Stadium
+The Craving (Jenna's Version)/Tear In My Heart|The Craving /Tear In My Heart
+The End of All Things
+The Good, the Bad and the Dirty
+The Greatest Show
+The Judge/Cut My Lip
+The Kids From the March to the Sea
+The Line
+The Next Episode
+The Next Episode Live
+The Overpass
+The Pantaloon
+The Piano Knows Something I Don't Know
+The Run and Go Live
+This Is Halloween
+Tonight, Tonight
+Torchbearer's Theme - Live @ Ohio Stadium
+Trade Mistakes
+Trapdoor|Trapdoor (Battle Of The Bands)
+Trees Live
+Trees - Live @ Ohio Stadium
+Trees - Truce
+Truce|Truce (Vessel 10th Anniversary)
+Tubthumping
+Turn Off the Lights
+Twenty-Four
+Two
+Vegas Lights
+Victorious
+We Don't Believe What's On TV Live
+Webseries001
+Webseries002
+Webseries003
+Webseries004
+Webseries005
+Webseries006
+We're So Starving
+When the Day Met the Night

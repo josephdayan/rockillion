@@ -1,0 +1,391 @@
+prompt: Name a song by Van Halen.
+note: Covers and live favorites count.
+kind: title
+group: songs
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Eruption|Eruption (Tapping Solo)
+Runnin' With the Devil|Running With the Devil
+Panama
+Ain't Talkin' 'bout Love|Ain't Talking 'Bout Love|Ain't Talkin About Love|Ain't Talkin''Bout Love
+You Really Got Me|You Really Got Me (incl.Happy Trails)
+Hot for Teacher|Hot From Teacher|Hot for Teacher (Solo)
+Jump|Jump (Riff 2)
+[2]
+Best Of Both Worlds
+Right Now
+Dreams
+On Fire
+When It's Love
+Top of the World|Top of the Word
+Why Can't This Be Love
+Ice Cream Man
+Poundcake|Pound Cake
+Somebody Get Me a Doctor|Somebody Get Me A Doctor (Incl "I'm So Glad")|Somebody Get Me A Doctor (incl.I'm So Glad)|Somebody Get Me Doctor|Somebody Get a Doctor
+Unchained|Unchained (Incl "Drum Solo")
+Feel Your Love Tonight|Feel Your Love Tonigh
+Little Dreamer|Little Drumer
+Atomic Punk|Atomic Punks
+She's the Woman
+Dance the Night Away
+House of Pain|House in Pain|House of Pain (partial)
+D.O.A.
+[3]
+Little Guitars|Little Guitar
+I'll Wait
+Finish What Ya Started|Finish What You Started
+Love Walks In
+Beautiful Girls
+Jamie's Cryin'|Jamie's Crying|Jamie's Cryin' (Solo)
+Romeo Delight
+Runaround
+Everybody Wants Some!!
+Humans Being
+So This Is Love?|So This Is The Love
+Big Trouble
+Eagles Fly
+Amsterdam
+Bottoms Up!
+Judgement Day
+Let's Get Rockin'|Lets Get Rocking
+Put Out the Lights
+Secrets
+I Can't Drive 55
+Summer Nights
+Take Your Whiskey Home
+Voodoo Queen|Vodoo Queen
+I'm the One|I'm The One (Show Your Love)|Show Your Love (I'm The One)
+One Way to Rock
+Can't Stop Lovin' You|Can't Stop Loving You
+Cathedral|Cathetral
+Happy Trails
+In a Simple Rhyme
+Light Up the Sky|Light in the Sky|Light Up the Sky (incl. drum solo)
+Pretty Woman|(Oh) Pretty Woman
+Show Your Love|Show Me Your Love
+There's Only One Way to Rock
+Good Enough
+Last Night
+Man on a Mission|A Man on a Mission
+Mine All Mine
+The Full Bug|Full Bug
+You're No Good
+Babe Don't Leave Me Alone|Babes Don't Leave Me Alone|Baby Don't Leave Me Alone
+Mean Street
+Hear About It Later
+Fools
+Get the Show on the Road
+I Wanna Be Your Lover
+[5]
+Hang 'em High|Hang'em High
+[4]
+1984 Memorial Day Radio Special (1 of 3)|1984 Memorial Day Radio Special
+30 Days in the Hole
+51-50
+"5150"
+79th and Sunset
+A Apolitical Blues
+A. (F. U.) (Naturally Wired)
+About Not Having Infinite Time
+Act Like It Hurts
+Aftershock
+Aftershow
+A.F.U. (Naturally Wired)|A.F.U.
+All That I Need
+All That I Needed
+Amnesty Is Granted
+And the Cradle Will Rock...
+And the Cradle Will Rock... / Could This Be Magic?
+Angel Eyes
+Appreciating Music
+As Is
+Atomic Queen
+Baby What You Want Me to Do
+Bad Women
+(Bad Women) Peace of Mind|Peace of Mind
+Balance Album Release Party
+Ballot or the Bullet
+Baluchitherium
+Beat It|Beat It (Solo Overdub)
+Beats Workin'
+Becoming Predictable
+Beer Drinkers and Hell Raisers
+Believe Me
+Best Of The Worlds
+Big Bad Bill (Is Sweet William Now)|Big Bad Bill
+Big Fat Money
+Big River
+Bitch
+Black and Blue|Black and Blue (Fade)
+Black Star
+Blood and Fire
+Blues Beaker
+Born in the Bayou
+Bright Lights, Big City
+Bring on the Girls|Bring on the Girls (Beautiful Girls)
+Brown M&M's
+Brown Sugar
+Bullet Head|Bullethead
+Bullithead
+Cabo Wabo
+Can't Get Enough
+Can't Get This Stuff No More
+Cathedral - House Of Pain
+Chevrolet
+China Town
+CHR Remix No. 1
+CHR Remix No. 2
+Communication Breakdowm
+Constructing Songs
+Could This Be Magic?
+Creating Original Material
+Credits
+Crossing Over
+Crossroads
+Crossroads Blues
+D. O. A.
+Dance the Night Away / Outta Love Again
+Dancing in the Street
+Dave, Alex & Jim Ladd
+Dave Raps
+Dazed and Confused
+Dead or Alive
+Deeper Kind of Love
+Deeper Kinda Love
+"Dirty Movies"
+Dirty Water Dog
+Doin' Time
+Don't Call Us, We'll Call You|Don't Call Us
+Don't Fight It
+Don't Leave Me Alone
+Don't Tell Me (What Love Can Do)|Don't Tell Me
+Down by the River
+Down in Flames
+Drive 55
+Drop Dead Legs
+Drum Struck
+Eagle Fly (live version Previously Unreleased))|Eagle Fly )
+Eddie's Warming Up
+Everybody Wants Some Pt. 1
+Everybody Wants Some Pt. 2
+Eyes of Nite
+Eyes of the Night
+Feel Your Love Tonite
+Feelin'|Feelin's
+Feels So Good|Feels So Good (LP)
+Fell Like Bugs
+Fire in the Hole
+Firehouse
+First Public Performance
+Five Sides to Every Coin
+For Unlawful Carnal Knowledge Album Network Premier
+Founding Love Again
+From Afar
+"Fus Elise"
+Gentlemen of Leisure
+Get Away From You
+Get Back
+Get Down Tonight
+Get Up
+Girl Gone Bad
+Give To Live
+Glitter
+Gloria
+Goin' Down
+Going on Adventures
+Gonna Take a Lot of Drugs
+Gonna Take a Lotta Drugs
+Goodbye to Jane
+Growth
+Guitar Solo (incl. Eruption)|Guitar Solo
+Guitar Solo Pt. 1
+Guitar Solo Pt. 2
+Heartbreak Hotel
+(Here's) Just What You Want|Just What You Want
+High Hopes
+Honeybabysweetiedoll
+Honolulu Baby
+Hot Summer Nights|Hot Summer Night
+Hots on for Nowhere
+How Many Say I
+I Can't Stop Lovin' You|I can't stop loving you (Radioactiva)|I can't stop loving you
+I Fought the Law
+I Live With Fools
+I Wan't Drive 55
+I Want Some Action
+I Want to Be Your Lover
+If You Can't Rock Me
+In for the Kill
+In 'n' Out
+Inside
+Instrumental
+Into
+Intruder
+Intruder - (Oh) Pretty Woman|Intruder - Pretty Woman
+It's About Time
+Jamie's Got Back
+Jean Genie|The Jean Genie
+Josephina
+Keep Playin' That Rock 'n' Roll|Keep Playing That Rock 'n' Roll
+Kicks
+La Grange|La Grande
+Large Cal Auto Sweep
+Last Child
+Learn to See
+Learning My Craft
+Learning to See
+Leg Splits
+Let Me Out
+Let Me Swim
+Let Me Swim in Your Ocean
+Live for the Music
+Loss of Control
+Love Comes Walking In
+Love Walks In / Summer Nights
+Lucille
+Make It Last
+Making Music Is Like Making Cars
+Man on the Silver Mountain
+Maybe I'm a Leo
+Me Wise Magic
+Might Just Take Your Life
+Mike's Bass Solo - Somebody Get Me A Doctor
+Mississippi Queen
+More Dave, Alex & Jim Ladd
+Musical Influences
+My Generation
+Neworld
+No More Waiting
+Not Enough
+Oceanside
+Once
+One Foot out the Door
+One I Want|The One I Want
+One More Time
+One Night
+Osaka Gypsy Woman Blues
+Outside Woman Blues
+Outta Love
+Outta Love Again
+Outta Space
+Piece of Mind
+Pleasure Dome
+Pot of Gold at the End of the Rainbow
+Primary
+Push Comes to Shove
+Put Out Your Lights
+Radio Live
+Red
+Right Here, Right Now
+Rock And Roll|Rock 'n' Roll
+Rock Candy
+Rock 'n' Roll All Nite|Rock and Roll All Nite
+Rock 'n' Roll Hoochie Coo
+Rock 'n' Roll Hoochie Koo|Rock and Roll Hoochie Koo
+Rock Steady
+Rockin' in the Free World
+Rock'N'Roll|Rock'n Roll
+Run With The Devil
+Sam Speaks
+Secrets / Big Bad Bill
+Shapes of Things
+Simple Rhyme|A Simple Rhyme
+Sinner's Swing!
+Sittin' on the Dock of the Bay
+Sleepless Nights
+Sleepless Nites
+So This Is Love? / Hear About It Later
+Somebody Get Me a Doctor I'm so Glad
+Someday
+Song Design
+Sound, Style, and Symbol
+Source of Infection
+Spanish Fly
+Spanish Fly/Eruption
+Spanked
+Stairway to Heaven
+Standing on Top of the World
+Star Fleet
+Stay Frosty
+Still Alive and Well
+Stone Cold Sober
+Storytime With Dave and Drums
+Storytime With Dave and End of Show
+Storytime With Dave and Guitar
+Strung Out
+Sucker in a 3 Piece
+Summertime Blues
+Sunday Afternoon in the Park
+Superstition
+Superstitious
+Surrounded by the Pros
+Sweet Emotion
+Take It Back
+Take Me Back (Deja Vu)|Take Me Back
+Taking Music Seriously
+Talk
+Talkin' 'Bout Love
+Tattoo
+That's Why I Love Ya
+The Best Ones Last Forever
+The Dream Is Over|This Dream Is Over|Dream Is Over
+The Fool And Me
+The Ghost in the Machine
+The Grind
+The Love
+The Most Unusual Concert Appearance
+The Ocean
+The Rover
+The Seventh Seal|Seventh Seal
+The Trouble With Never
+Time's a Waste
+To Be Yourself
+Top Jimmy
+Tora! Tora!
+Tour Song
+Trampled Under Foot
+Tropic Of Capricorn
+Tush
+Twist and Shout
+Ultra Bass
+Ultra Bass - Purple Haze
+Unchained / So This Is Love?
+Unreleased
+Up for Breakfast
+Van Halen
+VH STORY PT1
+VH STORY PT2
+Waiting for the Bus
+Walk Away
+Walk This Way
+We All Had a Real Good Time
+We Die Bold
+We Die Young
+What Kind of Person
+When The Eagle Flies
+Where All the Heat Comes From
+Where Have All the Good Times Gone
+Where the Inspiration Comes From
+Where Were You Last Night
+Why History Is Great
+Wild Fire
+Wild Life #4
+Wild Life Closing Theme
+Wild Life Opening Theme
+Wild Life Soundtrack #2
+Wild Life Soundtrack #3
+Wild Thing|Wild Things
+Wildfire
+Without You
+Woman in Love|Women In Love
+Women & Children First
+Women and Movies
+Won't Get Fooled Again
+Year and a Day
+Year to the Day
+You and Your Blues
+You Don't Have to Go
+You Really Got Me/Cabo Wabo
+You Really Got Me - Panama
+Young & Wild|Young Wild
+Young Man Blues

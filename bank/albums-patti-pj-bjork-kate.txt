@@ -1,0 +1,276 @@
+prompt: Name an album by Kate Bush, Björk, PJ Harvey or Patti Smith.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Hounds of Love|Jauría de amor|Hounds of Love (collector's edition)|Hounds of Love / Lionheart / The Kick Inside
+The Kick Inside|La patada interior|The Kick Inside / Lionheart|The Kick Inside / Lionheart / Never for Ever|The Kick Inside / Never for Ever
+Horses|Horses (50th Anniversary)
+Volta
+Biophilia|Biophilia (Deluxe Edition)
+Never for Ever|Never for Ever (2018 Remaster)
+[2]
+The Dreaming
+50 Words for Snow
+The Sensual World
+Aerial
+Dry
+Rid of Me
+Let England Shake|Let England Shake - Demos
+Selmasongs|Dancer in the Dark|Selma Songs|Selmasongs: Music from the motion picture soundtrack 'Dancer in the Dark'
+Stories From the City, Stories From the Sea|Stories From the City, Stories From the Sea - Demos
+To Bring You My Love|To Bring You My Love - Demos
+Is This Desire?|Is This Desire? - Demos
+White Chalk|White Chalk - Demos
+[3]
+Director's Cut
+Gone Again
+The Whole Story|Kate Bush: The Whole Story|The Extended Whole Story
+Twelve|Twelve / Banga
+Uh Huh Her|Uh Huh Her - Demos
+Dream of Life
+Trampin'
+4-Track Demos
+A Woman a Man Walked By
+The Hope Six Demolition Project|The Hope Six Demolition Project - Demos
+Gung Ho
+Peace and Noise
+I Inside the Old Year Dying
+Banga
+Land|Land (1975-2002)
+Cambridge|1998-12-02: Europa: Corn Exchange, Cambridge, UK|Live at Cambridge
+Live at Hammersmith Odeon|Feel It Live|Wow|Mystic Lady
+The Peel Sessions: 1991-2004|The Peel Sessions
+Voltaïc
+This Woman's Work: Anthology 1978-1990|This Woman's Work|This Woman's Work: Extended Edition I|This Woman's Work: Extended Edition II
+Ask The Angels
+Biophilia Live Collection
+Björk|1977|The Observer|Exclusive to Readers of The Observer: Björk|The Observer: Björk|Björk: The Times Newspaper Special
+Covers The Rolling Stones
+Debut|Debut / Post
+February 10, 1971
+Fossora
+Gling-Gló|Gling-Gló: Live at the Hótel Borg, Iceland
+Homogenic
+MTV Unplugged & Live
+[5]
+Lionheart|Lionheart / The Dreaming
+[4]
+05-10-1995: Macky Auditorium, Boulder|05-10-1995
+1979 Television Special|Angels on Earth
+1999: John Peel BBC|1999
+4 Sucessos
+A Perfect Day in Boston
+Acoustic 1994
+Acoustically Happy
+Alchemy
+All About Eve|All About Eve (original music)
+All Is Full of Björk
+Alone at My Piano
+Ambient Playlist
+Another Dimension|Another Dimension (live Los Angeles '76)
+Apollo Theater Manchester 1979 Complete Version
+Apple Music Live: Björk|Apple Music Live|Apple Music Live: Björk (Cornucopia)
+Army of Me - Remixes and Covers|Army of Me
+Aspects of the Sensual World
+At the Cirkus 2004
+B-Sides|B-Sides, Volume 1: 1993-2000|The B Sides
+B-Sides & Collaborations
+B-Sides and Rare|Rare B-Sides
+B-Sides, Demos & Rarities
+Back Sides
+Bad Sisters|Bad Sisters (Original Series Soundtrack)|Bad Sisters: Season 2
+Ballads Collection
+Barnabarn
+Bastards
+Because the Night
+Before the Dawn
+Best of the Other Sides
+Best "Rare" Remixies
+Best "Rare" Remixies #2
+Best "Rare" Remixies #3
+Best "Rare" Remixies #4
+Best Remixes
+Bicentenary Blues
+Biophilia Live
+Biophilia RMX Sessions
+Björk in Paris
+Björk in Stein
+Björk Orkestral with the Hamrahlíð Choir
+Black Monsoon
+Blue Girl
+Bring On the Eskimoes
+Broadcast Collection 1975-1979
+Build Me a Woman
+Butterfly Kisses
+Cathy's Album Too - Home Demo Recordings|Cathy's Album Too
+Cathy's Home Demos|Cathy Demos|Practise Makes Perfect: Piano Demos No. 1
+CBGB New York 1979
+CBGB's 1979
+Celebrating Wood and Metal
+C'mon Polly
+Collection 2000
+Collectors Promo & Demo Compilation
+Comeback
+cornucopia : live|c|cornucopia
+Cover Me
+Curated by Record Store Day
+Debut Live|Live Debut|The Live Debut
+Demogenic
+Demos: The Phoenix Recordings / Studio Sessions|Demos
+Depravity|Depravity (New York May 28th 1975)
+Desire Road
+Diamond Collection
+Diva Goddess Remix Album I
+Diva Goddess Remix Album II
+Divine Intervention
+Drawing Restraint 9
+Dry - Demos
+Early Demos (1973-1980) & Additional Rare Tracks
+Easter Rising|Easter Rising (Live)
+Emotional Landscapes
+Europe 1993
+Exodus
+Family Tree
+王菲的最愛: Faye Wong's Favourite|王菲的最愛
+Flashes In My Dreams|Flashes In My Dreams (Waterfestival)
+Forestglade 2001
+Forestglade Queenie
+Free Music Store
+Fruit
+Gold Ballads
+Gold Collection 2001
+Greatest Hits
+Greatest Hits: Volumen 1993-2003
+Harder B-Sides 1995-2001
+Homogenic Live
+Hyper
+Hyperbolic
+Hypergenic
+I Am the Fuck
+I Don't Recognize Myself
+I Go Humble
+I miti musica: Patti Smith|I miti musica
+In-Store Sampler
+It's Show Time
+iTunes Originals: PJ Harvey|iTunes Originals
+iTunes Session
+Jungle Queen
+Kate Bush
+Kimberly
+Kiss Me: Greatest Hits '98|Kiss Me
+La Route du Rock
+Later With Jools Holland
+Later With Jools Holland and More
+Let's Deodorize the Night: Live at the Bottom Line 1975|Let's Deodorize the Night
+Lick My Legs
+...Like Someone in Love
+Live at Montreux 2005
+Live at The Bottom Line NYC December 27, 1975
+Live at the Wireless
+Live Behaviour
+Live in Berlin
+Live in France 2004
+Live in Italy
+Live in Oregon 1978
+Live in Toronto 1995
+Live @ KCRW's Morning Becomes Eclectic
+Livebox
+Livebox Sampler
+London Tide|London Tide (World Premiere Recording)
+Love Me, Polly
+Magic
+Maniac B-Sides 1991-1995
+Medúlla
+Medulla Remix + Rare - Best "Rare" Remixies #5|Medulla Remix + Rare
+Medulla Remix + Rare, Ver.2 - Best "Rare" Remixies #6|Medulla Remix + Rare, Ver.2
+Medulla Remix + Rare, Ver.3 - Best "Rare" Remixies #7|Medulla Remix + Rare, Ver.3
+Medúlla RMX Sessions
+Moments of Pleasure: The Best Works 1978-1993|Moments of Pleasure
+Monday Night at the London Palladium
+Moving
+MTV History 2000: Björk|MTV History 2000
+My Lagan Love
+My Life
+New York 1975
+No Place Like Home
+On Stage
+On the Box
+One Day in Aarhus
+Original Album Classics
+Orkestral Live
+Outside Society
+Paths That Cross
+Patti Smith x2: Horses / Easter|Patti Smith x2
+Philadelphia Rock
+Polly Magoo
+Post
+Post Live
+Pretty in Pink
+Pretty Polly
+Pump It Up
+Quiet Fireworks
+Radio Mixes|Radio Mixes (Rarities on Compact Disc)
+Rare
+Rarities
+Raw and Rare
+Remastered in Vinyl I
+Remastered in Vinyl II
+Remastered in Vinyl III
+Remastered, Part I|Remastered|Remastered, Part II
+Remixes
+Roots
+Running Up That Hill|Running Up That Hill (Remixes)
+Sampler
+Selection from 'The Other Sides'
+Send Your Love To Me
+Shepherds Bush Empire|Shepherd's Bush Live
+Shrubberies
+Singles Collection '99
+So Happy
+Stories From Winter
+Sugar Candy Kisses|Violently Live
+Summer Cannibals
+Superbunny
+Superstars Best Collection
+(____surrounded):
+Teenage Perversity & Ships in the Night
+Telegram
+Tell It Like It Is
+The AUDIOPHILE Mix
+The Björk Sides: The B-Sides|The Björk Sides
+The Early Years
+The Falling - B-Sides 2001 - 2008|The Falling
+The Golden Unplugged Album
+The Hair of the Hound
+The Iceland Mysteries
+The Iceland Saga
+The Mystic of Iceland
+The Other Sides
+The Patti Smith Masters|The Patti Smith Masters (The Collective Works)
+The Red Shoes
+The Second Debut
+The Secret Solo Show
+The Single File 1978-1983
+The Slow Drug
+This Woman's Work III
+Three
+Tibetan Freedom Concert
+To Date
+Under The Ivy
+Unplugged
+Unplugged + Bonus Tracks
+Utopia
+Vespertine
+Vespertine Live
+Vespertine Live at Royal Opera House|At the Royal Opera House
+Vessel
+Volta RMX Sessions
+Volumen
+Vulnicura
+Vulnicura Live
+Vulnicura Remix Project, Part One|Vulnicura Remix Project|Vulnicura Remix Project, Part Three
+Vulnicura Strings
+Whispering Poems|2001-10-05: Radio City Music Hall, NY, USA
+You Light Up My Life

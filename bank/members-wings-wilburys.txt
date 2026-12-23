@@ -1,0 +1,36 @@
+prompt: Name a past or present member of Wings, the Traveling Wilburys or the Heartbreakers.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Bob Dylan|Boy Dylan|DYLYN Bob|Lucky Wilbury|Blind Boy Grunt|Jack Frost|Dylan|Bob D|Robert Allen Zimmerman|Boo Wilbury|Bob Landy|Robert Dylan|Robert Zimmerman
+Paul McCartney|Sir James Paul McCartney|James Paul McCartney|Paul Mc Cartney|Apollo C. Vermouth|Paul Ramon|Pecan Army Cult|Pete Mitchell|Racy Tune Clamp|Superweed|Bernard Webb|Tuna Cycle Pram|McCARTNEY, Paul
+George Harrison|Nelson Wilbury|Spike Wilbury|George Harrison and Friends|George Harrysong|G. Harrison|George Harrison MBE
+Roy Orbison|Lefty Wilbury|Roy Orbinson|Roy Orbsion|Roy Orbisson|Ray Orbison|Roy Kelton Orbison|The Big O|Orbison
+Tom Petty|Thomas Earl Petty|Charlie T. Wilbury, Jr.|Muddy Wilbury
+Linda McCartney|Linda Louise McCartney
+Jeff Lynne|Jeff Lynn|Jeffrey Lynne|Otis Wilbury|Clayton Wilbury
+[2]
+Denny Laine|D. Laine|Brian Hines|Brian Frederick Arthur Hines
+Dhani Harrison|Ayrton Wilbury
+Jim Keltner|James Lee Keltner|Buster Sidebury
+Mike Campbell|Michael W. Campbell|Michael Wayne Campbell|Mike Cambell
+Jimmy McCulloch
+Henry McCullough|Henry Campbell Liken McCullough|Henry McCulloch
+Joe English|Joe English Band
+Benmont Tench|Benjamin Montmorency Tench III
+Laurence Juber|Lawrence Juber
+Scott Thurston
+Steve Ferrone|Stephen Ferrone|S. Ferrone
+[3]
+Ron Blair
+Steve Holley
+Howie Epstein|Howard Norman Epstein
+Denny Seiwell|Dennis Seiwell
+Phil Jones
+Stan Lynch|S. Lynch|Stanley Lynch|Stanley Joseph Lynch
+Thaddeus Richard
+[5]
+Geoff Britton
+[4]

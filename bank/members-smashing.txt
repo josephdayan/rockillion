@@ -1,0 +1,40 @@
+prompt: Name a past or present member of the Smashing Pumpkins, Hole, Garbage or the Cranberries.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Courtney Love|Courtney Michelle Harrison|Courtney Love Cobain|Courtney Michelle Love
+Dolores O'Riordan|Dolores Mary Eileen O'Riordan|Dolores Mary O'Riordan|Delores O'Riordan|Dolores O'Riordan Burton
+Billy Corgan|WPC|William Patrick Corgan, Jr.
+Shirley Manson
+Butch Vig|Bryan David "Butch" Vig|Bryan David Vigorson
+Melissa Auf der Maur|Melisa Auf Der Maur|Auf der Maur|xMAdMx|MAdM|Melissa Gaboriau Auf der Maur
+Jimmy Chamberlin|Jimmy Chamberlain|James Joseph Chamberlin
+[2]
+D'Arcy Wretzky|D'Arcy|D'arcy Elizabeth Wretzky-Brown
+Kristen Pfaff
+James Iha|James Yoshinobu Iha
+Noel Hogan|N. Hogan|Noel Anthony Hogan
+Nicole Fiorentino|Nicole Margaret Fiorentino
+Samantha Maloney|Sam Maloney
+Eric Erlandson
+Ginger Sling|Ginger A. Pooley
+Jeff Schroeder|Jeffrey Kim Schroeder
+Duke Erikson|Douglas Elwin Erikson
+Patty Schemel
+[3]
+Steve Marker|Steve W. Marker
+Mike Byrne|Michael William Byrne
+Leslie Hardy
+Fergal Lawler|Feargal Lawler
+Katie Cole
+Jack Bates
+Jill Emery
+Kiki Wong
+Mike Hogan
+Niall Quinn
+Stephen Bradley|Stephen Reid Bradley
+[5]
+Caroline Rue|Carolyn Anne Gomard
+[4]

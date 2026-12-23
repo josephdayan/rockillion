@@ -1,0 +1,68 @@
+prompt: Name a past or present member of the Grateful Dead, the Allman Brothers Band or Lynyrd Skynyrd.
+note: Touring members count.
+kind: person
+group: people
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Jerry Garcia|Jerome John Garcia
+Gregg Allman|Allman, Gregg|Greg Allman|Gregory LeNoir Allman
+Duane Allman|Allman, Duane
+Ronnie Van Zant|Ronnie Van Zandt|Ronald Wayne Van Zant|Ron Van Zant|Wicker
+Bob Weir|Robert Hall Weir|Bobby Weir
+Allen Collins|Larkin Allen Collins, Jr.
+Bruce Hornsby|Bruce Randall Hornsby|Hornsby, Bruce
+[2]
+Dickey Betts|Richard Betts|Dicky Betts|Dickie Betts|Forrest Richard Betts
+Gary Rossington|Gary Robert Rossington
+Bob Burns|Robert Burns|Robert Lewis Burns|Robert Hunter|Robert C. Hunter|Bob Hunter|Robert C. Christie Hunter
+Derek Trucks
+Ed King|Edward Calhoun King
+Phil Lesh|Philip Chapman Lesh
+Johnny Van Zant|Johnny Roy Van Zant
+Chuck Leavell|Charles Alfred Leavell
+Artimus Pyle
+Billy Powell|William Norris Powell
+Mickey Hart|Michael Steven Hartman|Mickey Hart - Planet Drum|Mickey Hart and Planet Drum|Mickey Heart
+[3]
+Berry Oakley|Raymond Berry Oakley III
+Hughie Thomasson|Hugh Edward Thomasson Jr.
+Ron "Pigpen" McKernan
+Leon Wilkeson
+Steve Gaines|Steven Earl Gaines
+Warren Haynes|Warren Dale Haynes
+Cassie Gaines
+Larry Junstrom|Lawrence E. Junstrom
+Butch Trucks
+Bill Kreutzmann|Billy Kreutzmann
+Donna Jean Godchaux|Donna Jean Godchaux-McCay|Donna Thatcher
+Michael Cartellone|Michael Crislin
+Rickey Medlocke|Ricky Medlocke|Rick Medlocke
+Ean Evans
+Peter Keys
+Brent Mydland|Brent Richard Mydland
+Jai Johanny Johanson|Jaimoe
+Rob Wasserman|Rob Wassermann
+Vince Welnick|Leo Vincent Welnick
+JoJo Billingsley
+Oteil Burbridge
+Jimmy Herring|James Robinson Herring
+[5]
+Keith Godchaux
+[4]
+Allen Woody
+Carol Chase
+Dale Krantz-Rossington
+Dan Toler|"Dangerous" Dan Toler
+David 'Frankie' Toler
+David Goldflies
+Greg T. Walker
+Jack Pearson
+Johnny Neel|Johny Neel|John Neel Amalfitano
+Lamar Williams
+Leslie Hawkins
+Marc Quiñones
+Mike Estes
+Mike Lawler|Charles Michael Lawler
+Randall Hall
+Robert Kearns
+Tom Constanten

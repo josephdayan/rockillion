@@ -1,0 +1,185 @@
+prompt: Name an album by Green Day, the Offspring or blink-182.
+note: Studio, live or greatest hits.
+kind: title
+group: albums
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+American Idiot|CD4: Live Irving Plaza, NYC, Sept 21 2004|American Idiot (20th Anniversary Deluxe Edition)|CD2: B-Sides & Bonus Tracks|CD3: Demos|American Idiot: The Original Broadway Cast Recording
+21st Century Breakdown|21st Century Breakdown / American Idiot
+Dookie|Dookie (30th Anniversary 4-track demo)
+Warning:|Warning (25th Anniversary Deluxe Edition)
+Insomniac
+nimrod.|Live at the Electric Factory|demos.
+[2]
+Kerplunk!
+¡Uno!
+39/Smooth
+Enema of the State|Enema of the State / Take Off Your Pants and Jacket / Blink-182
+Americana
+Bullet in a Bible
+Smash
+Take Off Your Pants and Jacket|Take Off Your Pants And Jacket (25 Year Anniversary Edition)
+blink-182|blink-182: Drum Play-Along Volume 10
+Cheshire Cat
+Conspiracy of One
+Dude Ranch
+[3]
+Neighborhoods
+¡Dos!
+Revolution Radio
+The Offspring|Live USA
+¡Tré!
+1,039/Smoothed Out Slappy Hours
+Ixnay on the Hombre
+Rise and Fall, Rage and Grace
+Splinter
+Days Go By
+Father of All Motherfuckers
+1,000 Hours
+Awesome as Fuck
+International Superhits!
+Saviors
+California
+Greatest Hits
+Shenanigans
+Slappy EP
+The Mark, Tom, and Travis Show|The Mark, Tom, and Travis Show (The Enema Strikes Back!)
+SUPERCHARGED|SUPERCHARGED: WORLDWIDE IN '25
+Sweet Children
+Bowling Bowling Bowling Parking Parking
+Buddha
+ONE MORE TIME...|THIS IS NOT OUR ALBUM COVER|One more Time... Part-2
+Baghdad
+NINE
+Last Night on Earth: Live in Tokyo|Last Night on Earth
+Club Me
+Tune In, Tokyo...
+[5]
+Ignition
+[4]
+爆発ライヴ1+2
+1995: Limited Edition: Chicago, IL, USA|1995
+2000 Light Years Away|2000 Light Years Away (live)
+21 Guns Live E.P.
+7 Album Box Set
+A Day Out in Paris
+A Fistfull of Dookies
+A Piece of Americana
+Americana 2000
+Anti-Depressivum
+Anti-Valentine's Day with The Offspring
+Anyway
+Attack of Insomnia
+Bad Habit
+BBC Sessions
+Best of The Offspring
+Boring Days in Paradise
+Burnout: Green Day featuring Special Guests|Burnout
+Chicago Radio '95
+Come Out and Play|Come Out and Play: Live USA 1994
+Covered In Green
+Demo #2|Demo #2 EP
+Demolicious
+Dogs Eating Dogs
+Dookie Demos
+Egocentric Plastic Men
+Enema of the State + Take Off Your Pants and Jacket|Enema of the State / Take Off Your Pants and Jacket
+Enema of the State Demo
+Flyswatter
+FM Broadcasts
+FM Broadcasts Pearl Jam & Green Day
+Foot in Mouth
+Four More Years: Odes to the All American Idiot|Four More Years
+Glastonbury Festival 1995
+God Bless Amerika
+God Bless Manchester
+Greatest Hits: God's Favorite Band
+Greatest Songs
+Green
+Green Day
+Green Day Box
+Green Day Recordings - Words I Might Have Ate|Green Day Recordings
+Green Power
+Happy Hour!
+Having a Blast
+HmmmDookie|HmmmDookie (Dancing Dog Demos - 1993)
+Icon
+Jacket of All Trades
+Just Before Bum-Out
+Just the Punk Stuff|Just the Punk Stuff (Live at the Stone Pony)
+KROQ Almost Acoustic XMAS 1214
+Let the Bad Times Roll
+Live at Heineken Music Hall in Amsterdam
+Live At The Wireless
+Live in Bogota
+Live in USA
+Live on Air
+Live Sarnya Bayfest
+Live Tracks
+Lo nuevo y lo mejor
+Lost Punk Hits!
+Memphis 1994
+more
+More Boring Days
+Move It!
+MTV Broadcast, Aragon Ballroom Chicago, November 10th, 1994
+Music Video
+Nice Guys Finish Last|Nice Guys Finish Last: House of Blues 1998
+Nimrods: The Soundtrack|Nimrods
+Nitro
+Noize Boyz
+Oh Love E.P.
+On the Radio
+...oooh what a green day!
+Otis Big Guitar Mix
+Out of Control
+Pop Disaster Tour 2002
+Pop Disaster Tour Live at Marcus Amphitheater, Milwaukee, WI, USA
+Powerheads Live
+Punk Down Under
+Punk Esteem
+Punk Riot
+Punk's Not Dead
+Radio Daze
+Radio Waves 1991-1994
+Rare Bonus Songs
+Raw & Down Under in 1995
+Rock Block Sampler
+Running & Cycling With the Offspring
+Sand in My Eyes
+School Daze
+Sessions@AOL
+Short Bus
+Silence Is the Enemy
+Smash It Up
+Snotheads
+Some of the Best|Some of the Best (so far)
+Spitting
+Studio B Sides and Rarities
+Studio Outtakes
+Sucker Punch|Sucker Punch (Live 1991)
+Sudamericana
+Summer Nationals
+Summer Sonic at Chiba Marine Stadium, Chiba, Japan
+Super Punk
+Teenage Rampage
+The Attic Children
+The B Sides
+The B-Sides File
+The Broadcast Collection 1992-1998
+The Green Day Collection
+The Next Generation
+The Revenge of the Nerds
+The Studio Albums 1990-2009
+The Urethra Chronicles
+The Year That Punk Broke
+They Came to Conquer... Uranus|They Came to Conquer
+They Were Born to Kill
+Transmissions
+Uno...Dos...Tré!
+Unplugged
+Various B.S.O.
+Wasting Time
+Welcome to Paradise: Live American Radio Broadcast|Welcome to Paradise
+Woodstock 1994|Live at Woodstock
+Woodstock Festival, Saugerties, New York, August 13th, 1994

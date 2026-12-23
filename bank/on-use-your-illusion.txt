@@ -1,0 +1,16 @@
+prompt: Name a song on Use Your Illusion I or Use Your Illusion II.
+note: Guns N' Roses, 1991.
+kind: title
+group: songs
+source: original track listings
+rejects: Sweet Child o' Mine; Welcome to the Jungle; Paradise City; Patience; Nightrain; Chinese Democracy; Sympathy for the Devil; Mr. Brownstone; Used to Love Her; Since I Don't Have You; Rocket Queen; It's So Easy
+[1]
+November Rain; Don't Cry|Don't Cry (Original)|Don't Cry (Alternate Lyrics); Knockin' on Heaven's Door
+[2]
+Live and Let Die; You Could Be Mine; Civil War; Estranged; Yesterdays
+[3]
+Dead Horse; Coma; Right Next Door to Hell; Dust N' Bones; Bad Obsession; Double Talkin' Jive; The Garden; 14 Years; Get in the Ring; Pretty Tied Up; Locomotive; Back Off Bitch; Perfect Crime; So Fine; Garden of Eden
+[4]
+You Ain't the First; Bad Apples; Shotgun Blues; Breakdown
+[5]
+My World

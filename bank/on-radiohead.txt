@@ -1,0 +1,16 @@
+prompt: Name a song on The Bends, OK Computer or Kid A.
+note: Radiohead, 1995, 1997 and 2000.
+kind: title
+group: songs
+source: original track listings
+rejects: Creep; Pyramid Song; There There; 2 + 2 = 5; Reckoner; Nude; Weird Fishes; Burn the Witch; Lotus Flower; Anyone Can Play Guitar; Talk Show Host; Bodysnatchers; Knives Out
+[1]
+Karma Police; No Surprises; Paranoid Android; High and Dry; Fake Plastic Trees
+[2]
+Everything in Its Right Place; Just; Exit Music (For a Film)|Exit Music; Street Spirit (Fade Out)|Street Spirit; Idioteque; My Iron Lung; Let Down; Lucky; Kid A
+[3]
+Airbag; Subterranean Homesick Alien; The Bends; Planet Telex; How to Disappear Completely; Climbing Up the Walls; Electioneering; The National Anthem; Optimistic; Bones; Black Star; Bullet Proof..I Wish I Was|Bullet Proof; Fitter Happier; (Nice Dream)
+[4]
+Sulk; The Tourist; Treefingers; Morning Bell; Motion Picture Soundtrack; Untitled
+[5]
+In Limbo

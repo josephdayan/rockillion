@@ -1,0 +1,16 @@
+prompt: Name a song on A Night at the Opera, News of the World or The Game.
+note: Queen, 1975, 1977 and 1980.
+kind: title
+group: songs
+source: original track listings
+rejects: Killer Queen; Don't Stop Me Now; Radio Ga Ga; I Want to Break Free; Under Pressure; Somebody to Love; A Kind of Magic; Fat Bottomed Girls; Bicycle Race; The Show Must Go On; Tie Your Mother Down; Flash
+[1]
+Bohemian Rhapsody; We Will Rock You; We Are the Champions; Another One Bites the Dust; Crazy Little Thing Called Love
+[2]
+Love of My Life; You're My Best Friend; Play the Game; Save Me; '39|39|Thirty-Nine; Spread Your Wings; Death on Two Legs|Death on Two Legs (Dedicated to...)
+[3]
+I'm in Love With My Car; Lazing on a Sunday Afternoon; The Prophet's Song; Seaside Rendezvous; Good Company; God Save the Queen; Sheer Heart Attack; It's Late; Who Needs You; My Melancholy Blues; Dragon Attack; Need Your Loving Tonight; Rock It (Prime Jive)|Rock It; Sail Away Sweet Sister; Get Down, Make Love
+[4]
+Sweet Lady; All Dead, All Dead; Fight From the Inside; Sleeping on the Sidewalk; Coming Soon
+[5]
+Don't Try Suicide
