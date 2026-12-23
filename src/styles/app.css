@@ -190,7 +190,8 @@ button {
 }
 
 .amp--lg .amp__name {
-  font-size: clamp(62px, 19vw, 90px);
+  font-size: clamp(56px, 17vw, 84px);
+  margin-left: -14px;
   text-shadow: 0 4px 0 #000;
 }
 
