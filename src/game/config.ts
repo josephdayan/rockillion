@@ -9,5 +9,9 @@ export const SECONDS_PER_QUESTION = 25;
 export const ARCHIVE_PRICE = '$4.99';
 /** Shown at the bottom of shared results; empty leaves the line out. */
 export const SHARE_URL = (import.meta.env?.VITE_SHARE_URL as string | undefined) ?? '';
-/** Stripe Payment Link for the archive. Until one is set, the archive is free for everyone. */
-export const PAYMENT_LINK = (import.meta.env?.VITE_STRIPE_PAYMENT_LINK as string | undefined) ?? '';
+/**
+ * Stripe Payment Link for the archive unlock (https://buy.stripe.com/…). Paste it here, or set
+ * VITE_STRIPE_PAYMENT_LINK, which overrides it. Until there is one, the archive stays locked and
+ * its button reads "Checkout opens soon".
+ */
+export const PAYMENT_LINK = (import.meta.env?.VITE_STRIPE_PAYMENT_LINK as string | undefined) || '';

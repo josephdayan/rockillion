@@ -49,8 +49,22 @@ All are off until their variable in `.env.example` is set.
 
 - **Rejected answers and question ideas** (recommended): run `supabase/migrations/001_feedback.sql` in a
   Supabase project of Rockillion's own, then set `VITE_SUPABASE_URL` and `VITE_SUPABASE_KEY`.
-- **Paid archive:** a Stripe Payment Link in `VITE_STRIPE_PAYMENT_LINK`, with success URL
-  `https://<domain>/?session_id={CHECKOUT_SESSION_ID}`, plus the server variables. Until then the archive is free.
 - **Ads:** `VITE_ADSENSE_CLIENT` and its slots. **Visitor counts:** `VITE_VERCEL_ANALYTICS=1`.
+
+## Selling the archive
+
+The last 15 days cost $4.99 once. Everything is built; it needs a Stripe link:
+
+1. In Stripe, create a product at $4.99 (one-time) and a Payment Link for it. Under "After payment", redirect to
+   `https://<domain>/?session_id={CHECKOUT_SESSION_ID}`.
+2. Paste the link into `PAYMENT_LINK` in `src/game/config.ts` (or set `VITE_STRIPE_PAYMENT_LINK` in Vercel).
+   Until then the archive is locked and its button reads "Checkout opens soon".
+3. Set these in Vercel, marked Sensitive, so `api/verify.ts` can confirm each payment with Stripe:
+   `STRIPE_SECRET_KEY` (a restricted key with only *Checkout Sessions: Read*), `STRIPE_PAYMENT_LINK_ID`
+   (`plink_…`) and `UNLOCK_SIGNING_SECRET` (any long random string). Without the key, the archive still
+   unlocks when a buyer returns from the link, unverified.
+
+The unlock is saved in the buyer's browser. A payment that is still clearing is checked again on the next visit.
+The price shown is `ARCHIVE_PRICE` in `src/game/config.ts`; Stripe charges what the link says.
 
 Question data: [MusicBrainz](https://musicbrainz.org) core data and [Wikidata](https://www.wikidata.org), both CC0.

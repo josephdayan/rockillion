@@ -96,6 +96,8 @@ export function App() {
   // until Stripe gives a final answer, so a slow payment (Boleto) or a failed check is retried on the
   // next visit instead of being lost with the URL.
   useEffect(() => {
+    // Nothing is on sale without a link, so nothing can have been bought.
+    if (!PAYMENT_LINK) return;
     const params = new URLSearchParams(window.location.search);
     // Any other checkout (Lemon Squeezy, Paddle, …): send buyers back to /?paid=1. Unlocks on trust.
     if (params.has('paid')) {
@@ -170,8 +172,7 @@ export function App() {
   const byId = loaded;
   const known = useMemo(() => new Set(ids ?? []), [ids]);
   const stats = useMemo(() => computeStats(save, today), [save, today]);
-  // nothing to buy yet means nothing is locked
-  const unlocked = !PAYMENT_LINK || save.unlock !== null;
+  const unlocked = save.unlock !== null;
 
   const closeModal = useCallback(() => {
     if (modal === 'howto') update((s) => void (s.seenIntro = true));
