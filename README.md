@@ -53,16 +53,14 @@ All are off until their variable in `.env.example` is set.
 
 ## Selling the archive
 
-The last 15 days cost $4.99 once. Everything is built; it needs a Stripe link:
+The last 15 days cost $4.99 once, through the Stripe Payment Link in `PAYMENT_LINK` (`src/game/config.ts`;
+`VITE_STRIPE_PAYMENT_LINK` overrides it). The link must send buyers back to
+`https://rockillion.app/?session_id={CHECKOUT_SESSION_ID}`.
 
-1. In Stripe, create a product at $4.99 (one-time) and a Payment Link for it. Under "After payment", redirect to
-   `https://rockillion.app/?session_id={CHECKOUT_SESSION_ID}`.
-2. Paste the link into `PAYMENT_LINK` in `src/game/config.ts` (or set `VITE_STRIPE_PAYMENT_LINK` in Vercel).
-   Until then the archive is locked and its button reads "Checkout opens soon".
-3. Set these in Vercel, marked Sensitive, so `api/verify.ts` can confirm each payment with Stripe:
-   `STRIPE_SECRET_KEY` (a restricted key with only *Checkout Sessions: Read*), `STRIPE_PAYMENT_LINK_ID`
-   (`plink_…`) and `UNLOCK_SIGNING_SECRET` (any long random string). Without the key, the archive still
-   unlocks when a buyer returns from the link, unverified.
+To have `api/verify.ts` confirm each payment with Stripe, set these in Vercel, marked Sensitive, and redeploy:
+`STRIPE_SECRET_KEY` (a restricted key with only *Checkout Sessions: Read*), `STRIPE_PAYMENT_LINK_ID` (`plink_…`)
+and `UNLOCK_SIGNING_SECRET` (any long random string). Until then the archive still unlocks when a buyer returns
+from the link, unverified.
 
 The unlock is saved in the buyer's browser. A payment that is still clearing is checked again on the next visit.
 The price shown is `ARCHIVE_PRICE` in `src/game/config.ts`; Stripe charges what the link says.
