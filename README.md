@@ -56,7 +56,7 @@ All are off until their variable in `.env.example` is set.
 The last 15 days cost $4.99 once. Everything is built; it needs a Stripe link:
 
 1. In Stripe, create a product at $4.99 (one-time) and a Payment Link for it. Under "After payment", redirect to
-   `https://<domain>/?session_id={CHECKOUT_SESSION_ID}`.
+   `https://rockillion.app/?session_id={CHECKOUT_SESSION_ID}`.
 2. Paste the link into `PAYMENT_LINK` in `src/game/config.ts` (or set `VITE_STRIPE_PAYMENT_LINK` in Vercel).
    Until then the archive is locked and its button reads "Checkout opens soon".
 3. Set these in Vercel, marked Sensitive, so `api/verify.ts` can confirm each payment with Stripe:

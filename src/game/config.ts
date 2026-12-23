@@ -7,8 +7,8 @@ export const QUESTIONS_PER_DAY = 7;
 export const SECONDS_PER_QUESTION = 25;
 
 export const ARCHIVE_PRICE = '$4.99';
-/** Shown at the bottom of shared results; empty leaves the line out. */
-export const SHARE_URL = (import.meta.env?.VITE_SHARE_URL as string | undefined) ?? '';
+/** Shown at the bottom of shared results. */
+export const SHARE_URL = (import.meta.env?.VITE_SHARE_URL as string | undefined) ?? 'rockillion.app';
 /**
  * Stripe Payment Link for the archive unlock (https://buy.stripe.com/…). Paste it here, or set
  * VITE_STRIPE_PAYMENT_LINK, which overrides it. Until there is one, the archive stays locked and
