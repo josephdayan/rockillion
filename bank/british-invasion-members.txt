@@ -1,0 +1,17 @@
+prompt: Name a member, past or present, of the Rolling Stones, the Who or the Kinks.
+note: Touring members count.
+kind: person
+group: people
+source: Wikipedia member lists for the three bands
+rejects: Paul McCartney; Jimmy Page; Eric Burdon; Rod Stewart; Steve Marriott; Ronnie Lane; Jeff Beck; Marianne Faithfull; Brian Epstein; Eric Clapton
+tooVague: Davies; Jones; Taylor; Townshend; Nicholls
+[1]
+Mick Jagger; Keith Richards; Pete Townshend; Roger Daltrey; Keith Moon; Charlie Watts
+[2]
+Ronnie Wood|Ron Wood; Brian Jones; Bill Wyman; John Entwistle; Ray Davies; Mick Taylor
+[3]
+Dave Davies; Zak Starkey; Ian Stewart; Kenney Jones; Mick Avory; Pete Quaife; Billy Preston; Nicky Hopkins; Bobby Keys; Darryl Jones; Chuck Leavell; Steve Jordan; Pino Palladino; Simon Townshend; Ian McLagan; Lisa Fischer; Doug Sandom
+[4]
+Dick Taylor; Tony Chapman; Carlo Little; Ricky Fenson|Ricky Brown; Colin Golding; Alan Etherington; Bob Beckwith; Bernard Fowler; Matt Clifford; Tim Ries; Karl Denson; Chanel Haynes; Jim Price; Steve Madaio; Trevor Lawrence; Manuel Kellough; Ollie E. Brown; Lee Allen; Ernie Watts; Gene Barge; Cindy Mizelle; Pamela Quinlan; Lorelei McBroom; Sophia Jones; Andy Snitzer; Michael Davis; Kent Smith; Blondie Chaplin; Sasha Allen; Arno Hecht; Bob Funk; Crispin Cioe|Crispin Ciole; Paul Litteral; Marshall Chess; John Dalton; John Gosling; Andy Pyle; Gordon Edwards; Jim Rodford; Ian Gibbons; Bob Henrit; Mark Haley; Mickey Willet; Harry Wilson; Colin Dawson; Gabby Connolly; John "Rabbit" Bundrick|Rabbit Bundrick|John Bundrick; Tim Gorman; Jon Carin; Jody Linscott; Billy Nicholls; Dick Parry; Howie Casey; David Caswell|Dave Caswell; Reg Brooks; Simon Phillips; Steve Bolton; Jon Button; Chris Stainton; Morgan Nicholls; John Corey; Loren Gold; Frank Simes; J. Greg Miller; Reggie Grisham; Keith Levenson; Katie Jacoby; Audrey Q. Snyder; Emily Marshall; Randy Landau; John Hogg; Scott Devours; Scot Halpin; Steve White; Damon Minchella; Brian Kehew
+[5]
+Viv Prince

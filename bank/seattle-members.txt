@@ -1,0 +1,15 @@
+prompt: Name a member, past or present, of Nirvana, Pearl Jam, Soundgarden or Alice in Chains.
+kind: person
+group: people
+source: band line-up histories
+rejects: Scott Weiland; Billy Corgan; Courtney Love; Mark Lanegan; Mark Arm; Butch Vig; Andrew Wood; Tom Morello; Josh Homme
+[1]
+Kurt Cobain; Dave Grohl; Eddie Vedder; Chris Cornell
+[2]
+Krist Novoselic; Layne Staley; Jerry Cantrell
+[3]
+Pat Smear; Mike McCready; Stone Gossard; Jeff Ament; Kim Thayil; Matt Cameron; Sean Kinney; Mike Inez; William DuVall; Mike Starr; Ben Shepherd
+[4]
+Chad Channing; Dave Abbruzzese; Jack Irons; Dave Krusen; Matt Chamberlain; Hiro Yamamoto; Jason Everman; Scott Sundquist; Boom Gaspar|Kenneth Gaspar; Josh Klinghoffer; Aaron Burckhard; Dale Crover; Dave Foster; Melora Creager; Lori Goldston
+[5]
+Dan Peters

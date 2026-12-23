@@ -1,0 +1,15 @@
+prompt: Name a song on Are You Experienced, Axis: Bold as Love or Electric Ladyland.
+kind: title
+group: songs
+source: UK and US track listings of the three Jimi Hendrix Experience albums
+rejects: Machine Gun; Angel; Freedom; Star Spangled Banner; Hear My Train A Comin'; Sunshine of Your Love
+[1]
+Purple Haze; Voodoo Child (Slight Return)|Voodoo Chile (Slight Return); All Along the Watchtower; Hey Joe
+[2]
+Little Wing; Foxy Lady|Foxey Lady; The Wind Cries Mary; Fire
+[3]
+Castles Made of Sand; Bold as Love; Crosstown Traffic; Are You Experienced?; Spanish Castle Magic; Manic Depression; Red House; Voodoo Chile; If 6 Was 9
+[4]
+May This Be Love; I Don't Live Today; Love or Confusion; Can You See Me; 3rd Stone from the Sun|Third Stone from the Sun; Remember; EXP; Up from the Skies; Wait Until Tomorrow; Ain't No Telling; You Got Me Floatin'; One Rainy Wish; Little Miss Lover; She's So Fine; And the Gods Made Love; Have You Ever Been (To Electric Ladyland)|Electric Ladyland; Little Miss Strange; Long Hot Summer Night; Come On (Part I)|Come On|Come On (Let the Good Times Roll)|Let the Good Times Roll; Gypsy Eyes; Burning of the Midnight Lamp; Rainy Day, Dream Away; Still Raining, Still Dreaming; House Burning Down; 1983... (A Merman I Should Turn to Be)|A Merman I Should Turn to Be
+[5]
+Moon, Turn the Tides... Gently Gently Away|Moon Turn the Tides

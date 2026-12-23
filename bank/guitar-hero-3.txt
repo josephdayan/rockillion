@@ -1,0 +1,16 @@
+prompt: Name a song you can play in Guitar Hero III.
+note: Any song on the disc, bonus tracks and boss battles included.
+kind: title
+group: lists
+source: en.wikipedia.org/wiki/List_of_songs_in_Guitar_Hero_III:_Legends_of_Rock
+rejects: Free Bird; Smoke on the Water; Iron Man; Sweet Child o' Mine; More Than a Feeling; Carry On Wayward Son; Bohemian Rhapsody; Jordan; Killer Queen; Enter Sandman
+[1]
+Through the Fire and Flames; Welcome to the Jungle; One; Paint It Black; Slow Ride
+[2]
+Rock You Like a Hurricane; Rock and Roll All Nite; Paranoid; Barracuda; Hit Me with Your Best Shot; School's Out; Knights of Cydonia; The Number of the Beast; When You Were Young; Raining Blood; Anarchy in the U.K.|Anarchy in the UK; Sabotage
+[3]
+Miss Murder; Talk Dirty to Me; Sunshine of Your Love; Even Flow; Black Magic Woman; Bulls on Parade; La Grange; Cliffs of Dover; Holiday in Cambodia; Reptilia; My Name Is Jonas; Cult of Personality; Mississippi Queen; The Devil Went Down to Georgia; Before I Forget; Cherub Rock; Suck My Kiss; Stricken; The Metal; Story of My Life; 3's & 7's|Threes and Sevens; Pride and Joy; Same Old Song and Dance; The Seeker; Prayer of the Refugee; My Curse; Ruby; Helicopter; Kool Thing
+[4]
+Black Sunshine; Cities on Flame with Rock and Roll; Guitar Battle vs. Slash|Slash; Guitar Battle vs. Tom Morello|Tom Morello; Lay Down; Monsters; Can't Be Saved; Closer; Don't Hold Back; Down 'n Dirty; F.C.P.R.E.M.I.X.|FCPREMIX; Generation Rock; Go That Far; Hier kommt Alex; I'm in the Band; Impulse; In Love; In the Belly of a Shark; Mauvais Garçon; Metal Heavy Lady; Minus Celsius; Nothing for Me Here; Radio Song; She Bangs the Drums; Take This Life; The Way It Ends
+[5]
+Avalancha

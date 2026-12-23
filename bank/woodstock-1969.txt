@@ -1,0 +1,16 @@
+prompt: Name an act that played Woodstock in 1969.
+kind: act
+group: lists
+complete: yes
+source: en.wikipedia.org/wiki/List_of_performances_and_events_at_Woodstock_Festival
+rejects: The Doors; Led Zeppelin; Bob Dylan; The Beatles; Joni Mitchell; Iron Butterfly; Jethro Tull; The Rolling Stones; The Byrds; Jeff Beck Group; The Moody Blues; Pink Floyd; Procol Harum; Simon & Garfunkel; Chicago
+[1]
+Jimi Hendrix|Gypsy Sun and Rainbows; The Who; Janis Joplin; Santana
+[2]
+Joe Cocker; Grateful Dead; Creedence Clearwater Revival|CCR; Crosby, Stills, Nash & Young|CSNY|Crosby, Stills & Nash|CSN|Neil Young; Jefferson Airplane; Joan Baez
+[3]
+Sly and the Family Stone; The Band; Canned Heat; Richie Havens; Arlo Guthrie; Ravi Shankar; Ten Years After|Alvin Lee; Country Joe McDonald|Country Joe and the Fish; Johnny Winter; Blood, Sweat & Tears
+[4]
+Sweetwater; Bert Sommer; Tim Hardin; Melanie|Melanie Safka; John Sebastian; Keef Hartley Band; The Incredible String Band; Mountain|Leslie West; Paul Butterfield Blues Band; Sha Na Na
+[5]
+Quill

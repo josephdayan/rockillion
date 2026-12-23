@@ -1,0 +1,16 @@
+prompt: Name a song on Rumours, Hotel California or Born to Run.
+note: Fleetwood Mac, the Eagles and Bruce Springsteen, 1975–77.
+kind: title
+group: songs
+source: original track listings
+rejects: Landslide; Rhiannon; Take It Easy; Desperado; Dancing in the Dark; Born in the U.S.A.; Tusk; Everywhere; Little Lies; One of These Nights; Hungry Heart; Tequila Sunrise; Gypsy; Lyin' Eyes; The River; Badlands
+[1]
+Hotel California; Dreams; Go Your Own Way; Born to Run; Don't Stop
+[2]
+The Chain; Life in the Fast Lane; Thunder Road; New Kid in Town
+[3]
+You Make Loving Fun; Songbird; Gold Dust Woman; Second Hand News; Never Going Back Again; Jungleland; Tenth Avenue Freeze-Out; Backstreets; The Last Resort; Wasted Time; Victim of Love; Silver Springs
+[4]
+I Don't Want to Know; Oh Daddy; Pretty Maids All in a Row; Night; She's the One; Meeting Across the River; Wasted Time (Reprise)|Wasted Time Reprise
+[5]
+Try and Love Again

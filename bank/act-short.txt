@@ -1,0 +1,7665 @@
+prompt: Name a rock act whose whole name has four letters or fewer.
+note: Digits count as letters.
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+U2|U2 Kiwi|U2 - Until The
+AC/DC|Acca Dacca|Akka Dakka|ACDC
+KISS|Kizz|Kiss - WorldWide Kiss Convention 1995
+Muse|Rocket Baby Dolls
+Korn
+R.E.M.|R. E. M.|Bingo Hand Job|Hornets Attack Victor Mature|It Crawled from the South|Twisted Kites
+Blur|Dan Abnormal|Albarn James Coxon Rowntree
+ABBA|Björn Benny Agnetha & Anni-Frid|Björn + Benny + Anna + Frieda|Björn Benny & Agnetha Frida|Festfolket
+Rush
+INXS|In Excess|The Farriss Brothers
+[2]
+Bono|Paul David Hewson
+Yes
+Tool|Tool (band)
+Cher|Cherilyn Sarkisian|Cherilyn LaPiere|Cherilyn Sarkisian LaPierre|Bonnie Jo Mason|Cher Allman|Cher Bono|Cheryl Sarkisian|Cherilyn Sarkisian LaPiere
+Kino|Kino (UK)|Кино|Gruppa Kino|Êèíî|Garin i Giperboloidy
+Beck|Bjeck|Beck David Hansen|Beck Hansen|Mr. Hansen|Bek David Campbell
+HIM|HIM (His Infernal Majesty)|His Infernal Majesty|Thulsa D
+Toto|Totto
+MGMT|The Management
+P!nk|P.nk|Alecia B. Moore|Alecia Beth Moore|Alecia Moore|Alecia Hart|Alecia Beth Hart-Moore
+NOFX|No FX|Home Street Home|No F-X|NoF-X|NOFX & Friends
+Hole
+Flea|Michael Balzary|Michael Peter Balzary
+Pulp
+Dio|Ronnie James Dio
+Can|Inner Space|The Can
+T. Rex|Marc Bolan and T-Rex|Marc Bolan & T.Rex|T.Rex|T. Rex (Marc Bolin)|Marc Boland & T Rex|T Rex with Marc Bolan|Tyrannosaurus Rex
+DEVO|Workforce to the World|DEV-O|The De-Evolution Band
+Ween
+W.A.S.P.|We Are Sex Perverts
+M83
+AFI|A Fire Inside|AFI (A Fire Inside)|Anthems for Insubordinates|Crush Pop|Despair Faction|Javey|Mark Stopholese|Markus Stopholese|Vic Chalker|Victor Chalker|Victor Kenyon
+Aria|Ария|Àðèÿ
+a-ha
+P.O.D.|Payable On Death|P. O. D.|P.O.D. (Payable on Death)
+Djo
+Styx
+GrOb|Гражданская оборона|Grazhdanskaya Oborona|Civil Defense
+UFO|Kristian Humaidan|Humaidan
+Nico|Christa Päffgen|Christa Nico|Nico Otzak|Nico Päffgen
+[3]
+Wire
+OK Go|okgo
+MC5|MC 5|Motor City Five (MC5)|The MC5
+hide|Hideto Matsumoto
+LP|LondonParis|LP Pergolizzi|Pergolizzi|Laura Pergolizzi
+DDT|ДДТ|ÄÄÒ|Demonios de Tasmania
+alt-J|∆
+Nile
+Bush|Bush X|Bushx
+CAKE|Cake Et Al
+10cc|Ten CC|10 CC
+EELS|The Eels
+Isis|Celestial
+Love|Love (With Arthur Lee)|Grass Roots|ラブ
+XTC|The Three Wise Men|The Beech Avenue Boys|Star Park|Dukes of Stratosphear|Terry and The Lovemen|The Helium Kidz
+Ride|Ride (band)
+HAIM|Halm
+Ska-P|SkaP
+Free|The Free
++44|Plus Forty Four|Plus 44
+Enon
+Them|Them Feat. Van Morrison|Them featuring Van Morrison|The Belfast Gypsies
+BG|Борис Гребенщиков|Boris Grebenshchikov|Boris Grebenshikov|Boris Borisovich Grebenshchikov|БГ+
+Ratt|Rat
+Kent|Kent (France)|Kent Cokenstock|Kent Hutchinson
+mgk|Richard Colson Baker|Machine Gun Kelly|Colson Baker
+t.A.T.u.|tatoo|taty|tattoo|this girl loves that girl
+KiSh|Король и Шут|Korol' i shut|Êîðîëü è øóò|King and Jester
+Týr|Erik Tiwaz|Jan Erik Torgersen|Tiwaz
+B'z|BIIZU
+DAY6
+Asia|Asia (rock band)
+Eloy
+Fish|Derek Dick|Derek William Dick|Derek W Dick
+Rage
+Lita|Amy Dumas|Amy Christine Dumas
+GWAR
+Dead|Per Yngve Ohlin|Per Ohlin
+Doda|דודה|Dorota Rabczewska|Doda Rabczewska|Dorota Aqualiteja Rabczewska
+MxPx|Magnified Plaid|Mx Px
+!!!|Chkchkchk|ChkChk|exclamation exclamation exclamation|chk-chk-chk|chick chick chick|pow pow pow|Chik Chik Chik
+Ash|The Ash
+GLAY
+Pain|Propaganda And Information Network
+Live
+MONO|Takaakira Taka Goto, Tamaki, Yasunori Takada and Yoda|Моно
+311|Three Eleven
+LiSA|lxixsxa|Love is Same All|Oribe Risa|Risa Oribe
+Neu!|v[NEU]
+Mew
+Let 3|Let3
+MUCC
+U.D.O.|Udo Mechels
+Bi-2|B-2|Bi2
+Arno|Arnaud Hintjens|Arnold Hintjens|Arno Hintjens|Arnold Charles Ernest Hintjens|Arno's Stoemp
+Elf|The Elves|Ronnie And The Red Caps|Ronnie Dio And The Prophets|The Electric Elves|Eric Lars Four
+L7|Camel Lips
+IQ
+Jet|I J.E.T.
+Maná|Shadow X|Antto Nikolai Tuomainen|The Bugjaws|The Minister of Sinister|Shriek Priest|The Pale Pastor|Insectoman|The Lord of the Cutterflies
+Sigh
+Nena|Gabriele Susanne Kerner|Susi K.|Nena Kerner
+Down
+Low
+Slot|Слот
+D
+Otep|OT3P
+X
+AWS
+Head|Brian Welch|Brian Philip Welch|Brian "Head" Welch|Brian Phillip Welch
+Dope
+1349
+Mgła|Mgla
+Saga|Lina Saga Carolina Erikson|Midgård
+múm
+Lush
+Mud
+Moby|DJ Moby
+Red|R3D|Uisce Beatha
+R5|R5 (family band)|R5 band
+HYDE|Hideto Takarai
+MIKA|Michael Holbrook Penniman, Jr.|Mica Penniman|Michael Penniman|Michael Holbrook Penniman
+Y&T|Yesterday and Today
+D.O.A.|D. O. A.
+Dido|Didio|Dido Armstrong|D. Armstrong|Florian Cloud de Bounevialle Armstrong|Dido Florian Cloud de Bounevialle O'Malley Armstrong
+FLOW
+dEUS
+NAPA|Men on the Couch
+A9|アリス九號.|alice nine.|alicenine.|Arisu Kyūgō|Arisu Kyuugou
+Absu|Azathoth|Eternus|Necrotic
+Dion|Dion Francis DiMucci|Dion DiMucci|Dion di Mucci
+N*E*R*D|No One Ever Really Dies|N.E.R.D|N.E.R:D
+D.R.I.|Dirty Rotten Imbeciles|D. R. I.
+Noah|Not Only A Hero|peterpan|Ariel, Uki, Lukman, Reza, David|ExistRuth
+SID|シド|Shido
+U.K.|Ūdris & Kronbergs
+d4vd|David Anthony Burke
+War|Eric Burdon and War|David Urquidi
+Zwan|Djali Zwan|The True Poets of Zwan
+ASP|OfficialTalesOfASP|Alexander Frank Spreng
+GBH|Charged G.B.H.|G. B. H.
+Tank
+Nek|Filippo Neviani
+ERRA
+Jem|Jemma Griffiths|Jem Griffiths
+999|Nine Nine Nine
+EMF|Epsom Mad Fuckers|Epsom Mad Funkers|Ecstasy Mother Fuckers|Ecstasy MotherFucker From-Us-To-You|Ecstasy, Motherfuckers|Epson Mad Funkers
+Jesu
+envy
+Kult
+TNT
+Taka|Takahiro Moriuchi
+CKY|Camp Kill Yourself
+YUI|唯|YUI for Kaoru Amane|Yui Yoshioka|Yoshioka Yui|伊月ゆい|Yui Itsuki|Itsuki Yui
+Man|The Manband|Massive Audio Nerve
+Mina
+Emma|Emma Marrone|Emmanuela Marrone
+AJJ|Andrew Jackson Jihad
+Om|Om (band)
+OSI|Office of Strategic Influence
+Tad
+Soen
+Felt
+Ella|Leonie Lashlee
+D-A-D|Disneyland After Dark
+KIX
+SOiL
+Doom
+4Fun|4 Fun
+SiM|Silence iz Mine
+Cold|Cold (band)
+Hate
+Kora|Olga Jackowska|Olga Aleksandra Sipowicz|Olga Aleksandra Ostrowska|Olga Aleksandra Jackowska|Kora Jackowska|Olga Ostrowska|Olga Sipowicz
+Kyo|京
+Gus G.|Kostantinos Karamitroudis|Kostas Karamitroudis
+Ikon
+Yuzu|ゆず|Going 2001-2005|Home 1997-2000
+PMMP|Paulan ja Miran Molemmat Puolet
+toe|Toe 2000
+Ñu
+Gob
+PATA|Ishizuka Tomoaki
+Orgy
+Ange|Ange (band)
+NELL
+Zoé|Zoe-Band|Nathalie Degand
+DIIV
+MDC|Magnus Dominus Corpus|Millions of Damn Christians|Millions of Dead Children|Metal Devil Cokes|More Dead Cops|Multi Death Corporation|Millions of Dead Cops|Stains
+Eths
+A|阿|A (Ace)|Anonymous Confederate Ensemble
+RPWL
+SBB
+B.o.B|B. Simmons Jr.|Bobby Ray Simmons, Jr.
+PUP|PUPTHEBAND|Topanga
+Sky
+Fuel|Fuel 238|Fuel 328|Small The Joy
+J.M.K.E.
+Jane|Jane Lancaster
+54-40|Fifty Four Forty|Fifty Four 40|54.40
+LANY
+Ahab
+M.O.D.|Method of Destruction
+City
+Area|Ареа|Demetrio Stratos and the Area
+Yö
+ABC|Grupa ABC|ABC Band
+METZ
+Rita|ריטה|Rita Yahan-Farouz|Rita Jahan Foruz|Rita Kleinstein|Rita Jahanforuz|Rita Jehan-Forouz
+KSU
+Elán
+[5]
+Gong
+[4]
+###
+#####|5diez|5 diez
+( )
+(´･ω･`)
+(((...)))|Three Black Dots in The Brackets
+*** ***|Cough Cough
++++|Cruz cruz cruz|Tres cruces
+++++|four plus symbols
++/-|+-|±
++\\-|Plus\\Minus|±
+- - -|dashes|three dashes
+-=+
+///_-_///
+/▄___▀▀///_____▀▀/|/▄_.__▀ ▀/// . ._____▀▀/|Night Toilet
+0|〇
+0-Nun|Zero Nun
+0010
+006
+007|007 (Boston's Dub7)|Dub7
+013
+018
+021
+027
+03
+037|Zero3iete|LEO/037
+08/15|0815
+09|o9|Noll 9
+091
+0N0
+0th
+0x9
+-1
+1,2,3
+1 AM|1AM
+10:07
+10:94
+100
+100°C
+100s|Hyaku-Shiki
+101A
+1051
+1066
+108
+1099
+10cm|10 centimeters
+11:11
+11:34
+11:83
+110
+111
+1125
+1127
+1134
+11.59
+1186
+12
+12:06
+12°5
+12 A.M.
+1208|twelve-zero-eight|twelve-o-eight
+126|1-2-6
+127|١٢٧
+12XU
+13|Thunderpussy 13
+1337
+137|1:37
+1389
+13AD|13 AD
+14
+141
+1476
+149
+15 50
+1.5 kg|1.5 кг
+150P|Yuuichi Wakabayashi
+1550
+1551
+16|Sixteen
+16-17
+164
+1648
+16mm
+171|inaichi
+1755
+175R|Inago Rider
+1776|Seventeen Seventy Six
+1782
+17f
+1812
+1837
+187
+1876
+1886
+19:84
+1905
+1912
+1914
+1915
+1916
+1917
+1919
+1926|Mil Nueve Veintiseis|Mil Novecientos Veintiseis
+1927
+1932
+1956
+1965
+1967
+1968
+1970
+1973
+1974
+1976
+1977
+1980
+1981
+1982
+1983
+1984
+1986
+1991
+1994!|1994 with Exclamation
+1997
+1999
+1G3B
+1GN
+1ID
+1M54
+1RKO
+1.SBH
+1set|원셋
+2
+2/14
+2+2=5
+2:20
+2:54
+2&|Double Ampersand|Double And
+2 Bad
+2-L8|2L8
+20%
+20/20|twenty/twenty
+200|Tveyhundrað
+202
+202s
+206
+2084
+<209>
+20B&H
+2112
+213
+(216)|Two One Six
+２１Ａ
+22
+2227
+222's|222
+.22LR
+2.3|2.3 Children
+2325
+24K
+25
+25/17|2517
+26
+27
+27#11
+274
+2760
+287
+29/09
+2H+
+2m8o
+2MBK
+2PU
+2tie
+2X
+2X4
+3|Three
+3,14...
+3⁄3
+3/8
+3-D
+300
+<<<30s
+30Y
+31Ø8
+313
+3.2
+324
+33⅓|33 1/3
+33.3
+33a|33ა
+Т-34
+3404
+3405
+357
+359
+36?
+360's|The 360's
+365
+36D
+36g
+3776|Minanaro
+385|sanhachigo
+391|Three Nine One
+39.4
+3AD
+3AM
+§3B|Bibi, best Boy, Bongo|Section3B
+3CR|Three Cornered Rug
+3D|3D (A Fish in Sea)
+3Ds|The 3D's|The 3-D's
+3F=C
+3JC
+3LH
+3LuX
+3nd
+3OH!3|30H!3|3 oh 3
+3PM
+3Tot
+3x!13
+3x0
+3XA
+3XB
+4
+4/4|Four/Four
+4:44
+4 A.M.
+4" Be 2"|Lydon O'Donnell
+4+kk
+4 PS|4PS|Vier PS
+403|403 Forbiddena|403 Forbidden
+404。|404seoul
+408
+40DT
+40W
+411|The 411
+417.3
+420
+441|4•4•1
+448|La 448|Cuatro Cuarenta y Ocho
+45
+451°|451 Degrees
+451°F
+454
+456?!
+[4672]
+48V
+4AM|Jason Patrick Chavez
+4Arm|4 Arm
+4GDB
+4LT.
+4LYN|4 Lyn
+4our
+4PK
+4Q
+√5
+5:45
+50/50
+5051
+50Hz
+51
+52UM
+53A
+54-71
+58
+586
+590s
+5F-X
+5hy
+5ive|5ive's Continuum Research Project|5ive 's Continuum Research Project
+5MDR
+5R6
+5uu's
+5X
+6號
+6:33
+6:37
+6→7
+6 A.M.|6AM
+6(six)
+600
+6025|Carlos Cadona
+604V
+6'10
+616|sixonesix
+62½|62 1/2
+638|Seis Tres Ocho
+666|Triangle Six of Death|666 Triangle Six Of Death
+667|sixsixseven
+'68
+68-75
+69
+6ft8
+6gig|6 Gig
+6L6
+6LA8
+6pm|6 PM|sixpostmorning
+6X
+РО-7
+7000$|$7000
+707
+70mg
+72%|Seventy Two Percent|72% Morrissey
+72DR
+747
+74T7
+75|VIA-75
+75A
+'77|Seventy Seven
+77:78
+7.9
+7AM
+7B|7-b
+7BZH
+7T
+8-eit
+8-Red
+801|801 Live
+805
+808
+8½
+81db|81 db
+831|八三夭|Bā Sān Yāo
+839
+8452
+86
+86it
+88
+883|Gli 883
+888
+8889
+8D6
+8in8
+8m
+8m/s
+8mm
+9/11
+9.0
+92|Grupa 92
+92FU
+9353
+951
+96
+969
+97a
+9811
+997
+9dw
+9fm|Jarrod Pedone
+:(|Colon Open Bracket|colonopenbracket
+:::::::::::::::::::
+???
+[ ]
+[::]|sqbracketdotdotdotdotsqbracket|square bracket dot dot dot dot square bracket
+_ _ _ _*|____*|Tehen
+A-440
+A 5
+A-64|A64
+A(a:k)
+A&D
+A B A B
+A-D
+A.[D].N
+A·Ⅱ·Z
+A-Moe
+A(nd)I
+A+P|A + P
+A R
+A/S/L
+A-Yue|張震嶽|Ayal Komod
+A-Z
+A113
+A18|Amendment Eighteen|A 18
+A1A
+A3ON
+A4
+A7IE|Aseptie
+AA=|AlittleA|BiG A little a
+AAA
+Aaah...!
+Aag
+A.A.K.
+Aan
+Aara
+Aash
+AB/CD
+Abäk
+Abax
+ABAY
+Abby|searchingforabby|searching for abby
+ABCS
+Abed
+Abel
+A.B.H.
+ABiS
+ABKK
+ABOO
+Abra
+ABRL
+ABTB
+AC4
+A.C.A.B.
+aCae
+Ace|M.K. (Ace)|Martin Ivor Kent
+Acer
+Ache
+Acht.
+Acid
+A.C.K.|Allgemeines Chaos Kommando
+Acle
+A.C.M.E.
+AcoD
+ACR
+A.C.T|Fairyland|A C T
+Acua
+ACWL
+ACXO
+ACYL
+AD|Kerry Livgren AD|Ψ.Χ.
+AD/VR
+A.D.A|Butcher Boy
+Adai
+ADAM|ΛΔΛΜ|אדם
+Add 4|신중현|Shin Joong Hyun
+Ade
+Adem
+Aden
+ADHD
+Adi
+ADJC
+Adji
+Adjy
+A.D.N.
+ADNL|Adenalyne
+Ado|Адо
+Adôa
+ADOY
+ADS
+ADT
+Adur
+ADX
+Ady
+AdyS
+ADZ
+Aeba
+Aedh
+Aedi
+AedO
+Aeir
+Aeon
+AeoS
+Aera|Neue Aera
+Aero
+AF13
+Afar
+AFM
+Afra
+A.F.T.
+A.F.U.
+AG|Adrianne E. Gonzalez|Adrianne Gonzalex
+Agak
+Agan
+A.G.E|Armed Government's Error
+Ages
+AGGI
+Agi
+Aglo
+AGOP
+Agos|ΑΓΟΣ
+Agro
+ah!|Alan Hurley
+Aha
+Ahat|Ахат
+ahem
+AHI
+AHIA
+Ahma
+AHNA
+aho
+Ahoj
+A.H.P.
+Ahv|Avalon Henry
+AI|藍
+Ai-5
+A.I.(d)
+Aias
+Aida
+Aido|愛奴|I'DO
+A.I.D.S.
+Aidy
+aie|dai mase
+Aien|Ion Mihaescu
+aigo|아이고
+Aiji
+aika|藍架
+AILE
+Ails
+AIM
+Aima|Αίμα
+AIMI|Aimi Haraguni
+Aîn|All in None
+Aina|The Story of Aina
+Ain't
+Ainu
+AION|アイオーン
+AIR
+AiRI|URAN|UR@N
+Airs
+AIST
+AITA
+A.I.T.H.
+aivi
+ÀIYÉ
+A.I.Z
+Ajal
+AJAR
+Ajax
+AJR
+AK-47
+AK/DK
+AK3K
+AK47
+AK69|AK-69
+AKA|赫|Group AKA
+Akar
+AKAW!
+AKBK
+AKD
+ake|緋
+A.K.G.|Athletiko Kunst Gerasdorf|Aktionskunst Gerasdorf
+aki
+Akin
+A.K.K.
+Akka
+Aklì
+ako
+A.K.O.B.
+Ákos|Akosh|Kovács Ákos
+Akt
+AKU
+Aku P
+Akys
+AL
+Ala
+Alas
+ALBA
+Alda
+aldn|Alden Gardner Robinson|Alden Robinson
+Aldo
+Alec
+Alee|Alexandra Adamoski
+Alef
+Alen
+Alev
+Alex|Alexander Jolig|Aleksandra Naumik
+Alf
+Alfa|Andrea De Filippi
+ALI|Alien Liberty International
+Ali E
+AliA
+ALiX
+ALL
+Allá
+AllS
+Allt
+ALMA
+Alms
+Aloa
+Aloe
+Alor
+A.L.P.
+Alps
+Also
+ALST|アルスト|ARUSTOROMERIA
+ALT
+Alta
+ALTO!
+ALU
+Alud
+Alva
+Alya|アリサ・ミハイロヴナ・九条
+AM
+AM/FM|AMFM
+am-jt
+AM:PM|AMPM
+AM60|A.M. Sixty
+Amae
+AMD
+Ame
+Amen|Amen-Ra|Jussi Antero Sydänmaa
+Amer
+AMF
+AMH|AMH Band|Adam and the Metal Hawks
+Amin'|Wu Huimin|Аминь
+AMK
+Ammo|Joshua Emanuel Coleman|Joshua Coleman
+Amok|Αμόκ
+Amon|Amon Goeth|Amon Göth
+Amor
+Amos
+AMOW
+Amp
+A.M.S.G.
+Amuk
+Amun
+AMWE
+Amy O
+AN
+AN_NA
+ANA
+Ana D
+ANAL
+Anam
+Anan
+Anar
+AND|アンド
+Ande
+Andy|アンディー
+Anéa|Silje Haugum Nymoen|Silya Nymoen
+Anew
+ANFO
+Angu
+Angy|Ángela María Fernández González
+Ania|Ανία
+A.N.J.A.
+Ankh
+Anki|Agneta Elisabeth Lindqvist|Anki Lindqvist
+Anma
+ANNA
+Anne
+ano
+Anon|The Anon
+ANS
+Ant|Antony Harding|Ант
+Ante
+Anti|ΑΝΤΙ...
+Ants!
+ANTZ
+Anu|Goatworship|Anu Kirk
+ANZV
+Ao
+AOA|All Out Attack
+A.O.D.|Altars of Destruction
+Aoi|葵
+A.O.K.
+AOL
+AON|All Or Nothing
+aoni
+Aooo
+AOP
+AOR
+AOS3
+A.O.T.
+AOUI
+A.O.Z.
+A.P.|А.П.
+Ap0c|DJ Frog Suit Luigi
+APA
+apay|a-pay
+APB
+Apep
+APES
+ApeX
+API
+Apoa
+Appa|あっぱ
+Appi
+APRS
+Apse
+A.P.S.F.
+Apta
+AQ&F
+Âqen
+AQLO
+AqME
+Aqua
+Aqui
+Arð
+Ar:k
+ⒶRA
+Aran
+Aras
+Arax|Аракс
+ARB
+ARC
+Arca
+Arco
+Arda|Арда|Vozvrashenie Gosudarya
+Arde
+Ardi
+ARE
+Ares
+A.R.G.
+ARGH
+ARGI
+Ari|蟻
+Arid
+Arif|Rotworks|Mohammad Arif Suhaimi
+Aris|Harris Fadzillah bin Daud
+Arjé
+Ark
+ARKN
+ARKS
+Arlo
+Arma
+ARMS
+ARNA
+arne
+ARO|Aimee Osbourne
+Arod|rad kid Arod
+ARRM
+ARSE
+Art|Art Remains Tangible|ART, The Only Band In The World
+Arts
+Arus|Aroos|Arous
+Arvé
+Arx
+ARXX
+Ary|Ariadne Loinsworth Jenssen
+aryy
+Arz
+As|AsKK
+Asa|亜沙
+A.S.A.H
+A.S.A.P.|Adrian Smith and Project|A.S.a.P./Adrian Smith
+A.S.C.O
+Ases
+ASET
+ASG
+Ashe|Ashlyn Rae Willson|Ashlyn Willson
+A.S.H.J.
+Asid
+Asin
+ASK
+ASKA
+Aske
+Aslı|Aslı Gökyokuş|Asli Gokyokus
+aspo|About some Precious Oldies
+ASRA|Alleged Satanic Ritual Abuse
+Ass
+Ast
+ASTU
+Asty|アスティ
+Asva
+Asyl
+ATC
+ATD
+Atel
+Aten
+A.T.E.R.
+Athe
+ATK
+ATKA
+ATM
+Atmo
+Atoi
+Atom|Adam David Willard|Adam "Atom" Willard
+ATOW
+ATP
+Atra|Atra Sacramentum
+A.T.S.
+Atvm
+Au
+Auðn|Audn
+Au4
+AUBE
+AUGN
+A.U.K.
+Aul
+Auld
+AUM
+Aura|Albert Mikolaj|Aura Band
+AUS
+auto
+Aux
+AV18
+A.V.A.
+AVAS
+AVC
+Avd 5
+A.V.D.L
+Avec
+Aven
+Aveo
+AVER
+Aves
+Avgå!
+AVIA|Авиа
+aVid*
+AVO|Apprehended Violence Order
+AVO-8
+A.V.O.K.
+Avro
+AVT
+AW 3.0
+Awa
+AWAP|Ant Walking Alligator People
+A.W.A.S.
+AwAy
+Awaz
+Awe
+Awen
+Awie|King of Rock Malaysia
+Awks
+Awoi|アヲイ
+AWOL
+AWPs
+AX
+Axas
+Axe
+Axed
+Axel|Axel Fernando|Axel Fernando Witteveen
+Axes
+Axia
+AxiL
+Axis
+Axle
+AXPI
+Axty
+Axum
+Axxe
+Ay!
+AYA|亜矢|CruelShe
+Ayat
+Ayau
+AYD
+Ayin
+Aym
+AYMZ
+Ayna
+Ayno
+Ayr
+Ayra
+AYS
+Az|Азъ
+AZ-ON
+Azel
+AZF
+Azok
+Azra
+AZ.U.R.
+Azz
+B
+B 301
+B>E>A>K
+BØG
+B. Joe
+[ B O L T ]
+B4
+B5
+ba.
+Bâ'a
+BAAD
+Baal
+Bààn
+Bab
+Babe
+BABO
+Baby
+BAD
+Bada
+B.A.D.D.
+Bael
+Baer|Bär
+BAFF
+Bag
+Baga
+Bagr
+Bags|The Bags
+Baht
+Baio|Christopher Joseph Baio|Chris Baio
+Bait
+Bajm
+BaK
+B.A.K.A|Band Aing Kumaha Aing
+BÅKÜ
+BÁL
+Bala
+BALE
+Ball
+Balm
+BAMF!
+Ban|Bananas
+Bane
+Bang
+Bank
+Bann
+BAP|Niedeckens BAP|Wolfgang Niedecken's BAP
+Bar 7
+BARB
+B.A.R.F.|Blasting All Rotten Fuckers
+BARK
+Barn
+Bart
+Base
+Bash!
+Bask
+Bast
+BAT
+BATO
+BATS
+Bawl
+BAWS
+BB|Black Babel
+B.B.C|Brachial Beat Crew
+BBHF|Bird Bear Hare and Fish
+BBJr
+BBL
+BBM|Bruce-Baker-Moore
+BBP
+bby
+BC
+BCH|БЦХ
+B.D.Ö.|Beer Drinkers Orcestra
+Be-B|和泉容
+BEAK>|<KAEB
+Beam
+Bear|B3AR|B E A R
+BEAT
+Beau|Christopher John Trevor Midgley
+Bebe
+Bed
+BEDA
+Bede
+Beds
+Bee|Syrup|BeeSyrup
+BEEA
+BEEF
+B.E.E.R.
+BEES!
+Beex
+B'ehl
+BEHM|Rita Behm|Rita Marketta Behm
+Bell
+Belt
+Bema
+Ben
+Ben J.
+Bent
+B.E.R.|Burnett, Enea, and Regan
+Berg
+Bert
+Beru
+Beta
+B.E.T.H|Elisabeth Rodergas Cols
+Bets
+Betu
+Bev
+Bez
+BFF
+BFG|B·F·G
+B.G.K.|Balthasar Gerards Kommando
+BGM
+BGYO
+.bHP
+Bia
+Bias|Barbie Is a Slut
+Bib
+bice
+Bien
+BiFF
+Big Ø|Brothers In God
+Big A
+Big G
+Big J|Johannes Neu
+Big'n|Big 'N
+BIIR
+Bike
+Bile|Bile Meets the Inbred Brothers
+Bill
+Bim
+Bind
+Biok
+BIP
+Bird
+Biro|Small Fantasy
+bis|Brand-new idol Society|Black Iron Skyline
+BiSH|Brand-new idol SHiT
+Biss
+Bite.
+Bit's
+Bitw
+B.I.U.|Brain Injured Unit|Bonded in Unity
+Bix
+BK3
+BKB
+BKS|Baptist Killing Spree
+BLØF|Blof|Bluf
+Bla
+Blag
+Blah
+BLAK
+Blax
+Bleu|William James McAuley III
+Blew
+blis
+Blix
+BLKE
+BLO|Berkeley, Laolu & Odumosu
+Blóm
+Blot
+b.l.o.w.
+Blüd
+Blüe|Blu[:]e
+Blut
+BLYE
+blyh
+BNLX
+BNN
+BNNT
+Bnny
+BnP
+BNQT|Banquet
+Bo|B.O. and friends|Bojana Bulatović
+bôa|БОА
+Boak
+Boar
+BOaT
+Bobo
+Bocc
+Boci
+Bod
+Body
+BOF
+BOG
+BOH
+Böhm
+BOHR
+Bohu
+Boil
+Bojo
+ból
+Bold
+Bolë
+Bolg
+Boll
+BOLO
+Bolt|Bolt dB120
+Bomb
+Bomg
+bomi
+Bon
+Bond|Common Bond
+Bone
+Bong
+Boni
+Bonk
+BON'Z
+Boo!
+Boob
+Boom
+Boon
+Boot
+Bora
+Bore
+Bork
+BORN
+BORT
+BORU
+Bory
+Böse
+Boss
+Both
+Bots|7 Tage lang
+bou
+Bouq
+BOW|I BOW I|Arche
+Bowl
+BOY
+Boyd
+Boye
+B.O.Y.L.
+BOYO|Robert Tilden
+Boys
+BOZ
+BP.
+BPA|By-Products of America
+BPM
+BPM&M
+BPMD
+BPR
+Brad
+Brae
+Brak
+Brân
+Brat|БРАТ
+Bray
+Bree
+BREN
+Bria
+Brie
+Bríi
+Brik
+BriZ
+BRNS|Brains
+Brob
+Broc
+BROM
+Bròn
+Bros
+BRS
+BRUE
+Brux
+BRYK
+B.S.H.G.
+BSK
+B.S.P.
+BSR
+B.S.T.
+B.S.U.R.
+BTL
+BTM
+B.T.R.|Б.Т.Р.
+BTS
+B.T.T.
+Bub
+Bubu
+Buck|Bu¢K
+Budd
+Budi
+Buds.
+BUER
+Buff
+BUG
+Bugo|Cristian Bugatti
+Bugs
+Buí
+Bujo
+BULA
+Bulb
+Bule
+Bull
+Bult
+BUM
+Bump|The Bump
+BUMS|Fluchtpunkt Terror
+Bung
+BUNT
+Bur
+Burl
+Burn
+Burr
+Burs
+Burt
+BUS
+Buss
+But|Бут
+Buty
+Bux
+Buz
+Buža
+Buzy|Marie-Claire Busy|Marie-Claire Hélène Françoise Girod
+BUZZ|버즈
+BVD
+BWO|Bodies Without Organs
+bWy
+Bx
+BXRT
+Bye!
+Byes|БѢСЪ
+Byla
+Byre
+Byt|Быт
+BZB|Band Zonder Banaan
+Bzik
+BZZZ
+C
+C-187
+C-999
+C-C-B
+C-Men
+C O /\\/\\ /\\/\\ /\\ /\\/ D O|CO/\\/\\/\\/\\/\\/\\/DO
+C∆T
+Cœur|Coeur
+C³I
+C4
+C9
+Ça
+Caaw
+CABL
+Cacu
+Čad
+Cade
+CADY
+CAE|Carlos Alfredo Elías
+C.A.F.B.|Cops Are fucking Bastards
+CAGE
+Cai
+Cain
+Calc
+Calf
+Call
+calm
+Cam|Chanteur d'Amour et de Merde|Christian Vandenbroeck
+Cami|Camila Anastasia Gallardo Montalva|Gallardo, Camila
+Camp
+can²
+Cana
+Cane
+Cani
+CANO
+Cans|Joacim Cans
+CANT
+Care
+CARM
+carN
+Caro
+Carp
+CARR
+Case
+Cash!
+Casi|Casi Wyn
+[CASK]
+CASL
+Caso
+Cast
+Cat
+CATE
+catl.
+Cato
+Cats
+Cave
+Cavo
+Cavu
+Cay
+CB3|Charlottas Burnin' Trio
+C.B.A.
+CBC|Ban nhạc CBC|CBC Band
+CBDB
+CBN
+CBRS
+C.C.C.
+CCCP
+CCD
+CCFX
+CCLR|Cavalli Cocchi, Lanzetti, Roversi
+CCS|Collective Consciousness Society
+C.C.T.V.
+CDC
+CDGD
+C.D.S.
+CDSM|Celebrity Death Slot Machine
+Cell
+Celt
+cen|千
+Cenk
+Cere
+cero
+CETI
+CF98
+C.F.A.
+C.F.D.L.
+CFM
+CFO$
+CG5|Charles Green
+Cha M|ChaM
+CHAI
+Chan|방찬|Bang Chan
+Char|Char (Take Z)|Hisato Takenaka
+Ché
+Ched
+Chet
+CHEW
+Chi
+Chib|Yukiko Chiba
+Chii
+Chil
+CHON
+Chou|「蝶」
+Chry|Chry Cassella|Christian Cassella
+Chu
+Chua
+C.H.U.D.
+Chug
+Chui
+Chum
+Chur|Чур
+Chut!
+C.I.A.|Church of Independent Assholes
+CIAM
+Ciao
+C.I.B.D|C.i.D.B.
+Cico
+Ciel|Cindy Li
+Cień
+Cil|Cecilia Webber
+Cime
+Cios
+Cire
+§CIS†|Christian Identity Skins|Christian Identity Skinheads
+Cist
+CITA|Caught in the Act
+Cith
+CIV
+CJSS
+CKMD
+CL1
+Clã
+Clag
+Cläk
+Clan
+Clap
+C.L.A.W.
+Clay
+Clem
+Clip
+Clit
+CLNИ
+Clo
+Clor
+Clot
+Clou
+CLOX|The Clox
+Clue
+CMAT|Ciara Mary-Alice Thompson
+CMK
+C'mon
+CMU
+CMX|Cloaca Maxima
+CNS
+C.N.T.
+CNTS
+CNVX
+Co-Co
+Co-Ed|CoEd
+CO-OP
+CO2
+Coa|怖
+COAG|Coalition of Abnormal Grinders
+Coal
+Coat
+Coax
+C.O.B.|Clive's Original Band
+Coba
+Cobi|Cobi Mike|Jacob Michael Schmidt
+C.O.C.O.
+COD
+Coda
+Code
+Cody
+C.O.E.
+Coem|Coin Operated Entertainment Machine
+Cog
+Cogs
+Coil
+COIN
+Cola
+Colt
+Coma
+Comb
+Come
+Con
+Coo
+C.O.P.
+COPE
+COR
+Cora
+Cord|C/O/R/D
+Core
+Cork
+Corm
+COS
+Cosi|Ingrid Häfner
+COSM
+Coti|Coti Sorokin|Roberto Fidel Ernesto Sorokin Esparza
+co.uk|co_dot
+Cove
+Cowl
+Cows
+Coz
+ČP. 8
+CP/M
+CPG
+C.P.P.N.
+CPR|Crosby, Pevar & Raymond|David Crosby's CPR
+CPSD
+C.P.U.
+CQ
+Crab
+C.R.A.C.
+Crag
+Cran
+Crap|Отстой|Otstoy
+Craw
+CREA
+Cree
+Cres
+Crew|Crew Blues Session
+Crim
+C.R.O|Tomás Manuel Campos
+Crom
+Crop
+Crow|クロウ
+CRS
+Crud
+Crux
+Cruz
+CRX
+Cry
+Cry 3
+CRYM
+Cryo
+Crys|Salic Law
+Cryv
+CS-1|Craig Smith
+CSMD|Crowd Surfers Must Die
+CSOD
+CSS|Cansei de Ser Sexy|Cansei de Se rSexy
+cssc
+CTM
+C.T.P.
+CTRL
+C.T.S.
+cub
+Cub3
+Cube
+C.U.B.S.
+Cuca|La Cuca
+Cuck
+Cuco|Omar Banos
+CUD|Carefree Sud
+Cuda
+Cudù
+Cue
+Cuff
+CUIR
+Cujo
+CUL.
+CULA
+Culk
+Cülo
+Cult|カルト|컬트
+CUM
+cune
+Cup
+CURB
+cure|キュア
+Cush|kuxh
+Cusp
+Cuss
+Cut
+cuve
+Cuz
+Cuzo
+CW7
+CWT
+CXK
+CXR
+Cyan|シアン|The Cyan
+Cyne
+C.Y.T.
+Czan
+Czar
+CZLT
+D-76
+D & V
+D†Cry
+D,D,D
+D-DAY
+D:Fi
+D+L
+D-Loc
+D・N・A
+D=OUT|ダウト|Dauto
+d-p-r|Damn Perfume Reykjavik
+D. Pel|Dan Pelley
+D-Rez
+D-Roc
+D-Rok
+D-Rox
+D13|Dawnman
+D2|D_2
+D2UR
+D3
+D7Y
+D9
+DA
+Daal
+Daan
+Daat
+DAAU|Die Anarchistische Abentunterhalting|Die Anarchistische Abendunterhaltung
+DAD
+dada
+Dadi|Dadi Carvalho|Eduardo Magalhães de Carvalho
+Dads
+Dag
+Dagö
+Dai
+D'AIR
+DAJÉ
+Dale
+DALI|The Dali Thundering Concept|ダリ
+D.A.M|Destruction and Mayhem
+Dama|Dama Mahaleo|Rasolofondraosolo Zafimahaleo
+DAME
+Damn!
+DAMY
+DAN
+Dan D
+Dan I|Daniel Wilson
+DANA|Dana Burkhard
+DANE
+Dani|Danièle Jeanne Monique Graule
+Dara
+Dare|DΛRE|ダレ
+Dari
+D.A.R.K.
+Dart
+DAS
+Das M
+Dass
+Dasu
+DAT|ダット|Deep A Treat
+Data
+DATS
+Dawn|Dawn [FIN]
+Day
+Days
+Dažd
+Daze
+Dazy
+DBC|Dead Brain Cells
+dBd
+D.B.O.
+Dboy
+D.B.S.
+dBu
+D.C.3|D. C. 3|DC 3
+DC4
+DCCM|Bruno Kang|K!NG KVNG
+DCDR
+DCM
+D'co|Decontrol
+DDAA|Déficit des Années Antérieures
+DDC|Drink & Destroy Crew
+ddd
+D.D.E.|D.E.D.D.E.
+D.D.I.
+DDR|Disko Democratic Republic
+De/ys
+Deaf
+Dean|Dean Delannoit
+Dear
+debt.
+DED
+DEEN|Fuad Backović
+DEEP
+Def
+DEFS
+Defy
+Déhà|Olmo Lipani
+Dehd
+deid
+DEL
+D.E.M.
+DEMÖ
+DEN
+DENA
+DENK
+Dens
+Dent
+Deny
+Deo
+Deos
+Depo
+Dept
+D.E.R.
+Der W
+Dere|Theresia Margaretha Gultom
+DESA
+DESK
+Deti|Дети
+Deva
+DEW
+Dexy
+DEZ3
+D.F.A.
+D.F.C.
+DFL
+DFMK
+DFX2
+D.g-13
+DGM
+DGMA
+D.G.P.P
+D.H.
+DHM
+D.I.|xDxIx|D. I.
+Di Di
+Diad
+DIAF
+Dial
+Diät
+Dibs|Dibson T. Hoffweiler
+DIC
+DICE
+D.I.D.|Dog Is Dead|Dissociative Identity Disorder
+Didi
+Die
+Died
+dieS|Josh Dies
+DIET.
+Dig
+DIH
+DIIP
+Dilk
+dim
+DIME
+DIMM
+Din
+Dina
+Dink
+Dino|Eugenio Zambelli
+Dios
+dip
+DIRK.
+DIRT|Death Is Reality Today
+Dis
+DISH//
+Disk
+Disq
+-dist-
+DIT
+DITZ
+D.I.V.|Д.И.В.
+D.I.V.A.|Д.И.В.А.
+Dive|Dive (jpn)
+Dix
+dj BC|The Beastles|Beastles
+DJ P|D.J.P.|Dee Jay P
+DJ Sy
+Djek
+djOD
+Djun
+Djur
+DK|ДК|Jonathon Jamison
+D.L.50
+DLD|Dildo
+Dlo
+DM3
+DMA
+DMA's
+D.M.B.|Die Moosbärenbande
+DMBQ|Dynamite Masters Blues Quartet
+DMC|Darryl Mc Daniels|D. McDaniels
+DmL
+DMnG
+DMRC
+DMT
+DMTR
+DMZ
+DNA
+DNA2
+DNCE
+DND|Dead Next Door|Big Whisky
+DNMF
+DNO
+DNV
+Dö
+DOAK
+DOBE
+DOBS|Dobromir Yordanov Vasilev|Dobromir Vasilev
+Dodi
+Dodo|Antonia Lorrig
+Doe
+DOES
+D.O.F.
+DOFX
+Dog
+Doga
+DOGO
+Dogs|Lady Tony & The Rain Dogs
+DOI
+DOJ
+Dola
+Dole
+DOLL
+Dom
+Domb
+Dome|Cupol
+dOMi
+Domo
+Don
+DONE ™
+Dons|Art Green|Art Singer
+Don't
+Dood
+Doof
+Dool
+DOPO
+D'OR
+Dora|дора|Darya Sergeevna Shikhanova
+Dorn
+Doro
+Dorp
+Dos
+Dose
+Doss|Aimee Bowen
+dot(.)
+Dot 3
+DOTE
+Dott
+DOUX
+D.O.V.E.
+Dovv
+Döxa
+DOXX
+DOZΣ
+DoZa
+D.P.M
+DQE
+DR
+Dr±Dn
+Dr. No
+Dr. Z
+Drab
+Drag|DRAGBirmingham
+DRAH
+DRÅP
+Drax
+Dred
+D.R.E.P.
+Drew
+DREX
+DREY
+DRH
+DRIM
+Drip
+D.R.L.N.
+DrMz*|drmzwvrld|Asterisk Dreams
+dr.no
+Drom
+DRöN
+Drop
+DRUJ
+((( drúk )))
+DRUX
+D.R.Y.
+.D.S..
+D.S.-13|DS13|Demon System 13
+D.S.B.
+D.S.E.
+DSK
+D'sko
+DSLB|Ditzy Squall's Lunchbox
+DSM-V
+Dsoe
+DSPS
+DSS
+DSW
+D.T.A.L.
+D.T.R|Death to the Regime
+DTSQ
+D'uAl
+Dubh
+Duck
+DUD
+DUDS
+Duel
+Duet
+Duft
+Dug
+Duh
+Duir
+DUKE|AnnNa
+Duki|Mauro Ezequiel Lombardo
++DuLT+|Lilith Dult|ɗʉɭʈ☩
+Duma|ДУМА
+dumb
+Dump
+Dün
+Duna|Дюна
+Dúné
+Dunk
+Dunx
+Duny
+dura
+DURR
+Dusk
+Dust
+Dut
+Duty☆
+Dux|Jonah McLean
+DV8
+Dvar
+DVC|Darth Vader's Church
+DVDA
+Dvne
+DVSR
+DVTR
+DXS
+DYAN
+DyE
+DYGL
+DYL
+DYM
+DYS
+DŸSE
+Dyst
+Dżem
+DZK|Decadência Social
+Dzot|Дзот
+D'ZRT
+E|A Man Called E|Mr. E
+E-330
+E-603|Ethan Ward
+E 605
+E-76
+E -DEI
+E!E
+e,in
+EИёL
+E-L-R
+E,LAN
+E=mc²
+E-Or
+E-QAL
+E-Roc
+E-X-E
+E・Z・O|EZO
+E321
+Ea
+EA80|EA 80
+eaJ|Jae-hyung Park|Jae Park
+EAK
+Eana
+E.A.R.
+Eard
+EARS
+East|Bert Östlund
+Easy
+Eat
+Eave
+EB
+EBBY
+Ebo
+Ebwa
+Ecco
+(EchO)|回聲樂團
+ECHT!|Echt Crew
+Éclo
+eco
+ED
+Ed9m|ЭД9М
+EDC
+Edda|Stefano Rampoldi
+eddy
+EDEN|Jonathon Ng|The Eden Project
+Edge|ヨdge
+EDJ
+EDL|Every Day Life
+EDM|Eskape Del Matadero
+Edo
+Edu K|Eduardo Martins Dornelles
+ee
+EEC
+EeL
+EEP
+EERA
+Eeva
+Ef
+éF-éL
+EFÉ
+effe|Hannah Brydon
+E.F.R.O.|Erotic Female Relieving Observations
+EFYD
+EG
+Egan
+Egg
+Eggs
+Eggy
+Egó
+Egon
+Egor
+EH
+Ehkä
+eie|Emilie Sæstad Eie|Emilie Eie
+eiju
+Eik
+Eimy|えぃみ→☆
+Ein
+Eirð
+Eïs|Geist
+EJAB|The Elbow Jake Acoustic Band
+Ekem
+EKG
+Eko 4
+Ekon
+Ekos
+-EL-
+El As
+EL*KE|ELKE
+EL VY
+ELA|Emilia Federko
+Elas|Элас
+ELAZ
+elba
+ELDA
+ELEL
+ELEW|Eric Lewis
+ELIO|Stefano Belisari|Charlotte Grace Victoria Lee
+Elis
+Elk
+Elka|Ёлка|Jolka
+Elle
+Elli|Elli Erl
+ELM
+ELNA
+ELO
+Eloi
+Elpa
+Elsa|Elsa Darde
+Elva
+Elw
+Elza|エルザ
+eM
+EMA|Erika Michelle Anderson|Erika Anderson
+EMAA
+EMAK|EMAK 1|Elektronische Musik aus Köln
+Eman
+Embb|Matthew Blair|100things.xyz
+EMBR
+E.M.D.|E. M. D.
+Emee.|Eme
+Emei|Emily Li
+Emii
+E.M.I.L.
+EMM|Emma Norris
+Emmi|Emmi Kangasjärvi
+EMNW
+emo.|emoponto|emo ponto
+Emok
+Emon
+Emot
+e.mu
+En1
+ena b.|Verena Bachinger
+Ēnas|Grupa "Ēnas"
+ENAU
+END
+Ende
+Endo
+ends
+Endz
+Enej
+Enid
+Enki
+ENMA
+ENMY
+enns
+Eno
+Enos
+ENS!
+Ensa
+ENT|E/N/T
+Ente
+Enth
+Enyn
+EoB
+EofE|E of E
+Eole
+EON
+Eonz
+EORA
+Eos
+EOTO
+EP
+EP-4
+EPA
+EPBD
+Epic
+Epiq
+Era
+Era 9
+Erai
+Ered
+Eres'|Ересь|Yeres'
+Eric
+Erih
+Erik
+Erin|Erin Helena Maureen Anttila|Erin Helena Maureen Koivisto
+Eris|エリス
+Erk
+Erno|Erno Lindahl
+ERO
+Eroc
+EROS
+Erro
+Erth
+Erz
+Es
+ESA
+ESB
+ESG
+Eska
+ESL?!
+E.S.N
+Eso|ヱ疽
+ESP
+ESSE
+ESSi
+E.S.T.|Electro Shock Therapy|E. S. T.
+E.T
+ETA
+Etc...|Vladimír Mišík & Etc...band
+Etna
+ETNO
+eto|это
+Être?
+E.U.G|Extra Utero Gestation
+EUGN
+EULA
+EUT
+Euth
+EV|E. V.
+EV3N
+Eva O|Eva Ortiz
+Evan
+EVE|イヴ|이브
+Eve 6|EVE6|Eve Six
+Evel
+Even
+EVER
+Evil
+Evje
+EVO
+Evol
+EVV
+Evy
+EWS
+Ewy
+Ex|イクス
+Ex-3
+Ex 8
+EX-P
+Ex:Re
+ExCx
+.exe
+EXEK
+EXES
+EXIL
+Exit
+EXM
+EXO
+Exos
+E.X.P.
+EXTS
+Exu'
+Exul
+EYE
+eye[s]
+Eyes
+eyn
+Þeyr|Theyr|Peyr
+EYZE
+EZ
+EZ/DC
+EZAN
+Ezel
+Ezio
+Ezra
+EZTV
+EZZO
+F|Fornjotr
+F:A.R.
+F E W
+F[ei]K|Feik
+F/i
+F!RES
+F-X
+F32
+F41.0
+F451
+F45.2
+F5
+F6
+FA!L
+Faal
+Fab!
+Faby
+F.A.C.A.
+FACE
+FACS
+FACT
+[Facy]
+fade
+faed
+FAFO
+Faim
+Fair
+Fait
+F.A.K|Fuego al Kapital
+FAKE?
+Falk|Falk Plücker
+Fall
+FAMY
+FAN
+Fang
+Faon
+FAQ
+Far
+FARA
+Farm
+Fart
+Fat
+Fate
+FAUL
+FAUS
+F.A.V.L.
+FAVX
+Fax
+Faxx
+Faye
+Fayo|Mario LeBlanc
+Faz
+faze
+FAZI|法兹
+F.B.I.
+FBS
+FCKR
+F.D.A.
+FDK
+FDS|Fin de siècle
+Fé
+Fea
+Fear
+Fee|Felicitas Mietz
+Feed
+Feel
+FEiN|Brandon Michael Woodward|Luke F. Walton
+Fejd
+Fel
+F.E.M.|Five Explicit Moments|Fottete E Moltiplicatevi
+Fen
+Fèng
+Feo
+Feos
+FER
+Fera
+Fern
+Fers
+FES|榊原ゆい|Yui Sakakibara
+Fet
+Fett
+FEUD|xFEUDx
+Fevr
+Fewn
+FEWS
+FEX|The Mysterious Band|The Most Mysterious Band
+Fey|María Fernanda Blázquez Gil
+FEZ
+F.F.
+FF5
+FFD|Four Flying Dicks
+FFF|F. F. F.|Fédération française de fonck
+FFN
+FFS
+FFT
+FFUG|Y Ffug
+FHMY
+fi-ar
+fi:ne
+F.I.B.
+F.I.C.
+fifi
+fig. 4
+Figg
+Figi|Фиги
+FiHa
+Fiji
+File
+FILI
+Film
+Fils
+FIM
+Fime
+Fin
+Fine|피네
+Fink
+Finn.
+FINS
+F.I.R.|Fēiér Yuètuán
+Fire
+Firn
+Fisc
+Fist|Myofist
+Fisz|Bartosz Waglewski|Bartek "Fisz" Waglewski
+FITZ|Michael "Fitz" Fitzpatrick|Michael Sean Fitzpatrick
+Fiur
+Fiva
+Fix
+Fiya
+FK9
+f.kk.d
+F.K.Ü.|F. K. Ü.
+Flak|João Pires de Campos
+FLAM!
+Flap
+Flaw
+Flax
+Flex
+FLH
+FLiP|Phillip Dugdale
+FliT
+FLK|Mitili FLK
+Flop
+flor
+Flou
+Flü
+Flub
+Flue
+Fluf
+FLUT
+Flux
+Fly!
+FM|FM-UK
+F.M.J.
+FMM|Fantástico Mundo de Mierda
+FMR
+FNS
+fnuf|Keren Tom
+.F.O.A.D.
+Foam
+F.O.B.
+Foc
+F.O.D.|Fuck Off and Die
+FOES
+f.O.F.
+Fog|Thy Darkest Empire|?FOG ENTERPRISES
+Fogg
+F.O.H.
+Föhn
+foia
+Foil
+Foja
+Foje
+Folk
+Foll
+FOMO
+Fonn
+Fono
+Fony
+food
+Foot
+Fooz
+Fops
+FŌR
+Ford
+Fore
+FORK
+Form
+Fórn
+F.O.R.S.|Famous or Random Stars
+Fort|Forte
+Fós
+Föss
+Fote
+FOTO
+fOUL
+FOWR
+Fox
+Foxx|Johnathan Reed|Foxxamillion
+F.P.B.|IV. cenová skupina|Fourth Price Band
+F.P.G.
+FPM|The Fantastic Plastic Machine|Fantastitic Plastic Machine
+FPRF
+Fran
+Frau
+FRÉ
+Fred|Frédéric Métayer|Fred Métayer
+Fren
+Fret!
+Frio
+Frk
+Frob
+Frog
+From
+frrb
+Fru!t
+F.R.Y.
+FSB|ФСБ|Formation Studio Balkanton
+F.S.K.|F.S.K. (Freiwillige Selbstkontrolle)|Freiwillige Selbstkontrolle
+FT-17
+F.T.G.
+FTK
+FTR|FUTURE
+Fu Xi|伏羲
+F.U.2
+F.U.A.L.
+Fuck
+Fuco
+F.U.C.T.|Forever Ungratical Corinaric Technikilation
+FUET!
+Fuga
+Fugu
+FUK
+FUKC
+Fuki|Fuyuki Tenge|Fuki Commune
+Fula
+FULL
+Fume
+fumo
+Fun.
+Fun 4
+Funx
+F.U.P.
+Fur
+Fura
+Fury|The Anvil Chorus|The Harrowed
+Fuse
+Fuss
+Fust
+Fusz
+Futo
+fuvk
+Fux
+Füxa
+Fuzz|Steve Kmak
+FVZZ|Craig Curtis
+F.Way
+FX
+F.Y.P|5 Year Plan|Five Year Plan
+FYRE!
+FZMZ|Fazomuzu
+F.Z.Ö
+FZT
+G.
+G-3
+G-60
+G-ANX
+G L O W
+G-Lew
+Gæs
+G*U*N*N
+G//Z/R|Geezer Butler Band|Geezer
+G-zas
+G-ZET
+G3|G3 Live|The G3 Jam
+GA-20
+Ga-Ga
+Gäa
+Ga'an
+Gab|Gabor Weil
+GAF|Alberto Mennini
+GAFT
+GAG
+GAGA
+Gai
+Gaia
+Gain
+gaji
+GAK|GAK-amazuti-
+Gaki
+GALA
+Gale
+Galg
+GALL.
+GAM
+Game
+Gan
+Gang
+Gank
+GANS
+GAO
+Gape
+Gara
+Gari
+Garm
+GARO|ガロ
+Garp
+Gary
+Garz
+GÅS
+Gash
+GASM
+GASP!
+GASR
+Gass|The Gass
+Gast
+GATC|Gypsy and the Cat
+Gåte
+Gatt
+Gaua
+Gaul
+GAUS
+Gawj
+Gawk
+Gäy
+Gaya|Gaya Arutjunjan|Gaya Arutyunyan
+Gaza
+Gaze
+Gazm
+GB
+GB3
+GBSN
+GBVG
+GD/BC
+G.dam
+G.D.O|Guerreros de Oscuridad|Gurises del Oeste
+GDP
+GDR|ГДР
+GDV|Greek Domestic Violence
+GE+IM
+Gece
+Gedo|外道|Gedou
+GEE
+Geek
+Gego
+Geil
+GEKO
+GEL
+Geld
+Gelo
+GEM|Tang Tsz-kei|Gloria Tang Sze-wing
+GEMS
+GENA
+Gene
+ĠENN
+Gens|I Gens
+Gent
+Gepe|Daniel Alejandro Riveros Sepúlveda
+Gerk
+Germ
+Gero
+ÆGES
+GF93
+GFK
+∑GG√E/N
+G.G.F.H.|Global Genocide Forget Heaven|G*G*F*H
+GGUW
+G.H.L.
+GHQ
+G.H.T
+Ghül
+Ghum
+Gid
+GIDI|ギ~戯児~ヂ
+Gift|Phallus Dei|ギフト
+GIGI
+GIIH
+Gil
+Gila
+GILT
+Gimp
+Gink
+Gino|Georgino Cudsi|Gino Cudsi
+Gira|José Givanildo Viana dos Santos
+Girl|ガ♂ル
+Giro|ギロ
+G.I.S.M.|The Great Impotent Sheepish Musterbation|God in the Schizoid Mind
+G.I.T.
+Giua|Maria Pierantoni Giua
+Giuk|기욱
+GIVE
+GIZA|ギザ
+GJan|Greta Jančytė|G. J.
+GKH
+GL
+Glød
+glad
+Glam
+Glaz
+GLDN
+GLEN
+Glia
+Glib
+Gliz
+G.L.N.C.
+Glo
+Glob
+GLöD
+Glom
+Gloo
+Glow
+GLU
+Glue
+Glup!
+GM49
+GMH
+gmö
+GMT|Operator
+Gnaw
+Gnô
+GNOB
+Gnod
+Gnoj
+gnom
+Gnöt
+GNP
+GNR|Grupo Novo Rock
+GNS
+Gnu
+Gnus
+Gny
+GO
+Go 90
+Goa
+Goad
+Goat|Andy O'Sullivan|Goat (22)
+GOCK
+God|god h
+God 5
+Gods
+Góel
+GOG
+GOL
+Gölä|Marco Pfeuti
+Gold
+Golf!
+Goli
+Göll
+Goma
+GOMM
+Gomo
+Gone
+Gonn
+goo
+Good
+Goof
+Goon
+Goot
+Gora
+Gore
+Gorm
+GORN|ГОРНъ
+Gorp
+Gorr
+GORZ
+GOSU
+Gota|屋敷豪太|Gota Yashiki
+Gott
+Gout
+Gown
+Goy
+Goya|Church of Goya
+GOZD
+Gozu
+GPB
+GPF|Greazy Puzzy Fuckerz
+GPL
+GPS
+GR
+GR3Y|Grey Water|Audemar
+Grá
+Gràb
+Grad
+Grae
+Grai|Грай
+Gram|Marg van Eenbergen
+gran|грань
+Grau
+Grav
+GRB
+Grč
+Grel
+GREN|グレン
+Grey
+GRID|~グリッド~
+Grim|Erik Brødreskift|グリム
+Grin
+Grip
+Gris
+Grit
+GRO|Gus Roldan Oberdick
+GRÓA
+Grog|Grog Rox|Grog Lisee
+Grom
+Grot
+GROW
+Grst
+Gru
+GRUB
+Grün|Greenland
+GRVE
+GSI|Gary Sean Ian
+gSp
+GT|GT 500
+GTB
+GTR|G.T.R. UK
+GTUK
+gu.|愚
+Gu Vo
+Guan
+Guff
+Gufi
+GUG
+GUH
+GUJI
+Gûl
+Gula
+Gulp
+GUM
+Gumm
+Gumx
+GUN
+Gunk
+Gurd
+Gurí
+G.U.R.K.
+Gurl
+Guro
+Gurr
+GURT
+Guru
+Gus
+Gush
+Gust
+GUT
+Guts
+Guv
+Guz
+GWLT
+Gyan|Gyan Evans
+Gyro
+Høbo
+H E X
+H-ONE
+H / p s
+Høst
+H1Z1
+H₂O|H20
+H.407
+HAAN
+Haap
+Haar
+Haaz
+Had
+Hady|Брати Гадюкіни|Braty Hadiukiny
+Haex
+Hāg
+Hagl
+HAGO
+HAH|Hardcore Anal Hydrogen
+hai
+Hail
+Hair
+Hajk
+HAK
+Haki
+haku.|ハク。|haku circle
+HAL|hàl (hallystar)|Haruko Uesaka
+Hala
+Hale
+HALK
+Halo
+HAM
+Ham1
+Hamé|Mohamed Bourokba
+HAN|한|Han Ji-sung
+HANA|Hana Pestle|Hana Gabrielle Pestle
+HÅND|H A N D
+Hank
+Haos
+HAP
+Har
+Hara
+Hard
+Hare!
+Hark|H A R K
+Harm
+Harp
+haru|春|はる
+Hass
+Hat
+Hath
+Haul
+HAUS
+Haux|Woodson Black
+HAV
+HAWK|Jo'burg Hawk|This or the Apocalypse
+Häxa
+haz
+Haze
+HB|Holy Bible
+HBA
+H.B.H
+HBS
+HDK|Hate Death Kill
+H.D.Q.
+He
+He 5
+He 6|히식스
+Heal
+H.E.A.T
+HEC
+HECK|Baby Godzilla
+Heed
+HEi-Z|Hei-Chun Wong
+Heid
+Heim
+Heir
+HeKz
+Hel
+Hela
+Hell
+H.E.L.M
+HELP
+Hem
+Hemi
+Hems
+HEN
+H.E.O.S.
+Hep-Z
+Her
+Hera|Hera Hjartardóttir
+Herb
+Herd
+HERE
+HERO
+Her's|That Band Of Hers
+Hess
+Het
+Hets!
+Hevn
+Hew
+Hex
+Hexx
+Hey
+Heyf
+Hez
+HGH|Haugen Gebhardt Hagfors|Hagfors Gebhardt Hickstars
+HHH
+Hi Fi
+HI-GE
+HiGE
+High.
+Hiki
+Hiks
+Hild
+Hilo
+Hilt|Remnants of the FLU|The Flu
+Himo
+Hin
+Hint
+HIRT
+HIS
+Hiša
+Hiss
+H.I.T.
+HIV
+Hive
+HK
+HKY
+Hm...
+HMP?|How Much Personalities?
+HND
+HNO
+Ho-Ag
+Hołd
+Hoak
+HOAX
+HOBA
+Hobo
+Hod
+HofB
+HÖG
+Hogg
+Hoku
+hold
+HOLM
+HOLY|Hannes Ferm
+Holz
+Homa
+Home
+HONG!
+Honk
+HOO
+Hood
+Hoon|んoon
+Hoop
+Hope
+Hopo
+Hops!
+Hor
+Hora
+Hord
+Hore
+Hori
+Horn
+HOS
+Hose
+Hoss
+Host
+Hoth
+Houk
+Howl
+H.R.
+Hrad
+HRD
+Hrid
+Hrom
+HSY
+HTRK
+Huah!
+Hub
+Hue
+Huey|Hueyband|Huey band
+H.U.G|Hyper Undead Genius
+Hugh
+Hugo|Hugo Chastanet
+Hugs
+HUIR
+Huis
+Hula
+Hulk
+Hull
+Hum|Grendel's Arm
+HUMA
+Humm
+Humo
+hund|хунд
+Hune
+Hunk
+Huon
+Hurd|Хурд
+Hurl
+Hurt|Hurtcore
+Hush|Daniel Carlisle
+Husk
+Huts
+Hutt
+HuV
+Hvrt
+H.W.H
+HWS
+HXLX|HXLXCAVST
+HXXS
+HY|higashi yakena
+Hyco
+Hyl
+HYLA
+HYLE
+Hyll
+Hymn
+Hype
+Hypo
+I
+Ił-62|Il-62
+I AM
+I AM I
+I I|Infernal Invocation
+i,ll
+I Luf
+I・M・G
+I-M-R
+I/O
+I Spy
+i-Ten
+I-V-f-Y
+i.AB
+IAD
+IAH
+Iamí
+IAMX|I AM X|IAM{X}
+IAN
+IATT|I Am the Trireme
+IATU
+Iben|Iben Hagtun Bøhler
+Ibio
+Ibis
+IC|IC-Rock
+I.C.1
+ICA
+ICBM
+I.C.E.|The Ice
+Ice 9|Ice nine|Лёд 9
+I.C.H
+Icky
+Icon
+I.C.U.
+ID
+Id,N
+Ida
+I.D.C.|Inicialoj DC|Initials DC
+IDEM
+IDER
+IDES
+IDFI
+Idha|Idha Övelius
+Idle
+Idy
+IE
+I.E.M.|Incredible Expanding Mindfuck
+IEN
+IEON
+IEPI
+IER
+IEVA
+If
+IFA|Ifa Abdavi Azar
+I.F.K.
+IGGY
+Iglu
+IGMO
+Igni
+Ignu
+Igo|Igo (Rodrigo Fomins)
+Igry|Игры
+Igut
+[IH8P]
+Ihlo
+-ii-
+iiah
+III
+III+I|3+1
+IIRA
+iji
+Ikar|Икар
+IKE
+Iko
+Iku|Johanna Odersky
+IKUO
+ILA
+Ild
+Iļģi
+Ili|Или
+ilia
+iLiS
+ILK
+ILL
+I.L.L.O.
+ILLS
+ILR
+Ils
+Ilsa
+Ilvy
+Ily
+Ilya|San Ilya
+IMEN
+I.M.L.
+Imp
+Impi
+IMTM
+IN!
+In 3-D
+In It
+Inch
+indi|Indira Force
+INDK
+Indy
+Ines
+Infy
+Inga|因果
+ings
+INK
+INKT
+InMe
+Inox
+INRI|Insurrectos del Necronomicon Revelado Infernalmente
+INU
+Inus
+IO|io Band
+I.O.D.
+IODI
+iogi
+Íon
+Iona
+Ions
+I.O.P.S.
+IoRi
+Iota
+IOV|Intoxication of Violence
+IOWA
+IQ 55
+IQ48|IQ-48
+IR8
+Ira!
+Irae
+Iran
+Ire
+Irem
+I.R.F.|Infinite Radical Freaks
+Irha|Irah
+Iria|イリア
+IRIS|Forgiving Iris
+Irk
+Irma
+IRN
+IRON
+IRR
+IRTH
+IS|イズ
+Is/Is
+I.S.9
+Isa
+Isak
+ISAO
+Isen
+Ishq
+ISK,M
+-ism
+ISON
+ISP
+ISS
+Issa|Isabell Øversveen|Isabel Oversveen
+ist
+ISUA
+IT|一兎
+IT IS
+It It
+I.T.A.|Ideas Totalmente Adolescentes
+Itch
+ITEM
+iT's
+Itus
+I.U.D.M.
+IUS
+IV
+Ivan
+Ive
+Ives
+IVIS
+Ivo
+ivri
+IVS
+Ivy
+Ivys
+IXIA|イクシア
+Ixna
+IXXI
+IYNX
+IZ|DJ IZ
+IZAH
+IZAL
+IZAM
+Ize
+IZIA
+IZŌ
+IZZ
+IZZA
+J|Jun Onose
+J-24
+J A V A
+J&B
+J-CAT
+J-Dog|Jorel Decker
+J×J|JxJ
+JØL
+J S H|J.S.H.
+J21
+j3xm
+J57|James Victor Heinz
+JAAW
+JAB|Jab Punx
+Jacc
+Jack
+JAD
+Jade
+Jady|The Band Jady
+JAF|Juan Antonio Ferreyra
+JAG
+Jagd
+Jaim
+Jais
+Jake
+jaki|邪鬼
+Jakk
+Jaks|The Jaks
+Jal|Jal Band|Jal - The Band
+Jale
+J.ALL|Piergiorgio Pizzoli
+JAM
+jan.
+Jang
+JANK
+Jão|João Vitor Romania Balbino
+JAP
+Jape
+JAR.|Flybanger|Fly Banger
+Jara
+JARS
+Jave|Явь
+jaw
+Jawa
+JAWS|BaishaJAWS
+Jax|Jackie Cole|Jaclyn Cole Miskanic
+Jaxx
+Jaxy
+Jay
+JAYS
+J.B.O.|J. B. O.|James Blast Orchester
+J.C.B.
+JCM
+jden|solace
+J.DON|이승협|Lee Seung Hyub
+Je
+JEBO
+∀JED
+JEEN.|Jeen O'Brien
+Jeep
+JEF
+Jena|Jena Asciutto|Jena Irene Asciutto
+Jeño
+Jens
+JenX
+Jepp
+JER
+Jerk
+JERX
+Jess
+JETT
+Jetz
+Jeza
+JFA|Jody Foster's Army
+JFJ
+J.F.K
+JFT
+JGTR
+Jhyd
+JIA
+JIBE
+Jigs
+Jih
+JILL
+JILS
+Jimi
+JIMS
+Jin|じん|Shunsuke Doi
+Jinn|ジン|الجن
+Jinx
+JIP
+JIRO
+Jiva
+Jive
+JJ72|JJ 72
+J.K. & Co.
+J.M.P
+JMPZ
+Øjne
+Joal
+joan
+J.O.A.T.|The Jack Of All Trades|Jack Of All Trades
+Job
+Jobe
+JOBS
+Joco
+Jode
+Jodi
+JOE|Ueno Koji|Ueno Kouji
+Joe 4
+Joe C.|Joseph Calleja|Joey C.
+Joe P|Joseph Parella
+Johk
+JOHN|JOHN (TIMESTWO)
+Joia
+Joji|Filthy Frank|Joji Kusunoki
+『JOJO』。
+Jok
+JoMo
+JON|Shoko Uehara|JON the Dog
+Joni|Joni Celeste Fatora|Joni Fatora
+Jono
+Jont
+Jopy
+JOR
+Jord
+Jorm
+Jorn|Jørn Lande
+Jörr
+J.Ö.S.
+Jox
+Joy|Okhan Uenver|Tirzah Joy Huerta Uecke
+JOYE
+JPL
+JR JR|Dale Earnhardt Jr. Jr.
+JS
+JSP
+JSR
+JTR
+JTS|James T. Stanhope
+JTT
+Ju.
+JUDE|the JUDE|Jude Christodal
+Judo
+Judy
+J.U.F.
+Jug
+Juga
+Jui|樹威
+JuJu|Justin Adams & Juldeh Camara
+Juka|Hiroki Fujimoto|Shaura
+Juke
+JULA
+Jule|Ubahnstreik|Jule Gelhar
+Juli
+Jull
+July
+Juma
+Jump
+JUN|Juanfer Marrero|潤
+Juna
+June|Drive Like June|juneisaband
+Jung
+Junk
+Juno|Julian Norton
+JUPI|Jupiter Bacuado
+Juri
+Jury
+JUST
+Juta
+J.U.U.M.
+JUZZ
+JVKE|Jacob Dodge Lawson|Jake Lawson
+jxdn|Jaden Isaiah Hossler
+Jyl
+J.Y.N.
+Jynx
+K
+K-12
+K★141
+K-A-Z
+K-Ci|KC (K-Ci)|K-Ci Haily
+K L A K
+K M T P
+K*O*B|The King Of Baris|Baris Rimpson
+k-os|Kheaven Brereton|Kevin Brereton
+KØU
+K-X-P
+Kły
+K-Ya
+K1N|Ryan Borbone
+K²
+K2O3
+K4|Tomás Matías Calabró
+K808|Katianne Timko
+K.A|Kickers Ass
+Ka-Oh!
+ka-yu
+KaaK
+K.A.B
+Kaca|華歌
+Kad
+Kada
+Kaff
+Kagu
+KAHN
+KAI|戒
+Kaia|Kaia 'Fretmaster' Wilson|Kaia Lynn Wilson
+Kail
+Kaïn|Kαin
+KAIS|Kais Khoury
+Kaja|カジャ
+Kak
+Käki
+Kâl
+Kala|Kitsune|Kurtis Lloyd
+Kald
+Kali
+Kalk|Кальк
+Kall
+Kalm
+Kalo|Bat-Or Kalo
+KALT
+KAM
+KĀMA
+-Kami-|-神-
+KAN|Kimura Kan|Kan Kimura
+Kana
+Kane
+Kant
+Kao=S
+Kaon
+Kaos
+Kaoz
+Kar
+Kara
+Karf
+Karg
+Karo|Caroline Vallée
+Karp
+Kary
+KASA
+Kash
+Kasi
+kast.
+KAT|Katachi P|VocaloKAT
+Kato|Adam Svatoš|Deph
+KaTT
+KAV
+KAVE
+Kaya
+Kayn
+K.A.Z|Kazuhito Iwaike
+KBB
+KBO!
+K.B.T.
+KC
+K.D.A.|Krebs Durch Arbeit
+KDB3
+KDC
+KDM
+KDRR
+Keba
+Kedy|Кеды|Kedbl
+Keef
+Keek
+Keel
+KeeN
+Keep
+KEI|圭|Kei Hayashi
+KeiL
+kein
+KEIT
+Kek
+KEKE|けけ(ヶ´∀｀)
+Keks
+kemu|KEMU VOXX
+Ken|Ken Kitamura
+Kene
+Keno
+Keo
+Keon|Koen
+Keor
+Kepi
+Kept
+KERA|ケラ|Keralino Sandorovich
+Kern
+Kesä
+Keuj|Jacques Behalal|Stean
+keva|kevakore
+Kex
+Key
+Keys
+KFFR
+KFox|Mark Alexander Smith
+K.F.R
+KFT
+KG|The KG
+K.G.B.|Kurt Gober Band
+KGC
+K.G.G.M
+KGS
+Khan
+K.H.D.|Kyat-Heänsx Dittmann
+KHY
+KHZ
+KIAN|Kian Maxwell Bytyci Brownfield
+Kias
+Kiba|牙
+Kick
+K.I.D|K.I.D (Kids In Despair)
+Kidä|A Portal To Jump Through|Ava Leoncavallo
+KIDS.
+Kies
+Kiev
+KiEw
+KiFi
+Kigo
+KIKI|キキ
+KIKO
+KilØ
+Kíla
+Kill
+KILN
+Kilo
+Kim|Joaquim Cezar Motta
+Kim C
+Kimo|Eskimo
+KIN
+Kina|Kina Punk
+KIND
+King
+KINH
+Kinn
+Kins
+Kint
+Kiot|Khashayar Vakili Niri
+K.I.R
+KIRA
+Kiri
+Kirk
+KISA
+Kisu
+KIT-I
+KITA
+Kite
+KIX・S
+kiyo
+KIZU|キズ
+Kjol
+kju:
+KK|K K|Kay Kay
+KKB
+KKD
+KKPA
+Klam
+Klan|The Klan
+Klär
+klav
+Klaz*
+KLC
+K.L.L.K.
+KLM|KLM with Deja|Brødrene Dal
+Kloq
+kls.|Kiitän luojaani sinusta
+Klun:
+KLV|Kehitysvammaisen Lapsen Vanhemmat
+K.M.
+KMKZ
+Kmoy
+KNA|Kenzaskra|Kenze Neke - Askra
+Knei
+KnK
+KNO
+Knoa
+Knot
+Knox|Knox Alexander Morris|Knox Morris
+Knut
+Ko
+K.O.A
+Kōan
+Kob|Кобь
+Kobi
+Koby
+K.O.D.
+Koda|Jordan Sudak
+Koer
+Kofi
+Koh
+KOHL
+Kohn
+Koi
+Koil
+Koj
+Koji
+KOJO|Alexander Green
+Kök
+Koko
+KOLA
+Kold
+Kolm
+Kolo|Коло
+Kolp
+Koma|Кома
+Komb
+Kon
+Kone
+Kong
+Konk
+KooK
+Koop
+KOP
+Kôr
+Korb
+Kore
+Koro
+KOSM
+KOTO|Kotono Saitō
+Kotx
+Koyo
+Közi|Koji Hagino
+KPM
+kqa
+Kra
+KRAD
+Kram
+Kres
+Krew|The Krew
+Krig
+Kris
+KriZ|Krzysztof Zieliński
+KROD
+Kroh
+Kroi
+Król|Błażej Król
+KROM
+KroW
+KRP|Keith Reid Project
+Krug|Круг
+Kruk
+Krux
+KRV
+KrvL|Kravaal
+Kryn
+Krÿs
+K.S.K.
+KSM
+KSMB|Kurt-Sunes med Berit|Kuken sitter mellan benen
+KST|康士坦的變化球|Constant & Change
+KTK
+KTL|Kindertotenlieder
+KTS|Knowledge Through Suffering
+KTU
+ku【ku:】|空【ku:】
+Kuan
+Kubb
+KÜBE
+Kuğu
+Kuha.
+Kuja|玖ja
+KUKL
+Kulk
+Kull
+Kuln|Кълн
+Kulo
+Kulp
+Kuma
+kumi!
+Kumm
+kumo|蜘蛛
+Kuni|Kuni Takeuchi
+KunK
+Kuny
+KUPA
+Kurb
+kurí
+Kuro
+Kurs
+KuRt
+KURU
+Kury
+Kush
+Kuu
+Kuuk
+Kuza
+KV12
+Kvad
+Kval|Khaossos
+K.V.D.|KistenVerklapserDienst|Kisten Verklapser Dienst
+KVLL
+KVLR
+K.V.M|Kvlt Vehemen Mortem
+KXM
+Kyah|キャ→
+Kÿhl
+KyKa
+Kyle
+Kyng
+Kyra|Kyra De Coninck|Kyra LaRubia
+KYRI
+Kyst
+Kyte
+Kyy
+【L】
+L-4
+L Con|Lisa Ruth Conway-Bühler|Lisa Conway
+l i l a
+L I P S
+ØL II
+L-Kan
+LØLØ
+løn|Льон
+L O O M
+L・O・X
+LØRE
+L∆V∆
+Løÿz
+L-ZA
+L4
+L.A.
+La 25
+La 45
+LA★69
+L.A.A.
+Laal
+LAB
+Labo
+LAC
+Lace
+Lach
+Lack|The Lack
+LAD|ラッド
+Lada
+LADY
+lael|Lael Hansen
+Lago
+LAHO
+Lái
+Laia
+LAID
+Lair
+Laïs
+Láje
+LAK
+Lake
+Lali|Mariana Espósito Riera|Lali Espósito
+Lalu
+Lam
+Lama
+Lamb
+Lame
+L.A.M.F.
+L'amo
+LaMP
+lAn
+Lana
+lang
+Laos
+L.A.P.D.
+LAPP
+LARA|ララ
+Lard
+Lark
+Lärm
+L.A.R.S.
+Lasa
+Lash
+Last
+Late!|David Eric Grohl|David Grohl
+lau
+Laus
+Lauv|Ari Staprans Leff|Ari Leff
+Lava
+[LAW]
+Lawn
+Lax
+LAZY
+LBM
+LC/50
+Lc5
+LCD|La Cola del Diablo
+LD 50
+LD50
+LDMR
+L'Duo
+LDV|LDV La Dolce Vida
+Le A
+LEAD
+Leaf
+LEAH
+Leak
+Lean
+LEAP
+Lech
+Led|luid Astute|Led Shoegaze
+Led R
+Leda|LEDAMETAL|Leda of Deluhi
+Leep
+Leer
+LeFT
+Legs
+LEHM
+Lęk
+LEM
+LEN|LenVEVO
+Leña
+Leño|Gileno Osório Wanderley de Azevedo
+L.E.O.
+Leoh
+LÉON|レオン|Reon
+Les I
+less
+Let 2
+Leto
+Leva
+LEVY
+Lewd
+Lex'A
+LEXY
+Leya
+LEZ
+LFØ|LFO|theonelfo
+LFSX
+L.F.T.|Love, Fist, Tears|Johannes Haas
+LGND
+@LGOS.
+LHAM
+Li
+Líam
+Liar
+LIAS
+L.I.B.
+LICE
+Lich
+Lick
+Lid
+Lida|Lida Mudota
+Lidd
+LIDS
+LiE
+Li'ed
+Lien
+LIES
+Lif
+life|Life (UK)
+Lift
+Lig
+Liha
+Lik|Lekamen Illusionen Kallet
+LikA
+Lila
+Lili
+LILT|The London Irish Live Trust|リルト
+Lily|りりィ
+LIM
+Lima
+Limb
+Lime
+Limp
+Lind
+Line
+Link
+Lint
+Linx
+Lion
+Lior|Lior Attar
+LIP
+LIPS
+Lipz
+LIQR
+LiR
+Lirr
+Lisp
+List
+Lit
+LITE
+LiTi
+Litz
+Liv
+Liva
+Līvi|Liepājas pilsētas kultūras nama ansamblis
+Lix
+Lixx
+LiZ
+Liza
+Ljå|Ljaa
+LK
+LKN
+LLNN
+lloy
+LM.C|lovely-mocochang
+LMDA
+LMF
+LMR
+LMS
+LMT
+LN
+LN-VR
+LO|Lol|Look and behold
+Lo-Hi
+LOA
+Load
+Loaf
+Loam
+Loan
+Lobo|Roland Kent Lavoie
+Lock
+Löd
+LODD
+Lode
+Lodo
+Lòdz
+L.O.E
+Loes
+Log
+Logh
+Logn
+Logo
+Logs
+@LOID
+L'oin
+Lois
+LOK
+Loka
+LOKI|ロキ
+Lola|Lola Yuldasheva
+Loma
+Lona
+Lone
+LONO|ЛОНО
+Lööf
+LOOK
+Loom
+Loop
+Loot
+Lör
+LORA
+LORD
+Lore
+LÖRI|Löri Berensön
+Lorn
+Loro
+Los
+Losa
+Loso
+Loss
+Lost|Sarcophagus
+Loth
+Loto
+LOTT
+Lou|ルウ|Лусинэ Геворкян
+Lou K
+Loud
+LOXE
+LPD
+LPE
+LPG
+LRB|Love Runs Blind
+LRM
+L.R.S.
+LSD
+LSFX
+L.S.H.P
+LSK
+LSP|ЛСП
+L.S.U.|Lifesavers Underground|L.S. Underground
+LSVB
+LTNO|lt-no|Limited Teenage Noise Orgasm
+LTNT
+LTS
+Lu
+Lu:Re
+Lu7
+Lua
+Luba|Lubomyra Kowalchyk
+Lúc
+LUCA
+Luce
+Luco
+LUCY|ルーシー
+Lud
+Lude
+Ludo
+Luff
+Lug
+Luge
+lugg
+luin
+Luje
+Luka|Luciana Karina Santos de Lima
+Luke
+Lul
+Lula
+L.U.L.L.
+Luls
+Lulu|Marie McDonald McLaughlin Lawrie|Lulu Kennedy-Cairns
+Lume
+Lumi
+Lumo
+Luna|Ryou Kumagai
+Lund
+Lune
+Lung
+LUNO
+Luo
+Lupe|Ana Guadalupe|Mixalis Latoussakis
+Lupo
+Lura|Lura Criola|Maria de Lurdes Assunção Pina
+Lure
+Lurk
+Lusk
+Lust
+LÜT
+LUTE
+L.U.T.O.
+Luty
+Luul
+Lüüp
+Luv
+Lux|L ux
+Luxt
+Luxx
+LuZi
+LVA
+LVHF
+L.V.I.
+lvl|Dan Leveler|Dan "Leveler" Albert
+LVME
+L'VO
+LVRS
+LXO|LINE X OUT|LXO Band
+Lyan
+Lyd
+Lyde
+Lygo
+Lyla
+Lyme
+Lyn-Z|Lindsey Ann Way|Lindsey Ann Ballato
+Lync
+Lynx
+LYS
+Lyxx
+LZ
+-M-|4 M|M (Robin Scott)
+M:40
+M-47
+M-80
+M+A
+MØAA
+M-AGE
+M-ak
+M&A
+M&O
+M D M P|MDMP
+MØDI
+M-H
+MØL
+MØLK
+MØN
+M 'n' M's|the mnm's|MnMs
+M!R!M
+Mære|Maere
+m!sa
+MØSI
+M to W
+M-XVI
+M16
+M185
+m1dy
+M3|Classic Whitesnake|Classic Whitesnake M3
+M7
+M80
+M99
+Ma
+M.A:F.|Mut Aus Flaschen|M.A.F.
+Maad
+Maan
+Maat
+Maax
+Mab
+Mäbu
+MAC
+Mace
+Mack
+Mad
+MAD3|Mad 3
+Made
+Madi|မဒီ|Madi MoeMyint
+mae
+MAG
+maga
+Mage
+Magi
+M.A.G.O.
+M.A.G.S.
+Magū
+Mahr
+MAI|舞
+Maia
+Maim
+Main
+Maja
+MAKE|MΛKE
+Maki
+Mako|眞呼
+M.A.L.
+Male
+M.A.L.M.
+Malo|мало|Malory Legardinier
+Malt
+MAM|Mente Alma Materia
+MAMA.
+MAMI
+MANE
+Mang|Piyatida Lekklang
+MANI
+Mans
+Manu|Manu Monet|Emmanuelle Monet
+Mao|マオ
+Maow
+Map|Mort aux Pourris
+Maps
+mar.
+Mara|Мара
+Mare
+MARG
+MARI
+Marr
+Mars
+Mart
+Marw
+Mary|Мері
+MARZ
+MÄSÄ
+mash
+MASK
+Mass
+MAT
+Mate|Alberto Matesanz
+Matt|Matias Salvador|Matai
+Matu
+MATZ
+M.A.U.
+Maul
+Maur
+Maus
+MAV
+Maw
+MAWR
+Max|Massimiliano Dolcini|Max Dolcini
+Max Q
+May
+MAY-A|Maya Cumming
+Maya
+M.A.Z.E.
+Mazo
+MBE
+MBP
+MC
+MC HV
+MC16
+MC1R|McIr
+MC²
+MC50
+MCA|MC Adam|Nathanial Hörnblowér
+MCB
+M.C.D.|MCD (spanish punk)
+MCM
+M.C.U.D.|Paulo Sergio Gomes|Jared Gomes
+MD.45
+MDH
+MDK|Mekanik Destruektiw Komandoe
+MDM|Modern Digital Militia
+MDMA
+MDMC
+MDO
+MDOP
+MDP
+M.D.S.O.
+ME|Me The Band
+ME & LP
+MEA
+Meak
+Mean
+Meat
+Mech|Stephen Rippy, David Rippy and Kevin McMullan
+Meck
+Medi|Mehdi Parisot
+Medo
+MeeK|Stéphane-Franck Pascal
+MeeM
+Meen
+Meer|Ted Glen Extended
+Meg|Maria Di Donna
+Mega
+MEI|メイ
+Meie
+Meja|Meja Anna Pernilla Kullersten|Anna Pernilla Torndahl
+Mel-P
+Melk
+MeLL|Mélanie Frisoli
+MELO|Niko Katavainen
+Melt|メルト。
+Mely
+MEME
+MEMI|매미
+Mem's
+Memz
+ØMEN|JD Samson & MEN
+Ment
+Menu
+Méon|Adi Lincoln
+MeoW
+Mera
+Merz
+Mesa
+MESH
+Mesk
+Mess
+Mest
+meth.
+METI
+Mex
+MEZE
+MEZZ
+MF/MB/
+MFB
+M.F.D.
+MFÖ|Mazhar Fuat Ozkan|MFÖ (Mazhar Fuat Özkan)
+MFT
+MFTJ
+MG 15
+MG75
+MGB's
+MGKR
+M'GOO
+MGX
+MGZ|MGZ & Le Signore
+Mha
+MHV
+MHZ
+mi-gu|migu
+Mi-II
+Mi2
+M.I.6
+MIA.|Músicos Independientes Asociados
+MIAU
+Mica|Mica Eternal
+MICE
+MICH
+MICO
+M.I.D.
+mie|未唯|mii
+MIEA
+Miel
+MIEN
+Miët|Suzy LeVoid
+Mify|Мифы
+MIGZ
+M.I.J.
+Mike
+miki|Mikaela Helena Duplay|Miki Duplay
+Miko
+MIL
+Mild
+Mile
+M.I.L.F.
+Mili
+Milk
+Milo
+MILT
+MIM
+MIME
+Mimo
+Mind!
+Mine
+Ming
+Mini|Török Ádám és a Mini
+Mink
+Mino|Dominique Mucret
+Mint|Mint (B)
+Minx
+MÍO|魅音
+Mir
+Mira
+MIRE
+Miri
+Miro|Jean-Marc Miro|Gian Marco Enrico Miroglio
+Mirs
+M.I.R.V.
+Misa|ミサ|~美彩~
+Misc
+Mist
+MIT
+Mity|Mitchell Phillips|Mitch Phillips
+miwa
+Mixo|DJ Mixo Flash|DJ Mixo
+MIYA|ミヤ
+Miz|Mizrock|Miz Rock
+Mjød
+MJ12
+M.J.Q
+Mjut
+MK II
+MKC
+MKE
+Mlah!
+MLAW
+MLR
+M.M.|Medard Martens
+MM9|Many Machines on Nine
+MMCE
+MMII
+Mmmh!
+MMTH
+MMW
+MMXX
+MNHM
+MNP
+M.N.S.
+MNYS
+Mo|The Mo
+Moa|モア
+Moab
+MOAN
+MOAR
+Moat
+Mob
+MOBS
+Moça|Colleen Rena'eil Whitaker
+Mock
+mod A
+Modà
+Modo|Instr. ans. "Modo"
+Mods
+ModX
+Mody|Моды
+moe.|Moe Wakabayashi
+Mofa
+Moff
+Mofo|Mofo Superphone
+M.O.G.|Muziekvereniging Ons Genoegen
+Moga
+Mogg
+Mogh
+MoHa!
+Moho
+Moin
+MOJA
+Mojo
+Mo'Ju|Mojo Juju
+MÖK
+Moke
+MoLD
+Mole
+Moly
+Mom
++ Moms
+Mona
+mone
+Monk
+Moo
+Mood
+MooM
+Moon|香奈|Moon Kana
+Moor
+Mope
+Mops
+Mor|Мор
+MoRA
+Mord
+More
+MorF
+Mork
+M.O.R.T.
+MOS
+MÖ$Q
+Moss
+MOT|motae
+Mota
+Mote
+Moth
+M.O.T.O.|Masters of the Obvious|Moto from Chilli Beans.
+Mott
+Move
+Moxy|Moxxy
+MOZ
+Mozu|百舌
+MP|Metal Priests|Melting Point
+MP3|Mattias Pérez Trio
+MP4
+MPG
+Mple|Μπλε|Ble
+MPU
+Mr.|Mister
+Mr. F
+Mr R
+Mr.82
+Mrak
+MRCH|윤마치
+MRFY
+MRK
+MRKB
+MROH
+Mrok
+Mróz
+Mrs.
+MRT
+M.S.
+MS MR|MRMR
+m's q's
+M.S.D.|Mate Spawn and Die|M.S.D. (Mate Spawn Die)
+MSG
+M.S.I.|Mutilated Spastic Iguanas
+MSOM
+mssv
+M.S.T|Moi Sur Toi
+MSW
+Mt.
+MTA
+mthu
+mthw.
+MTM
+Mtns|Mtns Band|Mountains
+MTS|MTS-Berlin
+MTTM
+MU
+Mu☆Mu
+Muck
+Muet
+Muga|無我
+Mugi|琴吹紬|Tsumugi Kotobuki
+Mühr
+Muka
+Muke
+MÜL
+Mula
+Mule
+Mulk
+Mulm
+Mulu
+Muma|木马
+MuN
+MUNA
+Munt
+MUON
+Múr
+Můra
+MURF
+Murg
+Murk
+Muro
+Murp
+Murw
+Mus
+Mush
+Musk
+Muso
+Must
+Mute
+Mūtt
+Muuk
+Müür
+MüuT
+MUX
+Muzz
+MV & EE|Matt Valentine & Erika Elder Medicine Show|Matt Valentine and Erika Elder
+MVP
+M.W.A.B.
+MWV
+MX|MX the American
+MXD
+MXM
+MXMS|Me and My Shadow
+MXYM
+MY|МЫ
+MY-HI
+MyGO!!!!!
+Mylo|Myles MacInnes
+Mynd
+Mynx
+Myon
+Myra
+Myrd
+MYRY
+MyTH
+MYU
+MYY.
+Myzr
+M'Z
+N-1
+N-616|N616
+NφA
+N A O
+N A P S|NAPS
+N・D・P
+N/N
+n o i
+N17|N 17|November17
+n3g
+N4s
+N69
+Na
+NA-ZE?
+Naam
+NAAT
+NAC
+Nach|Anna Chédid
+Nâd
+Nada|Nada Malanima
+Nadj
+Nag
+Naga
+Naht
+NaiL
+Naim
+Naji|Naji Adamson|Kenyatta Naji Johnson-Adams
+Naka
+NAMA|ΝΑΜΑ
+N.A.M.B.
+N.A.M.E
+NaNa|ナナ
+NANO|ナノ|Hana Ishiyama Ohara
+NAO|Nao Galiza
+Nap
+Nar|Нар
+Nara
+Narf|Fran Pérez|Francisco Xavier Pérez Vázquez
+NARI
+Naro
+Narr
+NARS
+N.A.S.A.|North America/South America
+Nash
+Nate|Nate Hall
+NATO
+Naty
+Naut
+Naúx|Juan Maciel
+NAV|Navraj Goraya|Navraj Singh Goraya
+Nava
+Nave
+Nazz|The Nazz
+Nb-8
+N.B.C.
+NBG
+N.C.A.
+NCM|Non Compos Mentis
+ND
+NDE
+NDKH
+NdNO
+Ndx|Neurological Disaster
+NéØ
+NE-HI
+ne:o
+Neøv
+Near
+Nébu
+Neck
+Ned
+Neda
+NEE
+Need
+Neft'|Nефть
+N.E.G.
+NEGA|ネガ|Nega 04200921580406177042
+Neid
+NéiL
+Nein
+Neiv
+Nej
+Neko
+nelo
+.NEMA
+Nemo
+Neo|Neo-Hysterics|Neo-Hysteresis
+Neom
+Neon
+Neos
+NEP|НЭП
+Nera
+NERO
+Neru|z'5|Shouhei Ono
+Nerv
+NEST|ネスト
+Ñete
+Neth|ネス
+Neuk!
+Nev|Nevzat Doğansoy
+NEva|НЕва
+Neve
+N.E.W.
+New P
+News|The News
+NEXØ
+N.EX.T|Shin Hae Chul & N.EX.T
+NEXX
+N.F.C.
+NFD
+NG
+NG26
+NGOD
+Ngọt
+NH3
+NHK
+Nhor
+Nhur
+Ni
+Ni!L
+Ni-ne|ニーネ
+Ni〜ya
+NIA
+NIAC
+Niah
+Nibs
+Nič
+Nice
+Nich|Ніч
+NiEL
+Niet
+NIGH
+Niht
+Niil'
+Niis
+nil
+N.I.M.
+Nima
+NINA|Nina Cristante
+Nine
+Ning
+NiNi
+Niō
+Nisa|Nisa Lumaj
+Nite
+Nits|The Nits
+Niva
+NIWL
+Nixa
+Niyi
+NIZ
+Niza
+NJF
+NK|North Korea
+NK6
+NKVD|Нквд
+nkz
+NLF3|NLF3 Trio
+nlp|Matt Loftin
+NLTM
+NME|No Mental Effort
+N.N.
+NNB
+NNRA
+No|Black English|NO LOS ANGELES
+No. 2
+NO 55|No.55|Enno
+NO&RD
+NO:IR
+NO/NO
+NO°RD
+No Se
+No Zu
+N.O.A
+NOäd
+NoB|Nobuo Yamada|Yamada Nobuo
+Noč
+Nod|Weebeeus|Simple Gizmo
+Node
+N.O.E.
+Noël|Noel Pagan
+NOFU
+NÖIA
+Noïd
+Noir
+NOi'X
+Nok
+Noko|Noko 440|の子
+Nol|Ноль|Scrap
+Nola
+NOM|НОМ
+NŌMO
+Nomy
+N.O.N.
+None
+Nonn
+NORÐ
+Nora
+Nórd|Frostbite
+NORI
+Norn
+N.O.S
+NoSo
+Nost
+NOT
+N.O.T.A.|None of the Above
+Noth
+Nots
+Nott
+Noun
+NOUR
+Nous
+Nout
+Nova
+Novi
+Novn
+Novy|Marcin Nowak
+N.O.W.
+Nox|Collectif Nox
+Noxa
+NOXO
+Noye
+Nôze
+NPC
+NQB
+NRA|Not Really Anything
+NRBQ|NRBO|New Rhythm and Blues Quintet
+NRCO
+N.R.F.B.
+NRG
+NRI|Norsk Rock Invasjon
+N.R.M.
+NRTG
+NSI
+NSKR
+NSS
+N.S.U.
+NT
+NTL
+N.T.R
+NTS|Not the same
+NU-95
+NU:N
+Nub
+Nubs|The Nubs
+Nude
+Nue|ぬえ
+Nug
+NUHR|Niet Uit Het Raam
+Nuju
+Nuke
+Nuki|Нуки
+NUL.
+Nula|Нула
+Null
+N.U.M.
+Numb
+NUN
+Nuns
+NŪR
+Núrn
+Nurt
+Nûs
+NUTO
+Nutr
+Nutz
+Nuuk
+Nuvo
+NVM
+N.V.S
+N.V.Ú.
+N.W.77
+N.W.A|N.W.A. Legacy 2|Niggaz With Attitude
+nWo
+Nya
+NYIÞ
+Nyia
+Nyl
+Nyla
+Nymb
+NYN
+Nyne
+NYOS
+N.Y.P.D.
+Nyss
+Nyx
+Nyxx
+NZZN
+O
+o×b×j×e
+O-Hum
+O M N I
+Ô Mê
+O Mer
+o-o-o
+O+S
+O4
+O.68
+O.A.D.
+OAG
+Oak
+Oaks
+O.A.R.
+Oath
+Oats
+OAU|OVERGROUND ACOUSTIC UNDERGROUND
+Obe
+Obi
+obje|オブジェ
+Obús
+OCH
+Ócio
+OCQ
+Oda
+Odal
+Odax
+Odd|Odd Nordheim
+Odds|The Odds|The New Odds
+Öde
+Oder?
+Odes|Rebecca Odes
+Odin
+Ódio
+ODO
+ODR
+ODyL
+ODYN
+Oeil
+Of|Loren Chasse
+Of-J
+OFF!
+Ogen
+OGM|Organismi Geneticamente Modificati
+Ogof
+Ogre|Nivek Ogre|Kevin Graham Ogilvie
+Oh.
+Oh-fi
+Oh-OK
+Oh So
+ohGr|Oghr
+Ohil
+OHL|Oberste Heeresleitung
+(ohlm)
+Ohm
+OHMS
+OHO
+OHR
+OID|Oid Mortales
+Oiii|Oi|Oii
+Oil
+Oiro
+Ojai
+Ojas
+OJM
+Ojo
+OK
+Okay
+OKGP
+Oko
+okun|окунь
+Ol' 55
+Ola + 3
+OLAM
+Olan
+Old
+Olde
+Ole
+Olen|Breach The Summit
+Olga
+OLI
+Olio
+Olla
+Olle
+Olly|Olly Shandon|Olly Riva
+OLO
+Olše
+OLTH
+Olvi|Ольви
+Oly.|Aleksandra Komsta
+Omb
+OMC|Otara Millionaires Club
+OME
+Omen
+Omit
+Omni
+Omoi
+OMR
+Omri|RazorbacK|Omri Efrat
+ON
+ON-N
+o.n.a.|O. N. A.
+Onar|Όναρ
+Once
+ONDA
+One
+Ongo
+ONI
+Only
+Onna
+ONO
+Onok
+ONR.|Robert Shields|Robert David Shields
+ONTA
+Onus
+Onyx|Όνυξ
+Onza
+OOBE
+ooes|Elizaveta Sergeevna Ospennikova
+ooi
+Ook
+Oort
+ooTi|Céline Le Fur|ooTiSkulf
+OP8
+Opa
+Opak
+Opal
+Ope
+Opel
+Open
+Opez
+Ophe
+Opia
+Opir
+OPIX|Oleg Pasitschni
+Opla
+OPM|Heaven Is A Halfpipe
+OPS|Okinawa Picture Show
+Opus|Optus
+OQ
+Ora
+Orae
+Oral
+ORB
+ORBS
+Orc|Outternational Reggaemetal Connection
+Orca
+Ord|Орд
+Orek
+Org.
+Orgg
+Ork
+Orko
+Orla
+Orly|David Leroy|Leroy David
+ORM
+Orme
+Orn
+Orne
+ORO|Organic Revolution Orchestra
+Orob
+Öröm
+Oros
+Örs
+Orso
+Orth
+Oruã
+ORUM
+ORYX
+Os
+OSBO
+Ose
+Oslo
+OSMR|Old Southern Moonshine Revival|Old Southern Moon Shine Revival
+oso
+Ospe
+Oss
+Osso
+O.S.S.Y
+O.S.T.
+OT0
+OTAN
+OTE
+OTH
+otis.
+OTL|cellartapes
+oto
+Otot
+OTR|On the Rocks
+Otu
+OTUS
+Otyg
+Ötzi
+OU
+Ouba
+Ouka|櫻花
+OUL
+Ouri|Ourielle Auvé
+OurR
+Ours
+OUST
+O.U.T.
+Out 2
+Outo
+Ouu
+Ov
+Ova
+OVE
+Oved|עובד
+OVEN
+Över
+Ovif
+Ovis
+OVNI
+OvO
+OVUM
+Ovus
+OW
+Owel
+Owen
+Owl|OWI
+OWLS
+Owun
+OX|オックス|The Ox
+OXEN
+OXES
+OXMO
+OXO
+Oxol
+OXP
+OxT
+Oxx
+Oxy
+Oxyd
+OXZ
+Oy
+Oyra
+Oz|オズ
+Ozgy
+Ozma
+OZO
+OZU
+Ozul
+P
+P-27|P27
+P·A·L|Pro/Against Life
+P:ano
+P:HON
+P∽L
+P!SCO
+P22
+P2H|PICK2HAND|PICK 2 HAND
+P₂O₅|P205
+P38
+P4
+P45
+P76
+På G
+PA / ST
+Päät
+Pace
+Pack|The Pack
+Paco
+PACT
+Paik
+Pajo
+Pak
+PAKK
+PAL
+Pala
+Pale|The Pale Four
+Palm
+PALS
+Pan
+Pan D
+Pane
+PAON
+PAPA
+Para
+Park
+Paro
+P.A.S.
+Pasa
+Pash
+Pasi
+Past
+Path
+Pato
+PATS
+Pauk
+PAUS
+pauT
+PAUW
+Pavé
+Paw
+Pawn
+PAWS
+Pax
+PAY
+P.A.Z.
+Pazl|Παζλ
+PBII
+PC FX
+PCP|Projekt Chaos Punks
+P.C.R.
+PDR
+Peak
+Peal
+Peau|Perrine Faillet
+pecq
+Pede
+P.E.E.
+Peek
+Peel
+PEEP
+Peha|Peha & Karmen Pál-Baláž
+Pela
+Pele
+Pels
+Pelt
+Pem|Emily Perry
+Pens
+Pep's
+Përl
+Peru
+Peso
+Pest
+Pet|Snoozer
+pete.
+PETH
+Pets
+Peuk
+Peur
+PEVO
+Peyk
+Peyo
+Pez
+Pezz|Billy Talent|The Other One
+PFFR
+PFR|PFR (Pray For Rain)|Pray for Rain
+PG
+pg.99|Pg 99|Pageninetynine
+PGS
+PGX
+Ph8|Ph-8
+Ph.D.|PH D|Ph.D. (band)
+Phe
+phem
+Phet
+Phew|Hiromi Moritani
+Phez.
+P.H.F.|Perfect Hair Forever
+Phi
+Phô
+PHOB
+phOG
+PHOS|ΦΩΣ
+PHOX
+PHSR
+P.H.T.O.
+-phy
+[pi !]
+PI2
+PIA
+Pibo|ぴぼ
+Pie
+Pie Q
+Piel
+P.I.F.|Patriots In Fashion
+PIG
+P.I.G.Z.|P ! I ! G ! Z !|The Pigz
+Pijn
+Pik
+Pile
+Pill
+PILT|Π L.T.|TT L.T.
+Pilu
+PIM
+Pime
+PIN
+Pina|Pina Kollars
+PINK
+PINS
+Pio|Piofli|divin0
+Pion
+Pipe
+Pipo
+PIPR
+PiR2|ΠR2|TTR2
+Pire
+Pirx
+PIS
+Pisa
+Pish
+PISS
+Pi$$er
+PIST
+Pits
+Pivo
+Pixx|Hannah Rodgers
+Piyu|Satriyo Yudi Wahono
+PJ
+Pj5
+PJDS
+P.J.J.
+pjn x
+PK|Joosep Vau
+P.K.14|PK 14
+PKNN
+PKRK
+Pled|Плед
+Pleń
+Plié
+Pliš
+Plmb
+Plof
+Plog
+plök
+Plöw
+Ploz
+PLTS
+Plum|プラム
+Plus
+PMA|Positive Mental Attitude
+pMad
+PME
+PmP
+P.M.S
+P.M.T
+PMX
+PN|Portie Nootjes
+PND|ПНД
+PNDC
+PNEM
+Pneu
+PNS
+P'o
+P.O.A.|Piss On Authority
+Poco
+Poe|P+E
+Poem
+POG
+POHL
+PoiL
+Poke・・・。|ぽけ・・・。
+POL|Pol Paez|Parade Of Losers
+Poll
+POM
+Pond
+Pong
+PONI
+Pons
+PONY
+Pooh|I Pooh
+PoP
+Pope
+Pord
+Pore
+Porf
+Pork
+Porn|The Men of Porn|Men of Porn
+Poro
+P.O.S|Emily Bloodmobile|Stefon Alexander
+PoST|Proud of Serving Tuna
+Posy
+P.O.T.
+POW!
+P.O.X.|The POX
+Poxy
+Pozi
+PP&G|Pennsylvania Power & Groove|Insangel
+PPL
+P.P.M.
+P.P.P.P.
+P.P.S.H.
+Prąd
+Prag
+Pram
+Prav
+Praÿ
+PRE
+Pree
+Prey
+PRG3
+Prim
+Prix
+PRL
+PROM
+Prop
+Pry
+P.S.
+P.S.A.|Punk Sound Against
+P.S.D.
+Pseu
+PSI
+PSY・S|PSYS|PSY・S[sáiz]
+Pt.
+PTAO
+P.T.A's
+PTF
+PTO
+PTS
+PTYL
+Púca
+Puce
+Puff
+PUG
+Puk
+Puke
+PUL。|プル。
+Pull
+Puls
+Puma
+Pump
+Puny
+PUPS
+Pur
+Pure
+purl
+Purr
+Purs
+PUS|P. U. S.|Plaga Urbana Subversiva
+Push
+Pusu|ぷす
+[P.U.T]
+Puya
+PV
+P.V.A.
+PVC
+PVC2
+P.V.J.S.
+PVLN|ピヴィレヌ
+P.V.P.
+PVT|Pivot
+px
+PYG
+Pyha|폐허|Ruined
+Pyka
+Pyl'|Пыль
+Pylo
+pyn
+Pypy
+Pyra
+Pyre
+Pyrn
+PYTR
+PZ
+Q
+Q-Tex
+Q5
+Q65|Q 65
+Qa'a
+Q'be
+QED
+QEW|Quin White|Quin Emil White
+QFT|Quantum Field Theory
+Qibe
+qip
+QL
+QOPH
+QOYA
+QQQL
+Qrve
+QSP|Quatro Scott Powell
+QSS
+Qt
+QTY
+Quad
+Qual
+Qube
+Qui
+Quix
+QUOR
+Qwai
+QYO
+R
+R-11
+R-2
+R*A*P
+RØRY
+R U N
+R06
+R12
+R2OS
+R2Y+J
+R3VO
+Ra|Ра
+Ra:IN
+RAAF
+Raam
+Raat
+RABB
+Rabe
+RAC|Remix Artist Collective
+Raça
+Rada|Рада
+Rael
+R.A.F
+Rafa|Raef al Hasan Rafa
+Raff
+rag
+Rahm
+Rahu
+Rai|rai1367
+RÄIA
+Raid
+Raïf
+Rail|Рельс
+Rain
+RAJ
+RAK
+Rake
+Rale
+Ralo
+RAM|ラム
+Rama
+Rami
+Ramp
+R.A.N.|蘭
+Rană
+Rane
+RANK
+RAP|Rāpuļi ar putniem
+Rapt
+RAQ
+RaRa.
+Rare
+RARO
+R.A.S.
+Rasa
+Rash
+Rasp
+Rata
+Rats|The Rats
+Rauh
+Raum
+Räv
+RAVE|レイヴ
+RAVI
+Raw
+Raxa
+RAY
+Rayo
+Rays
+Raza
+Raze
+Razl
+RAZR
+RAZZ
+R.B.M.K.
+RC2
+RC5|RC 5
+@-rch
+RDA
+R.D.H.
+R.D.S.K.
+RE-IN
+re,mo
+Re:sK|Яe:sK
+Real|ЯeaL
+Reas
+REC.
+Red 7
+Redd
+Reds
+Reed
+Reef
+Reek
+Reel|Reel (Russian)
+Rees
+Regn
+Rei
+REIG
+Reik
+Rein
+REIZ
+R.E.K.
+Reka
+Remo|Raymund Philipp Hopf
+RENA
+REND
+Reni
+RENO|Reno Ruidos|Reno Dean Moriarty
+Reo
+Rero|Рэро
+ReRu
+Rés
+Rest
+R.E.T.
+Reue
+Rêve
+Revo|Yasuo Kamanaka
+REVS
+REWS
+Rex
+Rexi
+Rexx
+Rexy
+Rey
+Reza
+REZN
+Rezo
+RF7|RF 7
+RFC
+RFP|Ramsell for President
+RFWM
+RG|WowitsRG|Ryan Gillings
+RGDY|ラガディ
+Rh+
+rha.
+Rhea
+Rhim|James Davis
+RHIN
+Rhûn
+Rhye
+Ria
+RIAD|Riad Charawani
+Rian
+RIB
+Ribo
+RIBS
+rice
+Rico
+RiD
+Riel
+Rien
+/rif
+Rife
+Riff|The Riffs|Crash n' Burn
+RIFT
+RIFU
+Rig
+RIIB
+Rika
+Riké
+Riki|Niff Nawor
+RIKU
+RiLF
+Rily
+Riña
+Rinf
+Ring
+Rini
+Rio|I Rio
+Riot
+R.I.P.
+Ripe
+Rips
+Rise
+Risk
+RIT
+Rite
+RIU|リウ
+Rixe
+Riyu
+RIZ
+RIZE
+Ørk
+R.K.A.
+RKeT
+RLYR
+RM
+RMB
+R.M.F.C.
+RMS
+RNDM
+R.N.V.
+ṘO
+Ro Ro
+RO1|Rohan Sharma
+ROA
+Road
+ROAM
+R.O.A.R.
+Rob|Robin Benoit Cecil Romain Coudert|Robin Coudert
+Robe|Roberto Iniesta Ojea|Robe Iniesta
+Robi
+ROBO
+R.O.C.|ROC (UK band)
+Roco
+Rod
+Rogo
+Roh
+Roht
+Roia
+Roja
+Rojo
+ROJS|Peter Rojs
+Rok
+Roko
+Role
+ROLF
+ROLO
+Rom|ロム
+Roma!
+Rome|Jérôme Reuter
+Romp
+Ron|Rosalino Cellamare|Rosalino Giuseppe Paolo Cellamare
+Ron-E
+Rong⚡
+Roof
+Rook
+Room
+Roos
+Root|Vasilis Koklas
+Rope
+Rort
+Rory
+ROS
+Rosa
+Rose|노민우|No Min-woo
+Rosi
+Rosk
+Ross
+ROT
+Roti
+Roub
+Rous
+ROVO
+Rox
+Roxa
+Roxx
+Roxy
+Roy
+Roy Z|Roy Zerimar|Roy Ramirez
+Roya
+Royz
+ROZE
+Rozz
+RP|Fading From Dawn|Royal Pirates
+RPB
+R.P.C
+RPG
+RPM
+RSAC|Red Samara Automobile Club
+R.S.A.G.
+RSC
+R.S.I|Routine Social Incompetence
+RSJ
+RSM
+RSO
+RSU
+RTPN
+R.T.S
+RTX
+RTZ|Return to Zero
+[rù:in]
+Ru~ne
+RU36
+R.U.B
+Rubl'|Рубль
+Ruby
+RuCe
+Rude
+Rudi
+Rudy|Pamela Rudy
+Rue
+RUGG
+Rugh
+Ruho
+Ruht
+RUI|涙~ルイ~
+Ruïm
+Ruin|THERUINDEATHMETALCULT|The Ruin Death Metal Cult
+Ruja
+RUKA|ルカ
+RUKH
+Rum
+rum 8
+Rumi
+Rumo|Grupo Rumo
+Run|Run from Run D.M.C.|Joseph Ward Simmons
+RUNA
+Rune
+R.U.N.I.
+RUNN
+RunQ
+Runt
+RUPE
+Rûr
+Rusk|Jerkagram
+Rust
+RUT
+R.U.T.A.|Ruch Utopii, Transcendencji, Anarchii|Reakcyjna Unia Terrorystyczno Artystowska
+Ruth
+Ruun
+RUV
+Ruwm
+RUX
+Ruxt
+RvB|Руки'в Брюки|Ruki′V Bryuki
+rvdä
+RVG|Romy Vager Group
+RWA
+RWF
+RX|Rx Ritalin
+Rx27
+rxcy|El Fino|Alberto Blandino
+RxGF|Radioactive X Girlfriend
+RxR
+RY X|Ry Cuming|Ry & Frank Wiedemann
+Rya
+Ryab|Рябь
+Ryan
+RYBA
+RYE|Рожь|Rozh
+RYLS
+RYM|Royal Mail
+ryo
+rýr
+Ryte
+Ryth
+S
+S-21
+S&L
+s-ken
+Sølv
+S T F U
+S to M
+Sœur|Soeur
+S2A
+S3RL|DJ S3RL
+S41
+S91
+SA|Samurai Attack
+SA90
+SAAD
+SaaR
+Sabu
+Sack
+Sad|S•A•D
+Sad2
+SADA
+Sade
+S.A.D.O.
+SADS
+Sael
+Saez|Damien Saez
+Saft
+Sage
+Sahg
+Šaht
+SAI
+Sail
+Saïm
+saji|phatmans after school
+Säkä
+Saké
+SAL
+SALÒ
+Salt+|Salt UK band
+Sam|Sam Shepherd
+Same
+Sami
+SAMM
+SANA|37
+Sand
+Sane
+Sang
+Sani|Saija Marjatta Aartela|Saija Aartela
+S.A.N.S
+SAO
+Saor|Àrsaidh
+Sap
+Sår
+SAR∀H
+Sara
+Sarg
+Sarp
+S.A.R.S.
+sary
+S.A.S.
+SATE
+Sato
+Sau
+Saul
+SAUR
+Save
+Savn
+Saw
+Sax
+Say
+SBCR|Sir Bob Cornelius Rifo|Bob Rifo
+SBD
+SBDC
+SBK|スケボーキング|Sukebo King
+SBS
+SBSM
+S.C.A.|Strong Concentration of Anger
+S.C.A.B.
+Scar.
+S.C.A.T.
+Scro|Nicholas Stephen Bergere|scrobaby
+Scud
+Scum|スカム
+Scyr
+SD77
+S.D.I.
+S.D.S.|Societic Death Slaughter|СДС
+SDT|SxDxT|Sistema de Tortura
+Se
+SEA
+Seam
+Sear
+SEAS
+Seax
+Seb
+Seco
+SECT
+Seda
+Seed
+Seep
+Seer
+See's
+Sega
+Sego
+Sëht
+Seid
+Sein
+Sejd
+Sejr
+SEK|Stoyan / Edert / Kazzer
+SEKA
+Seki
+Seko
+SEL
+Self
+Sel'm
+Semi
+Sen
+Sens
+Sepe
+seph
+Sept
+ser
+Sera
+Sere
+Sesh
+SET
+Seth|Patryk Dominik Sztyber|He got issued
+SETI|Сети|Cemu
+Seul.
+Seum
+SEV
+Sevi
+Sex|Neumann, Jussi, Pepe, Jippo
+SFA
+SFH
+SFN
+SFP
+SFT
+SFX
+SFZ|Sforzando
+SG.7
+SGM
+sgt.
+SH!
+SHAG
+Shah
+Shan
+Shas
+SHAT
+Shay|Lauren 'Shay' DeMichiei
+SHC
+She
+Shed
+Shem
+Shen
+SHE'S
+Shht|Noneketanu
+Shi|死
+SHIM
+Shin|臣|信樂團
+Ship
+S.H.I.T.
+Shiv
+Shmu
+Shō|翔
+Shob
+Shoe
+Shoo|恕|Solemn
+SHOT!
+Shub
+Shue
+Shun
+Shwn
+SHWR|John's Shower Band
+Shy|Shy England
+Shyy
+Sia|Sia Furler|Sia Kate Isobelle Furler
+Sial
+SIAM|Сергей Болдырев|СИАМ
+SIAS
+Siax
+S.I.B.
+SIC
+Sick
+Sida
+Sieg
+Sif
+SIG
+Sign
+SiJ
+Sija
+S.i.K.
+Sika
+Sikh
+-<SIKI>-|-<式>-
+Silk
+Silo
+Silt
+Silv
+S.I.M.B.
+SIMO
+Simp
+Sîn
+Sina|Ursula Bellwald|Sina Doering
+SIND
+SINE
+Sink
+SINS
+Sinx
+SIOM
+SION|シオン
+Sir
+Sir. O
+Sire
+Sirs
+Sisa|Maestro Armando Llamado
+Sisc
+Sist
+SISU
+Sita|Sita Vermeulen|Sita Maria Vermeulen
+sith.
+SIVA
+Sivu
+Sivy|シビィ
+Six
+Six-8
+SIX-R
+Sixo
+Sixx
+SIZ
+Size
+SJ
+SJD|Sean James Donnelly|Sean J. Donnelly
+SJS
+Sk-70
+SK1
+SK8
+Škáŋ
+SKAM
+Skar
+S.K.A.Y.|С.К.А.Й.
+Ske|Paolo Botta
+Skeg
+Skik
+Skin|World of Skin|Deborah Anne Dyer
+Sko
+Skog
+SKOJ
+Skon
+Skop
+Skov
+SKUZ
+Skvm
+Skye|S. Edwards|Skye Edwards
+Slab!
+Slag
+Slam
+Slan
+Slať
+Slau
+SLED
+Slik
+Slim
+Slip
+Slit
+Slng|Сленг
+Slob
+Sloe
+Slog
+Slon
+Slor
+Slow
+Sloy
+SLP
+S.L.R
+SLUG
+Slup
+Slur
+Slut
+*SLX*
+Sly
+SLZA
+SM-70
+SM6
+Smak
+SMD
+SMEH|СМЕХ
+S.M.E.S.
+Smew|Tanis Kaewsuriwong
+SMF
+S.M.N.
+Smog
+SMP|Synthesia Murder Program
+SMRT
+Smug
+Smut
+SMZB
+Snøb
+Snær
+SN3K
+Snag
+Snäp!
+SNC
+Snel'|Снель
+Sněť
+Snew
+SNFU|Society's No Fucking Use
+Snip
+Snix
+ŠŅK
+snny|Aziz Bouraima
+Snob
+Snog
+Snot
+Snow
+Snub
+Snug
+So...|葬
+Soak|Bridie Mae Siobhan Monds-Watson|Bridie Monds-Watson
+Soan
+Soap|Soccer
+SOAR
+S.O.B.|SxOxB|Sabotage Organized Barbarian
+Sobs
+Sock
+Sod
+Soda
+Sodb
+SodL
+Sods
+Sofa
+Soft
+SOFY|Sophie Clare Howes|Sophie Howes
+Sog
+Soga
+Sogg
+S.O.H.
+soha
+SOHN|S O H N
+S.O.K.
+Soka
+SoKo|Stéphanie Alexandra Mina Sokolinski|Stéphanie Sokolinski
+Sol|Sol Moravia-Rosenberg
+Sol 3
+SOLA
+Solo
+SOM
+Soma
+Somn
+SoMo|Joseph Anthony Somers-Morales
+Son
+Sona|Сона
+Sone
+Song
+SONS
+Sooj
+Sool
+Soom
+[soon]
+Soot
+Æsop
+sora|Erol Sora
+Sore|Sore Ze Band
+Sorg
+Sorh
+Sork
+S.O.R.M
+SOS
+SoSo
+S.O.S.S.
+SOT
+SOTO
+Soul
+Soup
+SOUR
+SOV
+Sova|Сова
+Sow|Pig & Sow|Sow vs. Pig
+SOWA
+Sozz
+Sp!n
+Spa|Stars Poked Away
+Span
+$PA$12|Special Purpose Automatic Shotgun 12 Gauge
+SPAT
+Spew
+S.P.I.D.
+SPiN
+Spit
+SPK|Surgical Penis Klinik|Sozialistisches Patientenkollektiv
+SPN-X
+Spod
+Spor
+Spot|Glenn Michael Lockett|Glenn Lockett
+Spoy
+S.P.Q.R
+SPS
+S.P.U.D.|Society for the Protection of the Unborn Dog
+Spun
+Spur
+SPY
+SPYS
+S.Q.F
+SQRM
+SR-71|SR71
+SRC|Scot Richard Case
+Srce
+Srd
+Sri
+SRP
+SRSQ
+Srub|Сруб
+SRX
+SS
+SS-18
+SS-20|SS20
+SSB
+SSD|S S Decontrol|SS Decontrol
+S.S.F.
+S.S.H.|埼玉最終兵器|Saitama Saishū Heiki
+SSHH
+SSM|SSMothership|Szymanski Shettler Morris
+SSQ
+SSS|Short Sharp Shock
+SST
+S.S.W.G.
+ST 37
+Støv
+Sta
+stab.
+Staf
+Stag
+Stan|STAN the BAND
+STAR
+STAY
+STD
+ste_l
+stee
+Step
+Stew|Mark Stewart
+Stir
+sToa
+Stop
+Stos
+STP|Sharon Tates Phoetus
+STR
+STR8
+S.T.S.|Timischl Steinbäcker & Schiffkowitz|Steinbäcker Timischl Schiffkowitz
+Stud
+S.T.U.N.
+Stza|Stza Crack
+su
+Su Su|ซูซู|Zu Zu
+SUA
+Suan
+Sub|The Sub
+Suba
+Subb
+Subs|The Subs
+Such
+Suck
+SUD
+Sudö
+SUDS
+Sue
+SuG
+SUGR?
+suin
+SUIR
+Sujk
+Sujo
+SUKI|SUKI Goth|SUKI Mönchengladbach
+SULK
+Sull
+Sulo
+SUMA
+Sume
+Sumo
+Sump
+Sun|Ho Yeow Sun|Sun Ho
+Sun K
+Sun Q
+Šund
+SunS
+Suot
+S.U.P.|Etsicroxe|Superation
+SUPO
+SUR
+Sure
+Suru
+SUS-4
+sus4|刺四|sus four
+Susy
+Suu|吉田菫
+SuuM
+SUUN
+Suzi
+SV|СВ
+Svar
+Sven
+Sver
+Svet
+Svin
+SVO
+svrm
+S.V.S.
+SVT
+Swœr
+SWA
+Swag
+S.W.A.T.
+Sway|Espen Lind
+Swim
+Swiz
+SWMM
+Swy
+SX-10|SX10
+SX-70
+SXAP
+SYAS
+SYC
+Sye
+SYJ
+SYK
+SYL
+Sylf|Jennifer Rothery
+SYMD
+Syme
+SYML
+Syn
+Syne|The Syne
+S.Y.P.H.
+SYR
+Syre
+SYTË
+Syu|Shusuke Ueda
+sz2u
+t
+T-34
+T-A
+T&K
+T&N
+TØF
+T. I. M. I
+TÆL
+T-Moe
+Tını
+T/O
+TφRU
+(T-T)b
+Tæve
+T1M3
+T2
+[T.3.R]
+T42|T 4 2|T 42
+T54
+T9
+Taak
+Taal
+Tabu
+Taco|Taco Ockerse
+tae
+TAFE
+TAG
+Taia|大鴉
+Taif
+TAIL
+Tait
+Tak|Takuma Leo Shindo
+TAKE
+TAKH
+Tako|タコ
+TALC
+TALK|Nicholas Durocher
+Talv
+Tam|Tammy Isabel Pardo
+Tama|たま|TAMAMIZU
+Tame
+TaNa
+Tand|Tand The Band
+TANG
+TANO!
+Tanz
+Tao
+Taos
+Tape
+Tar
+TARA
+Tare|tarenottear|tare not tear
+Tarm
+Tars
+Tart
+Tarx
+Tasé|Juda Tasé
+Tash
+Tass
+TAT
+Tata
+Tau
+Tau-9
+Taub
+TAUK
+Tav
+TAWA
+Taxi|Melon Diesel
+T.A.Y
+Taz
+Tazi
+TBA
+TBC
+TC&I
+TCB
+T.C.F.
+TCP|Temporal Chaos Project
+TCR
+TD+
+TD-25
+T.D.A.
+TDK|TDeK|ТДК
+TDW
+té|Те
+Tea
+Tea G
+Teal
+Team
+Tear
+Ted|Bruce Slesinger
+Tee
+TEED|Totally Enormous Extinct Dinosaurs
+Teef
+TEEN
+Tel
+Tele
+TEME
+Ten
+Tend
+Tera
+TERU|Teruhiko Kobashi
+Tesa
+Tess
+Test
+Tet
+Teth
+teto
+Tex
+Text
+Tez|ТЭЦ
+TFB|Task Force Beer|TaskForceBeer
+TFF
+TFP
+T.F.U.
+TG
+TGM
+TGMX|Shutaro Tagami
+T.G.U.
+THAL|The Heathens Are Loose
+Thao
+That
+THAU
+Thaw
+THC
+THD|T-H-D|Total Harmonic Distributor (THD)
+T.H.E.
+THE 2
+The 5
+The 9
+The K.
+The O
+The Q
+The V|Veronica Freeman
+The X
+Thel
+Theo
+Thin
+tho'
+Thod
+Thom.
+Thor
+Thot
+Thou
+THRA
+THTX
+Thud
+Thug
+Thūn
+thủy|Thuy Thi Thu Tran
+T.H.X.
+Ti
+Tia
+TIAC|Three Is a Crowd
+TIC
+Tics
+Tid
+Tide
+T.i.e.
+Tij
+TIK|ТІК
+Tika
+Tiki
+Tile
+Till
+Tilt|Czad Komando Tilt
+T.I.M.|António Manuel Lopes dos Santos
+Time
+TINC
+Tino
+Tiny
+TIR
+Tis
+TISM|This Is Serious Mum|Late for Breakfast
+Tito
+Tits|The Tits
+Tive
+Tiza
+TK|TK from Ling tosite sigure|Toru Kitajima
+TKO
+TLE
+tlen|тлен
+TLM
+TLS
+TMB
+TME
+TMV
+TNA
+TNB
+TNK
+TNNE|The No Name Experience
+TNR
+Tō Yō
+Toad
+TOBC
+T.O.C|Monsieur TOC|Mr TOC
+TOD
+Todd
+Todi
+Tôg
+Toil
+Toiz
+Toja
+T.O.K.
+Toke
+Toki|朱鷺
+TOL|ТОЛ
+T.O.L.D.|The Order of Life and Death|Daniel James Smith
+Toll
+Tölt
+Toma
+Tomb|Total Occultic Mechanical Blasphemy|Μνήμα
+T.O.M.E.
+Tomy
+Ton
+Tone|Basil Anthony Harewood
+Toni
+Tons
+TONY
+Toof
+!T.O.O.H.!|The Obliteration of Humanity|Devastator
+Toom
+Top
+Topo
+TOPS
+Tor
+Torc
+TORD
+Torf
+Tori
+Torm
+Torn
+Toro
+Törr
+Tort
+Toru
+ToRV
+TOS
+Tosh
+T.O.S.S
+tot
+Tota|とた
+Tōth
+TOTM
+Tour
+Tox
+Toxe|Tove Agelii
+TOY|Evils Toy|Evilstoy
+Toyo|Mario Chagnon
+Toys
+T'Pau|T´Pau
+TPI
+TPK
+TR/ST|Trust
+TR3
+TR6
+Trąd
+Tram
+Trap
+TRC
+Treå
+Tree|Soultrap Tree|Tree Gee
+Trek|Трек
+Trhä|Thét Älëf
+Trio
+TRIP
+Trna
+Trog|Troglorot
+Trom
+tron|the tron
+Troü
+Trow!
+T.R.O.Y.|The Reality of Yourself
+TRPP
+T.R.S.
+TRSH
+Trud|Труд
+True
+Truk
+Trup
+TRUS!
+Trxy!
+Try
+Tryo
+TRYP
+Tryx
+TSA
+Tsap
+Tsar
+TSO
+T.S.O.L.|True Sounds Of Liberty
+Tsop
+TSPC|Trop Saoul Pour Cruiser
+TSR|This Shit Rules
+TSS
+TST
+TT
+TT34
+T.T.L.
+TTNG|This Town Needs Guns
+Tual
+Tub
+TUBE
+Tud
+TUER
+Tuff
+Tugs
+Tugt
+TUIN
+Tukt
+TULI|Tuli Acosta|Fiorella Acosta
+tumy|Thomas Parigi
+Tune
+Tung
+TUNS
+Turf
+Turn
+Turo
+Tusk
+Tusq
+Tuun
+Tuya
+Tuys
+TUYU|ツユ|Tsuyu
+TV
+TV-2|TV2|The Beautifuls
+Tvær
+TV21|TV 21
+TV3|TV 3
+TVAM
+TVOD
+Tvsk
+TVX|TUX
+T.W.A.T
+TWEN
+TWiC
+Twig
+Twin
+Twit
+Two|hookkingtwo|Antonio Jamel Marshall
+TWRP|Tupper Ware Remix Party|Tupperware Remix Party
+T.W.Z.
+TX2
+Tyde
+TYDL
+Tyft
+TYG
+Tyko
+Tyla|Timothy Taylor
+Tylo
+Tymo
+TYNA
+Typo
+Tyro
+TZ
+TZB|To Zas Bude
+U-13
+U-Men|The U-Men
+U-TA|樋口豊|Yutaka Higuchi
+U137
+U8
+UA
+Uada
+Uamh
+Uay
+UBBA
+Ubik.
+Uboa|Xandra Metcalfe
+U.B.R.
+UBT
+UC5
+Uchū|宇宙
+UCNX
+UDAV
+Úden
+UDG
+UdK
+Udol
+Udow
+U.D.S.
+Udus
+Ueh
+UEK
+UFFA
+Ufux
+UFX
+Uge
+Uger
+UGF|U. G. F. (Underground Groove Front)|Underground Groove Front
+Ugly
+UH
+UHF
+Uhl
+Ui
+UI-70
+UIC
+Úir
+Ukas
+Ukć
+U.K.N.D.
+Ukor
+UKW
+UKZ
+U.L.A.A.
+ULGM
+ULIS
+Ulke|Micke Johansson|Hans Mikael Johansson
+Ulls
+Ulme
+ulna
+ULO
+Úlpa
+Ul'yi|Ульи|Ulji
+um|アム
+UMA
+UMB
+UMC|Ultimate Music Covers
+Ume
+Umi
+Umka|Умка
+Ummm
+Umor
+UMT
+UmU
+Un|吽
+UN/T
+Undo
+UNE
+Ungh!
+Ungu
+UNI|banduni
+Uni-V
+UNIA
+Unit
+UNKE
+Ünlü|Grup Ünlü
+Uno
+Unru
+UNS
+UNSU
+Untu
+Unun
+Unur
+Unzu|うんず
+UP!
+Upa!
+Upir
+U.P.O.
+UPP|The Jeff Beck Band|UPP - THE JEFF BECK BAND
+UR
+Ura
+Urco
+Urga
+Urge
+Urgh!
+Urin
+Urko
+Urma
+Urn|The Urn
+Urna
+Urne
+Urns
+Urpo
+Urrk
+URSA
+Urt
+Urtz
+Urug
+Uruk
+Urza
+US
+U.S. 1
+US 32
+Us3|US 3
+US3R
+Us.4
+US69|US 69|Yesterday's Folk
+U.S.C.
+Usch|Enola Gay
+USE|Untitled Social Experiment
+Used|used.twins|The Twins
+USK
+U.S.S.A.
+Usud
+Usva
+Ut
+Uta|Юта
+Utae
+Utah
+U.T.I.|Under the Influence
+Utro|Утро
+UtW
+üüm
+Uur
+UUUU
+UV
+UV-TV
+Üwan
+U.W.E.
+UwU
+UWUW
+UX
+UXB
+U.Y.U.S.|United Youth of the United States
+UZA
+Uzga!
+Uzi
+UZMK|U×Z×M×K|UxZxMxK
+uzP|uz|yuji kasai
+UZU
+Uzur|Charlotte Dilieth Parada Rodríguez|Charlotte Parada
+Uzva
+V|Vpathogen
+V:28
+V-3|V3
+VØID
+Vøvk|VOVK
+V/Z
+v01d
+V0NT
+V13
+V1RV$
+V2
+V4A
+V6
+V'73
+V8|Homenaje V8
+VAAG
+Vaal
+Vaar
+VAC
+Vaci∅
+V.A.C.K.
+Våde
+Väg
+Vago
+Vai|Steve Vai
+Vain
+Vait
+VAJ
+VAK
+Väki
+Val.|ばる
+Våld
+Vale
+Vàli|Cristoffer Langlie
+Vals
+Valv
+V.A.M.|Vibrierender Anal Muskel
+Vama
+Vamp
+VAMT
+Vana|Vana_nz|Yvonne Winckel
+Vane
+Vank
+VANT
+VAR
+Varg
+Väs
+VASA
+Vase
+VAST|Visual Audio Sensory Theater|Visual Audio Sensory Theatre
+Vau!!
+Vaux
+vAv
+Vava
+Vaz
+Vazz
+V.B.S.|Vem bryr sig?
+VCR
+Veal
+Veda|Веда
+Veel
+Veer
+Veg
+Vega|Maria de las Mercedes Mígel Carpio
+Veil
+Vein
+Veio
+Vela
+Veld
+Velm
+VEMA
+VEMM
+VENE
+Venn
+Veps
+Vér
+VERO
+Very
+Veto
+veve|Evie Hurst
+Vex
+Vexx
+VH2
+VHF
+Vhöl
+VHS
+V.I|승리|SEUNGRI
+VIA
+VIAL
+Vibø|Vibo
+Vice
+V.I.D.A.|Víctimas Inocentes de Argentina
+Vide
+VieR
+View
+Viha
+VIIL
+Vik|Vik 20
+Vil
+Vila
+Vile
+VILT
+VIM
+Vine|Vinny Vinesauce|Vinny
+Vinz|Stefan Huber
+VIP
+V.I.P.P.|Volunteers in Policing Program
+VIQ|Julien Pannetier
+Vir|Вирь
+Vira
+Vis
+Visa
+Visc.
+Vit
+Vito
+ViV
+VIVA
+VIVE
+vivi
+Viy|Вій|Vij
+Viza
+VKZ
+VLA
+Vlad
+Vlk
+VLMV
+VLNY
+Vlor
+V.L.P.
+VMRE
+VMW|Virgin Mega Whore
+VO5
+VOAK
+vod
+V.O.E
+Vofa
+Void|VO·I·D
+Voiz
+Voj
+Vök
+VOLA
+Vold
+Vole
+VOLK
+VOLP
+Vom
+VON
+Von K
+Vond
+Vong
+Vono
+Voog
+Voom
+Voor
+Vore
+Vorn|Vaughan Colgan
+VOTA|Casting Pearls
+Voul
+VOW
+VOX
+Vox T
+VP|ぶいぷろ
+VPN
+VR
+VR13
+VRA!
+Vrač
+Vrag
+Vred|В.Р.ЕД.
+Vril
+VRMS
+Vrum
+VS
+V.S.B.|V. S. B.
+VSK
+VTB
+VTG
+VTTA
+V.U.
+VUAL
+Vudú
+Vue
+VUG
+Vuil
+Vuit
+Vuk|Emily Cheeger
+Vulk
+Vulv
+Vum
+Vunk
+VUUR
+Vuvr|Výzkumný ústav vodních radostí
+VV55
+V.V.I.A.
+VVOV
+V.V.S.I
+vVv|Le vinaigre des 5 voleurs|levinaigredes5voleurs
+VvvV
+VX
+VXN
+vyck
+Vyl|Vegar Larsen
+Vyre
+Vyrm
+VYXN
+W|Where The Story Ends
+Wømb
+W-X
+W24|World 24 Hours
+W5!
+Waal
+Waan
+WAAX
+W.A.B.|White & Black
+WACO
+Wact
+Wade
+Wado
+Wae
+Waft
+WAG
+Wah!|Wah! Heat|Pete Wylie & Wah! The Mongrel
+W.A.I.L.
+WAIT
+WaK
+Wake
+W.A.K.O.|We Are Killing Ourselves
+Wäks
+Wald
+Walg
+Wall
+WALT!
+WAMI
+WAN
+Wand
+W.A.N.E.
+Wank
+Wann|Wann Rashidah binti Meor Abdul Rashid
+Wara
+WARG
+WARM
+W.A.R.P.|Worst Age Resist Puppets
+Wart|Angry Hats|Angry Rats
+WASD
+WASI|waspyon|wasdiop
+Watt
+Wave
+Wavr
+Waw
+Wax|Common Knowledge|Andrew Gold & Graham Gouldman
+Waxx|Benjamin Hekimian
+Waxy
+WAYD
+W.A.Y.P.
+ways.
+Wąż
+W.B.I.|Wismars Bart Inferno
+WBS
+Wbt
+WC
+WCH|Working Class Heroes
+WD-40
+WDC
+WDK
+WDM
+WE
+WE◆ƎD
+Weak
+W.E.B.|The Web
+WEBB
+Weed
+Weep
+Weft
+Weh
+Weiß|Weiss kreuz
+Weik
+Weld
+Welk
+well
+Welt
+Weo
+Wept|ACAB Rocky
+Werk
+WERL
+W.E.T.
+Weta
+Weto
+Weye
+W.F.D.D.
+W.F.N.
+What?
+Whêh
+When
+WHFS
+Whim
+Whiz
+whoo
+W.H.W.Y
+WHY?
+Wice
+WIES
+Wig
+Wiht
+Wij
+WIJF
+Wil
+Wild
+Will
+Wilt
+W.I.N.D.|Varjosielu
+WINE
+Wino|Scott "Wino" Weinrich|Scott Weinrich
+Wir|Gruppe Wir
+Wir 4
+WIRD
+Wise|σοφος
+WISH
+Wisp
+WIST
+Witt
+Wiz|Darren Brown
+WIZO
+WK
+WK 13|WK13
+WKGB
+WKZ|Wehrkraftzersetzer, Die|Die Wehrkraftzersetzer
+WL
+Wlud
+WLVS
+W.M.D.|When Minds Develop
+WMN
+WNS
+W.O.24
+Wod
+Wode
+Wodu
+Woe
+WOES
+Wold
+Wolf
+Womb
+Woo
+Wood
+Wool|The Ed Wool Band
+Work
+Worm
+Worn
+WOS|WOS DS3|Valentín Oliva
+WOW
+WOWS|The WOWS
+WÖYH!
+WPTR
+W.R.3|War Risk 3|WR-3
+Wray
+WREK
+Wren
+Wrok
+WRTX
+Wrum
+WRY|Westray Airport
+WSTR|W S T R|Waster
+WTN
+WTZ
+Wu-Lu|Miles Romans-Hopcraft
+Wuds
+WULF|Lieuwe Albertsma
+Würm|Mortenak|Thual
+WUSA
+Wut|Die Wut
+Wừu
+WuuD
+WuW
+WVM
+WVRM
+Wwax
+WWK
+WWW
+Wy
+Wyld
+Wylk
+Wynd
+Wyqm
+Wyrd
+Wyrm
+wyse|Chloe Elizabeth Lockyer
+WYX
+Wyxz
+WYYM
+WZM|Wille Zur Macht
+WZRD
+X is Y
+x-it
+X-Men
+X-OR
+X-RAY
+X-tal
+X-WIX
+X-X|XOX|X-Blank-X
+X27
+Xaal
+Xael
+Xalt
+Xana
+Xang
+Xaoc
+Xaon
+XARQ
+XC-NN|CNN|X-CNN
+XDS
+Xe La
+X.EGO
+Xeic!
+Xena|Paula West
+Xero
+XESS
+XeX
+XFM
+XIAO
+Xie
+XIII|Thirteen
+X.I.L
+Xile
+XINK|X!NK
+Xiom
+Xion
+XIT
+XIXA
+X.K.I.
+XKP|DJ Kraig
+XL
+XL5
+XNA
+XNO
+XO
+XO XO
+XOAN
+XOC
+XOI
+XOND
+XOs
+Xoth
+XOXO.
+XPDC
+xPT's
+Xpus
+Xquè?|X-Que|Xqué Vol. 8
+xrvr|Kurtis Champion
+XS
+XSLF
+XSM
+XT
+Xtoy
+XTSW
+Xul
+Xur
+Xure
+XURS
+Xuxa|Maria da Graça Xuxa Meneghel
+XV
+Xwîn
+Xxer
+XXI
+XXL|Xiu Xiu Larsen
+-XXX-|Jah
+Xy|Xytraguptor|Xytras
+XYAX
+XYLE
+XYLZ
+Xynn|Michael Winter
+xyou|xyoum|xyouverde
+XYX
+XYXX
+XYZ
+X.Y.Z.→A
+Y
+Y I Y
+Y O U
+Y/R
+Y-xiz
+Ya Ya
+Yade
+Yadi|Яды|Yady
+Yage
+Yah
+Yak
+YALE|Yale Sevis
+YALL
+yama
+Yan
+Yang
+Yano
+Yar|Яр
+Yari
+Yarn|Ярн
+Yarr
+yash
+Yass|Yacine Baki|D-Yass
+YAST
+yasu|Yasunori Hayashi
+Yaux
+Yaw
+Yawn
+Yaya|夜夜|YAYA KIM
+Yaz
+Yazz|Yasmin Evans|Yasmin Marie Evans
+YB|윤도현 밴드|YOONBAND
+YBO²
+YC-CY
+YDE|Breanna Nicole Yde
+YDI
+Yeah!
+YEDD
+Yeek
+Yegg
+Yel
+Yen
+YENA|Choi Yena|Choi Ye-na
+Yeti
+Yew
+YeYe
+Yfel
+YGG
+Yggr
+YHWH
+Yi
+YIS
+Yith
+YITT
+YiTU
+YKZ
+YLVA
+YM
+Ymer
+Ymir
+Yoan|Yoan Garneau
+Yoav|Yoav Sadan
+YOB
+Yodo
+YOE|𝔜𝔒𝔈
+Yog
+Yoga
+Yogi
+Yogy
+Yok|Yok Quetschenpaua|Old Yok
+Yoke
+Yolk
+Yoma
+YOMI
+Yon
+Yona
+Yood
+Yoon|강승윤|Kang Seung Yoon
+YOR
+yora
+Yore
+yoru
+Yosh
+Yoso
+you|YOU the Band
+YOWL
+YOX
+ypl
+Yref
+YRRE
+Ys
+YSI
+Ysma
+YSSY
+YTD
+Yu|Yunus Emre Can|Yu Christ
+yu-ra
+Yuck
+Yuka
+YUKI
+Yuko
+Yum
+Yuma
+YUMI
+YUN
+Yune
+Yung
+Yuno|unouomedude
+YUP|Yhdistyneet Urbaanit Puoskarit|Young Urban Perverts
+Yups
+Yüra
+YURT
+Yust|Юуст
+YUTA|Yuta Nakamoto|YUTA(NCT)
+Yuu|裕
+Yuxa
+Yuyu|遊遊
+YUZ
+YVA|Iva Yankulova|Iva Iankulova
+Yvyy
+Ywis
+YYY
+YYYY -:)
+Z|AZ/DZ|Zétto
+Z by Z
+Z-Off
+Z-Pak
+Zørn
+Z28|Z/28
+Z3
+Z6
+Z73
+Za!
+Zaad
+Zaal
+Zaar
+Zabu|Lucien Zabuski
+ZAC
+ZAD
+Žáha
+Zahn
+Zaki
+Zan
+Zana|Grupa Zana
+Zann
+Zao
+Zapo
+ZAQ
+Zar
+ZARD
+ŽAS|Miguel Mateos - Zas
+Zash
+Z.A.S.K.
+Z.A.T.H.
+ZAUM
+ZAYK
+ZAYN
+Zaza|Za-Za
+Zazu
+ZBB
+Ze6
+Zea
+Zeal
+Zebú
+Zed
+Zee
+ZeeD
+ZeeK|ジーク
+Zeit
+Zek
+Zeke
+ZELF
+ZEM
+Zen
+Zeno
+Zeph
+ZeRØ
+ZeR'0|ZεR'0-ゼロ
+Zera|ゼラ
+Zëro|ze零ro
+Zess
+ZEST
+Zeta
+ZETU|ゼツ
+Zeug
+Zeup
+Zeus
+Zeuz
+ZEVK.|Bragiler
+ZFC
+ZFM
+Zhab|Жабъ
+Zia
+Ziff
+Zig|Saw Jordan Steele
+ZILF
+ZIM
+Zima|Зима
+Zimt
+ZIN|ジン
+Zinc
+Zing!|Zing Comic Rock Show|Zink Comic Rock Show
+ZINN
+ZINX
+Zio
+Zion
+Zior
+Zip
+Zirt
+Zix
+Ziyo
+ZIZ
+ZK|Zentralkomitee Stadtmitte
+Zlam
+ZLF
+ZLO
+ZMAR
+Zmiv
+ZNX
+ZOA
+Zoar|In The Bloodit Dark
+Zoax
+Z.O.B.
+Zoch
+ZOD
+ZODD
+Zoee
+Zoff|Reiner Zoff
+Zoft
+Zog
+Zoi
+Zoi!s
+Zoic
+ZOM
+Zon
+Zon 6
+Zona
+Zond
+ZONE|Zone (band)
+ZONG
+ZOO|동물원|Dongmulwon
+Zooc
+Zook
+Zool
+Zoom
+Zoon
+Zoot|The Zoot
+Zooz
+Zopp
+Zora
+Zord
+Zorg
+Zorn
+ZORO|ゾロ
+ZOS
+Zot
+Zouo
+Zous
+zouz
+ZOX|Z O X
+Zoya
+Zozo
+Žrec
+ZRGN
+Zrní
+Zs
+ZSD
+ZSK
+Z.S.K.A.
+ZTTK
+Zu
+ZUCK
+Zuhn
+ZUKO.
+Zul
+Zulu|Miguel Angel Ruiz Orbegoso
+Zum
+Zun
+ZURI|ズリ|d3fect1ve_
+Züül
+Zuzu|Zuzu Stranack
+ZVH
+Zwei
+Zwol|Walter Zwolinski
+ZXS|Zelle X Sein
+ZXST
+Łzy|Lzy
+Zyma
+Zymt
+Zyn¢X
+Zyon
+ZYRi!|Zachry Callison|Zachry Dean Callison
+ZYYG
+ZZ
+ZZG
+zZz
+ZZZ's
+ZZZZ
+℃
+Æ|AE
+Ø
+ØØØ
+ɢᴜɴᴋ
+μ-ミュウ-
+ΦΑΚΑ
+Ада
+Алоэ
+АТС
+Аут
+Б.А.У.
+БОДИ
+Вой
+Воля
+Гніт
+Дрём
+Зубы
+ИЛ
+кадо
+Кафе
+КГБ
+Клас
+Кофе
+МУТЬ
+Навь
+Нате!
+НЛП
+НРГ
+Озем
+П/Н
+ПИТИ
+ППВК
+раёк
+Райт
+Река
+Сказ
+Союз
+Стыд
+Сынъ
+Тишь
+Топь
+Флип
+Хаш
+Шуми
+Эпос
+Яна
+Ять
+עש
+۞|Rub el Hizb
+මහසෝනා
+๛
+신치림
+혈맹
+᚛ᚋ᚜
+†
+†††|Crosses|ttt
+∀
+∇|Trinity
+√|square root|zlomstr
+∞|8|Eight
+██████|wedonthaveaname|NIC (WE-DONT-HAVE-A-NAME)
+□□□|ooo|Kuchiroro
+◊
+◯|O The Band|Large Circle
+◯△▢|circle triangle square|Maru Sankaku Shikaku
+☉
+♄♄♄♄♄|Saturnists
+⪤|greater than, less than|GTLT
+きのこ雲
+てろる
+んんん
+イチカ
+エルム
+カドリエ
+ソーベ
+リューネ
+ロンメル
+・・・・・・・・・|Dots|Dots Tokyo
+一対全体
+七生報國
+侍
+共三党
+圖騰樂團
+地 獄 鬼
+夜鳴夜叉
+山善
+所在ない
+暴力装置
+曹伊笛
+東城衛
+武田 鳴
+洪栄龍
+烏頭
+皇妃
+突撃戦車
+聖樹
+葬火
+蛸地蔵
+蠱毒
+解剖室
+轮回乐队
+造反医学
+雪舞

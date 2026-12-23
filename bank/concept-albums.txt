@@ -1,0 +1,16 @@
+prompt: Name a song on Tommy, Ziggy Stardust or American Idiot.
+note: Rock operas and concept albums by the Who, David Bowie and Green Day.
+kind: title
+group: songs
+source: original track listings
+rejects: Baba O'Riley; My Generation; Space Oddity; Heroes; Basket Case; Good Riddance; 21 Guns; Changes; Life on Mars?; Behind Blue Eyes; The Real Me; Rebel Rebel; The Jean Genie; Know Your Enemy; When I Come Around; Longview
+[1]
+Boulevard of Broken Dreams; American Idiot; Pinball Wizard; Starman; Wake Me Up When September Ends; Ziggy Stardust
+[2]
+Holiday; Suffragette City; Jesus of Suburbia; Moonage Daydream; See Me, Feel Me; Rock 'n' Roll Suicide
+[3]
+Five Years; We're Not Gonna Take It; The Acid Queen; Lady Stardust; Hang On to Yourself; Soul Love; St. Jimmy|Saint Jimmy; Give Me Novacaine|Novacaine; She's a Rebel; Whatsername; Homecoming; Overture; I'm Free; Letterbomb; Are We the Waiting; Extraordinary Girl
+[4]
+It Ain't Easy; Star; It's a Boy; 1921|You Didn't Hear It; Amazing Journey; Sparks; Eyesight to the Blind (The Hawker)|The Hawker; Christmas; Do You Think It's Alright?; Fiddle About; There's a Doctor; Go to the Mirror!; Tommy Can You Hear Me?; Smash the Mirror; Sensation; Miracle Cure; Sally Simpson; Welcome; Tommy's Holiday Camp; Underture; City of the Damned; I Don't Care; Dearly Beloved; Tales of Another Broken Home; The Death of St. Jimmy; East 12th St.|East 12th Street; Nobody Likes You; Rock and Roll Girlfriend; We're Coming Home Again
+[5]
+Cousin Kevin

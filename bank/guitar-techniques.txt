@@ -1,0 +1,15 @@
+prompt: Name a guitar-playing technique.
+kind: term
+group: concepts
+source: written by hand from standard teaching vocabulary
+rejects: Distortion; Reverb; Delay; Wah-wah; Capo; Pick; Fretboard; Solo; Riff; Amplifier; Chorus; Fuzz; Overdrive; Tuning; Metronome
+[1]
+Fingerpicking|Fingerstyle|Finger picking|Finger style; Strumming|Strum; String bending|Bending|Bend|Bends|Note bending; Slide|Slide guitar|Sliding|Bottleneck|Glissando
+[2]
+Palm muting|Palm mute|Muting; Hammer-on|Hammer-ons|Hammering on; Pull-off|Pull-offs|Pulling off; Tapping|Finger tapping|Two-handed tapping|Fingertapping; Power chords|Power chord; Vibrato|Finger vibrato; Barre chords|Barre chord|Bar chord|Bar chords|Barre|Barring; Picking|Flatpicking|Flat picking
+[3]
+Alternate picking; Sweep picking|Sweeping|Sweep; Tremolo picking|Tremolo; Legato; Arpeggio|Arpeggios|Arpeggiating|Broken chords; Pinch harmonics|Pinch harmonic|Artificial harmonics|Artificial harmonic|Squeal|Pig squeal|Pinch squeal; Natural harmonics|Harmonics|Harmonic|Natural harmonic; Shredding|Shred; Hybrid picking|Chicken picking; Whammy bar|Whammy bar dive|Dive bomb|Divebomb|Tremolo arm|Whammy; Downpicking|Downstrokes|Downstroke|Down picking|Down strokes; Slapping|Slap|Slap and pop|Popping; Economy picking; Trill|Trills; Staccato; Double stops|Double stop
+[4]
+Travis picking|Travis; Rasgueado; Upstrokes|Upstroke; Strum muting|Chuck|Chucking|Chop; String skipping; Unison bend|Unison bends; Pre-bend|Prebend|Pre-bends|Ghost bend; Bend and release|Bend-release; Octaves|Octave playing; Volume swells|Volume swell|Violining; Pick slide|Pick scrape|Pick slides|Pick scraping; Feedback|Controlled feedback; Fret-hand muting|String muting|Left-hand muting|Dead notes|Ghost notes|Muted notes; Percussive strumming|Percussive guitar|Body percussion|Golpe|Golpeado; Tap harmonics|Tapped harmonics; Harp harmonics; Apoyando|Rest stroke; Tirando|Free stroke; Tremolando; Picado; Alzapúa; Circle picking; Crosspicking|Cross picking; Raking|Rake|Raked chords; Comping; Clawhammer|Claw hammer; Pedal steel licks|Oblique bend|Oblique bends|Country bends; Quarter-tone bend|Blues curl|Quarter bend|Microtonal bend; Behind-the-nut bending|Behind the nut bend; Drop tuning|Alternate tuning|Open tuning|Drop D; Pedal point|Pedal tone|Pedal tones; Drone strings|Droning|Drone; Galloping|Gallop|Gallop picking; Fretting; Anchoring; Campanella; Scratching|Killswitch|Stutter; Let ring; Finger rolls|Rolling|Finger roll|Banjo rolls; Multi-finger tapping|Eight-finger tapping; Shift slide|Lead-in slide|Slide out|Legato slide; Vibrato bar flutter|Flutter|Gargle; Bowing|Violin bow|Bow; Lap tapping|Lap slide|Lap steel; Hammer-on from nowhere; Chord melody; Walking bass; Thumb picking|Thumbpicking|Thumb-over; Finger-independence rolls|Pima; Tambour|Tambora; Pizzicato; Wide vibrato|Circular vibrato|Classical vibrato; Selective picking; Directional picking; Pick tapping; Choking|Choke|Choked chords; Nail picking; Ragtime picking|Piedmont picking
+[5]
+Swybrid picking

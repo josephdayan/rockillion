@@ -1,0 +1,6523 @@
+prompt: Name a rock act with a color in its name.
+note: Any language counts.
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Pink Floyd|Pink Floid|The Pink Floyd|Floyd|The Pink Floyd Sound
+Red Hot Chili Peppers|Red Hot Chilli Peppers|The Red Hot Chili Peppers|RHCP|Red Hot Chilly Peppers|The Red Hot Chilli Peppers|Chili Peppers|Chilis|Red Chili Peppers|Red Hots Chili
+Black Sabbath|Polka Tulk Blues|Blac Sabat|Earth|Black Sabath|Black Sabbat|Sabbath|Sabbat|Sabbs|Sabs|Blak Sabbath|Blakc Sabbath|Polka Tulk
+Green Day|Greenday
+Deep Purple|Dep Purple|DP|Dep Purpel|Paice, Blackmore, Gillan, Glover, Lord|Deep Purpel|Depp Purple|Dee Purple|Deep Purple and The Royal Philharmonic Orchestra|Dick Pimple
+The White Stripes|The Redd & White Stripes|White Stripes|Las Rayas Blancas
+[2]
+Maroon 5|Maroon5|marron 5|Maroon Five|Kara's Flowers|M5|Ryan Michael Dusick
+Jack Black|Thomas Black|JB|Jablinski|Thomas Jacob "Jack" Black
+King Crimson|King Krimson|King Crimson, with Jon Anderso
+The Moody Blues|Moody Blues, The|Moody Blues
+Cream|Creem|The Cream|S. Splurge
+Axl Rose|William Bailey|Axel Rose|W. Axl Rose|Axl as Bing Crosby|Bill Bailey|Billy Bailey|Bill Rose|William Rose|WAR|Billy Rose|W. Rose|William "Bill" Bailey
+Whitesnake|Whithesnake|White Snake
+Jack White|Jack White III|John Anthony White|Blind Jack Lazarus|Jack Doc Gillis|Jack III White|John Anthony White né Gillis|John S. O'Leary|Tall Poppy Red|Whip Triplet
+The Black Keys|Black Keys|Blakroc
+Godspeed You! Black Emperor|God Speed You! Black Emperor|Godspeed|GYBE!|GY!BE|God's Pee
+Ritchie Blackmore|Richie Blackmore|Richard Blackmore|Richard Hugh Blackmore
+Blue Öyster Cult|Blue Öyster Club|BOC
+Peter Green|Peter Allen Greenbaum|Peter Allen Green|Peter Alan Green|Peter Blue|Peter Greenbaum
+Black Flag
+Noir Désir|Noir Disir
+Silverchair|Sliverchair|Silver Chair
+DIR EN GREY|Dir en gery|Dir en Gry|Dir en gy|dir and grey|diru an gurei|Dir en erey|dir engrey|Die en Grey|Dir En Gray
+Black Veil Brides|BVB
+Golden Earring|The Golden Earring|The Golden Earing|Golden Earing|Golden Earrings|Golden Ear Ring|The Golden Earrings
+The Black Crowes|The Black Crows|Black Crows|Black Crowes, The|Black Crowes
+Yellowcard|Yellow Card
+Living Colour|Vernon Reid's Living Colour|Living Color
+Vasco Rossi|Vasco|Blasco
+Black Label Society|Zakk Wylde's Black Label Society|Black Label Society & Zakk Wylde
+girl in red|Marie Ulven|Marie Ulven Ringheim|lyfsuxx
+The Black Dahlia Murder|Black Dahlia Murder
+Silverstein
+Black Rebel Motorcycle Club|BRMC|Black Rebel Motor Cycle Club
+Blue Cheer
+David Gray|David Grey|David Peter Gray
+[3]
+Blackmore's Night
+Shocking Blue|The Shocking Blue|Shoking Blue
+Meg White|Megan Martha White|Megan White
+Frank Black|Franck Black
+CNBLUE|Code Name Blue|C.N. Blue|Code Name Burning Lovely Untouchable Emotional
+Motionless in White|M.I.V.
+Tony Joe White|White, Tony Joe|T.J. White
+Paul Gray|Paul Dedrick Gray|Paul D. Gray|#2|The Pig
+Ocean Colour Scene|Ocean Color Scene|Ocean Colur Scene|Ocean Colour Scheme|OCS
+Mano Negra|La Mano Negra
+Blonde Redhead
+Ian Brown|Ian George Brown
+Blood Red Shoes
+black midi|Black Midi Band
+Evergrey
+White Zombie
+Quicksilver Messenger Service
+John Mayall & the Bluesbreakers|John Mayall's Blues Breakers|John Mayall & the Blues Breakers|John Mayall & the Bluesbrakers|John Mayall & the Bluesbreakers & Friends|John Mayall's Bluesbreakers
+The Jon Spencer Blues Explosion|The Jon Spencer Blues Explosio|The Joe Spencer Blues Explosion|Spencer, Jon (Blues Explosion)|Jon Spencer Blues Explosion|The John Spencer Blues Explosion|John Spencer Blues Explosion|Blues Explosion
+Francis Rossi|Francis Dominic Michael Nicholas Rossi|Francis Dominic Nicholas Michael Rossi
+The Swinging Blue Jeans|Swinging Blue Jeans|The Swingin' Blue Jeans
+Jeordie White|Jeordie Osbourne White|Twiggy Ramirez
+August Burns Red|August Turns Red|ABR
+Snowy White|Terence Charles White|Terence Charles "Snowy" White
+Black Country, New Road|BCNR|BC,NR
+Redbone|Red Bone
+Green River|Green River (band)
+Blackie Lawless|Steven Edward Duren
+Big Black
+Plain White T's|Plain WhiteT's|The Plain White Tee's|Plain white t s|Plain White Tee`s|The Plain White Ts|Plain White T|Plain White T-Shirts|Plain White T's, The|PLAIN WHITE T&#39,S|PWT's|P W T's
+Red|R3D|Uisce Beatha
+Whitechapel
+The Legendary Pink Dots|Legendary Pink Dots|Legendary Pink Dots, The
+White Lion
+Argent
+Deacon Blue|Deaconblue
+White Lies|Fear Of Flying
+Rata Blanca|RATA BLANCA1
+Norman Greenbaum|Norman Joel Greenbaum
+A Silver Mt. Zion|ASMZ|Thee Silver Mountain Reveries|The Silver Mount Zion Memorial Orchestra And Tra-La-La Band|Thee Silver Mt. Zion Memorial Orchestra|Silver Mt Zion|Thee Silver Mt. Zion Memorial Orchestra & Tra-La-La Band|A Silver Mount Zion|The Silver Mt. Zion Orchestra & Tra-la-la Band with Choir|The Silver Mt. Zion Memorial Orchestra & Tra-La-La Band|Rebecca Foon|Beckie Foon|David Payant
+Red Fang
+Blue October
+The Coral|The Cora|the Corall
+Great White
+ORANGE RANGE|ORANGERANGE
+Rex Brown|Rex Robert Brown
+Goldfinger
+Blackfield
+The Red Jumpsuit Apparatus|Red Jumpsuit Apparatus|RJA|RJSA
+Crippled Black Phoenix
+Orange Goblin|Our Haunted Kingdom
+Arthur Brown|Arthur Wilton Brown
+THE BLUE HEARTS
+Alan White
+Ariel Pink|Ariel Rosenberg|Ariel Rosenburg|Ariel Marcus Rosenberg
+Glenn Branca|Glenn Gilbert Branca
+Blue Stahli
+Blackfoot|Black Foot|Blakfoot|Blacfoot|Blackfeet|Blakfeet|Blacfeet|Rickey Medlocke|Ricky Medlocke|Rickey Medlock|Ricky Medlock|Riky Medlocke
+Peste Noire
+Andrew Gold|A. Gold|Andrew M. Gold|Andrew Maurice Gold
+Silversun Pickups|SSPU
+Climax Blues Band|Climax Chicago Blues Band
+Rose Tattoo|Rosetatto|Rose Tatto
+Black Stone Cherry
+Aura Noir
+Jonny Greenwood|Johnny Greenwood|Jonathan Greenwood|John Greenwood|Jhonny Greenwood|Jon Greenwood|Jonny Greenwod|Jhon Greenwood|Jonny Grenwood|Jonn Greenwood|Jonny Green Wood|Jonathan Richard Guy Greenwood|Greenwood
+Green Carnation|Green Carnathon
+Colin Greenwood|Colin Charles Greenwood|Greenwood
+Barón Rojo
+Blues Traveler|Blues Traveller|Traveler, Blues
+Beast in Black
+Bérurier Noir|Les Béruriers noirs|Les Bérus|Béru|Béruriers|Bérus|BxN
+Chris Blackwell|Christopher Blackwell|Christopher Percy Gordon Blackwell
+The Crazy World of Arthur Brown|The Crazy World of Artur Brown|Crazy World of Arther Brown|The Amazing World of Arthur Brown
+Code Orange|Code Orange Kids
+The Red Krayola|Red Crayola|The Red Crayola
+Hazel O'Connor|Hazel O' Connor|Hazel O'Conner|Hazel Thereasa O'Connor
+Colour Haze
+Black Oak Arkansas|Jim Dandy & Black Oak Arkansas
+Poisonblack|Poisionblack
+The Black Angels
+The Whitest Boy Alive|Whitest Boy Alive
+Indigo Girls|Amy and Emily|Sailers & Ray|The Indigos
+Alissa White-Gluz
+Charlie Brown Jr.|Charlie Brown Junior|CBJR
+Steve Lillywhite|Stephen Lillywhite
+The Bluetones|Bluetones|Bluetones, the
+Red House Painters
+Beyond the Black
+Adam Green
+Fiddler's Green
+Orange Juice|Nu-Sonics|Orage Juice
+Pink Fairies|The Pink Fairies
+White Skull
+Blues Pills
+HIGH and MIGHTY COLOR
+Sister Hazel
+Black Country Communion
+Blood Red Throne|Blood Red Thorne
+Enanitos Verdes|Los Enanitos Verdes
+Joan Jett & The Blackhearts|Joan Jett|Joan Jett & the Black Hearts|Joan Jet
+Virgin Black
+Aqua Timez|Aqua Times
+Black Lips|The Black Lips
+Crimson Glory|Grimson Glory
+New Riders of the Purple Sage|New Riders Of A Purple Sage|New Riders|NRPS
+Flying Colors
+Wind Rose
+Hollywood Rose
+Green on Red
+THE YELLOW MONKEY|Yemon|TYM
+Black 'N Blue|Black Blue|Black Blu|Black Bleu|Blak Blue|Blac Blue|BlackNBlue|Black & Blue|BlackN Blue|Black 'NBlue|Movie Star
+Lucy Rose|Lucy Rose Parton
+Sam Brown|Samantha Brown
+As Blood Runs Black
+Black Tape for a Blue Girl|Black Type for a Blue
+Acid Black Cherry|ABC|Acid Black Halloween
+Anthony Green
+Brinsley Schwarz|Brinsley Scharz
+Black Widow
+Green Jellÿ|Green Jellö
+Black Tide
+Concrete Blonde
+Silver Jews|Silver Jews and Nico|The Silver Joos
+The Big Pink
+The Red Chord
+Simply Red|Simpy Red|Simple Red|7. Simply Red
+THE BLACK MAGES|Black Mages
+White Denim
+The Blackout
+Goldie Zelkowitz|Genyusha Zelkovicz|Genya Ravan
+Magenta
+Redd Kross|Red Kross|Red Cross|Redd Cross
+The Savage Rose|Savage Rose.
+The Greenhornes|Greenhornes
+Jungle Rot
+Whitecross
+Frank Marino & Mahogany Rush|Mahogany Rush
+Mrs. GREEN APPLE|MGA
+Deep Blue Something|Leper Messiah
+Rossa|Rossa Roslaina Sri Handayani|Dato' Sri Rossa|Sri Rossa Roslaina Handiyani
+Roy Black|Gerhard Höllerich|Gerd Höllerich
+Red Hot Chilli Pipers|The Red Hot Chili Pipers
+Crimson Moonlight
+Joe Brown|The Sneaky Petes|Joseph Roger Brown
+Savoy Brown|Savoy Brown Blues Band
+Alexis Korner's Blues Incorporated|Alexis Korner & Blues Inc|Blues Incorporated|Blues Inc.
+Black Messiah
+Blue Rodeo
+Jason White|Jason Sandbrink White|Balducci
+Clarence White|Clarence Joseph LeBlanc
+Gang Green|GangGreen
+Red Sparowes|Red Sparrowes|Red Sparrows
+Yellow Magic Orchestra|YMO|ymoymo
+White Hills
+Tim Rose|Timothy Alan Patrick Rose
+Flux of Pink Indians|Flux|A Flux Of Pink Indians
+The Letter Black|Breaking the Silence
+Blues Magoos
+Green Lung
+The Blue Aeroplanes|Blue Aeroplanes
+Amber Pacific|Follow Through
+Evergreen Terrace
+Blue Effect|Modrý Efekt|M. Efekt|The Blue Effect|The Special Blue Effect
+Marian Gold|Hartwig Schierbaum
+Black Light Burns
+Red Lorry Yellow Lorry|Red Lorry Yello Lorry
+Frijid Pink|Frigid Pink
+Kid Indigo|Aubrey Ella Hart
+Sugar Blue|James Whiting|James Joshua Whiting|Jimmie Whiting
+[5]
+Agent Orange
+[4]
+[1] Kilo of Black Bondage
+12 Golden Years
+18 Karat Gold|Achtzehn Karat Gold
+21 Eyes of Ruby
+2Black
+3 Colours Red|3 Colors Red|Three Colours Red
+3 Men + Black
+37 Black
+7 Blue Skies
+8-Point Rose
+8-Red
+9GOATS BLACK OUT
+A Black People
+A Black Rose Burial
+A Block of Yellow
+A Cerulean State
+A Day in Black and White|ADIBAW
+A Drop in the Gray
+A Film In Color
+A Forest Mighty Black
+A Furry Greene Fox
+A Karmic Gray
+A Kid Called Purple
+A Lily Gray
+A Luna Red
+A Million Blues
+A New Violet
+A Plastic Rose
+A Red Nightmare
+A Riot of Colour
+A Rose, by Any Other Name
+A Rose Dying in the Rain
+A Sudden Burst of Colour|ASBOC
+A Violet Pine
+Aaron Rossi|The Beast|Aaron John Rossi
+Abigail Rose
+Absent Colors
+Absinthe Green
+Absinthe Rose
+Absolute Grey
+Abstract Greens
+Ac Sapphire
+Acapulco Gold
+Acid Color
+Acid Mothers Temple & The Pink Ladies Blues
+Acid Rose
+Acrid Rot
+Act Noir
+Acting Like Black Sabbath
+Acuff's Rose
+Adam Blackwood
+Adam Ross Greene
+Added Color
+Adelyn Rose
+Admiral of Black
+Admiral of the Black
+Adrian Orange|Adrian Orange (Thanksgiving)
+Adrian Orange & Her Band
+Adrian Weiss
+Adrian White|Dances With Chickens|Underwator
+adrienne maree brown
+Aelita Red
+Aeonblack
+Aerial Blacked
+Aesthetics Across the Color Line
+After Blues
+Agent blå
+Agent Blue
+Agent Orange Bath Tank
+Agonia Black Vomit
+Agua Roja
+Aja Rose|Aja Rose Bond
+AKA White Devil
+Akis Tourkogiorgis & The Blue Airways
+Al and the Black Cats
+Al Brown's Tunetoppers|The Tunetoppers
+Al Green|Green, Al|Albert Leornes Greene
+Alamo Black
+Alarmstufe Blau
+Alas Negras
+Alaska Gold Rush
+Alastair Greene Band
+Alberto Azul
+Albiter Blues Company
+Alcian Blue
+Alcoholic White Trash
+Alejandro Vera Blues
+Alerta Roja
+Alerte Rouge
+Alesa Rose
+Alessandra Rose|Alessandra Rose Powers
+Alessi Rose
+Alex Blue
+Alex De Rosso
+Alex Greenwald|Alexander Greenwald|Clark Schädelkopf
+Alex Rossi
+Alex White
+Alexander Brown|Alexander L. Brown|Alex Brown
+Alexi Blue
+Alexis Le Tan
+Alexis Rose Radlin|Alexis
+Alice Ruby
+Alison Blue
+Alison Greenwood
+All in the Golden Afternoon
+All the Colours
+ALTA ROSSA
+Altar of Giallo
+Alvin Purple
+Always Red Society
+Alyse Black
+Alzheimer/Silverspurs
+Amanda Green
+Amanda Rose Riley|Amanda Riley
+Amanda White
+Amarillo
+Amaris Rose
+Amber|Amber DK|Amber M.C. Cremers
+Amber Arcades|Annelotte de Graaf
+Amber Asylum
+Amber Broos|DJ 13 amps
+Amber Bullet
+Amber Coffman|Amber Down Coffman|Amber Coff
+Amber Daybreak
+Amber Dogs
+amber gris
+Amber Inn
+Amber Light Choices
+Amber Mark
+Amber Platypus
+Amber Rae Slade
+Amber Route
+Amber Run
+Amber Smith
+Amber Spyglass
+Amber Town
+Amber Wild
+Amber Witches
+Amber's
+Âme Noire
+American Blackout
+American Blues|The Warlocks
+American Green
+Amiga Blues Band
+Among Violet
+An Emerald City
+An Pierlé & White Velvet
+AnA Black
+Ancient Greens
+And the Golden Choir
+Andreas Schwarz-Ruszczynski
+Andrew Rose Gregory & The Color Red Band
+Andrew Weiss and Friends
+Andrew White|Andrew Robert White
+Andrus and Blackwood
+Andy Black|Andrew Dennis Biersack|Andy Six
+Andy Jans-Brown & COZMIC
+Andy Rose
+Andy White|Andrew Doan White
+Angel Black
+Ángel Negro
+Angel Rot
+Angie Peach|Evangelia Chazimarkou
+Angry Red Planet
+Angus Black
+Animal Rojo
+Anna Black
+Anna Blue
+Annabelle Bhathory Blackdahlia
+Annie Whitehead|Lena Annie Whitehead
+Annie's Black
+Annika Rose|Annika Rose Maurer
+Another Black Autumn
+Another Black Day
+Another Green World
+Anthem Red
+Any Color Black
+Apathy Noir
+Apes in the Orange Grove
+April Blue
+AprilBlue|エイプリルブルー
+Aqua
+Aqua Cherry
+AQUA-LEAF
+Aqua Nebula Oscillator
+AQUA PLANET
+Aqua Pure
+Aqua the Clown
+Ar+ Noir
+Arcadia Grey
+Archie Brown
+Archie Brown and the Young Bucks
+Archie Whitewater
+Arena Negra
+Ariel Maniki and the Black Halos
+Ariel Pink's Dark Side
+Ariel Pink's Haunted Graffiti|Ariel Pink's Haunted Graffiti 2|Ariel Pink's Haunted Graffiti 5
+Ariel Rot|Ariel Roth|Ariel Rotenberg Gutkin
+Arielle Silver
+Ark White
+Arlequin Grey
+Arma Blanca
+Army Navy
+Arrica Rose and the ...'s
+Art Gray Noizz Quintet
+Art Noir
+Art of Violet
+Artes Negras
+Arthur Brown's Kingdom Come|Arthur Brown s Kingdom Come
+As Friends Rust
+Asa-Noir
+Asal Hazel
+Ash Gray
+Ashaine White
+Ashes in Sapphire
+Ashia and the Bison Rouge
+Ashley Rose|dumbtransbian|ashleyisverygay
+ASkySoBlack|A Sky So Black
+Aspect Noir
+Aspirin Rose
+Astral Gray
+Atrophia Red Sun
+Attack in Black
+Auburn Lull
+Augustine Azul
+Aura Azul
+Aurora Black
+Austin Gold
+Australian Blonde
+Automatic Black
+Automatic Noir
+Autumn Black
+Autumn's Grey Solace
+Autunna et sa rose|Autumna Et Sa Rose
+Ava Cherry|Ava Cherry - Forget Me Nots
+Ave Negra
+Average White Band|The Average White Band|AWB
+Averblack
+Awesome Color
+Axa Hour of Dora Bleu
+Axle Whitehead
+Ayla Brown|Ayla Marie Brown
+Aztec Jade
+Azul de Viena
+Azul Violeta
+AZURE
+Azure Agony
+Azure Emote
+Azure Ray
+B-Violet
+BA BLACK BATTLE QUAKE
+Baba Gris
+Baba Richie Blues And The Raags
+Babe the Blue Ox
+Baby Blonde & The Downs
+Baby Blue
+Baby Silverskins
+Babylon Blues
+BACHI BLUE
+Backdrop Violet
+Bad Monster Black
+Bakers Pink
+Ball Noir
+Baltic Crimson Bouquet
+Band of Gold
+Banda Blanca
+Bandido da Luz Vermelha
+Bandiera Rossa
+Banlieue Rouge|Banlieu Rouge
+Barabi Blues Band|Бараби блус бенд
+Barão Vermelho
+Barney Greenway|Mark Andrew Greenway|Mark Peter Greenway
+Baron Noir
+Baron Rouge
+Baron Thomas & the Blue Crystals
+Barricata Rossa
+Barry Black
+Barry Blue|Blue, Barry|Barry Ian Blue
+Barry White Gone Wrong|BWGW
+Bars of Gold
+Baseado em Blues
+Baseball Furies vs. Red Organ
+Basic White
+Baton Rouge|Baton Roug|Batton Rouge
+Baygon Vert
+BB Cream
+Beach Moon/Peach Moon
+Beasto Blanco
+Beat Noir Deluxe
+Beat the Red Light
+Beautiful Pea Green Boat
+Beaux Gris Gris & The Apocalypse
+BEDlight for blueEYES|Bedlight for Blue Eyes
+Before the Black Gates
+Behaviour Red
+Behind Crimson Eyes
+Beige Banquet
+Beige Eagle Boys
+Beige Palace
+Bella Noir
+Belle Noire
+Ben Blackwell|Benjamin Jesse Blackwell
+Benjamin Noir
+Bergen Blues Band
+Bergen White|D. Bergen White|Bergan White
+Berlin Black|Berlin Black and The Shades of Grey
+Berlin Blues Band
+Berliner Weisse
+Bernhard Egger Blues Band
+Bernie Pink
+Bert Blackmont and The Bucks
+Bertie Blackman
+Bête Noire
+Beth Black
+Better Dead Than Red
+Betty Black
+Betty Goes Green
+Betty Grey
+Betty White
+Between Blue
+Between the Devil and the Deep Blue Sea
+Beyond Black Void
+Beyond Pink
+Beyond the Blue
+Bianca Casady|Bianca Leilani Casady
+Bianca Halstead|Bianca Wilson
+Bianca Stücker
+Bible Black
+Bible Black Tyrant
+Bibleblack
+Bière Noire
+Biff Rose|ROSE PAUL|Paul "Biff" Rose
+Big Balls & the Great White Idiot|Big Balls
+Big Black Cadillac
+Big Black Cloud
+Big Black Delta
+Big Blue Ball
+Big Blue Blanket
+Big Blue Hearts
+Big Blue Marble
+Big Blue Sun
+Big Orange
+Big Red
+Big Red Bus
+Big Red Button
+Big Red Machine
+Big Red Panda
+Big White
+Big White Stairs
+Big Yellow Taxi
+Bill Black|Bill|William Patton Black, Jr.
+Bill Black's Combo|Bill Black Combo
+Bill Fadden & The Silvertone Flyers|Bill Fadden|Bill Fadden & The Silvertone Fliers
+Bill Nelson's Red Noise
+Bill Nettles & His Dixie Blue Boys
+Billy & The Bad Peach
+Billy Blackwood
+Billy Bragg & The Red Stars
+Billy Brown
+Billy Childish and the Blackhands|The Blackhands
+Billy Green
+Billy White
+Billy White Trio
+Birds That Change Colour
+Bishops Green
+Bizarre Noir
+Blå Brigader
+Blå Lotus
+Blå Schäfer
+Blå tåget|Gunder Hägg
+Black
+Black 13 Angelz
+Black .44
+Black 47
+Black Abba
+Black Absinthe
+Black Abyss
+Black Ace
+Black Aces
+Black Acid
+Black Acid Devil
+Black Acid Prophecy
+Black Actress
+Black Adidas
+Black Aeon
+Black Aeons
+Black Affair
+Black Afterglow
+Black Agent
+Black Albatross
+Black Aleph
+Black Alice
+Black Alien|Gustavo de Almeida Ribeiro
+Black Alley
+Black Altar
+Black Anchor
+Black & Damned
+Black and Shadows
+Black & White
+Black And White World
+Black Anemone
+Black Angel
+Black Angels
+Black Angel's Death Song
+Black Anvil
+Black Arcade
+Black Army Jacket
+Black Art
+BLACK ARTS
+Black As Chalk
+Black Ash
+Black Aspirin
+Black Assassins
+Black Astrology
+Black Asylum
+Black Atlas
+Black Atmosphere
+Black Aubergine
+Black Audio
+Black Aura
+Black Autumn
+Black Axe
+Black Baccara
+Black Balloon
+Black Bambi
+Black Bananas
+Black Band Shirt
+Black Baron
+Black Bats
+Black Bear|Sam Beebe
+Black Bear Saloon|The Black Bear Saloon
+Black Bear Tribe
+Black Beast
+Black Beings
+Black Belt|Y Matrix
+Black Belt Eagle Scout|Katherine Paul
+Black Belt KARATE
+Black Belt Theatre
+Black Berry
+Black Berry Birds
+Black Betty
+Black Bile
+Black Black Ocean
+Black Bleeding
+Black Blood Invocation
+Black Blood of the Earth
+Black Boboi
+Black Bodies
+Black Bolt
+Black Bomb A
+Black Bombaim
+Black Bombers
+Black Bone Child
+Black Bone Nation
+Black Boned Angel
+Black Bones
+Black Bonzo
+Black Book Lodge
+Black Books
+Black Bordello
+Black Bouquet
+Black Box Pilot
+Black Box Recorder|BBR
+Black Box Revelation|BBR|The Black Box Revelation
+Black Box Warning
+Black Boys On Moped
+Black Bra
+Black Bread Gone Mad
+Black Breath
+Black Buddha Saraband
+Black Bug
+Black Burned Blimp
+Black Buttercups
+Black Butterfly
+Black Button
+Black Bvllet
+Black Cab
+Black Canary
+Black Candle
+Black Candy
+Black Capricorn
+Black Caps|The Black Caps
+Black Casino and the Ghost
+Black Cassette|Kaset Hitam
+Black Castle
+BLACK CAT
+Black Cat # 13
+Black Cat Attack
+Black Cat Bone
+Black Cat Bones
+Black Cat Collective
+Black Cat Moan
+Black Cat Music
+Black Cat Rebellion
+Black Cat Tongue
+Black Cat Trio
+Black Catholics
+Black Cats
+Black Cats NYC
+Black Ceremonial Kult
+Black Chasm
+Black Cherry Soda
+Black Children Sledge Funk Group
+Black Chrome
+Black Church
+Black Cilice
+Black Circle
+Black Circle Sorcery
+Black Citadel
+Black Citron
+Black Citrus
+Black City
+Black Clothes Pointy Shoes
+Black Clover
+Black Coast
+Black Cobra
+BLACK CODE
+Black Coffee|Чёрный кофе|Chernyi kofe
+Black Coma
+Black Comedy
+Black Command
+Black Communion
+Black Cougar Shock Unit
+Black Countess
+BLACK CREEK DRIVE
+Black Cross
+Black Crown
+Black Crown Initiate
+Black Crucifixion
+Black Cube Marriage
+Black Cult
+Black Curse
+Black Cyclone
+Black Daisy
+Black Dali
+Black DASEIN
+Black Dawn|Henrik Airaksinen
+Black Days
+Black Death
+Black Death After Sonic Massacre
+Black Death Cult
+Black Death Resurrected
+Black Death Ritual
+Black Death Wish
+Black Debbath
+Black December
+Black Deer
+Black Deity
+Black Dementia
+Black Depths Grey Waves
+Black Desert Sun
+Black Despair
+Black Destiny
+Black Dethe
+Black Devil
+Black Devils
+Black Devotion
+Black Diamond
+Black Diamond Bay
+Black Diamond Brigade
+Black Diamond Heavies
+Black Diamonds
+Black Diet|JT and the Sloppy Seconds
+Black Dime Cabaret
+Black Dio
+Black Dirt Oak
+Black Dirty
+Black Dog
+Black Doldrums
+Black Doom
+Black Door
+Black Dragon
+Black Drawing Chalks
+Black Dream
+Black Dregs
+Black Dresses
+Black Drop
+Black Drop Effect
+Black Dust
+Black Earth|Ving Ra and the Ultrasonic
+Black Easter
+Black Eddy
+Black Eden
+Black Edifice
+Black Ejaculate
+Black Electric|BlackElectric
+Black Elephant
+Black Elk
+Black Elm
+Black Empire
+Black Ends
+Black Engine
+Black Engine Affliction
+Black Eternal
+Black Eucharist
+Black Expression
+Black Eye
+Black Eye Riot
+Black Eyed Dog
+Black Eyed Dogs
+Black Eyed Sceva
+Black Eyed Vermillion
+Black Eyes
+Black Eyes & Neckties
+Black Fag
+Black Faith
+Black Fast
+Black Fate
+Black Feather Fuzz
+Black Feather Klan
+Black Feelings
+Black Feet
+Black Ferns
+Black Fire PY
+Black Flak and the Nightmare Fighters
+Black Flame
+Black Flamingo
+Black Flamingos
+Black Flare
+Black Flowers
+Black Flowers Cafe
+Black Flux
+Black Fog
+Black Foliage
+Black Forest
+Black Forest / Black Sea
+Black Fork
+Black Foxxes
+Black Francis|Paley & Francis|Charles Michael Kittridge Thompson IV
+Black Freighter
+Black Friday '29
+Black Friday Sthlm
+Black From the Dead
+Black Fruit
+Black Fucking Cancer
+Black Funeral
+Black Furies
+Black Future
+Black Gaff
+Black Galaxy
+Black Gasoline
+Black Gene For the Next Scene|BFN
+Black Ghost Party
+Black Gift
+Black Glow
+Black Gnod
+Black Goat
+Black Goat Kommando
+Black Goat of the Woods
+Black God
+Black Gold
+Black Grail
+Black Grape
+Black Groove
+BLACK GROW BERRY
+Black Guayaba
+Black Gust
+Black Guy Fawkes
+Black Hairy Tongue
+Black Hammer
+Black Hand Throne
+Black Happy|Blackhappy
+Black Hat Bones
+Black Hate
+Black Haven
+Black Hawk
+Black Haze
+Black Heart Prophet
+Black Heart Saints
+Black Heart Sutra
+Black Hearted Brother
+Black Heath Canines
+Black Heino
+Black Helicopter
+Black Helium
+Black Heroin Gallery
+Black Hill
+Black Hill Cove
+Black Hole
+Black Hole Bears
+Black Hole Bomb
+Black Hole Constellation
+Black Hole Deity
+Black Hole Generator
+Black Hole of Calcutta
+Black Hole of Hulejra
+Black Hole Raven
+Black Hole Zion
+Black Holes Are Cannibals|BHAC
+Black Honey
+Black Honey Cult
+Black Horizons
+Black Horizonz
+Black Horns
+Black Hosts
+Black Hour
+Black Houses
+Black Howling
+Black Hurst
+Black:I
+Black Ice|Blackice
+Black Ice White Noise
+Black Imperial Blood
+Black Income
+Black Ingvars
+Black Inhale
+Black Initials
+Black Ink Collective
+Black International
+Black Irish
+Black Irish Texas
+Black Iron Prison
+Black Is? Just a Dark White
+Black Islands
+Black Jack
+Black Jack (BR)
+Black Jack Co.
+Black Jackal
+Black Jade
+Black Jake and The Carnies
+Black Janet
+Black Jash
+Black Jefferson
+Black Jester
+Black Jesus
+Black Jesuses
+Black Joe Lewis & The Honeybears
+Black Joey
+Black JuJu
+Black Kalmar Skull
+Black Karma
+Black Kent|Franck-Alcide Kacou
+Black Kids|The Black Kids
+Black King Cobra
+Black Kirin
+Black Knife
+Black Knight|Capture
+Black Knights
+Black Kronstadt
+Black Kruud
+Black Lab
+Black Lace
+Black Ladder
+Black Land
+Black Lava
+Black Leather Jacket|Black Leather Jacquet
+Black Leaves
+Black Leaves of Envy
+Black Legion
+Black Leotard Front
+Black Letters
+Black Light
+Black Light Bringer
+Black Light Counsel
+Black Light Discipline
+Black Light District
+Black Light Era
+Black Light Panthers
+Black Light White Light
+Black Like Vengeance
+Black Lily|ethereal|ethereal1334
+Black Lilys
+Black Lime
+Black Lines
+Black Lipstick
+Black:List
+Black Lizard
+Black Lodge
+Black Lord
+Black Lotus
+BLACK LOVE
+BLACK LOVE FANTOM
+Black Lung
+Black Lungs
+Black Lycanthropy
+Black Magic
+Black Magic Disco
+Black Magic Fools
+Black Magic Six|BM6
+Black Magic Tree
+Black Magician
+Black Magick SS
+Black Magnet
+Black Majasty
+Black Majesty
+Black Mamba
+Black Mammoth
+Black Manta
+Black Mantra
+Black Map
+Black Maracas
+Black Marble
+Black March
+Black Mare
+Black Maria
+Black Mark
+Black Market Baby
+Black Market Cadillac
+Black Market Drugs
+Black Market Fetus
+Black Market Flowers
+Black Market Heart
+Black Market Karma
+Black Market Ministry
+Black Market Organ Donor
+Black Market Radio
+Black Market Rhythm Co.
+Black Mascara
+Black Mass
+Black Mass of Absu
+Black Mass Pervertor
+Black Mastiff
+Black Math Horseman
+Black Matter Device
+Black Mayonnaise
+Black Mecha
+Black Mekon
+Black Melanite
+Black Mercy
+Black Merda
+Black Mesa
+Black Metal
+Black Metal Raccoons
+Black Metallica
+Black Metamorphosis
+Black Milk
+Black Mirror
+Black Mirrors|The Black Mirrors
+Black Misanthropy
+Black Misery
+Black Mold
+Black Mollies
+Black Monolith
+Black Monsoon
+Black Moon Boys
+Black Moon Circle
+Black Moon Cult
+Black Moon June
+Black Moon Mistress
+Black Moon Mother
+Black Moon Secret
+Black Moor
+Black Morita
+Black Moth
+Black Moth Cult
+Black Moth Super Rainbow|BMSR
+Black Mountain
+black mountain hunger
+Black Mountain Moonshine
+Black Mountain Prophet
+Black Mouth of Spite
+Black Murder
+Black My Heart
+Black n´Rouge
+Black Nail
+Black Narcissus
+Black Narcosis
+Black Nasa
+Black Nash
+Black Nasty
+Black Neon District
+Black Nielson
+Black Nite Crash
+Black Noon
+Black Oak
+Black Oath
+Black Ocean's Edge
+Black Octopus Lipstick Project
+Black Omen
+Black on High
+Black Opium
+Black Orange
+Black Orchestra
+Black Orchid Empire
+Black Out|Black Out Band
+Black Overdrive
+Black Owls
+Black Ox Orkestar
+Black Oxygen
+Black Page|ブラック・ペイジ
+Black Painted Moon
+Black Paisley
+Black Palms Orchestra
+Black Panda Beach
+Black Pantera
+Black Panther|黑豹|Hei Bao
+Black Panties
+Black Paper Diary
+black particles
+Black Path
+Black Peaks
+Black Pearl
+Black Pegasus
+Black Pete
+Black Philip
+BLACK PIG|ブラックPIG
+Black Pig Meat
+Black Pistol
+Black Pistol Fire
+Black Pixels
+Black Plastic
+Black Poets
+Black Polygons
+Black Pontiac
+Black Pony Express
+Black Pool
+Black Prairie
+Black President
+Black Priest of Satan
+Black Prism
+Black Prophecies
+Black Pudding
+Black Pus
+Black Pussy
+Black Putrefaction
+Black Pyramid
+Black Pyre
+Black Queen Speaks
+Black Rabbit
+Black Radish
+Black Rain
+Black Rain Falling|BlackRainFalling|BRF
+Black Rainbows
+Black Randy
+Black Randy & the Metrosquad|Black Randy and His Elite Metrosquad|Black Randy and His Metrosquad
+Black Raven
+Black Reaper
+Black Reflex
+Black Reiki
+Black Reindeer
+Black Rheno
+BLACK RIBONS
+Black Ridge
+Black Riding Hood
+Black River
+Black River Circus
+Black River Delta
+Black River Drive
+Black River Ransom
+Black River Union
+Black Rivers
+Black Road
+Black Road Sorrow
+Black Robot
+Black Rock
+black rooster
+Black Rose
+Black Rose Band
+Black Rose Burning
+Black Rose Diary
+Black Rose Garden
+Black Rose Maze
+Black Royal
+Black Russians
+Black Sabbitch
+Black Sachbak
+Black Sadhu
+Black Sails
+Black Sails for Red Seas
+Black Salvation
+Black Sand
+Black Sand and Starless Nights
+Black Sasquatch
+Black Savage|Savage
+Black Science
+Black Scythe
+Black Sea
+Black Sea of Trees
+Black Seal
+Black Seas Ensemble
+Black SeeD
+black seed oil|масло черного тмина|black caraway oil
+Black September
+Black Shadow
+Black Shallow Waves
+Black Shape
+Black Shape of Nexus|b.son
+Black Shapes
+Black Sheep
+Black Sheep Limbo
+Black Sheep Wall
+Black Sheeps Orchestra
+Black Shepherd
+Black Sherbert
+Black Sheriff
+Black Shine Fever
+Black Ships
+Black Shoals
+Black Sin
+Black Sire
+Black Sites
+Black Skies
+Black Skies Burn
+Black Skills
+Black Sky Giant
+Black Sleep
+Black Smoke
+Black Smoke Dragon
+Black Smoke Trigger
+Black Snake Moan|Marco Contestabile
+Black Snakes
+Black Snow in Summer
+Black Solstice
+Black Sonic
+Black Soul Horde
+Black Space Riders
+Black Sparrow Press
+Black Spell
+Black Spells
+Black Spiders
+Black Spikes
+Black Spirit
+Black Spirit Crown
+Black Spoon Brigade
+Black Spot
+Black Square
+Black Star Bullet
+Black Star Dub Collective
+Black Star Furies
+Black Star Riders
+Black Steel
+Black Stench
+Black Stone
+Black Stone Hearts
+Black Stone Machine
+Black Stone Wielder
+Black Stripes
+Black Submarine|The Black Ships
+Black Sugar
+Black Suit Devil|Andy Du Rego
+Black Summer Apartment
+Black Sun
+Black Sun Aeon
+Black Sun Brotherhood
+Black Sun Dreamer|BlackSunDreamer
+Black Sun Ensemble
+Black Sun K-evil
+Black Sun Order
+Black Sun Roof
+Black Sunday
+Black Sunrise
+Black Swamp Water
+Black Swan
+Black Swan Groupe
+Black Swan Lane
+Black Swarm
+Black Sword Thunder Attack
+Black Syfilis
+Black Symphony|The Black Symphony
+BLACK SYNDROME
+Black Table
+Black Tail
+Black Tambourine
+Black Tanz
+Black Tape
+Black Tar
+Black Tar Prophet
+Black Tar Superstar
+Black Tarpoon
+Black Task
+Black Taxi
+BlacK TeaR
+Black Tears of the Fallen
+Black Teeth
+Black Temple
+Black Temple Below
+Black Thai
+Black the Sky
+Black Therapy
+Black Thunder
+Black Thunders
+Black Tie Dynasty
+Black Tiles
+Black Time
+Black Toast
+Black Toaster
+Black Tomb
+Black Tongue
+Black Tongue Reverend
+Black Tora
+Black Torment
+Black Torro
+Black Toska
+Black Totem
+BLACK TOTEM RECORDS
+Black Tower
+Black Train Jack
+Black Tremor
+Black Tribe
+Black Trillium
+Black Trip
+Black Tropics
+Black Tulip|צבעוני שחור
+Black Tundra
+Black Turmoil
+Black Tusk|Blacktusk
+Black Twig
+Black Twilight
+Black Uniforms
+Black Urn
+Black Valar
+Black Valley Moon
+Black Vampire
+Black Veins
+Black Velvet
+Black Velvet Band
+Black Vice
+Black Viper
+Black Virgin
+Black Void
+Black Void Cult
+Black Volition
+Black Volvo
+Black Vomit
+Black Voodoo Train
+Black Vul Destruktor
+Black Vulpine
+black (w)hole
+Black Walls
+Black War
+Black Warrior
+Black Wasteland
+Black Water County
+Black Water Rising
+Black Whales
+Black Whispers
+Black Widow Killers
+Black Widows
+Black Widow's Project
+Black Willows
+BLACK WIND
+Black Winds
+Black Wine
+Black Wine Order
+Black Wing
+Black Wings|Чорні Крила
+Black Winter
+Black Wire
+Black Witch
+Black Witchery|Witchery|Irreverent
+Black Witches
+Black Wizard
+BlackØwl
+Black Wood
+Black Wound
+Black Wreath
+Black Yet Full of Stars
+Black Yurú
+Black Zephyr
+Blackallica
+Blackash
+Blackball False, Truth!
+Blackballed
+Blackbeard Wizard
+Blackbeard's Tea Party
+Blackbeers
+Blackbell
+Blackberries
+Blackberry Crowes
+Blackberry Smoke
+Blackberry Wine
+blackberryjam
+BLACKBILLY
+Blackbirch|Harvest
+Blackbird|黑鳥
+Blackbird Angels
+Blackbird Hill
+Blackbird Raum
+BlackBlack
+Blackboard Jungle
+BLACKBOOK
+Blackbox Massacre|BlackBoxMassacre
+BlackBoxRed|Blackbox Red
+Blackbraid|Black Braid
+Blackbriar|BlackbriarMusic
+BlackBud|Black Bud
+Blackburn & Snow
+BlackCar|Black Car
+Blackcell
+Blackchords|Black Chords
+BlackCore
+Blackcrowned
+Blackdeath|Draugwath|Black Draugwath
+BlackDeathX
+BlackDogHat
+Blackdraft
+Blackdrawn
+Blackdust
+Blackdwarf
+BlackearacheXD
+Blacked Out Naked
+Blacken Light
+Blacken The Name
+Blackend
+Blackened
+Blackened Blue|BlackenedBlue
+Blackened Blues
+Blackened Wisdom
+Blacker Face
+Blackest Dawn
+Blackest Ever Black
+Blackest Night's Mist
+Blackevil
+Blackeye
+Blackeyed Blonde
+Blackeyed Susan
+Blackfeather|Black Feather
+Blackfinger
+Blackfire|Black Fire
+Blackfish
+Blackfold
+Blackfoot Sue|Gift|BFS
+Blackgirls
+Blackgod
+BLACKGOLD
+Blackguard
+BLACKHANDPATH
+Blackheart Afterglow
+Blackheart Honeymoon
+Blackhearted
+Blackhearth
+Blackhelm
+Blackhole
+Blackhoney
+Blackhorned
+Blackhorned Saga|Lathspell
+Blackhorse
+Blackie and the Rodeo Kings
+BlackieBlueBird
+Blackjack
+Blackjack Mountain
+bLACKjACKaCTION|Blackjack Action
+Blackjaw
+BlackLab
+BlackLace
+blacklake
+BLACKLEG
+Blacklevel Embassy|blacklevelembassy|Black Level Embassy
+Blacklight
+Blacklight Barbarian
+Blacklight Braille
+Blacklight Plague
+Blackline
+Blacklist
+Blacklist Royals
+Blacklist Studio|黑名單工作室|Black List Studio
+Blacklisted
+Blacklisters
+Blacklistt
+Blacklit Canopy|Blacklit Canopy Official
+Blacklite District
+Blacklodge
+Blacklone
+Blackloud
+Blacklung Winter
+blackmail
+Blackmail Box
+Blackmarket
+Blackmayne
+Blackment
+Blackmilk
+Blackmoon Warrior 88
+Blackness
+BlackNight Company
+Blackning
+Blackosh
+Blackout
+Blackout Beach
+Blackout Problems
+Blackout the Arcade
+Blackouts
+Blackoutt
+Blackowl
+blackpaperplanes
+Blackpint
+Blackplate
+Blackpool
+Blackpool Astronomy
+Blackpool Lights
+BlackQueen|Black Queen
+BlackRain
+Blackrat
+Blackriders
+Blackrock
+BLACKS
+Blacks' Myths
+BlackScorn
+BLACKSHAPE
+Blackshard
+BlackSheep
+Blackshine
+Blackshirts
+BlackShore
+Blackslash
+Blacksmith
+Blacksmith Tales
+Blacksmoker
+Blacksoul Seraphim
+Blacksound
+Blackstaff
+Blackstar|Blackstar Rising
+Blackstar Halo
+BLACKSTARKIDS
+Blackstone
+Blackstoned
+Blackstorm|Black Storm
+Blackstratblues|Blackstartblues
+Blacksword
+Blacktantra|Blacktrontra|Black tantra
+Blackthorn
+Blackthorne
+Blackthread
+Blackthrone
+Blackthrone Ascension
+Blackthumb
+Blacktooth Caravan
+blacktoothed
+Blacktop
+Blacktop Mojo
+Blacktop Syndicate
+Blackwater
+Blackwater Burial
+Blackwater Conspiracy
+Blackwater Down
+Blackwater Drowning
+Blackwater Flood
+Blackwater Funeral
+Blackwater Holylight|Black water Holy light
+Blackwater Park
+Blackwater Prophet
+Blackwelder
+Blackwhole
+Blackwinds
+Blackwitch Pudding
+Blackwolfgoat
+Blackwood
+Blackwood Creek
+Blackwülf
+Blacky
+blackyblackybird
+Blade of Rust
+Blake Brown & The American Dust Choir
+blanc chaine
+Blanc de Blanc
+Blanc Faces
+Blanc:Musée
+Blanc Neige
+Blanc⊃Nero
+Blanc Noir
+Blanca Star Olivera
+Blanche
+Blanche Biau
+Blanche Noirceur
+BLANCO
+Blanco Teta
+Blau Llampec
+Blaue Blume
+Blaue Reiter
+Blazing Rust
+Bleach Blonde
+Bleeding Black
+Bleeding Red
+Blessed Black
+Bleu|William James McAuley III
+Bleu Edmondson
+Bleu Jackson
+Bleu Jeans Bleu
+Bleu Lane
+Bleu Nuit
+Bleu Velvet
+Blind Colored Scheme
+Blinded Black
+Blindside Blues Band
+Blistering Rot
+Blisters 'n' Gray
+Blond
+Blond Guru
+Blonde Band
+Blonde Cauldron
+Blonde Diamond
+Blonde on Blonde
+Blonde Otter
+Blonde Tongues
+Blood of Gold
+Blood of the Black Owl
+Blood Orange
+Blood Orange Paradise
+Blood Oranges
+Blood Red Angel
+Blood Red Bird
+Blood Red Dancers
+Blood Red Eagle
+Blood Red Fog
+Blood Red Saints
+Blood Red Sun
+Blood Red Water
+Blood Ruby
+Blood Runs Red
+Blood White
+Bloodshot Rollin' Red|Don Van Vliet|Beefheart Captain
+Bloody Blue
+Blue
+Blue 46
+Blue Angel
+Blue Angels
+Blue Aquarius
+Blue Ash
+Blue Aside
+BLue-B
+Blue Balls
+Blue Balls Deluxe
+Blue Balls Effect
+Blue Beats
+Blue Bendy
+Blue Berry
+Blue Black Hours
+Blue Blood Boa
+Blue Blot
+Blue Blud
+Blue Blue Blue
+Blue Bottle Fly
+Blue Box
+Blue Boy|The Blueboy|The Blue Boy
+Blue by Nature|Blues By Nature
+Blue Canopy
+Blue Cheese
+Blue Chill
+Blue China
+Blue Chips to Eat
+Blue Cimbal
+Blue Cinema
+Blue Clutch
+Blue Collar
+Blue Collar Product|B.C.P.
+Blue Communications
+Blue Condition
+Blue Coupe
+Blue Creed
+Blue Crime
+Blue Cross
+Blue Crow
+Blue Crow Men
+Blue Dahlia
+Blue Daven's Code
+Blue Dawn
+Blue Daze
+Blue Deal
+Blue Deers
+Blue Deputy
+Blue Dream
+Blue Drift
+Blue Embers
+Blue Embrace
+BLUE ENCOUNT
+Blue Epitaph
+Blue-Eyed Hawk
+Blue Eyed Sons
+Blue Eyed Suicide
+Blue Faces
+Blue Fantasy
+Blue Fire Horizon
+Blue Flame Combo|The Blue Flame Combo
+Blue Flannel
+Blue Floyd
+Blue for Two
+Blue for Two & Co
+Blue Foster
+Blue Friend
+Blue Fringe
+Blue Giant
+Blue Goose
+Blue Grape
+Blue Guitars
+Blue Haired Girl
+Blue Haze
+Blue Heron
+blue heron holy ghost
+Blue Herons
+Blue Hippos
+Blue Hollow
+Blue Holocaust
+Blue Honey
+Blue Horizon
+Blue Hummingbird on the Left|BHL
+Blue Images
+Blue in Heaven
+Blue Jeans
+Blue Jug
+Blue Krishna
+Blue Laïka
+Blue Light
+Blue Light Bandits
+Blue Light Curtain
+Blue Light Warning
+Blue Madness
+Blue Mammoth
+Blue Man Group|CMP|Synaesthetic - Blue Man Group
+Blue Manic|Blue Maniac
+Blue Manner Haze
+Blue Max
+Blue Meanies
+Blue Medusa
+Blue Merle
+Blue Midnight
+Blue Mink
+Blue Miracle
+Blue Monday
+Blue Moon
+Blue Moon Boys
+Blue Morning
+Blue Mother Tupelo
+Blue Motion
+Blue Mountain
+Blue Mountain Eagle
+Blue Mountain Expansion
+Blue Movies
+Blue Mule
+Blue Murder
+Blue Navy
+Blue Noise
+Blue Northern
+Blue Nouveaux
+Blue of Colors
+Blue Omelet
+Blue Orchids
+Blue Orion|BlueOrion
+Blue Peter
+Blue Phantom
+Blue Pinto
+Blue Planet
+Blue Powerade Boys
+Blue Queen
+Blue Rabbit
+Blue Ridge Rangers|The Blue Ridge Rangers Featuring John C. Fogerty
+Blue Rising
+Blue Rising Sun
+Blue River
+Blue Rockin'
+BLUE ROSE
+Blue Rose Code
+Blue Ruin
+Blue Rumble
+Blue Sandelwood Soap
+Blue Screen öf Death
+Blue Shift
+Blue Siege
+Blue Simmons
+Blue Skies Bring Tears
+Blue Skies Over Alaska
+Blue Sky Archives
+Blue Sky Blackout
+Blue Sky Mile
+Blue Sky Miners
+blue smiley
+Blue Snaggletooth
+Blue Sonoco
+Blue Sound
+Blue Star Sisters
+Blue Steam
+Blue Steel
+Blue Stingrays
+Blue Sun
+Blue Sunday
+Blue Swede|Blue Suede|Björn Skifs & Blåblus
+Blue Syndrome
+Blue Tag
+Blue Tandem
+Blue Tang
+Blue Tears
+Blue Tonic|ブルー・トニック
+Blue Unit
+Blue Valentines
+Blue Valley Boys
+Blue Velvet
+Blue Vervain
+Blue Vogue
+Blue Void
+Blue Vomit
+Blue Water Boy
+Blue Water Highway
+Blue Wave Band
+Blue Wave Theory
+Blue Weaver
+Blue Wine
+Blue World
+Blue Yolk
+Blue Yonder
+Blue Youth
+Blue Zoo
+Blueass Blues Band
+Bluebeard
+Blueberry
+blueberry, very blue
+blueberryseason
+Bluebird
+Bluebottle Kiss|Blue Bottle Kiss|BBK
+Blueboy
+Bluebridge Quartet
+Blueburn
+Blueburst
+BlueDahlia
+Bluedawn|푸른새벽|Puleunsaebyeog
+Bluefield
+BlueGem
+Bluegill
+Bluegrazer
+Blueheels
+Bluehorses|Blue Horses
+Bluejean Morrocan Hipsters
+Bluejuice|Blue Juice
+Bluekilla|Blue Killa|Bluekiller
+Blueline Medic
+BlueMelt
+Bluemoongirl
+Blueneck
+Bluenose B
+BLUEOX
+Bluepaprika
+Blueprint
+Blueprint 76
+Blueprint Blue
+Blueprint Seventy Six
+Blueprint Tokyo
+Blues
+Blues Addicts
+Blues & Rock
+Blues & Soda
+Blues Annika
+Blues Bastards
+Blues Beatles
+Blues Brother Castro
+Blues Brothers|Blues Brothers Band|Blues Brothers Band, The
+Blues Buster
+Blues by Five
+Blues Company
+Blues Control
+Blues Convention
+Blues Cousins
+Blues Creation
+Blues Dawg Band
+Blues Dimension
+Blues Etílicos
+Blues for Neighbors
+Blues Funeral
+Blues Goblins
+Blues Image|Blue Image|Blues Imagine
+Blues Karloff
+Blues Lawyer
+Blues League|Лига блюза
+Blue's Men
+Blues Motel
+Blues Pilz
+Blues Power Band
+Blues Saraceno
+Blues Section
+Blues So Bad
+Blues Vital|Gruppe Blues-Vital|Gruppe Vital
+Blues Weiser
+Bluesbreakers
+blueScreen
+Blueshift
+Blueshift Signal
+Bluesick
+blueskybehind
+Bluesmobile Band|The Bluesmobile|Tadeusz Pocieszyński & The Bluesmobile
+Bluesmog!
+Bluesounds
+Bluespumpm
+Bluesshakers
+Bluestar
+Bluestone Company
+Bluesville Station
+Bluetile Lounge|Blue Tile Lounge
+Bluetip|Blue Tip
+Bluetrain|Blue Train
+Bluewreck
+Blümchen Blau
+Bo Bud Greene
+Bob B. Soxx and the Blue Jeans|Bob B Socks & The Blue Jeans|Bob B. Sox & The Blue Jeans
+Bob Brown
+Bob Seger & the Silver Bullet Band|Seger, Bob and the Silver Bullet Band|Bob Segar & the Silver Bullet Band
+Bobby Brown
+Bobby Brown & the Curios|Bucky Brown & The Curios
+Bobby Scarlet
+Bobo in White Wooden Houses
+Bombay Black
+BON-BON BLANCO
+BONNIE PINK|Kaori Asada
+Book of Black Earth
+Boots Brown & His Blockbusters|Boots Brown & The Blockbusters
+Born Blonde
+Born Gold
+Bosque Brown
+Bourbon Blues Ensemble
+Bowel Rot
+Bowery Boy Blue
+Boy Golden
+Brad Rose
+Brain Rust
+Braises Noires
+Branco Mello
+Branco ou Tinto
+Brand New Hair Color
+Brandon Brown
+Brave Black Sea
+Breaking Violet|Emissary
+Brenda White-King|Brenda King|Brenda White
+Brendan B. Brown|BBB|Brendan Brown
+Brenna Red
+Brett Whiteley
+Brian Green
+Brian Greenway|Brian Gilbert Greenway
+Brian White and Justice
+Briar Rose
+Bright Blue
+Bright Calm Blue
+Bright Coloured Lights
+Bright Orange Spectacle
+Bright White Lightning
+Brightblack
+Brightblack Morning Light
+Brightest Color
+Brilliant Colors
+Brilliant Orange
+Bring Down Whitey
+Briscards Blues Band
+Britt Black
+Broken Colours
+Broken Gold
+Broken Hearts Are Blue
+Bronze
+Bronze Age Fox
+Bronze Eagle
+Bronze Fawn
+Bronze Hall
+Bronze Medals
+Bronze Radio Return
+Brood in Black
+Brooke White
+Brothers' Blues
+Brothers Grim And The Blue Murders
+Brown
+Brown Angel
+Brown Bags
+Brown Bird
+Brown Brigade
+Brown Dwarf
+Brown Eyed Deception
+Brown Feather Sparrow
+Brown Horse
+Brown Jacket Kings
+Brown Jenkins
+Brown Mountain
+Brown Paper Dog
+Brown Recluse|Brown Reclusa|Brown Recluze
+Brown Sauce
+Brown Shoe
+Brown Snake Kills Dog
+Brown Spirits
+Brown Sugar
+Brown's Home Brew
+Bruise Violet
+Bruit Noir
+Brunette
+Brutal Blues
+Bud Spencer Blues Explosion
+Buddy Black
+Buddy Blue
+Buenas Noches Rose
+Bugs In Amber
+Bull of Apis Bull of Bronze
+Bulletproof Rose
+Bunny Blues
+Burgundy Cherry
+Burgundy Grapes
+Burnin Red Ivanhoe|Burning Red Ivanhoe
+Burning Black
+Burning Orange
+Burning Red Sun
+Burning Yellows
+Burns Blue
+Burnt Black
+Burt Blanca|Norbert Blancke|Mômô Blanca
+Buster Brown|Wayman Glasco|Waymon Glasco
+Buster Poindexter and His Banshees of Blue|Buster Poindexter & His Banchees of Blue|Buster Pointdexter and His Banshees of Blue
+Butch Walker and the Black Widows
+C. Brown
+Cabaret Grey
+Cactus Black
+Cactus Rojo
+Cadence Noir
+Cadillac Blues Band
+Cage Grind Noir
+Cain Rose Up
+Caitlin Rose|Caitlin Elisabeth Rose|Caitlin Elizabeth Rose
+Cal in Red
+California Oranges|The California Oranges
+Calling Dead Red Roses
+Câmbio Negro
+Câmbio Negro H.C.
+Camellia Rose Tree
+camille blackman
+Camille Rose
+Candlelight Red
+Candlewick Green
+Cangahua Negro
+Canon Blue
+can't be blue
+Caoilfhionn Rose|Caoilfhionn Rose Birley
+Capability Brown
+Capsicum Red
+CAPSULE CHERRY|カプセルチェリー
+Captain Black Beard
+Captain Crimson
+Captain Ivory
+Cardinal Black
+Cardinal Noire
+Carmen Blues
+Carmen Gray
+Carnal Rot
+Caroline Rose|Caroline Elizabeth Rose
+Carrero Bianco
+Cars Can Be Blue
+Carte Blanche
+Carving Colours
+Casco Negro
+Cassis Orange
+Cauldron Black Ram
+Cavolo Nero
+Cecille Grey
+Cell Rot
+Celso Blues Boy
+Cerebral Rot
+Cerulean
+Cerulean Veins
+Chad Gray
+Chamber - L'Orchestre de Chambre Noir|Chamber|Chamber & L'Orchestre de Chambre Noir
+Chambre Jaune
+Champagne Colored Cars
+Charcoal Owls
+Charcoal Tongue
+Charles Brown|Brown Charles|Tony Russell Brown
+Charlett Schwarz
+Charlie Brown
+Charlie Brown Gets a Valentine
+Charlie Brown's Generation
+Charlie Musselwhite & The Dynatones
+Charlie Rose
+Chartreuse
+Cheap Red
+Chelle Rose
+Chelsea Beige
+Chemin Blanc
+Cherry|チェリー
+Cherry 2000
+Cherry and the Other People
+Cherry & the Vipers
+Cherry Bandora
+Cherry Bing
+Cherry Bloom
+Cherry Bomb
+Cherry Boom
+Cherry C.
+Cherry Casino and the Gamblers
+Cherry Cat's
+Cherry Cheeks
+Cherry Cherry and The Export Data
+Cherry Choke
+Cherry Coloured
+Cherry Cosmos
+Cherry Death
+Cherry Delight
+Cherry Divine|Helen Bailey
+Cherry Filter
+Cherry Five
+Cherry Ghost
+Cherry Glazerr|Clembutt|Clem butt
+Cherry Grind
+Cherry Lips
+CHERRY LYDER
+Cherry Monroe
+Cherry Motel
+Cherry Overdrive
+Cherry People
+Cherry Pickles
+Cherry Pie
+Cherry Poppers
+Cherry Poppin' Daddies|Cherry Popping Daddies
+Cherry Punch
+Cherry Slush
+Cherry St.|Cherry Street
+Cherry Tess & Her Rhythm Sparks
+Cherry Twister
+Cherry Vanilla
+Cherry White
+Chilli Willi and the Red Hot Peppers
+China Blue
+China White|The China White
+Chinawhite
+Chinchilla Green
+Chivo Negro
+Chloe Lilac|Chloe Lila Calcagni
+Choo Choo la Rouge
+Chris Black|Christopher Weston Maycock|John Weston
+Chris Blackwood
+Chris Brown|Hugh Christopher Brown
+Chris Duarte & Bluestone Co.
+Chris White
+Christina Marie Magenta
+Christopher Green
+Chroming Rose
+Chuck E. Weiss|Charles Edward Weiss|Weiss
+Chuva Negra
+Citizens of Ice Cream
+City and Colour
+City of Gold
+City Rose
+Cityscape Drawn in Black Ink
+Civil War Rust
+Clarence Clemons & The Red Bank Rockers|Clarence Clemons & Red Bank Rockers
+Clay Orange
+Clear Blue Fire
+Clear Blue Sky
+Clefs of Lavender Hill
+Clémentine Blue
+Climax Blues
+Clinic Blonde
+Clockwork Orange
+Clorange
+Cobalt
+Cobalt-60
+Cobalt & the Hired Guns
+Cobalt Chapel
+Cobalt Cranes
+Cobra Noir
+Cobra Verde
+Cocoa Blue
+Code Blue
+code blue coma
+Code Red
+Coffin Rot
+Cold Blue Mountain
+Cold Blue Steel
+Coleman Grey
+Colleen Green
+COLOR
+Color Bleed
+COLOR BONES
+Color Bottle|カラーボトル
+Color Cacas
+Color Candy
+Color Crush
+Color Filter|Colour Filter
+Color Green
+Color Humano
+Color It Red
+Color Killer
+Color Kings
+Color Me Psycho
+Color Palette
+Color the Band
+Color Theory
+Color Therapy
+Color Tongue
+Color TV
+Color und Climax
+Colored Moth
+COLORED MUSIC
+Colored Rice Men
+Colored Shadows
+Colors Dead Bleed
+COLORS DEPARTMENT
+Colors of Neverland
+Colors of the Sun
+Colour
+Colour & Shade
+Colour Coding
+Colour Kane
+Colour Me Wednesday
+Colour Moves
+Colour of Bone
+Colour of Spring
+Colour Out of Space
+Colour Revolt
+Colour The Sky
+Colour Trip
+Colour Wheel
+Coloured Balls|Lobby Loyde & The Coloured Balls
+Coloured Stone
+Coloured Tears
+Colours
+Colours in the Street
+Colours of Bubbles
+Colours of One
+Colt Silvers
+Colwell-Winfield Blues Band
+Combination Grey
+Commodore Condello's Salt River Navy Band
+Compound Red
+Conan Gray|Conan Lee Gray|Conan Grey
+Condition Green
+Condition Red
+Conscious Rot
+Consul Crayfish & The Blackouts
+Cool Blue Halo
+Copper
+Copper Age
+Copper & Congress
+Copper Bones
+Copper Crown
+Copper Dinosaur
+Copper Nickel
+Copper Thieves
+Copperhead Blues
+Coral
+Coral Caves
+Coral Egan
+Coral Grief
+Coral Kiwi
+Coral Lee|Coral Lee Farrow
+Coral Moons
+Coral Web
+Corazones Negros
+Corea, Clarke & White
+Corinna Rose
+Cornbread Red
+Cosmic City Blues
+Cosmic Orange
+Cosmic Rust
+Crawling To Black
+Crazy Black Sunday
+CRAZY BLUES
+Crazy Pink Revolvers
+Cream 8|Cream VIII
+Cream Abdul Babar
+Cream Dream
+Cream Flower
+Cries in Blue
+Crimson Arrow
+Crimson Assault
+Crimson Blade
+Crimson Bloom
+Crimson Blue
+Crimson Boy
+Crimson Butchery
+Crimson Caravan
+Crimson Chrysalis
+crimson clover
+Crimson Colt
+Crimson Creatures
+Crimson Creek
+Crimson Crown
+Crimson Dawn
+Crimson Day
+Crimson Devils
+Crimson Dimension
+Crimson Discord
+Crimson Driver
+Crimson Eyed Orchestra
+Crimson Falls
+Crimson Feather
+Crimson Fire
+Crimson Ivy
+Crimson Joy
+Crimson Kill
+Crimson Lotus
+Crimson Mask
+Crimson Massacre
+Crimson Midwinter
+Crimson Moon
+Crimson Mourn
+Crimson Muddle
+Crimson Oak
+Crimson Orchid
+Crimson Pride
+Crimson Roots
+Crimson Sails
+Crimson Shadows|Crimsom Shadows
+Crimson Shiva
+Crimson Sorrow
+Crimson Spectre
+Crimson Stars Eyes
+Crimson Steel
+Crimson Stone
+Crimson Sun
+Crimson Swan
+Crimson Sweet
+Crimson Tears
+Crimson Thorn
+Crimson Throne
+Crimson Thunder
+Crimson Tide
+Crimson Ties
+Crimson Tower|Eternal Abyss
+Crimson Tyde
+Crimson Veil
+Crimson Wind
+Crimson Witch
+Crimsonettes
+Crimsonfire
+Crimsonic
+Cripta Blue
+Crispin Gray
+Croc Noir
+Crotch Rot|CrotchRot
+Crow Black Chicken|The Crow Black Chickens
+Crow Black Dream
+Crow Black Sky
+Cruces Negras
+Cruel Black Dove
+Crushing Yellow Sun
+Crypt Rot
+Crystal Blue
+Crystal Bright & the Silver Hands
+Crystal Soda Cream
+Cubic Greyhound
+Cult Black Venus
+Cult ov Black Blood
+Custom Black
+Custom Blue
+Cutting Jade
+Cutting Pink With Knives
+Cyan|シアン|The Cyan
+Cyan Kicks
+Cyan Revue
+Cygne Noir
+Daantje & The Golden Handwerk
+Daemon Grey
+DAIZY BLUE
+Dalek: The Blackstones
+Dame en noir
+Dammit Goldie|DammitGoldie
+Damn Nero
+Dan Black|Daniel Edward Black
+Dan Ruby
+Dan Weiss
+Dan Whitesides
+Dandy Brown|Steven V. Brown
+Daniel Mustard|Homeless Mustard
+Daniel Noir|Daniel Antonio Noir|Dani Noir
+Daniele Sepe und Rote Jazz Fraktion
+Danny Blue
+Danny Joe Brown
+Darin Gray
+Dario Black
+Dark Blue
+Dark Blue S
+Dark Ocean Colors
+Dark Orange
+Darker Than Black
+Darkness Rose
+Darkyra Black
+Darla and the Blonde
+Darren White|Darren J. White
+Das Blaue Palais
+Dave Bronze|David Bronze|David Eric Bronze
+Dave Graney and the Lurid Yellow Mist
+Dave Graney 'n' the Coral Snakes|Dave Graney With the Coral Snakes|Dave Graney and the Coral Snakes
+Dave Greenslade|David John Greenslade
+Dave Lindholm & White Midnight
+David Arthur Brown
+David Blue|David Cohen|S. David Cohen
+David Brown|D. Brown .
+David Green
+David Greenberger
+David R Black
+David Rose|David Thoreau Rose
+David Shelley & Bluestone
+David Silveria|David Randall Silveria
+David White
+Davide Rossi|David Rossi
+Davy's Grey
+Dawn Golden|Dexter Tortoriello
+Dawn Golden and Rosy Cross
+Daytona White
+De Blanc|Ralph de Blanc
+De Rosa
+De Rossi & Bordini
+Dead Blue Sky
+Dead Red
+Dead Red Sun
+Dead Red Velvet
+Deadyellow
+Deaf, Dumb and Blonde
+Deaf Peach|Eve-Lise Le Gallo
+Deák Bill Blues Band
+Dean Brown
+Dear Blanca
+Dear Rouge
+Deathwhite
+Décembre Noir
+Deep Banana Blackout
+Deep Blue Dream|Wayne Richard Wells
+Deep Down The Blue
+Deep Green Sunset|DGS
+Deep Red
+Deep Sea Peach Tree|Kristof Denis
+Deep Tan
+Deep Valley Blues
+DELIGHT∞BLUE
+Delta Blues Band
+Demonos Jetblack
+Dennis & Dom Blå Apelsinerna|Dennis & de blå apelsinerna|Dennis och Dom Blå Apelsinerna
+Dennis Brown|D. Brown
+Dennis Greenidge
+Der Blaue Reiter
+Der Noir
+Der Rote Milan
+Der schwarze Kanal
+Derec Brown|Derek Brown
+Derec Brown a'r Racaracwyr
+Derrick Green|Derrick Leon Green
+Derrumbado Rojo
+Desert Rose Band|The Desert Rose Band
+Desierto Gris
+Desmond Child & Rouge
+Destruction of a Rose
+Devil Lee Rot
+Devil's Blues Booze
+Dharma Blues Band
+Día Gris
+Diamond Black
+Diamonds Guns Gold
+Días de blues
+Diavolo Rosso
+die!!die!!color!!!
+Die Grüne Welle
+Die Orangen
+Die Rote Erde
+Die Rote Fabrik
+Die Rote Suzuki
+Die Roten Punkte
+Die Schwarze Sonne
+Die schwarzen Schafe|Schwarze Schafe
+Die schwarzen untoten blutgetränkten Waschlappen
+Digital Black
+Dim Gray
+Dim Wit
+Dirtie Blonde
+Dirty Black Summer
+Dirty Blonde
+Dirty Blues Band|The Dirty Blues Band
+Dirty Gold
+Dirty Red Bandanas
+Dirty Rust
+Dirty White Boy
+Dirty White Boyz
+Dixie Peach
+DjBlack CapsulaMusic|BLack eMo|Dj Black Capsula Music
+Dobie Gray|Doobie Gray|Dobie Grey
+Doitsuorange|ドイツオレンジ
+Dolce Blue
+Domination Black
+Donnie White
+Donovan Blanc
+Doogie White|Douglas White
+Doogie White & La Paz
+Dope Purple
+Dora Bleu
+Dorian Gray
+Dorian Green
+Doug Gray
+Doug Jay & The Blue Jays
+Doug Sahm & The Last Real Texas Blues Band
+Douglas Brown
+Downchild Blues Band|Downchild
+Downtown Brown
+Dr. Green
+Dr. Marigold's Prescription
+Dr. Rot
+Draco Rosa|Robert Edward Rosa Suárez|Draco
+Dragon Blue
+Dragon Green
+Dragon Red
+Dragón Rojo
+Drama Noir
+Draped In Black
+Dream in Red
+Dream, Ivory
+Drew Blackard
+Drift Into Black
+Du Blonde
+Duke Gray|Duke GrayFox
+Dumpster Pink
+Duncan Gray|Duncan Grey
+Duo Noir
+Dusk Rose
+Dusty Brown
+Dusty Gray & His Rough Ridin' Ramblers
+Dusty Rose Gang
+Dyed in Grey
+Dying Rose
+Dylan Mondegreen|Børge Sildnes
+Dylan White
+Eagle-Eye Cherry|Eagle-Eye Lanoo Cherry
+Earl Grey
+Earl Greyhound
+Early Black
+Earth Rot
+Earth's Yellow Sun
+East Blues Experience|EBE
+Eau De Rose
+Eau Rouge
+Ebauche Noire
+Ebba Gold
+Ebba Grön|The Haters
+Ebbot Lundberg & The Indigo Children
+Ebony Ark
+Ebony Bones!
+Ebony Pendant
+Ebony Tears
+Ebony Tower
+Echoes of Pink Floyd|Experience Floyd
+Ed Rose
+Eden Rose
+Eden White
+Edgar Winter's White Trash|Edgar Winter White Trash
+Egg Cream
+Ego Plum|Ernesto Guerrero
+EGYPTIAN BLUE
+Eight Orange Orchard
+Eileen Rose
+Eileen Rose & The Holy Wreck
+El Cielo Es Rojo|El Cielo Es Rojo (ECER)
+El Dorado
+El Pan Blanco
+El Perro Negro
+El Rojo
+Electric Blue Experience
+Electric Blues Duo
+Electric Orange
+Electric Red
+Electro in Black
+Elephant Rose
+Elfo Negro
+Eli Rose|Élise Larouche
+Elijah Blue Allman|P. Exeter Blue I|Phillips Exeter Blue I
+Elisabeth White
+Elizabeth Colour Wheel
+Elizabeth Rose|Lyzzie Larosa|babychaos
+Elizabeth Tan|Elizabeth Swan
+Ella Es Tan Cargosa
+Ella Red|Ella Jennings
+Elle Noir
+Ellie Greenwich|Elli Greenwich|Eleanor Louise Greenwich
+Elliot Green
+Emerald
+Emerald City
+Emerald City Council
+Emerald Dream
+Emerald Hymns
+Emerald Lord
+Emerald Mind|Diadema
+Emerald Night
+Emerald Park
+Emerald Portal
+Emerald Rain
+Emerald Rising
+Emerald Rose
+Emerald Sabbath|Emerald Sabath|Emeral Sabbath
+Emerald Sun
+Emily Jane White
+Emily Rose
+Emily Rose Epstein
+Emily White
+Empatee du Weiss
+Emperor of Ice Cream
+Encyclopedia Brown
+End of Green
+English Rose
+Eole Noir
+Erase the Grey
+Eric Blackwood|Eric Pastore-Blackwood|The Maestro
+Eric Redd
+Eric Silverman
+Eric's Bluesband
+Esprit Noir
+Esther Black
+Estuary Blacks
+Eternal Black
+Eternal Gray
+Eternal Noire Doom
+Eternal Red
+Eternal Rot
+Eternal White Trees
+Eva Rose
+Evans Blue
+Evelyn White
+Even in Blackouts
+Ever Cassady Blue Phillips
+Ever green
+Ever Stays Red
+Evergreen
+Evergreen Blues|The Ever-Green Blues
+Evergreen Blueshoes
+Evergreen Refuge
+Every Silver Lining Has a Cloud
+Eve's Plum
+Ex White
+Explode Into Colors
+Exploding White Mice
+Extra Golden
+Extrem Blond
+Exwhite
+Eyes Like Black Stars
+Eyes of Blue
+Eyes of Emerald Green
+Ezza Rose
+Faber Whitehouse
+Fabled Black Rider
+Facade Burned Black
+Fade Into Color
+Fade to Black
+Fade to Grey
+Fading Colours|Fading Colors
+Fågel Blå
+Fago.Sepia
+Faine Jade
+Faith Brown|Eunice Irene Carroll
+Fake Tan
+Fall in Green
+Fall of the Grey-Winged One
+Falling Red
+Fallow Gold
+Fan Tan
+Fantasma Negra
+Farben/Schwarz
+Fat White Family
+Father Moo & The Black Sheep
+Fausto Rossi
+Fear of Blue
+Fear The Pink Mist
+feathers-blue
+Fell on Black Days
+Fenice Nera|Fearbringer|Luca Grandinetti
+Fergus Brown
+Filigree Silver God
+Film Noir
+Films of Colour
+Findlay Brown|Findley Brown|Findlay Ron Brown
+Fire Rocket Red
+Fire Rose
+Fire! Santa Rosa, Fire!
+Fireapple Red|Fire Apple Red
+First Class Blues Band
+Fiume Nero
+Flashlight Brown
+FLAT BLACK
+FLEUR ROUGE
+Fleuves Noirs
+Flo V. Schwarz|Florian Schwarz
+Floating Black Prism
+Flood of Red
+Florange
+Florence Black
+Flores Negras
+Florian Grey
+Florian Rossi
+Floyd Red Crow Westerman|Floyd Westerman
+Fly Golden Eagle
+Flying Color
+Flynn Teal
+Flyying Colours|Flying Colours
+Follow the White Line
+Follow The White Rabbit
+Fool's Gold|Fool's Good
+Forest Green
+Forest of Grey
+Forêt Noir
+Forever Amber
+Forever Blond
+Forever Emerald
+Forever Grey
+Forged in Black|Merciless Fail
+Forks of Ivory
+Forrester Grey
+Fortress Black
+Foudre Noire
+Foyer Red
+Framing the Red
+Frank & The Gold Searchers
+Frank Black and the Catholics|Franck Black & the Catholics
+Frank Blackfire|Frank Gosdzik
+Frank De Rosa
+Frankie Rose
+Frankie Rose and the Outs
+Franklin's Mint
+Frank's White Canvas
+Frantic Amber
+Frantic Orange
+Fred Negro|Phred Kneegrow|Me!
+Freddie White
+Free Aqua Butterfly
+Frenchie's Blues Destroyers
+Frequence Noir
+Fresh Blueberry Pancake
+Fresh Color|Frische Farbe
+Freya Fleur Noire
+FROM ZERO COLOR.
+Frosty Green|Frosty
+Frozen Orange
+Fuchsia
+Full Blown Cherry
+Full Blown Rose
+Full Color
+Full White Drag
+Fumaça Preta
+FUTURISTIC BLACK DOLLS
+Gaia Rose
+Gail Greenwood
+Gallina Negra
+Gandalf the Grey
+Gareth S. Brown
+Gary Busey Amber Alert
+Gary Gold
+Gary Gray
+Gary Green|Garry Green|Gary William Green
+Gata Negra
+Gate of the Silver Star
+Gaz Blackburn
+Gen Rosso
+Gen Verde
+Gena Rose Bruce
+Gene Black|Walter Eugene Bloch
+Gene Deer & The Blues Band
+Gene La Marr & His Blue Flames|Gene La Marr & The Blue Flames|Gene Lamarr and His Blue Flames
+Gene Vincent & His Blue Caps|Gene Vincent & the Blue Caps
+Gentlemen Bleu
+Geoff Whitehorn|Geoffrey Charles Whitehorn
+George Baicea Electric Blues Band
+George Green|George Michael Green
+Gérard Blanc|Gérard Christian Daniel Abel Blanc
+Geronimo Black
+Ghost Town Blues Band
+G.I. Orange
+Giallo
+Giant Peach
+Giants Dwarfs and Black Holes
+GIRASOL BLUES
+Girly and The Blue Caps
+Giuliano Palma and the Bluebeaters|Blue Beaters
+"GLASSTIQUE" BLUE
+Glitter Rose
+Glittering Blackness, Fall
+Go For Gold
+Go Graal Blues Band
+go green
+God in a Black Suit
+God's Green Apples
+Godzik Pink
+Godzilla Black
+Gold
+Gold and Silver
+Gold & Youth
+Gold Bars
+Gold-Bears|The Gold Bears
+Gold Cage
+Gold Celeste
+Gold Chains & Sue Cie
+Gold Class
+Gold Connections
+Gold Digger
+Gold Dime
+Gold Dust
+Gold Five
+Gold, Frankincense & Disk Drive|G.F.D.D.
+Gold, Frankincense, & Myrrh
+Gold Key
+Gold Kids
+Gold Lake
+Gold Leaves
+Gold Light
+Gold Motel
+Gold Necklace
+GOLD ROCKS
+Gold Route
+Gold Spectacles
+Gold Spire
+Gold Star
+Gold Vine
+Goldblade|Gold Blade
+Golden
+Golden Age
+Golden Age of Ballooning
+Golden Age of Porn
+Golden Animals
+Golden Apes
+Golden Ashes
+Golden Avant-Garde
+Golden Avatar
+Golden Axe|Goldenaxe
+Golden Bats
+Golden Bear
+Golden Blood
+Golden Bloom
+Golden Bomber|ゴールデンボンバー
+Golden Bug|Antoine Harispuru
+Golden Bullet
+Golden Cats
+Golden Caves
+Golden Cities
+Golden City
+Golden Core
+Golden Cup
+Golden Curls
+Golden Dawn
+Golden Dawn Arkestra
+Golden Daze
+Golden Drag
+Golden Edge
+Golden Fang
+Golden Gardens
+Golden Gasoline
+Golden Girls
+Golden Glow
+Golden Goose
+Golden Gram|Graham Lebron|Gram Lebron
+Golden Grapes
+Golden Grrrls
+Golden Half|ゴールデン・ハーフ
+Golden Halos
+Golden Hours
+Golden Hymns Sing 'Hurrah'
+Golden Lake Diner
+Golden Life
+Golden Lifestyle Band
+Golden Light
+Golden Nugget
+Golden Pelicans
+Golden Pig Electric Blues Band
+Golden Record
+Golden Resurrection
+Golden Retrieval
+Golden Rough
+Golden Rules
+Golden Seams
+Golden Shoulders
+Golden Shower
+Golden Silvers
+Golden Smog
+Golden Starlet|The Golden Starlets
+Golden State
+Golden Sunbird
+Golden Syrup Lovers
+Golden Tanks
+Golden Tombs
+Golden Torso
+Golden Triangle
+Golden Turtle
+Golden Violence
+Golden Void
+Golden Wave
+Golden Youth
+Goldenhorse|Golden Horse
+Goldfrapp|ColdFrapp|Goldfrap
+Goldheart Assembly
+Goldie
+Goldie & the Gingerbreads
+Goldie Lookin Chain|GLC|Goldie Looking Chain
+Goldrush
+Goldspot
+Good Color
+Good Night Gold Dust
+Goodbye Blue Monday
+goodnight lavender
+Gossamer Blue
+Gould, Brown & Black
+Grace Blue
+Graham Brown Band
+Gran Noir
+Grand Blanc
+Grand Bouc Noir
+Grand Media Blackout
+Grande Mahogany
+Grass Is Green
+Grasshopper & The Golden Crickets
+Grau
+Gray Arbor
+Gray Before My Eyes|Grey Before My Eyes
+Gray Lines of Perfection
+Gray Matter
+Gray Montgomery
+Gray Souvenirs
+Gray State
+Gray Young
+Great Black Swamp
+Great Grey
+Great White Death
+Greedy Black Hole
+Green|גרין
+Green Abyss
+Green Aisles
+Green Altar
+Green & Wood
+Green Apple Quick Step|Green Apple Quickstep
+Green Arbor
+Green Arrows
+Green Asylum
+Green Autumn
+Green/Blue
+Green Bullfrog
+Green Corn Revival
+Green Cortinas
+Green Death
+Green Desert Tree
+Green Desert Water
+Green Devil's Tentacles
+Green Diesel
+Green Division
+Green Dollar Colour|Green Dollar Color
+Green Dome
+Green Dragon
+Green Dream
+Green Druid
+Green Elephant
+Green Express
+Green Eyed Monster
+Green Frog Feet|Green.Frog.Feet
+Green Gardens
+GREEN GIANT
+Green Go
+Green Goblins
+Green Grey
+Green Head Man|Greenhead Man
+Green Hill
+Green Hill Massacre
+Green Hog Band
+Green Hornet
+Green Inferno
+Green Installations On Earth
+Green Jag
+Green Key Punk Dreams
+Green King
+Green Leaf Rustlers
+Green lights
+Green Lizard
+Green Machine
+Green Magnet School
+Green Mantis
+Green Menagerie
+Green Meteor
+Green Milk From the Planet Orange|GMFTPO
+Green Mist
+Green Monster
+Green Noël
+Green Novice
+Green Onions
+Green Oracle
+Green Orbit
+Green Park
+Green Penumbra
+Green Peppers
+Green Pitch
+Green Prophet
+Green Rage
+Green Rays
+Green Ripper
+Green River Ordinance
+Green Romance Orchestra
+Green Room Rockers
+Green Seagull
+Green Shepherd
+Green Skies Are Blue
+Green Sleeves
+Green Spectra
+Green Star
+Green Territory
+Green Ties
+Green Vaughan
+Green Vinyl Dream
+Green Was Greener
+Green Yeti
+Greenacre
+Greenbeard
+Greenbelt Collective
+greenbluegrey
+Greenbrier Lane
+Greene
+Greene Lake
+Greenfield & Cook
+Greenfly
+Greenfog
+Greengo
+Greengoat
+Greenhorn
+Greenhouse
+Greenhouse AC
+Greenhouse Effect
+Greening
+Greenjolly|Grin Dzholi|Grindzholi
+Greenland Whalefishers
+Greenleaf
+GREENMACHiNE
+Green.Means.Love
+Greenness
+GReeNOX
+GreenRidge
+Greenrose Faire
+Greens on Toast
+GREEN'S ROOM
+Greenseeker
+GreenShape|Green Shape
+Greenship
+Greenskeepers|Greenkeepers|Greens Keepers
+Greenslade
+Greenwall
+Greenwater
+Greenwheel|Soma Holiday
+Greenwich Cavern
+Greenwitch
+Greg Brown|Gregory Dane Brown|Gregory Paul Brown
+Greg Golden Band
+Gregory Gray|Gregory Grey|Paul Lerwill
+Grey
+Grey Area|Greyarea
+Grey Attack
+Grey Aura
+Grey Brain
+Grey Czar
+Grey Daturas
+Grey Daze
+Grey Does Matter
+Grey Eye Glances|Sojourn
+Grey Fiction
+Grey Gallows
+Grey Giant
+Grey Goose
+Grey Harbor
+Grey Heaven Fall
+Grey Host
+Grey Lady Down
+Grey Lands
+Grey Light District
+Grey Mantis
+Grey Matter
+Grey November
+Grey Phosphor
+Grey Places
+Grey Ridge
+Grey Room
+Grey Skies
+Grey Skies Ahead
+Grey Skies Fallen|Eve of Mourning
+Grey Stag
+Grey Storia
+Grey Sun
+Grey Waters
+Grey Watson
+Grey Widow
+Grey Wolf
+Greyhaven
+Greyhound
+Greyhound Soul
+Greyhoundz
+Grief of Emerald
+Grinder Blues
+Gris
+Gris-de-Lin
+Gris-Gris
+Gris Regard
+Grön Kaviar
+Grooving in Green
+Ground Nero|Ground ᴎero
+Grün|Greenland
+Guadalupe Plata
+Guerilla Noir
+Gunmetal Grey
+Günther Gold|Günther J. Gold|G. J. Gold
+Gus Black|Anthony Joseph Penaloza|Gus
+Guy Blackman|This Side Of Bearable
+Gypsy Rose
+Gypsys of the Golden Sun
+H Is Orange
+Hail Spirit Noir
+Hair Color Anomaly
+Handy Black
+Hank Blackman & The Killers
+Hans Theessink & Blue Groove
+Hanz Bronze
+Hapshash and the Coloured Coat|Hapsash & The Coloured Coat
+Harald Weisse
+Hardwood Cherry
+Haricot Vert
+Harlequin Gold
+Harold Melvin & The Blue Notes|Harold Melvin & The Bluenotes|Harald Melvin & The Bluenotes
+Harp Mitch & The Bluescasters
+Harsh Blue
+Hart Rouge
+Hartley C. White
+Haruomi Hosono and The Yellow Magic Band|細野晴臣＆イエロー・マジック・バンド
+Harvey Green
+Havana Black|Havanna Black|Havana Blacks
+Have Blue
+Hazel
+Hazel Bloom|David Carlin
+Hazel Elder|toxic sludge princess|Thursday Decibel
+Hazel English|Eleisha Caripis
+Hazy Sour Cherry
+Heart Of Gold
+Heart of Gold Band|The Ghosts
+Heart to Gold
+Hearts of Black Science
+Heath Green
+Heather Black
+Heaven Grey
+Heavy Blues Chevy
+Heavy Cream
+Heavy Whipped Cream
+Helado Negro|Roberto Carlos Lange
+Helado Negro and the Smile Band
+Helen White
+Henkka Blacksmith|Henkka T. Blacksmith
+Henri Green
+Henry Blacker
+Her Golden Whip
+Herbe Rouge
+Hermitage Green
+Heroes Wear Red
+Heroin Black
+He's Turning Blue
+Hey Violet|Cherri Bomb
+Hi Ho Silver, Away!
+Hi Ho Silver Oh
+Hi Red Center
+Hielo Negro
+Hillfolk Noir
+Hills Like White Lions
+His Electro Blue Voice
+Hiss Golden Messenger
+Hit La Rosa
+Hobo Blues Band|HBB
+Hoist The Colours
+Hollis Brown
+Hollowblue
+Hollywood Black
+Holy+Gold
+Holy Golden
+Holy Orange
+Holy White Hounds
+HOMME BLEU
+Honey White
+Honeymoon in Green
+Hoopla Blue
+Horace Green
+Horace Greene
+Horrid Red
+Horror on Black Hills
+Hot Magenta
+HOT PEACH
+Hot Pink Hangover
+Hot White Noon
+House of Amber
+Howe Gelb|Howe Home
+Huck Blues|Sebastian Kiefer
+Hue Blanc's Joyless Ones
+Hysteric Blue
+I Dream In Evergreen
+I SEE ORANGE
+Ian Green
+Icaro Azul
+Ice Blue
+Ice Cream Boy
+Ice Cream Children
+Icon & the Black Roses|Blue Obsession
+Idaho Green
+Il fedelissimo bracco branco
+Il Rumore Bianco
+ill peach
+Illusions of an Orange
+Imperial Black Unit
+Imperial Jade
+In Blackest Velvet
+In Blue
+In Crimson Colours
+In Golden Tears
+In Grey
+In Red Moon
+In Search of a Rose
+In the Grey
+In the Red
+in violet
+InBlue
+Indian Red
+Indica Blues
+Indigo|Индиго|[i]ndigo
+Indigo Birds
+Indigo Bunting
+Indigo Child
+Indigo Clouds
+Indigo Daydream
+Indigo De Souza
+Indigo Falls
+Indigo Joseph
+Indigo Kidd
+indigo la End
+Indigo League
+Indigo Moss
+Indigo Plateau
+Indigo Raven
+Indigo Rocks
+Indigo Sparke
+Indigo Wild
+Infinity Forms of Yellow Remember
+Inkblack
+Inside Scarlet
+Integra Pink
+Internal Rot
+Interstate Blues
+Into the Red
+Ira Black
+Iris of the Black Sun
+Iskaa & The Red Cars
+Ivory
+Ivory Black
+Ivory Drive
+Ivory Hours
+Ivory Knight
+Ivory Library
+Ivory Moon
+Ivory Night
+Ivory Primarch
+Ivory Tower|Ivory Towers
+Ivory Tusk
+Ivory Wave
+Ivory Wire
+Ivory Woods
+Ivy Gold
+Ivy Green
+Izzy and the Black Trees
+J. R. Blackmore|Jürgen Richard Blackmore|Jürgen Blackmore
+j/rose innocence сircuits
+Jack Gray
+Jack Green
+Jack Rose
+Jack Ruby
+Jack Russell's Great White
+Jack White and The Bricks
+Jackey Yoshikawa and his Blue Comets|ジャッキー吉川とブルー・コメッツ
+Jackie Blue
+Jackie Greene
+Jacob Golden
+Jade
+Jade Arcade
+Jade B. Cyrus
+Jade Bird
+Jade Emperor
+JADE FOREST COMPANY
+Jade Hairpins
+Jade Jackson
+Jade LeMac
+Jade Like The Stone|Jade Danielle Williams
+Jade McNelis
+Jade not Jane
+Jade Puget|Jade Errol Puget
+Jade The Moon
+Jade The Nightmare
+Jade TV
+Jade Warrior
+Jade Weapon
+Jaded Black
+Jaime Brown Cabrera
+Jake Calypso and His Red Rod
+James Black
+James Brown|Jim Jam|J. Brown
+James Green
+James Montgomery Blues Band
+James Ray & The Black Hearted Riders
+James White
+James White and the Blacks
+James Williamson and the Pink Hearts
+Jan Dukes de Grey
+Jan Rot
+Jane Rose and The Deadend Boys
+Janet Weiss|Janet Lee Weiss
+Jason Black|Jason William Black
+Jason Paul Brown|J|J.Brown
+Jason Payne & The Black Leather Riders
+Jaune Dark
+Jaune Toujours
+Jay Black|Jay Blatt|David Black
+Jay Brown|Jay W. Brown|J.W. Brown
+J.D. Blackfoot|Benjamin Franklin Van Dervort|J. D. Blackfoot
+Jeanne Black
+Jed Whitey
+Jeff Austin Black
+Jeff Black|Jeffrey Thomas Black|Geoff Blackwell
+Jeff Green
+Jeff Green Project
+Jeff Zwart Project
+Jeremiah Green|Jeremiah Martyn Green
+Jeremy Allen White
+Jersey Grey
+Jerusalem the Black
+Jess Green's Bright Sparks
+Jesse Green
+Jessy Greene|Jesse Greene
+Jet Black|Brian John Duffy
+Jet Black Alley Cat
+Jet Black Combo
+Jet Black Crayon
+Jet Black Diamonds
+Jet Black Factory
+Jet Black Joe
+Jet Black Romance
+Jet Black Sea
+Jet Black Stare
+Jet Black Sunrise
+Jet Red
+JetBlack
+Jettblack
+Jhett Black
+Jillian Rossi
+Jim Bianco
+Jim Black
+Jim Gold
+Jim Noir|Alan Peter Roberts
+Jim White|J. White|Michael Davis Pratt
+Jim Whitely|Jim Whiteley|James Whitley
+Jimmy Carl Black
+Jimmy Carter and Dallas County Green
+Jinetes Negros
+JJ Grey & Mofro|Mofro|JJ Grey & Moffro
+JJ Whitefield|Jan Whitefield
+Jo Rose
+Jocelyn Brown|Jocelyn Borwn|Joselyn Brown
+Joe Brown and the Bruvvers
+Joe Volume & Los Vincent Black Shadows
+Joey Gee And The Bluetones
+Joey Green
+John-Allison Weiss|Allison Weiss|John-Allison Amling Witham Weiss
+John Brown Battery
+John Brown Trio
+John Cafferty & the Beaver Brown Band|Beaver Brown|John Cafferty & the Beaver Bro
+John Clifford White
+John Garcia and the Band of Gold
+John Gold
+John Moreland & The Black Gold Band
+John Noir Smith
+John Paul White
+Johnny Duncan & His Bluegrass Boys|Johnny Duncan and The Bluegrass Boys
+Johnny Flynn & The Sussex Wit
+John's Black Dirt
+Jokeblue
+Jon Lord Blues Project
+Jonah Blacksmith
+Jonathan Blues Band
+Jonathan Silver|John Silver
+Jonny Nero Action Hero
+Jools Holland & His Rhythm & Blues Orchestra|The Rhythm & Blues Orchestra|Jools Holland, his Rhythm & Bl
+Josh Brown
+Josh Silver
+Joy Lynn White|Joy White
+Juan Gris
+Juke Blue
+Jul Big Green
+Jule Brown
+Julia Brown
+Juliette Jade
+Julio de la Rosa|De La Rosa
+June Turns Black|JTB
+Junipher Greene
+Jupiter Blue
+Jurassic Jade
+Jürg Grau
+Just Mustard
+Just Went Black
+Justina Lee Brown
+Kabukichou Fuyajouteki Gakudan Rose|歌舞伎町不夜城的楽団 ロゼ
+Kaf RouGe
+Kandinsky Noir
+Kane Brown|Kane Allen Brown
+Karcer Grey
+Karen Black
+Karl Blau
+Karl Golden
+Karl Green|Karl Anthony Green
+Karmablue
+Karo Nero
+Karol Schwarz All Stars
+Kasper Rosa
+Kathe Green
+Kathryn Rose
+Katie White|Katie Rebecca White
+Katy Rose|Kathryn Rosemary Bullard
+Kawasemiki Sougakudan 【JADE】
+Kay Brown
+Kelly Gray|Kelly McClaflin Gray
+Ken Brown
+Kennedy Rose
+Kenny and Moe (The Blues Boys)
+Kenny White
+Kent Steedman and The Tubular Greens
+Kentucky Green
+Kerria Noir
+Kerrs Pink
+Kerry Brown
+Kess Rouge
+Kettleblack
+Kevin Tihista's Red Terror
+Kevin White|Kevin Edward Brewster White
+Key to the Mint
+Khaki Cuffs
+Khaki Department
+Kid Congo & The Pink Monkey Birds|KID KONGO AND THE PINK MONKEY BIRDS
+Kidney Black
+Kieran White
+Kim Gray
+Kim Salmon|Kim Leith Salmon
+Kim Salmon and STM
+Kim Salmon & The Business
+Kim Salmon and the Surrealists
+Kind of Blue
+King Black Acid|King Black Acid and The Womb Star Orchestra
+King Brown
+King Grey
+King Moon and the Purple Tongues
+King Orange
+King Pink
+Kip Blackshire
+Kiss the Anus of a Black Cat|Kiss the Anus of the Black Cat|Kattengat
+Kissin' Black
+Kissing the Pink|KTP
+Klaus Weiss Orchestra
+Kletka Red
+Klockwerk Orange
+KLT by WHITEMAN
+Knelt Rote
+Knives and Greenwater
+Kollektiv Rote Rübe
+KOZMIC BLUE
+Kozmic Blues Band|The Kozmic Blues Band
+Krazy Red
+Kristi Rose
+Kyoto Blue
+La Belle Bleue
+La Berniblue
+La Blanche
+L.A. Blues Authority
+La Broma Negra
+La Bronze
+La Casa Azul
+la dame blanche
+La Explosión De Los Gatos Negros
+La Famiglia Rossi
+La Guachaca Blues Band
+La Habitación Roja
+La Horsa Bianca
+La Mancha Negra
+La Oveja Negra
+La Perra Blanco
+La Peste Negra
+La Plata
+La Rosa Tatuata
+La Rural Blues Band
+La Tulipe Noire
+La Vie En Rose|ラヴィアンローズ
+Lack O' Blanco
+Lagarto Amarillo
+Lagger Blues Machine
+Lagrima Negra
+Lagrimas Negras
+Lair of the White Worm
+Lamont Cranston Blues Band
+Larme Blanche
+Larry & the Blue Notes
+Larry Weiss|Laurence D. Weiss
+Last Vision Black
+Last Wish of the Silverfish
+Laura Gray|Laura Glover
+Laura Silverstone
+Lavender|Felix Hervey
+Lavender Blush
+Lavender Diamond
+Lavender Hex
+Lavender Hill Mob
+Lavender House
+Lavender Menace|Lavendar Menace
+Lavender Scared
+Lavender Town Syndrome.
+Lazarus Blackstar
+Lazy Grey
+Le Charmant Rouge
+Le Chat Noir
+Le Singe Blanc
+Le Vélo Vert
+Lead Coloured River|LCR|Led Coloured River
+Leather Rose
+Leaving Rouge
+Lee Greenwood|Melvin Lee Greenwood
+Lee Rocker & Big Blue|Lee Rocker's Big Blue
+Left Hand Black
+Left On Red
+Leftover Salmon|Cracker and Leftover Salmon
+Len Brown Society
+L'Enfance Rouge
+Leningrad Blues Machine
+Leroy T. Brown
+Les Black Carnations|The "Original" Beatitudes
+Les Blousons noirs
+Les Brown Jr.|Lester Raymond Brown Jr.
+Les Calottes Rouges
+Les Chats Noirs
+Les Chaussettes Noires
+Les Conards à l'orange
+Les Gold
+Les Gray
+Les Gueules Noires
+Les Habits Jaunes|Les Marvel's
+Les Meubles Oranges
+Les Silvers d'argent
+Les Tétines Noires|LTNO
+Letchen Grey
+Lethal Yellow
+Letty Whiterock Joint Project "First Snow"|レティ・ホワイトロック合同企画"初雪"音楽部門
+Liam Whitehouse
+Liesegang / White
+Life Stained Red
+Light Black
+Lights for Nero
+Lil' Band o' Gold
+Lil' Boys Blue
+Lil' Rose
+Lil Twiggy and the Green Aardvark Mafia
+Lila Blanca
+Lila Blue
+Lila Rose|ANIIML
+Lilac
+Lilac Angels
+Lilac Bells
+Lilac Boy
+Lilac Heart
+Lilac Kings
+Lilac Queen
+Lilac Roadkill
+Lillet Blanc
+Lilly E. Gray
+Lilly Rouge
+Lilygreen & Maguire
+Limao Rosa
+Linda Rosa
+Lip Cream
+Lipstick Cherry
+Liquid Amber
+Liquid Blue
+Liquid Grey
+Liquid Red
+Liquid Scarlet
+Liste Noire
+Lit silver
+Litmus Green
+Little Black Dress
+Little Blue
+Little Blue Crunchy Things
+Little Bob Blues Bastards
+Little Boy Blue & The Blue Boys
+Little Girl Blues
+Little Green Cars
+Little Green Fairy
+Little Pink
+Little Red
+Little Red Riding Hood
+Little Red Schoolhouse
+Little Silver
+Little Yellow Box
+Little Yellow Dog
+Livin' Blues|Living Blues
+Livin' Blues Xperience
+Lizzie Grey|Stephen Michael Perry|Leze Grey
+Local Color Movement
+L'Oeuvre Au Noir
+Logan Greene|Logan Greene Electric
+Logan Whitehurst
+Logan Whitehurst & the Junior Science Club|Logan Whitehurst & the Jr. Science Club
+Lohues & the Louisiana Blues Club|Lohues & the Louisiana BluesClub
+Lola Violet|LO LA
+London Blackmarket
+London Rose|Jessica Patterson
+Lonesome_Blue
+Long Black Jackets
+Long John & The Killer Blues Collective
+Long John and The Silvermen
+Look Blue Go Purple
+Lord Black Death
+Lord John White
+Lord Rot
+Lords of Black
+Lords of the Crimson Alliance
+Loren Gray|Loren Gray Beech
+Los Blues
+Los Diablos Negros
+Los Gatos Negros
+Los Golden Zombies
+Los Pantalones Azules
+Los Pies Negros
+Los Red Caps
+Los Red Juniors|Los Red Junior
+Losing Scarlet
+Lost In Colour
+Lost in Grey
+Lost in the Gray Days
+Lota Red
+Lotti Golden
+Loup Noir
+Love Is Red
+Love Like Ruby
+[Low Budget] Blues Band
+Low Red Moon
+Luc Blackstone
+Lucerin Blue
+Lucy Brown
+Lucy in Blue
+Lucy Peach
+Ludella Black|Sarah J. Crouch
+Lukas Rossi
+Luke White
+Luminous Orange|Luminousorange
+Luna Negra
+Luna Rosa
+Luna Rossa
+Lune Rouge
+L'uomo Nero
+Lyndon Blue
+Mac Blackout
+Mac Blackout Band
+Mack Stevens and The Red Light Boys
+Macy Gray|Marcy Gray|Macy Grey
+Mad Orange Fireworks
+Madder Rose
+Madnes Blues
+Mady Gula BLUE HEAVEN
+Magenta Harvest
+Magenta Skycode
+Maggie Brown
+Maggie Rose|Margaret Rose Durante
+Magia Nera
+Magic Hour Blues
+Magic Red
+Magic Red and the Voodoo Tribe
+Magick Blues Band
+Magnetic Black
+Magnétique Bleu|Magneitique Bleu
+Mahogany
+Mahogany Brain
+Mahogany Fire Surround
+Mahogany Frog|Mohogany Frog
+Mahogany Hand Glider
+Maike Rosa Vogel
+Majesty of the Crimson Moon
+Malaise Rouge
+Mama Blues Project
+Mammoth Indigo
+Mammoth Salmon
+Man in Gray
+Mandrágora Negra
+Manière Noire
+Maninblack
+Marbre Noir
+Marc Ford & The Neptune Blues Club|Marc Ford & The Neptunes Blues Club
+Marc Grau
+Marcus Rose
+Mari & Red Stripes Sugi|杉真理&レッド・ストライプス
+Maria Blues
+María Rosa Yorio
+MARIA'N † ROSA
+Marigold
+Marigold King
+Marisa Anderson & Jim White
+Mark White
+Marko Greyhound|Marko Krstevski
+Marlin Greene
+Maroon|Xmaroonx
+Marrano Rosa
+Mars Red Sky
+Martfeld Blues Band
+Martin Philippi Blues Band
+Mary and the Black Lamb
+Mary Black
+Mary Rose
+Mary Weiss
+Mass of Black
+Massa Nera
+Materia Gris
+Matt Brown
+Matt C. White
+Matt Gray
+Matt White
+Matte Black
+Matte Black Wolves
+Matthew E. White
+Maurice Brown|Maurice "Mobetta" Brown
+Maurice White|M. White
+Mauve
+Max Green|Maxwell Scott Green
+Maxine Green
+Mazarine Blue
+McFadden & Whitehead|Mc Fadden And Whitehead
+Me Enveneno de Azules
+Mean Green
+Mean Mr Mustard|Mean Mr.Mustard
+Mean Red Spiders
+Mean Reds|The Mean Reds
+Medical Trance Peach
+Meet George Brown
+Mellon Yellow|MellonYellow
+Mellow Yellow
+Melting Point of Bronze
+Melting Rot
+Melting Rust Opera
+Memory Color
+Memphis Blue
+Mercury Rust
+Mesa Verde
+Methyl Orange
+Micah Dailey-White
+Michael Brown|Michael Martin Brown
+Michael Head & The Red Elastic Band
+Michael Hill's Blues Mob|Micahel Hill's Blues Mob
+Michael Schwarz
+Mick Brown
+Mick Greenwood
+Mick Martin & The Blues Rockers
+Mick Ralphs Blues Band
+Micky Green
+Mid-State Orange
+Middlemist Red
+MidKnight Rose|Midnight Rose
+Mighty Joe Plum
+Mighty Purple
+Mikal Blue|Michael Blue
+Mike Finesilver
+Mikelangelo & The Black Sea Gentlemen
+(Mikes) Mijal & White
+Mild Orange
+Milo Greene
+Mindy White
+Minority Blues Band
+Mint|Mint (B)
+Mint 400
+Mint 6 Ten
+Mint Condition
+Mint Field
+Mint Green
+Mint Green Planet
+Mint Julep
+Mint Mind
+Mint Sleepin'|ミントスリーピン
+Mint Tattoo
+Minus Green
+Mirah with the Black Cat Orchestra|Mirah & The Black Cat Orchestra
+Mirror Black
+Mirror Gold
+Miss Alex White & The Red Orchestra
+Miss Black America
+Miss Red Flowers
+Miss Redhead
+Mission in Black
+Mist of Rouge
+Mister Salmon|Mr Salmon
+Misty Blue
+Misty Grey
+Mo Blanc
+Mo Solid Gold
+Mock Orange
+Modern Color
+modern grey|モダン・グレイ
+Mojo Blues
+Momotaro Pink|貧゚苦巣|Original PINKS
+Monaco Blues Band|Monaco Bluesband
+Monico Blonde
+Monochromatic Black
+Montagne Rouge
+Montanablue
+Moon and Azure Shadow
+Morgan Rose|Morgan Jay Rose
+Morly Grey
+Mort Rose|Les Mort Rose
+Morty Black|Morten Skaget
+Mother Black Cap
+Mother Tucker's Yellow Duck
+Moulin Rouge
+Mr Blonde
+Mr. Greengenes
+Mr. Orange Undercover
+Mr White
+Mr. White Noise
+Mrs. Green
+MSWHITE
+Mt. Amber
+Multi Colored Vox
+Mungo Jerry Bluesband
+Murdering Tripping Blues
+Murky Red
+MUSTARD
+Mustard City Rockers
+Mustard Gas and Roses|MGR
+Mustard Mitt
+Mustard Plug|Muster Plug
+Muted Color
+Mutz and the Blackeyed Banditz
+Muzzlewhite
+My Blue Hope
+My Blue Van
+My Gold Mask
+My Granny's Red Flag Division|Краснознамённая дивизия имени моей бабушки|Red Banner Division Named After My Grandmother
+My Great Blue Cadillac
+My Indigo
+My Life in Black and White
+My Little White Rabbit
+My Own Black Eye
+My Project: Blue
+My Red Cell
+My Scarlet Life
+Mykki Blanco|Michael David Quattlebaum Jr.
+Mystery Blue
+Mysticism Black
+Nachi + Black Tanz
+Naja Rosa|Naja Rosa Koppel
+Naked blue star
+Naked Brown
+Nalyssa Green
+Narc Out the Reds
+Nasty Cherry
+Nate Greenslit|Nathan Paul Greenslit
+Nathan Gray
+Nathan Gray Collective
+Native Black
+Native in Black
+Nato Coles & The Blue Diamond Band
+Navy Effect
+Navy Gangs
+navy june
+Navy ne obećava
+navyblue
+Neal Black & The Healers
+Ned Greenough
+Negra Calavera
+Negro
+Negro Bode Terrorista
+Negro Galacticus
+Negro Leo
+Negro Terror
+Negros Vivos
+Neil Greenhaw
+Nemy Rose
+Neo Noir
+Neo Noire
+Neon Blonde
+Neon Rose|Ian Rose
+Nera
+Nerissa Schwarz
+NERO
+Nero and the Gladiators|The Gladiators
+Nero Burns
+Nero di Marte
+Nero Hikari
+Nero Moderno
+Nero or the Fall of Rome
+Neu Rot
+Nevada Color
+Neverending White Lights|Never Ending White Lights
+Nevergreen
+New Black
+New Blues Underground
+New Heavenly Blue
+New Rose
+Nicholas Greenwood|Sean Nicholas
+Nick Blacka
+Nick Grey
+Nick Grey & The Random Orchestra
+Night's Bright Colors|Jason Smith
+Nikky Blonde
+Nine Black Alps
+Ninth Moon Black
+NO blues
+No Gang Colors
+No Gold
+No-Neck Blues Band|The No-Neck Blues Band|NNCK
+No Silver Bullet
+No Sugar, No Cream
+No Violet
+No White Flag
+Nocturne Blue
+Noël and the Red Wedge
+Noir
+Noir Boy George
+Noir Fleurir
+Noir for Rachel
+Noir Mécanique
+Noir Pale
+Noir Reva
+Noir Silence
+Noire
+Noite Cinza
+Nokturne Rose
+None More Black
+NonSectionBlue -Murui Ao-|NonSectionBlue -無類青-
+Noodle Peach
+Noose Rot
+Northern Gold
+Not Enough Gold
+Nota Roja
+nothing color
+Nothing Painted Blue
+Nothing Stays Gold
+Notodden Blues Band|Notodden Blues Band & Torild Sivertsen
+Nubian Rose
+Nuha Ruby Ra
+Nuit Noire
+Nylon Pink
+O' God The White Whale
+Obscured By Pink
+Ocean Red
+ochre
+Ochre Room
+Octane Blue
+October Burns Black
+October Noir
+Ode in Black
+Of Blackest Oceans
+Of Colours
+Of Ivory and Horn
+Off White Lies
+Ofo The Black Company
+Oh, Rose
+Ojo Negro
+Ojo Rojo
+Old Abram Brown
+Old Black
+Old Gray
+Old Red Skin
+Old Rust
+Old Silver Key
+Old Yellow Jack
+Oli Brown|Oliver Ward Brown
+Olive
+Olive Drab
+Olive Mess
+OLIVE SUNDAY
+Olive Tiger
+Oliver White Group
+Oliver Whitehouse
+Olivia White
+Ollie Gray
+Once Blue
+One Horse Blue
+Optical Blue
+Orange
+Orange 8
+Orange 9mm
+Orange and Lemons
+Orange Bicycle|The Orange Bicycle
+Orange Black
+Orange Blossom Jam
+Orange Blossom Trail
+Orange But Green
+Orange Cake Mix
+Orange Can
+Orange Claw Hammer
+Orange Clocks
+Orange Club
+Orange Costanza
+Orange Deluxe
+Orange Glass
+Orange Gold Red
+Orange Hat
+Orange House
+Orange Island
+ORANGE JAM
+Orange Mammoth
+Orange Ocean|橘子海
+Orange Outlaw
+Orange Peel
+Orange Power
+Orange Shading Starlight
+Orange Skyline
+Orange Spiny Crab|オレンジスパイニクラブ
+Orange Street
+Orange Sunshine
+Orange Viper
+Orange Wedge
+Orange Yellow Red
+Orangefarm
+//orangenoise
+Oranger
+Oranges
+Oranges & Lemons
+Orangestar|Aiji Satou
+Orangetree
+Orchestra Gold
+Orchestre Rouge
+ORCHIDÉE NOIRE
+Order of the Black Guard
+Order of the Black Jacket
+Order of the Black Skull
+Order of the White Hand
+Organic Green Monster Machine|OGMM
+Orphan Colours
+Orpheum Black
+Orquídea Negra|Orqidea Negra|Orquidea Nera
+Os Pontos Negros
+Oscar Benton Blues Band
+Oscar Blue
+Osmium Blacksmiths
+Other Colors
+Otis Waygood Blues Band
+Our Man in the Bronze Age
+Ours Blond
+Out of the Blue|Yale Out of the Blue
+Out on Blue Six
+Outline in Color
+Outrageous Cherry
+Oveja Negra Blues Band
+Owen Gray|Owen Grey
+oxyde noir
+Paco Ventura Black Moon
+Paint It Black
+Paint the Sky Red
+Paint the Town Red
+Pale Blue Eyes
+Pale Grey
+Pale Grey Lore
+Palo Verde
+Pamela Golden
+Panda Noir
+Panda Rosa|p.rosa
+Pappo's Blues
+Para:noir
+Paradigm Blue
+Parallel Colors
+Paris Black
+paris blue
+Paris Green
+Parson Brown
+Partinico Rose
+PARTY ROUGE
+Passion Noire|Passoin Noire
+Passion Orange
+PASSION ROSE
+Passione Nera
+Pastel Blue
+Pastel Greendusk|Safranek Bentz|HayBombYT
+Pat The White
+Pata Negra
+Patriarchs in Black
+Patrick Green
+Patrick R. Golden
+Paul Black|Paul Mamoustien|Paul Martin Marmorstein
+Paul Black's L.A. Guns|L A Guns|LA Guns
+Paul Chain Violet Theatre
+Paul Greene
+Paul Rose
+Pauline Black|Pauline Black and The Selecter|Pauline Black of the Selecter
+Pavillon Rouge
+Payne's Gray
+Peach|Peach gb
+Peach Blush
+Peach Club
+Peach Cobbler
+peach f.t.l
+Peach Fur
+Peach Fuzz
+Peach Gardens
+Peach Kelli Pop
+Peach Melba
+Peach Pit
+Peach Pyramid
+Peach Rings|Ramona Barton
+Pee Wee Bluesgang
+Peelander Pink
+Peeling Grey
+Penny Blacks
+People of the Black Circle
+Perfume Azul do Sol
+Permanent Green Light
+Persecution Blues
+Persian Rust
+Pete Brown|Peter Ronald Brown|Peter Brown
+Pete Brown & His Battered Ornaments
+Pete Brown & Piblokto!
+Pete Green
+Pete Greenwood|Peter Greenwood
+Peter Green Splinter Group|Peter Green & Splinter Group|Peter Green & Nigel Watson Splinter Group
+Peter Tork and Shoe Suede Blues|Shoe Suede Blues
+Peter White|Peter Harry White
+Petit Nuage Noir
+Petite Noir|Yannick Ilunga
+Peyton Pinkerton
+Pez Negro
+Phantom Blue
+Phantom of the Black Hills
+Phil Brown|Philip Allen Brown
+Phillipa Brown|Phillipa Margaret Brown|Pip Brown
+Phoebe Green
+Piano Black
+Pico Dorado
+Pictures of Colors
+Piedra Negra
+Piedra Roja
+Pieta Brown
+Pillars of Ivory
+Pinche Peach|Ciriaco Quezada
+PINK
+Pink and Black
+Pink and Brown
+Pink Bits
+Pink Blush
+Pink Bonnie
+Pink Breath of Heaven
+Pink Chameleons
+Pink Champagne
+Pink Cigs
+Pink Cocoon
+Pink Cream 69|PC 69
+Pink Daffodils
+Pink Dirt
+Pink Elderflower Moon
+Pink Elephant
+Pink Eye
+Pink Eye Club
+Pink Film
+Pink Films
+Pink Filth
+Pink Frost
+Pink Fuzz
+Pink Grease
+Pink Guys
+Pink Hearse
+Pink Industrial Whores
+Pink Industry
+PINK JAGUAR
+Pink Lincolns
+Pink Mass
+Pink Mexico
+Pink Military
+Pink Milk
+Pink Mink
+Pink Mountaintops|The Pink Mountaintops
+Pink Nasty|Sara Beck
+Pink Nicotine
+Pink Noise
+Pink Opake
+PINK OPAQUE
+Pink Panzer
+Pink Peg Slax
+Pink Playground
+Pink Pots
+Pink Razors|The Pink Razors
+Pink Reason
+Pink Room
+PINK SAPPHIRE
+Pink Section
+Pink Serene
+Pink Skull
+Pink Smoke
+Pink Sonic
+Pink Stainless Tail
+Pink Stiletto
+Pink Street Boys
+Pink Suits
+Pink Swords
+Pink Tank
+Pink-Tribal
+Pink Turds in Space
+Pink Turns Blue
+Pink Umbrellas
+Pink Undulating Nuns
+Pink Velvet Krush
+Pink Wonder
+Pinkerton's Assorted Colours|Pinkerton's "Assort". Colours
+Pinkish
+Pinkish Black
+Pinkshinyultrablast
+Pirates in Black
+Pitch Black
+Pitch Black Forecast|Pitch Black Forcast
+Pitch Black Manor
+Pitch Black Process
+PitchBlack
+PLANET GOLD
+Planet Noir
+Planet of the Little Green Men
+Plastic Pinks
+Plastique Noir
+Plata o Plomo
+Platinum Blonde|Platinum Blond|The Blondes
+Plum|プラム
+Plum Heaven
+Plum Nelly
+Plutonium Orange
+Poço Negro
+Poduene Blues Band|Подуене блус бенд
+Poésie Noire|Po sie Noire
+Poison Rose
+Poisoned Rose
+Polar Goldie Cats
+Ponta Preta
+Poor Colour Palette
+Porcelain Black
+Port Blue
+Port Noir
+Porter and The Bluebonnet Rattlesnakes
+Post Pink
+Postal Blue
+Powder Blue
+Powder Blues|Powder Blues Band|The Legendary Powder Blues
+Press Black
+Prettier Than Pink
+Pretty Things/Yardbird Blues Band
+Primary Colors
+Primary Colours
+Primavera Negra
+Prins Svart
+Prismojeni profesorji bluesa
+PRIVATE BLACK BERRY
+Process Blue
+Produit Blanc
+Professor Black
+Professor Green|Stephen Paul Manderson
+Profound Black
+Projekt Schwarz Rot|P.S.R
+Projet Orange
+Prom Night in Black and White
+Protection Patrol Pinkerton
+Prussian Blue
+Psychedelic Blue Ox
+Punched Orange
+Pure and White as Snow
+Pure Brown
+Pure Country Gold
+Pure Gold
+Pure Obsessions & Red Nights|Porn
+Purely Grey
+Purple
+Purple 7
+Purple Are Forward
+Purple Avengers
+Purple Bonsai
+Purple Caravan
+Purple Dawn
+Purple Dino
+Purple Fog Side
+Purple Glass
+Purple Haze|Puprle Haze|Purlpe Haze
+Purple Hearts
+Purple Hermits
+PURPLE,HEY'S
+Purple Hill Witch
+Purple Image
+Purple Ivy Shadows
+Purple Kong
+Purple Light
+Purple Lung
+Purple Mountains
+Purple Nail
+Purple Outside
+Purple Overdose
+Purple Pam and The Flesh Eaters
+Purple Patch
+Purple People Eater
+Purple Pilgrims|Clementine Valentine
+Purple Rhinestone Eagle
+Purple Sex Heads
+Purple Skies
+Purple Snow
+Purple Stone
+Purple Vellocet
+Purple-X
+PurpleHaze Ensemble
+Purplene
+Purples
+Pyre of Black Roses
+Quartier Rouge
+Quarto Negro
+Québec Redneck Bluegrass Project|QRBP
+Question Rouge
+Quicksilver
+Quicksilver Daydream
+Quintana Dead Blues eXperience
+Rachel Applewhite|Rachel|RCHL
+Rachel Rose
+Rachel Rose Mitchell
+Radiation Blackbody
+Radio Blackout
+Radio Scarlet
+RAINY BLUE
+Raise the Red Lantern
+Randy Alvey & The Green Fuz|Randy Alvey & The Green Fuzz|The Green Fuz
+Randy Black|Randal Thane Black
+Rare Amber
+RAT BAT BLUE
+Rata Negra
+Ravage Red
+Raven Black|The Black Raven Project|Raven's Rejects
+Raven Black Night
+Ravenblack
+Ravenna Golden
+Ravin' Blue
+Ray Black and The Flying Carpets
+Ray Brown and the Whispers
+Ray Noir
+Ray White|Ray Shirley White
+Raymond Byron and The White Freighter
+Raymonde et les Blanc Becs|Raymonde et les BB
+Rayna Foss-Rose
+Reactive Black
+Read Yellow
+Really Red
+Rebecca Jade
+Rebellion Rose
+Record Pink
+Red 40|Red Forty
+Red 7
+Red Aim
+Red Alert
+Red & Gold
+Red Animal War
+Red Ankh
+Red Antlers
+Red Apollo
+Red Apple
+Red Arkade
+Red Arms
+Red Army
+Red as the Sun|RATS
+Red Asphalt
+Red Aunts
+Red Back
+Red Backlights Are On
+Red Bacteria Vacuum
+Red Badge of Courage|The Red Badge of Courage
+Red Balance
+Red Balune
+Red Band|רד בנד|The Puppet Folk Revival
+Red Baron
+Red Baron Band
+Red Bazar
+Red Beans and Rice
+Red Beard
+Red Beard Wall
+Red Beat
+Red Bee
+Red Belmont
+Red Bowling Ball
+Red Box|Solid Gold Easy Amex
+Red Bricks
+Red Brigade
+Red Cabaret
+Red Cabin
+RED CAN
+Red Canzian
+Red Card
+Red Cardell
+Red Catholic Orthodox Jewish Chorus
+Red Cent
+Red Chair Fadeaway
+Red Charcoal|Caroline Karason|Caroline Gideon - Adeniyi
+Red Checker
+Red Church
+Red Cinder
+Red Circuit
+Red City Radio
+Red Cloud
+Red Collar
+Red Crap
+Red Crickets
+Red Crow Mystical Dog
+Red Dawn
+Red Dead Roadkill
+Red Death
+Red Delicious
+Red Descending
+Red Desert
+Red Dirt
+Red Dirt Rangers
+Red Dirt Skinners
+Red Dons
+Red Dragon Cartel
+Red Dress
+Red Dust
+Red Dye No. 5
+Red Eagle's Noise
+Red Electric
+Red Electrick
+Red Eleven
+Red Elvises|The Red Elvises|Igor and the Red Elvises
+Red Engine Caves
+Red Expendables
+Red Eye
+Red Eye Drive
+Red Eye Fugu
+Red Eye Ruby
+Red Eyed Hyena
+Red Eyed Legends
+Red Eyes
+Red Falcon
+Red Fetish
+Red Fiction
+Red Five Point Star
+Red Flag 77
+Red Flag Crew
+Red Foley|Rambling Rod Foley|Clyde Julian Foley
+Red Footed Genius
+Red Forest
+Red Fountain
+Red Fox Grey Fox
+Red Frame
+Red Fun
+Red Giant
+Red Guitars
+Red Handed Denial
+Red Hands
+Red Hare
+Red Harvest
+Red Heat
+Red Hill
+Red Horizons
+Red Hot Chili Peppers Revival
+Red Hot Lovers
+Red Hot 'n' Blue
+Red Hot Peppers
+Red Hot Piggys Pussys|Red Hot Piggy Pussys
+Red Hot Rebellion
+Red Hot Rockin' Hood
+Red House Glory
+Red I Flight
+RED in BLUE
+Red Industrie
+Red Ink
+Red Iron Crow
+Red Iron Orchestra
+Red Is Dead
+Red Jacket Mine
+Red Jasper
+Red Jezebel|Red Jezabel
+Red Kirk
+Red Kite
+Red Knife Lottery
+Red Kunz
+Red Label Noise Factory
+Red Lama
+Red Lamb
+Red Lazarus
+Red Leather
+Red Letter Day
+Red Letters
+Red Light Company
+Red Light District
+Red Lightning
+Red Lights Flash
+Red Line Chemistry
+Red Line Tragedy
+Red Lips
+RED LODGE
+Red London
+RED≒MARBLE
+Red Martian
+Red Masquerade
+Red Mass
+Red Meat
+Red Mecca
+Red Mesa
+Red Mess
+Red Mika
+Red Mishima
+Red Mist
+Red Molly
+Red Money
+Red Monkey
+Red Moon
+Red Moon Architect
+Red Moon Cowboy
+Red Moon Rise
+Red Moon Shaman
+Red Morris
+Red Mountain
+Red Mountains
+Red Mourning
+Red Museum
+Red Naked
+Red Necklace
+Red Neckromancer
+Red Nectar
+Red Noise
+Red Octopus
+Red or Dead
+Red Pens
+Red Peril
+Red Planet
+Red Pocket
+Red Pony Clock
+Red Prysock|Wilbur Prysock|Wilburt Prysock
+Red Pyramid
+Red Qua
+Red Queen|Demona Mortiss
+Red Radar
+Red Rage
+Red Rain Coat
+Red Raven
+Red Razor
+Red Red Krovvy
+Red Red Meat
+Red Ribbon
+Red Rider|Tom Cochrane & Red Rider
+Red Riders
+Red River
+Red River Dialect
+Red River Valley
+Red Robot
+Red Rock Hill Gang Band
+Red Rock Roosters
+Red Rockers
+Red Rocket
+Red Rocket Deluxe
+Red Rocketship
+Red Rocks Worship
+Red Roll Blaster
+Red Room Cinema
+Red Rooster|The New Red Rooster
+Red Rooster Original
+Red Rose
+Red Roses for a Blue Lady
+Red Rot
+Red Rum
+Red Rum Club
+Red Sand
+Red Scalp
+Red Scare
+Red Sea
+Red Seas Fire
+Red Seed
+Red Session
+Red Shades
+Red Shadow
+Red Shahan
+Red Shakes
+Red Shift
+Red Shirt Brigade
+Red Shoe Diaries
+Red Side Visible
+Red Silo
+Red Siren
+Red Sky|Leonardo Mozzato
+Red Sky Blues
+Red Sky Coven
+Red Sky Mary
+Red Soul Community
+Red Spectrum
+Red Spektor
+Red Square
+Red Squares
+Red Stagnation
+Red Stan
+Red Star
+Red Star Belgrade
+Red Stars Parade
+Red Stars Theory
+Red Stone Souls
+Red Stoner Sun
+Red Strict Area
+Red Summer
+Red Summer Tape
+Red Sun
+Red Sun 1981
+Red Sun Atacama
+Red Sun Cult
+Red Sun Revival
+Red Sun Rising
+Red Sun Sermon
+Red Sunset
+Red Tail Cat
+Red Tail Hawk|Red Tail Hawk Band|RTH
+Red Tank!
+Red Tape
+Red Tape Parade
+Red Tape Riot
+Red Teeth
+Red Telephone
+Red Television
+Red Temple Spirits
+Red+Test
+Red This Ever
+Red Tide
+Red to Grey
+Red Touch Black
+Red Transistor
+Red Union
+RED Universe
+Red Vector
+Red Velvet Relief
+Red Vienna
+Red Voice Choir
+Red Void
+Red Voodoo
+Red Vox
+Red Wanting Blue
+RED WARRIORS
+Red Warszawa
+Red Wedding
+Red, White and Black
+Red, White & Blue
+Red White & Blues
+Red Wine
+Red Wings Mosquito Stings|Red wings moskito stings
+Red Winter Dying
+Red With Anger
+Red Wizard
+Red Worms' Farm
+Red Young|Red & the Red Hots
+Red Zebra
+Red Zone
+Red Zone Rider
+Red.Chamber
+Redd
+Redd Barron
+Redder Moon
+Redgum
+Redhead Match
+Reds
+Redwing Blackbird
+Redwood|Lazydog
+Redwood Fields
+Redwood Hill
+Redwoods
+Reflection Black
+Release the Blackness
+Remington Brown
+Ren Noir
+Renard Blanc
+Renato e Seus Blue Caps|Bacaninhas do Rock da Piedade
+Requiem in White
+Retching Red
+Reverend Black Network
+Reverend Blues Gang
+Reverie Noire
+Revue Noir
+Rex Orange County|Alexander O'Connor|Alexander James O'Connor
+Rhode Island Red
+Rhythm & Blues Inc.
+Richard Rose
+Richard Shaw Brown|Rick Brown
+Richie Scarlet|Richard Mike Scarlett
+Rick White|Rick White Album
+Rico Blanco
+Rider Negro
+Ripple Green
+River Black
+Rob Hoeke Rhythm & Blues Group
+Robert Bradley's Blackwater Surprise|Robert Badley's Blackwater Suprise|Robert Bradley & Blackwater Surprise
+Robert "Bumps" Blackwell|Bumps Blackwell|Robert Alexander Blackwell
+ROB.GREEN
+Robin Black
+Robin Black & the Intergalactic Rock Stars|Robin Black & the IRS
+Robin Red
+Rockets and Bluelights|Rockets and Bluelights (Close at Hand)
+Rockets Red Glare
+Rocky Gray|GRAY WILLIAM ROCKY|R. Gray
+Rod Argent|R. Argent|Rodriguez Argentina
+Röd Revolver
+Rodeo Ruby Love
+Roger Greenawalt|Roger William Greenawalt|Roger McEvoy Greenawalt
+Roi Rouge
+Roja
+Rojo
+Roll Over White
+Rolling Blackouts Coastal Fever|Rolling Blackouts C.F.
+Roman Grey
+Roman Noir
+Ronald of Orange
+Ronnie Dio and the Red Caps|Ronnie and the Redcaps
+Rooster Blues
+Rosa
+Rosa Adame
+Rosa Alchemica
+Rosa Anschütz
+Rosa Beton
+Rosa Canina
+Rosa Chance Well
+Rosa†Crvx|Rosa Crux
+Rosa Damask
+Rosa de Saron
+Rosa Extra
+Rosa Faenskap
+Rosa Fang|羅莎
+Rosa hat Spliss
+Rosa Infra
+Rosa Linn
+Rosa Luxemburg|ローザ・ルクセンブルグ
+Rosa Mota
+Rosa Nocturna
+Rosa Parks|Roza Parks
+Rosa Rubea
+Rosa Valle
+Rosa Yemen
+Rose|노민우|No Min-woo
+Rose Alaimo
+Rose Berlin
+Rose Blanket
+Rose Blossom Punch|Roseblossom Punch
+Rose Bygrave
+Rose Ceremony
+Rose Chronicles|The Rose Chronicles
+Rose City Band
+Rose Cologne
+Rose Coppola
+Rose Cora Perry
+Rose Dorn
+Rose Elinor Dougall|Rosay|Rosay Pipette
+Rose Falcon
+Rose for Bohdan
+Rose Funeral
+Rose Glass
+Rose Hamlin
+Rose Heaven
+Rose Hill Drive
+Rose Hotel|Jordan Reynolds' Rose Hotel
+Rose Iwanaga & The Avengers
+Rose Kemp|Rose-Ellen Kemp
+ROSE KINGDOM
+Rose McDowall|Rose Mc. Dowall
+Rose Melberg|Rose Elizabeth Melberg
+Rose Mercie
+Rose Motel|장미여관
+Rose Noire
+Rose of the West
+Rose of Victory
+Rose Polenzani
+Rose Rain
+Rose Rey
+Rose Rose
+Rose Rovine e Amanti|Rose Rovine et Amanti|Rose Rovine & Amanti
+Rose Segal
+ROSE SMELL MODE
+Rose Turtle Ertler
+Rose Valentine
+Rose, Water, Fountain
+Rose Windows
+Roses Are Red
+Rose's Pawn Shop
+Rosewater Blue
+Rosey Blue
+ROSSO
+ROT
+Rot Guts
+Rot in Coffins
+Rot in Hell
+Rot Through
+Rot TV
+Rote Kapelle
+Rote Mare
+Roter Rot
+Rotten River Blues Band
+Rottin' Green
+ROUGE!
+Rouge Ciel
+Rouge Coma
+Rouge et Noir
+Rouge Gorge|Robin Poligné
+Rouge Pompier
+RoXi and the Blue Cats
+Roxy Blue
+Roy Black With His Cannons|The Cannons
+Roy Brown|Roy James Brown
+Roy 'Chubby' Brown|Royston Vasey
+Roy Golden|Dorado Myself
+Roy Swart'S Et Ses Blues Shakers
+Royal Green
+Ruby
+Ruby Amanfu|Rudy Amanfu|Eyram Ruby Amanfu Ashworth
+Ruby Ann
+Ruby Ann & The Boppin' Boozers
+Ruby Blue
+Ruby Bones
+Ruby Claire's Dead Flowers
+Ruby Cruiser
+Ruby Day
+Ruby Falls
+Ruby Fields|Ruby Phillips
+Ruby Force
+Ruby Fray
+Ruby Friedman|Melanie Friedman-McCarthy|Melanie Friedman
+Ruby Fruit Jungle
+Ruby Gill
+RUBY GOON
+Ruby Haunt
+Ruby Hill
+Ruby Hunter
+Ruby Isle
+Ruby Joe
+Ruby Jones
+Ruby Mars
+Ruby Muse
+Ruby Palomino
+Ruby Pins
+Ruby Riot
+Ruby Rockatansky
+Ruby the Hatchet
+Ruby Throat
+Ruby Tuesdays
+RubyBlue
+Rudolph Grey
+Ruhestätte Schwarz
+Ruins and Blueprints
+Rumore Bianco
+Run Golden Boys
+Rupert Black
+Rust
+Rust Belt Lights
+Rust Bucket
+Rust Empire
+Rust Epique
+Rust Farm
+Rust Kings
+Rust n' Rage
+Rust Ring
+Rust Theory
+Ruth Brown|Brown, Ruth|Ruth Alston Weston
+Ruth Dolores Weiss|רות דולורס וייס|Ruth Dolores Waiss
+Rymes With Orange
+Sab Grey & The Royal Americans
+Sabot Noir
+sacréblue
+Saffron|Samantha Sprackling|Samantha Marie Sprackling
+Saffron Pistils
+Saigon Blue Rain|Stupid Bitch Reject
+Sailboats Are White
+Saint Blonde
+Saint Blue
+Salmon
+Salmon Hater
+Salvation Magenta
+Sam & Ruby
+Sam Black Church
+Sam Blue
+Sam Gray|Samuel John Gray
+Samantha Scarlette|Sammi Scarlette|EX0XE
+Samsara Blues Experiment
+Samuel Blues
+Samuel Rosa|Samuel Rosa de Alvarenga
+Sangre Azul
+Sapphire Solace
+Sapphire Thinkers
+Sarah Blacker
+Sarah Blackwood|Sarah Sin|Sarah Nicole Blackwood
+Sarah Brown|Sarah Fuller Brown
+Sarah White
+Savanna Silver Band
+Saving Peach
+Saving Scarlett|Saving Scarlet
+Sawyer Brown|Saywer Brown
+Saya Gray
+SCARLET|Scaarlet
+Scarlet Adorns The Snow
+Scarlet Alive
+Scarlet and the Spooky Spiders
+Scarlet Aura
+Scarlet Bandit
+Scarlet Blue
+Scarlet Bride
+Scarlet Carmina
+Scarlet Chives
+Scarlet Demore
+Scarlet Division
+Scarlet Dorn
+Scarlet Dress
+Scarlet Drops
+Scarlet Fever
+Scarlet Harbour
+Scarlet Harlot & Her Handsome Devils
+Scarlet Hollow
+Scarlet Horizon
+Scarlet Leaves
+Scarlet Lilac
+Scarlet Moon
+Scarlet My Lady
+Scarlet Paintings
+Scarlet Party
+Scarlet Pimpernel
+Scarlet Pumps
+Scarlet Radio
+Scarlet Rae
+Scarlet Rayne
+Scarlet Rebels
+Scarlet Reign
+Scarlet Rivera|Donna Shea
+Scarlet Rot
+Scarlet Sins
+Scarlet Slipping
+Scarlet Soho
+Scarlet Stories
+Scarlet Street
+Scarlet Tantrum
+Scarlet Thread
+Scarlet Valse
+Scarlet White
+Scarlet Youth
+Scarleth
+Scarlet's Remains
+Scarlet's Well
+Scarlett|スカーレット
+Scarlett Evening
+Scarlett Gloss
+Scarlett Johansson|Scarlett Ingrid Johansson
+Scarlette Fever
+Scarlett's Hand
+Scary Black
+Schwarz|Schwrz
+Schwarz auf Weiss
+Schwarz Stein|Rudolf Steiner
+Schwarze Bewegung
+Schwarze Feuer
+Schwarze Katz
+Schwarze Stille
+Schwarzer Engel
+Schwarzer Schnee
+Scotch Greens|The Scotch Greens
+Scott Brown|Scott Alexander Brown|Mr Brown
+Scott Wesley Brown
+Sea of Green
+Sea Pinks
+Sean Greenhalgh|Sean Michael Greenhalgh
+Seaside Blues
+Seasons in Black
+Seb Black
+Sebastià Gris
+Sebastian and the Deep Blue
+Second Hand Rose|二手玫瑰|ershou meigui
+Secret Colors
+Secret Colours
+Secret Green
+Secta Rouge
+Seein' Red
+Seeing Red
+Senore Matze Rossi|Matthias Nürnberger|Matze Rossi
+Sepia
+Serena Rose
+Serious Black
+Serpent Noir
+Setting Color
+Seven Color Sky
+Seven Colour Drive
+Seven Crimson Suns
+Seven Hours After Violet
+Seven Purple Tigers
+Seven Steps to the Green Door
+Seventeen Evergreen|Seventeen Evergeen
+Sever Black Paranoia
+Shaded Red
+Shades of Black
+Shades of Grey
+Shadows of Black Candlelight
+Shagreen
+Shallow Black
+Shapes & Colors
+Sharp Violet
+Shell Pink
+Shelter Red
+Shepherd of Rot
+she's green
+Shingan Crimsonz|シンガンクリムゾンズ
+Shining Black
+Shiny Black Anthem
+Shocking Pinks|The Shocking Pinks
+Shotgun Rose
+Shrinking Violet
+SHY BLUE
+Siggi Schwarz
+Signal Red
+Signo Rojo
+Silber
+Silver|シルバー
+Silver Acid
+Silver Apples
+Silver Arm
+Silver Ash
+SILVER BEAST|ŚĨŁѴĔŘ БĚĂŠŦ
+Silver Bullet|Silvah Bullet
+Silver Bullets
+Silver Car Crash
+Silver Chalice
+Silver Chapter
+Silver Cities
+Silver Condor
+Silver Cord
+Silver Dagger
+Silver Daggers
+Silver Devil
+Silver Dirt
+Silver Dreamer
+Silver Dust
+Silver End
+Silver Fang
+Silver Fins
+Silver Fist
+Silver Fleet
+Silver Fox
+Silver Foxes
+Silver Ginger 5
+Silver Godling
+Silver Horses
+Silver In Cold Sorrow
+Silver Key
+Silver Knife
+Silver Lake
+Silver Leaf
+Silver Lining
+Silver Loves Mercury
+Silver Lynx
+Silver Machine
+Silver Material
+Silver Matter
+Silver Metre
+Silver Monochrome
+Silver Moth
+Silver Mountain
+Silver Needle
+Silver Onion
+Silver/Paint
+Silver Ray
+Silver Rocket
+Silver~Rose
+Silver Salt
+Silver Salute
+Silver Samurai
+Silver Scooter
+Silver Screen|Cris Miller
+Silver Scrolls
+Silver Seraph
+Silver Shadows
+Silver Shampoo
+Silver Silhouette
+Silver Snakes
+Silver-Stevens
+Silver Story
+Silver Street
+Silver Studs
+Silver Summit
+Silver Sun|Silversun
+Silver Swans
+Silver Synthetic
+Silver Talon
+Silver Temple
+Silver Tongues
+Silver Torches
+Silver Touch
+Silver Travis
+Silver Walks
+Silver Wings
+Silvera
+Silverado
+Silverbacks
+Silverbird
+Silverblade
+Silverblood
+Silverbones
+Silverbullit|Silverbullet|Citizen Bird
+Silverbus
+Silvercel
+Silvercone Calicos
+Silvercord
+Silvercreek
+Silverdollar
+Silvered
+Silverfield
+Silverfish
+Silverflame
+Silvergun
+Silverhand
+Silverhead|Silver Head
+Silverheart
+Silverheel
+SILVERHYTHM|シルバリズム
+Silverimage
+Silverio
+Silverkeim|Juergen Fritsch
+Silverlake
+Silverlane
+Silverlight Shadows
+Silverman
+Silvern
+Silveroller
+Silverscene
+Silverships
+Silvertide|Silver Tide
+Silvertomb
+Silvertones
+Silvertop
+Silvertung|Silver tung|Silver tongue
+SILVERWARE
+Silverwind
+Silverwing
+Silvery
+Simon Dreams in Violet
+Simon Stokes & The Black Whip Thrill Band
+Simone White
+Sinclair Noire
+Sisters ov the Blackmoon
+Six Foot Blonde
+Six Orange Mushrooms
+Skeptic Green
+Sky Dog Blues Band|スカイドッグ・ブルース・バンド
+Sky Gone Grey
+Sky Saxon Blues Band
+Skylar Grey|Holly Brook Hafermann|H. Hafermann
+Slash's Blues Ball
+Sleep White Winter
+Sleeping Green
+Slim and Red
+Slow Green Thing
+Slow White Fall
+Slowly We Rot
+Small Black
+Small Blue Fish
+Small Brown Bike
+Small White
+Smart Brown Handbag
+Smashing Orange
+Smokin Suckaz Wit Logic|Smokin' Suckas wit Logic
+Snapper & The Blues Invaders
+Snatches of Pink
+Sneaky Pinks
+Snow Black
+Snow White
+Snow White Blood
+Snow White's Poison Bite
+Snowhite
+Snowy White and the White Flames
+Snowy White's Blues Agency
+Society of the Silver Cross
+Soda Blonde
+Soft Black
+Soft Blue Shimmer
+Soho Orange
+Soilent Green
+Soilent Grün
+Sol Negro|Abssession|Bloodsoaked
+SOLEIL ROUGE
+Solid Gold
+Solid Gold Cadillac
+Somnambulist Red
+Songs of Green Pheasant
+Sonic Black Holes
+Sonic Noir
+Sonido Gallo Negro
+Sonny Red|Sonnyred
+Sons of Silver
+Sonya Scarlet
+Sophia Djebel Rose
+Sophie Grey.
+Sordid Pink|Destiny Potato
+Sorry Golden State
+Sound of Ruby
+Sound of the Blue Heart
+Soundtrack Black
+Sour Cream
+sour mint
+Soylent Green
+Spain Colored Orange
+Spanish Gold
+Sparkle in Grey
+Spectra Noir
+Speiches Monokel Blues-Band|Mr. Speiche's Monokel Blues Band|M.O.N.O.K.E.L.
+SPICY DRY HOT MUSTARD
+Spin Aqua
+Spinetta Jade
+Spit Pink
+Spooky Black
+Spring Silver|K Nkanza
+Squerl Noir
+Srta. Trueno Negro
+St. John Green
+Stained Red
+Stainedyellow.
+Staining the Twilight Black
+Stains of Amber
+Standby Red 5
+Stardeath and White Dwarfs
+Static Ivory
+Status Green
+STEEP ROT
+Stefan Diestelmann Folk Blues Band
+Stefano Rosso
+Steph Green|Carver Baronda
+Stephen White
+STEPPEN THE BLUE
+Sterling Silver
+Steve Amber
+Steve Blanco
+Steve Green
+Steve MacDream Colours
+Steve White
+Steve White & The Protest Family
+Steve Whiteman
+Still Blue
+Stolen Silver
+Stomu Yamash'ta's Red Buddha Theatre
+Stone Coal White
+Stone Cream
+Story Of Jade
+Strawberry Blonde
+Stray Colors
+Strunken White
+Sub Rosa
+Submission Red
+Suborange Frequency
+Subtle Orange
+Such Gold
+Sugar Cube Blues Band
+Sugar Plum Fairies
+Sugar Plum Ferry|甜梅號
+Sugar Red Drive
+Sun Colored Chair
+Sun Colors
+Sun of Grey
+Sun Red Sun
+Sunday Night Blackout
+Sune Rose Wagner
+Sunnyland Bluesband
+Sunset Black
+Super Heavy Black Number
+Super Massive Black Holes
+Super Pink Moon
+Super Sonic Silver Haze
+Supersonic Blues
+Supersonic Blues Machine
+surprise pink
+Suzanne'Silver|Suzanne's Silver|Susanne Silver
+Suzi Cream Cheese
+Svart
+Svart Aggression
+Svart Crown
+Svart Framtid
+Svart Hav
+Svart, Kaldt, Død
+Svart Kaos
+Svart Magi
+Svart Parad
+Svart snö
+Svart städhjälp
+Svart Ut
+Svarta
+Svarta Faran
+Svarta Spyor
+Svarta Stugan
+Svarte
+Swahili Blonde
+Sweet Peach
+Swift Silver
+Swiss Blues Authority
+Sworn To The Black
+Sydney Rose|Sydney Struchtemeyer
+Sylvia Rose Novak
+Sylvinho Blau Blau
+Symphonic of Black Sculptures
+Tʌ́-rot
+Tableau Noir
+Taiga Blues
+Takáts Tamás Blues Band
+Takeshi Terauchi and Blue Jeans|寺内タケシとブルージーンズ
+Talk in Colour
+Tall Tales and the Silver Lining
+Tan 90
+Tan and Handsome
+Tan as Fuck
+Tan Biónica|Biónica Electronica
+Tan Cologne
+Tan Dragon Clan
+Tan Kozh
+Tan Lejos
+Tan Sleeve
+Tan Zero
+Tant Grön, Tant Brun och Tant Börjeahlin
+Taste of Blues
+TATSUYA&WhiteBlack
+Tattoo Colour
+Tau Emerald
+Tea Leaf Green
+Teal
+Teal Pop
+Tearing the BlackBox
+Teddi Gold
+Teddy Grey
+Telephones Rouges
+Tember Blanche
+Temple Black
+Terminal White
+Terra Black
+Terra Rosa|tera rōza|TERRAROSA
+Terra Rouge|Brianna Brady
+Terrence Brown
+Terror en Camino Negro
+Terry Black|Terence Black|Terence
+Terry Green
+Terry White
+Tessa Violet|Tessa Violet Williams|Meekakitty
+Têtes Noires
+Teuila Brown
+Thaddeus Anna Greene
+The Age of Colored Lizards
+The Alice Rose
+The Amber Electric
+The Amber Light
+The Amber Squad
+The Amsterdam Red Light District
+The Answer Lies in the Black Void
+The Apocalypse Blues Revival
+The Apocalypse Blues Revue
+The Aqua Velvets|Aqua Velvets
+The Argent Dawn
+The Argent Grub
+The Australian Pink Floyd Show|Aussie Pink Floyd|TAPFS
+The Automatic Blues Inc.
+The Band of Blacky Ranchette|Blacky Ranchette
+The Barry Gray Orchestra
+The Bears of Blue River
+The Bianca Story
+The Black|The Black Flame
+The Black & Blues
+The Black and White Years|Black & White Years
+The Black Arrows
+The Black Arts
+The Black Banana
+The Black Belles
+The Black Birds
+The Black Bisons
+The Black Black
+The Black Bones|Punked!
+The Black Book Band|The Black Book Band Electro-Acoustic Chamber Ensemble
+The Black Cadillacs
+The Black Capes
+The Black Cat Bone
+The Black Cat's Eye
+The Black Cheetahs|The Black Cheetas
+The Black Chillies
+The Black Codex
+The Black Court
+The Black Crabs
+The Black Crown
+The Black Cult
+The Black Death
+The Black Delta Movement
+The Black Devils
+The Black Diamond Express
+The Black Diamonds|The Black Diamonds Band
+The Black Doors
+The Black Dove Social Club
+The Black Dynamites
+The Black Earth
+The Black Egg
+The Black Electrics
+The Black Elephant Band
+The Black Enigma
+The Black Explosion
+The Black-Eyed Snakes
+The Black Fall
+The Black Fever
+The Black Flames
+The Black Flamingo
+The Black Flash
+The Black Furs
+The Black Gang
+The Black Garden Circus
+The Black Ghosts|The Black Ghost
+The Black Halos
+The Black Heart Death Cult
+The Black Heart Procession|Black Heart Procession, The|The Blackheart Procession
+The Black Heart Rebellion|TBHR|Black Heart Rebellion
+The Black Hollies
+The Black Hotels
+The Black Hounds
+The Black Hundred
+The Black Ice Machine
+The Black Jaspers
+The Black Jets
+The Black Jetts
+The Black Knights|The Black Nights
+The Black Lanterns
+The Black League
+The Black Leaves
+The Black Legacy
+The Black Marble Selection
+The Black Marbles
+The Black Maria
+The Black Marias
+The Black Monolith
+The Black Moods
+The Black Noodle Project|Black Noodle Project
+The Black Orchids
+The Black Pacific
+The Black Panthys Party|TheBlackPanthysParty
+The Black Pants
+The Black Passage
+The Black Peppers
+The Black Phlegm
+The Black Pine
+The Black Pit
+The Black Pony
+The Black Prints
+The Black Ravens
+The Black Rebels
+The Black River Swamp
+The Black Rook
+The Black Rose Phantoms
+The Black Ryder
+The Black Sands
+The Black Sea
+The Black Sharks
+The Black Sheep
+The Black Sheep Conspiracy
+The Black Six
+The Black Skirts|검정치마
+The Black Slacks
+The Black Sorcery
+The Black Sorrows|Black Sorrows|Joe Camilleri & The Black Sorrows
+The Black Sparks
+The Black Sparrows
+The Black Stivers
+The Black Strain
+The Black Swamp
+THE BLACK SWAN
+The Black Swan Effect
+The Black Swans
+The Black Sweden|Black Sweden
+The Black Swells
+The Black Tabasco Project|The Black Tabasco
+The Black Tambourines
+The Black Tapes
+The Black Tartan Clan|The Black Tartans
+The Black Tibetans
+The Black Tones
+The Black Veils
+The Black Velvet Band
+The Black Velvets
+The Black Vial|Liebfried Loch
+The Black Watch|Blackwatch
+The Black Waves
+The Black Wizards
+The BLACK YO)))GA Meditation Ensemble
+The Black Zombie Procession
+The Blackbirds
+The Blackburds
+The Blackbyrds|Blackbyrds|The Black Byrds
+The Blackeyed Susans|Black Eyed Susans
+The Blackfire Revelation
+The Blackheart Orchestra|Blackheart
+The Blackjacks|The Dearly Beloveds|The Creeps in Exile
+The Blackjaw
+The Blacklist
+The Blackmail
+The Blackmen
+The Blackout Argument
+The Blackout Pact
+The Blackout Vipers
+The Blackouts
+The Blacks
+The BlackSheeps|Black Sheeps
+The Blackstone Rangers
+The Blackstones
+The Blacktop Cadence
+The Blacktop Rockets
+The Blackwall
+The Blackwater Fever|Blackwater Fever
+The Blackwells
+The Blackwood Apology
+The Blanche Hudson Weekend|Blanche Hudson Weekend
+The Blood Mountain Black Metal Choir
+The Blue Aces
+The Blue Angel Lounge
+The Blue Banana
+The Blue Beats
+The Blue Bloods
+The Blue Caps|Johnny Meeks & The Blue Caps
+The Blue Carpet Band
+The Blue Cats|Blue Cat Trio|Blue Cats
+The Blue Chieftains
+The Blue Chips
+The Blue Condition
+The Blue Dawns
+The Blue Devils
+The Blue Diamonds|Blue Diamonds
+The Blue Dots
+The Blue Elan Family
+The Blue Elephant Band|הפיל הכחול
+The Blue Giant Zeta Puppies
+The Blue Hawaiians
+The Blue Herons
+The Blue Hills
+The Blue Hour
+The Blue Impulse|ザ・ブルー・インパルス
+The Blue Jays|Leon Peels & The Bluejays
+The Blue Jeans
+The Blue J's
+The Blue Letter
+The Blue Lite Conspiracy
+The Blue Mambas
+The Blue Max
+The Blue Meanies
+The Blue Minkies
+The Blue Moon Boys
+The Blue Nile|Blue Nile
+The Blue Notes
+The Blue Ox Babes
+The Blue Pages
+The Blue Period
+The Blue Poets
+The Blue Rags
+The Blue Rays
+The Blue Ribbon Boys
+The Blue Ribbon Four
+The Blue Rondos|Blue Rondo's
+The Blue Ruin
+The Blue Screen of Death|TBSOD|The bluescreen of death
+The Blue Season
+The Blue Shadows|Jeffery Hatcher And The Big Beat
+The Blue Ship
+The Blue Squares
+The Blue Stones
+The Blue Things|Bluethings
+The Blue Up?
+The Blue Van
+The Blue Velvet Band
+The Bluebeard's Castle
+The Bluebells|Bluebellls|Blueblees
+The Bluebirds
+The BlueBonnets
+The Bluedots
+The Bluefields
+The Blueflames
+The Blueflowers
+The Bluejays
+The BlueMoon Projects
+The Blueprint
+The Bluerunners|Bluerunners
+The Blues Against Youth
+The Blues Band|Blues Band
+The Blues Brothers Souvenir Show
+The Blues Brothters
+The Blues Buffet
+The Blues Company
+The Blues Goes On
+The Blues Project|Blues Project
+The Blues Right Off
+The Blues Willies
+The Bluesbusters
+The Blueskins
+The Bluesmen
+The Bluestars|The Blue stars
+The Bluestone
+The Boy Blues
+The Brightly Coloured Cocks
+the brilliant green|tbg
+The British Blues Quintet
+The Bronze Medal
+The Brown 25
+The Brown Hornet|Brown Hornet
+The Browns
+The Burgundy Runn
+The Bye Bye Blackbirds
+The Calm Blue Sea
+THE CALM GREY
+The Camel City Blackouts
+The Candles Burning Blue
+The Chainsaw Blues Cowboys
+The Cherry Bombs
+The Cherry Bombz
+THE CHERRY COKE$
+The Cherry Faced Lurchers
+The Cherry Icees
+The Cherry Orchard
+The Cherry Smash
+The Cherry Tree Parade
+The Cherry Valence
+The Cherry Wave
+The Clock-Work Orange
+The Color 8
+The Color Fred
+The Color Morale
+The Color of Cyan
+The Color of Iris
+The Color of Violence
+The Color Turning
+The Color Up
+The Colors
+The Colors Turned Red
+The Colour Clear
+The Colour Fades
+The Colour Field|The Colourfield|Colour Field
+The Colour Wheel
+The Colours of Silence
+The Cool Greenhouse
+The Coral Cross Band
+The Coral Reefer Band
+The Country Blues
+The Cream of Clapton Band
+The Crimson Armada
+The Crimson Bridge
+The Crimson Curse|Crimson Curse
+The Crimson Divine
+The Crimson Edge
+The Crimson Ghost
+The Crimson Ghosts
+The Crimson ProjeKCt|Belew, Levin, Mastelotto and Friends|Two of a Perfect Trio
+The Crimson Rays
+The Crimson Trip
+The Cyan Velvet Project
+The Deep Green Sea|深绿海
+The Deepest Blue
+The Devil and the Almighty Blues
+The Dull Blue Lights|The Snails
+The Emerald Dawn
+The Emerald Express
+The Emerald Isle
+The Emperors of Ice Cream
+The Essex Green
+The Experimental Tropic Blues Band|Spit 'n' Split
+The Fabulous Blue Jays
+The (Fallen) Black Deer
+The Flying Colours
+The Ford Blues Band
+The Functional Blackouts
+The Godzilla Attacks Tokyo Kamikaze Blues Band
+The Gold
+The Gold Needles
+The Gold Supply
+The Gold Tips
+The Golden Age of Nothing
+The Golden Awesome
+The Golden Boys
+The Golden Bubbles
+The Golden Catalinas
+The Golden Circles
+The Golden Cups|ザ・ゴールデン・カップス
+The Golden Dawn
+The Golden Dogs
+The Golden Dregs
+The Golden Fleece
+The Golden Grass
+The Golden Horde
+The Golden Horizon
+The Golden Motors
+The Golden Oaks
+The Golden Palominos|Golden Palominos
+The Golden Pastime|The Golden Pastime (Andrew A. Peterson)|Golden Pastime
+The Golden Republic
+The Golden Ring|گروه گلدن رینگ
+The Golden Seals
+The Golden Virgins|Golden Virgins
+The Gorgeous Oranges
+The Gray
+The Gray Beast|Sycamore Smith & The Gray Beast
+The Gray Goo
+The Gray Things
+The Great Black Shark
+The Great Gray Funk
+The Great Red Dragon
+The Great Red Shark
+The Great White Cane
+The Green
+The Green and Yellow TV
+The Green Beans
+The Green Bengala
+The Green Car Motel
+The Green Children
+The Green Goblyn Project|Green Goblyn Project
+The Green Invaders
+The Green Jesus Saviours
+The Green Man
+The Green Pajamas|Green Pajamas
+The Green River Burial
+The Green Sound
+The Green Telescope
+The Green ?uestion Mark
+The Greenbank Trio
+The Greenbeets
+The Greenberry Woods
+The Greencoats
+The Greenery
+The Grey
+The Grey Curtain
+The Grey Forest
+The Grey Lodge
+The Grey Men
+The Grey Pants
+The Grey Race
+The Grey Stars
+The Grey Tapes|Grey Tapes
+The Grey Wolves|Grey Wolves
+The Gris Gris
+The Hamburg Blues Band|Hamburg Bluesband|Hamburg Blues Band
+The Haunting Green
+The History of Colour TV
+The Hitman Blues Band
+The Impossible Green
+The Incredible Southern Blues Band
+the Indigo
+The Indigo Palms
+The Indigo Sunsets
+The Ivory Coast
+The Ivory Elephant
+The Ivory Kites
+The Ivory Lies
+The Ivory Sleep
+The Jackpot Golden Boys
+The Jade Shader|Jade Shader
+The Jefferson Lemon Blues Band|Don Covay and the Jefferson Lemon Blues Band
+The Jet Black Berries
+The Jet Black's
+The John Whites
+The Johnny Red Eyes|The JRE
+The Jolly Green Giants
+The Khaki Chumps
+The Kilborn Alley Blues Band|The Killborn Allie Blues Band
+The King Blues
+The Kossabone Red
+The Lavender Faction
+The Lavender Flu
+The Lavender Hour
+The Lilac Time
+The Little Boy Blues|Little Boy Blues
+The Living Blue
+The Local Blue
+The Lu Silver String Band
+The Lurid Yellow Mist
+The Maddox Brothers & Rose|Maddox Brothers and Rose|Maddox Bros & Rose
+The Madeline Rust
+The Many Colored Death
+The Memphis Blues Cream
+The Men in Gray Suits
+The Mexican Blackbirds
+The Mint Chicks
+The Mint Juleps|The Mint Julips|Mint juleps
+The Mission Orange
+The Misty Blues
+The Monday Blackouts
+The Morado|The Morados
+The Mosemaend Blues Band
+The Murder of Rosa Luxemburg
+The Mustard Men
+The Mustard Seeds|The MustardSeeds
+The Nation Blue
+The Nationale Blue
+The Negro Problem|Negro Problem
+The New Black
+The New Blue Devils|The Greenwich
+The New Quicksilver
+The Noir Dalis
+The Northern Ontario Black Metal Preservation Society
+The Ocean Blue|Ocean Blue|Ocean Blue, The
+The Orange Alabaster Mushroom
+The Orange Humble Band
+The Orange Lights
+The Orange Man Theory
+The Orange Peels|Orange Peels, The
+The Orange Revival
+The Orange Wedge
+The Oranges Band
+The Outlaw Blues Band|Outlaw Blues Band
+The Pale White
+The Parson Red Heads
+The Paul Butterfield Blues Band|Butterfield Blues Band|Paul Butterfield Blues Band
+The Peach Tree
+The Penny Black Remedy|TPBR
+The Phoenix Rose
+The Pink Finks
+The Pink Floyd Experience
+The Pink Frosts
+The Pink Mice
+The Pink Moon
+The Pink Noise
+THE PINK☆PANDA
+The Pink Panthers
+The Pink Slips
+The Pink Spiders
+The Pink Stones
+The Pink Strings
+The Pink Torpedoes
+The Pink Zone
+The Pinkerton Raid
+The Pinkerton Thugs
+The Purple Fox
+The Purple Gang
+The Purple Haze
+The Purple Hearts|He Purple Hearts
+The Purple Helmets
+The Quicksilver Kings
+The Radio Reds
+The Real ABBA Gold|The ABBA Tribute Band Janus
+The Red Bastards
+The Red Beards From Texas|The Redbeards
+The Red Birds|赤い鳥|Akai Tori
+The Red Button
+The Red Clay Strays
+The Red County
+The Red Crayon Aristocrat Club
+The Red Crow
+The Red Death
+The Red Devil Incident
+The Red Devils
+The Red Dogs
+The Red Eyes
+The Red Flags
+The Red Herrings
+The Red Hot Valentines|Red Hot Valentines
+The Red Hots
+The Red House
+The Red King
+The Red Light Sting
+The Red Lights
+The Red Locusts
+The Red Masque
+THE RED MOON MACABRE
+The Red Moons
+The Red Paintings
+The Red Pears
+The Red Planets
+The Red Plastic Buddha
+The Red Rocket Fiasco|Red Rocket Fiasco
+The Red Scare
+The Red Sea Pedestrians
+The Red Shoes
+The Red Shore
+The Red Shots
+The Red-sided Garter Snakes
+The Red Squares
+The Red Telephone
+The Red Western
+The Red Widows
+The Redhead Project
+The Reds
+The Reds, Pinks & Purples
+The Redwood Plan
+The Reverend Green
+The Reverent Marigold
+The Right Hand Is Doomed to Blacken
+The Rolling Blackouts
+The Room Colored Charlatan
+The Rose
+The Rose Affair
+The Rose Garden|Rose Garden
+The Rose of Avalanche|Rose of Avalanche
+The Rose of Lilith
+The Rose West
+The Rowan Amber Mill
+The Roy Poulton Blues Band
+The Royal Purple
+The Ruby Doe
+The Ruby Suns|Ryan McPhun and the Ruby Suns
+The Russian White
+The Saffron Sect
+The Salmon Sisters
+The Samantha Fish Blues Band
+the Scarlet-581486956803-
+The Scarlet Desire
+The Scarlet Ending
+The Scarlets
+The Screaming Blue Messiahs|Screaming Blue Messiahs
+The Sensible Gray Cells
+The Shades of Orange
+The Sick Rose
+The Sigmaticle Tour Green
+The Silver
+The Silver Bars
+The Silver Beatles|The Silver Beetles|The Beatals
+The Silver Bells
+THE SILVER DOGS|ザ・シルヴァー・ドッグス
+The Silver Doors
+The Silver Hawks
+The Silver Hearts
+The Silver Lines
+The Silver Linings|TSL
+The Silver Seas|The Bees
+The Silver Shine
+The Silver Starlings
+The Silver Tears
+The Silver Thread
+The Silver Tongues
+The Silver Wilburys
+The Silver Wizard Project
+The Silverbeets
+The Silverblack
+The Silverettes
+The Silverfaces
+The Silverhounds
+The Silverites
+The Silverkings|The Silver Kings
+The Silversound
+The Silvertones
+The Silvery Boys
+The Skygreen Leopards
+The Snowy White Blues Project
+The Soft White Sixties
+The Soup Greens|Soup Greens
+The Space Negros|Space Negroes
+The Stanky Brown Group
+The Sun, The Moon & The Witch's Blues
+The "Tan" Case
+The Tennessee Black Plague
+The Ultraviolet
+The Venomous Pinks
+The Village Green
+The Vincent Black Shadow
+The Violet Burning
+The Violet Chimes
+The Violet Fire
+The Violet Hour
+The Violet Lights
+The Violet Mindfield
+The Violet Stones
+The Voluptuous Horror of Karen Black
+The Walls are Blonde
+The West Road Blues Band
+The White Album
+The White Animals|White Animals
+The White Birch
+The White Birds
+The White Buffalo|Jake Smith|Jakob A. Smith
+The White Eyes
+The White Flies
+The White Gigolos
+The White Kites
+The White Mandingos
+The White Noise
+The White Octave
+The White Rattlesnake
+The White Ribbons
+The White Room|Plunja
+The White Shark
+The White Soots
+The White Swan
+The White Tie Affair
+The White Trash Minstrels
+The White Tulips
+The White Wires
+The Whitefronts
+The Whiteouts
+The Wild Black Jets
+The Wild Stomping Bluecats
+The Wit
+The Witch Hazel Sound|Witch Hazel Sound
+The Yellow Balloon
+The Yellow Box
+The Yellow Diary
+The Yellow Dogs
+The Yellow Moon Band
+The Yellow Payges
+The Yellow Press
+The Yellow River Boys
+The Yellow Sign
+The Yellow Traffic Light
+Théâtre du chêne noir d'Avignon
+Thee Gold Blooms
+THE.GOLDEN SPIDER
+Thelma Plum
+Theresa Rose
+These Colors Fade
+These Crimson Dreams|TCD
+These Green Eyes
+Thin White Rope
+Third Avenue Blues Band
+Thirsty Perch Blues Band
+This Grey City
+This Is Colour
+This Moment in Black History
+This Scarlet Train
+This White Light
+This White Mountain
+Thom Green|Thomas Stuart Green|Thom Sonny Green
+Thomas Greenwood
+Thomas Hunter and White China Gold
+Thomas Trio and the Red Albino
+Thomas White|Tom White
+Thong John Silver
+Those Lavender Whales
+Thousand Needles in Red
+Threat Level Burgundy
+Three Blue Teardrops
+Three Colours Dark
+Three for Silver
+Three Orange Whips
+Thriving Ivory
+Through Colour
+Thy Black Blood
+Tiburón Amarillo
+Tickle Me Pink
+Tijuana in Blue
+Tim Friese-Greene|Tim Friese-Green|FRIESE-GREENE TIMOTHY ALAN
+Tinpan Orange
+Tinta Blanca
+Tiny Blue Ghost
+Tipsy Wit
+tiredpurple
+To Blacken the Pages
+To Hell With Burgundy
+Tobacco Road Blues Band
+Tobey Black
+Todd Whitener|Todd Andrew Whitener
+Toke Rosa
+Tokyo Blues Breakers|東京ブルースブレイカーズ
+Tokyo Rose
+Tommy Brown|Thomas F. Browne|T. Brown
+Tommy Fogerty & The Blue Velvets
+Toni Brown
+Toni Rossi & Sinitaivas
+Tony Black
+Tony Red
+Tony Verde
+Too Mutz Blues Band
+Torched Ebony Skies
+Torkjell Rød
+Toryn Green
+Tout Bleu
+Tragic Black
+Tramp's White Lion
+Transit Yellow
+Traum Cherry
+Travelling Blues
+Trembling Blue Stars
+Treves Blues Band
+Trevor Green
+Trevor White
+Triangulo Negro
+Trioxin Cherry
+Trixie's Big Red Motorbike|TBRM
+Tropique Noir
+Trou Noir
+True Black Dawn|Nocturnal Feast|The True Black Dawn
+True Blue
+True Blue Trio
+True Colors
+True Colour of Blood
+True Violet
+Tuesday Blue
+Tunes of Grey
+TURN BLUE
+Turn It Red
+Turquoise
+Turquoise Feeling
+Turquoise Sun
+Twin Noir
+Twin Red
+Two and a Half White Guys|2 half White Guys|two half White Guys
+Two Lane Blacktop
+Tyler Greenwell
+Tyrell Black
+U&Me Blue
+Ubre Blanca
+Ugly Purple Sweater
+Ultra Blue
+Ultracherry Violet
+UltraMantis Black
+Ultraviolet
+Ultraviolet Hippopotamus
+Ultraviolet Makes Me Sick|Ultraviolet make me sick
+Un Blonde
+Uncle Green
+Uncle John & Whitelock
+Uncut White Noise
+Under a Purple Sky
+Under the Big Bright Yellow Sun
+Under the Black Shores
+Under Violet
+Universo Rojo
+Ura Dorado|裏Dorado
+Urlo Negro
+Urlo Nero
+Vøn Black
+Vaeda Black
+VAMPIRE ROSE
+Vargas Blues Band
+Vato Negro
+Vegan Black Metal Chef
+Vehicle Blues
+Veiled in Scarlet
+Vein Blue
+Velvet Blue
+VELVET★CHERRY
+Vendetta Red
+Venin Noir
+Venus Blackgun
+Venus Blue
+Vênus Negra
+Vera Blue
+Verde/
+Verde 70
+Verde Bianco Rosso|VBR
+Verity White
+Vermilion
+Vermilion Dawn
+Vermilion Sands
+Vermilion Whiskey
+Vermillion Skye
+vert:x|VRTX
+Vex Red
+Via del Blues
+Vibrant Green
+Vicious White Kids
+Vicki Blue|Victory Tischler-Blue
+Viernes Verde
+Vikings of Blues
+Ville Émard Blues Band
+Villiers and Gold
+Vince White
+Vincent Black Shadow
+Vinilo en Blanco
+Vintage Blue|Vintage Blue Band|Vintage Blues
+Violent Green
+Violet
+Violet Blend
+Violet Bones
+Violet Clark
+Violet Cocoon
+Violet Cold
+Violet Daze
+Violet District
+Violet Eternal
+Violet Eves
+Violet Fears
+Violet General|Виолетов Генерал|General Violet
+Violet Grohl
+Violet Harlot
+Violet Heights
+Violet Hirst
+Violet in Ruins
+Violet Indiana
+Violet Janine
+Violet Light
+VIOLET MOON
+VIOLET-NARCISSUS
+VIOLET NIGHT
+Violet Nine
+Violet Orlandi
+Violet Ray
+Violet Raymoor
+Violet Reverie
+Violet Rigby
+Violet Road
+Violet Sedan Chair
+Violet Stigmata
+Violet Strange
+Violet Swells
+Violet Tears
+Violet Temple
+Violet Town
+Violet UK
+Violet Ultra
+Violet Vendetta
+Vista Blue
+Vit
+Vit Aggression
+Vit DeBacco
+Vit Legion
+Vit päls
+VIT SHINER
+Viuda Negra
+Viza-Noir
+Vogue.Noir|Vogue Noir
+Voice of the Black Pharaoh
+Void Rot
+Vomi Noir
+Vomito Negro
+Von Grey
+VooDoo Blue
+Vox Vermillion
+VV Brown|V V Brown
+Wade Black's Astronomica
+Waley Brown
+Walking Blue
+Walter Brown & His Band
+Walter Rootsie and his Blue Connection
+Walter Rossi
+Wardance Orange
+warm red
+Watt White
+Wax Colour
+Wayne Roland Brown
+WE ARE WINTER'S BLUE AND RADIANT CHILDREN
+Weisse Wölfe
+Welington Irish Black Warrior
+Wendy "Darling" Blackwood|Wendy Darling|Wendy Pastore
+Wentus Blues Band
+West Virginia Slim Electric Blues Band
+Westwood Bluegrass Band
+When Mine Eyes Blacken
+When The River Runs Red
+Where Lovers Rot
+Where The Red Fern Grows
+Whipped Cream
+Whispers in Crimson
+Whistler, Chaucer, Detroit and Greenhill
+WHITE
+White Alps
+White American Youth|The W.A.Y
+White & Torch
+White Apple Tree
+White Arms of Athena
+White Arrows
+WHITE ASH
+White Bats
+White Beast
+White Belt Yellow Tag
+White Birches
+White Blanks
+White Blast
+White Blue Yellow & Clouds
+White Bound
+White Boy and The Average Rat Band
+White Boys for Gay Jesus
+White Buffalo
+White Canyon & The 5th Dimension
+White Car
+White Cascade
+White Chameleon
+White Chapel
+White China
+White Chocolate
+White Chorus
+White Circle Crime Club|WCCC
+White City Graves
+White Cloud
+White Coffin
+White Collar Sideshow
+White Come Come
+White Coven
+White Cowbell Oklahoma
+WHITE COYOTE
+White Crone
+White Cross
+White Crosses
+White Darkness
+White Death
+White Devil
+White Devils
+White Diamond
+White Dog
+White Dragon Project
+White Duck
+White Dwarf
+White Dynomite
+White Egregor
+White Eyes
+White Fang
+White Fear Chain
+White Fence
+White Flag
+White Flame
+White Flowers
+White Fluff
+White Frogs
+White Funeral
+White Fuzzy Bloodbath
+White Glove Test
+White Gold
+White Guard|Белая гвардия
+White Hand
+White Hassle
+White Haus
+White Haven Pillow
+White Heart|Whiteheart
+White Heat
+White Heaven
+White Hex
+White Hinterland
+White Honey
+White Horse
+White Hot Odyssey
+White Hounds
+White Jazz
+White Kaps|Whitekaps
+White Knuckle Rodeo
+White Laces
+White Lemon Delirium
+White Light
+White Light Cemetery
+White Light Motorcade
+White Light Parade
+White Light Riot
+White Lighters
+White Lightning|White Lighting
+White Lights|John Leslie Shankman
+White Like Fire
+White Line
+White Lung
+White Magic
+White Magician
+White Mahala
+White Male Dumbinance
+White Manna
+White Mansion
+White Mantis
+White Mascara
+White Medal
+White Mice
+White Miles
+White Minority
+White Molya
+White Moss
+White Moth
+White Moth Black Butterfly
+White Mystery
+White 'n' Hairy
+White Night
+White Night Ghosts
+White Nights
+White Noise Generator
+White Noise Owl
+White Noise Sound
+White Oak
+White Onyx Elephants
+White Orange
+White Palette
+White Pigs
+White Plains
+White Pony
+White Poppy
+White Powder
+White Pride
+White Pulp
+White Rabbit
+White Rabbit Dynamite
+White Rabbits
+White Rainbow & Stag Hare
+White Reaper
+White Ribs
+White Ritual
+White Room
+White Rose Movement|WRM
+White Rose Transmission
+White Roxx
+White Rune
+White Russia
+White Sails
+White Shag
+White Shape
+White Shit
+White Silas
+White Sister
+White Skull Death Snakes of Death
+White Smoke
+White Snake of Blackened Maze|WSOBM
+White Sound
+White Sparks
+White Spirit
+White Spot
+White SS
+White Stains
+White Star Line
+White Stones
+White Summer
+White Suns
+White Swan Black Swan
+White Tail Falls
+White Terror|Genocide
+White Thunder
+White Tides
+White Tiger
+White Tower
+White Town|Whitetown|Jyoti Mishra
+White Trap
+White Trash
+White Trash Debutantes|White Trash Debutants
+White Trash Heroes
+White Trash Kabuki
+White Tundra
+White Violet
+White Vision Hasta
+White Void
+White Wail
+White Walls
+White Ward
+White Wards
+White Wash
+White Water
+White Whale
+White Widdow
+White Widows Pact
+White Williams
+White Willow
+White Wine|Vin Blanc / White Wine
+White Wing
+White Wishes
+White Witch
+White Witch Canyon
+White Wives
+White Wizzard
+White Wolf
+White Wolves Kommando
+White Woods
+White Wreckage
+White Zero Corporation
+Whiteabbey
+Whiteberry
+WHITEBLACK
+whiteblank
+Whiteboy James and the Blues Express
+WhiteBuzz
+Whitecave
+Whitechaos
+Whitecrow|White Crow
+Whitecube
+whitedemon
+Whiteface
+Whitefeathers
+Whitefire
+WHITEFISTS
+Whiteford
+WHITEHEAD
+Whitehorse
+Whitehouse
+WHITEHOVSE
+Whitelands
+Whitelaw
+Whitelodge
+Whiteman Monochrome
+WhiteNails
+Whitenoise
+Whiteout
+Whites Load
+Whitestarr
+Whitewater
+Whitewurm
+Whitey
+Whitey Houston|Whitey Huston
+Whitey Kirst|Whitey Christ
+Whitey Knight
+Whitey Morgan and the 78's
+Wild Blue
+Wild Cherry
+WILD CHERRY BOOTS
+Wild Pink
+Wild Rose
+Wild Sweet Orange
+Will Black
+William Clark Green
+William Gray
+Willow scarlet
+Wind of the Black Mountains
+Wings of Scarlet
+Winter Blackness
+Winter of Black Skies
+Winter Rose
+Wintergreen
+Witch Hazel
+Wolverine Blues
+Wonder in Blue
+World's Blackness
+Worn in Red
+WPG (White Privileged Girls)
+Wrath Is Evergreen
+Wu Bai & China Blue|伍佰 & China Blue|Wubai
+Wytch Hazel|Wytch Hazel & Spell
+Xigante verde
+Xylouris White
+YELLOW
+Yellow Brick Road
+Yellow Cafe
+Yellow Cap
+Yellow Day Union
+Yellow Days|George van den Broek
+Yellow Devil Sauce
+Yellow Dog
+Yellow Dudes
+Yellow Eyes
+Yellow Fang
+Yellow Fever|YellowFever
+YELLOW FRIED CHICKENz
+Yellow Gang
+YELLOW KING STAR|yellowkingstar
+Yellow Kitchen
+Yellow Label
+Yellow Machinegun|Yellow Machine Gun
+Yellow Matter Custard
+Yellow Monsters
+Yellow Ostrich
+Yellow Pixoliñas|Yelow Pixoliñas
+Yellow Plague
+Yellow Power
+Yellow Second
+Yellow Sloth Chicken Broth
+Yellow Spots
+Yellow Squadron
+Yellow Stitches
+Yellow Tricycle|The Yellow Tricycle
+yellow6|Yellow 6
+Yellowbirds
+Yellowcake
+Yellowgold|Jason Howell
+Yellowstone
+Yellowstone & Voice
+Yellowteeth
+Yellowtooth
+Yosemite in Black
+You Can't Win, Charlie Brown
+You Dirty Blue
+Young Gun Silver Fox
+Your Black Star
+Yukon Blonde|Alphababy
+Yum!Yum!ORANGE
+Yves Klein Blue
+Yvonne Ramsey Brown
+Zac Brown|Zachry Alexander Brown
+Zac Brown Band
+Zag and the Coloured Beads
+Zig Zag Black
+Znöwhite
+Zooloo Blues Band
+Zut un feu rouge
+Zwart

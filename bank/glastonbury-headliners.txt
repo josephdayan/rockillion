@@ -1,0 +1,17 @@
+prompt: Name an act that has headlined Glastonbury's Pyramid Stage since 2000.
+kind: act
+group: lists
+complete: yes
+asOf: the 2025 festival
+source: officialcharts.com/chart-news/every-glastonbury-festival-headliner-who-pyramid-stage; 2025 line-up news
+rejects: Pulp; Taylor Swift; Queen; Fleetwood Mac; Lana Del Rey; Dolly Parton; Kylie Minogue; Harry Styles; Sam Fender; Cher; Lizzo; Prince; Pink Floyd; Led Zeppelin; The Beatles; Madonna
+[1]
+Coldplay; Oasis; Arctic Monkeys; Radiohead; Foo Fighters
+[2]
+David Bowie; The Rolling Stones; Paul McCartney; Muse; Elton John; Beyoncé; Guns N' Roses; Metallica; Jay-Z; The Killers; Adele; Billie Eilish; U2; Kanye West|Ye
+[3]
+The Who; Bruce Springsteen; Blur; The Cure; Stormzy; Kendrick Lamar; Dua Lipa; Ed Sheeran; Stevie Wonder; Gorillaz; R.E.M.; The White Stripes; Kings of Leon; Mumford & Sons; Arcade Fire; Olivia Rodrigo; The 1975; Neil Young; Florence + the Machine|Florence and the Machine; The Verve; SZA; Rod Stewart
+[4]
+Travis; The Chemical Brothers; Stereophonics; Moby; Kasabian
+[5]
+Basement Jaxx

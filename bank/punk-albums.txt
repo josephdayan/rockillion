@@ -1,0 +1,16 @@
+prompt: Name a song on Ramones, Never Mind the Bollocks or London Calling.
+note: The debuts of the Ramones and the Sex Pistols, and the Clash's third album.
+kind: title
+group: songs
+source: original track listings
+rejects: Should I Stay or Should I Go; Rock the Casbah; I Wanna Be Sedated; Sheena Is a Punk Rocker; Rockaway Beach; White Riot; White Man in Hammersmith Palais; Blitzkrieg; My Way; Police and Thieves; I Fought the Law; Teenage Kicks; Career Opportunities
+[1]
+Blitzkrieg Bop; London Calling; Anarchy in the U.K.|Anarchy in the UK; God Save the Queen
+[2]
+Pretty Vacant; Train in Vain|Train in Vain (Stand by Me); Holidays in the Sun; Beat on the Brat; I Wanna Be Your Boyfriend; Lost in the Supermarket; Rudie Can't Fail; The Guns of Brixton
+[3]
+Bodies; Judy Is a Punk; Spanish Bombs; Clampdown; Death or Glory; Now I Wanna Sniff Some Glue; EMI|E.M.I.; Brand New Cadillac; Problems; Liar; No Feelings; 53rd & 3rd; Submission; Hateful; Jimmy Jazz; Chain Saw|Chainsaw
+[4]
+Let's Dance; I Don't Wanna Go Down to the Basement; Loudmouth; Havana Affair; Listen to My Heart; I Don't Wanna Walk Around with You; Today Your Love, Tomorrow the World; Seventeen; New York; The Right Profile; Wrong 'Em Boyo; Koka Kola|Coca Cola; The Card Cheat; Four Horsemen; I'm Not Down; Revolution Rock
+[5]
+Lover's Rock

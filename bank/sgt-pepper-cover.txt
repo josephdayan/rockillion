@@ -1,0 +1,16 @@
+prompt: Name a person pictured on the cover of Sgt. Pepper's Lonely Hearts Club Band.
+kind: person
+group: lists
+source: en.wikipedia.org/wiki/List_of_images_on_the_cover_of_Sgt._Pepper's_Lonely_Hearts_Club_Band
+complete: yes
+rejects: Elvis Presley; Mahatma Gandhi; Adolf Hitler; Jesus; Leo Gorcey; Mick Jagger; Yoko Ono; Brian Epstein; Charlie Chaplin; Winston Churchill; Che Guevara
+[1]
+John Lennon; Paul McCartney; George Harrison; Ringo Starr; Marilyn Monroe; Bob Dylan
+[2]
+Karl Marx; Albert Einstein; Marlon Brando; Edgar Allan Poe; Oscar Wilde
+[3]
+Lewis Carroll; Marlene Dietrich; Shirley Temple; Fred Astaire; Stan Laurel; Oliver Hardy; Aleister Crowley; H. G. Wells|HG Wells; Sonny Liston; Mae West; W. C. Fields|WC Fields; Carl Jung|Carl Gustav Jung; Aldous Huxley; T. E. Lawrence|Lawrence of Arabia; James Joyce; Tony Curtis; William S. Burroughs; Dylan Thomas; George Bernard Shaw; Lenny Bruce; Johnny Weissmuller; Stuart Sutcliffe; Diana Dors
+[4]
+Sri Yukteswar Giri|Swami Sri Yukteswar Giri; Karlheinz Stockhausen; Richard Merkin; Huntz Hall; Simon Rodia; Aubrey Beardsley; Robert Peel|Sir Robert Peel; Terry Southern; Dion DiMucci|Dion; Wallace Berman; Tommy Handley; Mahavatar Babaji|Sri Mahavatar Babaji; Richard Lindner; Paramahansa Yogananda|Sri Paramahansa Yogananda; Max Miller; Tom Mix; Tyrone Power; Larry Bell; David Livingstone|Dr. Livingstone|Doctor Livingstone; Stephen Crane; Issy Bonn; H. C. Westermann|HC Westermann; Lahiri Mahasaya|Sri Lahiri Mahasaya; Bette Davis; Bobby Breen; Sophia Loren; Marcello Mastroianni; Timothy Carey
+[5]
+Albert Stubbins

@@ -1,0 +1,15 @@
+prompt: Name a studio album Bob Dylan or Bruce Springsteen released in the 20th century.
+kind: title
+group: albums
+source: official discographies, 1962–1997
+rejects: Modern Times; The Rising; Love and Theft; Magic; Rough and Rowdy Ways; Devils & Dust; Working on a Dream; Wrecking Ball; Western Stars; Letter to You; Tempest; Together Through Life; High Hopes; Tracks; Before the Flood; Biograph; Live 1975–85; Only the Strong Survive
+[1]
+Born in the U.S.A.|Born in the USA; Highway 61 Revisited; Born to Run; Blood on the Tracks; Blonde on Blonde; Nebraska
+[2]
+The Freewheelin' Bob Dylan|Freewheelin; The River; Bringing It All Back Home; Darkness on the Edge of Town; The Times They Are a-Changin'
+[3]
+Desire; John Wesley Harding; Nashville Skyline; Time Out of Mind; Bob Dylan; Greetings from Asbury Park, N.J.|Greetings from Asbury Park; Tunnel of Love; The Ghost of Tom Joad; Slow Train Coming; Oh Mercy; Another Side of Bob Dylan; Infidels; The Wild, the Innocent & the E Street Shuffle; Street-Legal; The Basement Tapes; Human Touch; Lucky Town; Self Portrait
+[4]
+New Morning; Pat Garrett & Billy the Kid; Dylan; Planet Waves; Saved; Shot of Love; Empire Burlesque; Knocked Out Loaded; Under the Red Sky; Good as I Been to You; World Gone Wrong
+[5]
+Down in the Groove

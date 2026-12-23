@@ -1,0 +1,17 @@
+prompt: Name a person, place or thing in Billy Joel's "We Didn't Start the Fire".
+kind: title
+group: lists
+source: wikiwand.com List of references in We Didn't Start the Fire
+complete: yes
+rejects: Vietnam; Beatles; Martin Luther King; Rolling Stones; Cuba; Michael Jackson; Muhammad Ali; Chernobyl; Berlin Wall; Star Wars; Challenger; Elvis Costello; World War II; Watergate Hotel
+tooVague: Korea
+[1]
+Marilyn Monroe|Monroe; John F. Kennedy|JFK|Kennedy|JFK Blown Away; Elvis Presley|Elvis|Presley; Richard Nixon|Nixon|Nixon Back Again; Joseph Stalin|Stalin; Woodstock; Harry Truman|Truman|Harry S. Truman
+[2]
+AIDS; Watergate; Ronald Reagan|Reagan; Doris Day; Joe DiMaggio|DiMaggio; North Korea; South Korea; James Dean|Dean; Albert Einstein|Einstein; Bob Dylan|Dylan; Malcolm X; Ho Chi Minh; Television|TV; British Beatlemania|Beatlemania; Disneyland; Fidel Castro|Castro; Marlon Brando|Brando; Punk Rock; Cola Wars|Rock and Roller Cola Wars; The Catcher in the Rye|Catcher in the Rye
+[3]
+Red China|China; Johnnie Ray; South Pacific; Walter Winchell|Winchell; Joe McCarthy|McCarthy|Joseph McCarthy; Studebaker; The Rosenbergs|Rosenbergs|Julius and Ethel Rosenberg; H-Bomb|Hydrogen Bomb; Sugar Ray Robinson|Sugar Ray; The King and I; Dwight Eisenhower|Eisenhower; Vaccine|Polio Vaccine; England's Got a New Queen|Queen Elizabeth II|Queen Elizabeth|New Queen|Elizabeth II; Rocky Marciano|Marciano; Liberace; Rock Around the Clock; Peter Pan; Brigitte Bardot|Bardot; Budapest; Alabama; Nikita Khrushchev|Khrushchev; Princess Grace|Grace Kelly; Suez Crisis|Trouble in the Suez|Suez; Little Rock; Sputnik; Bay of Pigs|Bay of Pigs Invasion; Lawrence of Arabia; Ben-Hur; Buddy Holly; Mafia; Hula Hoops|Hula Hoop; U-2|U2; Chubby Checker; Psycho; Ernest Hemingway|Hemingway; Berlin; John Glenn; Moonshot|Moon Landing; Palestine; Wheel of Fortune; Sally Ride; Heavy Metal Suicide; Crack|Crack Cocaine; Birth Control; Pope Paul VI|Pope Paul; Charles de Gaulle|De Gaulle; Mickey Mantle|Mantle; Jack Kerouac|Kerouac; Russians in Afghanistan|Afghanistan; Ayatollah's in Iran|Ayatollah Khomeini|Ayatollah|Iran|Khomeini; Homeless Vets; Terror on the Airline|Airline Terror; Foreign Debts
+[4]
+Panmunjom; George Santayana|Santayana|Santayana Goodbye; Georgy Malenkov|Malenkov; Gamal Abdel Nasser|Nasser; Sergei Prokofiev|Prokofiev; Rockefeller|Nelson Rockefeller|Winthrop Rockefeller; Roy Campanella|Campanella; Communist Bloc; Roy Cohn; Juan Perón|Perón; Arturo Toscanini|Toscanini; Dien Bien Phu|Dien Bien Phu Falls; Brooklyn's Got a Winning Team|Brooklyn Dodgers|Brooklyn; Davy Crockett; Peyton Place; Boris Pasternak|Pasternak; Zhou Enlai|Chou En-lai; The Bridge on the River Kwai|Bridge on the River Kwai|River Kwai; Lebanon; California Baseball|California; Charles Starkweather|Starkweather|Starkweather Homicide; Children of Thalidomide|Thalidomide; Space Monkey; Edsel|Edsel Is a No-Go; Syngman Rhee; Payola; Belgians in the Congo|Congo; Adolf Eichmann|Eichmann; Stranger in a Strange Land; Ole Miss; Liston Beats Patterson|Sonny Liston|Liston|Floyd Patterson|Patterson; British Politician Sex|Profumo Affair|Profumo; Menachem Begin|Begin; Bernie Goetz|Goetz|Bernhard Goetz; Hypodermics on the Shore|Hypodermics; China's Under Martial Law|Tiananmen Square|Martial Law
+[5]
+Dacron

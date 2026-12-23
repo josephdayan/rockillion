@@ -1,0 +1,16 @@
+prompt: Name a song on Nevermind, Ten, Superunknown or Dirt.
+note: Nirvana 1991, Pearl Jam 1991, Soundgarden 1994, Alice in Chains 1992.
+kind: title
+group: songs
+source: original track listings
+rejects: Heart-Shaped Box; All Apologies; Man in the Box; Rusty Cage; Daughter; Better Man; Yellow Ledbetter; Outshined; About a Girl; Rape Me; Plush; Interstate Love Song; Hunger Strike
+[1]
+Smells Like Teen Spirit; Come as You Are; Black Hole Sun; Alive
+[2]
+Lithium; Jeremy; Even Flow; Black; In Bloom; Would?; Rooster; Spoonman
+[3]
+Polly; Breed; Something in the Way; Drain You; Fell on Black Days; The Day I Tried to Live; Them Bones; Down in a Hole; Angry Chair; Once; Oceans; Porch; Release; Garden; Territorial Pissings; On a Plain; Lounge Act; My Wave; Superunknown
+[4]
+Stay Away; Why Go; Deep; Master/Slave|Master Slave; Let Me Drown; Mailman; Head Down; Limo Wreck; Kickstand; Fresh Tendrils; 4th of July|Fourth of July; Half; Like Suicide; She Likes Surprises; Dam That River; Rain When I Die; Sickman; Junkhead; Dirt; God Smack; Hate to Feel; Iron Gland|Intro (Dream Sequence)|Dream Sequence
+[5]
+Endless, Nameless

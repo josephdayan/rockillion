@@ -1,0 +1,16 @@
+prompt: Name a song on Appetite for Destruction, Slippery When Wet or Hysteria.
+note: Guns N' Roses, Bon Jovi and Def Leppard, 1986–87.
+kind: title
+group: songs
+source: original track listings
+rejects: November Rain; Patience; Photograph; It's My Life; Bad Medicine; Always; Don't Cry; Rock of Ages; Runaway; You Could Be Mine; Civil War; The Final Countdown; Estranged; I'll Be There for You
+[1]
+Sweet Child o' Mine; Livin' on a Prayer; Welcome to the Jungle; Pour Some Sugar on Me; Paradise City; Wanted Dead or Alive
+[2]
+You Give Love a Bad Name; Hysteria; Love Bites; Nightrain
+[3]
+Animal; Armageddon It; Rocket; Mr. Brownstone|Mister Brownstone; Rocket Queen; It's So Easy; Never Say Goodbye; My Michelle; Women; Raise Your Hands; Let It Rock
+[4]
+Out ta Get Me|Out to Get Me; Think About You; You're Crazy; Anything Goes; Social Disease; Without Love; I'd Die for You; Gods of War; Don't Shoot Shotgun; Run Riot; Excitable; Love and Affection
+[5]
+Wild in the Streets

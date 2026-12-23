@@ -1,0 +1,16 @@
+prompt: Name an act that performed at Live Aid in 1985.
+note: London, Philadelphia and the satellite broadcasts. Guests count.
+kind: act
+group: lists
+source: en.wikipedia.org/wiki/Live_Aid (performers by venue)
+rejects: Michael Jackson; Bruce Springsteen; Prince; The Rolling Stones; Guns N' Roses; Wham!; Culture Club; Tears for Fears; Stevie Wonder; Bon Jovi; Genesis; Deep Purple; Depeche Mode; The Smiths; Billy Joel; Diana Ross
+[1]
+Queen|Freddie Mercury; U2|Bono; David Bowie; Madonna; Led Zeppelin
+[2]
+Elton John; Paul McCartney; The Who; Phil Collins; Mick Jagger; Bob Dylan; Black Sabbath; Dire Straits; Sting; Duran Duran; Eric Clapton; Tina Turner; The Boomtown Rats|Bob Geldof
+[3]
+Status Quo; The Beach Boys; Neil Young; Bryan Adams; Judas Priest; Santana; Run-D.M.C.; Simple Minds; The Pretenders; Tom Petty and the Heartbreakers; The Cars; Hall & Oates|Daryl Hall & John Oates; George Michael; Spandau Ballet; Ultravox; Sade; Joan Baez; Crosby, Stills, Nash & Young|Crosby, Stills & Nash|CSNY; Elvis Costello; Bryan Ferry; Adam Ant; Keith Richards; Ronnie Wood; Lionel Richie; The Style Council|Paul Weller; Paul Young; Cher; B.B. King; Robert Plant; Jimmy Page; REO Speedwagon; David Gilmour; Pete Townshend; Kenny Loggins; Brian May
+[4]
+Coldstream Guards; Nik Kershaw; Branford Marsalis; Howard Jones; Alison Moyet; Kiki Dee; Band Aid; The Hooters; Four Tops; Billy Ocean; Rick Springfield; George Thorogood and the Destroyers; Bo Diddley; Albert Collins; Pat Metheny; Ashford & Simpson; Teddy Pendergrass; Nile Rodgers; Steve Stevens; Thompson Twins; The Power Station; Patti LaBelle; Eddie Kendricks; David Ruffin; Harry Belafonte; Peter, Paul and Mary; Sheena Easton; Melissa Manchester; Dionne Warwick; Chrissie Hynde; USA for Africa; Oz for Africa; INXS; Men at Work; Little River Band; Loudness; Off Course; Takako Shirai; Eikichi Yazawa; Motoharu Sano; Meiko Nakahara; Austria für Afrika; YU Rock Misija; Autograph|Avtograf; Band für Afrika; Stavanger for Africa; Forente Artister; Kool & the Gang; Cliff Richard; Tony Thompson; Paul Martinez
+[5]
+Bernard Watson

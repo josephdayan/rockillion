@@ -1,0 +1,16 @@
+prompt: Name a member, past or present, of Guns N' Roses or AC/DC.
+note: Touring members count.
+kind: person
+group: people
+source: en.wikipedia.org/wiki/List_of_AC/DC_members, List_of_Guns_N'_Roses_members, loudwire.com line-ups
+rejects: Scott Weiland; Sebastian Bach; Steven Tyler; Nikki Sixx; Joe Perry; Dave Kushner; Shannon Hoon
+[1]
+Axl Rose; Slash|Saul Hudson; Angus Young; Bon Scott; Brian Johnson
+[2]
+Duff McKagan; Malcolm Young; Izzy Stradlin; Steven Adler
+[3]
+Matt Sorum; Buckethead|Brian Carroll; Dizzy Reed; Gilby Clarke; Phil Rudd; Cliff Williams; Stevie Young; Chris Slade; Richard Fortus; Bumblefoot|Ron Thal|Ron "Bumblefoot" Thal|Ron Bumblefoot Thal; Tracii Guns; Tommy Stinson; Josh Freese; Simon Wright; Mark Evans; Melissa Reese; Frank Ferrer; Robin Finck; Dave Evans
+[4]
+DJ Ashba|Daren Ashba; Isaac Carpenter; Bryan Mantia|Brain|Brian Mantia; Chris Pitman; Paul Tobias|Paul Huge; Rob Gardner; Matt Laug; Chris Chaney; Larry Van Kriedt; Colin Burgess; Neil Smith; Rob Bailey; Peter Clack; Noel Taylor; Ron Carpenter; Russell Coleman; Paul Matters; George Young; Tony Currenti; Bob Richards; Denis Loughlin; Bruce Howe; Paul Greg|Paul Gregg; Teddy Andreadis|Teddy Zig Zag; Roberta Freeman; Tracey Amos; Lisa Maxwell; Anne King; Cece Worrall|Cece Worrall-Rubin; Mick Sheffzick
+[5]
+Ole Beich

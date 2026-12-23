@@ -1,0 +1,16 @@
+prompt: Name a studio album by Black Sabbath, Iron Maiden or Judas Priest.
+kind: title
+group: albums
+asOf: December 2026
+source: official discographies
+rejects: Live After Death; Unleashed in the East; Blizzard of Ozz; Diary of a Madman; Ace of Spades; Master of Puppets; The Devil You Know; Holy Diver; Rock in Rio; Reunion; Iron Man
+[1]
+Paranoid; The Number of the Beast; British Steel; Black Sabbath; Iron Maiden; Powerslave
+[2]
+Master of Reality; Painkiller; Fear of the Dark; Screaming for Vengeance; Heaven and Hell; Piece of Mind; Killers; Seventh Son of a Seventh Son; Vol. 4|Volume 4|Black Sabbath Vol. 4; Sabbath Bloody Sabbath; Somewhere in Time; Brave New World
+[3]
+Sabotage; Defenders of the Faith; Turbo; Mob Rules; 13|Thirteen; The Book of Souls; Senjutsu; Firepower; Invincible Shield; Stained Class; Sad Wings of Destiny; Killing Machine|Hell Bent for Leather; Dance of Death; Rocka Rolla; Never Say Die!; Sin After Sin; Point of Entry; No Prayer for the Dying
+[4]
+Technical Ecstasy; Born Again; Seventh Star; The Eternal Idol; Headless Cross; Dehumanizer; Cross Purposes; Forbidden; Ram It Down; Jugulator; Demolition; Angel of Retribution; Nostradamus; Redeemer of Souls; The X Factor; Virtual XI|Virtual Eleven; A Matter of Life and Death; The Final Frontier
+[5]
+Tyr

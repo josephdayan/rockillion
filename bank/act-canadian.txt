@@ -1,0 +1,8525 @@
+prompt: Name a Canadian rock act.
+note: Bands or solo artists.
+kind: act
+group: acts
+source: MusicBrainz, Wikidata (scripts/catalogue)
+[1]
+Avril Lavigne|Avril Ramona Lavigne|Avril Ramona Lavigne Kroeger|Avril Lavinge|Avril Ramona Lavigne Whibley|Avril Lavine
+Bryan Adams|B.Ādamss|Brian Guy Adams|Brian Adams|Bryan Guy Adams
+Alanis Morissette|Alanis Nadine Morissette|Morissette, Alanis|Alanis|Alanis Morrissette|Alanis Morrisette|Alanis Morissete|Alanis Morisette|Morisette, Alanis
+Neil Young|N. Young|Bernard Shakey|Niel Young|Neil Young & the Shocking Pinks|Neil Percival Young|Neil Young & Friends|Neil Young & Crazy Horse|Shakey|Godfather of Grunge|Neil Percival Kenneth Robert Ragland Young
+Nickelback|Mickleback|NikelBack|Nickleback
+Rush
+Arcade Fire|The Arcade Fire
+[2]
+Sum 41|Sum41|Kaspir|The Sums
+Leonard Cohen|Leonard Norman Cohen|Leonhard Cohen|Lonard Cohen|L. Cohen
+Céline Dion|Celline Dion|Dion, Celin|Dion, Celine|Céline Marie Claudette Dion
+Finn Wolfhard
+Godspeed You! Black Emperor|God Speed You! Black Emperor|Godspeed|GYBE!|GY!BE|God's Pee
+Three Days Grace|3 Days Grace|3 Days Grave|TDG|3DG
+Simple Plan|A Simple Plan|Plan simple
+The Band|Band|Canadian Squires|Levon and the Hawks|The Crackers|The Crackers from Big Pink|The Honkies|The Levon Helm Sextet|The Ron Hawkins Quartet|The Hawks
+Billy Talent
+Chris Jericho|Moongoose McQueen|Christopher Keith Irvine|Lionheart|Capt. Spectacular|Captain Spectacular|Corazón de León|Lion Do|Y2J
+Mac DeMarco|Vernor Winfield McBriare Smith IV|McBriare Samuel Lanyon DeMarco|Mac De Marco|MacDeMarco
+Devin Townsend|Ocean Machine|Big Mac Daddy and a Side of Fries|Lord Stenchlor|Dr. Skinny|Devon Townsend|Devin Garrett Townsend
+Ryan Gosling|Ryan Thomas Gosling
+Paul Rodgers|Paul Bernard Rodgers
+Shania Twain|Twain, Shania|Eilleen Shania Twain|Eilleen Regina Edwards|Eilleen Regina Lange
+Angine de Poitrine
+Grimes|c|Claire Boucher|c Boucher|Claire Elise Boucher|Lizzy Wizzy
+Annihilator|Anihiliator|Annihiliator|Annihiltor
+Robbie Robertson|Jaime Royal Robertson|Jaime Robert Robertson|Robbie Robertson & The Red Roa|Robertson, Robbie|Jaime Robertson|Robertson|Jaime Robbie Robertson|Jaime Robert Klegerman
+The Guess Who|Guess Who|Chad Allen and the Guess Who|Chad Allan & The Expressions
+Deryck Whibley|Deryck Jason Whibley
+James LaBrie|Kevin James LaBrie
+Barenaked Ladies|BNL|Bare Naked Ladies
+Tegan and Sara|Sara and Tegan|Tegan Rain Quin and Sara Keirsten Quin
+Bachman-Turner Overdrive|Bachmann-Turner Overdrive|B.T.O.
+Skinny Puppy
+Voivod|Voi void|Voivoid|Vo vod|Voi-Vod
+Silverstein
+Mother Mother|Mother
+Chad Kroeger|Chad Kroger|Chad Robert Turton|Chad Robert Kroeger
+[3]
+Feist|Fiest|Leslie Feist
+Sebastian Bach|Sebastian Bach & Friends|Sebastian Philip Bierk
+Kataklysm
+Ronnie Hawkins|Ronald Hawkins
+Alannah Myles|Myles, Allanah|Alanah Myles|Alannah Miles|Allanah Miles|Allanah Myles|Alannah Byles
+Shawn Mendes|Shawn Peter Raul Mendes
+Broken Social Scene
+Metric
+Crash Test Dummies|Crash Test Dummys|Crast Test Dummies
+Geddy Lee|Gary Lee Weinrib|WEINRIB GEDDY LEE|Geddy Lee Weinrib
+NoMeansNo|No Means No
+Cryptopsy|Crytopsy|Gomorra
+Thousand Foot Krutch|Thousand Foot Crutch|TFK
+Joni Mitchell|Roberta Joan Anderson|Roberta Joan Mitchell|Roberta Joan "Joni" Mitchell
+Strapping Young Lad|SYL
+Alexz Johnson|Alexzandra Johnson|Alexzandra Spencer "Alexz" Johnson
+The Tragically Hip|Tragically Hip|Th Tragically Hip|The Hip
+Anvil|Lips
+Saga
+Walk off the Earth|Gianni and Sarah|WOTE
+The Agonist|Agonist
+Adam Gontier|Adam Wade Gontier
+Finger Eleven|Rainbow Butt Monkeys
+Our Lady Peace|OLP
+Propagandhi|Propaghandi
+Melissa Auf der Maur|Melisa Auf Der Maur|Auf der Maur|xMAdMx|MAdM|Melissa Gaboriau Auf der Maur
+Alexisonfire|AoF|Alexis on Fire|Alex is on fire
+John Kay|Joachim Fritz Krauledat
+A Silver Mt. Zion|ASMZ|Thee Silver Mountain Reveries|The Silver Mount Zion Memorial Orchestra And Tra-La-La Band|Thee Silver Mt. Zion Memorial Orchestra|Silver Mt Zion|Thee Silver Mt. Zion Memorial Orchestra & Tra-La-La Band|A Silver Mount Zion|The Silver Mt. Zion Orchestra & Tra-la-la Band with Choir|The Silver Mt. Zion Memorial Orchestra & Tra-La-La Band|Beckie Foon|David Payant|Eric Craven
+Bob Rock|Rock|Robert Jens Rock
+D.O.A.|D. O. A.
+Death From Above 1979|DFA|Death From Above
+Danko Jones|Rishi James Ganjoo
+Loverboy
+The Birthday Massacre|Imagica|Birthday Massacre
+Lee Aaron|The Lee Aaron Project|Lee Aron|Karen Lynn Greening
+Razor
+Gorguts
+Kittie
+Sarah McLachlan|Sarah Mc. Laughin|McLachlan, Sarah|Sarah McLaughlan|Sara McLachlan - Vox single|Sarah Mcglaughlin|Sara Mclachlan|Sarah McLauchlan|Sarah Ann McLachlan|S. McLachlan
+Buffy Sainte-Marie|Buffy St. Marie|Beverly Sainte-Marie|Buffy Saint-Marie|Beverley Jean Santamaria
+Theory of a Deadman|Theory of a Dead Man|Theroy Of A Deadman|Theory Of A Dead Man-Invisible Man|Thoery of a Deadman
+Despised Icon
+Daniel Adair|Daniel Patrick Adair
+The New Pornographers|New Pornographers|The New Pornophraphers
+Triumph
+Garth Hudson|Eric Garth Hudson
+Jason McCaslin|Cone|Jay McCaslin
+Carly Rae Jepsen|Carly Rae Jespen|CRJ
+April Wine
+Alice Merton
+Blasphemy|Gods Of War
+The Real McKenzies|The Real MacKenzies|Real McKenzies
+Spiritbox
+Randy Bachman|Randolph Charles Bachman|Randy Bacman|Bachman|Randolf Charles Bachman|Charles Spencer|Randall Bachman|R.B. Charles
+Exciter
+Paul Shaffer|Paul Allen Wood Shaffer|Paul "The Shiv" Shaffer|Paul Schaffer|Paul A. W. Shaffer
+Fucked Up|F---ed Up|F*ked Up
+Richard Manuel|Richard G. Manuel|Richard George Manuel
+Skye Sweetnam|Skye Alexandra Sweetnam|S. Sweetnam|Skye Mary Sweetnam
+Lights
+Trapt
+Men Without Hats
+Dave Baksh|Brownsound Baksh|Dave Brownsound|David Nizam Baksh
+Great Lake Swimmers
+Protest the Hero|Happy Go Lucky
+Do Make Say Think
+David Clayton-Thomas|David|David Henry Thomsett
+Marc Martel|Martel
+Corey Hart|Corey Heart|Corey Mitchell Hart
+Helix
+Woods of Ypres
+Alissa White-Gluz
+Steve Jocz|Stephen Jocz|Steveo|Stevo32
+3 Inches of Blood|Three Inches of Blood
+Burton Cummings|Burton Lorne Cummings
+Gordon Lightfoot|Lightfoot, Gordon|Gordon Meredith Lightfoot
+Frank Marino|Francesco Antonio Marino
+Bif Naked|Bif|Beth Torbert|Beth Hopkins|Beth Walker
+Amanda Marshall|Armanda Marshall|Amanda Meta Marshall
+Gob
+Pat Travers|Patrick Henry Travers
+Jeff Healey|Jeff Heale|Norman Jeffrey Healey|Jeff Healey & The Jazz Wizards
+Manafest|Chris Greenwood|Christopher Scott Greenwood
+Neil Peart|Cornelius Ellwood Peart|Neal Pert|Neil Elwood Peart
+PUP|PUPTHEBAND|Topanga
+Harem Scarem|Heram Scarem|Rubber
+Aldo Nova|Aldo Caporuscio
+Bernie Shaw|Bernard Shaw
+Hot Hot Heat
+Sloan
+Hawk Nelson
+54-40|Fifty Four Forty|Fifty Four 40|54.40
+Bruce Cockburn|Cockburn, Bruce|Bruce Cockbrun|Bruce Douglas Cockburn
+Comeback Kid|CBK
+Michel Pagliaro|Michel Armand Guy Pagliaro|Pagliaro|Pag
+Front Line Assembly|Frontline assembly|Front Line Assembly with Tiffany|FLA
+Anne Murray|Morna Anne Murray|Ann Murray|Anne Murrey|Morna Murray
+Saint Asonia
+Japandroids
+METZ
+Matthew Good|Matthew Frederick Robert Good
+Daniel Lanois|Daniel Roland Lanois|Daniel Lanoir|Lanois|Danny Lanois
+Tokyo Police Club|TPC
+Tom Cochrane|Tom Cochran|Cochrane, Tom|Thomas William Cochrane
+Mike Kroeger|Michael Douglas Henry Kroeger|Michael Kroeger|Nickelback bassist
+Tom Thacker|Thomas William Thacker|Thomas Arnold Thacker
+Win Butler|Edwin Farnham Butler III
+Emily Haines
+Archspire|Defenestrated
+Cassie Steele|Cassandra Rae Steele
+Ex Deo
+Sass Jordan|Sass Jordon|Sarah Jordan|Sas Jordon|Sarah "Sass" Jordan|Sas Jordan
+Threat Signal
+Thor
+grandson|Jordan Edward Benjamin|Jordan Benjamin
+Gowan|Lawrence Henry Gowan
+Daniel Powter|Daniel Richard Powter
+Pierre Bouvier|Pierre Charles Bouvier
+Tal Bachman|Tally Bachman|Talmage Bachman|Talmage Charles Robert Bachman|Talmage Charles Robert "Tal" Bachman
+Edwin McCain|Edwin Cole McCain
+Default|Dallas Smith, Danny Craig, Dave Benedict, Jeremy James Hora
+Hawksley Workman|Hawksley J. Workman|Ryan Matthew Corrigan
+Hedley
+Ryan Peake|Ryan Anthony Peake
+Adam Cohen
+Lynda Lemay|Linda Lemay
+Rykka|Christina Maria Rieder
+Into Eternity
+Alex Lifeson|Aleksandar Živojinović|Lerxst|Alex Zivojinovich|Victor
+Cancer Bats|Bat Sabbath
+Crystal Castles
+Frank Marino & Mahogany Rush|Mahogany Rush
+Fuck the Facts
+Sam Roberts
+Ada Rook|rooksfeather|rook
+My Darkest Days
+The Strumbellas
+Bruce Fairbairn|Bruce Earl Fairbairn
+Blue Rodeo
+Will Butler|William Pierce Butler
+Alexandre Julien|Alex Julien|HDS|Smit|Alexander Julien|Alexandre Julian|Alexander Julian|Alex Julian|Alex F. Julien|Alexander MacJulien|DJ Hack|Virkelig Død|Virkelix
+SNFU|Society's No Fucking Use
+The Dreadnoughts
+Dalbello|Lisa Dalbello|Lisa Dal Bello|Lisa Concetta DalBello|Lisa Del Bello
+Marianas Trench
+The Dears
+Patrick Watson|Patric Watson
+David Usher
+Jeff Jones|Jeffrey Robin Jones|Jeffrey Robin Jeff Jones
+Unleash the Archers
+Les Cowboys Fringants|Cowboys Fringants
+Kevin Drew
+Reset
+Rick Danko|Richard Clare Danko
+Beneath the Massacre
+Chixdiggit!
+Anthony Gomes
+Honeymoon Suite
+Neuraxis
+Stuart Chatwood
+Belvedere|Belvadere
+Faber Drive
+Blood Ceremony
+Preoccupations|Viet Cong
+The Mahones|The Mahonies
+Plume Latraverse|Plume|Michel Latraverse
+The Flatliners|Flatliners
+Jean Leloup|Jean Leloup et la sale affaire
+Cowboy Junkies|The Cowboy Junkies
+[5]
+Klaatu
+[4]
+027
+1-Speed Bike|1-Speed Fukin' Bike|one speed bike
+100 Flowers
+100 Remords
+1000lb Larry
+1051
+12 Pointbuck
+122 Greige
+13 Engines
+130Grit Sound Studio
+16mm
+1755
+1837
+1982
+2 Line Filler|Two Line Filler
+2000 A.D.
+22 HERTZ
+222's|222
+24K
+27namesfortears
+2Fast4U
+2Frères|2 Frères
+3 Gars su'l Sofa|3GSS
+30 Immolated , 16 Returned
+347aidan
+36?
+39 Steps
+3's a Crowd
+4 Minutes Later
+400 Milles
+41st and Home
+44 DEATH CLUB
+451°|451 Degrees
+49th Parallel
+5 for Trio
+5¢ Freakshow
+5 Line Legacy
+5th PROJEKT
+6 A.M.|6AM
+63 Monroe
+7 and 7 is
+713 SMACPIG nt
+9Million|9 Million
+9TAILS
+A Block of Yellow
+A Boy and his Box
+A Day as Wolves
+A Death for Every Sin
+A Devil's Din
+A Faster Now
+A Flock Named Murder
+A Foot in Coldwater|A Foot in Cold Water
+A Horse Named Friday
+A Javelin Reign
+A Joint Effort|Joint Effort
+À l'Ombre d'Héméra
+A Luna Red
+A Mile West
+A Mourning Star
+A Neon Rome
+A New Machine
+A Northern Chorus
+A Passing Fancy
+A Perfect Error
+A Perfect Murder
+A Primitive Evolution
+A Ravens Forest
+A Short Walk to Pluto
+A Spectre Is Haunting Europe
+A Taste for Blood
+A Textbook Tragedy
+A Waste Odyssey
+A Wasted Sacrifice
+A Weekend at Ramona's
+A Winter Lost
+Aaron Booth
+Aaron Lines
+Aaron Pritchett
+Aaron Solowoniuk|Aaron Ess
+Aaron Space
+Aarons & Ackley
+AAWKS
+Ab Irato
+Abaddon
+Abandon All Ships
+Abbesse
+Abbittibbi|Richard Desjardins & Abbittibb|Abbittibbi & Richard Desjardins
+Abitabyss
+Abjection
+Ablaze
+Abna Bon
+Above the Snow Line
+Abraham's Children
+Abriosis
+Abrupt Decay
+Absence of Eternity
+Absolut
+Absolute Grief
+Absolutely Free
+Absorb
+Abuse
+Abyss
+Abysseral Throne
+A.C. Newman|A. C. Newman|Allan Carl Newman
+Academy Killer
+Accursed Creation
+Aces Wild
+Achigan
+Acid Moth
+Acid Test
+AcidHydra101|acidhydra
+ACR
+Acrid
+Act of Chaos
+Acting Like Black Sabbath
+Action
+Action Sédition
+Active Dog
+ACTORS
+Actors Artificial
+Ada Lea
+Adam & the Amethysts
+Adam Baldwin
+Adam Brousseau
+Adam Mitchell
+Adam West
+Adam's Mind
+Adaptive Reaction
+Addicts of Affliction
+Ad'hurim
+Adiamorph
+Admission of Guilt
+ADO
+Adoran
+Adrenechrome
+Adrian Raso
+Adrian Robichaud
+Adrian Teacher and the Subs
+Adrian White|Dances With Chickens|Underwator
+Adversaire
+Adversarial
+Aedh
+Aegis Fang
+Aemia
+Aenygmist
+Aephorica
+Aerial
+Aerodrömme|Aerodroemme
+Aesth
+Aeternam
+Affinity
+After All
+After Funk
+After School Knife Fight
+After the Bombs
+Afterglow
+Agapè
+Age of Athena
+Age of Days|Age of Daze
+Age of Mirrors
+Age of the Fifth Sun
+Agent
+Agent Mulder
+Aggression|Aggression A.D.
+AGGRO FACTS
+Agharta
+Agonie
+Agony
+Agriculture Club
+AHI
+Ahkqueth
+AHNA
+ai/ia/af
+AIAUASCA
+Aidan Girt
+Aidan Knight
+AIDS Wolf
+Air Traffic Control
+Airship One
+Airtime
+Aja Rose|Aja Rose Bond
+ak-747s
+Akheth
+Akitsa
+Akuma
+Akurion
+Al Connelly
+AL Yeti Bones
+Alabama
+Alain Villeneuve
+Alambik
+Alan Doyle|Alan Thomas Doyle
+Alan Frew|Alan Graham Frew
+Alan Gerber
+Alan Walks
+Alana Yorke
+Alaskan
+Albatross
+Albert
+Alcoholator
+Alcoholic White Trash
+Alder|Moradin
+Alder & Ash
+Alec K. Redfearn and the Eyesores
+Alee|Alexandra Adamoski
+Alejandra Ribera|Alexandra Ribera
+Aleon
+Alert the Medic
+Alessia Cara|Alessia Caracciolo
+Alex Biro
+Alex Burger|Alexandre Beauregard
+Alex Calder
+Alex Cavern
+Alex Elliot
+Alex Henry Foster|Alex Foster
+Alex Nevsky
+Alex Robshaw
+Alexandra Lost
+Alexandre Désilets
+Alexandre St-Onge|Alexander St Onge
+Alexis Munroe|PRINCESSBRI
+Alexis Rose Radlin|Alexis
+Alfa Rococo
+Algoma
+Ali Mozneb
+Alia Synesthesia
+Alias|Alias (13)
+Alice
+Alice Glass|Margaret Osborn
+Alice Hardy
+Alicia Clara
+Alien Boys
+Alienatör
+Aliocha|Aliocha Schneider
+AlKaline
+All Good Children
+All Hands on Jane
+All Kings Assembly
+All Systems Go!
+All the Time Everywhere
+Allagash
+Allelic
+Allfather
+Allison Crowe|Alison Crowe|Allison Crowe Band
+Allô Fantôme
+Alone I Walk
+Alpha Centauri
+Alpha Galates
+Alphakill
+Alta Moda
+Altameda
+Altar of the Fuzz
+Altars of Grief
+Altered by Mom
+Altered Dead
+Althotas
+Alvar
+Alvvays
+Alyeus
+Alyksir
+Alysha Brilla
+Alyson McNamara
+:AM
+A.M. Overcast|Alex Litinsky
+Amanda Cook|Amanda Lindsey Cook|Amanda Lindsey Falk
+Amanda Rheaume|Amanda Rheume
+Amanda Stott
+Amaranth
+Ambush
+Âme Perdue
+Amelia Curran
+Amenophis
+Amero
+Amish
+Ammo
+Among Legends
+Amos Garrett|Amos Garett
+Amos the Transparent
+Amphisbaena
+A.M.S.G.
+Amy Hef|Amy Heffernan
+Amy Millan
+Amy Sky|Amy Jill Jordan
+Amy van Keeken
+Amy's Arms
+An Acoustic Sin
+An April March
+an Unkindness
+Anabolic Frolic
+Anagram
+Anal Ulcer
+Anarchy 99
+Anathematize
+Ancestors Revenge
+Ancestral
+Anchoress
+Ancient Greens
+Ancient Machine
+Ancient Obliteration
+Ancient Shapes
+Ancient Thrones
+Ancient Tundra
+Anciients
+...And the Circus Leaves Town|Voodoo Caravan
+...And the Saga Continues
+Andee
+André
+André Ethier
+Andre Papanicolaou
+Andrea Ramolo
+Andrée Watters|Andrée Waters|Andrée Watters-Michaud
+Andrew Austin
+Andrew Barr|Andrew Gilmore Barr
+Andrew Cameron|Louis Λ|Louis A
+Andrew Cash
+Andrew F
+Andrew Johnston
+Andrew Newton
+Andrew Rodriguez
+Andrew Scott|Andrew Walter Gibson Scott
+Andrew Tweedy
+Andrew Vincent
+Andrew Waite
+Androgyne
+Androgynous Mind
+Android Monk
+Andy Creeggan
+Andy Dimond & the Wholesome Omens
+Andy Dixon
+Andy Kerr|Andrew David Kerr
+Andy Shauf
+Anemone|Chloé Soldevila
+Anemonia
+Ange Alero
+Angel Forrest
+Angel on Fire
+Angela Desveaux|Angela Deveaux
+Angelfall
+Angelica
+AngelMaker
+Angered Wrecks
+Angnath
+Angrboða
+Angry Snowmans
+Anhkrehg
+Ani Kyd
+Anick
+Anik Jean
+Anilah
+Animal|Animal Band
+Animal Nation
+Animal Omen
+Animal Parts
+Animal Slaves
+Animalia|Jill Krasnicki
+Animate
+Animatist
+Animosity
+Ann Mortifee
+Anna Pest
+Annabelle Chvostek|Anabelle Chvostic
+Annacis
+Anne Janelle
+Annette Campagne
+Annick Giroux|Satannick
+Annie-Claude Deschênes
+Annie Major-Matte|EDNA
+Annie Perrier
+Anomalies
+Anonyme
+Anonymus|Anonymous
+Another Joe
+Antania
+Antarticus
+Antediluvian
+Anthagonist
+Anthem Red
+Antheraea
+Anthony (H)
+Anthrodynia
+Anthym
+Anti-Criss
+Anti-God Hand
+Anti-Spectacular|Alex Hood|Haus of Decline
+Antibodies
+Antichrist
+Antigen Shift
+Antiquus
+Antixx
+Antlion
+Antoine Aspirine
+Antoine Corriveau
+Antoine Gratton|Gratton, Antoine
+Anton Evans
+Anunnaki
+Anxiety
+Anyway // Any Way
+Anyway Gang
+A.O.T.
+Apatharia
+Ape War
+Apes
+Apeshit Simians
+Aphazia
+Aphrodite
+Apocalypse
+Apocalyptic Fear
+Apogean
+Apollo Ghosts
+Apollo Suns
+Apollyon
+Apophis
+Apostasy
+Apostle of Hustle
+Apothesis
+Appalaches
+Approached by a God
+Après l'asphalte
+Aquarelle
+Aquarius Dreams
+Aramis
+Aranarth
+AraPacis
+Arbitrator
+Arcane Ghosts
+Archagathus
+Archival
+Archons
+Arcnaut
+Arctos
+Arden McManus
+Ari Hicks
+Ariane Racicot
+Ariel
+Ariel Engle
+Ariel Posen
+Arielle Soucy
+Arise and Ruin
+Arkayic Revolt
+Arkells|Charlemagne
+Arkenfire|Arken Fire
+Arkham Dispatch
+Arklay Mountains
+Arkodaemik
+Arkos
+Arlequin Grey
+Arlibido
+Armchair Cynics
+Armenia
+Armistice
+Armoros
+Arm's Length
+Army Girls
+Arnold Lanni|Arnold David Lanni
+Arnstadt
+AroarA
+Arrival of Autumn
+Arrow in the Quiver
+Arsenic
+Arseniq33|Arseniq 33
+Art Bergmann|Art Bergman
+Art d'Ecco
+Art of Dying
+Art of Time Ensemble
+Artach
+Arthropoda
+Article One
+Artificial Joy Club
+arttheboy|Art Jimenez
+Arvida Crew
+Aryan
+As Autumn Calls
+As the Poets Affirm
+As The Structure Fails
+As the World Fades
+As We Break
+Asado
+Asbestos
+Ascariasis
+Ascension Method
+Aselin Debison|Aselin Ettinger
+Asexuals
+Asgard
+Ashbreather
+Ashed
+Asher
+Ashley MacIsaac|Ashley MacIsaac & Friends|Ashley McIsaac
+Ashley Shadow
+Asphyxiated
+Aspire
+Assailant
+Assassinate the Following
+Assassin's Blade
+Assault
+Assertion
+Astaroth Incarnate
+Astra Zero|AstraZero|Dustin Nicholls
+Astrakhan
+Astral Bell
+Astral Gates
+Astral Gunk
+Astral Path
+Astral Swans
+Astral Witch
+Astrology Girl
+Astrophe
+At the Mercy of Inspiration
+At Times of Madness
+Atavistia
+A.T.E.R.
+Atheretic|Brain Dead|Satanized
+Atlas Strategic
+Atom Division
+Atomic 7
+Atomic Order|Rebel Yell
+ATOMIS
+Atoms to Ashes
+Atomzero
+Atræ Bilis
+Atramentus
+Atroce
+Atrous Leviathan
+Atsuko Chiba
+Attack in Black
+Attack of the Microphone
+!ATTENTION!
+Attica Riots
+Attilan
+ATTLAS|Jeffrey Hartford
+Attrition
+audry|noiz|Audry Thurber
+Aufnorden
+Augurium
+Augury
+Aulnes
+Aumnarium
+Aunty Social|Daniela Gitto
+AURAS
+Auroch
+AUS!Funkt
+Austra
+Aut'Chose|Aut Chose
+Autobody
+Autogramm
+Autolysis
+Autonoesis
+Autumna
+Autumn's Tomb
+Avalon
+Avarice
+Avec le soleil sortant de sa bouche
+Avec pas d'casque
+Avec Plaisir
+Avenue
+Avi Katz
+Aviator Shades
+Avikari
+Avitas
+Avro
+Awake & Dreaming
+Away Forward
+Awna Teixeira
+Ax
+Axed Up Conformist
+AXIMETRIK
+Axis of Advance
+AXLAUSTADE
+Axxion
+Ayahuasca
+Ayal Senior
+Ayla Tesler-Mabé
+Ayria
+Aysanabee
+Azeda Booth
+Azothyst
+B. B. Gabor|BB Gabor
+Bønanza
+B-Squad
+B.A. Johnston|B A Johnston|Christian Johnston
+Bab
+Babak Amini
+Babe Rainbow
+Babins|Les 8 Babins
+Baby Control
+Baby Eagle
+Baby Jey
+Baby Nova|Kayleigh O'Connor|Kayleigh Katherine Ann O'Connor
+Babygirl
+Baby's First Pistol
+babysitter
+Babysugarbag
+Bacchus
+Bachman & Turner
+Bachman Cummings|Randy Bachman & Burton Cummings
+Back Breaker
+Backseat Dragon
+Backxwash
+Backyard Riot
+Bad Blood
+Bad Channels
+BAD CHILD|Isaiah Steinberg|Isaiah Benjamin Steinberg
+Bad Egg
+Bad Girls
+Bad Luck #13
+Bad Pop
+Bad Waitress|The Nude Dogs
+BADMNY
+Bahamas|Afie Jurvanen
+Bakunin's Bum
+Balacade
+Balcon sans princesse
+Bald Vulture
+Baleful
+Balkan
+Balkan Shmalkan
+Balloon Fight
+Bam Boo|Bamboo
+Bambies
+Bananahaus
+Bane
+Bane and Illusion
+Bankrobber
+Banlieue Rouge|Banlieu Rouge
+Banzai
+Baptists
+Baptized in Blood
+BAR DOWN
+Barbarella
+BarbeRousse
+Barbra Amesbury
+B.A.R.F.|Blasting All Rotten Fuckers
+Barlow
+Barn Burner
+Barney Bentall|Barnard Franklin Bentall
+Barney Bentall and the Legendary Hearts|Barney Bentall and The Lonely Hearts
+Barrasso
+Barrdo
+Barre à clou
+Barren Canyon
+Barricade Mentale
+Barrows
+Barry Allen|Barry Allen Rasmussen
+Barry Paquin Roberge|BPR
+Barry Stock|Barry James Stock
+Barstool Prophets
+Bart
+Barzin
+Basalte
+Basement Revolver
+Basement Superheroes
+Bash Your Brains In
+Basia Bulat|Barbara Josephine Bulat|Basia Bullit
+Basic White
+Bašmu
+Bass Is Base
+Bastard Child Death Cult
+Bastardator
+Bastards and the Buzzards
+Basterds
+Bates Motel
+Bathurst
+Battered Wives
+Battle of Santiago|The Battle of Saantiago
+BattleSmash
+Battlesoul
+Bauxite
+Bayonet Dismemberment
+BBMpire
+Be Afraid
+Beach Bodies
+Beachglass
+Beams
+Beard Springsteen
+Bearfoot
+Bearings
+Bears of Legend
+BEARSHARK
+Beat Cops
+Beat Material
+Beatrice Deer
+Beau Dommage
+Beau Turner
+Beautiful Nothing
+Beauts
+Beaver Fever
+Becomes Astral
+Becoming the Dead
+Bed of Stars
+Bedouin Soundclash|Bedouin Soudclash
+Bedrökk
+Bedroom Eyes
+Bedwetters Anonymous
+beekeeper
+Before the Black Gates
+Before the Flood
+Beggin for Oxys
+Beginners Guide to Endings
+Begonia|Alexa Dirks
+Begotten
+Begrime Exemious
+Behaviors
+Behind Blind Eyes
+B'ehl
+Beholder
+Behrooz Paygan
+Beija Flor
+Beksinski
+Beliefs
+Believe
+Belinda Metz
+Bell Orchestre|The Bell Orchestre|Bell Orchestra
+Bella
+Bella Clava
+Belle Plaine
+Belleville Tweed
+Bellwoods
+Belly Hatcher
+Below the Sea
+Ben Caplan
+Ben Cottrill
+Ben Haskins
+Ben Rogers
+Ben Somer
+Ben Teeney
+Bend Sinister
+Bend The River
+Bendo Sex
+Beneath the Temple
+Benedict Marsh
+Benevolent Sun
+Benhur
+Benjamin Kowalewicz|Ben Kowalewicz|Benjamin Ian Kowalewicz
+Benjamin's Kite
+Benoît David|Benoît Gérard Guy David
+Bent
+Bent Wind|Bentwind
+Bentroots
+Berlin
+Berlin Babylon
+Bernache
+Bernadette
+Bernard Falaise
+Bernie LaBarge
+Besieged
+Best Fern
+Best Night Ever
+Bestial Putrefaction
+BETABOYS
+Beth
+Bethany Reid
+Béton Armé
+Betrayer
+Betrayers
+Betty Bonifassi|Béatrice Bonifassi
+Betty Moon
+Beyond
+Beyond Creation
+Beyond Decay
+Beyond Possession
+Beyond the Dune Sea
+Beyond the Ninth Wave
+Bhopal's Flowers
+Biblical
+Big Bang
+Big Blue Sun
+BIG/BRAVE
+Big Brother
+Big Dick
+Big Durty
+Big Flakes
+Big House
+Big Jeezus Truck
+Big John Bates|John Douglas Bates
+Big John Bates & the Voodoo Dollz
+Big John Bates: Noirchestra
+Big Lonely
+BIG MILK
+Big Old Eyes
+Big Picture
+Big School
+Big Share
+BIG STAR BABY
+Big Sugar
+Big Wreck
+Bigfoot Coroners
+Bigger Fish Than Guns
+bignic|Big Nic
+Biipiigwan
+Bike Thiefs
+Biljanaires
+Bill Bourne & Tippy Agogo
+Bill Durst
+Bill Henderson
+Bill Plaskett
+Bill Priddle
+Bill Runge
+Bill Usher
+Bill Wallace
+Billy and the Lost Boys
+Billy Charne
+Billy Guitar & the Nighthawks|Billy Guitar & Knighthawks
+Billy Klippert
+Billy the Kid
+Billy Van Singers
+Bim
+Bionic
+Bipsautru
+Bird Problems
+Birds of Paradise
+Birds of Wales
+Birmani
+Birthday Girls
+Bisbâyé
+Bishop Morocco
+Bishops Green
+Bison B.C.|Bison
+Bitch Lap Lap|Leslie Feist
+Bitter Grin
+Bitter Kids
+Bitter Rivals
+Bitter Saints
+Black Bambi
+Black Baron
+Black Betty
+Black Cat # 13
+Black Cat Attack
+Black Death Cult
+Black Diamond Bay
+Black Dog
+Black Dresses
+Black Earth
+Black Electric|BlackElectric
+Black Empire
+Black Feelings
+Black Galaxy
+Black Iron Prison
+Black Knight
+Black Kronstadt
+Black Kruud
+Black Lungs
+Black Mastiff
+Black Moor
+Black Mountain
+Black Ox Orkestar
+Black Pontiac
+Black Pool|Blackpool
+Black Rose Maze
+Black Sails for Red Seas
+Black Sheep
+Black Ships
+Black Stone
+Black Stone Hearts
+Black Sugar
+Black Suit Devil|Andy Du Rego
+Black Thunder
+Black Tower
+Black Tremor
+Black Walls
+Black Wizard
+blackberryjam
+Blackened Blues
+Blackguard
+Blackie and the Rodeo Kings
+Blackrat
+BlackScorn
+Blackstone
+Blackthrone Ascension
+Blaine Thurier
+Blair Thornton
+Blaise Pascal
+Blake
+Blame The Name
+Blanche
+Blanche Noirceur
+Blank Cinema
+Blank Crowd
+Blankstare
+Blastcaps
+Blaster
+Blastomycosis
+Bleached Heat
+Bleed American
+Bleeding Out
+Bleeding Remains
+Bleeker|Bleeker Ridge
+Blemish
+Blessed
+Blessed by a Broken Heart
+Blessing
+Bleu
+Bleu Jeans Bleu
+BLEVK
+Blight
+Blimp
+Blimp Rock
+Blind Witness
+Blinded by Faith
+Blinded in Bliss
+Blindedbylife
+Blinker the Star
+Bliss
+Bliss Fields
+Blituri
+Blitz//Berlin
+Blix
+Blonde Diamond
+Blood Covenant
+Blood Libel
+Blood Meridian
+Blood of Christ|The Blood of Christ
+Blood of the Fallen
+Blood of the Phoenix
+Blood Revolt
+Blood Sausage|Blood Saussage
+Blood Skin Atopic
+Bloodrhine
+Bloodshot Bill|Bloodshot Bill & the Hubcaps
+Bloody Chicletts
+Bloody Gears
+bloom
+Blosse
+Blü Psyche
+Blue Cheese
+Blue Fantasy
+Blue Max
+Blue Monday
+Blue Northern
+Blue Peter
+Blue Sky Miners
+Blue Youth
+blueScreen
+Blume
+Blundermen
+Blurtonia
+Boats
+Bob Bissonnette|Roberto Bissonnette
+Bob Bossin
+Bob Davies
+Bob McBride|Robert Bruce McBride|Bobby McBride
+Bob Ruzicka
+Bob Segarini|Robert Joseph Segarini|Segarini
+Bob Wiseman
+Bobby Curtola|Robert Allen Curtola
+Bobnoxious
+Bob's Your Uncle
+Bocce
+Bocephus King
+Bodega
+Bodh'aktan
+Bodhi Jones
+Body Electric
+body nest
+Bodyrot
+Bodywash
+Bogey
+BOIDS
+Boize|Bottled Ordeals & Insane Zany Experiences|Boize-Mormentum
+Bolus
+Bomata
+Bombnation
+Bombs Over Providence
+Bon Enfant
+Bond|Common Bond
+Bonds of Mara
+Bone Fetish
+Boneyard
+Bong Jovi|BONGJOVI
+Boniface
+Bonjour Brumaire
+Bonnie Dobson
+Bonnie Doon
+Bonnie Trash
+Bonus Boys
+Booji Boys
+Bookakee
+Bookclub
+Boom Desjardins|Daniel Desjardins
+Boot Leg
+Bootknife
+Bootleg Catch Up
+Bootlicker
+Bootsauce
+Bordeen
+Boréal
+Boreal Sons
+Borealis
+Boréalys
+Borislav Mitić
+Born Dead Icons
+Born Divided
+Born Gold
+Born Ruffians
+BornBroken
+BORT
+Bossanova
+Botfly
+Bottom Rockers
+Bouchard's Xperiment
+Boulevard
+BOUNDARIES
+Bourbon Tabernacle Choir
+Boxcar Cadavres
+Boy
+Boy Golden
+Boys Brigade
+Boys Night Out|BoysNightOut
+Boys Who Say No
+Brace
+Brad Conrad Wiebe|Brad C Wiebe
+Brad Kent
+Brad Roberts
+Brad Sucks
+Brady Enslen
+Brady Harding
+Brae
+Brahman
+Braids|The Neighbourhood Council
+Brain Bent
+Brain Puker
+Brain Size 61
+Brain Stem
+Bran Van 3000
+Brand New Unit
+Brand of Sacrifice
+Brandon Isaak
+Brandon Paris
+Brandon Wolf
+Brandt Fradette
+Brandyn Hazelton
+Brant Pethick
+Brass
+Brass Camel
+Brass Tacks
+Brasse Camarade
+Brasser
+Brasstronaut
+Brat Kings
+Brave Belt
+Brave Shores
+Bravestation
+Brazen
+BREACH
+Breached
+Breaking the Silent
+Breaking Violet
+Breakpoint
+Breakwater
+Brèche
+Breeding Ground
+Breen LeBoeuf
+Breeze
+Brégent
+Brendan Canning
+Brendan Reed
+Brent Belke
+Brett Alexander
+Brett Kissel
+Brews Willis
+Bria
+Bria Salmena
+Brian Blain
+Brian Borcherdt
+Brian Byrne
+Brian Cober
+Brian Doerksen|Acoustic Worship With Brian Doerksen|Brian Doerkson
+Brian Greenway|Brian Gilbert Greenway
+Brian King
+Brian Melo
+Brian Roy Goble|Brian Wimpy Roy Goble
+Brian Russell
+Brian Taylor|Brian Tailor
+Brian Vollmer
+Bricks
+Bridge
+Brief Respite
+Brighton Rock
+brilliantfish
+Bring Down Whitey
+Bring Smoke
+Britt Black
+Brixton Robbers
+BRKN LOVE
+Brock Pytel
+Broken Culture
+Broken Fog Machine
+Broken Girl
+Broken Glass Kids
+Bronies for Kindness
+Bronze Medals
+brookelynn|brooke lynn|prodbrooke
+Broomfiller
+Broomsticks and Hammers
+Brought by Pain
+Brown Brigade
+Brown Dwarf
+Bruce Guthro|Gregory Bruce Gouthro
+Bruce McCulloch|Bruce Ian McCulloch
+Bruce Palmer
+Bruce Peninsula
+BRUE
+Brûlephare
+Brulvahnatu
+Brume d'automne
+Brundlefly
+Brutal Chérie
+Brutal Knights
+Brutal Slam Death
+Brutal Youth
+Brute
+Brutus
+Bry Webb|Bryan Webb
+Bryce Jardine
+Bubaiskull
+Buckets Of
+Buddie
+Buddy Black
+Buff
+Bujo
+bülow|Megan Bülow|Megan Buelow
+BUM
+Bunchofuckingoofs
+Bündock
+Bung
+Bunny
+Burden of Ymir
+Burdizzo
+Burial Etiquette
+Burial Shrine
+Buried Inside
+Burn The Louvre
+Burning Borders
+Burning Ghats
+Burning Love
+Burning the Oppressor
+Burnt Black
+BurnThe8Track|Burn the 8 Track|Burn the Eight Track
+Burs
+Burst Synapse|Mercer
+Bush
+Bushwhacker
+Bussieres
+Buzzard
+By a Thread
+By Divine Right
+Byron Stroud|Sickie Moochmaster, Lorde of Greased Thunder
+Bywater Call
+C and C Surf Factory
+C H R I S T
+Cable Street
+Cabron
+Cactus Vella
+Cadaveric Lividity
+Cade
+Cadence Weapon
+Cadillacs & Cadavers
+Caféïne
+CAGEDANCR.
+Cairo
+Calculating Collapse
+Caledonia
+Call of the Wild
+Calling All Captains
+Calling of Phasmic Presence
+Calpurnia
+Calufrax
+Calum Graham
+Calvaire
+Calvin, Don't Jump!
+Calvin Love
+Cam Maclean
+Cam Pipes|Cameron Todd Pipes|Cameron Pipes
+Cameron Findlay
+Cameron Whitcomb|Cameron Donald Whitcomb
+Camille Delean
+Camionnette
+Camouflage Nights
+Camp Radio
+Campbell & Johnston
+Canary Mine
+Canceric
+Candle Opera
+Cannabus
+Cannons|Autumns Cannon
+CANO
+Cantique Lépreux
+Capitaine Nô|Pierre Leith
+Capitaine Révolte
+Capitalist Alienation
+Capitol
+Capitol 6
+Capozzi Park
+Capsules of Energy
+Captain Tractor
+Caramel
+Carbon Martyr
+Carcosa
+Cardboard Brains
+Cardinal
+Cardinals Pride
+Career Suicide
+Cares
+Carey Mercer
+Cargo Culte
+Caribou|Caribou (formerly Manitoba)|Manitoba
+Carl Dixon
+Carm Mascarenhas
+Carmen Townsend
+Carole Pope
+Caroline Brooks|Caroline Brookes|Caroline Marie Brooks
+Carolyn Dawn Johnson
+Carolyn Mark|Carolyn Mark & Her Room-Mates|Carolyn Mark and the Room-Mates
+Carpenter
+Carried Away
+Carrom
+Carry Me Home
+Carter Behnke
+Carthage
+Cary Clouser
+Cary Heuchert
+Casey Baker & The Buffalo Sinners
+Casey MQ|Casey Manierka-Quaile
+Casinos
+Casket Slime
+Casper Skulls
+Cassandra Vasik
+Cassiopée
+Castlefield
+Casual Rites
+Casualties of Cool
+Cat
+Catapult
+Catastrophic Hemorrhage
+Category VI
+Cathartic Demise
+Catherine Durand
+Catherine Leduc
+Catherine Major
+Cathy Young
+catl.
+Catlow
+Catman Cohen
+CatNick
+Catriona Sturton
+Cats Millionaire|Cats Milly|Cats Mils
+Catscan
+Catuvolcus
+Cauchemar
+Cauldron
+Caustic
+Cauterize
+Cavaliers
+Cave Palace
+Caveat
+Caveboy
+Caveman & the Banshee
+Cavernous
+Cayenne
+Cayley Thomas
+CC Voltage|C. C. Voltage
+ce qui nous traverse
+Cedar Park
+Cedric Noel
+Celeigh Cardinal
+Cell Deth
+Cell Press
+Cellphone
+Centaurus
+Central Nervous System
+Centuries of Decay
+Century Palm
+Cephalectomy
+Cepheid
+Ceremonial Bloodbath
+Cervical Slot
+César et les Romains
+Cetascean
+cEvin Key
+C.F. "Fred" Turner|Fred Turner|C.F. Turner
+Chad Allan|Chad Allen|Allan Peter Stanley Kowbel
+Chad Kichula
+Chad Richardson
+Chad VanGaalen|Chad Van Gaalen|VanGaalen, Chad
+Chadhel
+Chain Rule
+Chain Strikers
+Chain Whip
+Chainbreaker
+Chainfall
+Chalice and Blade
+Chalice of Vomit
+Chalk Circle
+CHANCES
+Change of Heart
+Channeldrive
+Chantal Kreviazuk|Chantel Kreviazuk|Chantal Krevizuk
+Chaoist
+Chaos Catharsis
+Chaosick
+Chapeau
+Chapeaumelon
+Chariots of the Gods
+Charles Spearin
+Charles Thibeault
+Charlie A'Court
+Charlie Angus|Charles Joseph Angus|Chuck Angus
+Charlie Houston
+Charlotte Cardin|Charlotte Cardin-Goyer
+Charlotte Cornfield
+Chârogne
+Chase the Bear
+Chaser
+Chasing Curiosity
+Chasing Jones
+Chasmdweller
+Chasse-Galerie
+Chastity|Brandon Williams
+Chätiment
+Ché Aimee Dorval
+Che: Chapter 127
+Cheap Whine
+Checkerlads
+Cheepshot
+Cheerleader 666
+Chernobyl Wolves
+Cheryl Lescom|Cheryl Lescombe
+Chester
+Chet
+Cheticamp
+Chic Gamine
+Chicklet
+Chief State
+Chiiild
+Chiller
+Chilliwack
+Chimo!
+Chimp Change
+China
+China Syndrome
+Chinatown
+Chinawoman
+Chinese Medicine
+chipmunks on 16 speed
+Chiwawa
+Chloe Watkinson
+Chloris
+Cho Loco
+Chocolat
+Choke
+Chokehold
+Cholera
+Chore
+Choses Sauvages
+Chris Angel
+Chris Brown|Hugh Christopher Brown
+Chris Colepaugh and the Cosmic Crew
+Chris Cresswell
+Chris Hadfield|Chris Austin Hadfield
+Chris Hannah|Glen Lambert|Christopher Hannah
+Chris Houston
+Chris Janz
+Chris Koster
+Chris Murphy
+Chris Murray
+Chris Peterson|Christopher Garet Peterson
+Chris Picco
+Chris Tarry
+Chris Valagao|Dr. Heathen Hooch, Lorde of Ass-Fire|Chris Valago
+Chrissy Steele
+Christian
+Christian Hansen
+Christian Head
+Christian Poirier
+Christiana
+Christians
+Christina Martin
+Christine Campbell
+Christine Fellows
+Christine Sixteen
+Christmas
+Christo Graham
+Christophe Lamarche-Ledoux|Christophe Lamarche
+Christopher Cape
+Christopher Carrion
+Christopher Kearney
+Christopher Smith
+Chron Goblin
+Chronic Submission
+Chronobot
+Chthe'ilist
+Chubb
+Chuck Biscuits
+Chuck Comeau|Charles-André Comeau
+C.H.U.D.
+Chûnk
+Chupacabra
+Chyld
+C.I.B.D|C.i.D.B.
+Ciel|Cindy Li
+Cimetière
+Cinderheart
+Cindy Bédard
+Cindy Lee
+Circle of Ghosts
+Circle of Salt
+Cirkus
+Cirrata
+Cirrho|Cirrhose et Cendrier
+City and Colour
+City Builders
+City of Fire
+City of Glass
+Citywide Vacuum
+CJ Smith
+Claire Coupland
+Claire Vezina
+Clarknova|Clark Nova
+ClassX
+Claude Dubois|Claude André
+Claude Lafrance
+Claude McKenzie
+Claudelle
+Claudia Bouvette
+Claymore
+Claymouth
+Clayton Worbeck
+Cleave Anderson
+Cleaver
+Clementine XO
+cleopatrick
+Cleõphüzz
+Cleveland Steamer
+CLIFFORD THE DUKE
+Clinton St. John
+Cloaker
+Cloaque
+Cloned Apparition
+Close Talker
+Closet Monster
+Closure
+Cloud Sick
+Clouds Become Oceans
+Clover Honey
+Club Sofa
+Clues
+C'mon
+CNS
+CO/NTRY
+Coal
+Coat of Grime
+Cobra
+Cobra Noir
+Cochrane
+Cockatoo
+Coco Love Alcorn
+Coco Méliès
+Code 18
+Code 22
+Code Pie
+Cody Allen
+Cody Taylor
+Coe Hill
+Coffin Birth
+coffret de bijoux
+Coins Parallèles
+Cola
+Cold Creek County
+Cold Driven
+Cold Fame
+Cold Shoulder
+Coldfront
+Cole Rolland
+Colectivo|Collectivo
+Coleman Hell|Coleman Richard Hell
+Coléoptère
+Colin Bernard
+Colin Cripps
+Colin James|Colin James and the Little Big Band|Colin James Munn
+Colin Linden|Colin Kendall Linden
+Colin MacDonald
+Colin Munroe
+Collagen
+Colleen Rennison
+Color Me Psycho
+Colorsfade|Colors Fade
+Colour Wheel
+Column of Heaven
+Comadose Labs
+combo meal|Sean Carriere
+Comet Control
+Comme dans un film
+Commitment
+Common Holly
+Community Theatre
+Commuovere
+Complete
+Complicit
+Complot!
+Composit
+Compromise
+Concealer
+Concept|Humanist Advent Concept
+Concert
+Condition
+Conduct
+Coney Hatch
+Confined To Oblivion
+Confiture Maison
+Conflicted
+Conflit Majeur
+Conflux
+Congealed Flesh
+Conifère
+Conman
+Connexion
+Connie Kaldor|Connie Isabelle Kaldor
+Connie Scott
+Connies|Les Connies
+Connivence
+Conniving Cadavers
+Conqueror
+Conroy Ross
+Consilium
+Constant Joy
+Constantines|The Constantines
+Contain
+Contemplator
+Contention
+Contraction
+Contradictions
+Contrevent
+Contrived
+controller.controller|Controller. Controller
+Conventum
+Cookie Duster
+Cool Blue Halo
+Copilots
+Copper Crown
+Copperhead
+Copperpenny
+Coprolith
+Copyright
+Corail
+Coral Egan
+Corbach
+Corbeau
+Corect Spelling|Correct Spelling
+Corinna Rose
+Corky and the Juice Pigs
+Corky Laing|Laurence Laing
+Cornshed
+Corpse Fighter
+Corridor
+Corrigan Fest
+Corrode
+Corrupt Leaders
+Corruption
+Cortisol
+Corvus the Crow
+Cory Marks|Cory Marquardt
+Cosmetics
+Cosmic Witchery
+Cosmica
+Cosmophone
+Couchwrecked
+Count Vlengar
+Countdown to Oblivion
+Counterparts
+Coup De Masse
+Courage My Love
+Courtney LaPlante
+Cousin Harley
+Cousins
+Couteau Papillon|Philippe Lachance
+couzinet
+Covert Forces
+Coyote
+Coyote Bill
+CPC Gangbangs
+CRABE
+Crack Cloud
+Crackers
+CrackGate
+Craig Northey
+Craig Ruhnke|Craig Wells Ruhnke
+Craig Stickland
+Crangela
+Cranitripsy
+Cranium|Sinister Witch
+Crash Karma
+Crash Kelly
+Crash Parallel
+Crash ton rock
+Crash Vegas
+Crashing Lights
+Craters
+Crazy Rhythm Daddies
+Creature
+Creeping Beauty
+Cremation
+Crepitus
+Crépuscule
+Criminal Hero
+Crimson Shadows
+Crimson Witch
+Cripple Creek Fairies
+crisis sigil
+Critical Hit!
+Critical Mass
+Cromlech
+Cromm Cruaich
+Crooked Brothers
+Cross Check
+Cross Dog
+Crosss
+Crowbar|King Biscuit Boy with Crowbar|King Biscuit Boy and Crowbar
+Crown Lands
+Crown of Antlers
+Crown of Madness
+CrownCuss
+Crowned King
+Crucible of Sorrow
+Crumb
+Crusades
+Crush
+Crush Luther
+Cry of the Afflicted
+Crypt
+Crystal
+Crystal Castle
+Crystal Coffin
+Crystal Pistol
+Crystalz
+Csejthe
+Csilla's Star is Gone
+ctznshp|C T Z N S H P
+cub
+Cud Eastbound
+Cuff
+Cuff the Duke
+Cul-De-Sac
+Cult of Azura
+Culte d'Ébola
+Cultist
+Cultovar
+Cum Sock
+Cumgun
+Cunt Punt|cvntpvnt|cvnt pvnt
+Cunter
+Cupcake
+Cure-Pipe
+CuréLabel|Curé Label
+Curious George
+Current Swell
+Curse of Decay
+Curse of Kuru
+Cursed|The Cursed
+Cursed Altar
+Curtis Craeger
+Cut Cult
+Cyberaktif
+Cydemind
+Cygnets
+Cygnus
+Cyphier
+D2UR
+da nang
+Dad Sports
+Dad Thighs
+Daddy's Hands
+Daedalean Complex
+Daemogog
+Daemon Grey
+Daeodon
+Dagan Harding
+Dagger
+Daggermouth
+Dahmer
+Dakona
+Dale Boyle
+Dale Martindale|Dale Martin Martindale
+Dale Morningstar
+Dale Murray
+Dali Van Gogh
+Dalia Shusterman|Dalia Garih
+Dallas Harms|Dallas Leon Harms
+Dallas Smith|Dallas Hendry Smith
+Damagers
+Damhnait Doyle|Davnet Doyle
+Damien Robitaille
+Dammit Goldie|DammitGoldie
+Damn 13
+Damn Pigeon
+Damnation
+Dan Beehler
+Dan Bigras
+Dan Boeckner
+Dan Bremnes
+Dan Bryk
+Dan Daraîche
+Dan Darrah & The Rain
+Dan Doiron
+Dan-Georges McKenzie
+Dan Mangan|Dan Mangan + Blacksmith|Daniel Elisha Mangan
+Dan Roberts
+Dan Snaith|Daniel Victor Snaith|Daniel Snaith
+Dana Dentata
+Dana Gavanski
+Dance Electric
+Dance Laury Dance
+Dance Yourself to Death
+Dancing On Fire
+Dancing With Paris
+Danger Box
+Dani Nash
+Daniel Band
+Daniel Boucher
+Daniel Gauthier
+Daniel Greaves
+Daniel Isaiah
+Daniel MacMaster
+Daniel Matto
+Daniel Mongrain
+Daniel Romano|Dan Romano
+Daniel Romano's Outfit
+Daniel Simard
+Daniel Wesley
+Danielle Duval
+Danny Davies
+Danny Letendre-Lavigne
+Danny Michel
+Danny Michel & The Benque Players
+Danny Olliver
+Danny Rebel & the KGB
+Dano LeBlanc|Daniel LeBlanc|Dan-O LeBlanc
+Dante DeCaro|Dante Nicholas DeCaro
+Dany Bédar
+Dany Laj
+Dany Laj and the Looks
+Dany Nicolas
+Dany Placard
+DAPHNE
+Daphni|Daphni (Caribou)|Daniel Snaith
+Darby Mills
+Dark Bird|Darkbird
+Dark Century
+Dark Covenant
+Dark Forest
+Dark Just Fell
+Dark Legion
+Dark October
+Darkaeon
+Darkness Eternal
+Darkroom
+Darling Congress
+Darlings of Chelsea
+Darren Romain
+Dastard
+Data Void
+Dave Betts
+Dave Bidini
+Dave Clark|David John Clark
+Dave Dunlop|David Dunlop
+Dave Genn
+Dave Hamelin|David Hamelin
+Dave Ogilvie|David Denton Ogilvie|Dave "Rave" Ogilvie
+Dave Padden
+Dave Rave
+Dave Taylor
+Dave Young
+David Bottrill|David John Bottrill
+David Celia|Dave Celia
+David Gogo
+David Goudreault
+David Hungate|William David Hungate
+David Hustler & The Trustworthy
+David Jalbert
+David Lemieux
+David Martel
+David Newberry
+David Picco
+David Prowse
+David Roberts|David Scott Roberts
+David Stone
+David Verret|David Bardunor Derret|Bardunor
+David Vest
+David Walter Foster|David Foster & Friends|David W. Foster
+David Wiffen|David George Wiffen
+David Wilcox|David Karl William Wilcox
+David Woodward
+Dawn Fitzpatrick|Finian Patraic|Appalachian Wolf
+Dawn Langstroth
+Day of Mourning
+Daydreaming
+Dayglo Abortions|Day Glo Abortions|Dayglow Abortions
+Dayna Manning
+Days of Yore
+Days of You
+Dazor
+DB Cooper
+DBC|Dead Brain Cells
+D.B.S.
+DD/MM/YYYY|DD/MM/YY|DDMMYYYY
+DDT
+Dead and Divine
+Dead Asylum
+Dead Bob
+Dead Born Babies
+Dead Branches
+Dead Celebrity Status
+Dead Cells
+Dead Chretiens
+Dead Culture Society
+Dead Days
+Dead End Drive-In
+Dead Fields of Woolwich
+Dead Ghosts
+Dead Jesus
+Dead Karma
+Dead Line
+Dead Messenger
+Dead Quiet
+Dead Ranch
+Dead Red
+Dead Season
+Dead Spirit
+Dead Tired
+Deadbeat Backbone
+Deadly Apples
+Deadroots
+Deadset Society|Never Say Die
+Deadskin
+Deadwalk
+Deadwinter
+Deafness
+Deamon
+Dean Back|Dean Henning Back
+Dean Lickyer
+Deanna Petcoff
+Dear Jane, I...
+Dear Rouge
+Dear Youth
+Dearly Beloved
+Death By Robot
+Death Dealer|Deaf Dealer
+DEATH IN VENICE
+Death Kart
+Death Kneel|Max Klebanoff
+Death Knell
+Death Machine
+Death Note Silence
+Death Proof
+Death Sentence
+Death Toll Rising
+Death Trip
+Death Valley Driver
+Death Was Looming
+Death Worship
+Deathamin
+DEATHPHONK
+Deathpoint
+Deathwatch Beetle Repairman
+DEBBY FRIDAY
+Deboned
+Debt Cemetary
+Debt of Nature
+Decadawn
+Decades
+Decaying Frost
+Decerebration
+Deche-Charge
+Declan O'Donovan
+Decoded Feedback
+Decree
+Decrepity
+Décryptal
+Dédé Traké
+Dee Long|David Edward Long
+deepsix
+Defektors
+Defend The Rhino
+Deformatory
+Deity
+Déjà Mort
+Deja Voodoo
+Dekoder
+Del Bel
+Del Dettmar
+Délétère
+Deliluh
+Delinquent
+Delinquints
+Déliquescence
+Delta Will
+Delta20
+Delusion
+Démence
+Démesure
+Demics|The Demics
+Demise of the Crown
+Demon Core
+Demonarchy
+Demonic Possessor
+Demonica
+Demon's Claws
+Demontage
+Deni Gauthier
+Denimachine
+Denis D'Amour|Piggy
+Dennis Edmonton|Dennis Eugene McCrohan
+Dennis Ellsworth
+Denny Doherty
+Dented Halos
+Dépérir
+Depths of Hatred
+Deranged
+Derek Christie
+Derek Miller
+Derelict
+Dernier Guerrier
+Derry Grehan
+Descend Into Nothingness
+Desert Vows
+Deserters
+Desolate State
+Desperate End
+Desperate Union
+Despistado
+Destroy My Brains
+Destroyalldreamers|Destroy All Dreamers
+Destroyer
+Destruction Derby
+Detached Objectives
+Detainee
+Detergent
+Detherous
+Detroit
+Devay
+Deviant Process
+Device
+Deville
+Devin Townsend Project|The Devin Townsend Project
+Devolver
+Devon Welsh
+Devouring Saturn
+Devours|Jeff Cancade
+Dextress
+DHI (death and horror inc)|DHI
+Di Auger
+Diabolos
+Diabys
+Diamond Sea
+Diamondtown
+Diane Dufresne
+Dianne Heatherington|Diane Heatherington
+Did You Die
+Die Mannequin
+Diebold
+Diemonds
+Dieselhum
+Dig It Up
+Digawolf
+Digest
+Digestion
+Digging Roots
+Digiaches
+Digital Doomzday
+Digital Poodle
+Dik Van Dykes
+Dillinger
+Dilly Dally
+Dim=Sum
+DIMELIFE
+Diner Drugs|Pissfits
+Dinosaur Bones
+Dionysos
+Dire Omen
+Direct Action
+Direction
+Dirge
+Dirtbag Republic
+Dirty Beaches
+Dirty Rhythm
+Dirty Vicar
+Disappointed a Few People
+Disaster
+Disband
+Discarded Self
+Disciples of Power
+Discount
+Discrime Nation
+Disembarkation
+Disembodiment
+Disgruntled
+Disko Warp
+Dispersions
+Display of Decay
+Dispösal
+Dissection
+Dissemination
+Dissidence
+Dissimulator
+Dissolver
+Distoriam
+distracted
+Disturbing Peace
+Divine Bloodline
+Divine Realm
+Divinity
+Dizastra
+Dizzy
+Dizzy Mystics
+Dizzygoth
+D.N.A
+Doane Uschool
+Dobhar Chú
+Doctor
+Doctor Cement
+Doffing
+Dog Day|Dogday
+Dog Drive Mantis
+Dog Eat Dogma
+Dog Mask
+doggo
+Dogo Suicide
+Dogs
+Dogs of Sun
+Dogs of War
+Doléance
+DOLL
+Dolmen Shrine
+Dolphin Striker
+Domenic Troiano|Domenic Michele Antonio Troiano
+Domestikwom
+Dominic Cifarelli
+Dominique Fraissard|Domique Fraissard
+Dominique Fricot
+Dominique Lebeau
+Dominum Inferum|Domini Inferi
+Don Cummings
+Don Kerr
+Don Norman & The Other Four|Don Norman & The Other 4
+Don Pyle
+Don Schmid
+Don Vail
+Donald Charles
+Donkey
+Donna Grantis|Donna Grantis Electric Band
+Donnie McDougall|Don McDougall
+Don't Deserve A Grave
+Don't Sweat It
+Don't you(,) mean people?
+Doom's Day
+Doomsday, Darling!
+Doomsday Dementia
+Dopamine Dream
+Dope.Gng
+Dopethrone
+Dora Bleu
+Dore Mear Beon
+Dories
+Dorn Beattie
+Dorothea Paas
+Dorothy Collins
+Douance|Alexandrine Rodrigue
+Double Date With Death
+Double Edge
+Double Eyelid
+Doubting Thomas
+Doucette|Jerry Doucette
+Doug and the Slugs
+Doug Bennett|Douglas Craig Bennett
+Doug Cox
+Doug Elliott
+Doug MacGregor
+Doug Paisley
+Doughboys|The Doughboys
+Down in Ashes
+Down With The Butterfly
+Down With Webster|DWW
+Downchild Blues Band|Downchild
+downhere|Down Here
+Download
+Downpour
+Downshift
+Downstater
+Downstream
+Downway
+DOXX
+DRØME
+Dr. Music
+Dractus
+Dragon Nation
+Dragonette
+Dragongrass
+Drained
+Drainolith
+Dralms
+dramanote
+Drave
+Dreaded Rebels
+Dream Aria
+Dream of Omni|Dream of Omnimaga|DJ Omnimaga
+Dreamboat|Aaron Bergunder
+Dreampipe Vermin
+Drenglyndr
+Dresser
+Drew Smith
+Driftglass
+Drive Your Plow Over the Bones of the Dead
+Drivepilot|Ellie Sanchez
+Driver
+Drofnosura
+Drogue
+Droid
+Drown in Tears
+Druckfarben
+drug bug
+Drug Sauna
+Druidess
+Druin
+drumloopjunkie|Jaiden Delorme
+Dry Heaves
+Dryspell
+DT Surgeon
+Duane Rutter
+Duchess Says
+Ducks Ltd.|Ducks Unlimited
+Duff MacDonald
+Duke Gray|Duke GrayFox
+Duke Squad
+Dukes of the Archipelago
+dumb
+D'un Autre Temps
+Duncan Coutts
+Dunes
+Dungeon Serpent
+Dunk
+Duotang
+Duplex!
+Dûrcraban
+Dust Rhinos
+Dusted
+DVOLV
+DVTR
+Dwayne Ford|Emmette Dwayne Ford
+Dwight d'Eon
+Dying Remains
+Dylan Furrow
+DYM
+Dyoxen
+{e}
+E-Town Beatdown
+Each Other
+Eamon McGrath
+Ear Maggot
+EARLMIKEMANE|Ray Auron|Randy Yount
+Early Work
+Earmarked
+Earth A.D.
+Earth Altar
+Earth Ball|EarthBall
+Earth Island
+Earth's Yellow Sun
+Earthshatter
+East End Radicals
+Easter.
+Eaten by Sharks
+Eating Out
+EB Anderson & The Resolutes
+Echelon
+Echo Sterling
+Echoes from Jupiter
+Echowave
+Eclipser
+Econoline Crush
+Ed Bernard|Bernard|Edward Bernard
+Ed Force One
+Eddie Schwartz|Edward Sydney Schwartz
+Eddy Spyv
+Edelveiss
+Eden
+Edenfall
+Edgar Breau
+Edge of Attack
+Edina Balint
+Edo
+Edward Bear
+Edwin|Edwin Ghazal
+Edwin Raphael
+Eekum Seekum
+Eerified Catacomb
+Efrim Menuck|Efrim Manuel Menuck|E.M.M.
+E.F.R.O.|Erotic Female Relieving Observations
+Efy Hecks
+Egregore
+Eidolon
+Eight Seconds
+Eiko Ishiwata|Ayco|Eiko Ishiwata Nichols
+EKKSTACY
+El Caminos
+El Motor
+El Napoleon
+Elana McMurtry
+Elastic Zebra
+Elbow Beach Surf Club
+Elder Abuse
+Elderoth
+Eleanore
+Electric Magma
+Electro Quarterstaff
+Elektric Mistress
+Elements
+ELEPHANT
+Elephant Rose
+Elephant Stone
+Elevator|Elevator to Hell|Elevator Through Hell
+Elfin Saddle
+Eli Rose|Élise Larouche
+Elias
+ELIO|Charlotte Grace Victoria Lee
+Elita|elitaworldwide|Yungelita
+Elizabeth Anka Vajagic|Elizabeth Anka
+Elk Run & Riot
+Ell V Gore
+Ellemetue
+Ellen McIlwaine|Ellen McIlwane|Ellen Mcllwaine
+Ellen Reid|Ellen Lorraine Reid
+Ellevator
+Elliot Maginot
+Elliott BROOD|Elliot Blood
+Ellis|Linnea Siggelkow
+Ellison
+Elvyn
+Elyse Weinberg|Cori Bishop
+Elysium
+Em Armstrong
+EMBASSYLIGHTS
+Embers in Snow
+Emblem
+Emblematics
+Embo/phlébite
+Embrace
+Emerald City
+Emerald Rain
+Emeraude Sébastien
+Emergency
+Émile Bilodeau
+Émile Bourgault
+Emily Steinwall
+Emissary
+Emm Gryner
+Emma Beko
+Emma Goldman
+Emmanuel Dubelman|Emmanuel Fritsch
+Emmett Jerome
+Emoticon|Furries in a Blender|FIAB
+Empathetic
+Empathy Denied
+Empiricals
+Empress
+Emprise
+Empty Chamber
+Empyria
+En Fer
+Encephalon
+Enchanters
+End Game
+End of an Era
+endform
+Enditol
+Endless
+Endless Chaos
+Endless Road
+Endprogram|End Program
+Endrick & the Sandwiches
+Endspace
+Endvade
+Enegy Slime
+Enigmas
+Enigmatic Sound Machines
+Ensemble
+Enter the Haggis
+Entheos
+Entité Inconnue
+Entrafis
+Envision
+Envy of None|EON
+Eonz
+Eos
+EP
+Ephemer
+Epic
+Épiphanie
+Epitaph Plain
+Equse
+Era 9
+Eric Bolton
+Eric Charles Band
+Eric Chenaux
+Eric Forrest
+Éric Goulet
+Eric J. Breitenbach
+Éric Lapointe
+Eric Panic|EricPanic
+Eric Ratz
+Eric St. Laurent
+Eric's Trip
+Erika Hagen
+Erimha
+Erin Lang
+Erin Passmore
+Ermine
+Erosion
+Erythrite Throne
+Escape From Echo Base
+Escarre|Esker
+Esclaves Salariés
+Esmerine
+Espanola
+Esprit Noir
+Esse and the Brave New Sounds|Esse
+Esther Hazy
+Et Cetera
+Et on déjeune
+Eternal Closure
+Eternal Drak
+Eternal Judgment
+Eternal Now
+Eternios
+Éternité
+Ethan Flynn
+Ethan Kath|Claudio Paolo Palmieri|Ethan Deth
+Ether
+Etherea
+Ethereal Tomb|Sliptomb
+Etherialist
+Etheric Void
+Etiquette
+Eudoxis
+Eulogy
+Euphonic
+Eutanazia
+Evan Pratten|ewpratten|Evan Warren Pratten
+Evans Blue
+Ève Cournoyer
+Even The Trees
+Evening Hymns
+Evereal
+Everest
+Everett Bird
+Everlea
+Evertrapped
+Every New Day
+Everyday People
+Everything After Zero
+Evil Can Evil
+Evil Survives
+Evil Wrath
+Evilosity
+Evolutionary Armageddon
+Ewan Currie
+Ewan Dobson
+Exalt
+.exe
+Exhaust
+Existench
+existent/nonexistent
+Existential Dissipation
+Exit this Side
+Exlimitir
+Expain
+Expedition
+Experiment Specimen
+Expunged
+Exsanguinate
+Exsect
+Extensive Slaughter
+Exterio
+Externatropsy
+Exxûl|Crestfallen
+Eye of Doom
+Eye of Horus
+Eyeless
+Eyexist
+Ezerath
+Fable
+Face Of Fear
+FaceDown|Face Down
+Faceplant
+Facepuller
+Fâché
+Fade Awaays
+Failure Epics
+Fair Ground
+Fairchild Brothers
+FAIRMOUNTS
+Fairview
+Faith Healer
+Faiyaz & the Wasted Chances
+Fake Magic
+Fake Palms
+Fake Shark
+Falcon Jane
+Falcon Scream
+Falcotron
+Falklands
+Fall In Archaea
+Fallen Stars BC
+Fallensun
+Falling Edge
+Fallon Bowman
+False Body
+Falsehood
+Fami-P
+Familiars
+Famous Underground
+Fancey
+Fangus
+Faon
+Far From Infamy
+Farewell to Freeway
+Fast Forward
+Fast Romantics
+Fast Train Union
+FasterForward
+Fat Man Waving
+Fatal Nightmare
+Fatality
+Fate 2 Hate
+Fate In Crisis
+Father Moon
+Fathom Sound
+Fathomless Ritual
+Fatsia Horrida
+Faunts
+Fayence Dream
+Fayne
+Fayo|Mario LeBlanc
+Faze
+Fear and Filth
+Fear of Lipstick
+Federal Lights
+Feed After Midnite|Feed After Midnight
+Feedlot
+Feeling Figures
+FEELS FINE
+Feels Like Home
+Fefe Dobson|Felicia Dobson|Felicia Lily Dobson
+Félix Collin
+Félixe|Véronique Bazin|Veronica Winter
+Female Hands
+FemBots
+Femme Fatale
+femtanyl|draft.__|lilyniku
+Femur
+Fen
+Fera
+Feral Trash
+Fern Sully
+Fernand Lapierre
+Ferron|Deborah Foisy|Debby Foisy
+Feu la nuit
+Feu Thérèse
+Feufolet
+Fictions
+Fidei Defensor
+Field & Stream
+Field Day
+Field Guide
+Field Study
+Fifth Column
+Fifth Hour Hero
+Fifths of Seven
+Fifty Nutz
+Fiftywatthead|Fifty Watt Head
+Figgy Duff
+Fight on Sight
+Figure Four
+Figure Walking
+Figures At Dawn
+Filante
+FILESHAREMAIDEN
+Filigree Silver God
+Filmmaker|Flimmaker
+Filthy Haanz
+Final Flash
+Final Frontier
+Final Stage
+Final Thought
+Final Trigger
+Finch
+Finnr's Cane
+Fionn
+Fire Next Time
+Fire/Works
+Fireign|Detonation
+Firestorm
+First Base
+First Fragment
+First Ghost
+First Signal
+Fish in a Birdcage
+Fish Plants
+fishmilk
+Fist|Myofist
+Fist City
+Fistfuck
+Five Alarm Funk
+Five Blank Pages
+Five Foot Nothing
+Five Man Electrical Band|The Staccatos|Staccatos
+Fiver
+Fizzgigs|Fizz Gigs|Fizgigs
+Fjörd
+FKA Rayne|Madison Bell
+Flangers
+Flash Back
+Flash Lightnin'
+Flash Out
+Flashback
+Flashlight
+Flashlight Brown
+Flat Earth
+Flaws
+Flecton Big Sky
+Fleece
+Fleeting Arms
+Flesh Circuit
+Flesh Feast
+Flesh of Once Demented
+Flesh shrine
+Flesh Temple
+Flešš
+Fleurdelix et les Affreux Gaulois
+FLH
+Flidais
+Flight Distance
+Flo Mounier|Florent Mounier
+FLOOR CRY|Felicia Sekundiak
+Floral Park
+Florent Vollant|Florant Vollant
+Florida Razors
+Flotilla
+Flower Face|Ruby McKinnon
+Flowerchild
+Floyd Sneed|Floyd Chester Sneed
+Floydium
+Fludd
+Fly Pan Am|Le Fly Pan Am
+Flying Fortress
+Flying Vomit
+FM
+FM Static
+Folkyria
+Fond of Tigers
+Fontarabie
+Footloose
+Footprints
+Foppa
+Forbidden Dimension
+Force Majeure
+Ford Pier
+Foreign Diplomats
+forest.
+Forest City Lovers
+Foresthall
+Forêt d'Hiver
+Forêt Marine
+Forêt Noir
+Forever Dead!
+Forgotten Tales
+Forteresse|Fortress
+Fortune Cookie Club
+Forty Foot Echo|40 Foot Echo
+Forward Unto Dawn
+Fountain
+Fourth Dimension
+Foxmoulder
+Foxwarren
+Fractal Cypher
+Fractal Generator
+Fractal Pattern
+Fracture
+Fractured
+Fragile Existence
+FRAIL HANDS
+Francbâtards
+France D'Amour|France Rochon
+Francine Raymond
+Franck Dervieux|Dervieux, Franck
+François Cousineau
+François Guy
+François Lafontaine|Frank Lafontaine
+François Léveillée
+Frank Custeau
+Frank Gryner
+Frank O'Sullivan
+Frank Roberts
+Frank Soda
+Frankie Sparo
+Frankie Teardrop
+FRANKIIE
+Fratricide
+Fraze Gang
+FREAKGIRL|FREAKGIRLMUSIC
+Fred Eaglesmith|Fred J. Eaglesmith|Frederick John Elgersma
+Fred Fortin|Joseph Antoine Frédéric Fortin Perron
+Fred Mandel|Frederick Lawrence Mandel
+Fred Penner|Frederick Ralph Cornelius Penner|Frederick Penner
+Freddy Curci
+Frédéric Jacques|Fred Jacques
+Frederick Squire|Fred Squire
+Free to Grow
+Freedom Baby
+Freedom Lapuz
+Freedom North|Freedom|Freedom of Choice
+Freelove Fenner
+Freeman Dre & the Kitchen Party
+Freeways
+Freeze the Fall
+French B|French Bastards|Les French B.
+Fresh Snow
+Friction
+Friday Night Alchemy
+Fridge
+Friendly Rich
+Fright Night
+FRIGS|Dirty Frigs
+Frog Eyes
+From Dying Suns
+From Grass to Cheese
+From Life To Death
+From Maggy to Margaret
+From the Bridge
+Frontières
+Frontperson
+Frost
+Frostbite
+frown line
+Frozen
+Frōzen Ghōst
+Frozen Shadows
+FRVITS
+Fuath Vough
+Fuckmorgue
+Fucknuckles
+Fudge
+Full Eclipse
+Full Tilt Boogie Band|Full Tilt Boogie|Full Tillt Boogie Band
+Full Turnout
+Full White Drag
+Fullcount|Full Count
+Fullum
+Fully Loaded
+Fumes
+Fumigation
+Fun 100
+Funbox
+Funeral Bell|Monodon
+Funeral Circle
+Funeral Fog
+Funeral Fornication
+Funerary Dirge
+Fur Eel
+Fur Packed Action
+Fur Trade
+Furious
+Furnaceface
+Furry Loser|Rolffrom
+Futile Mutations
+Future Peers|PEERS
+Future States
+Future Void
+FUUDGE
+FXRRVST
+FZT
+Gab Bouchard|Gabriel Bouchard
+Gabrielle Destroismaisons
+Gabrielle Papillon
+Gadfly
+Gadsby & Skol
+Gaïa
+Gainsborough Gallery
+GAKHED
+Galaxie|Galaxie 500|G500
+Gale Garnett|*Garnett, Gale|Gale Zoë Garnett
+Galen "Wail" Waling|Galen Markus Waling
+Gallery of Shame
+Galt MacDermot|Galt McDermot|Galt MacDermot, Gerome Ragni and James Rado
+Gamma Gamma Rays
+Gang Signs
+Gangster Politics
+Garden of Ash
+Gardener
+Gareth Inkster
+Garfield
+Garland Briggs
+Garotting Deep
+Garrity
+Garry Peterson|Gary Peterson|Garry Patterson
+Garth Richardson|GGGarth Richardson|GGGarth
+Gary & Dave
+Gary Breit
+Gary Gray
+Gary O'|Gary William O'Connor
+Gashrat
+Gaspard
+Gaston Mandeville
+Gastronomic Error
+Gatekeeper
+Gatekrashör
+Gates
+Gates of Winter
+Gathering Tain
+Gaucho
+Gavel
+Gavin McLeod
+Gawbé
+Gay Nineties
+Gaze
+Gazm
+Gazoline
+G.B. Jones
+GD/BC
+Geimhre
+genderfaerie
+Gene Eugene
+General Chaos
+Général K-O
+Genetic Control
+Genetic Error
+Geneviève Bilodeau
+Geneviève Letarte
+Genocide
+Gentleman Reg|Gentlemen Reg
+Gentlemen of Horror
+Geoff Berner
+Geoff Hughes|Jeff Hughes
+Geoffroy
+George Burdi
+George Donoso III
+George Leach
+George Pettit
+Georgia
+Georgia Guidestones
+Georgia Harmer
+Georgia Lee Johnson
+Germans
+Gerry Boulet|Gérald Boulet|Joseph Gaétan Robert Gérald Boulet
+Get the Shot
+Gévaudan
+Gevurah
+GFK
+Ghäst
+Ghaul
+Ghetto Blaster
+Ghettovators
+Ghost Bees
+Ghost Factory
+Ghost Monument
+Ghosted
+Ghostkeeper
+Ghostlight
+Ghostmeat
+Ghosts of Modern Man
+GHOSTWOMAN|Even Uschenko|Ghost Woman
+Ghoulunatics|Ghoulunatic
+Gianna Lauren
+Giant Triangle
+Giantess
+Giants Arise
+Gigi
+Gilded Lily
+Gildor Roy|Gildor Roy, Jr
+Gilles Rivard
+Gilles Valiquette|Gilles Valiquettes
+Gillian Hayek
+Gingembre
+Ginger
+Gino Vannelli|Gine Vanelli|Gino Vanneli
+Girard Et Frères
+Girl Arm
+Girl Nobody
+Girlfriend Material
+Girlfriends and Boyfriends
+girlongirl
+girlsNames
+Girtablullû
+Give My Remains to Broadway
+Givre
+Gizmo
+Glace
+Glamatron!
+Glamourous Maggots
+Glare
+Glass Ampp
+Glass Apple Bonzai
+Glass Tiger
+glaswegians
+Glen "Archie" Gamble
+Glen Drover
+Glengarry Bhoys
+Glenn Stetson
+Glistening
+Glitterbomb
+Glo
+Global Fake
+Gloin
+gloomy dog
+Gloria Diaboli
+Glory Prevails
+Gloryhound
+Glueleg
+GMH
+Gnarwhal
+Gnosis
+Go For a Punch!
+Go For The Eyes
+Go It Alone
+Goat Fetus
+Goat Horn
+Goathammer
+Goatsblood
+Goatscrote
+Goblet of Ashes
+God Falls
+Goddo
+Godhead Lizard
+Godiva
+Godless North
+Gogh Van Go
+Gojira
+Gold
+Gold & Youth
+Golden Drag
+Golden Lake Diner
+Golden Light
+Golden Tombs
+Goldfish
+Goldy McJohn|John Raymond Goadsby
+Gomorrah
+Gone Cosmic
+Good as Gone
+Good Kid
+Good Things
+Goodbye Honolulu
+Goodnight Sunrise
+Goody Grace
+Gör FLsh
+Gorbage
+Gord Downie|Gordon Edgar Downie
+Gord Downie & the Country of Miracles
+Gord Grdina Trio
+Gord Sinclair
+Gordie Sampson|Gordon Francis Sampson
+Gordie Tentrees Band
+Gorelust
+Gorestorm
+Goreworm
+Gorp
+Gospel of Death
+Gothërfall
+Gottweist
+Gourmet
+Gouroux
+Gown
+Graal
+Grace Under Pressure
+Grade
+Grade School
+Grae
+Graham Brown Band
+Graham Wright
+Grales
+Gramercy Riffs
+Grand Dérangement
+Grand Splendid
+Grand Squirrel Master
+Grand Theft Bus
+Grant Lyle
+Grant MacDonald
+Grant Mitchell
+Graph Nobel
+Gras Trance
+Grasshopper
+Grave Infestation
+Graveolence
+Graveyard Strippers
+Gravitational Distortion
+Great Aunt Ida
+Great Big Sea
+Great Bloomers
+Great Cold Emptiness
+Great Plains
+Great Speckled Bird
+Great Urban Band
+Greater Than Giants
+Greber
+Greedo Compressor
+Green Division
+Green Go
+Green Territory
+Greenbelt Collective
+Greeting Death
+Greg Ball
+Greg Godovitz
+Greg Keelor|James Gregory Keelor
+Greg MacPherson
+Greg Smith
+Greg Wells|William Gregory Wells
+Gregg LeRock
+Gregory Nicholas
+Gregory Pepper & His Problems
+Greig Nori
+Grenadier
+Greta Knights
+Grey Lands
+Greybeard
+Greylevel
+Greys
+Grievous Angels
+Grift
+Grimelda
+Grimm
+Grimoire
+GrimSkunk|Grim Skunk|Fatal Illness
+Gris
+Grizzly Coast
+Grizzly Trail
+Groenland
+Groove Kings|The Groove Kings
+Groovy Aardvark|Schizophrenic Muff Divers
+Gros Camion
+Gros Mené
+Gros Soleil
+Grotesque Organ Defilement|GOD
+Grounders
+Groundswell
+Grump
+Guard Petal
+Guérilla
+Guest Room Status
+GUH
+Guile
+Guillaume Beauregard
+Guillotine
+GUITARO
+Gulfer
+Gunner and Smith
+Günther
+Gurth
+Gus
+Gus Englehorn
+Gushing
+Gutter Creek
+Gutter Demons|Room 209
+Gutvoid
+Guy LeBlanc
+Guy Smiley
+Gyibaaw
+Gypsy Chief Goliath
+Gypsy Rose
+Gypsy Ska Orquesta
+H V N W R D .
+HAAZE
+HABIT
+Hacked Apart
+Hacksaw
+Haddonfield
+Haeres
+HÄG
+Haggatha
+Hagood Hardy and the Montage
+Haiduk
+Hail the Villain
+Hail the Void
+Hak-Ed Damm
+Hakenkreuz
+Haleluya Hailu
+Half Moon Run
+Half Past Four
+Half Truth
+Halfcut
+Halfway Down
+HAM
+Hamadryad
+HAMMERHANDS
+Hammersmith
+Handheld
+Hands of Death
+Hands of Despair
+Handsome Furs|The Handsome Furs
+Hangedup|Hanged Up
+Hanker
+Hannah Georgas
+Hanover Fist
+Hanson Brothers
+Happy Kreter
+Hard Charger
+Hard Rock Miners
+Harlequin
+Harlequin Gold
+Harley Olivia
+Harmonium
+Harriers
+Harris Newman|Harris Newmann
+Harrison Kennedy
+Harrow|Wraith
+Harry Hess
+Hart Rouge
+Hartford Baby Grande
+Haruspex
+Harvest Breed
+Harvested
+Hashteroid
+Hassler
+Hatalom
+Hate Division
+Hatefucked
+Haven Dream
+Hawaii
+Hawkeyes
+Hawking
+HÄXAN
+Häxor
+Hayden|Paul Hayden Desser|Hayden Desser
+Hayley Richman
+Haymaker
+Haywire
+HazeHound
+Hazemind
+Hazzerd
+Head Check
+Head Crusher
+Head Hits Concrete
+Headcheese
+Headcreeps
+Headless Nameless
+Headmaster Hastings|Jackson Begley
+Headpins
+Headstones|The Headstones
+Headstrong
+Heaps
+Heart Attack Kids
+Heartbeat City
+Hearts&Mines
+Heather Dale|Lady Marian of Heatherdale
+Heather Hill
+Heather Luckhart
+Heaven For Real
+Heaven's Cry
+Heaven's Radio
+heavenscoldhands
+Heaviside
+Heavy Hearts
+HEAVY MOON
+Heavy Trip
+Heavydive
+Hedged
+Hedonist
+Heilig Vuur
+Heirdrain
+Helena Deland
+Hell Hound
+Hell Is Other People
+Hellacaust
+Hellbörn
+Hellébore
+hellish satanic suffering
+Hellmoon
+HellRazer
+Hellshovel
+Hemlock
+Hempress
+Hemptress
+Hennie Bekker|Hennie Becker|Hennie Beker
+Henry Oliver
+Heosphoros
+Hepaticogastrostomy
+Heritage
+Hermetic
+Heron
+Herskin
+Hesitate
+Hess
+Heteromorphic Zoo
+Hex Partners
+Hexenbane
+Hexenklad
+Hexerei
+Hexes & Ohs
+Hexolyth
+Hey Mister!
+Hey Mother Death
+Hey Ocean!
+Hey Rosetta!
+hHead
+Hi-Fi's
+Hi Waisted
+Hidden Pride
+Hideodorous
+High Arctic
+High Ends
+High Five Drive
+High Holy Days
+High Master
+High Parade
+Highbernation
+HighKicks
+Highland Eyeway
+Hilary Weaver
+Hill Kourkoutis
+Hillsburn
+Hillward
+HILOTRONS|Hi Lo Trons
+Hilt|Remnants of the FLU|The Flu
+Hinterland
+Hippie Hourrah
+Hiroshima Mutant Mindframe
+His Clancyness|Jonathan Clancy
+Hiss Tracts
+Hissy Fit
+Hitch & Go
+Hitman
+Hiverna
+Hobby
+HofB
+Hog Heaven
+Hokus Pick|Hokus Pick Manouver
+Holding Pattern
+Holler
+Hollerado
+Hollow
+Hollow-Body
+Hollow Core
+Hollow Graves
+Hollow Point
+Hollowick|Rides Again
+Hollowphonic
+Holly Cole|Holly Core
+Holly McNarland
+Holly Woods|Anne Elizabeth Woods
+Holocaust Lord
+Holocron
+Holy Cost
+Holy Felix
+Holy Fuck
+Holy Grinder
+Holy Hum
+Holy Mount
+Holy Void
+Home Front
+HOMESHAKE|Peter Sagar
+Homolka
+Honeywaves
+Hood Rats
+Hooded Fang
+Hope
+Hope in Misery
+Hopeful Monster
+Hopeless Ghosts
+Hopeless Youth
+hopscotchbattlescars|Hopscotch Battlescars
+Horfixion|Horrific Illusion
+Horn
+Hornblower
+Horrid
+Horse
+Horse Lung
+Horses
+Hosers in Space
+HOSHI★FURU
+Hostage Life
+Hostium
+Hot Garbage
+Hot House
+Hot Little Rocket
+Hot Panda
+HOT PEACH
+Hot Piss
+Hot Springs|The Hot Springs
+Hot Sweet Noise
+Hôtel Morphée
+Hotel Murder
+HotKid
+Hotknives
+Houman Javid
+Hounskull
+Housefire
+housepanther
+Howard Bilerman
+Howard Redekopp
+Howie Beck
+Howling Syn
+Hrom
+HṚṢṬA
+HSY
+Hubert Lenoir|Hubert Chiasson
+Huckle
+Hue
+Huevos Rancheros
+Huge Prick
+Hugenelk
+Hugh Scott
+Huis
+Human Agony
+Human Disorder
+Human Highway
+Human Human
+Human Infect
+Human Kapital
+Humanity's Disgrace
+Humans|Das Humans
+Hunched Man
+Hunter Valentine
+Huron
+Hurricane Cletis
+Huskavarna
+Hut Hut
+Hvmanitatem
+Hyborian
+Hybreed Chaos
+Hyloxalus
+Hyperemesis
+Hyperia
+Hysterical Vision
+I Am The Mountain
+I Hate Sally
+I Hate Sex
+I Legion
+I Mother Earth|I.M.E.
+I Refuse
+I See Aura
+I Spell It Nature
+I Spoke
+I Spy
+Iain T. MacLeod
+Ian Alistair Gosbee
+Ian & Sylvia|Ian & Sylvia Tyson
+Ian Blurton
+Ian Blurton's Future Now
+Ian Browne
+Ian D'Sa
+Ian Gregson
+Ian Kelly
+Ian LeFeuvre
+Ian McGettigan
+Ian Tamblyn
+Ian Thomas|I. Thomas|Ian Campbell Thomas
+Ian Thomas Band
+Ian Thornley|Ian Fletcher Thornley
+Ice War
+Icicle
+IDDQD
+idialedyournumber|rosa's audio diary
+Idle Eyes
+Idol of Fear
+Idolatry
+Ifernach
+Igneous Audio
+Ignominy
+Ignorance Never Settles
+Ill Defined
+Illegal Bodies
+illScarlett|Ill Scarlett
+Illustration
+Ilmestys
+Images in Vogue
+Imaginary Cities
+I.M.L.
+Immaculate Machine
+Immortal Possession
+Immortellys
+Immunity of Fate
+Impact
+Impalement
+Imploders
+Impotentie
+In a Bedroom
+In And Out
+In & Outs
+In Dying Days
+In-Flight Safety
+In Medias Res|In Media Res
+In My Coma
+In sins i roam
+In Stride
+In the Act of Violence
+Incandescence
+Incase We Crash
+Incident Report
+Incision
+Incontinence
+Incura
+Indian Giver
+Indian Handcrafts
+Indian Wars
+Indie indie
+Indigo Joseph
+Indio
+Indiscipline
+Indoor Voices
+Inepsy
+Ineptia
+Infamous Basturds
+Infamous Scientists
+Infernal Gates
+Infernäl Mäjesty
+Infidels
+Infinite Grievance
+Influence
+Infrared|In Frared|Imfrared
+Inhumed
+Inlet Sound
+Inner Ferocity
+Inner Odyssey
+Inner Thought
+Inner Turmoil
+Innerspace
+Innervoice
+Insan3
+Insanasomnia
+Insane
+Insanitarium
+Inside Riot
+Insidious Omen
+Insult to Injury
+Insurgent Inc.|Insurgent
+Insurrection
+Intense Reality
+Intensive Care
+Internal Infestation
+International Zombies of Love
+Interstellar
+Intervals
+Intestinal Hex
+Into Oblivion
+Intonate
+Invasion
+Invasives
+Invicta
+Inward Eye
+i.o
+Iomair
+Ion Dissonance
+Ire
+Irina|Irina Marschinkowski
+Iris
+Irish Moutarde
+Irish Mythen
+Iron Dogs
+Iron Giant
+Iron Kingdom
+Iron Trap
+iron Tusk
+Ironhorse
+Irradiation
+IRTH
+Is it people
+Isaac Vallentin
+Isabelle Boulay
+Isabelle Foster
+Ischemic
+Iskra
+iskwē
+Island People
+Ismere
+Isobel Trigger
+Isotopes
+Issfenn
+Issue Sixteen
+IT
+It RPG Is!
+Itch
+It's All Meat
+Itus
+Ivan Doroschuk|Ivan|Ivan Eugene Doroschuk
+Ivar Avenue Reunion
+iVardensphere
+Ivory Knight
+IVS
+Ivy Gardens
+ivycomb
+J. D. Fortune|JD Fortune
+J. Mann
+Jace Lasek|Jase Lasek
+Jack Dump
+Jack Grunsky
+Jack London and the Sparrows
+Jack Pedler|John Edwin Pedler
+Jack Richardson|Jack Arnold Richardson
+Jackal
+Jackfish River
+jackie
+Jackson Delta
+Jackson Fishauf
+Jackson Hawke
+Jackson Phibes
+Jacob Brodovsky|Jacob Ryan Brodovsky
+Jacob Switzer
+Jacques Blais
+Jacques Gaines
+Jade
+Jade McNelis
+Jade The Moon
+Jadea Kelly
+Jaded Truth
+Jagori Tanna
+Jaguar Sun
+Jakalope
+Jake
+Jake Chisholm
+Jake Vaadeland
+Jale
+Jamboree
+Jambori Jambora
+James Black
+James Higgins
+James Leclaire
+James Leroy
+James Murdoch
+James Shaw|James Ian Shaw|Jimmy Shaw
+James Younger
+Jamie James
+Jamie Thompson
+Jane Inc.
+Jane Siberry|Jane Sibery|Issa
+Jane Vain & The Dark Matter
+Jane's Party
+Janicka Alie-Thivierge|Janicka
+Jann Arden|Jann Arden Richards|Jann Arden Anne Richards
+Janvier
+JAR.|Flybanger|Fly Banger
+Jared G
+Jason Anderson
+Jason Bajada
+Jason Bernard
+Jason Collett
+Jason Mercer
+Jason Pierce
+Jason Tait
+Jaunt
+Jay Arner
+Jay Ferguson|Jay Howard Ferguson
+Jay Hosking
+Jay Malinowski|Jay Malinowsky|MALINOWSKI
+Jay Semko|John Peter Semko
+JayWood|Jeremy Haywood-Smith
+Jazzberry Ram
+Jean Claude
+Jean Daddy
+Jean-François Breau
+Jean-François Pauzé|JF Pauzé
+Jean-François Stinco|Jean-François "Jeff" Stinco
+Jean Guy Lacroix
+Jean Leclerc|Jean François Leclerc
+Jean-Marc Couture
+Jean-Marc Giffin
+Jean-Philippe Goncalves|Jean-Phi Goncalves
+Jean-Pierre Bérubé
+Jean Richard|Jean Richard MusiK
+Jean Robitaille
+Jean Smith
+Jean-Yves Thériault
+Jeanphilip
+Jed Simon|El Smooché, Lord of Electric Wynde|Ace Longback
+JEEN.|Jeen O'Brien
+Jef Barbara|Ellise Barbara|Jef Ellise Barbara
+Jeff Andrew
+Jeff Black|Jeffrey Thomas Black|Geoff Blackwell
+Jeff Burrows
+Jeff Eager
+Jeff Martin
+Jeff Ulmer
+Jeff Waters|Jeffrey Bruce Waters
+Jelly Fiche
+Jellyfishbabies
+Jenn Grant
+Jennifer Castle
+Jennifer Foster
+Jenny Allen
+Jenny Berkel
+Jenny Burger
+Jenny Rock|Janine de Bellefeuille
+Jenny Woo
+J'envoie
+Jeremie Albino
+Jeremy Fisher|Jeremy Binns
+Jeremy Gara
+Jeremy Stewart and the Rest
+Jeremy Taggart|Jeremy Ronald John Taggart
+Jeremy's Aura
+Jericho
+Jerk Circus
+Jerk With a Bomb
+Jérôme 50|Jérôme Charette-Pépin|Jérôme St-Kant
+Jérôme Couture
+Jérôme Dupras
+Jérôme Langlois
+Jerry Edmonton|Gerald Michael McCrohan
+Jerry Jerry & The Sons of Rhythm Orchestra
+Jerry Leger
+Jerry Leger & The Situation
+Jerry Mercer|Gerald H Mercer
+Jersey
+Jess Hart
+Jess Knights
+Jess Reimer
+Jesse Cook|Jesse Arnaud Cook
+Jesse F. Keeler|JFK|Jesse Frederick Keeler
+Jesse Harding
+Jesse Labelle
+Jesse Roper
+Jesse Stewart
+Jessica Moss|Jesse|Jessica
+Jesuslesfilles
+Jet Black Stare
+Jet Set Satellite
+Jets Overhead
+Jetsam
+Jetsem
+Jeunesse Apatride
+Jewel
+JF Robitaille
+Jia
+Jigs
+Jiker
+Jill Barber
+Jill Hennessy|Jill Hennesy
+Jim Bryson
+Jim Corcoran|James Corcoran|James Ashley Corcoran
+Jim Cuddy|James Gordon Cuddy
+Jim Dan Dee
+Jim et Bertrand|Jim Corcoran et Bertand Gosselin|Jim Corcoran and Bertrand Gosselin
+Jim Foster|James Edwin Foster
+Jim Guthrie|James Edward Guthrie
+Jim Kale|Michael James Kale
+Jim Vallance|Jim Valance|James Douglas Vallance
+Jim West|Jim Kimo West|James Kimo West
+Jim Zeller
+Jimi B.
+Jimmy Bowskill|Jim Bowskill
+Jimmy George
+Jimmy Hunt
+Jim's Plumbing and Electrical
+Jisei
+Jiyano
+JJ and The Pillars
+J.J. Barrie|J. J. Barrie|Barry Jackson Authors
+JJ Wilde
+J.K. & Co.
+jo passed
+Joan Bessie
+Jobsite
+Jocelyn Stewart
+jock tears
+JockStrap
+Jody Glenham
+Joe Bocan|Johanne Beauchamp
+Joe Cash
+Joe Keithley|Joseph Edward Keighley|Joey Keighley
+Joe Kozak & Frontiersmen
+Joe Nolan
+Joe Pernice|Joseph T. Pernice
+Joe Turner
+Joe Vannelli
+Joël Denis|Denis Laplante
+Joel Plaskett|William Joel MacDonald Plaskett
+Joel Plaskett Emergency|Plaskett, Joel Emergency, The|The Joel Plaskett Emergency
+Joel Willoughby
+Joey Gregorash
+Joey Landreth
+Johannes Welsch
+John Campbelljohn Trio
+John Corsiga
+John Crossingham
+John Ford
+John K. Samson|Jonathan K Samson|John Samson Fellows
+John Kastner
+John Mann|John Fraser Mann
+John Palmer
+John Paul Young
+John Ricci
+John Rutsey|John Howard Rutsey
+John Sakars
+John Southworth
+John Stuart Mill
+John Whynot
+John Wozniak|Jon Wozniak
+John Wright|John Roy Alexander Wright
+Johnnie Dee
+Johnny and the Moon
+Johnny de Courcy
+Johnny Deathwish
+Johnny DeMarco
+Johnny Farago|Johnny Stevens|Jean-Yves Farago
+Johnny Orlando|John Vincent Orlando|JohnnyO
+Johnny Tornado's Stormriders
+john's snow
+JOHNWAYNECASEY
+Jom Comyn
+Jon and Roy
+Jon Bauer
+Jon Bryant|Jonathan Robert Bryant
+Jon Card|Jonathan Seth Card
+Jon Davis
+Jon Drew
+Jon Lajoie|Jonathan Frederick Lajoie|Everyday Normal Guy
+Jon McKiel
+Jon-Rae Fletcher|Jon-Rae and the River|Jon-Rae Fletcher and the River
+Jon Samuel
+Jon Soderman
+Jon Sydor
+Jonas Tomalty|Jonas|Jonas Richard Tomalty
+Jonathan Chandler
+Jonathan Cummins
+Jonathan Gallant|Jon Gallant|Jonathan Eric Gallant
+Jonathan Inc.|Jonathan Anderson|Jonathan Incorporated
+Jonathan Personne
+Joncro
+Jont
+Jorane|Jorane Pelletier|Joanne Pelletier
+Jordan Bell|Oswald Park|Jordy Bell
+Jordan Hastings|Ratbeard
+Jordan Paul
+JORDANN|Jordan Hébert
+Jordon Zadorozny|Jordan Zadorozny
+Jordy Birch
+José Contreras
+Josh Ramsay|Joshua Keeler Ramsay
+Josh Rudiger
+Joydrop|Joy Drop
+JOYFULTALK
+JP Saxe|Jonathan Percy Starker Saxe
+JPNS Girls
+JPNSGRLS
+Jr. Gone Wild
+Jude the Obscure
+Judge Bitch
+Judith Bérard
+Juice|JUICR B.C.
+Juice Box
+Juillet
+Juise
+Julian Taylor|Julian Taylor Music
+Julianna Riolino|Julianna Elizabeth Riolino
+Julie Arsenault
+Julie Crochetière|Julie C
+Julie Doiron|Julie Dorion
+Julie Fader
+Julie Masse
+Julie McGeer
+Julien Fillion
+Julien Sagot
+Juliet Ruin
+July
+July Talk
+June Wallack
+Junior Battles
+Junkhouse
+Jupiter Hollow
+Just a Season
+Just Ice
+Just In Time
+Justin Hines
+Justin Lefebvre|DJ R3V3R3ND MURD3R
+Justin Rutledge
+Justin Sawicki
+Juta
+k-os|Kheaven Brereton|Kevin Brereton
+Kacy & Clayton
+Kae Sun
+Kafirun
+Kaïn
+KAIS|Kais Khoury
+Kaitlyn Alexander
+Kakagi
+Kalan Porter
+Kalle Mattson
+Kälter
+Kamakazi
+Kandle
+Kanen|Karen Pinette-Fontaine
+Kaos Moon
+Kaotik
+Kapitur
+Karcius
+Karen Page
+Karim Ouellet
+Karkaos
+Karkwa
+Karl Casey|White bat
+Karl Tremblay
+Karloff
+Karneef
+Karnon
+Karo|Caroline Vallée
+Kary
+Karyn Ellis
+Kashgar
+Kashtin
+Kataplexis
+Kate Fenner
+Kate Maki
+Katee Julien
+Kathleen Edwards
+Kathleen Turner Overdrive
+Kathryn Calder
+Kathryn Rose
+Katie Biever|Katie B|Katie Rox
+Katie Moore
+Katie Stelmanis|Katie Stelmanis-Cali|Katie Austra Stelmanis
+Katie Tupper
+KaTT
+Kawthra
+Kayas
+Kazzer|Mark Kasprzyk
+K.C. Accidental
+k.d. lang|K. D Lang|k.d.Lang
+k.d. lang and The Reclines
+Keanu Reeves|Keanu Charles Reeves
+Kearney Lake Rd
+Keef
+Keek
+Keep It Clear
+Keith and Renée
+Keith Hampshire
+Keith Kouna|Sylvain Côté
+Keith Scott|Keith Douglas Scott
+Kek
+Kelly McMichael
+Ken Baird|Kenneth Lawrie Baird
+Ken Chinn
+Ken Kalmusky
+KEN mode
+Ken Ramm
+Ken Reaume
+Ken "Spider" Sinneave|Spyder Sinnaeve|Kenneth Murray Sinnaeve
+Ken Tobias|Kenneth Wayne Paul Tobias
+Kenn Coutu
+Kenna Burima
+Kenny Butterill
+Kenny MacLean|Kenneth Irving MacLean
+Kenny Olsen
+Kensington Market
+Kepler
+Kerala
+Kermess
+Kernel Panic!
+Kestrels
+Ketamines
+Ketch Harbour Wolves
+Keven Jordan
+Kevin Churko|Kevin "Volt" Churko|Kevin Gregory Churko
+Kevin Closs
+Kevin Figueiredo|kFigg|Kevin "kFigg" Figueiredo
+Kevin Hearn
+Kevin Hearn & Thin Buckle
+Kevin Kane
+Kevin MacMichael|Kevin Scott MacMichael
+Kevin Parent
+Kevin Quain
+Keys of Orthanc
+Khassarat
+Khn de Poitrine
+Kick Axe|Spectre General
+Kick in the Eye
+Kicksie|Giuliana Mormile
+K.I.D|K.I.D (Kids In Despair)
+Kid Lunch
+Kid Wikkid
+Kids Eat Crayons
+Kids Incorporated
+Kids on TV
+Kidstreet
+Kïll Cheerleadër|Cheerleader
+Kill Chicago|Chill Chicago
+Kill Matilda
+Kill No Albatross
+Kill the Autocrat
+Kill the Lights
+KILL WITCH
+Killer Dwarfs
+Killfast
+Killing Fields
+Killitorous
+Kilmore
+Kilroy
+Kim Gray
+Kim Mitchell|Joseph Kim Mitchell
+Kim Stockwood
+Kim Wempe
+Kincaide
+Kinetic Ideals
+King Apparatus
+King Biscuit Boy|King Biscuit Boy with the Ronnie Hawkins Band|King Biscuit Boy & The Ronnie Hawkins Band
+King Catalyst
+King Cobb Steelie
+King Karma
+King Karoshi
+King Khan|King Khan & His Lonesome Guitar|Blacksnake
+King Kong 4
+King Misfit
+King Moonracer
+King of Foxes
+King of Tangents
+King's Girls
+Kings of Deceit
+Kingsbane
+Kinnie Starr|Kinnie Star|Alida Kinnie Starr
+Kirby Sewell Band|The Kirby Sewell Band
+Kiss Me Deadly
+Kiss the Midget
+Kittens
+Kiwi Jr.
+Kkaydes|kaydes
+Klek de Poitrine
+Klô Pelgag|Chloé Pelletier-Gagnon
+Knacker
+Knife in the Dark
+Knife Party
+Knock-Down-Ginger|Knockdown Ginger
+Knucklehead
+Koban
+Kobra and the Lotus|KATL
+Kobra Paige|Brittany Paige Bullen
+Koko
+Kolony
+Koma
+Kon Kan|Barry Harris' Kon Kan
+Konig
+Kontact
+Kontravoid
+Kopperland|Alvaro Valeria
+Korea
+Korpius
+Korrosive
+KOSM
+Kosmograd
+Koven Wei
+Kover
+Kraapides Nahka
+Kraken
+Kremlin
+Krief
+Krief de Soli
+Kris Demeanor
+Kris Ulrich|Kristopher Ulrich
+Kristy Thirsk
+Krok Skin Nekrosis
+Kroka
+Kruhl
+Krushor
+Krystal Jyl and the Jacks
+Kuato
+Kubla
+Kudos to the Feeling of Hiraeth
+Kulu Liang
+Kumiko
+Kunstzone
+Kuroi Jukai|黒い樹海
+Kuronuma
+Kurse
+Kursk
+Kurt Dahle|Kurt Duhle
+Kurt Swinghammer
+Kuru
+Kyle and the Dictionaries
+Kyle McKearney
+Kyle Pullan
+Kyle Riabko
+Kylie V|Kylie Van Slyke
+Kytami
+KZ Kombination
+L Con|Lisa Ruth Conway-Bühler|Lisa Conway
+l i l a
+'. . . [L]ight am I' . . .|Light am I
+LØLØ
+La Bronze
+La Chicane
+La Chinga
+La Confrérie
+La dame Ovale
+La Faute
+La Gachette
+La Luna
+la lune
+La Mécanique
+La Motta
+La Nouvelle Frontière
+LA PATENTE
+la Querelle
+La Révolt
+La Sainte Trinité
+La Sécurité
+La Torture des Ténèbres
+Labo
+Lacerated Dominion
+Ladies Night
+Ladies of the Canyon
+Ladyhawk|Ladyhawke
+lael|Lael Hansen
+Lager Boys
+Lager Lads
+Lake Holiday
+Lambs Become Lions
+Lammping
+Lancaster
+Land of Giants
+Land of Kush
+Land of Talk
+Landing On the Sun
+Languid
+Lanterns Awake
+Larra Skye
+Larry Lee|Lawrence Milton Broderick|Larry Lee Broderick
+Larynx
+Laser
+Last Breath
+Last Excuse
+Last Prayer
+Last Retch
+Last Soul Down
+Lasting Weep
+Laszlo
+Laura Barrett
+Laura Gray|Laura Glover
+Laura Hickli
+Laura Hubert
+Laura Krieg
+Laura Niquay
+Laura Peek and the Winning Hearts
+Laura Stein
+Lauren Babic
+Laurence Jalbert|Lise Jalbert
+Lava Hay
+Lavagoat
+Lavender Hill Mob
+Lavoro
+Lawrence Gowan|Lawrence Henry Gowan
+Layla Zoe|Layla Zoe Stavroff
+Layten Kramer
+Le Band de poètes
+Le Couleur
+Le Husky
+Le Jour
+Le Match
+Le monde dans le feu
+Le Nombre
+Le Ren
+Le Temps
+Le Trouble
+le vaisseau d'or
+Le volume était au maximum|LVÉAM
+Le Winston Band
+Lead Mule
+Leaf Rapids
+Leafer
+LEAH
+Léandre|Léandre Éthier
+Leanne Betasamosake Simpson
+leatherjacket liaison
+LEATHERS
+LeE HARVeY OsMOND
+Lee Resistant & The Lost
+Leela Gilday
+Leeroy Stagger
+Left for Dead
+Left Spine Down
+Legato Vipers
+Legba's Mojo
+Leggat
+Legion
+Legion666
+Leigh Ashford
+Leith Ross
+Lemon Bucket Orkestra
+LEN|LenVEVO
+Lenni Jabour
+Lennie Gallant
+Lennon Stella
+Léo Benoît
+Leonard Conan
+LeParc|Le Parc
+Leper
+Leprosys
+LeRoux|LeRøux
+Les 13 Cordes
+Les 4 Guitaristes de l'Apocalypso-Bar
+Les Abdigradationnistes
+Les Alexandrins
+Les Angles Morts
+Les Aristos|Les Aristocrates|Les Motions
+Les Avalés
+Les Bâtards du Nord
+Les BB
+Les Bel Canto|Les Kanto|Les Kantos
+Les Belvédères
+Les Biberons bâtis
+Les Bons A Rien
+Les Breastfeeders
+Les Calottes Rouges
+Les Champignons|Champignons
+Les Chanceliers|Les Chancellords
+Les Chantels
+Les Chiens
+Les Classels
+Les Colocs|Les Co-Locs
+Les Dales Hawerchuk|Les Dales Hawerchuck
+Les Denis Drolet
+Les Deuxluxes
+Les Ékorchés
+Les Emmerson|Robert Leslie Emmerson
+Les Frères à Ch'val|Les Frères à Cheval
+Les Frères Goyette
+Les Funktionnaires
+Les Furys
+Les Gars d'ma Shop
+Les Georges Leningrad|Les Georges Leningard
+Les Gluetones|The Gluetones
+Les Goules
+Les Granules
+Les Habits Jaunes|Les Marvel's
+Les Happycuriens
+Les Hay Babies
+Les Hôtesses d'Hilaire
+Les Hou-Lops
+Les Incendiaires
+Les Indiens
+Les Intrigantes
+Les Jaguars
+Les Jupes
+Les Karrik|Les Karricks|Les Karrick
+Les Louanges|Vincent Roberge|LesLouanges
+Les Lunatiques
+Les Lutins|Les Luths
+Les Maîtres
+Les Marinellis|Le Kid & Les Marinellis
+Les Marmottes Aplaties
+Les Mégatones
+Les Monsieurs|Les Messieurs|Les Monsieur
+Les Moontunes
+Les Ordures Ioniques
+Les Porn Flakes
+Les Prostiputes
+Les Rats d'Swompe
+Les Regrets Inoubliable
+Les Respectables|The Respectables
+Les Rockers
+Les Sans Dessein
+Les Secrétaires Volantes
+Les Séguin|Séguin
+Les Sexareenos
+Les Sexy
+Les Shirley
+Les Sinners
+Les Skalpes
+Les Sultans
+Les Sultants
+Les Têtes Blanches
+Les Trois Accords
+Les Vétérans
+Les Voisins
+Lesbian Weed Coven
+Lesbians on Ecstasy|Lesbians on Ecstacy
+Lesbo Vrouven
+Lesser Evil
+Lessons in Crime
+LETDOWN
+L'Étranger
+Lev Snowe
+Lewis|Randall A. Wulf
+Lewis Furey
+Leyden Zar
+LG Breton|Luc G. Breton
+Liam Corcoran|Liam Dennis Corcoran
+Liam Cormier|Liam Joseph Cormier
+Liam O'Neil
+Liam Patterson
+Liam Titcomb
+Liam Whitehouse
+Lianna B
+Libby Ember
+Library Voices
+Licorice Fix
+LIDS
+lié
+Life in Vacuum
+lifehold.
+Liferuiner
+Lifestory: Monologue
+Lightbulb Vaporizer
+Lightdreams
+Lightfall
+Lighthouse
+Lightning Dust
+Lights Out
+Lights Poxleitner-Bokan|Valerie Anne Poxleitner|Lights Bokan
+Lightspeed
+Liives
+Like A Motorcycle
+Like a Storm
+Like Pacific
+Likwid
+lil dirtbag
+Lili Fatale
+Lillix|Lilix
+Limb From Limb
+Limblifter
+Lime
+Liminal Shroud
+Lindi Ortega
+Lindsay Mitchell|Lindsay Christopher Mitchell
+Lindsay Schoolcraft|Lindsay Matheson
+Lindy|Lindy Vopnfjord|Lindy Vopnfjörð
+Linens
+L'Infonie
+Linx
+Lioness
+Lions in the Street
+Liquid Assets|The Liquid Assets of Ottawa
+Lisa LeBlanc
+Lisbonne Télégramme
+Lisle
+Little Bang Theory
+Little Caesar and The Consuls|Little Caesar & The Consols
+Little Creatures
+Little Foot Long Foot
+Little Girls
+Little Junior
+Little Kid
+Little Lamb
+Little Scream
+Little Sparkee
+Little V|James Mills|Little V Mills
+Liva
+Live the Story
+LiveonRelease|Live on Release
+Livetwice
+Living Evil
+Living Hour
+Living Proof
+Living Weapon
+Living With Lions
+liz uninvited
+Local Goblin
+Local Rabbits
+Lochness
+Locket|Safe to Say
+Lockhart
+Locomotive Ghost
+Lodestar
+Lone Brethren
+Long Story Short
+Long Weekends
+Longhouse
+Longing for Dawn
+Longmay
+Lonnie James
+Look Beyond
+Look People
+Look Vibrant
+LookouT
+Lookout Tower
+Lopyt
+Lord Gasp
+Lord Phobos
+Lord Worm
+Lord Wrought
+Lords of the Opium Church
+Lori Yates|Lori Anne Yates
+Lorraine Leckie
+Lorrie Matheson|Laurie
+Los Furios
+Los Kung-Fu Monkeys
+Losers
+Lost & Profound
+Lost Dakotas
+Lost in Static
+Lost Society
+Lotek Cruiser
+Lotus Child
+Lou Canon|Leanne Greyerbiehl
+Louis-Jean Cormier
+Louis Mistreated
+Louise Burns
+Louise Forestier|Louise Belhumeur
+Lousy Riders
+Love & the Outcome
+Love It or Leave It
+Love Razer
+Lovely Sinners
+Loviatar
+Loving
+Low Factor
+Low Level Flight
+Low Orbit
+Lubik
+Luc de Larochellière|Luc De Larochelière
+Luc Lemay
+Lucas Silveira
+Luce Dufault
+Lucerne Hammer
+Lucid AfterLife
+Lucid Skies
+Lucie Idlout|Tatanniq Lucie d'Argencourt|Tatanniq Idlout
+Ludic
+Ludovick Bourgeois
+Luge
+Lüger
+Lukas Rossi
+Luke & The Apostles
+Luke Doucet|Luke Doucet and The White Falcon
+Luke Gibson
+Luke Jackson
+Luke Lalonde
+Lullabye Arkestra
+Lulu Hughes|Lulu Hugues|Louise Hughes
+Luna Li
+Lung
+Lungbutter
+Lust
+Luster Dust
+Lutharo
+Luther Wright & the Wrongs
+Luvleelou
+LVHF
+Lycanthro
+Lycotones
+Lying Truth
+Lyldoll|Shiloh Reann Schramm
+Lynn Jackson
+Lynne Hanson
+Lynx
+Lysergic
+Ma
+Mach Tiver
+Machete Avenue
+Machine Gun Dolly
+Machinegun Suzie
+Machines Dream
+Macifecation|Desecration
+Mad Bomber Society
+Mad Iris
+Mad Men
+Mad Ones
+Mad Pudding
+mad routine
+Mad Shadow
+Madcaps
+Madcats|Mudcats
+Maddisun|Maddison Keiver
+Made
+Madhat
+Madison & Fifth
+Mad'moiZèle GIRAF
+Madness Cartel
+Mae Moore
+Maelstrom
+Maeskyyrn
+MAGIC!
+Magic Bubble
+Magic Weapon
+Magicaldali
+Magister Dixit
+Maglor
+Magna Ire
+Magneta Lane|Magenta Lane
+Magnetic Ether
+Maharahj
+Mahogany Frog|Mohogany Frog
+Mahria
+MaicaMia|Maica Mia
+Mainstream Whore
+Maitreya
+Majesty of the Crimson Moon
+Majical Cloudz
+Makaface
+Make it Right
+Makeout Videotape
+Mal Criado
+Malaimé Soleil
+Malajube
+Malcolm Burn|Malcom Burn
+Malebranche
+Malefaction
+Maléfice
+Maléfices
+MALFNKTION|Aditya Alamuru
+Malgöth
+Malhavoc
+Malice Divine
+Malicious Intent
+Malignant Curiosity
+Malsanctum
+Malvery
+Mammoth Grove
+Man Made
+Man The Animal
+Manacle
+Manahil
+Mandala|The Rogues
+Mandaworld
+Mandi Perkins
+Mandippal Jandu
+Mandroid Echostar
+Mandy Yaken|Mehdi Cayenne Club
+Maneige
+Mange L'ours Mange
+Mangey Vintar|Luka Vintar
+Manic Drive
+Manière Noire
+Mantis
+Maow|Meow
+MAP|Mort aux Pourris
+Maqlu
+Mara Tremblay
+Marble Ghosts
+Marble Pawns
+Marc-André Labelle
+Marc-André Léger
+Marc-Antoine Mackin-Guay
+Marc Belke
+Marc Déry
+Marc Houle
+Marc Jordan|Marc Jordon|Marc Wallace Jordan
+Marc LaFrance|Marc La France
+Marc Robillard
+Märchenbilder
+Marching Mind
+Marci|Marta Cikojevic
+Marci the Fennec
+Marco Banco
+Marco Calliari
+Mardeen
+Mare
+Marécages
+Maren Ord|Maren Whitney Ord
+Margaret Atwood|Margarett Atwood|Margaret Eleanor Atwood
+Maria Del Mar
+Marie-Annick Lépine
+Marie-Chantal Toupin
+Marie-Claire Séguin
+Marie-Élaine Thibert|Marie-Hélène Thibert|Marie-Élaine
+Marie Michèle Desrosiers
+Marie Onile
+Marie-Pierre Arthur|Marie-Pierre Fournier
+Marie-Pierre Leduc
+Marilyne Léonard
+Marilyn's Vitamins
+Marine Dreams
+Mario Benjamin
+Marjo|Marjolène Rachelle Morin|Marjolène Morin
+Mark Baker
+Mark Bragg
+Mark Gane|Mark Thomas Gane
+Mark Gaudet
+Mark Malibu and the Wasagas
+Mark Reid
+Mark Spicoluk
+Mark Sultan|BBQ
+Marlowe
+Marquis de Amberfish
+Mars Bonfire|Dennis Eugene McCrohan
+Mars Creation
+Mars Hotel
+Marshall Art
+Martha and the Muffins|M&M|M & M (Martha and the Muffins)
+Martha Ladly|Martha Ladley|Martha Jane Ladly
+Martha Wainwright
+Martial Barrage
+Martin Deschamps
+Martin Levac
+Martin Pelland
+Martin Tielli
+Martina Sorbara|Martina of Dragonette
+Martine St-Clair|Martine Nault|Martine St.Clair
+Martone
+Martyr
+Marvelous Darlings
+MARY
+Mary and the Black Lamb
+Mary Lu Zahalan
+Mary Margaret O'Hara
+Mas Aya
+Mashmakhan|Mashmakan
+Masochistic Religion
+Mass Grave|MassGrave
+Mass Hysteria Agency
+Mass Murder Messiah|MMM|Triple M
+Massari
+Massicotte
+Massirraytorr
+Massive Slavery
+Master Spy
+Mastery
+Mastik
+Matador
+Matapat
+Matelo Mantra|Mathieu Loiselle
+Maten
+Mathias Kom
+Mathias Mental
+Mathieu Gaudet
+Matiu|Matthew Vachon
+Matt Andersen|Matt Anderson
+Matt Blais
+Matt Brouwer
+Matt Doran
+Matt Ellis
+Matt Goud|Matthew Daniel Goud
+Matt Lowen
+Matt Maxwell
+Matt Mays
+Matt Mays & El Torpedo
+Matt Minglewood
+Matt Murphy
+Matter in the Medium
+Matthew Barber|Matt Barber
+Matthew "Doc" Dunn
+Matthew Good Band|Mathew Good Band|MGB
+Matthew Johnston
+Matty French
+Mature Situations
+Maude Audet
+Maul Tide
+Maule
+Mauno
+Maurice
+Mauro Pezzente
+Mauvais Amis
+Max
+Max Bornstein
+Max Fractal|Kim Vermillion|Kim Boekbinder
+Max Layton
+Max Webster
+Maximum Satan
+Maybe Refuge
+Maybe Smith
+Maybelleen
+Mayday
+Mayfield
+Maylee Todd
+Mayor McCA
+McKenna Mendelson Mainline
+McRackins|The McRackins
+MDM|Modern Digital Militia
+Me Mom & Morgentaler|Me Mom and Morganthaler
+Me The Guts
+Mean Bikini
+Mean Red Spiders
+meandthebirds
+Means
+Meantime
+Meathead
+Mecca Normal
+Méchant Colosse
+Mechwar
+Meddy's People
+Medevil
+Mediaslaves
+Medical Pilot
+Medicine Hat
+Meg Moonbeam
+Megan Lane
+Megiddo
+Mehdi Cayenne|Mehdi Cayenne Club
+Mehrawn
+Mélanie Brûlée
+Melanie Doane
+Melanie Stephens
+Melchior Alias
+Mêlée des Aurores
+Melissa Lauren
+Mélissa Laveaux|Mélissa Michelle Marjolec Laveaux
+Melissa McClelland|Melissa Mclelland
+Melissa O'Neil|Melissa O'Neill
+Mellevon
+Melodic Energy Commission
+Melopœia
+Melt
+Meltt
+Memorandum
+Memories of an Old Man
+Memoryhouse
+Memphis
+Men I Trust
+Men o' Steel
+Menace Ruine
+Mendozza
+Menew
+Men's Room
+Menthüll
+Mercedes Arn-Horn
+Mercedes Band
+Mercedes Lander
+Mercenaries
+Mercury City
+Mercy Street
+Mercy, the Sexton
+Merkabah
+Merlin
+Merrill Nisker
+Mervyn Albin
+Mesmerizm
+Mesrine
+MESSE
+Messiah Force
+Messora
+Metalian
+Metastasis
+Metropolis
+Mexican Power Authority
+M'GOO
+Mi Amore
+Michael Bernard Fitzgerald
+Michael David Wolf
+Michael Feuerstack
+Michael Fonfara|Fonfara
+Michael Ieradi|Mike Ieradi|Same Fears
+Michael Kulas
+Michael Lake
+Michael Moya|Mike Moya
+Michael Phillip Wojewoda|MPW
+Michael Sadler|Michael Anthony Sadler
+Michael Zee
+Michel F. Côté|Michael F. Cote
+Michel Héroux
+Michel Langevin
+Michel Madore
+Michel Normandeau
+Michel Rivard|Michel Rivart|Flybin
+Michelle Gurevich
+Michou
+Mick Futures
+MICO
+Midnight Coven
+Midnight Gallows
+Midnight In Saskatchewan|The Wilderness Of Saskatchewan
+Midnight Peg
+Midnight Shine
+Midnight Sparrows
+Midnight Towers
+Midnight Worship
+Mi'ens
+Miesha & the Spanks
+Miffed Neighbours
+Mike Alviano
+Mike Belitsky
+Mike Edel
+Mike MacInnis
+Mike Olsen|Michael Olson|Michael Olsen
+Mike O'Neill|Michael O'Neill
+Mike Paul Kuekuatsheu|Mike Paul|Michaël Paul
+Mike Plume
+Mike Procyshyn
+Mike Reno|Joseph Michael Rynoski
+Mike Trebilcock
+Mike Turner|Michael A. Turner
+Mikey Manville
+Mikey McKieran|Michael Cheung
+Mil-Spec
+Milanku
+milk
+Milk Maid
+Milks & Rectangles
+Milkweed
+Million Dollar Marxists
+MIMICO
+Minax
+Mind Gallery
+Minglewood Band|The Minglewood Band
+Minivandal
+Minority 905
+Minors
+Minotaurs
+Minuit Phosphène
+Minutes From Downtown
+Mir
+Mirabelle
+Miracle Fortress
+Miriodor
+Mirror
+Mirror Gold
+MirrorMind
+Misc
+Miscreation
+Miserere Luminis
+Misery Tomb
+Miseryslims
+Misotheist
+MISOTHRONOS
+Mister Bones
+Misty Chronexia|Mathieu Brunelle
+Misused
+Misyrion
+Mitchell Lewis
+Mitochondrion
+Mnemosyne
+Mnisota
+Mo Kenney
+Mobile
+Mobile Clones
+Mobina Galore
+Mock Duck
+Mockingbird, Wish Me Luck
+Mode Moderne
+Modele
+Modern Superstitions
+Modulo Zero
+Moe Berg
+Moist
+mojave
+Mojo Wizard
+Mokomokai
+MÖLAG BAL
+Molasses
+Mold
+Molitor
+Molly Johnson
+Molly Sweeney
+Möltar
+Momy Fortuna
+Mon Doux Saigneur
+Monarch Trail
+Monarque
+.moneen.
+Moneyshot
+Mongol
+Monique Barry
+Monkey Fightin' Snakes
+Monkey House
+Monkeyhead
+MonkeyJunk|Monkey Junk
+Mono No Aware
+Monobrow
+Monogrenade
+Monolith
+Monomyth
+Mononc' Serge|Serge Robert
+Mononc' Serge & Anonymus
+Monowhales|Ginger Ale and the Monowhales
+Monsieur Mono
+Monsieur Toad
+Monster Truck
+Monster Voodoo Machine
+Monsune|Scott Zhang
+Mont Duamel|Mathieu Jomphe-Lépine
+Montgomery 21
+MOOCH
+Mood Jga Jga
+Moon
+moon:and:6
+Moon Socket|Moonsocket
+Moonface
+Moonlight Desires
+Moonlight Seekers
+Moonquake
+Moonstone
+Moonwood
+Moosegut
+Moral Decay
+Moral Lepers
+Morally Insane
+Morbid Ceremony
+Morbid Decapitation
+Morbid Lament
+Morbid Prototype
+MORDiCUS
+Morgan
+Morgan Cameron Ross
+Morgan Davis
+Morgan Lander
+Morgan MacDonald
+Morgue
+Morgue of Saints
+Morkeum
+MorMor
+Morning Show
+Mors Verum
+Morse Code|Morse Code Transmission
+Mort aux Gueux
+Mort Garson|Morton S. Garson|Garson
+Mort Rose|Les Mort Rose
+Mortality Rate
+Mortillery
+Mortör
+Mortuary Slab
+Mortuas
+Mother of Pearl
+Mother Sun
+Mother Tongues
+Mother Tucker's Yellow Duck
+Mother Upduff
+Motherfuckers
+Motherhood
+Motherlode
+Mother's Children
+Moths & Locusts
+Motorbike James|Michael Werbicki
+Motorists
+Mötörwölf
+Moulin Banal
+Mount Mural
+Mountain Dust
+Mountaineer
+Mounties
+Mourn
+Mourn Again
+Moving Targetz
+Mower Queen
+Moxy|Moxxy
+Moxy Früvous
+Mr. Plow
+Mr. Underhill|Mr.Underhill
+Mr. Weather
+Mr. Wrong
+Mr.82
+M.S.D.|Mate Spawn and Die|M.S.D. (Mate Spawn Die)
+Mudbound
+Mudgirl
+Mudmen
+Muffler Crunch
+Mugshot
+MullMuzzler|James LaBrie's Mullmuzzler
+Multi-Memory Controller
+Mummers
+Mundane
+Mundi Domini
+MUNYA|Josie Boivin
+Murder Capital
+Murder On Redpath
+Murray Atkinson
+Murray McLauchlan|M. McLauchlan|Murray Edward McLauchlan
+Museum Pieces
+Mushroom Band
+Mushy Callahan
+Musing
+Muspellheim
+Mutated Void
+Mutators
+Mute
+Mutually Ill
+Mvlgrave
+Mvll Crimes
+My Big Wheel
+My Dad Vs Yours
+My Design Immortal
+My Favourite Tragedy
+My Gloomy Machine
+My Hollow
+My Kind of Karma
+My Mother The Carjacker
+My Project: Blue
+My Sister Ocean
+My Son the Hurricane
+My Terminal and The Trip
+Myelin Sheaths
+Myles Goodwyn|Myles Francis Goodwyn
+Myles Hunter
+Myopia
+Mystery
+Mystery Machine
+Mystery Weekend
+N E E D S
+N0V3L|Novel|NOV3L
+Na Cabarfeidh
+Naamahk
+Nächtlich
+Nachtmuse
+Nachtterror
+Najand
+Naked n' Happy
+Nälzer
+Nameless Friends
+Nameless Ghost
+Nameless King
+Namesake
+Nan Vernon|Nancy Vernon|Nancy Claire Vernon
+Nancy Nash
+Nanette Workman|Nanette Newman|Nanette Joan Workman
+Naomi King
+Nap Eyes
+Napalm Raid
+Napalmpom
+Napoleon
+Nardwuar the Human Serviette|Nardwaur the Human Serviette|John Ruskin
+Narrow Path
+Nash the Slash|James Jeffrey Plewman|Jeff Plewman
+Nat Vanlis|Natasha Negovanlis
+Natasha Duchene
+Natasha St-Pier|Natasha Saint-Pier|Natasha St. Pierre
+Natesment
+Nathan
+Nathan Lawr
+Nathan Wiley
+Nathanaël Larochette
+National Frost
+National Velvet
+Nautilus
+NAV|Navraj Goraya|Navraj Singh Goraya
+Navet Confit
+Nébu
+NECK
+Neck of the Woods
+Necking
+Necrodeific Slaughter
+Necrodios
+Necroholocaust
+Necromonger
+Necronomicon
+Necrosis|Obsessive Compulsive Disorder
+Necrosphere
+Necrotic Mutation
+NecroticGoreBeast
+Needles//Pins
+Needs
+Nefastüs Diès
+Negativa
+Negative Gain
+nêhiyawak
+Neige et Noirceur
+Neige Éternelle
+Neil Leyton
+Neil Merryweather|Robert Neilson Lillie
+Neil Sanderson|Neil Christopher Sanderson
+Neko Case & Her Boyfriends
+Nell Smith
+Nelly Furtado|Nelly Furtando|Nelly Kim Furtado
+Nelson Minville
+Nemo
+Neodyme
+Neon Hiss
+Neos
+Nepenthe
+Nephilim's Noose
+Nerd Army
+Nerdy Girl
+NervePitch
+Nervous Impulse
+Netherwilds
+Nettle
+Neurasthene
+Neurosonic
+Neuseiland
+Neutralia
+Never More Than Less
+Neverending White Lights|Never Ending White Lights
+New Day Rising
+New Design
+New Guitar Summit
+New Look|Jungletalk
+New Pleasure
+New Potatoes
+New Regime
+New Sky Embrace
+New Stellar Star
+New Swears
+New Town Animals
+Next
+Nic Bommarito
+Nicholas Krgovich|Nick Krgovich
+Nicholas Thorburn|Nick Thorburn
+Nick Ananas
+Nick Buzz
+Nick Diamonds|Nick T.|Nicholas Diamonds
+Nick Gilder|Nick Glider|Nicholas George Gilder
+Nick Johnston
+Nick Karch
+Nick Perrin
+Nick St. Nicholas|Klaus Karl Kassbaum
+Nicola Ciccone
+Nicolas Rage
+Nicolett
+Nidal Mourad|DJ Nidal Mourad
+Niflheim
+Night Committee
+Night Eternal
+Night Knife
+Night Lunch
+Night Profound
+Nightbox
+Nightfucker
+Nightseeker
+nightshades
+Nightwitches
+Nihilate
+Nihility
+Nik Nocturnal|Nik Popovic
+Nikki W.
+Nikki Yanofsky
+Niko and The World Machine
+Nim Vind
+Nimway
+Nine Mile
+Nine O'Clock Gun
+Ninja High School
+Ninjaspy
+Ninth Configuration
+Nithmund
+NJF
+No
+No Aloha
+No End in Sight
+No Faith in Fortune
+No Fun
+No Gold
+No Joy
+No Kids
+No Light Escapes
+No More Moments
+No Negative
+No Pity
+No Problem
+No Sinner
+No Time To Talk
+No Warning
+Noah's Arkweld
+Noble Déchet
+Noble Son
+NOBRO
+Nocturnal Departure
+Nocturnal Prayer
+Noir Silence
+Noire
+Noise Therapy
+Nokturna
+Nomad
+NomiSimon
+Non La
+Noose Sweat
+Nord
+Nordheim
+Nordicwinter
+Nordwind
+Norell
+Norilsk
+Norm Fisher
+Normand Fréchette
+Norrin_Radd|Norrin Rad
+Norsola Johnson
+North Country Gentlemen
+North Lakes
+North of America
+Northcote
+Northern Cross
+Northern Haze
+Northern Lights
+Northern Primitive
+Northern Royals
+Northstar
+Northwalk
+NOSIS
+Nostalgie
+Nostrum
+not a band
+Not By Choice
+Not Of
+Notedead
+Nothing Serious
+nothingwedomatters
+Notta Comet
+Nova Spei
+Novacosm
+November Grief
+Novichok
+Novillero
+Novusolis
+Nox Morbum
+NOXATRA
+NQ Arbuckle
+Nrthrn
+Nü Sensae
+Nuance
+Nuclear Man
+Nuclearhammer
+Nucleus
+Nudimension
+Nuée Ardente
+Null-O Band
+NULL/VØID
+Numb
+Numenorean
+Nunfuckers
+Nurture Nurture
+Nutrients
+Nutrition
+Nylist
+Nylithia
+Nyssa
+Nytrix
+Nyx the Sun
+Nyxia Veil
+O Linea
+Oakalla
+Oath Div. 666
+Obacha
+Obad-Hai
+Obey the Brave
+Obliveon
+Obscene Crisis
+Obscene Eulogy
+Obscurcis Romancia
+Obsessions
+Obsidian
+Obskur
+Obsolete Mankind
+Obsydian
+Obtenebris
+Obvurt
+Occisor
+Occult Burial
+Occult Witches
+Occulus
+Ocean
+Ocean Noise
+Ocean Towers
+Oceanic
+Ocie Elliott
+October Sky
+Octoberman
+Octobre
+Odd Years
+Odds|The Odds|The New Odds
+OddsFiche|Odds Fiche
+Odinfist
+Odin's Law
+Odium
+Odonis Odonis
+Oesophage
+Of Burning Empires
+Of Gentlemen & Cowards
+Of Human Bondage
+Of Modern Architecture
+Off the International Radar
+Off the Mark
+Offenbach|Offenbach Soap Opera|Offenbach Pop Opera
+Offshoot
+Offside
+Often Wrong
+ÖGENIX
+Ogimaa
+Ogre|Nivek Ogre|Kevin Graham Ogilvie
+Oh No! Yoko
+Oh Susanna
+Ohad Benchetrit
+Ohbijou
+OHMelectronic|Ohm
+Okara
+Okay Mann
+Okoumé
+Oktoplut
+Ol' Time Moonshine
+Old Graves
+Old Man Luedecke|Chris Luedecke
+Old Mine Universe
+Old Reliable
+Old Wives
+Old World Vulture
+Olde
+Olde Crow
+Oli Beaudoin
+Oliver Boyd and the Remembralls
+Olivia Penalva
+Olivier Babaz
+Ollie Vee
+Omar Raafat
+Omegas
+Omentum
+Ominous Eclipse
+Omnia Nihil
+Omniesia
+Omnipotence
+Omnivide
+On Call Heroes
+On Fire
+On the Rocks
+Onchocerciasis Esophagogastroduodenoscopy
+One
+One Bad Son
+one candle power
+One Eyed God Prophecy
+One Horse Blue
+One Hundred Dollars|$100
+One In The Chamber
+One of These Days|Oneofthesedays
+One Shot Left
+One to One
+ONI
+Only God Forgives
+Only Vultures Left
+Only Wolf
+Opal In Sky
+Open Sky
+Operation Dynamo
+Operation Winter Mist|Operation Wintermist
+Operators
+OPOPO
+OPT//out
+Opus-5
+Opus Arise
+Ora Cogan
+Orange Glass
+Orbital
+Orbital Express
+Orchidectomy
+Orchid's Curse
+Ordoxe
+Organ Thieves
+Orgasmo Sonore
+Orie Falconer
+Oriflamme
+Orloge Simard
+Ormiston
+Ornery
+Oromocto Diamond
+Orphan
+Orphan Choir
+Orphan Grinder
+Orphanofkos
+Orphique
+Oscar Tango
+Oshima
+Ossements
+Ossific
+Ossuaire
+Ossuary
+Ostrich Bouquet
+Osyron
+Othman Wahabi
+Ought
+oui merci
+Our Book & the Authors
+Our Darkest Days
+Our Debut Album
+Our Diabolical Embrace
+Our Last Crusade
+Our Mercury
+Ouri|Ourielle Auvé
+Ouroboros
+Out of Hand
+Out of Your Mouth
+Outcry
+Outlying
+Outre-Tombe|Outre-Tomb
+Ov Hollowness
+Over the Top
+Overail
+Overbass
+Overdrive To Oblivion
+Overlord
+Oversight
+Oversoul Seven
+Overthrow
+Overwrought
+Ovila B. Blais|Ovila
+OVNIII
+Owen Marchildon
+Owen Pallett|Final Fantasy|Michael James Owen Pallett
+Owl & Antler
+Owls & Eagles
+Owls by Nature
+OX
+P:ano
+P-Love|DJ P Love|Paolo Kapunan
+Pøltergeist
+PA / ST
+pachyderm
+Pack Rat
+PACKS
+Paddle to the Sea
+Pagan Hellfire
+Pagan Ritual
+Pain
+Paint
+Painted Thin
+Painted Youth
+Painter
+Painting Daisies
+Pal Joey
+Paladin
+Paladins
+Pale Horse Ritual
+Pale Mare
+Paleolithic Brain Surgery
+Palissade
+Palliate
+Pallor Mortis
+Palm Haze
+Palmistry
+Pamela Lajoie
+Pamela Morgan
+Pandy Martinez
+Pang Attack
+Panhandler
+Pansophic
+Pantayo
+Panthalassan
+Pantomime
+Pantychrist
+Panzerfaust
+Panzerwar
+Paper Beat Scissors
+Paper Lions
+Paper Moon
+Papermaps
+Papillon|Stéphane Papillon
+Parachute Thieves
+Parade
+Paradise
+Paradise Runway
+Paradox
+Paragon Cause
+Parallel Lines
+Param-Nesia
+Paranoia
+Paranormal Arson
+Parfumerie
+Parkas
+Parker Abbott Trio
+Parlour Panther
+Parlour Steps
+Parlovr
+Paroxsihzem
+Paroxysm
+Partner
+Pas Chic Chic
+Pascal Lejeune
+Pascale Picard
+Pascale Picard Band
+Passage
+Passwords
+Pat Jordache
+Pat Robitaille
+Pat Steward
+Pat Travers Band
+pataugeoire
+Patch Void
+Päter
+Pathetic
+Paths
+Patient 6
+Patrice Bourgeault
+Patrice Michaud
+Patricia Dahlquist
+Patrick Groulx et les Bas Blancs|Pat Groulx et les Bas Blancs
+Patrick Holland
+Patrick Hutchinson|Hutch
+Patrick Lehman
+Patrick Pentland|John Patrick Thomas Pentland
+Patrick Zabé
+Patron Saint of Plagues
+Paul-André Thibert
+Paul Cargnello
+Paul Dean|Paul Warren Dean
+Paul Demers
+Paul Hackman
+Paul Humphrey|Paul David Humphrey
+Paul Hyde
+Paul Jacobs
+Paul James
+Paul Janz|Paul Dwight Janz
+Paul Langlois
+Paul London & The Capers|Paul London & The Kapers
+Paul-Marc Rousseau
+Paul Piché|Paul Pichi
+Paula Toledo
+Paule Magnan
+Paule Tremblay
+Pavlov's Dogs
+Pawa Up First
+Payola$|The Payola$|Rock and Hyde
+Peace
+Peacefull
+Peach Pit
+Peach Pyramid
+Peanut Butter Sunday
+Pearl Mallê
+Peeling
+PEEVE
+Péloquin Sauvageau
+Penelope
+Pennan Brae
+Penny Blacks
+Pénombre
+Pentti Glan|Whitey Glan
+People for Audio
+Pépé et sa guitare|Philippe Proulx
+Pepper Sands
+Pepper Tree
+Perennials
+Perihelion Gnosis
+Perilaxe Occlusion
+Perle
+Permanent Bastards
+Perpetual War Machine
+Perra
+Perséide
+Persian Rugs
+Personality Crisis
+Perth County Conspiracy
+Pest 5000
+Pestis
+Pestkreuz
+Pestroyer
+Pet Sun
+Pete Lesperance|Peter Alan Lesperance
+Pete Mills
+Pete Thorn|Peter Thorn
+Peter and the Wolves
+Peter Cardillo
+Peter Elkas
+Peter Katz
+Peter Paul
+Peter Peter|Peter Roy|Peter Jones
+Peter Serrado
+Peyoïte
+Pezz|The Other One
+Phane
+Phantom Lamb
+Phantom Limb
+Phantom Lung
+Pharm
+Phèdre
+Phil G. Smith
+Phil Gonzo
+Phil Moreau
+Phil X|Phil Xenidis|Philip Eric Xenidis
+Phil Zeller|Philthy Gnaast
+Philip Brigham
+Philip Lewin|Philip John Lewin
+Philip Sayce
+Philippa Dowding
+Philippe B|Philippe Bergeron
+Philippe Brach|Philippe Bouchard
+Philippe McKenzie
+Philoceraptor
+Phleg Camp
+Phobocosm
+Phoenix Kelly
+Phoenix Thunderbird
+Phono-Comb
+Phonosonics
+Phorboda
+Phosphorus
+Phrozen
+Phÿcus
+Phylactery
+Picastro
+Pick a Piper
+Pierre Flynn
+Pierre Fortin
+Pierre Guitard
+Pietro Boza
+Pig at the Slaughterhouse
+Pig Pen
+Pigeon-Hole
+Pile High
+Piledriver
+Pillea
+Pillowcount
+Pilot Speed|Pilate
+Pink Cocoon
+Pink Mountaintops|The Pink Mountaintops
+Pipedream
+Pirate Jenny
+PISS
+PissChalice
+Pistol George Warren
+Pistols and Parachutes
+Pit of Blood
+PKEW PKEW PKEW|PKEW PKEW PKEW (gunshots)
+Place of Refuge
+Plague '94
+Plague Language
+Plajia
+Planet Creature
+Planetkiller
+Plant Magic
+Plants and Animals
+Plasmalab
+Plaster
+PlasticHeads
+Platinum Blonde|Platinum Blond|The Blondes
+Play Guitar
+Please Don't Crash
+Ploz
+Plume et le Docteur Landry
+Plumtree
+Plural
+Pluto
+Pluto's Kiss
+Po' Girl|Po'Girl
+Po Lazarus
+Æpoch|Aepoch
+Poignard
+Point Mass
+Pointed Sticks|The Pointed Sticks
+Poisoned Seeds
+Pokerface
+Poledo
+Polémil Bazar
+Polina
+Polipe
+Polkaholics
+Pollen
+Polo Bellemare|Paul Bellemare|Polo
+Polymatopée
+Pomegranate Tiger
+Ponctuation
+PONI
+PONY
+Pony Girl
+Pony Trash
+Pony Up
+Ponytails
+Population II|Population 2
+Porcelain Forehead
+Porno Coma
+Port Cities
+Porter
+Porter Hall
+Portico
+Possessed Steel
+Possum
+Post Death Soundtrack
+Post Natal Drip
+Post-Rough
+POSTATIKA
+Postdata
+Pottery
+Pourpre
+Pow Wows
+Powder Blue
+Powder Blues|Powder Blues Band|The Legendary Powder Blues
+Powercup
+Powernap
+Poxy
+Praises
+Pre-Raphaelites
+Precious Fathers
+Précipices
+Precursor
+Pretty Boy Floyd
+Prevail
+Preying Hands
+Pride Tiger
+Priestess
+Prieur&Landry
+Primal Horde
+Primalfrost
+Primary
+Primordial Serpent
+Prince Perry|Perry Gladstone
+Priors
+Prism
+Prism Shores
+Prison Violence
+Private Lives
+Probe
+Problem Children
+Processor
+ProCon
+Procreation
+Profane Order
+Profaner|Nexus
+Progenies
+Progression
+Project Wyze|Project Wyse
+Projekt Gemineye
+Projektor
+Projet Orange
+Promises
+Pronostic
+Prophetic Suffering
+Prosthetic Bung
+Protokult
+Protosequence
+Prototype
+Protruders
+Prowl
+Proxy
+Prozzäk|Simon and Milo
+prtkl
+PS I Love You
+PSKOAKTV
+Psomb
+Psycadelick|Dave Huot|Psycadélik
+Psyche
+Psychedelic Dirt
+Psychic Void
+Psycho Circus
+Psycho Mad Sally
+Psychocaravane
+Psychotect
+Psychotic Gardening
+Psychotic Pulse
+Psykkle
+Ptarmigan
+P'tit Belliveau|Jonah Richard Guimond
+Public Animal
+Puce
+PUDDY
+PUFFER
+Puffin
+Pukémon
+Pukewraith
+Pukka Orchestra
+Pull
+Pulse Ultra
+Punchbuggy
+Punchline 13
+Punchu
+Punitive Damage
+Punky Brüster
+Puppet Wipes
+Pura Manía
+Pure
+Purgatoire
+Puritans
+Purity Control
+Purity in Perversion
+Purity Renaissance
+Purity Ring
+Purveyors of Sonic Doom
+Pussy Stench
+Putricid|Putrefacted Cadaver
+Puzzlehead
+Pye Dubois|Paul Phillip Woods
+Pygmate
+Pypy
+Pyramid Theorem
+Quahogs
+Quantum Oscillations
+Quartered
+Québec Redneck Bluegrass Project|QRBP
+Queen City Kids
+Queen St.
+Quest for Fire
+quick Kick
+Quiet Earth
+Quique Escamilla
+Quite Ridiculous Nonsense
+quivers
+Quo Vadis|Quo Vadia
+Quota
+Qwaarn
+R. Dean Taylor|R.Dean Taylor|Taylor, R. Dean
+Raccoon Jar
+Race Marbles
+Racer Ten|Racer 10
+Rachel Bobbitt
+Rachel Zeffira
+Radio Berlin
+Radioactive Vomit
+Radioblaster
+Radiogram
+RadioVoid
+Radwan Ghazi Moumneh & Frédéric D. Oberland
+Rae Spoon
+Raeburn
+Rafaël Dolan-Bachand|RafDolBac
+Rafales
+Rag Maple
+Rage Nucléaire
+Raggadeath
+Raggedy Angry
+Rah Rah
+Raider
+Raïf
+Railgun
+Rain Over St. Ambrose
+Rainah Irwin|Woozy|Francis
+Rainbow Patrol
+Raine Maida|Michael Maida|Michael Anthony Maida
+Rainout
+Raised by Swans
+Raising the Fawn
+Raj Ramayya|Raju Ramayya
+RAKINS
+Ralph Alfonso|Ralph
+Rambone & The Wet Reality
+Ramin Karimloo
+Ramona
+Rampancy
+Rancourt
+Random Damage
+Random Killing
+Randy Black|Randal Thane Black
+Randy Cooke|Randy Cook
+Randy Rampage|Randall Desmond Archibald
+Ransom
+Raôul Duguay
+Rape Faction
+Rape Revenge
+Raphael Weinroth-Browne
+Rare Americans
+Rarity
+Rashdale
+Rat Torture Victim
+Ratbag
+Rational Youth
+Ratpiss
+RatTail
+Raunch Radley
+Ravage Red
+Ravenblack
+Ravenous
+Ravenspell
+Raventhrone
+Raw
+Rawlins Cross
+Ray Bonneville|Raymond J. Bonneville
+Ray Condo
+Ray Condo and His Hardrock Goners
+Ray Ethier
+Ray Materick|Ray Matterick
+Ray St. Germain|Ray St Germaine
+Raygun Cowboys
+Raza
+Razoreater
+Readymade
+Reaktöri
+Real Sickies|The Real Sickies
+Real World
+Reamer
+Rebecca Campbell
+Rebecca Foon|Beckie Foon
+Rebecca West
+Rebekah Higgs
+Rebels Cross
+Receivers
+Reckless
+Reckonize
+Red
+Red Arms
+Red Baron
+Red Dirt Skinners
+Red Handed Denial
+Red Hot Lovers
+Red Mass
+Red Rider|Tom Cochrane & Red Rider
+Red Sand
+Red Seed
+Red Tide
+Red Vienna
+Redbird
+Redcore
+redhalo
+Redlight King
+Redwood Fields
+Reflexer
+Reggae Cowboys
+Régine Chassagne|Régine Alexandra Chassagne
+Regurgitated Guts
+RELIEFS
+Remember The Fire
+Remise
+Removal
+Renard Blanc
+René Lussier
+Renée Martel
+renforshort|ren for short|Lauren Isenberg
+Republic of Safety
+Resin Witch
+Respire
+Rest Easy
+Restless
+Resurgence
+retail.
+Retrofit
+Retrogoblin
+Return For Refund
+Reuben and the Dark
+Revelator
+Revenge
+Reverdure
+Reverend Moon
+Reverend Snow
+Reverie Sound Revue
+Reversed
+Reversing Falls
+Rex Goudie
+RG|WowitsRG|Ryan Gillings
+RGRSS
+Rhea's Obsession|Rhea's Obssesion
+Rheostatics|The Rheostatics
+Rhim|James Davis
+Rhino
+Rhys Fulber|Nowell Rhys Fulber|Bobby Vegas
+Rhythm Activism
+Rhythm Jesters
+Ribbon Skirt
+Rich Aucoin
+Rich Hope
+Rich Hope and His Evil Doers
+Richard Bell
+Richard Desjardins
+Richard Janik
+Richard Laviolette|Richard Andrew Laviolette
+Richard Reed Parry
+Richard Séguin
+Rick Miller
+Rick Stitch
+Rick White|Rick White Album
+Ridley Bent
+Riff Randells|The Riff Randalls
+riffchild
+Right Shitty
+Rik Emmett|Richard Emmett|Rik Emmett & The OHC
+Rikers
+Ringfinger
+Riot .303|Riot.303
+Riot City
+Riotor
+Rioux
+Ripcordz
+Rise
+Risky Business
+Rita Chiarelli|Rita`Chiarelli
+Ritchot Textiles
+Rite of Passage
+Rites of Thy Degringolade
+RITUAL
+Ritual Dictates
+Ritual Master
+Ritual Warfare
+Rival Boys
+Rival Town
+River Oaks
+River Tiber|Tommy Paxton-Beesley|Thomas Paxton-Beesley
+Riversleem
+Riverson
+Riverview
+Rivière du Nord
+RLMDL
+Roadrash
+Roads
+Rob Benvie
+Rob Elliot
+Rob Hudec
+Rob Johnson
+Rob Kirkham and Neon Rain
+Rob Moir
+Rob Moratti
+Rob Teehan
+Rob Wright|Robert George Gordon Wright
+Robbie Kuster
+Robbie Lane & The Disciples
+Robbie Rox
+Robe
+Robert Charlebois
+Robert Graham
+Robert Léger
+Robert Marcel Lepage
+Robert Sarault
+Roberta Bondar
+Roberta Michèle|Roberta Michèle Quilico
+Robin Black
+Robin Black & the Intergalactic Rock Stars|Robin Black & the IRS
+Robin Cisek
+robotmeadows|William Javier Machado
+Robouroboros
+Robyn Dell'Unto
+Robyn Hayle
+Rock Alliance
+Rock N Roll Television|Rock'n'Roll Television
+Rock Plaza Central
+Rockarma
+Rocket and the Renegades
+Rocket Miner
+Rockets Red Glare
+Rockhead
+Rocky Mountain Rebel Music
+Rod le Stod|Rodolphe Demers
+Rodi Style
+Rody Walker
+Roger Simard
+Rogov|Vladymir Rogov
+Rogue Despair
+Rogue Sundown
+Roman Grey
+Romancer
+Rome Romeo
+ROMES
+Romi Mayes|Romi Michelle Mayes
+Ron Casat
+Ron Hawkins
+Ron Hawkins and the Do Good Assassins|Do Good Assassins
+Ron Hawkins and the Rusty Nails
+Ron Sexsmith|Sexsmith|Sexsmith, Ron
+Rong⚡
+Ronney Abramson
+Ronnie & Natalie
+Ronnie Hayward|Ronald Arthur Rempel
+Rooftop Love Club
+Rose
+Rose Chronicles|The Rose Chronicles
+Rose Cora Perry
+Rosegaze
+Rosemary Fairweather
+Rosesdead
+Rosie June
+Rosier
+Ross Neilsen
+Roswell
+Rotherwood
+Rotteen
+Rotten Column
+Rotting
+Rouge Pompier
+Rough Hands
+Rough Spells
+Rough Trade
+Roxane Bruneau
+Roxanna
+Roxanne Constantin
+Roxanne Potvin
+Roxy
+Roy Kenner
+Royal Canoe
+Royal Castles
+Royal City
+Royal Grand Prix
+Royal Oak
+Royal Tusk
+Royal Winnipeg Porn Orchestra|RWPO
+Royal Wood
+Royalfuzz
+Rude City Riot
+Rude Norton
+Rue
+Rufus Wainwright|Rufus Wainright|Rufus McGarrigle Wainwright
+Ruggedy Annes
+Ruin
+Ruination
+Ruine
+Ruinous Power
+Rumination
+Run Chico Run
+runner
+Running From Daylight
+Rus Gordon
+Rusty
+Rusty Jaz MotorFunk
+Ruth B.|Ruth Berhe
+Ruth Minnikin
+Ruth's Hat
+Ryan Dahle
+Ryan Driver
+Ryan Granville-Martin
+Ryan Guldemond
+Ryan Malcolm
+Ryan Newton
+Ryan Van Poederooyen
+Ryan Worsley
+Rydell
+RYLS
+Rymes With Orange
+S K Y T O N E
+Sabbatory
+Sabrina Fallah
+Saccage
+Sackville|Shackville
+Sacramentary Abolishment
+Sacred Blade
+Sacred Site
+Sacrenoir
+Sacrifice
+Sacrificed Alliance
+Sad Plant
+Sadie Hell
+Sadie Krukx
+Safe As Houses
+Safe Decisions
+Safehaven
+Sahara
+Said the Whale
+Sailboats Are White
+Sails Away
+Saint Alvia|St. Alvia Cartel
+Saint Wellesley
+Sainte Croix
+Saints & Sinners
+Saints Martyrs
+Saints of Death
+Saki Kaskas|Captain Ginger
+Sakna
+Saltland
+saltspringunderground
+Salvation Air Force
+Salvation Magenta
+Sam Cash & The Romantic Dogs
+Sam Coffey and The Iron Lungs
+Sam Lloyd
+Sam Nicholas
+Sam Patch
+Sam Roberts Band
+Sam Vasudeva
+Sam Weber
+Samantha Savage Smith
+Sami Basbous
+Sammie Libman
+Samuele
+San Sebastian
+Sancticide
+Sanctuaire
+Sanctvs
+Sandbox
+Sandman Viper Command
+Sandrine St-Laurent
+Sandro Cuzzetto
+Sandro Perri
+Sandstorm
+Sandveiss
+Sangsara
+Sanguine Glacialis
+Sanity Band
+Sans Amertume
+Sans Nom
+Sappho
+Sara Craig
+Sara Dufour
+Sarah Blackwood|Sarah Sin|Sarah Nicole Blackwood
+Sarah Harmer|Sarah Hammer|HARMER SARAH LOIS
+Sarah Neufeld
+Sarah Slean|Sarah Hope Slean
+Sarasin
+Saratoga
+Sarcasme
+Sardu
+Sarin
+Sarkasm
+Sarok Saroya
+Sartre
+Sasha Butterfly
+Satanic
+Satanic Tea Co
+Satan's Children
+SATE
+Satellite Birdhouse
+Satellite Tragedy
+Saudade
+Sauf Les Drones
+Sauna
+Savage Playground
+Savage Steel
+SaveNone
+SAVVIE
+Saya Gray
+SayWeCanFly|Braden Barrie
+SBDC
+Sc Mira
+Scab Coma
+Scalding
+ScamTheBand
+Scarlet Drops
+Scarlet Fever
+Scarlet Sins
+Scarlett's Hand
+Scars and Scarves|Scarves and Scars
+Scars from a Dead Room
+Scatterheart
+Scenic Route to Alaska
+Schedule 1
+Schizoid|The Schizoid
+Schober's Cabinet
+School Damage
+Schoolcraft
+Science is Fiction
+Scimitar
+Scissors
+Scooter Jay
+Scorbut
+Scorching Tomb
+Scorpion Frequency
+Scott Donnelly
+Scott Hardware
+Scott Helman
+Scott Pilgrim Tribute Show
+Scratching Post
+Screamin' Sins
+Screaming Targets
+Scrubbaloe Caine
+S.C.U.M.
+Scum Human
+Scythia
+Sea Dog
+Sea of Green
+Sea of Lettuce
+Sea Snakes
+Sea Witch
+Sean Ashby
+Sean Colig
+Sean Kelly
+Sean Kolton
+Séan McCann
+Sean Sheridan
+Sean Stubbs
+Sean Watson Graham
+Seas
+Seasons Worn
+Seaway
+Seb Black
+Sebastian
+Sébastien Bérubé
+Sebastien Grainger|Sebastian Grainger
+Sébastien Ricard
+Second Floor Daycare
+Second Helping
+Second Nature
+Secret Act
+Secret and Whisper
+Secret Mommy
+Secret Rivals
+Secret Sign
+Secret Sun
+Sect
+SEDATIVES
+Sedimentum
+Sedition|Sedition 613
+See Spot Run
+Seer
+Seized
+Self Arrest
+Self Defense
+Self Harm|SelfHarm
+Selfish Things
+SELIAS
+Selina Martin
+Semantic Saturation
+Sendiva
+Sens
+Sens Unique
+Sense
+SENTRIES
+Seoul
+September Death
+Sepulchre
+Sequester
+Serena Ryder|Serena Lauren Ryder
+Serene Dark
+Serge Fiori
+Serge Locat|Serge Locas
+Serial Joe
+Serment
+Serpent Corpse
+Serpentine Cerberus
+Serration
+Session VII
+Set Fire to Flames
+Seth Anderson
+Seum
+Seven Nines & Tens
+Sevens
+Seventh
+Seventh Dose
+Severed Tusk
+Sewing With Nancie
+Sex
+Sex Bob-Omb
+Sex Church
+Sexsomnia
+Shade
+Shades of Dusk
+Shadowy Men on a Shadowy Planet
+Shady Cicada
+SHAG
+Shake Mamas
+Shaker Hymns
+Shalabi Effect|Shalabi|The Shalabi Effect
+Shallow End
+Shallow North Dakota|Shallow
+Shampouing
+Shane Murphy
+Shane Steward
+Shane Watt
+Shanghai
+Shanker & Romps
+Shannon Lyon
+Shapes and Sizes
+Shari Ulrich|Sharon Ulrich
+Shark Infested Daughters
+SharkBearBand
+Shatter It All
+Shattered Throne
+Shatterpoint|Catharsis
+Shatters
+Shattervox
+Shaun Huberts
+Shawn Drover
+Shawn Edward
+Shawn Everett
+Shawn Martin
+Shawn Spencer
+She Stole My Beer
+Shearing Pinx
+sHEAVY
+Sheep Look Up
+shellbird
+SHELLEY
+Shelter
+Sheriff|Sherriff
+Sherman Downey
+Sherry Kean
+Shezmu
+shiftwerk
+Shikasta
+Shimmer
+Shimmering Stars
+Shiner
+Ship of Fools
+Shirley & The Pyramids
+S.H.I.T.
+Shit From Hell
+Shitloads of Fuck All|Shitloads of Fuckall
+Shiv and the Carvers
+Shocore
+Shooting Guns
+Shoresy
+Short Story
+Shotcallers
+Shotgun & Jaybird
+Shotgun Jimmie|Jimmie Kilpatrick
+Shotgunner
+Shotmaker|Shot Maker
+Shoulder
+Shout Out Out Out Out
+Shovelhead
+Show Business Giants
+Show of Bedlam
+Showmance
+Shred Kelly
+Shreddy Krueger
+Shriven
+SHY FRiEND
+SIANspheric
+Sicayda
+Sick
+Sick City
+Sick Sad World
+Sick Things
+Sid Johnson
+SIDA
+Side Hustle
+Sidewinders
+Sidney York
+Sierra
+SIG:AR:TYR|SigArTyr
+Sight Slave
+Sightlines
+Sights & Sounds
+Sights of War
+Sigil
+Signal Hill
+Signée florence|Florence Houde-Gélinas
+Significant Insect
+Signs of Chaos
+Signs of Life
+Sigourney Dreamweaver|Segourney Dreamweaver
+Silas Presley
+Silence The Swamps
+Silent Line
+SILKKEN|SILKKEN LAUMANN
+Silla + Rise
+Silly Kissers
+Silver Matter
+Silvercreek
+SILVERWARE
+Simon Collins
+Simon Kearney
+Simon-Pierre Lacasse
+Simonak
+Simply Saucer
+Simply They
+Sin & Sonic
+Sinewave
+Sing Leaf
+Single Mothers
+Sinn Féin
+Sinoia Caves
+Sinthetik
+Sir Hedgehog
+Sir Pathétik|Raphaël Bérubé
+Siskiyou
+Sister Suvi
+Sisters Euclid
+Sittin' Idol
+Six Brew Bantha
+six impala
+Six of Swords
+Sixty Stories
+Siyahkal
+Skaface
+Skagos
+Skatt Bros.|Skatt Brothers|The Skatt Brothers
+Skavenjah
+SKELETON CLUB
+Skin Crawl
+Skinjobs
+Skinny Kids
+Skip the Foreplay
+SkulkPartitionRoot|Skulk Partition Root
+Skull
+Skull Fist
+Skullians
+Skumstrike
+Sky
+Sky Passage
+Sky Sulamyth
+Sky Written
+Skydiggers|The Skydiggers
+Skye Wallace
+Skylark|The Skylark
+Skyless Aeons
+Skynet
+Skyraid
+Slam Dunk
+Slan
+Slash Puppet
+Slater & Fils|Slater et Fils
+Slates
+Slaughter
+Slaughter Slashing
+Slav Simanic|Slavisa Simanic
+Slave Agent
+SLAVE To The SQUAREWave
+Slaves on Dope
+Slayed Nekros
+Sleddogs
+Sledgehammer
+Sleep/less|Sleepless|sleeplesswpg
+Sleepless Knights
+Sleepshaker
+Sleepwalker's Union
+Sleepy Gonzales
+Sleuth
+Slik Toxik|Slik Toxic
+Slim Twig|Maximilian Turnbull|Max Turnbull
+Slingshot Miracle
+slinky
+Sloche
+Slother
+Slough
+Slow
+Slow Down, Molasses
+Slow Leaves
+Slow Spirit
+Slow Tide
+Slowburn
+Slowcoaster
+Slowicide
+Slowly
+SlowMotionNoise
+Slowpoke
+SLP
+Small Breed
+Small Sins
+Small Town Get Up
+Smash Up Derby
+Smashing Satellites
+Smeer
+Smoked
+Smoked Out Brainzzz|Smoked Out Brainless|Sasquatch Brothers
+Smokes
+Smoother
+Smoulder
+Smrtdeath|Mike Swark
+Smuther
+Smyle
+Snøb
+Snail Party
+Snailhouse
+Snake|Denis Bélanger
+Snake Eyes Seven
+Snake River
+Snakepit
+Snarler
+Snowblink
+Soatoa
+Sofa
+Sofia Duhaime|Sofia Charlotte Duhaime
+Soft Canyon
+Soft Plastics
+Soft Serve
+Soft Set
+Softcult
+Softswitch
+Sohail Rana
+Sol Runner
+sol speech
+Solanum
+Solar Eagle
+Solarus
+Sōlborn
+Soleil Launière
+Solids
+Solipsisme
+Solomon & Lang
+Soluble Fish
+Solus
+Soma 7
+Sombre
+Sombre Héritage
+Sombres Forêts
+Some Became Hollow Tubes
+Some Weird Sin
+SOME x 6 Band
+Son
+Son of Dave
+Sonder
+Songs to Wear Pants To
+Sonia Collymore
+Sonic Avenues
+Sonic Souvenir
+Sonic Void
+Sonofabeat|Son of a Beat
+Sons of Arrakis
+Sons of Butcher
+Sons of Daughters
+Sons of Freedom
+Sons of Geezora
+Sons of Ishmael
+Sons of Maxwell
+Sons of Nihil
+Sons of Otis|Otis
+Sook-Yin Lee
+Soothsayer
+Sophia Bel|Sophie Bélisle
+Sophia Stel
+Sophie Powers
+Sophie Trudeau|Sophie France Trudeau
+Sora|Erol Sora
+Sorceress
+Sorcier des Glaces
+Sore Points
+Sorguinazia
+Sortilegia
+Soul Boner
+Soul In Stone
+Soul of Darkness
+Soul River Dogs
+soulDecision|Soul Decision
+Soulers
+Soulscar
+Soulstorm
+Sound and Fury
+Soupcans
+SouphL
+Sour Grapes
+South Pacific
+Southern Cross
+Southern Fryde Inc.
+Southern Star
+Southpacific
+SoyJoy
+Space Cadets
+Space Kid
+Space Kitchen
+Space Pope
+Spaced Out
+Sparklesaurus
+Sparkmarker|Sparkmaker
+Sparks from the Sky
+Sparky
+Sparring Partner
+Sparrow
+Sparrows
+Spasme
+Spec Realists
+Special Ops
+Spectra
+Spectral Dance
+Spectral Wound
+Spectres
+Speedbuggy
+Spell
+Spelldown
+Spells of Vertigo
+Spencer Krug
+Spencer MacKenzie
+Spengler
+Spice
+Spike
+Spineless CA|Spineless
+Spiral Beach
+Spirit Desire
+Spirit of Rebellion
+Spirit of the Forest
+Spirit of the West|SOTW
+Spitting Earth
+Splitsville
+Spook the Beast
+Spookey Ruben
+Spoons|The Spoons
+Sporus
+Spräckta
+Spread the Disease
+Spring
+SPUR
+Spurn
+Squerl Noir
+SS Cardiacs|The S.S. Cardiacs
+Stabilo|Stabilo Boss
+Stacey Blades|Bryan Todd MaClachlan
+Staggered Crossing|StagX
+Stagnance
+Stale
+Stalwart Sons
+Stampede Queen
+Stan Meissner|Stan Meisner
+Stan Rogers|Stanley Allison Rogers
+Stand Up and Say No
+Standpoint
+Star Beast
+Star Thistle|Uncle Sinner
+Starcave Nebula
+Starfall
+Starfield
+Starlight Ritual
+Starling
+Starring Janet Leigh
+Stars|The Stars
+Starting From Zero|SFZ
+Starvin Hungry
+Stasis
+State of Shock
+States of Mind
+Statues
+Status/Non-Status
+Steel River
+Steel Saddle
+Steelin' in the Years
+Stefan Babcock|Stefan Patrick Babcock|Stefaniel Bobcrat
+Stefan Hegerat|stef.in
+Stefie Shock|Stéphane Caron|Stéphan René Caron
+Stella Ella Ola
+Stella McNichols|Mc. Nichols Cunnigham|Stella McNicol
+Stellar Dweller
+Stelliferous
+Step 4
+Step Echo
+Steph Green|Carver Baronda
+Stéphane Diamantakiou
+Stéphane Dufour|Stéphane Victor Dufour
+Stéphane Filion
+Stéphane Venne
+Stephen Carroll
+Stephen Faulkner|Steve Faulkner|Cassonade
+Stephen Fearing
+Stephen Kozmeniuk|Stephen Noel Kozmeniuk|The Koz
+Stereo Image
+Stereos
+Stéréotaxie
+Steve Adamyk Band|The Steve Adamyk Band
+Steve Brockley Band
+Steve Cochrane
+Steve DeMarchi
+Steve Durand
+Steve Gates
+Steve Hill|Stephen Edward Hill
+Steve Hupe
+Steve Lambke|Steven Lambke
+Steve "Lips" Kudlow|Steven Barry Kudlow
+Steve Mahabir
+Steve Marriner
+Steve Negus
+Steve Ross
+Steve Strongman
+Steve Veilleux
+Steven Leckie
+Steven Page|Steven Jay Page
+Steven Voe
+Stick and Poke
+Stiff Valentine
+Still Depths
+Still Fools
+Still Insane
+Still Life Still
+Still My Queen
+Stinking Dogs
+Stirling
+Stone Key
+Stone Maater
+Stone River
+Stone Valley
+Stonebolt
+Stonehammer
+Stonetrotter
+Stop Drop N Skank|Stop Drop and Skank|SDS
+Storm Force
+Storm Horizon
+Stormland
+Story Untold
+Straight Lines
+Strain
+Strange Advance
+Strange Attractor
+Strange Broue
+Strange Earth
+Strange Fires
+Strange Ways
+Stranger Than Fiction
+Strappado
+Strawberry Cough
+Street Code
+Street Justice
+Street Troopers
+Streetheart
+S.T.R.E.E.T.S.
+Stretch Marks
+Strigampire
+Strike Tyson
+Striker
+Stripper's Union
+STRONGBOY
+Structures
+Strvngers
+Stu Block|Stuart Block
+Stu Mitchell|Neville Stewart Mitchell
+Stuart Cameron
+Stuck on Planet Earth
+Studio 99|Stars at Studio 99|The Stars at Studio 99
+Stunlock
+STURNE|Stuart Gallant
+Stutterfly
+Stutters
+St.Yesterday
+Styrofoam Ones
+Subb
+Sublunar Express
+Submission Hold
+Subsume
+Subsun
+Subterfuge
+Subtle Hints
+Suburban Disorder
+Suburban House Thieves
+Subverse
+Subversive
+Subway Thugs
+Success 5000
+SUCKERPUNCH!
+Sucking Chest Wound
+SuddenFlames
+SuddenRush
+Suffering Unseen
+Sugluk
+Sui Caedere
+Suic!de Pact
+Sukhdev Sukha
+Sulfur City
+Sulfure
+Sulk
+Sully
+Summer of '92
+Sumo Cyco
+Sun Below
+Sun K
+Sun Stone Revolvers
+Suncross
+sundayclub
+Sundecay
+Sundry Quarrel
+Sunfields
+Sunnsetter|Andrew McLeod
+Sunny Duval|François Duval
+Suns Of Stone
+Sunset Rubdown
+Sunsetter
+Sunshine
+Sunshine State
+Super Fifty Five
+Super Massive Black Holes
+Superbeing
+Superconductor
+SuperFuzz
+superGARAGE
+Superkaleidogram 800|Super Kaleidogram 800|SK 800
+Supernatural Buffalo
+Supersism
+Supervillain
+Supremacy
+Surf Dads
+Surfin' Mutants Pizza Party
+Surprise Party
+surprise pink
+Surrender
+Surrender Dorothy
+Survival Instinct
+Susan Aglukark|Susan Aglukart|AGLUKARK SUSAN CHRISTINA DOLINIQ
+Susan Jacks|Susan Pesklevits
+Susan O|Susan Odle
+Sutrah
+SUUNS
+Suuns and Jerusalem In My Heart
+Suzie McNeil|Susan Jane McNeil|Suzy McNeil
+Suzie Villeneuve
+Svalbard
+Svartr Sturm
+Sven Gali|Svengali
+SVNEATR
+Svolder
+Swallowing Shit
+Swan Lake
+SWANES
+Swashbuckler
+Swaying Tuesdays
+Swearwolf
+(swedish) death polka
+Sweeney Todd
+Sweet Dave
+Sweet Distortion
+Sweet Thing
+SweetBeast|Sweet Beast
+Sweetheart
+SweetLeaf
+Swim Team
+Swimfail
+Swimming
+Swindled
+Switches
+Sword
+Sword of Damocles
+Sydney
+Sye
+Sylvain Cossette|Sylvain Cosette
+Sylvain Picard
+Sylvia Tyson|Sylvia Anne Fricker
+Sylvie|Post Bowling
+Sympathy
+Synastry
+Syncope
+synthetique
+Syre
+Syrinx
+Syryn
+System Shit
+System System
+Syzzors
+T. Thomason|Molly Thomason
+T1M3
+TAB the Band
+Taco Theory
+Taggarik
+TAINTED SØUL
+Take Me To The Pilot
+Take The Capital
+Take The Night
+Tal Voda
+Talamyus
+Talena Atfield
+Tales of Medusa
+Talisma
+TALK|Nicholas Durocher
+Talk Show Host
+Talk Sick
+Tall Mary
+Tall New Buildings
+Tallies
+Tallman
+Tam|Tammy Isabel Pardo
+Tamara Williamson
+Tame & Talking
+Tangiers
+Tanner Cyr
+Tantrumn
+Tara Jam
+Tara MacLean|Tara McLean
+Tara S'appart|Tara Landry|Tara White
+Target
+Tariq|Tariq Hussain
+TARSIK
+Tastes Like Burning
+Tate McRae|Tate Rosner McRae|t8
+Tau Ceti
+Taxi Girls
+Taylor Knox
+Team Canada|Team Canada DJs
+Tearjerker
+Tears From the Sky
+Teaze
+Technicolor Blood
+Ted Daigle
+Teddy Boys
+Teen Archer
+Teenage Art Scene
+Teenage Head
+Teenage Kicks
+Teenanger|Teen Anger
+Teeth
+Teeth Dreams
+Teeth To Your Throat
+Tekarra
+TEKE::TEKE
+Tele
+Teledrome
+Telomēre
+Telperia
+Telstar Drugs
+Tempête
+Templar
+Tempus Fugit
+Ten Kens
+Ten Kills the Pack
+Ten Second Epic
+Ten Ton Hatred
+Tenant
+Tending Bike
+Tenebrae
+Tenth Planet
+Teramobil
+Térez Montcalm|Terés Montcalm|Thérèse Montcalm
+Termina
+Terminal State
+Terminal Wallys
+Terminator
+Terra Lightfoot
+Terraced Garden
+Terrance Pettitt
+Terri Crawford|Terry Thorne-Johnson
+Terrifier
+Terrifying Girls' High School
+Territories
+Terror of Tiny Town
+Terry Black|Terence Black|Terence
+Terry Crawford
+Terry Draper|Terry Edward Draper
+Terry Green
+Terry Jacks|Terrence Ross Jacks
+Terry Wilkins
+Tess Anderson
+Tess Parks
+Test Their Logik
+Texas King
+Texture & Light
+thaïs
+Thank You Driver
+Thantifaxath
+The 3tards
+The 427's
+The Abrams|Abrams Brothers|The Abrams Brothers
+The Absent Sound
+The Acorn
+The Action
+The Adopted
+The Afterbeat
+The Afterimage
+The Aftermath
+The Age
+The Age of Electric|Age of Electric
+The Agnostic Mountain Gospel Choir
+The Airfields
+The Albertans
+The All-Purpose Voltage Heroes
+The All Woman Brothers Band
+The Allrights
+The Almighty Punchdrunk
+The Almighty Rhombus
+The Almighty Trigger Happy|Almighty Trigger Happy|Trigger Happy
+The Anchoret
+The Ancient Order
+The Android Meme|Andriod Meme
+The Animist
+The Anti-Queens
+The Apathetics
+The Arbuckles
+The Arc Light Sessions
+The Archers
+The Arctic|Luke Vandevert
+The Arrows
+The Artist Life
+The Ascot Royals
+The Atom
+The Aubreys
+The Auras
+The Autumn Stones
+The Awkward Stage
+The 'B' Girls
+The Backhomes
+The BackYard Devils|The Back Yard Devils
+The Ballantynes
+The Band Whose Name Is a Symbol|TBWNIS
+The Barcelona Pavilion
+The Barr Brothers
+The Barracudas|Barracudas
+The Barrymores
+The Battles
+The Bay Street Bastards
+The Bayonettes
+The BB Guns
+The BCASA|The Bill Cosby Anarchist Society of America
+The Beaches|Done With Dolls
+The Beans|Beans
+The Beatdown
+The Beau-Marks|Beau-Marks|Les Beau-Marks
+The Beckoning
+The Beelays
+The Bel-Vistas
+The Bells|Bells
+The Belushis
+The Besnard Lakes
+The Beverleys
+The Bicycles
+The Bifurcated
+The Big Dirty Band
+The Big Town Boys
+The Bill of Rights
+The Billie Hollies
+The Bills|The Bill Hilly Band
+The Bitters
+The Bitterweed Draw
+The Black Fever
+The Black Halos
+The Black Jaspers
+The Black Maria
+The Blackjacks
+The Blast Processors
+The Blaze Velluto Collection
+The Bloody Hell
+The Bloody Hells
+The Blue Shadows|Jeffery Hatcher And The Big Beat
+The Blue Stones
+The Blushing Brides
+The Bonaduces
+The Bonitos
+The Boojums
+The Boom Chucka Boys
+The Boomers|Boomers
+The Bopcats|The Bobcats
+The Borderguards
+The Borderpines|The Border Pines
+The Box
+The Brain
+The Brains
+The Brass Action
+The Brat Attack
+The Bright Road
+The British Modbeats
+The Broken Islands
+The Bros. Landreth
+The Brothers Creeggan|Brothers Creeggan
+The Browns
+The Bulletproof Tiger
+The Bureaucrats
+The Burning Hell
+The Buttless Chaps
+The Buzzing Bees
+The Cads
+The Cape May
+The Carnations
+The Carpet Frogs
+The Carps
+The Cash Brothers|Cash Brothers
+The Chains
+The Chemicals
+The Chief Mountains
+The Chitz
+The Chronicles of Israfel
+The Churls
+The City Harmonic
+The City Streets
+The Class Assassins|Class Assassins
+The Cliks
+The Clumsy Lovers|Clumsy Lovers
+The Coal Creek Boys
+The Coast
+The Coastal
+The Cobrahawks
+The Coggs
+The Collectors
+The Colorifics|The Coloriflics
+The Command Sisters
+The Commoners
+The Cooper Brothers
+The Corps
+The Corta Vita
+The Courtneys
+The Cousins
+The Crack Squad
+The Craft Economy
+The Craig Ruhnke Band
+The Creekside Strays
+The Creeps
+The Creepshow
+The Crime Family
+The Crowleys
+The Crown Imperials
+The Cruzeros
+The Crypt Hollow
+The Curse|Curse
+The Curse Within
+The Cute Mario Bros
+The Cybertronic Spree
+The Cycle
+The D Project
+The Daggers
+The Damn Truth
+The Danger Bees
+The Danks
+The Darcys
+The Dark Monarchy
+The Dark Plains
+The Darkest of the Hillside Thickets|Drakest of the Hillside Thickets|Darkest of the Hillside Thickets
+The Darned
+The Dave Howard Singers|Dave Howard Singers|Devoured
+The Dead Bees
+The Dead South
+The Deadcats
+The Deadly Hearts
+The Deadly Snakes|Deadly Snakes
+The Death Wheelers
+The Deep Dark Woods
+The Deficits
+The Design Abstract|Design.
+The Details
+The Detractions
+The Devil's Sons
+The Devin Townsend Band|Devin Townsend Band
+The Diableros
+The Diamonds|Diamonds
+The Diet
+The Ding-Dongs
+The Dinner Is Ruined
+The Diodes
+The Dirtmitts
+The Dirty Nil
+The Disc Golf King's
+The Discords
+The Dishes
+The Dishrags
+The Diskettes
+The Divine
+The Does
+The Dog Park Incident
+The Domenic Troiano Band
+The Doodlebops
+The Dreaming
+The Drew Nelson Band|Drew Nelson
+The Dudes
+The Dunes
+The Dunn Boys
+The D'Urbervilles
+The Dyadics
+The Dying Arts
+The Electric Amygdala
+The Electric Cactus
+The Electric Dead
+The Elwins
+The Ember Glows
+The Ember, the Ash
+The End
+The End of Gallia
+The Endless
+The Endless Blockade
+The Enforcers
+The Envy
+The Epidemic
+The Era Of
+The Evan Williams Project
+The Evaporators
+The Exalted Piledriver
+The Exile
+The Exit Bags
+The Exploders
+The Expos|The Donuts
+The Express and Company|Express Co
+The Eye of Jupiter
+The Fables|Fables
+The Family
+The Family Tree
+The Famines
+The Farrell Bros.
+The Fencesitters
+The Fiends
+The Fierce
+The Filters
+The Filthy Radicals
+The Flamingo-Gos
+The Flashing Lights
+The Flaying
+The Flying Circus
+The Folk
+The Follow Ups
+The Ford Pier Vengeance Trio
+The Forgotten Rebels|Forgotten Rebels
+The Fourth Man
+The Fox and the Moon
+The Franklin Electric
+The Free-For-All
+The Free Label
+The Free Press
+The Free Thinkers
+The Frenetics
+The Front
+The Fuck You Pigs
+The Fucking Machines
+The Fugitives
+The Full Nine
+The Fullblast
+The Fully Down|Fully Down
+The Funeral Factory
+The Furies
+The Gandharvas|Gandharvas
+The Gardening Club
+The Garrys
+The Gateless Gate
+The Gates
+The Gathering
+The Gemtones|The Fabulous Gemtones
+The Generators
+The Getaway
+The Ghost Is Dancing
+The Gideons
+The Glorious Sons
+The Goalies
+The God Particle
+The Godspot
+The Golden Dogs
+The Good Boys
+The Good Brothers|The Goods
+The Good Skamaritans!
+The Goodbye Celebration
+The Goomahs
+The Got to Get Got
+The Gracefully Hazed
+The Grapes of Wrath
+The Grave Mistakes
+The Greedy Echoes
+The Greenbank Trio
+The Grendels
+The Grey
+The Gruesomes
+The Guthries
+The Haig
+The Hallowed Catharsis
+The Hans Staymer Band
+The Hardship Post|Hardship Post|The New Hardship Post
+The Harpoonist & the Axe Murderer
+The Haunted
+The Haunting Party
+The Hazytones
+The Healing
+The Healthy Dead
+The Hearing
+The Heartbroken
+The Heavy Blinkers
+The Heavy Medicine Band
+The Heck
+The Heelwalkers
+The Heights
+The Hellbound Hepcats
+The Henrys
+The Hextalls
+The Hidden Cameras|Hidden Cameras|The Hidden Camera
+The High Dials
+The Highest Order
+The Hoa Hoa's
+The Holidays
+The Holly Springs Disaster
+The Home Team
+The Hometown Band
+The Honest Heart Collective
+The Hooblers
+The Hope Slide
+The Horny Bitches
+The Horny Coroners
+The Hot Nasties|Hot Nasties
+The House of Haunt
+The Howling Bullets
+The Hugh Dillon Redemption Choir
+The Hunt
+The Hunters
+The Hunting Horns
+The Hylozoists
+The Hypnophonics
+The Hypochondriacs
+The Illuminati
+The Immigrants
+The Implants
+The Imps
+The Inbreds
+The Indiana Drones
+The Inflation Kills
+The Inhumanoids|Inhumanoids
+The Irish Descendants|Irish Descendants
+The Irish Rovers|Irish Rovers|The Rovers
+The Isosceles Project
+The Ivory Sleep
+The Jaybees
+The Jeff Healey Band|Jeff Healy Band|Jeff Healey Band
+The Jerry Cans
+The Jettison Commitment
+The Jiggawatts
+The Jimmy Bowskill Band
+The Jimmy Swift Band|Jimmy Swift Band|JSB
+The Jins
+The Jitters
+The Jive Bombers|Shox Johnson and the Jive Bombers|Shox Johnson and his Jive Bombers
+The Johnny Red Eyes|The JRE
+The Johnstones
+The Jolts
+The Jon Cohen Experimental
+The Jonah Stone
+The Joys
+The Judys
+The July 26th Movement
+The July Effect
+The Junction
+The Jury
+The Just Barelys
+The K-Tels
+The Katherines
+The Kelele Brothers
+The Key Frames
+The Killjoys
+The Kindred|Today I Caught the Plague
+The King Khan & BBQ Show
+The Kingpins
+The Kings
+The Knockouts
+The Kramdens
+The Krukx
+The Kry
+The Ladies and Gentlemen|The Ladies and Gentlemen (Canada)
+The Lanes
+The Langley Schools Music Project|The Langley School Music Project|Langley Schools Music Project
+The Last Assassins
+The Last Felony
+The Last Placid Days of Plenty
+The Last Sun
+The Laundronauts
+The Lazarus Project
+The Leather Uppers
+The Lef7overs
+The Left
+The Legendary Klopeks
+The Leslie Spit Treeo
+The Lifts
+The Lightbringer
+The Lincolns|Les Lincolns
+The Liptonians
+The Liquor Store
+The Listros
+The Little Brothers
+The Livid
+The Living Satellites
+The Lomg Earth Theory
+The Long Distance Runners
+The Loodies
+The Lorettas
+The Lost Chord
+The Love Letter Refuge
+The Love Machine
+The Lovely Feathers
+The Lowest of the Low
+The LRADs
+The Lucky Ones
+The Ludvico Treatment
+The Luke Austin Band
+The Luyas
+The Make Believes
+The Mandates
+The Manvils
+The Marble Index
+The Mark Inside
+The Martingales
+The Marwills
+The Mass
+The Masterless Men
+The Matadors|Matadors
+The Matinée
+The Maybellines
+The Meligrove Band
+The MelTones|Los Mel-Tones
+The Memories Attack
+The Men in Gray Suits
+The Mercurymen
+The Merry Makers|The Fabulous Merry Makers
+The Metalunas|Metalunas
+The Midgard Project
+The Midway State
+The Midways
+The Mighty One
+The Mile End Ladies String Auxiliary|MELSA
+The Milky Ways
+The Miller Stain Limit
+The Miniatures
+The Minipops
+The Minstrels
+The Miscreantz
+The Models
+The Modernettes
+The Mods
+The Mohawk Lodge
+The Mohrs
+The Monkey Bunch
+The Monoxides
+The Moonlight Club|Moonlight Club
+The Most Serene Republic|Most Serene Republic|TMSR
+The Motes
+The Motorleague
+The Mountain Man
+The Mountains & the Trees
+The Mouthbreathers
+The Mudslingers
+The Muscadettes
+The Musical Box
+The Mynah Birds
+The Naked High
+The Nausea
+The Necromancers Union
+The Nefidovs
+The Negatives
+The Nervous Fellas
+the neverminds
+The New Breed
+The New Cities
+The New Enemy
+The New Grand
+The New Hires
+The New Jacobin Club
+The New Values
+The Newfound Interest in Connecticut
+The Next Hundred Years
+The Nielsens
+The Night Watch
+The Nils
+The Nines
+The Nocturnals
+The Nolas
+The Noolands
+The Northern
+The Northern Ontario Black Metal Preservation Society
+The Northern Pikes|Northern Pikes|Northern Pikes, The
+The Northwest Company
+The Noumenon
+The Nova Scotias
+The Novaks
+The Novels
+The Now Feeling
+The Nursery
+The OBGMs|The oOohh Baby Gimme Mores
+The Obsidians
+The Official Suckers
+The Oh Wells
+The Old Sins
+The Old Soul
+The One Night Band|One Night Band
+The Oot n' Oots|The Ootn'oots
+The Operation M.D|The Operation
+The Options
+The Orange Alabaster Mushroom
+The Order of the Solar Temple
+The Organ|Organ
+The Original Caste
+The Orton Yahoos
+The Osmosis Jones Band
+The Pack A.D.
+The Pagans of Northumberland
+The Painted Ship
+The Palace at 4 A.M.
+The Paper Cranes|Paper Cranes
+The Paperbacks
+The Paperboys|Paperboys
+The Parachute Club
+The Parallax
+The Parallel
+The Parker Posies
+The Partland Brothers|Partland Brothers
+The Party on High Street
+The Pasties
+The Paupers
+The Peelies
+The Penske File
+The Performers
+The Perpetrators
+The Pettit Project
+The Phantoms
+The Philosopher Kings|Philosopher Kings
+The Piano Men
+The Pink Noise
+The Pink Zone
+The Pirates
+The Pistolwhips
+The Plan
+The Planet Smashers|Planet Smashers|Tha Planet Smashers
+The Plastic Cloud|Plastic Cloud
+The Poles
+The Pop Shove Its
+The Poppy Family|Poppy Family
+The Preshure Point
+The Priddle Concern
+The Primrods
+The Progressive Thinker
+The Projectionist
+The Proof
+The Provincial Archive
+The Prowlers
+The Psychic Alliance
+The Pumps
+The Puritans|Shoutin' Abner Pim and the Puritans
+The Pursuit of Happiness|The Pusuit Of Happiness|Pursuit of Happiness
+The Quiet Jungle|Quiet Jungle
+The Quitters
+The Rabble
+The Rabid Whole
+The Racket
+The Racoon Wedding
+The Radiation Flowers
+The Rainbow Band
+The Ramblin' Ambassadors
+The Rankin Family|Rankin Family|The Rankins
+The Razorbacks
+The Reaction
+The Reason
+The Rebel Arms
+The Rebel Spell
+The Record Breakers
+The Red Light Sting
+The Red Squares
+The Reefers
+The 'rents
+The Republic of Freedom Fighters
+The Resistance
+The Rest
+The Result
+The Rhythm Rockers
+The Rigormorticians
+The Riot Police
+The Riptides
+The Rising Few
+The Rising Tide
+The Road Hammers|The Roadhammers
+The Robert E. Lee Brigade
+The Rottweilers
+The Royal Family
+The Royal Foundry
+The Royal Oui
+The Ruffianz
+The Ruffled Feathers
+The Rules
+The Runaway Four
+The Rural Alberta Advantage|The RAA
+The Russian Futurists
+The Saboteurs
+The Sadies|Sadies
+The Saffron Sect
+The Sainte Catherines|St. Catherines|Sainte Catherines
+The Salads
+The Salteens
+The Sangomas
+The Scenics
+The Scepter
+The Scroll
+The Seance
+The Seasons
+The Secret Beach
+The Secrets
+The Separation Suicide
+The Sex Geckos
+The Seznicks
+The Shades
+The Shags
+The Shanks
+The Sheepdogs
+The Sherlocks
+The Shillelaghs
+The Shilohs
+The Shrapnelles
+The Shrugs
+The Sick Lipstick
+The Sickness Stars
+The Silence Industry
+The Silt
+The Silver Hearts
+The Skatterbrains
+The Skeletones Four
+The Skulls
+The Slakadeliqs
+The Slam
+The Slate Pacific
+The Sleeping Legion
+The Slim City Pickers
+The Slyde
+The Smalls
+The Smugglers
+The Snipes
+The Snips
+The Snitches
+The Sole Pursuit
+The Sound Approach
+The Sound Of Eddy
+The Space Between
+The Spaceshits
+The Spades|James McKenty and The Spades
+The Sparrow|The Sparrows|John Kay & The Sparrow
+The Speechless Radio
+The Spewers
+The Spiny Anteaters|Spiny Anteaters
+The Spitfires
+The Spleen
+The Spores
+The Spy's
+The Squires
+The Stampeders
+The Stand GT
+The Standstills
+The Stanfields
+The Static Shift
+The Statutory Apes
+The Steady Swagger
+The Stiffs
+The Stills|Stills
+The Stogies
+The Stolen Minks
+The Stone Keepers
+The Stoned Horses
+The Strange and the Charming
+The Strange Cases
+The Strangled
+The Subhumans|Subhumans (canadian)
+The Suits XL
+The Summerlad
+The Sun Through a Telescope
+The Super Friendz|The Super Friends|SuperFriendz
+The Superfantastics
+The Supers
+The Surfrajettes
+The Suspenders
+The Sustained Low 'C' of Richard Strauss' "Also Sprach Zarathustra"
+The Swarm aka Knee Deep in the Dead
+The Swiftys
+The Swills
+The Switching Yard
+The Sylvia Platters|Sylvia Platters
+The Tablespoons
+The Tartan Hearts
+The Tea Party|Tea Party
+The Tear Garden|tear garden
+The Telepathic Butterflies|Telepathic Butterflies
+The This
+The Throbs
+The Thymes
+The Tom Fun Orchestra
+The Tourist Company
+The Town Heroes
+The Townsmen
+The Translaters
+The Treblemakers
+The Trews|One I'd Trouser
+The Try Umphs
+The Turn It Ups
+The Two Koreas
+The Uglies
+The Ugly
+The Ugly Ducklings
+The Ultimate Screamo Band
+The Unborn Dead
+The Unconscious Mind
+The Undecidable
+The Undecided
+The Undeniable Truth
+The Undercovers
+The Unicorns
+The Unintended
+The Utilities
+The Vanrays
+The Vapids
+The Vapniaks|Вапняки під голим небом
+The Veer Union
+The Velveteins
+The Vendettas|Paul Cargnello & The Vendettas
+The Vermicious Knid
+The Versatiles
+The Versions
+The Vestibules|Radio Free Vestibule|Vestibules
+The Victim Party
+The Vighkings
+The Viletones
+The Villains
+The Vinaigrettes
+The Vincent Black Shadow
+The Visitors
+The Wackers
+The Wailin' Walker Band
+The Waking Eyes
+The Walk
+The Walls are Blonde
+The Waltons
+The Wankin Family
+The Wanted
+The Washboard Union
+The Watchmen|Watchmen
+The Water Walk
+The Wax Girl
+The Waxbills
+The Way of the Five Pecks of Rice
+The Wayward Hearts
+The Weakerthans|Weakerthans
+The Weather Station|Weather Station
+The Weekend
+The Wellits
+The Wet Secrets
+The Wheat Pool
+The White Swan
+The White Wires
+The Whitsundays
+The Whorehouse Massacre
+The Wild!
+The Wilderness of Manitoba
+The Wildhood
+The Wildings
+The Winks
+The Wolfnote
+The Wonderful Grand Band
+The Wooden Sky|Wooden Sky
+The World Provider
+The Worst
+The WPP|The Witness Protection Program
+The Wring
+The Yips
+The Young Novelists|Graydon James and the Young Novelists
+The Zilis
+The Zoes
+The Zolas
+The Zyphoid Process
+Thebes
+Thee Pirates
+Thee Suddens
+TheMightyOne
+Then One Day
+Theo Angell
+Theo Tams
+Theo Vandenhoff
+Theoretically Nameless Band
+Theresa Pasaluko
+Thereza Bazar|Bazaar|Thereze Lorraine Bazar
+These Kids Wear Crowns
+Theset
+Thesyre|The Syre
+They Call Me Rico
+They Grieve
+They Shoot Horses Don't They?
+Thick Glasses
+Thierry Amar
+Thine Eyes Bleed
+Think About Life
+Third Ion
+Thirdfall
+Thirteen Goats
+This Heart and Soul
+This Hisses
+This Is a Standoff
+This Is the Glasshouse|Ezekiel Dukart|Waved
+Thisquietarmy|This Quiet Army
+Thomas Anselmi|Tom Anselmi
+Thomas D'Arcy|Thom D'Arcy
+Thomas Hellman
+Thomas Trio and the Red Albino
+Thorazine
+Thornley
+Those Things
+THOUGHT FABRICATION
+Thousand Knives
+Thrash La Reine
+Thrawsunblat
+Three O'Clock Train
+Three to One
+Three Wolf Moon
+Threnody
+Through Lucid Eyes
+Throw Down The Gauntlet
+Thrush Hermit
+Thunder Queens
+Thunder Rider
+Thunderbird
+Thunderdome
+Thundermug
+Thurifer
+Thus:Owls
+ThxSoMch|thxsomuch
+Thy Flesh Consumed
+Tiger Really
+Tijuana Bibles
+Tijuana Taxi
+Tim Bachman|Timothy Gregg Bachman
+Tim Baker
+Tim Bradford
+Tim Chaisson
+Tim Chaisson and Morning Fold
+Tim Feehan|Timothy Joseph Feehan
+Tim Fletcher|Timothy Fletcher|Timothy David Fletcher
+Tim Hill
+Tim Magwood
+Tim Vesely
+Timber
+Timber Timbre
+Timid, the Brave
+Timothy Kingsbury|Tim Kingsbury
+Tin Can Bandits
+Tin-ear
+Tin Star Orphans
+Tinker
+Tintamare
+Tire le coyote|Benoît Pinette
+Titan
+Titanic
+TNB
+T.O. Joker
+To the Lions
+Tobey Black
+Tobias Jesso Jr.|Tobias MacDonald Jesso Jr.
+Todd Bryanton
+Todd Hunter
+Todd Kerns
+Todd Kowalski
+Todd Richard
+T.O.E.
+toevenexist
+Tofusmell|Rae Chen
+Token
+Tom Holliston|Thomas David Holliston
+Tom Northcott
+Tom Savage
+Tom Vautour
+Tomb Mold
+Tombeau
+TombWorm
+Tomhet
+Tomi Swick
+Tommy and the Commies
+Tommy Graham
+Tommy Roumanas
+Tomorrow's Keepsake
+Ton Neveu
+Tonetta|Tony Jeffrey|777dlwaters
+Tonight Tonight
+Tonnerre
+Tonstartssbandht
+Too Many Cooks
+Top Men
+TOPS
+Toque
+Torngat
+Toronto
+Torquil Campbell
+Torrefy
+Tortue
+Torturer
+Total Isolation
+Total Love
+Total Nada
+Totalement Sublime
+Touching
+Touchtone Gurus
+Tough Age
+Tough Customer
+Towards Darkness
+Tower Hill
+Tower of Dudes
+Towering Terror
+Towers of Jupiter
+ToxSyn
+Toy Tiger
+Toyo|Mario Chagnon
+TR/ST|Trust
+Trace d'ours
+Tracer Flare
+Tractor Beam
+Trailight
+Trails of Anguish
+TRAITRS
+Trajeto de Cabra
+Transcend
+Transfixed
+Transistor Riot
+Transistor Sound & Lighting Co.
+Transitus Mortalis
+Transmundane
+TransQueb
+Transylvania
+Transylvania 500
+Tranzmitors|The Tranzmitors
+Trash Brain
+Trauma Model
+Traveler
+Travis Bretzer
+Treble Charger|Treble Changer
+Tremblers of Sevens
+Tremendum
+Trench Town Oddities
+Trenchraid
+Trendy Five|Trendy 5
+Trépas
+Trevor McNevan
+Triage
+Tribal Machine
+Tribe of Pazuzu
+Tribunal
+Trick Casket
+Tricky Woo
+Trigger Effect
+Trigger Mafia
+Trike
+Trilateral
+Triple Burner
+Triples
+Triskèle
+Tristan Psionic
+Triton Warrior
+Trobar
+Trollband
+Trollheim's
+TrollWar
+Trooper
+Trop Feross
+Trope
+Trouble Makers
+Trouser Mouth
+Trow!
+Trow Punx
+Troy Thompson
+Troyka
+Truck
+truck violence
+True Branch
+True Myth
+Truent
+Truncheons
+TRUSH
+Try Again
+Tsalal
+Tsargrad
+Tshishapeu|Tshishapeu Vachon
+TSPC|Trop Saoul Pour Cruiser
+Tug of War
+Tugboat
+Tulpä
+Tumbleweed Dealer
+Tumbleweeds
+Tumult
+Tunguska Mammoth
+Tunic
+TUNS
+Tunturia
+Tupelo Honey
+Tuques
+Turbosnake
+Turpitude
+Tusks
+Tuuli
+TV Freaks
+TV Heart Attack
+Twenty Four Gone
+Twenty Million People
+Twenty Six|John Padgett
+Twenty2|22..|Twenty 2
+Twice Chewed
+Twilight Fields
+Twilight Hammer
+Twin Banshee
+Twin Crystals
+Twin Library
+Twin Peaks
+Twist
+Twit
+Twitch
+Two Hours Traffic
+Two-Minute Miracles
+TWRP|Tupper Ware Remix Party|Tupperware Remix Party
+Tyler Corbett
+Tymo
+Tyranna
+Tyranny
+Tyrant
+Tyrant of Death
+Tyrants Blood
+Ubiquitous Synergy Seeker|USS|USS (Ubiquitous Synergy Seeker)
+UBT
+Ugly Melon
+UHF
+UIC
+Uisce Beatha
+UJ3RK5|U-J3RK5
+Ûkcheânsâlâwit
+Ültra Raptör
+ultrasonik
+Ultyma
+ULVIK
+Ummagma
+Un Blonde
+Unbeheld
+Unbelievers
+Unbowed
+Unbreakable Hatred
+Uncaught in Promise
+Uncle Bad Touch
+Uncle Father
+Uncle Seth
+Uncle Woe
+Uncut|The Uncut
+Under Pressure
+Under the Mountain
+Underscore
+Underwater Basket Weaving
+Unexpect
+Unheard
+Unholy Disorder
+Unhuman
+Unicorpse
+Unicron
+Union
+Union City
+Union Made
+Union Thugs
+Union Young America
+Unit:187
+Unity Chapel
+Universal Honey
+Universe Effects
+Unleash Carnage
+Unnatural Silence
+Uno Actu
+Unquintessence
+Unreal
+Unreqvited
+Unruled
+Unsacred Seed
+Unscathed
+Unsouled
+Unsound
+Until Dawn
+Until the Lights Go Out
+Untimely Demise
+Untitled
+Unveil
+Unwanted
+Unwarranted Trust
+Upir
+UPPERCASE
+Upperkid
+UPTIGHTS
+Ur Falc'h
+Urbain Desbois
+Urban Nomad
+Urban Surf Kings|The Urban Surf Kings
+Urethane
+Urgent
+Uriel
+Ursula
+U.S. Girls
+USA Out of Vietnam
+Utlagr
+UUBBUURRUU
+UWUW
+UZU
+v01d
+Vacant State
+V.A.C.K.
+Vaettir
+Vagabond Groove
+Vagenda|V
+Vagina Witchcraft
+Vaginal Addiction
+Vaginal Croutons
+Val Halla
+Valdrague
+Valdy|Paul Valdemar Horsdal|Valdemar Horsdal
+Valeri Fabrikant
+Valérie Carpentier
+Valerie Jodoin-Keaton|Valerie John-Keaton
+Valerie Raye
+Valery Gore
+Valery Vaughn
+Valfreya
+Valknacht
+Vallens
+Valley
+Valley Boys
+Valley of the Giants
+Vampire Beach Babes|Vamipre Beach Babes
+Van Johnson
+Vancouver Nights
+Vaness aLegacy
+Vanille
+Vanishing Heat
+Vanquished
+Vape Dealer
+Vapid
+Varga
+Vargouille
+Varia's Station
+Vast Souls
+Vastatum
+Vatican
+Vaultry
+VCR
+Veal
+Veda Hille
+Veela|Victoria Lyne Burnett
+Vela Pulsar
+Vendôme
+Vendou
+Veneficium
+Vent du Mont Schärr
+Venus Cures All
+Verbal Deception
+Verbal Refreshments
+Vermillion Skye
+Vernal Equinox
+VERNIER
+Versa
+Versus Chaos
+Vertigo
+Verzache|Zach Farache
+Vespéral
+Vessel
+Vesuvius
+VHS
+Vi
+Viacrucis
+Viathyn
+Vibonics
+Vibrolux
+Victime Quelconque
+Viewing Party
+Vila
+Vilain Pingouin
+Vile Creature
+Vile Execution
+Vile Intent
+Vilipend
+Villain
+Ville Émard Blues Band
+Vinblastine
+Vince James
+Vince R. Ditrich|Vince Richard Ditrich
+Vincent Jones|Vincent Leslie Jones|Vince Jones
+Vincent Vallières
+Vine
+Vinland Warriors
+Vinter Nebulah
+Vinterstorn
+Violent Gorge
+Violent Restitution
+Violent Therapy
+VIOLET NIGHT
+VioleTT Pi
+Viscera's Recital
+Visible Wind
+Vision Eternel|Vision Eternal|Vision Éternelle
+Vision Lunar
+Visions of Morpheus
+Visions of the Night
+Visions Unseen
+Vita Chambers
+Vita Nova
+Vital Sines|Vital Signs
+Vital Spirit
+Vitiated
+Vitrified Entity
+Viva Non
+Viviane Lamy
+Vixens
+Vkngs
+vod
+Vogrib
+Void Column
+Void of Reveries
+Voilà!
+Völur
+Vomitorium
+Von Groove
+Von Jumbo
+VonBones
+Voodoo Jazz
+Voor
+Vortex
+Vos Voisins|Les Enzymes
+Vow of Thorns
+Vox Somnia
+Vulcanodon Phazer
+Vulgaires Machins
+Vultures
+Vvon Dogma I
+VXN
+Vypers
+Wade MacNeil|Wade Preston|Wade McNeil
+Wadge
+Wagbeard
+Wailin' Walker|Alan John Walker|Al Walker
+Waingro
+WAIT//LESS
+Waiting for God
+Wake
+@WaldenPlays
+Walk With Titans
+Walls of Blood
+Walrus
+Walter Rossi
+Walter TV
+Wandering Bird
+War Amp
+War Journal
+Wares
+Warkrusher
+Warmachine
+Warmarch
+Warning Sign
+Warp Lines
+Warpig
+Warpit
+Warren Hill|Warren Dixon Hill
+Warsawpack
+Warsenal
+Warsick
+Warslaves
+Wartushka
+Wasted Potential
+Wasting Time
+Water Margin
+waterfall eyes
+Watering Hole
+Wave
+Wavestation
+Wax Mannequin|Chris Adeney
+Wayfarer
+Waylaid
+Wayne Nicholson
+Wayne Petti
+Wayward Angels
+Wazonek|Timesuck
+WD-40
+WDC
+We Are The City
+WE ARE WINTER'S BLUE AND RADIANT CHILDREN
+We Are Wolves|We're Wolves
+We Hunt Buffalo
+We Killed Him
+We Love Danger!|WLD!
+We Need Secrets
+We Outspoken
+We Were Sharks
+Weak at Best
+Weak Size Fish
+Weakness
+Weapon
+Weather Permitting
+Weatherlight
+Weaves
+Wednes
+Wednesday
+Wednesday Night Heroes
+Weed
+Weekend Dads
+Weeping Tile
+Weigh the Anchor
+Weird Lines
+Weird Star
+Wendess
+Wept|ACAB Rocky
+WereWING|Kady WereWING
+Wes Dakus
+Wes Dakus & The Rebels|Wes Dakus' Rebels
+Wesley Attew
+West Nile
+Westelaken
+Western Jaguar
+Wet Denim
+Wet Makeup
+Wet Pleather
+Wetwork
+Whale Tooth
+what is your name?
+Wheat Chiefs
+Wheels on the Bus
+Where Giants Once Stood
+Where Waters Mingle
+Whimm
+Whiskey River Gun Club
+Whiskey Trench
+White Cowbell Oklahoma
+White Heat
+White Lung
+White Ribs
+White Wolf
+Whitehorse
+WhiteNails
+Whitenoise
+Whitey Houston|Whitey Huston
+WHMIS
+Who are you
+Whoa! She's A Babe
+Whole Lotta Milka
+Whom Gods Destroy
+WHY
+Wicked Star
+Wide Mouth Mason
+Widow's Peak
+Wil
+Wild Rivers
+Wild Side
+Wild Strawberries
+Wild T and the Spirit
+Wildcard
+Wildlife
+Will
+Will Ardell
+Will Currie & the Country French
+Will Driving West
+Will Kidman
+Will of the Ancients
+Will to Speak
+William Peter Randall
+William Shatner|William Shanter|Bill Shatner
+Willie and the Walkers
+Willie Dunn|William Newlin Dunn|Willy Dunn
+Willie Stratton
+Willie Thrasher
+Willowater
+Willy Burn
+Wilt
+Windigo
+Windoc
+Windwalker
+Wine Lips
+Winona Forever
+Winston
+Winter Bestowed
+Winter Equinox
+Winter Gloves
+Winter Rose
+Wintercearig
+Winterfog
+Winterhearth
+Wintersleep
+Winterwitch
+Wireless
+Wiser Fool
+WISH
+Wishing Well
+Wisigoth
+Witch Window
+Witches Hammer
+Witchkiller
+Witchrot
+Witchstone
+With Death Comes Life
+Withdrawal
+Within Embers
+Without a Face
+Without Fate
+Witness Inc.
+Wizards of Kaos
+W.M.D.|When Minds Develop
+Woelv
+Wold
+Wolf Parade|wolf parade - apologies to the queen mary
+Wolfie's Just Fine
+Wolfsblut A.D.
+Wolven Ancestry
+Women
+Wonderful Diving Horses
+Wondeur Brass
+Wooden Stars|The Wooden Stars
+Woodhands
+Woodhawk
+Woodly
+Woodpigeon
+Wool on Wolves
+Woolly Leaves
+Woolworm
+World Eaters
+World of Pleasure
+World On Alert
+World War 4
+Wormwitch
+Worse
+Worst Days Down
+Wounds
+Wrabit
+Wreck-Defy
+Wren City Churches
+Wrenchbender
+WTCHDR
+WTCHS
+Würm|Mortenak|Thual
+Wyatt
+Xavier Caféïne|Xavier Plante
+Xavier Constantin
+xDarrenx
+Xenocide
+Xephyr|XephyrRocks
+XL Birdsuit
+xMeans to an Endx
+xpathofvengeancex
+Xplicit Noïze
+Xul
+YAMANTAKA // SONIC TITAN|YT//ST
+Yan Simon
+Yanic Bercier
+Yardlets
+Yaris Paris
+Yassin
+yEAr of tHe rAt
+Yearning
+Yegg
+Yellowteeth
+Yelo Molo
+Yes We Mystic
+Yesterday's Ring
+Yeti on Horseback
+Yi
+Yo Mama Band
+Yoan|Yoan Garneau
+Yog Sothots
+Yohann Francoz
+YonKaGor|JonKaGor|JohnKaGor
+Yoo Doo Right
+York Redoubt
+You Say Party|YSP! WSD!|You Say Party! We Say Die!
+Young and Sexy
+Young Canadians
+Young Doctors In Love
+Young Empires
+Young Galaxy
+Young Guv|Young Governor
+Young Liars
+Young Rival
+Youngtree & The Blooms
+Your Boy Tony Braxton
+Your Favorite Enemies|Your Favourite Enemies
+Your Last Wish
+Your Problem
+Youth Decay
+Youth Fountain
+Youth Youth Youth
+Ysgaroth
+YSSY
+Yukon Blonde|Alphababy
+Yukon DeRosa
+yung kai
+Yung Lambo|Shrekneck
+Yūrei
+Yves Jarvis
+Yves Laferrière
+Yvon Deschamps
+Z-Cocoon
+Zac Crouse
+Zac Tiessen
+Zach Fedorowich
+Zacht Automaat
+Zack Brannon
+Zakk for Real
+Zal Yanovsky|Zalman Yanovsky|Zalman "Zal" Yanovsky
+Zamboni Drivers
+Zanderline
+Zappacosta|Alfie Zappacosta|Alfredo Peter Zappacosta
+Zappien
+Zaraza
+ZAUM
+Zebrassieres
+Zébulon
+Zed Head
+Zeicrydeus
+Zelmer
+Zen Mystery Fogg
+Zerbin
+Zéro °Celsius|Zéro Celcius|Zéro Degré Celsius
+Zero-One!
+Zero Option
+Zero the Antistar
+Zero Tolerance
+Zeroption
+Zeta Perceum
+Zeus
+Ziel Bevrijd
+Zimmers Hole|ZimmersHole
+Zingo
+Zions Abyss
+Zircon Tribe
+Ziyaad Luceō|Ziyaad Aswan-Roman|Ziyaad Roman
+Zoelly|Zoe Katzberg
+Zombie Garden Club
+Zombie Girl
+Zon
+ZONES
+Zoo Legacy
+Zoo Riots
+Zoo Strategies
+Zooloo Blues Band
+Zoom
+Zoon
+Zorton and the Cannibals
+zouz
+Zuckerbaby
+Zuffalo
+Zumpano
+Zuul's Evil Disco
+Zuvney
+Zygote
+Zyklon B
+Zyon
+ɢᴜɴᴋ
+Тишина
+Тут і Там

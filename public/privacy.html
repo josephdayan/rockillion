@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#12100f" />
+    <title>Privacy · Rockillion</title>
+    <meta name="description" content="What Rockillion stores, what it sends, and how advertising works on the site." />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <style>
+      :root {
+        --bg: #12100f;
+        --text: #ece6d6;
+        --muted: #a39b89;
+        --accent: #ff8a7d;
+        --line: rgba(239, 227, 196, 0.15);
+        color-scheme: dark;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font: 17px/1.6 system-ui, -apple-system, 'Segoe UI', sans-serif;
+      }
+      main {
+        max-width: 680px;
+        margin: 0 auto;
+        padding: 40px 16px 64px;
+      }
+      h1 {
+        font-size: 30px;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 20px;
+        margin: 32px 0 8px;
+        color: var(--accent);
+      }
+      p,
+      li {
+        color: var(--text);
+      }
+      .meta {
+        color: var(--muted);
+        margin: 0 0 24px;
+      }
+      a {
+        color: var(--accent);
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid var(--line);
+        margin: 40px 0 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy</h1>
+      <p class="meta">Last updated: 23 December 2026</p>
+
+      <p>
+        Rockillion is a daily rock music quiz. There are no accounts and we never ask for your name or email. This page
+        explains what the game keeps on your device, what it sends, and how advertising works.
+      </p>
+
+      <h2>Stored on your device</h2>
+      <p>
+        Your games, scores, streaks and, if you bought it, your archive unlock are saved in your browser’s local
+        storage. They never leave your device. Clearing your browser data erases them.
+      </p>
+
+      <h2>Answers the game did not recognise</h2>
+      <p>
+        When an answer you type is not accepted, the game sends the question id, the text you typed and the reason it
+        was turned away, so missing correct answers can be added. Nothing that identifies you is attached. These
+        records are stored with our database provider, Supabase.
+      </p>
+
+      <h2>Payments</h2>
+      <p>
+        The optional archive unlock is paid through Stripe. Your card details go to Stripe, never to us. We only
+        receive confirmation that the payment went through. See
+        <a href="https://stripe.com/privacy" rel="noopener">Stripe’s privacy policy</a>.
+      </p>
+
+      <h2>Advertising</h2>
+      <p>
+        The free game is supported by ads served by Google AdSense. Google and its partners use cookies and similar
+        technologies to show ads and measure them, and may personalise them based on your visits to this and other
+        sites. Players who bought the archive unlock see no ads on that device.
+      </p>
+      <ul>
+        <li>
+          How Google uses this information:
+          <a href="https://policies.google.com/technologies/partner-sites" rel="noopener"
+            >policies.google.com/technologies/partner-sites</a
+          >
+        </li>
+        <li>
+          Turn off personalised ads:
+          <a href="https://adssettings.google.com" rel="noopener">Google Ad Settings</a>, or opt out of other vendors at
+          <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>.
+        </li>
+        <li>
+          In the European Economic Area, the UK and Switzerland, you are asked for consent before personalised ads are
+          shown, and you can change your choice at any time from the privacy link Google shows on the page.
+        </li>
+      </ul>
+
+      <h2>Other services</h2>
+      <p>
+        The site is hosted on Vercel, which keeps standard server logs (such as IP address and browser type) for
+        security and reliability.
+      </p>
+
+      <h2>Your rights</h2>
+      <p>
+        Depending on where you live (for example under the LGPD in Brazil or the GDPR in Europe), you can ask what
+        data about you is held, and have it corrected or deleted. Because the game keeps no account and nothing tied
+        to you, most of it is already in your hands: clear your browser data to remove it.
+      </p>
+
+      <hr />
+      <p><a href="./">← Back to Rockillion</a></p>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+prompt: Name an act nominated for the Grammy for Best Rock Album.
+note: Winners count too. The award dates from 1995.
+kind: act
+group: lists
+asOf: the nominations for the 2027 ceremony
+source: en.wikipedia.org/wiki/Grammy_Award_for_Best_Rock_Album
+rejects: Nirvana; Queen; Oasis; Radiohead; Guns N' Roses; Arctic Monkeys; Creed; Bush; Tool; Van Halen; Stone Temple Pilots; Smashing Pumpkins; Blur; The White Stripes
+[1]
+Foo Fighters; U2; Green Day; The Rolling Stones; Red Hot Chili Peppers; Metallica; Coldplay
+[2]
+Pearl Jam; Bruce Springsteen; AC/DC; Linkin Park; Neil Young|Neil Young and Crazy Horse|Neil Young & Crazy Horse; Muse; Aerosmith; The Killers; Tom Petty|Tom Petty and the Heartbreakers; The Black Keys; Alanis Morissette; Led Zeppelin; Black Sabbath; David Bowie; Paul McCartney; Ozzy Osbourne; Nickelback; Bon Jovi; Santana; Queens of the Stone Age; Paramore; The Strokes
+[3]
+R.E.M.; Soundgarden; Sheryl Crow; Dave Matthews Band; No Doubt; Rage Against the Machine; Evanescence; Kings of Leon; Beck; Jack White; Blink-182; Weezer; Slipknot; Ghost; Greta Van Fleet; Fall Out Boy; Panic! at the Disco|Panic at the Disco; Cage the Elephant; Limp Bizkit; Audioslave; Velvet Revolver; Hole; Garbage; The Cranberries; Elvis Costello|Elvis Costello and the Imposters; Machine Gun Kelly|MGK; Bring Me the Horizon; Alice in Chains; Turnstile; Deftones; Haim; Yungblud; Kid Rock; Robert Plant; Matchbox Twenty; The Black Crowes; Mastodon; Gojira; The Raconteurs; The War on Drugs; Chris Cornell; Fontaines D.C.
+[4]
+Chris Isaak; Bonnie Raitt; John Fogerty; Melissa Etheridge; Ryan Adams; PJ Harvey; Tonic; Hoobastank; John Mayer Trio|John Mayer; Daughtry; Wilco; Eric Clapton and Steve Winwood|Eric Clapton|Steve Winwood; Jeff Beck; James Bay; Death Cab for Cutie; Highly Suspect; Nothing More; Rival Sons; I Prevail; Grace Potter; Michael Kiwanuka; Sturgill Simpson; Black Pumas; Idles; Spoon
+[5]
+Angine de Poitrine

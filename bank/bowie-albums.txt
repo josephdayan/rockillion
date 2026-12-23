@@ -1,0 +1,15 @@
+prompt: Name a David Bowie studio album.
+kind: title
+group: albums
+source: official discography, Toy included
+rejects: Tin Machine; Changesonebowie; Labyrinth; Stage; Nothing Has Changed; Tin Machine II; Starman; Santa Monica; Best of Bowie; David Live
+[1]
+The Rise and Fall of Ziggy Stardust and the Spiders from Mars|Ziggy Stardust|The Rise and Fall of Ziggy Stardust; "Heroes"; Let's Dance; Blackstar|★; Hunky Dory
+[2]
+Low; Aladdin Sane; Diamond Dogs; Young Americans
+[3]
+Station to Station; Scary Monsters (And Super Creeps); The Man Who Sold the World; Space Oddity|David Bowie (1969); Lodger; The Next Day; Heathen; Earthling
+[4]
+Pin Ups|Pinups; Tonight; Never Let Me Down; Black Tie White Noise; Outside|1. Outside|1 Outside; Hours...; Reality; Toy; David Bowie
+[5]
+The Buddha of Suburbia

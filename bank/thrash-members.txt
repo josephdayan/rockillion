@@ -1,0 +1,15 @@
+prompt: Name a member, past or present, of Metallica, Slayer, Megadeth or Anthrax.
+kind: person
+group: people
+source: Wikipedia member lists for Megadeth and Anthrax; band histories for Metallica and Slayer
+rejects: Dimebag Darrell; Chuck Billy; Alex Skolnick; Ozzy Osbourne; Bob Rock; Phil Anselmo; Vinnie Paul; Lemmy
+[1]
+James Hetfield; Lars Ulrich; Kirk Hammett; Dave Mustaine; Cliff Burton
+[2]
+Kerry King; Tom Araya; Jeff Hanneman; Robert Trujillo|Rob Trujillo; Dave Lombardo; Scott Ian; Jason Newsted
+[3]
+Marty Friedman; David Ellefson|Dave Ellefson; Joey Belladonna; Charlie Benante; Frank Bello; Gary Holt; Kiko Loureiro; Nick Menza; John Bush; Paul Bostaph; Dan Spitz; Chris Poland; Ron McGovney; Dirk Verbeuren; James LoMenzo; Teemu Mäntysaari
+[4]
+Lloyd Grant; Jef Warner; Damien Phillips|Brad Parker; Dijon Carruthers; Richard Girod; Lor Kane; Lee Rausch; Gar Samuelson; Greg Handevidt; Jay Reynolds; Chuck Behler; Jeff Young; Jimmy DeGrasso; Al Pitrelli; Shawn Drover; Glen Drover; James MacDonough; Chris Broderick; Chris Adler; Steve Di Giorgio; Mike Albert; Tony Laureano; Matt Kisselstein; Jonathan Donais|Jon Donais; Dan Lilker|Danny Lilker; Dave Weiss; John Connelly; Paul Kahn; Dirk Kennedy; Jason Rosenfeld; Tommy Wise; Greg Walls; Bob Berry; Kenny Kushner; Greg D'Angelo; Neil Turbin; Matt Fallon; Paul Crook; Rob Caggiano; Joey Vera; Dan Nelson; Jason Bittner; Jon Dette; Pat O'Brien; Phil Demmel; Bob Gourley; Vinnie Colaiuta; Jimmie Lee Sloas; Chris Vrenna; Andreas Kisser
+[5]
+Tony Scaglione

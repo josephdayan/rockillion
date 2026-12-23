@@ -1,0 +1,17 @@
+prompt: Name a Rolling Stones studio album.
+note: British and American releases both count.
+kind: title
+group: albums
+asOf: December 2026
+source: discography checked against 2026 coverage of Foreign Tongues, their 25th
+rejects: Get Yer Ya-Ya's Out!; Hot Rocks; Forty Licks; Flowers; Stripped; Love You Live; Made in the Shade; Paint It Black; Satisfaction; Jump Back; Through the Past, Darkly; Metamorphosis; Big Hits; Shine a Light
+[1]
+Sticky Fingers; Exile on Main St.|Exile on Main Street; Let It Bleed; Some Girls
+[2]
+Tattoo You; Beggars Banquet; Aftermath; Hackney Diamonds
+[3]
+Goats Head Soup; It's Only Rock 'n Roll; Black and Blue; Their Satanic Majesties Request; Voodoo Lounge; Steel Wheels; Between the Buttons; Emotional Rescue; Foreign Tongues; The Rolling Stones|England's Newest Hit Makers; Bridges to Babylon; A Bigger Bang; Out of Our Heads
+[4]
+Undercover; Dirty Work; Blue & Lonesome; 12 X 5|12 by 5|Twelve by Five; The Rolling Stones No. 2|No. 2; The Rolling Stones, Now!
+[5]
+December's Children (And Everybody's)

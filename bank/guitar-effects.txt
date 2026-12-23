@@ -1,0 +1,16 @@
+prompt: Name a type of guitar effect or pedal.
+note: The kind of effect, not a brand or a model.
+kind: term
+group: concepts
+source: mynewmicrophone.com/full-list-description-of-guitar-pedal-types, plus additions by hand
+rejects: Marshall; Boss; Tube Screamer; Big Muff; Fender; Capo; Whammy bar; Amplifier; Pick; Slide; Humbucker; Strings; Tremolo arm; Feedback; Palm muting; Bending
+[1]
+Distortion|Distortion pedal; Wah-wah|Wah|Wah pedal|Wah-wah pedal; Reverb|Reverberation; Delay
+[2]
+Overdrive; Fuzz; Chorus; Echo; Looper|Loop|Looping|Loop pedal|Loop station
+[3]
+Phaser|Phase shifter|Phasing|Phase; Flanger|Flanging|Flange; Tremolo; Compressor|Compression; Octave|Octaver|Octave pedal|Octave divider; Vibrato; Volume pedal|Volume; Tuner|Tuner pedal; EQ|Equalizer|Equaliser|Equalization|Graphic EQ|Parametric EQ; Noise gate|Noise suppressor|Gate; Boost|Clean boost|Booster|Treble boost|Treble booster; Pitch shifter|Whammy|Pitch shift|Pitch shifting|Whammy pedal; Talk box; Harmonizer|Harmoniser|Harmony; Multi-effects|Multi-effect|Multi-FX
+[4]
+Preamp|Pre-amp; Limiter; Expander; Expression pedal|Expression; Buffer; Switcher|Loop switcher|AB switch|A/B switch|ABY switch|Line selector; Rotary speaker|Leslie|Leslie speaker|Rotary; Envelope filter|Auto-wah|Autowah|Touch wah; Ring modulator|Ring mod|Ring modulation; Synth|Synthesizer|Guitar synth|Guitar synthesizer; Bitcrusher|Bit crusher; Sustainer|Sustain; Slicer|Stutter|Glitch; Tape echo|Tape delay; Reverse delay|Reverse; Shimmer|Shimmer reverb; Spring reverb; Plate reverb; Hall reverb; Slapback|Slapback delay|Slapback echo; Ping-pong delay; Analog delay|Analogue delay; Digital delay; Modulated delay; Vocoder; Low-pass filter|Filter; High-pass filter; Swell|Volume swell|Slow gear; Detune|Detuner; Amp simulator|Amp sim|Cab simulator|Cabinet simulator|Amp modeler; Acoustic simulator; Freeze|Infinite sustain; Granular delay|Granular; Killswitch|Kill switch; Panner|Auto-pan|Autopan|Panning; Sampler|Sampling; DI box|Direct box; Doubler|Double tracking|ADT; Exciter|Enhancer|Harmonic exciter; Metal distortion|High gain; Lo-fi; Drone; Gated reverb; Octave fuzz|Octavia; Ducker|Ducking|Ducking delay; Arpeggiator; Wavefolder; Feedback looper|Feedbacker; Drum machine; Humanizer|Formant filter; Sitar simulator|Electric sitar; Saturation|Tape saturation; Attenuator; MIDI controller|Controller|Footswitch; Convolution reverb; Room reverb
+[5]
+Uni-Vibe|Univibe

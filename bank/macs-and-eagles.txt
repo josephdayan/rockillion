@@ -1,0 +1,15 @@
+prompt: Name a member, past or present, of Fleetwood Mac or the Eagles.
+kind: person
+group: people
+source: band line-up histories
+rejects: Jackson Browne; J. D. Souther; Tom Petty; Linda Ronstadt; Bob Seger; Don McLean; Waddy Wachtel
+[1]
+Stevie Nicks; Don Henley; Lindsey Buckingham; Glenn Frey; Mick Fleetwood
+[2]
+Christine McVie|Christine Perfect; John McVie; Joe Walsh
+[3]
+Peter Green; Don Felder; Timothy B. Schmit; Randy Meisner; Bernie Leadon; Mike Campbell; Neil Finn; Vince Gill; Deacon Frey
+[4]
+Danny Kirwan; Jeremy Spencer; Bob Welch; Bob Weston; Rick Vito; Billy Burnette; Bekka Bramlett; Dave Mason; Bob Brunning; Steuart Smith; Will Henley; Scott Crago
+[5]
+Dave Walker

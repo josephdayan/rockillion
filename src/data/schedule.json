@@ -1,0 +1,14 @@
+{
+  "days": [
+    ["act-british", "beatles-songs", "guitar-effects", "song-animal", "live-aid-1985", "album-1980s", "seattle-members"],
+    ["drummer", "led-zeppelin-songs", "act-number", "woodstock-1969", "song-woman", "bowie-albums", "rock-subgenres"],
+    ["act-animal", "queen-songs", "album-1970s", "thrash-members", "song-calendar", "mtv-unplugged", "guitar-techniques"],
+    ["singer", "punk-albums", "act-latin-america", "stones-albums", "song-rock", "glastonbury-headliners", "start-the-fire"],
+    ["guitarist", "rock-hall", "song-colour", "grunge-albums", "act-short", "british-invasion-members", "album-1990s"],
+    ["act-colour", "pink-floyd-songs", "bassist", "lollapalooza-90s", "song-number", "metal-albums", "sgt-pepper-cover"],
+    ["act-before-1970", "metallica-songs", "album-live", "guns-and-acdc", "song-food", "best-rock-album", "act-royal"],
+    ["keyboardist", "hendrix-songs", "act-nordic", "dylan-springsteen-albums", "song-body", "guitar-hero-3", "album-colour"],
+    ["act-food", "seventies-albums", "act-canadian", "macs-and-eagles", "album-number", "concept-albums", "act-japanese"],
+    ["act-ends-s", "acdc-songs", "act-german", "britpop-albums", "album-self-titled", "arena-albums", "act-down-under"]
+  ]
+}

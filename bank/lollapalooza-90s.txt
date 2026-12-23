@@ -1,0 +1,15 @@
+prompt: Name an act that played the main stage at Lollapalooza between 1991 and 1997.
+kind: act
+group: lists
+source: en.wikipedia.org/wiki/List_of_Lollapalooza_lineups_by_year
+rejects: Nirvana; Foo Fighters; The Offspring; Stone Temple Pilots; Weezer; R.E.M.; Bush; Radiohead; Oasis; Blur; Pixies; U2; Marilyn Manson; Porno for Pyros
+[1]
+Red Hot Chili Peppers; Pearl Jam; Metallica; Rage Against the Machine; Green Day; Jane's Addiction; The Smashing Pumpkins
+[2]
+Soundgarden; Nine Inch Nails; Alice in Chains; Beastie Boys; Tool; Beck; Korn; Hole; Sonic Youth; Ramones; Snoop Dogg|Snoop Doggy Dogg
+[3]
+Ice Cube; Ice-T|Body Count; Ministry; Siouxsie and the Banshees; Violent Femmes; Primus; Dinosaur Jr.; Rancid; Cypress Hill; Pavement; Nick Cave and the Bad Seeds; The Breeders; The Prodigy; Devo; Living Colour; The Jesus and Mary Chain; Wu-Tang Clan; A Tribe Called Quest; Sinéad O'Connor; Moby; Screaming Trees; Butthole Surfers; Cocteau Twins; Elastica; Cheap Trick; George Clinton & the P-Funk All Stars|Parliament-Funkadelic; Fishbone; L7; 311
+[4]
+Rollins Band|Henry Rollins; Lush; Front 242; Arrested Development; Babes in Toyland; Boredoms; Superchunk; The Jesus Lizard; The Mighty Mighty Bosstones; Shaolin Monks; Psychotica; Waylon Jennings; The Tea Party; Steve Earle; Orbital; The Orb; Tricky; James; Julian Marley; Damian Marley; Failure
+[5]
+Wild Strawberries
