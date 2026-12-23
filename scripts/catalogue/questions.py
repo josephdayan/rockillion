@@ -190,9 +190,20 @@ def song_rows(t):
         # "Angie [Rolling Stones]" says whose song it is; the plain title is in the pool anyway
         if t in hits and "[" not in title:
             shown = tidy(title)
-            # "Rock It (Prime Jive)" is typed as "Rock It", "(Don't Fear) The Reaper" as "The Reaper"
             bare = re.sub(r"\s*[\(\[][^\(\)\[\]]*[\)\]]\s*", " ", shown).strip()
-            yield (shown, [bare] if len(bare) > 2 and bare != shown else [], song_links[bare.lower()] * 4 + min(30, math.log2(1 + count) * 3 + fame / 8))
+            common = math.log2(1 + count) * 3
+            if len(bare) < 3 or bare == shown:
+                yield (shown, [], song_links[k] * 4 + min(30, common + fame / 8))
+            elif SONG[t].hit(bare):
+                # "Black Dog (soundboard)" is "Black Dog"; "Cat People (Putting Out Fire)" may be typed in full
+                yield (bare, [shown] if count > 2 else [], song_links[bare.lower()] * 4 + min(30, common + fame / 8))
+            elif song_links[k]:
+                # the brackets are part of the real title: "Alabama Song (Whisky Bar)" is typed as "Alabama Song"
+                yield (shown, [bare], song_links[k] * 4 + min(30, common + fame / 8))
+            elif count > 2:
+                # the word is only in brackets somebody added ("Zombie (Your Mother Ate My Dog)"), so the plain
+                # title must not count, and the act's fame says nothing about the variant
+                yield (shown, [], min(30, common))
 
 
 any_song = "Any song recorded by a rock act counts."

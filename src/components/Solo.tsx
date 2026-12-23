@@ -15,7 +15,7 @@ const BAND = 100;
 const LAMP = 5; // units per lamp, gap included
 const COLUMN = 34; // px per column, gap included
 const COLORS = ['#5b564f', '#efe3c4', '#58a6e8', '#56c271', '#f2952f', '#ff3b2f'];
-const FONT = "'Big Shoulders Variable', 'Arial Narrow', sans-serif";
+const FONT = "'VT323', ui-monospace, 'Courier New', monospace";
 
 function rng(seedText: string) {
   let h = 2166136261;
@@ -115,7 +115,7 @@ export function Solo({ grade, progress, seed, answer, width, height }: Props) {
       ctx.lineWidth = 7;
       ctx.strokeStyle = '#0d0b0a';
       const label = (text: string, x: number, at: number, size: number, color: string, align: CanvasTextAlign) => {
-        ctx.font = `800 ${size}px ${FONT}`;
+        ctx.font = `400 ${size}px ${FONT}`;
         ctx.textAlign = align;
         ctx.strokeText(text, x, at);
         ctx.fillStyle = color;

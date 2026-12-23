@@ -13,9 +13,7 @@
     "check": "tsx scripts/check-candidates.ts"
   },
   "dependencies": {
-    "@fontsource-variable/big-shoulders": "^5.3.1",
-    "@fontsource/barlow-condensed": "^5.3.1",
-    "@fontsource/yellowtail": "^5.3.1",
+    "@fontsource/vt323": "^5.3.1",
     "@vercel/analytics": "^2.0.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

@@ -238,7 +238,7 @@ function Question({
             if (feedback) setFeedback(null);
             if (suggest) setSuggest(null);
           }}
-          placeholder="Type your answer"
+          placeholder="Your answer"
           aria-label="Your answer"
           autoComplete="off"
           autoCorrect="off"

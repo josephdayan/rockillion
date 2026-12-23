@@ -21,9 +21,9 @@
   --d4: #f2952f;
   --d5: #ff3b2f;
 
-  --sans: 'Barlow Condensed', 'Arial Narrow', sans-serif;
-  --display: 'Big Shoulders Variable', 'Arial Narrow', sans-serif;
-  --script: 'Yellowtail', cursive;
+  /* the same typeface as Bullion */
+  --sans: 'VT323', ui-monospace, 'Courier New', monospace;
+  --display: var(--sans);
   --mono: var(--sans);
 
   /* amp vinyl: a fine diagonal weave */
@@ -165,9 +165,8 @@ button {
 }
 
 .amp__name {
-  font-family: var(--script);
+  font-family: var(--display);
   font-weight: 400;
-  transform: rotate(-4deg);
 }
 
 .amp--sm .amp__name {
@@ -190,8 +189,7 @@ button {
 }
 
 .amp--lg .amp__name {
-  font-size: clamp(56px, 17vw, 72px);
-  margin-left: -10px;
+  font-size: clamp(60px, 18vw, 74px);
   text-shadow: 0 4px 0 #000;
 }
 
