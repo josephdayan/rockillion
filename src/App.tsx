@@ -1,3 +1,4 @@
+import { track } from '@vercel/analytics';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { loadIds, loadQuestions } from './data';
 import type { QuestionDef } from './data/types';
@@ -189,13 +190,16 @@ export function App() {
         setToast('Could not load the questions. Check your connection and try again.');
         return;
       }
+      const mode = day === today ? 'daily' : 'archive';
+      // Counted next to the visitors in Vercel → Analytics; nothing about the player or the answers is sent.
+      if (!loadSave().plays[day]) track('Game started', { mode });
       const at = Date.now();
       update((s) => {
         s.seenIntro = true;
         if (!s.plays[day]) {
           s.plays[day] = {
             day,
-            mode: day === today ? 'daily' : 'archive',
+            mode,
             qids,
             picks: [],
             live: { index: 0, startedAt: at },
@@ -224,9 +228,12 @@ export function App() {
         if (p.picks.length >= QUESTIONS_PER_DAY) p.finishedAt = at;
       });
       // keep the last answer on screen until the player asks for the closing report
-      if (index === QUESTIONS_PER_DAY - 1) setJustFinished(playDay);
+      if (index === QUESTIONS_PER_DAY - 1) {
+        setJustFinished(playDay);
+        track('Game finished', { mode: play?.mode ?? 'daily' });
+      }
     },
-    [playDay, update],
+    [playDay, play?.mode, update],
   );
 
   const onNext = useCallback(() => {

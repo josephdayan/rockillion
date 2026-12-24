@@ -50,7 +50,13 @@ All are off until their variable in `.env.example` is set.
 
 - **Rejected answers and question ideas** (recommended): run `supabase/migrations/001_feedback.sql` in a
   Supabase project of Rockillion's own, then set `VITE_SUPABASE_URL` and `VITE_SUPABASE_KEY`.
-- **Ads:** `VITE_ADSENSE_CLIENT` and its slots. **Visitor counts:** `VITE_VERCEL_ANALYTICS=1`.
+- **Ads:** `VITE_ADSENSE_CLIENT` and its slots.
+
+## Visitor counts
+
+Vercel → project rockillion → Analytics shows visitors and page views per day, plus two events: `Game started`
+and `Game finished`, each with `mode` (`daily` or `archive`). On in every Vercel build (`vite.config.ts`), off in
+builds made elsewhere. Counting began when this was first deployed; earlier days have no numbers.
 
 ## Selling the archive
 
