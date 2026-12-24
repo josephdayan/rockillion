@@ -24,6 +24,10 @@ export default defineConfig(({ mode }) => {
     // relative paths, so the build works from any folder
     base: './',
     plugins: [react(), adsTxt(env.VITE_ADSENSE_CLIENT ?? '')],
+    // Visitor counts are on in every Vercel build and off elsewhere, where the counting script does not exist.
+    define: {
+      'import.meta.env.VITE_VERCEL_ANALYTICS': JSON.stringify(env.VITE_VERCEL_ANALYTICS || (process.env.VERCEL ? '1' : '')),
+    },
     build: { target: 'es2022' },
     test: { environment: 'node', include: ['src/**/*.test.ts', 'api/**/*.test.ts'] },
   };
